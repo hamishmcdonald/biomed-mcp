@@ -411,3 +411,155 @@ NOTE: We request your email address only to inform the recipient that it was you
 - Cognition and Behavior
 
 - Commentaries
+
+## Bibliography
+
+- {{cite key="Gratton_et_al__2020" text="Gratton et al., 2020"}}
+- {{cite key="Lefebvre_and_Sol_2008" text="Lefebvre and Sol, 2008"}}
+- {{cite key="Sarnat_and_Netsky_2002" text="Sarnat and Netsky, 2002"}}
+- {{cite key="Shultz_et_al__2017" text="Shultz et al., 2017"}}
+- {{cite key="Rouleau_et_al__2021" text="Rouleau et al., 2021"}}
+- {{cite key="Rouleau_2022" text="Rouleau, 2022"}}
+- {{cite key="Rouleau_et_al__2023" text="Rouleau et al., 2023"}}
+- {{cite key="Boisseau_et_al__2016" text="Boisseau et al., 2016"}}
+- {{cite key="Smith_Ferguson_and_Beekman_2020" text="Smith-Ferguson and Beekman, 2020"}}
+- {{cite key="DeMarse_et_al__2001" text="DeMarse et al., 2001"}}
+- {{cite key="Potter_et_al__2003" text="Potter et al., 2003"}}
+- {{cite key="Wood_1992" text="Wood, 1992"}}
+- {{cite key="Armus_et_al__2006" text="Armus et al., 2006"}}
+- {{cite key="Ginsburg_and_Jablonka_2009" text="Ginsburg and Jablonka, 2009"}}
+- {{cite key="Murugan_et_al__2021" text="Murugan et al., 2021"}}
+- {{cite key="Keijzer_2011" text="Keijzer, 2011"}}
+- {{cite key="Ortin_and_Calvo_2022" text="Ortin and Calvo, 2022"}}
+- {{cite key="Batterman_2000" text="Batterman, 2000"}}
+- {{cite key="Bostrom_2003" text="Bostrom, 2003"}}
+- {{cite key="Adamatzky_2019" text="Adamatzky, 2019"}}
+- {{cite key="Roberts_and_Adamatzky_2022" text="Roberts and Adamatzky, 2022"}}
+- {{cite key="Hota_et_al__2012" text="Hota et al., 2012"}}
+- {{cite key="Sah_et_al__2014" text="Sah et al., 2014"}}
+- {{cite key="Volkov_et_al__2014" text="Volkov et al., 2014"}}
+- {{cite key="Lorenzo_2008" text="Lorenzo, 2008"}}
+- {{cite key="Smith_Ferguson_et_al__2022" text="Smith-Ferguson et al., 2022"}}
+- {{cite key="Novoplansky_2009" text="Novoplansky, 2009"}}
+- {{cite key="Roy_1993" text="Roy, 1993"}}
+- {{cite key="Ngugi_and_Scherm_2006" text="Ngugi and Scherm, 2006"}}
+- {{cite key="Schaefer_and_Ruxton_2009" text="Schaefer and Ruxton, 2009"}}
+- {{cite key="Frank_2019" text="Frank, 2019"}}
+- {{cite key="Furber_2016" text="Furber, 2016"}}
+- {{cite key="Burgt_et_al__2018" text="Burgt et al., 2018"}}
+- {{cite key="Zador_et_al__2023" text="Zador et al., 2023"}}
+- {{cite key="Lyon_2020" text="Lyon, 2020"}}
+- {{cite key="Dussutour_2021" text="Dussutour, 2021"}}
+- {{cite key="Gershman_et_al__2021" text="Gershman et al., 2021"}}
+- {{cite key="Watson_et_al__2010" text="Watson et al., 2010"}}
+- {{cite key="Biswas_et_al__2021" text="Biswas et al., 2021"}}
+- {{cite key="Graham_and_Xavier_2023" text="Graham and Xavier, 2023"}}
+- {{cite key="Cragg_and_Temperley_1955" text="Cragg and Temperley, 1955"}}
+- {{cite key="Loeffler_et_al__2023" text="Loeffler et al., 2023"}}
+- {{cite key="Roberts_et_al__2023" text="Roberts et al., 2023"}}
+- {{cite key="Wu_and_Wang_2011" text="Wu and Wang, 2011"}}
+- {{cite key="Fields_and_Levin_2022" text="Fields and Levin, 2022"}}
+- {{cite key="Levin_2023" text="Levin, 2023"}}
+- {{cite key="Mathews_et_al__2023" text="Mathews et al., 2023"}}
+- {{cite key="Balci_et_al__2023" text="Balci et al., 2023"}}
+- {{cite key="Kagan_et_al__2022" text="Kagan et al., 2022"}}
+- {{cite key="Bongard_and_Levin_2021" text="Bongard and Levin, 2021"}}
+- {{cite key="Levin_2022" text="Levin, 2022"}}
+- {{cite key="Calvo_2016" text="Calvo, 2016"}}
+- {{cite key="Koshland_1983" text="Koshland, 1983"}}
+- {{cite key="Piedimonte_and_Benedetti_2016" text="Piedimonte and Benedetti, 2016"}}
+- {{cite key="Sengupta_et_al__2016" text="Sengupta et al., 2016"}}
+- {{cite key="Adams_et_al__2014" text="Adams et al., 2014"}}
+- {{cite key="Friston_et_al__2015" text="Friston et al., 2015"}}
+- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
+- {{cite key="Kuchling_et_al__2020" text="Kuchling et al., 2020"}}
+- {{cite key="Rosenblueth_et_al__1943" text="Rosenblueth et al., 1943"}}
+- {{cite key="Levin_2019" text="Levin, 2019"}}
+- {{cite key="McShea_2013" text="McShea, 2013"}}
+- {{cite key="10.1098/rstb.2018.0372" doi="10.1098/rstb.2018.0372" text="10.1098/rstb.2018.0372"}}
+- {{cite key="10.1387/ijdb.140207ml" doi="10.1387/ijdb.140207ml" text="10.1387/ijdb.140207ml"}}
+- {{cite key="10.1007/BF03396029" doi="10.1007/BF03396029" text="10.1007/BF03396029"}}
+- {{cite key="10.3389/neuro.12.005.2007" doi="10.3389/neuro.12.005.2007" text="10.3389/neuro.12.005.2007"}}
+- {{cite key="10.1016/j.neuron.2023.02.009" doi="10.1016/j.neuron.2023.02.009" text="10.1016/j.neuron.2023.02.009"}}
+- {{cite key="10.3389/fpsyg.2016.00902" doi="10.3389/fpsyg.2016.00902" text="10.3389/fpsyg.2016.00902"}}
+- {{cite key="10.1016/j.pbiomolbio.2021.11.001" doi="10.1016/j.pbiomolbio.2021.11.001" text="10.1016/j.pbiomolbio.2021.11.001"}}
+- {{cite key="10.1016/j.biosystems.2022.104694" doi="10.1016/j.biosystems.2022.104694" text="10.1016/j.biosystems.2022.104694"}}
+- {{cite key="10.1093/biolinnean/blac005" doi="10.1093/biolinnean/blac005" text="10.1093/biolinnean/blac005"}}
+- {{cite key="10.1093/bjps/51.1.115" doi="10.1093/bjps/51.1.115" text="10.1093/bjps/51.1.115"}}
+- {{cite key="10.1016/j.isci.2021.102131" doi="10.1016/j.isci.2021.102131" text="10.1016/j.isci.2021.102131"}}
+- {{cite key="10.3390/ijms24010285" doi="10.3390/ijms24010285" text="10.3390/ijms24010285"}}
+- {{cite key="10.1089/soro.2022.0142" doi="10.1089/soro.2022.0142" text="10.1089/soro.2022.0142"}}
+- {{cite key="10.1098/rspb.2016.0446" doi="10.1098/rspb.2016.0446" text="10.1098/rspb.2016.0446"}}
+- {{cite key="10.3389/fevo.2021.650726" doi="10.3389/fevo.2021.650726" text="10.3389/fevo.2021.650726"}}
+- {{cite key="10.1111/1467-9213.00309" doi="10.1111/1467-9213.00309" text="10.1111/1467-9213.00309"}}
+- {{cite key="10.1007/s11229-016-1040-1" doi="10.1007/s11229-016-1040-1" text="10.1007/s11229-016-1040-1"}}
+- {{cite key="10.1177/1059712311409446" doi="10.1177/1059712311409446" text="10.1177/1059712311409446"}}
+- {{cite key="10.1093/biolinnean/blac073" doi="10.1093/biolinnean/blac073" text="10.1093/biolinnean/blac073"}}
+- {{cite key="10.1098/rsif.2017.0685" doi="10.1098/rsif.2017.0685" text="10.1098/rsif.2017.0685"}}
+- {{cite key="10.1093/brain/78.2.304" doi="10.1093/brain/78.2.304" text="10.1093/brain/78.2.304"}}
+- {{cite key="10.1038/s44222-022-00001-9" doi="10.1038/s44222-022-00001-9" text="10.1038/s44222-022-00001-9"}}
+- {{cite key="10.1038/s41467-019-11677-w" doi="10.1038/s41467-019-11677-w" text="10.1038/s41467-019-11677-w"}}
+- {{cite key="10.1023/a:1012407611130" doi="10.1023/a:1012407611130" text="10.1023/a:1012407611130"}}
+- {{cite key="10.1016/j.cub.2016.05.008" doi="10.1016/j.cub.2016.05.008" text="10.1016/j.cub.2016.05.008"}}
+- {{cite key="10.1016/j.bbrc.2021.02.018" doi="10.1016/j.bbrc.2021.02.018" text="10.1016/j.bbrc.2021.02.018"}}
+- {{cite key="10.3390/e24060819" doi="10.3390/e24060819" text="10.3390/e24060819"}}
+- {{cite key="10.1093/femsle/fnz038" doi="10.1093/femsle/fnz038" text="10.1093/femsle/fnz038"}}
+- {{cite key="10.1098/rsif.2014.1383" doi="10.1098/rsif.2014.1383" text="10.1098/rsif.2014.1383"}}
+- {{cite key="10.1088/1741-2560/13/5/051001" doi="10.1088/1741-2560/13/5/051001" text="10.1088/1741-2560/13/5/051001"}}
+- {{cite key="10.7554/eLife.61907" doi="10.7554/eLife.61907" text="10.7554/eLife.61907"}}
+- {{cite key="10.1007/s12038-009-0081-8" doi="10.1007/s12038-009-0081-8" text="10.1007/s12038-009-0081-8"}}
+- {{cite key="10.1016/S0140-1750(78" doi="10.1016/S0140-1750(78" text="10.1016/S0140-1750(78"}}
+- {{cite key="10.1016/j.it.2023.05.002" doi="10.1016/j.it.2023.05.002" text="10.1016/j.it.2023.05.002"}}
+- {{cite key="10.1016/j.biopsych.2019.10.026" doi="10.1016/j.biopsych.2019.10.026" text="10.1016/j.biopsych.2019.10.026"}}
+- {{cite key="10.1016/s0303-2647(01" doi="10.1016/s0303-2647(01" text="10.1016/s0303-2647(01"}}
+- {{cite key="10.1016/j.procs.2011.09.058" doi="10.1016/j.procs.2011.09.058" text="10.1016/j.procs.2011.09.058"}}
+- {{cite key="10.1002/adfm.201200073" doi="10.1002/adfm.201200073" text="10.1002/adfm.201200073"}}
+- {{cite key="10.1016/j.neuron.2022.09.001" doi="10.1016/j.neuron.2022.09.001" text="10.1016/j.neuron.2022.09.001"}}
+- {{cite key="10.1016/j.neuron.2023.02.008" doi="10.1016/j.neuron.2023.02.008" text="10.1016/j.neuron.2023.02.008"}}
+- {{cite key="10.1016/0166-2236(83" doi="10.1016/0166-2236(83" text="10.1016/0166-2236(83"}}
+- {{cite key="10.1016/j.molmed.2023.06.007" doi="10.1016/j.molmed.2023.06.007" text="10.1016/j.molmed.2023.06.007"}}
+- {{cite key="10.1159/000151473" doi="10.1159/000151473" text="10.1159/000151473"}}
+- {{cite key="10.3389/fpsyg.2019.02688" doi="10.3389/fpsyg.2019.02688" text="10.3389/fpsyg.2019.02688"}}
+- {{cite key="10.3389/fnsys.2022.768201" doi="10.3389/fnsys.2022.768201" text="10.3389/fnsys.2022.768201"}}
+- {{cite key="10.1007/s10071-023-01780-3" doi="10.1007/s10071-023-01780-3" text="10.1007/s10071-023-01780-3"}}
+- {{cite key="10.1126/sciadv.adg3289" doi="10.1126/sciadv.adg3289" text="10.1126/sciadv.adg3289"}}
+- {{cite key="10.1007/s10339-005-0016-8" doi="10.1007/s10339-005-0016-8" text="10.1007/s10339-005-0016-8"}}
+- {{cite key="10.1177/1059712319871360" doi="10.1177/1059712319871360" text="10.1177/1059712319871360"}}
+- {{cite key="10.1098/rstb.2019.0750" doi="10.1098/rstb.2019.0750" text="10.1098/rstb.2019.0750"}}
+- {{cite key="10.1016/j.patter.2023.100737" doi="10.1016/j.patter.2023.100737" text="10.1016/j.patter.2023.100737"}}
+- {{cite key="10.1016/j.shpsc.2013.05.015" doi="10.1016/j.shpsc.2013.05.015" text="10.1016/j.shpsc.2013.05.015"}}
+- {{cite key="10.1016/j.shpsc.2015.12.002" doi="10.1016/j.shpsc.2015.12.002" text="10.1016/j.shpsc.2015.12.002"}}
+- {{cite key="10.1002/adma.202008161" doi="10.1002/adma.202008161" text="10.1002/adma.202008161"}}
+- {{cite key="10.1111/j.1574-6968.2006.00168.x" doi="10.1111/j.1574-6968.2006.00168.x" text="10.1111/j.1574-6968.2006.00168.x"}}
+- {{cite key="10.1111/j.1365-3040.2009.01979.x" doi="10.1111/j.1365-3040.2009.01979.x" text="10.1111/j.1365-3040.2009.01979.x"}}
+- {{cite key="10.1016/j.cognition.2013.11.011" doi="10.1016/j.cognition.2013.11.011" text="10.1016/j.cognition.2013.11.011"}}
+- {{cite key="10.1111/nyas.13403" doi="10.1111/nyas.13403" text="10.1111/nyas.13403"}}
+- {{cite key="10.1039/c5ib00221d" doi="10.1039/c5ib00221d" text="10.1039/c5ib00221d"}}
+- {{cite key="10.1007/s10879-015-9321-4" doi="10.1007/s10879-015-9321-4" text="10.1007/s10879-015-9321-4"}}
+- {{cite key="10.1016/j.tics.2005.12.004" doi="10.1016/j.tics.2005.12.004" text="10.1016/j.tics.2005.12.004"}}
+- {{cite key="10.1016/j.bbrc.2020.08.115" doi="10.1016/j.bbrc.2020.08.115" text="10.1016/j.bbrc.2020.08.115"}}
+- {{cite key="10.1038/s41598-022-20080-3" doi="10.1038/s41598-022-20080-3" text="10.1038/s41598-022-20080-3"}}
+- {{cite key="10.1080/03081077408960769" doi="10.1080/03081077408960769" text="10.1080/03081077408960769"}}
+- {{cite key="10.1086/286788" doi="10.1086/286788" text="10.1086/286788"}}
+- {{cite key="10.1016/j.tics.2021.01.005" doi="10.1016/j.tics.2021.01.005" text="10.1016/j.tics.2021.01.005"}}
+- {{cite key="10.1038/s44222-023-00027-7" doi="10.1038/s44222-023-00027-7" text="10.1038/s44222-023-00027-7"}}
+- {{cite key="10.1038/362056a0" doi="10.1038/362056a0" text="10.1038/362056a0"}}
+- {{cite key="10.1109/MCAS.2013.2296414" doi="10.1109/MCAS.2013.2296414" text="10.1109/MCAS.2013.2296414"}}
+- {{cite key="10.1053/spen.2002.32502" doi="10.1053/spen.2002.32502" text="10.1053/spen.2002.32502"}}
+- {{cite key="10.1016/j.tree.2009.06.006" doi="10.1016/j.tree.2009.06.006" text="10.1016/j.tree.2009.06.006"}}
+- {{cite key="10.1007/s11098-014-0387-8" doi="10.1007/s11098-014-0387-8" text="10.1007/s11098-014-0387-8"}}
+- {{cite key="10.1073/pnas.2212195119" doi="10.1073/pnas.2212195119" text="10.1073/pnas.2212195119"}}
+- {{cite key="10.1371/journal.pbio.1002400" doi="10.1371/journal.pbio.1002400" text="10.1371/journal.pbio.1002400"}}
+- {{cite key="10.2174/1874205X01711010039" doi="10.2174/1874205X01711010039" text="10.2174/1874205X01711010039"}}
+- {{cite key="10.1016/j.febslet.2008.01.060" doi="10.1016/j.febslet.2008.01.060" text="10.1016/j.febslet.2008.01.060"}}
+- {{cite key="10.1177/1059712319826537" doi="10.1177/1059712319826537" text="10.1177/1059712319826537"}}
+- {{cite key="10.1177/1059712321994684" doi="10.1177/1059712321994684" text="10.1177/1059712321994684"}}
+- {{cite key="10.3389/fpsyg.2018.02714" doi="10.3389/fpsyg.2018.02714" text="10.3389/fpsyg.2018.02714"}}
+- {{cite key="10.1016/j.tics.2020.01.008" doi="10.1016/j.tics.2020.01.008" text="10.1016/j.tics.2020.01.008"}}
+- {{cite key="10.31083/j.jin.2020.04.393" doi="10.31083/j.jin.2020.04.393" text="10.31083/j.jin.2020.04.393"}}
+- {{cite key="10.1016/j.anbehav.2015.08.011" doi="10.1016/j.anbehav.2015.08.011" text="10.1016/j.anbehav.2015.08.011"}}
+- {{cite key="10.1038/s41928-018-0103-3" doi="10.1038/s41928-018-0103-3" text="10.1038/s41928-018-0103-3"}}
+- {{cite key="10.4161/psb.29204" doi="10.4161/psb.29204" text="10.4161/psb.29204"}}
+- {{cite key="10.1080/08927936.2015.1052270" doi="10.1080/08927936.2015.1052270" text="10.1080/08927936.2015.1052270"}}
+- {{cite key="10.1021/nl201074a" doi="10.1021/nl201074a" text="10.1021/nl201074a"}}
+- {{cite key="10.1038/s41467-023-37180-x" doi="10.1038/s41467-023-37180-x" text="10.1038/s41467-023-37180-x"}}

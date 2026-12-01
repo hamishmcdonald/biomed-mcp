@@ -1,13 +1,14 @@
 ---
-title: "Cracking the bioelectric code: probing endogenous ionic controls of pattern formation , Communicative & Integrative Biology , 6(1): e22595"
+title: "Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation"
 year: "2013"
 doi: "10.4161/cib.22595"
 source_format: "xml"
-source_path: "levin_archive\papers\2013TsengCrackingTheBioelectricCodeProbingEndogenousIonicContr.xml"
+source_path: "levin_archive/papers/2013TsengCrackingTheBioelectricCodeProbingEndogenousIonicContr.xml"
 quality: "ok"
 quality_reasons: ""
 ---
-# Cracking the bioelectric code: probing endogenous ionic controls of pattern formation , Communicative & Integrative Biology , 6(1): e22595
+
+# Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation
 
 ## Abstract
 
@@ -55,12 +56,16 @@ As is beginning to be appreciated for astrocyte and glial networks,{{cite key="R
 
 ## Supplementary Material
 
+Additional materialClick here for additional data file.
+
+Additional materialClick here for additional data file.
+
 ## Acknowledgments
 
 We thank Anne Rajnicek, Colin McCaig and other members of the bioelectricity community, Daniel C. Dennett, and the Levin Lab for many useful discussions. This work is supported by National Institutes of Health (EY018168, AR061988, GM078484, AR055993), the G. Harold and Leila Y. Mathers Charitable Foundation and the Telemedicine and Advanced Technology Research Center at the US Army Medical Research and Materiel Command through awardW81XWH-10–2-0058.
 
 Tseng AS, Beane WS, Lemire JM, Masi A, Levin M.
-Induction of vertebrate regeneration by a transient sodium current.
+Induction of vertebrate regeneration by a transient sodium current. 
 
 J Neurosci. 2010;30:13192–200. doi: 10.1523/JNEUROSCI.3315-10.2010.
 
@@ -70,8 +75,7 @@ No potential conflicts of interest were disclosed.
 
 ## Supplementary Material
 
-Supplementary material may be found here:
- www.landesbioscience.com/journals/cib/article/22595
+Supplementary material may be found here:  www.landesbioscience.com/journals/cib/article/22595
 
 ## Footnotes
 
@@ -85,58 +89,62 @@ Lund E. Bioelectric fields and growth. Austin: Univ. of Texas Press, 1947.2.Levi
 
 ## Supplementary Materials
 
+Additional materialClick here for additional data file.
+
+Additional materialClick here for additional data file.
+
 ## Bibliography
 
-- {{cite key="R1" label="1." text="1."}}
-- {{cite key="R2" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="2." text="2."}}
-- {{cite key="R3" label="3." text="3."}}
-- {{cite key="R4" doi="10.1002/bies.950050616" pmid="2436612" label="4." text="4."}}
-- {{cite key="R7" label="7." text="7."}}
-- {{cite key="R8" doi="10.4161/cib.4.5.16182" pmid="22046453" label="8." text="8."}}
-- {{cite key="R10" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="10." text="10."}}
-- {{cite key="R11" doi="10.4161/cc.8.21.9888" pmid="19823012" label="11." text="11."}}
-- {{cite key="R13" doi="10.1242/jcs.023564" pmid="19923270" label="13." text="13."}}
-- {{cite key="R14" doi="10.1002/bies.201100136" pmid="22237730" label="14." text="14."}}
-- {{cite key="R15" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="15." text="15."}}
-- {{cite key="R16" doi="10.1086/394488" label="16." text="16."}}
-- {{cite key="R17" doi="10.1002/aja.1002020202" pmid="7734729" label="17." text="17."}}
-- {{cite key="R18" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="18." text="18."}}
-- {{cite key="R19" doi="10.1242/dev.073759" pmid="22159581" label="19." text="19."}}
-- {{cite key="R20" doi="10.1038/nature04925" pmid="16871217" label="20." text="20."}}
-- {{cite key="R21" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="21." text="21."}}
-- {{cite key="R22" doi="10.1242/dev.02812" pmid="17329365" label="22." text="22."}}
-- {{cite key="R23" doi="10.1242/dmm.005561" pmid="20959630" label="23." text="23."}}
-- {{cite key="R24" doi="10.1073/pnas.0808328105" pmid="18931301" label="24." text="24."}}
-- {{cite key="R25" doi="10.1002/bdrc.20078" pmid="17061264" label="25." text="25."}}
-- {{cite key="R26" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="26." text="26."}}
-- {{cite key="R27" doi="10.1371/journal.pone.0003737" pmid="19011685" label="27." text="27."}}
-- {{cite key="R28" doi="10.1089/scd.2010.0484" pmid="21126173" label="28." text="28."}}
-- {{cite key="R29" doi="10.1002/ar.22495" pmid="22933452" label="29." text="29."}}
-- {{cite key="R30" doi="10.1242/dev.02341" pmid="16554361" label="30." text="30."}}
-- {{cite key="R31" doi="10.1016/j.cub.2005.03.044" pmid="15886096" label="31." text="31."}}
-- {{cite key="R32" doi="10.1371/journal.pone.0026382" pmid="22022609" label="32." text="32."}}
-- {{cite key="R33" doi="10.1186/1471-213X-11-29" pmid="21599922" label="33." text="33."}}
-- {{cite key="R34" doi="10.1016/j.mod.2007.10.011" pmid="18160269" label="34." text="34."}}
-- {{cite key="R35" doi="10.1002/dvdy.22685" pmid="21761475" label="35." text="35."}}
-- {{cite key="R36" doi="10.1101/pdb.top067710" pmid="22474653" label="36." text="36."}}
-- {{cite key="R37" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="37." text="37."}}
-- {{cite key="R38" pmid="21433741" label="38." text="38."}}
-- {{cite key="R39" doi="10.1073/pnas.25.6.284" pmid="16577899" label="39." text="39."}}
-- {{cite key="R40" doi="10.1146/annurev-neuro-061010-113817" pmid="21692661" label="40." text="40."}}
-- {{cite key="R9" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" label="9." text="9."}}
-- {{cite key="R41" doi="10.2217/rme.11.69" pmid="22050517" label="41." text="41."}}
-- {{cite key="R42" doi="10.1101/pdb.top112" pmid="21632787" label="42." text="42."}}
-- {{cite key="R43" doi="10.1152/jn.00251.2011" pmid="21525363" label="43." text="43."}}
-- {{cite key="R44" doi="10.1038/nature09679" pmid="21150900" label="44." text="44."}}
-- {{cite key="R45" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" label="45." text="45."}}
-- {{cite key="R46" doi="10.1007/s00422-012-0471-0" pmid="22290137" label="46." text="46."}}
-- {{cite key="R47" doi="10.1073/pnas.0810311106" pmid="19351900" label="47." text="47."}}
-- {{cite key="R48" doi="10.1016/S0306-4522(98)00738-6" pmid="10392848" label="48." text="48."}}
-- {{cite key="R49" doi="10.1073/pnas.1016650108" pmid="21536893" label="49." text="49."}}
-- {{cite key="R50" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="50." text="50."}}
-- {{cite key="R51" doi="10.4161/psb.3.7.5684" pmid="19704496" label="51." text="51."}}
-- {{cite key="R52" doi="10.1002/dvdy.23770" pmid="22411736" label="52." text="52."}}
-- {{cite key="R5" doi="10.1002/bem.2250130714" pmid="1285710" label="5." text="5."}}
-- {{cite key="R6" doi="10.1002/bies.10307" pmid="12879446" label="6." text="6."}}
-- {{cite key="R12" doi="10.1002/hipo.20569" pmid="19280605" label="12." text="12."}}
-- {{cite key="R53" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" label="53." text="53."}}
+- {{cite key="R1" label="1." text="1."}}  (1947). Lund E. Bioelectric fields and growth. Austin: Univ. of Texas Press, 1947.
+- {{cite key="R2" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="2." text="2."}}  (2012). Levin M, Stevenson CG. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu Rev Biomed Eng. 2012;14:295–323. doi: 10.1146/annurev-bioeng-071811-150114.
+- {{cite key="R3" label="3." text="3."}}  (1996). Robinson K, Messerli M. Electric embryos: the embryonic epithelium as a generator of developmental information. In: McCaig C, ed. Nerve Growth and Guidance. Portland: Portland Press, 1996:131-41.
+- {{cite key="R4" doi="10.1002/bies.950050616" pmid="2436612" label="4." text="4."}}  (1986). Nuccitelli R, Robinson K, Jaffe L. On electrical currents in development. Bioessays. 1986;5:292–4. doi: 10.1002/bies.950050616.
+- {{cite key="R5" doi="10.1002/bem.2250130714" pmid="1285710" label="5." text="5."}}  (1992). Nuccitelli R. Endogenous ionic currents and DC electric fields in multicellular animal tissues. Bioelectromagnetics. 1992;(Suppl 1):147–57. doi: 10.1002/bem.2250130714.
+- {{cite key="R6" doi="10.1002/bies.10307" pmid="12879446" label="6." text="6."}}  (2003). Robinson KR, Messerli MA. Left/right, up/down: the role of endogenous electrical fields as directional signals in development, repair and invasion. Bioessays. 2003;25:759–66. doi: 10.1002/bies.10307.
+- {{cite key="R7" label="7." text="7."}}  (1979). Jaffe LF. Control of development by ionic currents. In: Cone RA, and John E. Dowling, eds., ed. Membrane Transduction Mechanisms. New York: Raven Press, 1979.
+- {{cite key="R8" doi="10.4161/cib.4.5.16182" pmid="22046453" label="8." text="8."}}  (2011). Reid B, Zhao M. Ion-selective self-referencing probes for measuring specific ion flux. Commun Integr Biol. 2011;4:524–7. doi: 10.4161/cib.4.5.16182.
+- {{cite key="R9" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" label="9." text="9."}}  (2009). Levin M. Bioelectric mechanisms in regeneration: Unique aspects and future perspectives. Semin Cell Dev Biol. 2009;20:543–56. doi: 10.1016/j.semcdb.2009.04.013.
+- {{cite key="R10" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" label="10." text="10."}}  (2007). Levin M. Large-scale biophysics: ion flows and regeneration. Trends Cell Biol. 2007;17:261–70. doi: 10.1016/j.tcb.2007.04.007.
+- {{cite key="R11" doi="10.4161/cc.8.21.9888" pmid="19823012" label="11." text="11."}}  (2009). Blackiston DJ, McLaughlin KA, Levin M. Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle. 2009;8:3519–28. doi: 10.4161/cc.8.21.9888.
+- {{cite key="R12" doi="10.1002/hipo.20569" pmid="19280605" label="12." text="12."}}  (2009). Yao L, McCaig CD, Zhao M. Electrical signals polarize neuronal organelles, direct neuron migration, and orient cell division. Hippocampus. 2009;19:855–68. doi: 10.1002/hipo.20569.
+- {{cite key="R13" doi="10.1242/jcs.023564" pmid="19923270" label="13." text="13."}}  (2009). McCaig CD, Song B, Rajnicek AM. Electrical dimensions in cell science. J Cell Sci. 2009;122:4267–76. doi: 10.1242/jcs.023564.
+- {{cite key="R14" doi="10.1002/bies.201100136" pmid="22237730" label="14." text="14."}}  (2012). Levin M. Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. Bioessays. 2012;34:205–17. doi: 10.1002/bies.201100136.
+- {{cite key="R15" doi="10.1016/j.biosystems.2012.04.005" pmid="22542702" label="15." text="15."}}  (2012). Levin M. Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Biosystems. 2012;109:243–61. doi: 10.1016/j.biosystems.2012.04.005.
+- {{cite key="R16" doi="10.1086/394488" label="16." text="16."}}  (1935). Burr HS, Northrop FSC. The electro-dynamic theory of life. Q Rev Biol. 1935;10:322–33. doi: 10.1086/394488.
+- {{cite key="R17" doi="10.1002/aja.1002020202" pmid="7734729" label="17." text="17."}}  (1995). Shi R, Borgens RB. Three-dimensional gradients of voltage during development of the nervous system as invisible coordinates for the establishment of embryonic pattern. Dev Dyn. 1995;202:101–14. doi: 10.1002/aja.1002020202.
+- {{cite key="R18" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="18." text="18."}}  (2011). Beane WS, Morokuma J, Adams DS, Levin M. A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol. 2011;18:77–89. doi: 10.1016/j.chembiol.2010.11.012.
+- {{cite key="R19" doi="10.1242/dev.073759" pmid="22159581" label="19." text="19."}}  (2012). Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development. 2012;139:313–23. doi: 10.1242/dev.073759.
+- {{cite key="R20" doi="10.1038/nature04925" pmid="16871217" label="20." text="20."}}  (2006). Zhao M, Song B, Pu J, Wada T, Reid B, Tai G, et al. Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-gamma and PTEN. Nature. 2006;442:457–60. doi: 10.1038/nature04925.
+- {{cite key="R21" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="21." text="21."}}  (2010). Tseng AS, Beane WS, Lemire JM, Masi A, Levin M. Induction of vertebrate regeneration by a transient sodium current. J Neurosci. 2010;30:13192–200. doi: 10.1523/JNEUROSCI.3315-10.2010.
+- {{cite key="R22" doi="10.1242/dev.02812" pmid="17329365" label="22." text="22."}}  (2007). Adams DS, Masi A, Levin MH. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development. 2007;134:1323–35. doi: 10.1242/dev.02812.
+- {{cite key="R23" doi="10.1242/dmm.005561" pmid="20959630" label="23." text="23."}}  (2011). Blackiston D, Adams DS, Lemire JM, Lobikin M, Levin M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis Model Mech. 2011;4:67–85. doi: 10.1242/d
+- {{cite key="R24" doi="10.1073/pnas.0808328105" pmid="18931301" label="24." text="24."}}  (2008). Morokuma J, Blackiston D, Adams DS, Seebohm G, Trimmer B, Levin M. Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells. Proc Natl Acad Sci USA. 2008;105:16608–13. doi: 10.1073/pna
+- {{cite key="R25" doi="10.1002/bdrc.20078" pmid="17061264" label="25." text="25."}}  (2006). Levin M. Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry. Birth Defects Res C Embryo Today. 2006;78:191–223. doi: 10.1002/bdrc.20078.
+- {{cite key="R26" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="26." text="26."}}  (2002). Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell. 2002;111:77–89. doi: 10.1016/S0092-8674(02)00939-X.
+- {{cite key="R27" doi="10.1371/journal.pone.0003737" pmid="19011685" label="27." text="27."}}  (2008). Sundelacruz S, Levin M, Kaplan DL. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE. 2008;3:e3737. doi: 10.1371/journal.pone.0003737.
+- {{cite key="R28" doi="10.1089/scd.2010.0484" pmid="21126173" label="28." text="28."}}  (2011). Lange C, Prenninger S, Knuckles P, Taylor V, Levin M, Calegari F. The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex. Stem Cells Dev. 2011;20:843–50. doi: 10.1089/scd.2010.0484.
+- {{cite key="R29" doi="10.1002/ar.22495" pmid="22933452" label="29." text="29."}}  (2012). Tseng A-S, Levin M. Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat Rec. 2012 doi: 10.1002/ar.22495. In press.
+- {{cite key="R30" doi="10.1242/dev.02341" pmid="16554361" label="30." text="30."}}  (2006). Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, Yelick P, et al. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development. 2006;133:1657–71. doi: 10.1242/d
+- {{cite key="R31" doi="10.1016/j.cub.2005.03.044" pmid="15886096" label="31." text="31."}}  (2005). Fukumoto T, Kema IP, Levin M. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr Biol. 2005;15:794–803. doi: 10.1016/j.cub.2005.03.044.
+- {{cite key="R32" doi="10.1371/journal.pone.0026382" pmid="22022609" label="32." text="32."}}  (2011). Tseng AS, Carneiro K, Lemire JM, Levin M. HDAC activity is required during Xenopus tail regeneration. PLoS ONE. 2011;6:e26382. doi: 10.1371/journal.pone.0026382.
+- {{cite key="R33" doi="10.1186/1471-213X-11-29" pmid="21599922" label="33." text="33."}}  (2011). Carneiro K, Donnet C, Rejtar T, Karger BL, Barisone GA, Díaz E, et al. Histone deacetylase activity is necessary for left-right patterning during vertebrate development. BMC Dev Biol. 2011;11:29. doi: 10.1186/1471-213X-11-29.
+- {{cite key="R34" doi="10.1016/j.mod.2007.10.011" pmid="18160269" label="34." text="34."}}  (2008). Aw S, Adams DS, Qiu D, Levin MH. H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech Dev. 2008;125:353–72. doi: 10.1016/j.mod.2007.10.011.
+- {{cite key="R35" doi="10.1002/dvdy.22685" pmid="21761475" label="35." text="35."}}  (2011). Vandenberg LN, Morrie RD, Adams DS. V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev Dyn. 2011;240:1889–904. doi: 10.1002/dvdy.22685.
+- {{cite key="R36" doi="10.1101/pdb.top067710" pmid="22474653" label="36." text="36."}}  (2012). Adams DS, Levin M. General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb Protoc. 2012;2012:385–97. doi: 10.1101/pdb.top067710.
+- {{cite key="R37" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="37." text="37."}}  (2012). Adams DS, Levin M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. 2012 doi: 10.1007/s00441-012-1329-4.
+- {{cite key="R38" pmid="21433741" label="38." text="38."}}  (1937). Burr HS, Hovland CI. Bio-Electric Correlates of Development in Amblystoma. Yale J Biol Med. 1937;9:540–9.
+- {{cite key="R39" doi="10.1073/pnas.25.6.284" pmid="16577899" label="39." text="39."}}  (1939). Burr HS, Northrop FSC. Evidence for the Existence of an Electro-Dynamic Field in Living Organisms. Proc Natl Acad Sci USA. 1939;25:284–8. doi: 10.1073/pnas.25.6.284.
+- {{cite key="R40" doi="10.1146/annurev-neuro-061010-113817" pmid="21692661" label="40." text="40."}}  (2011). Fenno L, Yizhar O, Deisseroth K. The development and application of optogenetics. Annu Rev Neurosci. 2011;34:389–412. doi: 10.1146/annurev-neuro-061010-113817.
+- {{cite key="R41" doi="10.2217/rme.11.69" pmid="22050517" label="41." text="41."}}  (2011). Levin M. The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer. Regen Med. 2011;6:667–73. doi: 10.2217/rme.11.69.
+- {{cite key="R42" doi="10.1101/pdb.top112" pmid="21632787" label="42." text="42."}}  (2011). Fortin DL, Dunn TW, Kramer RH. Engineering light-regulated ion channels. Cold Spring Harb Protoc. 2011;2011:579–85. doi: 10.1101/pdb.top112.
+- {{cite key="R43" doi="10.1152/jn.00251.2011" pmid="21525363" label="43." text="43."}}  (2011). Fortin DL, Dunn TW, Fedorchak A, Allen D, Montpetit R, Banghart MR, et al. Optogenetic photochemical control of designer K+ channels in mammalian neurons. J Neurophysiol. 2011;106:488–96. doi: 10.1152/jn.00251.2011.
+- {{cite key="R44" doi="10.1038/nature09679" pmid="21150900" label="44." text="44."}}  (2011). Regot S, Macia J, Conde N, Furukawa K, Kjellén J, Peeters T, et al. Distributed biological computation with multicellular engineered networks. Nature. 2011;469:207–11. doi: 10.1038/nature09679.
+- {{cite key="R45" doi="10.1146/annurev.biophys.050708.133652" pmid="20192780" label="45." text="45."}}  (2010). Bashor CJ, Horwitz AA, Peisajovich SG, Lim WA. Rewiring cells: synthetic biology as a tool to interrogate the organizational principles of living systems. Annu Rev Biophys. 2010;39:515–37. doi: 10.1146/annurev.biophys.050708.133652.
+- {{cite key="R46" doi="10.1007/s00422-012-0471-0" pmid="22290137" label="46." text="46."}}  (2012). Hauser H, Ijspeert AJ, Füchslin RM, Pfeifer R, Maass W. Towards a theoretical foundation for morphological computation with compliant bodies. Biol Cybern. 2012 doi: 10.1007/s00422-012-0471-0.
+- {{cite key="R47" doi="10.1073/pnas.0810311106" pmid="19351900" label="47." text="47."}}  (2009). Boettiger A, Ermentrout B, Oster G. The neural origins of shell structure and pattern in aquatic mollusks. Proc Natl Acad Sci USA. 2009;106:6837–42. doi: 10.1073/pnas.0810311106.
+- {{cite key="R48" doi="10.1016/S0306-4522(98)00738-6" pmid="10392848" label="48." text="48."}}  (1999). Blomstrand F, Aberg ND, Eriksson PS, Hansson E, Rönnbäck L. Extent of intercellular calcium wave propagation is related to gap junction permeability and level of connexin-43 expression in astrocytes in primary cultures from four brain regio
+- {{cite key="R49" doi="10.1073/pnas.1016650108" pmid="21536893" label="49." text="49."}}  (2011). Pannasch U, Vargová L, Reingruber J, Ezan P, Holcman D, Giaume C, et al. Astroglial networks scale synaptic activity and plasticity. Proc Natl Acad Sci USA. 2011;108:8467–72. doi: 10.1073/pnas.1016650108.
+- {{cite key="R50" doi="10.1007/s00223-001-1024-z" pmid="12149636" label="50." text="50."}}  (2002). Turner CH, Robling AG, Duncan RL, Burr DB. Do bone cells behave like a neuronal network? Calcif Tissue Int. 2002;70:435–42. doi: 10.1007/s00223-001-1024-z.
+- {{cite key="R51" doi="10.4161/psb.3.7.5684" pmid="19704496" label="51." text="51."}}  (2008). Volkov AG, Carrell H, Adesina T, Markin VS, Jovanov E. Plant electrical memory. Plant Signal Behav. 2008;3:490–2. doi: 10.4161/psb.3.7.5684.
+- {{cite key="R52" doi="10.1002/dvdy.23770" pmid="22411736" label="52." text="52."}}  (2012). Vandenberg LN, Adams DS, Levin M. Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev Dyn. 2012;241:863–78. doi: 10.1002/dvdy.23770.
+- {{cite key="R53" doi="10.1016/j.biosystems.2010.05.007" pmid="20566338" label="53." text="53."}}  (2010). Gallaher J, Bier M, van Heukelom JS. First order phase transition and hysteresis in a cell’s maintenance of the membrane potential--An essential role for the inward potassium rectifiers. Biosystems. 2010;101:149–55. doi: 10.1016/j.biosystem

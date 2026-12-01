@@ -3,7 +3,7 @@ title: "Multicellular adaptation to electrophysiological perturbations analyzed 
 year: "2024"
 doi: "10.1038/s41598-024-79087-7"
 source_format: "xml"
-source_path: "levin_archive\papers\2024CerveraMulticellularAdaptationToElectrophysiologicalPerturbatio.xml"
+source_path: "levin_archive/papers/2024CerveraMulticellularAdaptationToElectrophysiologicalPerturbatio.xml"
 quality: "ok"
 quality_reasons: ""
 ---

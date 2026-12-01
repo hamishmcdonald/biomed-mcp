@@ -3,7 +3,7 @@ title: "Temporal Information"
 year: ""
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\0000UnknownTemporalInformation.md"
+source_path: "levin_archive/papers/0000UnknownTemporalInformation.md"
 quality: "ok"
 quality_reasons: ""
 ---

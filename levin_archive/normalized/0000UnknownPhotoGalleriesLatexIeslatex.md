@@ -3,7 +3,7 @@ title: "Automatic synchronization of multi-user photo galleries"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownPhotoGalleriesLatex"
+source_path: "levin_archive/papers/0000UnknownPhotoGalleriesLatex"
 quality: "ok"
 quality_reasons: ""
 ---

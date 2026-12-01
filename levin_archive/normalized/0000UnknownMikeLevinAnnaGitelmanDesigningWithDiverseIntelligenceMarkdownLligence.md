@@ -3,7 +3,7 @@ title: "Mike Levin & Anna Gitelman - Designing with Diverse Intelligence: Interf
 year: ""
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\0000UnknownMikeLevinAnnaGitelmanDesigningWithDiverseIntelligence.md"
+source_path: "levin_archive/papers/0000UnknownMikeLevinAnnaGitelmanDesigningWithDiverseIntelligence.md"
 quality: "ok"
 quality_reasons: ""
 ---

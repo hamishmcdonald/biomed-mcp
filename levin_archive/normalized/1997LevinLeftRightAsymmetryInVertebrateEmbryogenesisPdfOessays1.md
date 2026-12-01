@@ -3,7 +3,7 @@ title: "Left-right asymmetry in vertebrate embryogenesis"
 year: "1997"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1997LevinLeftRightAsymmetryInVertebrateEmbryogenesisBioessays1.pdf"
+source_path: "levin_archive/papers/1997LevinLeftRightAsymmetryInVertebrateEmbryogenesisBioessays1.pdf"
 pages: 10
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Engineered Living Systems With Self‐Organizing Neural Networks: From A
 year: "2026"
 doi: "10.1002/advs.202508967"
 source_format: "xml"
-source_path: "levin_archive\papers\2026FotowatEngineeredLivingSystemsWithSelfOrganizingNeuralNetwor.xml"
+source_path: "levin_archive/papers/2026FotowatEngineeredLivingSystemsWithSelfOrganizingNeuralNetwor.xml"
 quality: "ok"
 quality_reasons: ""
 ---

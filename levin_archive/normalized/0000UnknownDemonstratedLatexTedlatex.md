@@ -3,7 +3,7 @@ title: "demonstrated"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownDemonstratedLatex"
+source_path: "levin_archive/papers/0000UnknownDemonstratedLatex"
 quality: "ok"
 quality_reasons: ""
 ---

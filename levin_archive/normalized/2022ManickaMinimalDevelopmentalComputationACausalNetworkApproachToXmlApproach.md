@@ -3,7 +3,7 @@ title: "Minimal Developmental Computation: A Causal Network Approach to Understa
 year: "2022"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2022ManickaMinimalDevelopmentalComputationACausalNetworkApproach.xml"
+source_path: "levin_archive/papers/2022ManickaMinimalDevelopmentalComputationACausalNetworkApproach.xml"
 quality: "ok"
 quality_reasons: ""
 ---

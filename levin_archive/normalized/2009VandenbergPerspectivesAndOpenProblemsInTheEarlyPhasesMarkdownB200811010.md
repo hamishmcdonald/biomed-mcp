@@ -3,7 +3,7 @@ title: "Perspectives and Open Problems in the Early Phases of Left-Right Pattern
 year: "2009"
 doi: "10.1016/j.semcdb.2008.11.010"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009VandenbergPerspectivesAndOpenProblemsInTheEarlyPhases.md"
+source_path: "levin_archive/papers/2009VandenbergPerspectivesAndOpenProblemsInTheEarlyPhases.md"
 quality: "ok"
 quality_reasons: ""
 ---

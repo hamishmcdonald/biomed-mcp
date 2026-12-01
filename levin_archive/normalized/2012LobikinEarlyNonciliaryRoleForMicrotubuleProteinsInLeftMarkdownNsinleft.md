@@ -3,7 +3,7 @@ title: "Early, nonciliary role for microtubule proteins in left–right patterni
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012LobikinEarlyNonciliaryRoleForMicrotubuleProteinsInLeft.md"
+source_path: "levin_archive/papers/2012LobikinEarlyNonciliaryRoleForMicrotubuleProteinsInLeft.md"
 quality: "ok"
 quality_reasons: ""
 ---

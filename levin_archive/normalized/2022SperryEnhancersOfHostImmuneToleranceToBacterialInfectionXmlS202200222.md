@@ -3,7 +3,7 @@ title: "Enhancers of Host Immune Tolerance to Bacterial Infection Discovered Usi
 year: "2022"
 doi: "10.1002/advs.202200222"
 source_format: "xml"
-source_path: "levin_archive\papers\2022SperryEnhancersOfHostImmuneToleranceToBacterialInfection.xml"
+source_path: "levin_archive/papers/2022SperryEnhancersOfHostImmuneToleranceToBacterialInfection.xml"
 quality: "ok"
 quality_reasons: ""
 ---

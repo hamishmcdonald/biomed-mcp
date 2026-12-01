@@ -3,7 +3,7 @@ title: "Machine Learning for Hypothesis Generation in Biology and Medicine: Expl
 year: "2024"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2024OBrienMachineLearningForHypothesisGenerationInBiologyAnd.pdf"
+source_path: "levin_archive/papers/2024OBrienMachineLearningForHypothesisGenerationInBiologyAnd.pdf"
 pages: 28
 content_suspect: false
 quality: "ok"

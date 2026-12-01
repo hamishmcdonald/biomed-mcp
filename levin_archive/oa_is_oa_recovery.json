@@ -1,0 +1,150 @@
+{
+  "oa_targets": 16,
+  "recovered": 2,
+  "results": [
+    {
+      "doi": "10.1177/25763113261454327",
+      "title": "MEB: \u201cFrom Development to Cognitive Glue: My Journey in Bioelectricity\u201d",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.jtbi.2022.111356",
+      "title": ", Transplantation of fragments from different planaria: a bioelectrical model for head regeneration , Journal of Theoretical Biology , 558: 111356",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.biosystems.2022.104762",
+      "title": ", Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary algorithm study of digital embryogeny , BioSystems , 221: 104672",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.cdev.2021.203764",
+      "title": ", Multi-scale Chimerism: an experimental window on the algorithms of anatomical control , Cells and Development , 169: 203764 [cover]",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.biosystems.2021.104511",
+      "title": ", Morphology changes induced by intercellular gap junction blocking: a reaction-diffusion mechanism , BioSystems , 209: 104511",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.mod.2020.103614",
+      "title": ", Regulation of axial and head patterning during planarian regeneration by a commensal bacterium , Mechanisms of Development , 163: 103614 [cover]",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.bioelechem.2018.04.013",
+      "title": ", Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach , Bioelectrochemistry , 123: 45-61 [cover]",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.cell.2007.05.005",
+      "title": ", Gap junctions provide new links in left-right patterning , Cell , 129(4): 645-647",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1002/dvdy.20870",
+      "title": ", Mathematical Model of Morphogen Electrophoresis through Gap Junctions , Developmental Dynamics , 235(8): 2144-2159",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1098/rsta.2024.0533",
+      "title": "World models, artificial general intelligence and the hard problems of life\u2013mind continuity: toward a unified understanding of natural and artificial intelligence",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1126/science.adq5873",
+      "title": "Daniel C. Dennett (1942\u20142024)",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1089/bioe.2023.0022.editorial",
+      "title": "Bioelectricity: A Multifaceted Discipline, and a Multifaceted Issue!",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1098/rstb.2019.0765",
+      "title": ", Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Preprints.org , 2019110348 URL",
+      "recovered": true,
+      "format": "markdown",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7935058/",
+      "status": "markdown",
+      "path": "levin_archive/papers/2019PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesIn.md"
+    },
+    {
+      "doi": "10.1016/j.biosystems.2022.104762",
+      "title": ", \"Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary algorithm study of digital embryogeny\", BioSystems , 221: 104672",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1016/j.mod.2020.103614",
+      "title": ", \"Regulation of axial and head patterning during planarian regeneration by a commensal bacterium,\" Mechanisms of Development , 163: 103614",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "status": "paywalled",
+      "path": null
+    },
+    {
+      "doi": "10.1098/rstb.2019.0765",
+      "title": ", \"Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration\", preprints.org URL",
+      "recovered": true,
+      "format": "markdown",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7935058/",
+      "status": "markdown",
+      "path": "levin_archive/papers/2019PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesIn.md"
+    }
+  ]
+}

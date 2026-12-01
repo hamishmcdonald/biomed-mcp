@@ -3,7 +3,7 @@ title: "A conceptual model of morphogenesis and regeneration , Acta Biotheoretic
 year: "2015"
 doi: "10.1007/s10441-015-9249-9?sa_campaign=email/event/articleAuthor/onlineFirst"
 source_format: "xml"
-source_path: "levin_archive\papers\2015TosenbergerAConceptualModelOfMorphogenesisAndRegenerationActa.xml"
+source_path: "levin_archive/papers/2015TosenbergerAConceptualModelOfMorphogenesisAndRegenerationActa.xml"
 quality: "ok"
 quality_reasons: ""
 ---

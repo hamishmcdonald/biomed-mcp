@@ -3,7 +3,7 @@ title: "Defining Life: A Conversation"
 year: "2026"
 doi: "10.13133/2532-5876/19492"
 source_format: "markdown"
-source_path: "levin_archive\papers\2026KofmanDefiningLifeAConversation.md"
+source_path: "levin_archive/papers/2026KofmanDefiningLifeAConversation.md"
 quality: "ok"
 quality_reasons: ""
 ---

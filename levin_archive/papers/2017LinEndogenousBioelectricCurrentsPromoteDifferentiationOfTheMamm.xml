@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-title-group><journal-title>Journal of Cellular Physiology</journal-title><abbrev-journal-title>J Cell Physiol</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5724684</article-id><article-id pub-id-type="pmcaid">5724684</article-id><article-id pub-id-type="pmcaiid">5724684</article-id><article-id pub-id-type="pmid">28661005</article-id><article-id pub-id-type="doi">10.1002/jcp.26074</article-id><title-group><article-title>Endogenous bioelectric currents promote differentiation of the mammalian lens</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Cao</surname><given-names initials="L">Lin</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0001">1</xref><xref ref-type="author-notes" rid="_fncrsp93pmc__">✉</xref></contrib><contrib><name name-style="western"><surname>Liu</surname><given-names initials="J">Jie</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0002">2</xref></contrib><contrib><name name-style="western"><surname>Pu</surname><given-names initials="J">Jin</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0001">1</xref></contrib><contrib><name name-style="western"><surname>Collinson</surname><given-names initials="JM">J Martin</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0001">1</xref></contrib><contrib><name name-style="western"><surname>Forrester</surname><given-names initials="JV">John V</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0001">1</xref></contrib><contrib><name name-style="western"><surname>McCaig</surname><given-names initials="CD">Colin D</given-names></name><xref ref-type="aff" rid="jcp26074-aff-0001">1</xref><xref ref-type="author-notes" rid="_fncrsp93pmc__">✉</xref></contrib></contrib-group><aff id="jcp26074-aff-0001"><label><sup>1</sup></label>Institute of Medical Sciences, School of Medicine, Medical Sciences and Nutrition, University of Aberdeen, Aberdeen, UK</aff><aff id="jcp26074-aff-0002"><label><sup>2</sup></label>Department of Ophthalmology, First Hospital Affiliated to the Chinese PLA General Hospital, Beijing, P.R. China</aff><author-notes><fn id="correspondenceTo"><label>*</label><p><bold>Correspondence</bold>, 
+Prof. Colin D. McCaig and Dr. Lin Cao, Institute of Medical Sciences, University of Aberdeen, IMS Building, Foresterhill, Aberdeen AB25 2ZD, UK. 
+Email: 
+<email>c.mccaig@abdn.ac.uk</email> (CM); 
+<email>l.cao@abdn.ac.uk</email> (LC)</p></fn><fn id="_fncrsp93pmc__"><label>✉</label><p>Corresponding author.</p></fn></author-notes><pub-date><day>30</day><month>8</month><year>2017</year></pub-date><volume>233</volume><issue>3</issue><fpage>2202</fpage><page-range>2202–2212</page-range><pub-history><event event-type="pmc-release"><date><day>12</day><month>12</month><year>2017</year></date></event></pub-history><permissions><copyright-statement>© 2017 The Authors. <italic>Journal of Cellular Physiology</italic> Published by Wiley Periodicals, Inc.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">Creative Commons Attribution</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JCP-233-2202.pdf" content-type="pmc-pdf"><?cloudpmc-path 122e/5724684/b5bc78b2884e/JCP-233-2202.pdf?><?cloudpmc-bucket app?><?size 3621144?></self-uri><abstract id="abstract1"><title>Abstract</title><p>The functional roles of bioelectrical signals (ES) created by the flow of specific ions at the mammalian lens equator are poorly understood. We detected that mature, denucleated lens fibers expressed high levels of the α1 and β1 subunits of Na<sup>+</sup>/K<sup>+</sup>‐ATPase (ATP1A1 and ATP1B1 of the sodium pump) and had a hyperpolarized membrane potential difference (V<sub>mem</sub>). In contrast, differentiating, nucleated lens fiber cells had little ATP1A1 and ATP1B1 and a depolarized V<sub>mem</sub>. Mimicking the natural equatorial ES with an applied electrical field (EF) induced a striking reorientation of lens epithelial cells to lie perpendicular to the direction of the EF. An EF also promoted the expression of β‐crystallin, aquaporin‐0 (AQP0) and the Beaded Filament Structural Protein 2 (BFSP2) in lens epithelial cells (LECs), all of which are hallmarks of differentiation. In addition, applied EF activated the AKT and CDC2 and inhibition of AKT reduced the activation of CDC2. Our results indicate that the endogenous bioelectrical signal at the lens equator promotes differentiation of LECs into denucleated lens fiber cells via depolarization of V<sub>mem.</sub> Development of methods and devices of EF application or amplification in vivo may supply a novel treatment for lens diseases and even promote regeneration of a complete new lens following cataract surgery.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> ATP1B1, differentiation, extracellular electrical signaling, lens epithelial cells, lens fiber</p></sec></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2017 Mar 21; Accepted 2017 Jun 28; Issue date 2018 Mar.</p></sec></notes></front><body><sec id="jcp26074-sec-0002" disp-level="1"><label>1.</label><title>INTRODUCTION</title><p>The ocular lens is transparent and comprises two cell types: a monolayer of lens epithelial cells (LECs) which forms a cap at the front and the highly elongated lens fiber cells (LFCs), which differentiate from LECs at the lens equator. Proliferation of LECs is restricted to a “germinative zone” at the equator (Sellitto, Li, &amp; White, <xref rid="jcp26074-bib-0037" ref-type="bibr">2004</xref>; White, Gao, Li, Sellitto, &amp; Srinivas, <xref rid="jcp26074-bib-0049" ref-type="bibr">2007</xref>; Rajagopal et al., <xref rid="jcp26074-bib-0033" ref-type="bibr">2008</xref>) and epithelial cells move through the germinative zone and into the “transitional zone” below the equator, where they withdraw from the cell cycle and differentiate into secondary fiber cells (Piatigorsky, <xref rid="jcp26074-bib-0032" ref-type="bibr">1981</xref>) (Figure <xref rid="jcp26074-fig-0001" ref-type="fig">1</xref>a). This involves synthesis of lens fiber‐specific proteins (e.g., α‐ and β‐crystallin) and morphologic changes such as a highly oriented cell elongation (Piatigorsky, <xref rid="jcp26074-bib-0032" ref-type="bibr">1981</xref>). At subsequent stages of differentiation, fiber cells destroy their cell nuclei and other organelles, forming an organelle‐free zone (OFZ) in the central region of the lens that minimizes light scatter (Bassnett, <xref rid="jcp26074-bib-0004" ref-type="bibr">1995</xref>; Wormstone &amp; Wride, <xref rid="jcp26074-bib-0051" ref-type="bibr">2011</xref>). Finally, a cascade of regulated proteolytic events enables the lens fiber cells to pack tightly together and the lens core to exclude water (Korlimbinis, Berry, Thibault, Schey, &amp; Truscott, <xref rid="jcp26074-bib-0021" ref-type="bibr">2009</xref>; Lampi et al., <xref rid="jcp26074-bib-0022" ref-type="bibr">1998</xref>; Lampi, Shih, Ueda, Shearer, &amp; David, <xref rid="jcp26074-bib-0023" ref-type="bibr">2002</xref>; Liu, Xu, Gu, Nicholson, &amp; Jiang, <xref rid="jcp26074-bib-0025" ref-type="bibr">2011</xref>; Ueda, Duncan, &amp; David, <xref rid="jcp26074-bib-0044" ref-type="bibr">2002</xref>), while fiber cells within the same growth shell fuse (Shestopalov &amp; Bassnett, <xref rid="jcp26074-bib-0038" ref-type="bibr">2000</xref>, <xref rid="jcp26074-bib-0039" ref-type="bibr">2003</xref>). This epithelial to fiber cell differentiation process is ongoing throughout life, is promoted by the Wnt‐Fz/PCP (Wnt‐Frizzled/Planar Cell Polarity) signalling pathway (Chen, Stump, Lovicu, &amp; McAvoy, <xref rid="jcp26074-bib-0013" ref-type="bibr">2006</xref>; Chen et al., <xref rid="jcp26074-bib-0011" ref-type="bibr">2009</xref>) and also by a gradient of fibroblast growth factor (FGF) (Lovicu &amp; McAvoy, <xref rid="jcp26074-bib-0027" ref-type="bibr">2005</xref>; Robinson, <xref rid="jcp26074-bib-0035" ref-type="bibr">2006</xref>; Zhao et al., <xref rid="jcp26074-bib-0053" ref-type="bibr">2008</xref>) and is unique to lens. Although lens induction has been studied for over 100 years, much remains unknown about the many extracellular signaling pathways and gene regulatory networks orchestrating these processes.</p><fig id="jcp26074-fig-0001" position="float" xml:lang="en"><?disp-level 2?><label>Figure 1</label><caption><p>Lens DFZ cells have depolarized V<sub>mem</sub> and MFZ cells are hyperpolarized. (a) Diagram of lens structure showing the differentiating fiber zone (DFZ) and mature fiber zone (MFZ). (b) The lens equator section was stained by DAPI and phalloidin‐TRITC (red) and shows that actin was expressed in LECs and in MFZ cells (red). The cells in the intervening DFZ (with nuclei stained blue with DAPI) expressed very much less actin. The width of DFZ is ∼120 μm (red arrow headed line). (c,d) Mouse lens treated with 5 μM DiBAC4(3) for 20 min and imaged from above . The DFZ area at the periphery of the lens shows cells with fluorescent staining. This indicates a depolarized V<sub>mem:</sub> Further in from the periphery, MFZ cells did not fluoresce, indicating hyperpolarized V<sub>mem;</sub> and depolarization of V<sub>mem</sub> in the center of lens. (e) Lens treated for 1 hr with 30 μM ouabain before staining with DiBAC4(3). The hyperpolarized V<sub>mem</sub> in the MFZ is reduced markedly as indicated by the more uniform fluorescent staining throughout both DFZ and MFZ. (f) We measured the intensity of the fluorescence gradient across the DFZ and MFZ stained with DiBAC4(3) and calculated the potential difference as 32.5 ± 1.8 mV in untreated lenses and as 11 ± 4.7 mV in lenses treated with ouabain. There are two lens in each experiment and measurements were repeated three times</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-3" xlink:href="JCP-233-2202-g002.jpg"><?cloudpmc-path blobs/122e/5724684/8d147a792eb0/JCP-233-2202-g002.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 333?><?original-width 633?><?scaled-height 333?><?scaled-width 633?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g002.gif"><?cloudpmc-path blobs/122e/5724684/c7f499e2786e/JCP-233-2202-g002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The transmembrane potential difference (V<sub>mem</sub>) is the voltage drop across a cell membrane (typically −10 mV to −90 mV), and it contributes to functions such as migration, proliferation, and differentiation (Sundelacruz, Levin, &amp; Kaplan, <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>). The V<sub>mem</sub> is established by ionic gradients which arise by active and passive ion transport through membrane‐embedded ion channels and transporters, such as the Na<sup>+</sup>/K<sup>+</sup>‐ATPase, the so called sodium pump. Although maintenance of ionic homeostasis is a critical feature of cell metabolism and viability, surprising specificity has been uncovered in the relationship between changes in V<sub>mem</sub> and the regulation of differentiation and cell death (Bortner &amp; Cidlowski, <xref rid="jcp26074-bib-0008" ref-type="bibr">2004</xref>; Franco, Bortner, &amp; Cidlowski, <xref rid="jcp26074-bib-0015" ref-type="bibr">2006</xref>; Sundelacruz et al., <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>).</p><p>Extracellular electrical gradients also regulate cell migration, proliferation, differentiation, and regeneration (McCaig, Rajnicek, Song, &amp; Zhao, <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>). Lens generates extracellular electric currents (50–100 µA cm<sup>−2</sup>) that flow outward only at the equator and which re‐enter the lens at anterior and posterior poles. A K<sup>+</sup> gradient based on spatial variations in Na<sup>+</sup>/K<sup>+</sup>‐ATPase activity and K<sup>+</sup> channels in lens epithelium underpins the generation of the resulting electrical signal (ES) that is focused at the equator (Eperon, Rodriguez‐Aller, Balaskas, Gurny, &amp; Guex‐Crosier, <xref rid="jcp26074-bib-0014" ref-type="bibr">2013</xref>). Here, we show that the extracellular ES together with the V<sub>mem</sub> at lens equator play multiple physiological roles that regulate lens development, differentiation, and regeneration (Sundelacruz et al., <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>) and which collectively may be capable of building a lens.</p></sec><sec id="jcp26074-sec-0003" disp-level="1"><label>2.</label><title>RESULTS</title><sec id="jcp26074-sec-0004" disp-level="2"><label>2.1.</label><title>The V<sub>mem</sub> is depolarized in differentiating lens fiber cells</title><p>The resting membrane potential in non‐excitable cells (V<sub>mem</sub>) regulates important cellular properties such as proliferation, migration and differentiation and in development it varies spatially and temporally (Blackiston, McLaughlin, &amp; Levin, <xref rid="jcp26074-bib-0007" ref-type="bibr">2009</xref>; Sundelacruz et al., <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>; Yang and Brackenbury, <xref rid="jcp26074-bib-0052" ref-type="bibr">2013</xref>). The negatively charged slow membrane potential reporter dye bis‐(1,3‐dibutylbarbituric acid)‐trimethine oxonol (DiBAC3(4)) becomes embedded in the lipid bilayer of the membrane and accumulates in the cytosol upon membrane depolarization (Kolosova, Lebedev, Fursova, Moroskova, &amp; Gusarevich, <xref rid="jcp26074-bib-0020" ref-type="bibr">2003</xref>). Using mouse lens we showed that there was a clear spatial gradation from depolarization to hyperpolarization in passing from lens epithelial cells through to the differentiating fiber zone (DFZ, ∼120 μm wide immediately underneath the epithelial layer), and on further to mature fiber zone cells (fully differentiated fibers, MFZ) (Figure <xref rid="jcp26074-fig-0001" ref-type="fig">1</xref>a–d). Slow potentiometric dyes (cationic or anionic) show fluorescence dynamics of ∼1% per mV (Kolosova et al., <xref rid="jcp26074-bib-0020" ref-type="bibr">2003</xref>). Therefore, since the fluorescence intensity in the DFZ zone was 32.5% greater than in MFZ, the difference in V<sub>mem</sub> between the DFZ cells and the MFZ cells would be about 32.5 ± 1.8 mV (Figure <xref rid="jcp26074-fig-0001" ref-type="fig">1</xref>d). Furthermore, the voltage gradient was reduced to about one third of this, to 11 ± 4.7 mV, by exposure to the specific Na<sup>+</sup>/K<sup>+</sup>‐ATPase inhibitor ouabain (30 μM) for 1 hr, with the fluorescent density of MFZ cells reduced to 11 ± 4.7% (Figure <xref rid="jcp26074-fig-0001" ref-type="fig">1</xref>e,f). Clearly, the electrical gradient depends on the activity of the Na<sup>+</sup>/K<sup>+</sup>‐pump.</p></sec><sec id="jcp26074-sec-0005" disp-level="2"><label>2.2.</label><title>The expression levels of Na<sup>+</sup>/K<sup>+</sup>‐ATPase underpin depolarization of V<sub>mem</sub> in differentiating lens fibers</title><p>To determine the origin of the ES in lens, we analyzed the expression of Na<sup>+</sup>/K<sup>+</sup>‐ATPase subunits from microarray data on GEO (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.ncbi.nlm.nih.gov/geo" ext-link-type="uri">www.ncbi.nlm.nih.gov/geo</ext-link>). The data showed down‐regulation of ATP1A1 and ATP1B1 and ATP1B3 (β3‐subunit of Na<sup>+</sup>/K<sup>+</sup>‐ATPase) in differentiating lens fibers cells compared to lens epithelial cells (Figure <xref rid="jcp26074-fig-0002" ref-type="fig">2</xref>a), with the reduced expression of ATP1A1 being dependent on the developmental stage of embryonic mice (Figure <xref rid="jcp26074-fig-0002" ref-type="fig">2</xref>b). Because Na<sup>+</sup>/K<sup>+</sup>‐ATPase activity contributed to the V<sub>mem</sub> (McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>), we next stained longitudinal sections of mouse lens to determine the expression level of the Na<sup>+</sup>/K<sup>+</sup> ATPase pump subunits ATP1A1 (α1‐subunit of Na<sup>+</sup>/K<sup>+</sup>‐ATPase) and ATP1B1 (β1‐subunit of Na<sup>+</sup>/K<sup>+</sup>‐ATPase). We found that ATP1A1 and B1 were expressed most prominently in mature (differentiated) lens fiber cells and in lens epithelial cells, but remarkably, hardly at all in differentiating zone lens fibers (Figure <xref rid="jcp26074-fig-0002" ref-type="fig">2</xref>c–e). Our data indicate that the location of Na<sup>+</sup>/K<sup>+</sup>‐ATPase is cell type dependent, is regulated spatially and generates a membrane potential that may instruct lens cell differentiation.</p><fig id="jcp26074-fig-0002" position="float" xml:lang="en"><?disp-level 3?><label>Figure 2</label><caption><p>The expression and location of Na<sup>+</sup>/K<sup>+</sup>‐ATPase in lens epithelial and lens fiber cells. (a) From analysis of microarray data (GDS, the expression of the α1‐, β1‐ and β3‐subunit of the Na<sup>+</sup>/K<sup>+</sup>‐ATPase (ATP1A1, ATP1B1, and ATP1B3) all were reduced significantly in lens fibers of mice, compared to lens epithelial cells. (b) In GDS4452, analysis of lens from ICR strains of mouse embryos at three key developmental stages in the transition from E10.5, lens placode invagination to E12.5, lens primary fiber cell differentiation and matched whole embryo body was made. The results showed that ATP1A1 and ATP1B3 were reduced significantly in lens fiber cells at E12.5. *<italic>p</italic> &lt; 0.05, **<italic>p</italic> &lt; 0.01. (c,d) The expression of ATP1A1 and ATP1B1 by immunofluorescence (green, white arrow heads) staining showed reduced expression in DFZ cells in mice lens with nuclei. ATP1A1 and B1 were over‐expressed in MFZ and cells were without nuclei. Blue staining is DAPI for nuclei. (e) Immunohistochemistry staining showed significant expression of ATP1B1 in lens epithelial cells and MFZ cells, but low levels of expression in DFZ cell in mouse lens</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-5" xlink:href="JCP-233-2202-g003.jpg"><?cloudpmc-path blobs/122e/5724684/f12ac2a66542/JCP-233-2202-g003.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 454?><?original-width 617?><?scaled-height 454?><?scaled-width 617?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g003.gif"><?cloudpmc-path blobs/122e/5724684/3c61f0107a6b/JCP-233-2202-g003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="jcp26074-sec-0006" disp-level="2"><label>2.3.</label><title>Applying an EF to mimic the electrical signal at the equator induced reorientation of lens epithelial cells</title><p>At the equator of developing and mature lens, polarized ion transport creates an extracellular electrical signal (ES). Electrical current flows outward at the lens equator only and re‐enters via the anterior and posterior poles (Figure <xref rid="jcp26074-fig-0003" ref-type="fig">3</xref>a) (Eperon et al., <xref rid="jcp26074-bib-0014" ref-type="bibr">2013</xref>; McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>). As lens epithelial cells move slowly toward the equator multiple stages of differentiation occur, the early ones include cell elongation and re‐orientation. Applying an EF to mimic the electrical current flow at the equator remarkably induces lens epithelial cell elongation and re‐orientation to lie perpendicular to the EF (Figure <xref rid="jcp26074-fig-0003" ref-type="fig">3</xref>c,d). This suggests that the electrical current at the equator may act as a reorientation signal for lens epithelial cells as they begin the differentiation processes that will transform them into lens fiber cells.</p><fig id="jcp26074-fig-0003" position="float" xml:lang="en"><?disp-level 3?><label>Figure 3</label><caption><p>An applied EF induced lens epithelial cells to reorient roughly perpendicular to the electric field. (a) Diagram of lens electrical current flow shown by the red circles with arrowheads. The electrical current is flowing outward at the equator and inwards at anterior and posterior poles. (b) Diagram of the chamber used to apply the EF to the cells. (c) No electric field, the cells showed multiple polygonal shapes without elongation in any one axis (images are taken after 24 hr in culture). (d) In an applied EF of 100 mV/mm for 24 hr, lens epithelial cells re‐aligned with a markedly elongated axis perpendicular to the EF and with increased expression of β‐crystallin</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-7" xlink:href="JCP-233-2202-g004.jpg"><?cloudpmc-path blobs/122e/5724684/cf654cd05839/JCP-233-2202-g004.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 458?><?original-width 617?><?scaled-height 458?><?scaled-width 617?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g004.gif"><?cloudpmc-path blobs/122e/5724684/00110995a469/JCP-233-2202-g004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="jcp26074-sec-0007" disp-level="2"><label>2.4.</label><title>An electrical signal promotes differentiation of human lens epithelial cells</title><p>During differentiation, lens epithelial cells express a range of specific proteins at specific times. AQP0 is the most abundant protein in the plasma membrane of lens fiber cells where its functions include acting as a water pore, fiber cell–fiber cell adhesion and control of fiber cell structure and organization (Bhat, <xref rid="jcp26074-bib-0005" ref-type="bibr">2001</xref>). In contrast, the intermediate filament protein BFSP2 (Beaded Filament Structural Protein 2) is expressed only after fiber cell differentiation (Patterson, <xref rid="jcp26074-bib-0031" ref-type="bibr">1988</xref>; Vaghefi, Liu, &amp; Donaldson, <xref rid="jcp26074-bib-0045" ref-type="bibr">2013</xref>). The lens epithelial protein, β‐catenin, promotes lens cell proliferation and initiates fiber cell differentiation, and polarization but is dispensable once fiber elongation and differentiation of the fiber cell in the lens cortex has taken place. Meanwhile, β‐crystallin is expressed in lens development and forms the major cytoplasmic protein of the lens. In cultured human lens epithelial cells strong/peak expression of all four proteins occurred after 3 days (Figure <xref rid="jcp26074-fig-0004" ref-type="fig">4</xref>a,c,e) while the early expression of β‐catenin began to decline by ten days (Figure <xref rid="jcp26074-fig-0004" ref-type="fig">4</xref>a), mirroring to an extent the in vivo developmental biochemical changes. Application of an EF (100 mV/mm) to cultured LECs altered the kinetics of protein expression markedly by accelerating the appearance of lens differentiation proteins. Elevated expression of AQP0, and BFS2 was detectable as early as 6 hr and reached maximum levels by 24 hr of culture, rather than 3 days without the EF (Figure <xref rid="jcp26074-fig-0004" ref-type="fig">4</xref>b,d) and similar changes were observed with β‐crystallin (Figure <xref rid="jcp26074-fig-0004" ref-type="fig">4</xref>f). By contrast β‐catenin expression levels began to decline after 6 hr of culture in an EF (Figure <xref rid="jcp26074-fig-0004" ref-type="fig">4</xref>b). These data support strongly the concept of a major role for a physiological EF in promoting and regulating lens cell differentiation.</p><fig id="jcp26074-fig-0004" position="float" xml:lang="en"><?disp-level 3?><label>Figure 4</label><caption><p>Mimicking the lens electrical signal promoted differentiation in human lens epithelial cells (HLECs). (a–d). HLECs were harvested at different culture times for western blotting. The expression of AQP0, BFSP2 and crystalline increased after 3 days and was maintained in general throughout 28 days indicating sustained differentiation. β‐catenin as a marker of epithelial cells was reduced after 7 days culture. This also heralds the shift from epithelial cells to lens fiber cells. When the HLECs were exposed to an applied EF in vitro, the expression of AQP0 and BFSP2 as markers of differentiation increased significantly within only 6 hr and the expression of β‐catenin also was inhibited by EF treatment within 6 h. (e,f) β‐crystallin expression which took around 3 days to increase in control cultures not exposed to an EF, showed a marked increase within 6 hr in cultures exposed to an applied EF. The diagrams under each electrophoresis image are normalized optical density of each band as a ratio relative to GAPDH</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-9" xlink:href="JCP-233-2202-g005.jpg"><?cloudpmc-path blobs/122e/5724684/3e05b6d6ca42/JCP-233-2202-g005.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 657?><?original-width 467?><?scaled-height 657?><?scaled-width 467?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g005.gif"><?cloudpmc-path blobs/122e/5724684/9294714c3b33/JCP-233-2202-g005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="jcp26074-sec-0008" disp-level="2"><label>2.5.</label><title>Electrical signals activate AKT/CDC2</title><p>CDC2‐dependent phosphorylation is required to initiate nuclear membrane disassembly during mitosis, a precursor to the removal of the nucleus which occurs during lens fiber cell differentiation (Bhat, <xref rid="jcp26074-bib-0005" ref-type="bibr">2001</xref>). We found that phospho‐AKT (pAKT) and phospho‐CDC2 (pCDC2) were elevated over several weeks in control cultures (no EF), but that remarkably an applied EF stimulated elevated levels of both pAKT and pCDC2 much more rapidly, within as little as 6 hr (Figure <xref rid="jcp26074-fig-0005" ref-type="fig">5</xref>a,b). In addition, inhibition of AKT blocked the activation of CDC2 in lens epithelial cells (Figure <xref rid="jcp26074-fig-0005" ref-type="fig">5</xref>c). This indicates that EF‐induced lens fiber differentiation leading to denucleation may be mediated by the AKT/CDC2 signaling network (Figure <xref rid="jcp26074-fig-0006" ref-type="fig">6</xref>).</p><fig id="jcp26074-fig-0005" position="float" xml:lang="en"><?disp-level 3?><label>Figure 5</label><caption><p>An EF activated AKT and CDC2 in lens epithelial cells. (a) AKT was activated in BLECs after 7 days in control cultures, but this took only 6 hr when exposed to an EF of 100 mV/mm. (b) Similarly CDC2 was activated in 21 days in BLEC control cultures, but this took only 6 hr when exposed to an applied EF. (c) inhibition of AKT by ly294002 and wortmannin blocked the activation of CDC2. The diagrams under each electrophoresis image are normalized optical density of each band relative to GAPDH</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-11" xlink:href="JCP-233-2202-g006.jpg"><?cloudpmc-path blobs/122e/5724684/919967b8ba63/JCP-233-2202-g006.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 663?><?original-width 464?><?scaled-height 663?><?scaled-width 464?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g006.gif"><?cloudpmc-path blobs/122e/5724684/eb02d533354d/JCP-233-2202-g006.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="jcp26074-fig-0006" position="float" xml:lang="en"><?disp-level 3?><label>Figure 6</label><caption><p>Model for electrically directed lens differentiation. Reduced expression of Na<sup>+</sup>/K<sup>+</sup>‐ATPase leads to a depolarized V<sub>mem</sub> and an extracellular electrical signal which becomes focused at the equator. An applied EF which mimics the electrical signal activated AKT/CDC2 and mediated lens epithelial cell differentiation</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="nlm-graphic-13" xlink:href="JCP-233-2202-g007.jpg"><?cloudpmc-path blobs/122e/5724684/c5ac5eb93e99/JCP-233-2202-g007.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 274?><?original-width 283?><?scaled-height 274?><?scaled-width 283?><caption/></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="JCP-233-2202-g007.gif"><?cloudpmc-path blobs/122e/5724684/6b9df9e2ab1d/JCP-233-2202-g007.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec></sec><sec id="jcp26074-sec-0009" disp-level="1"><label>3.</label><title>DISCUSSION</title><p>Throughout adult life, lens epithelial cells transdifferentiate into lens fiber cells through migration, proliferation in organized parallel arrays, elongation, and denucleation (McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>). As fiber differentiation is a major event in lens morphogenesis, much effort has been focused on determining how this is regulated. Because proliferation and differentiation occur throughout life, the lens is an attractive developmental model, but how a tissue or organ develops its characteristic size and three‐dimensional cellular architecture is poorly understood. Here, we identified that the ES present at the lens equator has a central signaling role in orchestrating many aspects of lens differentiation of fiber cells.</p><sec id="jcp26074-sec-0010" disp-level="2"><label>3.1.</label><title>Na<sup>+</sup>/K<sup>+</sup>‐ATPase levels regulate cell depolarization and the electrical current at lens equator</title><p>The transmembrane potential difference (V<sub>mem</sub>) is the voltage gradient across the plasma membrane that is established by the balance of intracellular and extracellular ionic concentrations (Sundelacruz et al., <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>). Increasing evidence has pointed toward not only a correlation, but a functional relationship between V<sub>mem</sub>, extracellular electrical signals and cell functions such as proliferation and differentiation. Here, we detected that mature, denucleated lens fibers expressed high levels of the α1 and β1 subunits of Na<sup>+</sup>/K<sup>+</sup>‐ATPase (ATP1A1 and ATP1B1) and had hyperpolarized cell membrane potential differences (V<sub>mem</sub>). In contrast, differentiating, nucleated lens fiber cells had little ATP1A1 and ATP1B1 and a depolarized V<sub>mem</sub>. Our data suggest that a depolarized V<sub>mem</sub> may contribute to differentiation of lens fiber cells. The V<sub>mem</sub> plays a role in maintenance of the differentiated phenotype in human mesenchymal stem cells pre‐differentiated toward osteoblasts or adipocytes (Sundelacruz, Levin, &amp; Kaplan, <xref rid="jcp26074-bib-0041" ref-type="bibr">2013</xref>). Depolarization‐induced differentiation was found in PC12 cells to be mediated by phospholipase D2 (Banno et al., <xref rid="jcp26074-bib-0002" ref-type="bibr">2008</xref>). Understanding the basis of biophysical regulation will highlight novel ways to direct cell functions and harness biophysical signalling for regenerative medicine and tissue engineering (Sundelacruz et al., <xref rid="jcp26074-bib-0040" ref-type="bibr">2009</xref>).</p><p>At the equator of developing and mature lens polarized ion transport, driven by cells with varying V<sub>mem</sub>, creates an extracellular ES. Electrical current flows outward at the lens equator only and re‐enters via the anterior and posterior poles (Figure <xref rid="jcp26074-fig-0003" ref-type="fig">3</xref>a) (Eperon et al., <xref rid="jcp26074-bib-0014" ref-type="bibr">2013</xref>; McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>). This creates a standing extracellular electrical gradient in the lens. We have visualized this electrical gradient using a potentiometric dye. The negatively charged slow membrane potential reporter dye bis‐(1,3‐dibutylbarbituric acid)‐trimethine oxonol (DiBAC3(4)) becomes embedded in the lipid bilayer of the membrane and accumulates in the cytosol upon membrane depolarization (Kolosova et al., <xref rid="jcp26074-bib-0020" ref-type="bibr">2003</xref>). Our data showed in mouse lens that there was a clear electrical gradient from depolarization to hyperpolarization in passing from lens epithelial cells through to the differentiating fiber zone and on further to mature fiber zone cells. It also indicates that the extracellular ES that exists between DFZ and MFZ is the consequence of both transmembrane and extracellular ion gradients. The strength of this signal between the DFZ cells and the MFZ cells is about 32.5 ± 1.8 mV (43.3 ± 2.4 mV/mm).</p><p>In addition, the lens equator is a highly specialized region which regulates the sequential switches between lens epithelial cell migration, proliferation, and differentiation. Electric current flows outward only at the lens equator and inward at the anterior and posterior poles (Bhat, <xref rid="jcp26074-bib-0005" ref-type="bibr">2001</xref>; McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>; Robinson &amp; Patterson, <xref rid="jcp26074-bib-0034" ref-type="bibr">1982</xref>; Wang et al., <xref rid="jcp26074-bib-0046" ref-type="bibr">2005</xref>). Vaghefi et al. (<xref rid="jcp26074-bib-0045" ref-type="bibr">2013</xref>) established a computer model to predict the steady state properties of the lens and showed that current efflux from lens fibers is highly concentrated at the equator, causing net current flow to be outward (Patterson, <xref rid="jcp26074-bib-0031" ref-type="bibr">1988</xref>). Using vibrating probe technology, outward electrical currents of 50–100 μA/cm<sup>2</sup> have been measured at the equator (Robinson &amp; Patterson, <xref rid="jcp26074-bib-0034" ref-type="bibr">1982</xref>; Wind, Walsh, &amp; Patterson, <xref rid="jcp26074-bib-0050" ref-type="bibr">1988</xref>) and the DFZ region has a resistance of 3,000 Ω<sup>•</sup>Cm which doubles to around 6,000 Ω<sup>•</sup>Cm in the MFZ (Mathias, Rae, &amp; Baldo, <xref rid="jcp26074-bib-0028" ref-type="bibr">1997</xref>). By Ohm's law, the strength of the EF at the equator therefore is around 30 mV/mm in DFZ and 60 mV/mm in MFZ, consistent with the 32 mV which we detected using a fluorescent technique. The high resistance in the MFZ and DFZ is critically important for EF generation by maintained ionic gradients and is analogous to the tight junction regulated transepithelial resistance which maintains the voltage gradient across an epithelium (the transepithelial potential difference).</p></sec><sec id="jcp26074-sec-0011" disp-level="2"><label>3.2.</label><title>Mimicking the lens electrical signals induced lens fiber differentiation</title><p>Importantly, mimicking the natural electrical signals of the lens equator by applying a physiological EF (100 mV/mm) to LECs in culture induced many of the cellular events that occur around the lens equator (McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>; Wang, Zhao, Forrester, &amp; McCaig, <xref rid="jcp26074-bib-0048" ref-type="bibr">2003</xref>;). Our data and previous research have identified that an EF directed LEC migration, promoted cell elongation and cell reorientation (Wang, Zhao, Forrester, &amp; MCCaig, <xref rid="jcp26074-bib-0047" ref-type="bibr">2000</xref>), regulated cell cycle progression to mitosis and oriented epithelial cell division along the EF vector (McCaig et al., <xref rid="jcp26074-bib-0029" ref-type="bibr">2005</xref>). Furthermore, an applied EF increased the expression of β‐crystallin, AQP0 and BFSP2, all markers of lens fiber differentiation. Clearly the EF not only has a functional role in the directed migration and reorientation of lens epithelial cells, but also regulates their differentiation into lens fiber cells. This indicates that the endogenous voltage gradient (electrical signal) at the equator creates a micro environment which acts to signal lens fiber differentiation. It points also to the importance of restoring and maintaining an endogenous electrical signal at the equator following lens removal in order to promote lens regeneration (Lois et al., <xref rid="jcp26074-bib-0026" ref-type="bibr">2010</xref>).</p></sec><sec id="jcp26074-sec-0012" disp-level="2"><label>3.3.</label><title>Electrically‐induced differentiation is mediated by activation of AKT and CDC2</title><p>Depolarization by treating with 100 mM KCl for 5 min resulted in the undulating phosphorylation of GSK‐3[beta] at Ser‐9 in SH‐SY5Y human neuroblastoma cells, in H19 −7/IGF‐IR rat embryonic hippocampal cells, and in PC12 rat pheochromocytoma cells (Lee et al., <xref rid="jcp26074-bib-0024" ref-type="bibr">2005</xref>). CDC2 (Cell Division Cycle 2) or CDK1 (Cyclin‐Dependent Kinase 1,) −dependent phosphorylation is required to initiate nuclear membrane disassembly during mitosis, a precursor of nuclear removal during fiber cell differentiation (Bhat, <xref rid="jcp26074-bib-0005" ref-type="bibr">2001</xref>). Park et al. propose that a <italic>PTEN</italic>–PI3 K/AKT–p21–CDK1 pathway regulates the cell cycle and cell death (Park et al., <xref rid="jcp26074-bib-0030" ref-type="bibr">2008</xref>). The presence of phosphorylated PKB (AKT) on the centrosome at the time of GVBD (germinal vesicle breakdown) suggests an important role for an initial CDK1 (CDC2) activation (Kalous et al., <xref rid="jcp26074-bib-0019" ref-type="bibr">2006</xref>). Collectively, these observations suggest a potential link between membrane depolarization and activation of AKT and CDC2 in differentiation of lens fiber cells. Therefore, we assessed the activation of AKT and CDC2 in an applied EF and found that both phospho‐AKT (pAKT) and phospho‐CDC2 (pCDC2 or pCDK1) were elevated within as little as 6 hr and maintained over at least 10 hr, but that without an EF, these signaling elements took 7 and 21 days respectively to be activated. These data indicate that the activation of AKT and CDC2 may mediate the depolarization‐induced differentiation by extracellular electrical signal at the lens equator.</p></sec><sec id="jcp26074-sec-0013" disp-level="2"><label>3.4.</label><title>Potential clinical implication</title><p>The mammalian lens regenerates provided the lens capsule is left behind after lentectomy and crucially provided that closing the lens capsule restores the normal electrical signals to the lens/capsular bag (Lois et al., <xref rid="jcp26074-bib-0026" ref-type="bibr">2010</xref>). In vertebrates, especially in adult mammals, lens can be regenerated in rabbits (Gwon, Gruber, &amp; Mundwiler, <xref rid="jcp26074-bib-0016" ref-type="bibr">1990</xref>), in cats (Gwon, Gruber, &amp; Mantras, <xref rid="jcp26074-bib-0017" ref-type="bibr">1993</xref>), in rats (Lois et al., <xref rid="jcp26074-bib-0026" ref-type="bibr">2010</xref>) and in mice (Call, Grogg, Del Rio‐Tsonis, &amp; Tsonis, <xref rid="jcp26074-bib-0009" ref-type="bibr">2004</xref>) provided the lens capsule is left behind after lentectomy. Lois et al. (<xref rid="jcp26074-bib-0026" ref-type="bibr">2010</xref>) reported that such a newly regenerated lens was optically clear and biochemical analysis showed a pattern of expression of lens development proteins at 8 weeks after lentectomy. Here we found that an EF promoted the differentiation of lens epithelial cells indicating that regulating the endogenous EF may promote lens regeneration and reduce the time for lens regeneration. EF application therefore might be considered as a feasible option after lentectomy and may even regenerate a physiological lens capable of accomodation and superior therefore to intraocular lens implants.</p><p>In addition, cataract is the most common cause of blindness (Ibaraki, <xref rid="jcp26074-bib-0018" ref-type="bibr">1997</xref>; Thylefors, Negrel, Pararajasegaram, &amp; Dadzie, <xref rid="jcp26074-bib-0043" ref-type="bibr">1995</xref>) and failure to form the OFZ results in a cataractous lens. There is an increase in membrane permeability of lens cells with age that leads to an increase in internal Na<sup>+</sup> and Ca<sup>2+</sup> ions due to a reduced activity of Na<sup>+</sup>/K<sup>+</sup> ATPase in cortical cataract and diabetes. This leads to overhydration, protein loss, and an increased lenticular Na<sup>+</sup> and Ca<sup>2+</sup> and decreased K<sup>+</sup> content in cataract (Sanderson, Marcantonio, &amp; Duncan, <xref rid="jcp26074-bib-0036" ref-type="bibr">2000</xref>). We found that an applied EF effectively increased the expression of crystallin, AQP0 and BFSP2 which are all proteins of lens fibers and that the EF also promoted OFZ formation. Perhaps an applied EF represents a novel way to prevent and treat cataract.</p><p>Collectively our discoveries of electrical regulation of lens development and of full lens differentiation, indicate a pivotal role for lens electrical signals perhaps even as a master regulator in building a lens both developmentally and during regeneration. There is growing interest in endogenous bioelectric signals/and how these may be exploited to control stem cell behavior and to develop better therapeutics (Sundelacruz, Levin, &amp; Kaplan, <xref rid="jcp26074-bib-0042" ref-type="bibr">2015</xref>). Our data and that of others make it probable that humans will regenerate a lens, provided the challenge of restoring its bioelectric signals following surgical lens removal is met by carefully closing and resealing the capsular bag.</p></sec></sec><sec id="jcp26074-sec-0014" disp-level="1"><label>4.</label><title>METHODS AND MATERIALS</title><sec id="jcp26074-sec-0015" disp-level="2"><label>4.1.</label><title>Lens epithelial cell isolation and culture</title><p>The human LEC line (B‐3) was from ATCC (USA) and was cultured in Eagle's minimum essential medium EMEM (Sigma, UK) with 20% fetal calf serum (Sigma‐Aldrich, Irvine, UK). In addition, primary cultured bovine lens epithelial cells (BLECs) were isolated and cultured from bovine eyes as described previously (Bhuyan &amp; Bhuyan, <xref rid="jcp26074-bib-0006" ref-type="bibr">1994</xref>). In brief, bovine lenses were obtained from eyeballs shortly after the animals were killed humanely. A small cut was made in the posterior capsule of the lens, the free edge was grasped with forceps, and the capsule with attached epithelium was placed in a 60 mm tissue culture dish (Corning, NY). The epithelium was cut into two or three fragments, and each fragment was placed in a separate dish. Three milliliters of DMEM (Sigma, UK) containing 20% inactivated fetal calf serum (Sigma, UK) and penicillin–streptomycin solution (0.01%) were added and cultures were maintained at 37°C in a water‐saturated air atmosphere containing 5% CO<sub>2</sub>, with the medium changed twice weekly.</p></sec><sec id="jcp26074-sec-0016" disp-level="2"><label>4.2.</label><title>Membrane potential dye staining</title><p>The voltage‐sensitive dye DiBAC3(4) (Thermo fisher Scientific, Perth, UK) was used to determine the membrane potential in lens tissue and in cultured cells. Each sample was washed in buffered Hank's salt solution then incubated for 20 min in 5 μM DiBAC3(4) at 37°C. After being rinsed three times with fresh buffer, stained samples were mounted on an inverted Zeiss microscope (Axiovert 135 TV). Dual wavelength images of excitation at 440 and 530 nm were acquired using a cooled CCD camera (Photometrics, Model CE200A, Tucson, AZ). Auto‐fluorescence signals were negligible at both excitation wavelengths compared with DiBAC3(4) fluorescence. All microscopy experiments were performed at room temperature.</p></sec><sec id="jcp26074-sec-0017" disp-level="2"><label>4.3.</label><title>Immunofluorescent staining and imaging</title><p>Cells were fixed in 4% paraformaldehyde for 20 min, followed by permeabilization (5 min) and blocking (30 min). The cells were stained for 2 hr with antibodies to α‐ and β‐subunit of Na<sup>+</sup>/K<sup>+</sup>‐ATPase (EMD Millipore, Watford, UK), α and β‐crystallin (BD Biosciences, Oxford, UK), respectively and then were incubated with secondary antibodies (Invitrogen) and phalloidin‐TRITC (Sigma–Aldrich) for 1 hr. Images were obtained with the Zeiss Axio Observer Z1 inverted fluorescence microscope (Carl Zeiss, Germany).</p></sec><sec id="jcp26074-sec-0018" disp-level="2"><label>4.4.</label><title>Immunohistochemistry staining</title><p>Mouse eyes were fixed with 2% paraformaldehyde (Agar Scientific Ltd. Cambridge, UK) for 2 hr. After paraffin embedding the eyeballs were cut into 5 μm thick sections and mounted on charged glass slides. Slides were de‐paraffinized and subjected to citrate‐based antigen retrieval. Paraffin sections were retreated with DAKO high pH antigen retrieval system (DAKO, Carpinteria, CA) using a domestic 600 kW microwave oven. Nonspecific antibody binding was blocked by incubating sections in 4% BSA, followed by 10% nonimmune goat serum (Zymed Corp., San Francisco, CA). Primary antibody was applied at a 1:200 to 400 dilutions overnight at room temperature. Sections then were incubated with secondary antibody for 30 min. The localization of target proteins was demonstrated with pre‐diluted streptavidin‐horseradish peroxidase (Zymed, UK) and 0.05% 3, 3‐diaminobenzidine in TBS, with H<sub>2</sub>O<sub>2</sub> as the substrate. All sections were counterstained lightly with hematoxylin.</p></sec><sec id="jcp26074-sec-0019" disp-level="2"><label>4.5.</label><title>Applied electrical stimulation</title><p>Direct current (DC) electric fields (EFs) used to mimic the endogenous ES were applied to primary cultured LEC cells in 2 × 2 cm electrotaxis chambers as previously (Figure <xref rid="jcp26074-fig-0003" ref-type="fig">3</xref>b) (Cao et al., <xref rid="jcp26074-bib-0010" ref-type="bibr">2014</xref>). In brief, a DC EF of 100 mV/mm was applied and measured directly (34410A digital multimeter, Agilent Technologies, Harrow, UK). Samples were exposed to an applied EF for 6–24 hr, then fixed for IF staining or prepared as cell pellets for protein assays.</p></sec><sec id="jcp26074-sec-0020" disp-level="2"><label>4.6.</label><title>Western blotting</title><p>Western blotting was performed as described (Wind et al., <xref rid="jcp26074-bib-0050" ref-type="bibr">1988</xref>). Primary antibodies used include anti‐AQP0 (Abcam, Cambridge, UK), BFSP2 (EMD Millipore), β‐Catenin (BD Biosciences), α‐ and β‐Crystallin (Life technologies, Paisley, UK), and GAPDH (Santa Cruz Biotechnology, Dallas, TX). The immunoblots were detected by Clarity Western ECL Substrate (Bio‐Rad, Watford, UK). For applied EF stimulated experiments, LECs were cultured in a specially designed chamber described previously (Wang et al., <xref rid="jcp26074-bib-0047" ref-type="bibr">2000</xref>). Cells were left unstimulated overnight to adhere to the dish and then an EF of 100 mV/mm was applied for variable times with/without treatment by 50 μM Ly294002 (Cell Signaling Technology, Danvers, MA) and 0.5 μM wortmannin (Sigma‐Aldrich). Cell lysates were collected for WB experiments.</p></sec><sec id="jcp26074-sec-0021" disp-level="2"><label>4.7.</label><title>Microarray data analysis</title><p>The microarray data sources were from the Gene Expression Omnibus (GEO) (Chen et al., <xref rid="jcp26074-bib-0012" ref-type="bibr">2008</xref>). Two data sets (series accession number of GDS1327 and GDS4452) which had been normalized when we obtained them were not subjected to any additional normalization. In GDS1327, cells were micro‐dissected from lens of post mortem donors. Then the human lens epithelial cells and lens cortical fiber cells (<italic>n</italic> = 6) were collected routinely and analyzed with Affymetrix Human Genome U133A array (Andley, Rhim, Chylack, &amp; Fleming, <xref rid="jcp26074-bib-0001" ref-type="bibr">1994</xref>). In GDS4452, analysis of lens from ICR strains of mouse embryos at three key developmental stages in the transition from E10.5 lens placode invagination to E12.5 lens primary fiber cell differentiation and matched whole embryo body was made and then total RNA was extracted for probing the entire genome on Affymetrix Mouse Genome 430 2.0 Array ENREF (Barrett &amp; Edgar, <xref rid="jcp26074-bib-0003" ref-type="bibr">2006</xref>). The identity of genes across microarray data sets was established using public annotations, primarily based on Unigene.</p></sec><sec id="jcp26074-sec-0022" disp-level="2"><label>4.8.</label><title>Statistical analysis</title><p>A minimum of three replicates was performed and analyzed for each experiment presented. Data are presented as the mean ± s.e.m. Student's <italic>t</italic>‐test was used to assess the significance and differences were considered as statistically significant with a <italic>p</italic>‐value &lt;0.05.</p></sec></sec><sec id="jcp26074-sec-0025" disp-level="1"><title>CONFLICTS OF INTEREST</title><p>The authors declare no competing financial interests.</p></sec><sec id="jcp26074-sec-0023" sec-type="ack" disp-level="1"><title>AUTHORS’ CONTRIBUTIONS</title><p>LC, JP, JL, JMC, JVF, and CDM designed the experiments and analyzed the data. LC, JP, and JL performed the experiments. JP, LC, JL, JMC, JVF, and CDM wrote and revised the manuscript. All the authors reviewed the manuscript.</p></sec><sec id="jcp26074-sec-0024" sec-type="ack" disp-level="1"><title>ACKNOWLEDGMENTS</title><p>We are grateful to Kevin S. Mackenzie and Gillian Milne in our imaging core facility. The work was supported by Action Medical Research (GN2299) and Fight for Sight (RG13315‐10).</p></sec><sec id="notes1" disp-level="1"><p>
+
+Cao L, 
+Liu J, 
+Pu J, 
+Collinson JM, 
+Forrester JV, 
+McCaig CD. Endogenous bioelectric currents promote differentiation of the mammalian lens. 
+J Cell Physiol. 
+2018;233:
+2202–2212. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1002/jcp.26074" ext-link-type="uri">https://doi.org/10.1002/jcp.26074</ext-link>
+
+</p><sec id="fn-group1" sec-type="fn-group" disp-level="2"><fn-group><fn id="jcp26074-note-0001"><p>Lin Cao and Jie Liu have contributed equally to this work.</p></fn></fn-group></sec></sec><sec id="_ci93_" xml:lang="en" sec-type="contrib-info" disp-level="1"><title>Contributor Information</title><p>Lin Cao, Email: l.cao@abdn.ac.uk.</p><p>Colin D. McCaig, Email: c.mccaig@abdn.ac.uk</p></sec><sec id="jcp26074-bibl-0001" sec-type="ref-list" disp-level="1"><title>REFERENCES</title><sec id="jcp26074-bibl-0001_sec2" disp-level="2"><ref-list><ref id="jcp26074-bib-0001"><mixed-citation id="jcp26074-cit-0001"><named-content content-type="citation-string">
+
+Andley, U. P.
+, 
+
+Rhim, J. S.
+, 
+
+Chylack, L. T., Jr.
+, &amp; 
+
+Fleming, T. P.
+ 
+(1994). Propagation and immortalization of human lens epithelial cells in culture. 
+Investigative Ophthalmology &amp; Visual Science, 
+35(7), 3094–3102.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8206728"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Propagation and immortalization of human lens epithelial cells in culture&amp;author=U. P. Andley&amp;author=J. S. Rhim&amp;author=L. T. Chylack&amp;author=T. P. Fleming&amp;volume=35&amp;issue=7&amp;publication_year=1994&amp;pages=3094-3102&amp;pmid=8206728&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0002"><mixed-citation id="jcp26074-cit-0002"><named-content content-type="citation-string">
+
+Banno, Y.
+, 
+
+Nemoto, S.
+, 
+
+Murakami, M.
+, 
+
+Kimura, M.
+, 
+
+Ueno, Y.
+, 
+
+Ohguchi, K.
+, … 
+
+Nozawa, Y.
+ 
+(2008). Depolarization‐induced differentiation of PC12 cells is mediated by phospholipase D2 through the transcription factor CREB pathway. 
+Journal of Neurochemistry, 
+104(5), 1372–1386.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1471-4159.2007.05085.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18004999"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Neurochemistry&amp;title=Depolarization‐induced differentiation of PC12 cells is mediated by phospholipase D2 through the transcription factor CREB pathway&amp;author=Y. Banno&amp;author=S. Nemoto&amp;author=M. Murakami&amp;author=M. Kimura&amp;author=Y. Ueno&amp;volume=104&amp;issue=5&amp;publication_year=2008&amp;pages=1372-1386&amp;pmid=18004999&amp;doi=10.1111/j.1471-4159.2007.05085.x&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0003"><mixed-citation id="jcp26074-cit-0003"><named-content content-type="citation-string">
+
+Barrett, T.
+, &amp; 
+
+Edgar, R.
+ 
+(2006). Gene expression omnibus: Microarray data storage, submission, retrieval, and analysis. 
+Methods in Enzymology, 
+411, 352–369.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0076-6879(06)11019-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1619900"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16939800"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Methods in Enzymology&amp;title=Gene expression omnibus: Microarray data storage, submission, retrieval, and analysis&amp;author=T. Barrett&amp;author=R. Edgar&amp;volume=411&amp;publication_year=2006&amp;pages=352-369&amp;pmid=16939800&amp;doi=10.1016/S0076-6879(06)11019-8&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0004"><mixed-citation id="jcp26074-cit-0004"><named-content content-type="citation-string">
+
+Bassnett, S.
+ 
+(1995). The fate of the Golgi apparatus and the endoplasmic reticulum during lens fiber cell differentiation. 
+Investigative Ophthalmology &amp; Visual Science, 
+36(9), 1793–1803.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7635654"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=The fate of the Golgi apparatus and the endoplasmic reticulum during lens fiber cell differentiation&amp;author=S. Bassnett&amp;volume=36&amp;issue=9&amp;publication_year=1995&amp;pages=1793-1803&amp;pmid=7635654&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0005"><mixed-citation id="jcp26074-cit-0005"><named-content content-type="citation-string">
+
+Bhat, S. P.
+ 
+(2001). The ocular lens epithelium. 
+Bioscience Reports, 
+21(4), 537–563.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1023/a:1017952128502"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11900326"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bioscience Reports&amp;title=The ocular lens epithelium&amp;author=S. P. Bhat&amp;volume=21&amp;issue=4&amp;publication_year=2001&amp;pages=537-563&amp;pmid=11900326&amp;doi=10.1023/a:1017952128502&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0006"><mixed-citation id="jcp26074-cit-0006"><named-content content-type="citation-string">
+
+Bhuyan, D. K.
+, &amp; 
+
+Bhuyan, K. C.
+ 
+(1994). Assessment of oxidative stress to eye in animal model for cataract. 
+Methods in Enzymology, 
+233, 630–639.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0076-6879(94)33066-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8015495"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Methods in Enzymology&amp;title=Assessment of oxidative stress to eye in animal model for cataract&amp;author=D. K. Bhuyan&amp;author=K. C. Bhuyan&amp;volume=233&amp;publication_year=1994&amp;pages=630-639&amp;pmid=8015495&amp;doi=10.1016/s0076-6879(94)33066-2&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0007"><mixed-citation id="jcp26074-cit-0007"><named-content content-type="citation-string">
+
+Blackiston, D. J.
+, 
+
+McLaughlin, K. A.
+, &amp; 
+
+Levin, M.
+ 
+(2009). Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle. 
+Cell Cycle, 
+8(21), 3527–3536.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.4161/cc.8.21.9888"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2862582"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19823012"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Cycle&amp;title=Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle&amp;author=D. J. Blackiston&amp;author=K. A. McLaughlin&amp;author=M. Levin&amp;volume=8&amp;issue=21&amp;publication_year=2009&amp;pages=3527-3536&amp;pmid=19823012&amp;doi=10.4161/cc.8.21.9888&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0008"><mixed-citation id="jcp26074-cit-0008"><named-content content-type="citation-string">
+
+Bortner, C. D.
+, &amp; 
+
+Cidlowski, J. A.
+ 
+(2004). The role of apoptotic volume decrease and ionic homeostasis in the activation and repression of apoptosis. 
+Pflugers Archiv: European Journal of Physiology, 
+448(3), 313–318.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00424-004-1266-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15107996"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pflugers Archiv: European Journal of Physiology&amp;title=The role of apoptotic volume decrease and ionic homeostasis in the activation and repression of apoptosis&amp;author=C. D. Bortner&amp;author=J. A. Cidlowski&amp;volume=448&amp;issue=3&amp;publication_year=2004&amp;pages=313-318&amp;pmid=15107996&amp;doi=10.1007/s00424-004-1266-5&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0009"><mixed-citation id="jcp26074-cit-0009"><named-content content-type="citation-string">
+
+Call, M. K.
+, 
+
+Grogg, M. W.
+, 
+
+Del Rio‐Tsonis, K.
+, &amp; 
+
+Tsonis, P. A.
+ 
+(2004). Lens regeneration in mice: Implications in cataracts. 
+Experimental Eye Research, 
+78(2), 297–299.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.exer.2003.10.021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14729361"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Lens regeneration in mice: Implications in cataracts&amp;author=M. K. Call&amp;author=M. W. Grogg&amp;author=K. Del Rio‐Tsonis&amp;author=P. A. Tsonis&amp;volume=78&amp;issue=2&amp;publication_year=2004&amp;pages=297-299&amp;pmid=14729361&amp;doi=10.1016/j.exer.2003.10.021&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0010"><mixed-citation id="jcp26074-cit-0010"><named-content content-type="citation-string">
+
+Cao, L.
+, 
+
+McCaig, C. D.
+, 
+
+Scott, R. H.
+, 
+
+Zhao, S.
+, 
+
+Milne, G.
+, 
+
+Clevers, H.
+, … 
+
+Pu, J.
+ 
+(2014). Polarizing intestinal epithelial cells electrically through Ror2. 
+Journal of Cell Science, 
+127(Pt 15), 3233–3239.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.146357"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4117229"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24928904"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Cell Science&amp;title=Polarizing intestinal epithelial cells electrically through Ror2&amp;author=L. Cao&amp;author=C. D. McCaig&amp;author=R. H. Scott&amp;author=S. Zhao&amp;author=G. Milne&amp;volume=127&amp;issue=Pt 15&amp;publication_year=2014&amp;pages=3233-3239&amp;pmid=24928904&amp;doi=10.1242/jcs.146357&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0011"><mixed-citation id="jcp26074-cit-0011"><named-content content-type="citation-string">
+
+Chen, B.
+, 
+
+Dodge, M. E.
+, 
+
+Tang, W.
+, 
+
+Lu, J.
+, 
+
+Ma, Z.
+, 
+
+Fan, C. W.
+, … 
+
+Lum, L.
+ 
+(2009). Small molecule‐mediated disruption of Wnt‐dependent signaling in tissue regeneration and cancer. 
+Nature Chemical Biology, 
+5(2), 100–107.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nchembio.137"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2628455"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19125156"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature Chemical Biology&amp;title=Small molecule‐mediated disruption of Wnt‐dependent signaling in tissue regeneration and cancer&amp;author=B. Chen&amp;author=M. E. Dodge&amp;author=W. Tang&amp;author=J. Lu&amp;author=Z. Ma&amp;volume=5&amp;issue=2&amp;publication_year=2009&amp;pages=100-107&amp;pmid=19125156&amp;doi=10.1038/nchembio.137&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0012"><mixed-citation id="jcp26074-cit-0012"><named-content content-type="citation-string">
+
+Chen, M.
+, 
+
+Muckersie, E.
+, 
+
+Robertson, M.
+, 
+
+Fraczek, M.
+, 
+
+Forrester, J. V.
+, &amp; 
+
+Xu, H.
+ 
+(2008). Characterization of a spontaneous mouse retinal pigment epithelial cell line B6‐RPE07. 
+Investigative Ophthalmology &amp; Visual Science, 
+49(8), 3699–3706.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1167/iovs.07-1522"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18421091"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Characterization of a spontaneous mouse retinal pigment epithelial cell line B6‐RPE07&amp;author=M. Chen&amp;author=E. Muckersie&amp;author=M. Robertson&amp;author=M. Fraczek&amp;author=J. V. Forrester&amp;volume=49&amp;issue=8&amp;publication_year=2008&amp;pages=3699-3706&amp;pmid=18421091&amp;doi=10.1167/iovs.07-1522&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0013"><mixed-citation id="jcp26074-cit-0013"><named-content content-type="citation-string">
+
+Chen, Y.
+, 
+
+Stump, R. J.
+, 
+
+Lovicu, F. J.
+, &amp; 
+
+McAvoy, J. W.
+ 
+(2006). A role for Wnt/planar cell polarity signaling during lens fiber cell differentiation? 
+Seminars in Cell &amp; Developmental Biology, 
+17(6), 712–725.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.semcdb.2006.11.005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1847341"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17210263"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Seminars in Cell &amp; Developmental Biology&amp;title=A role for Wnt/planar cell polarity signaling during lens fiber cell differentiation&amp;author=Y. Chen&amp;author=R. J. Stump&amp;author=F. J. Lovicu&amp;author=J. W. McAvoy&amp;volume=17&amp;issue=6&amp;publication_year=2006&amp;pages=712-725&amp;pmid=17210263&amp;doi=10.1016/j.semcdb.2006.11.005&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0014"><mixed-citation id="jcp26074-cit-0014"><named-content content-type="citation-string">
+
+Eperon, S.
+, 
+
+Rodriguez‐Aller, M.
+, 
+
+Balaskas, K.
+, 
+
+Gurny, R.
+, &amp; 
+
+Guex‐Crosier, Y.
+ 
+(2013). A new drug delivery system inhibits uveitis in an animal model after cataract surgery. 
+International Journal of Pharmaceutics, 
+443(1‐2), 254–261.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ijpharm.2012.12.033"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23291445"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=International Journal of Pharmaceutics&amp;title=A new drug delivery system inhibits uveitis in an animal model after cataract surgery&amp;author=S. Eperon&amp;author=M. Rodriguez‐Aller&amp;author=K. Balaskas&amp;author=R. Gurny&amp;author=Y. Guex‐Crosier&amp;volume=443&amp;issue=1‐2&amp;publication_year=2013&amp;pages=254-261&amp;pmid=23291445&amp;doi=10.1016/j.ijpharm.2012.12.033&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0015"><mixed-citation id="jcp26074-cit-0015"><named-content content-type="citation-string">
+
+Franco, R.
+, 
+
+Bortner, C. D.
+, &amp; 
+
+Cidlowski, J. A.
+ 
+(2006). Potential roles of electrogenic ion transport and plasma membrane depolarization in apoptosis. 
+The Journal of Membrane Biology, 
+209(1), 43–58.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00232-005-0837-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16685600"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=The Journal of Membrane Biology&amp;title=Potential roles of electrogenic ion transport and plasma membrane depolarization in apoptosis&amp;author=R. Franco&amp;author=C. D. Bortner&amp;author=J. A. Cidlowski&amp;volume=209&amp;issue=1&amp;publication_year=2006&amp;pages=43-58&amp;pmid=16685600&amp;doi=10.1007/s00232-005-0837-5&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0016"><mixed-citation id="jcp26074-cit-0016"><named-content content-type="citation-string">
+
+Gwon, A. E.
+, 
+
+Gruber, L. J.
+, &amp; 
+
+Mundwiler, K. E.
+ 
+(1990). A histologic study of lens regeneration in aphakic rabbits. 
+Investigative Ophthalmology &amp; Visual Science, 
+31(3), 540–547.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2318593"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=A histologic study of lens regeneration in aphakic rabbits&amp;author=A. E. Gwon&amp;author=L. J. Gruber&amp;author=K. E. Mundwiler&amp;volume=31&amp;issue=3&amp;publication_year=1990&amp;pages=540-547&amp;pmid=2318593&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0017"><mixed-citation id="jcp26074-cit-0017"><named-content content-type="citation-string">
+
+Gwon, A.
+, 
+
+Gruber, L. J.
+, &amp; 
+
+Mantras, C.
+ 
+(1993). Restoring lens capsule integrity enhances lens regeneration in New Zealand albino rabbits and cats. 
+Journal of Cataract and Refractive Surgery, 
+19(6), 735–746.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0886-3350(13)80343-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8271170"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Cataract and Refractive Surgery&amp;title=Restoring lens capsule integrity enhances lens regeneration in New Zealand albino rabbits and cats&amp;author=A. Gwon&amp;author=L. J. Gruber&amp;author=C. Mantras&amp;volume=19&amp;issue=6&amp;publication_year=1993&amp;pages=735-746&amp;pmid=8271170&amp;doi=10.1016/s0886-3350(13)80343-4&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0018"><mixed-citation id="jcp26074-cit-0018"><named-content content-type="citation-string">
+
+Ibaraki, N.
+ 
+(1997). A brighter future for cataract surgery. 
+Nature Medicine, 
+3(9), 958–960.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nm0997-958"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9288718"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature Medicine&amp;title=A brighter future for cataract surgery&amp;author=N. Ibaraki&amp;volume=3&amp;issue=9&amp;publication_year=1997&amp;pages=958-960&amp;pmid=9288718&amp;doi=10.1038/nm0997-958&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0019"><mixed-citation id="jcp26074-cit-0019"><named-content content-type="citation-string">
+
+Kalous, J.
+, 
+
+Solc, P.
+, 
+
+Baran, V.
+, 
+
+Kubelka, M.
+, 
+
+Schultz, R. M.
+, &amp; 
+
+Motlik, J.
+ 
+(2006). PKB/AKT is involved in resumption of meiosis in mouse oocytes. 
+Biology of the Cell/under the Auspices of the European Cell Biology Organization, 
+98(2), 111–123.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1042/BC20050020"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15842198"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biology of the Cell/under the Auspices of the European Cell Biology Organization&amp;title=PKB/AKT is involved in resumption of meiosis in mouse oocytes&amp;author=J. Kalous&amp;author=P. Solc&amp;author=V. Baran&amp;author=M. Kubelka&amp;author=R. M. Schultz&amp;volume=98&amp;issue=2&amp;publication_year=2006&amp;pages=111-123&amp;pmid=15842198&amp;doi=10.1042/BC20050020&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0020"><mixed-citation id="jcp26074-cit-0020"><named-content content-type="citation-string">
+
+Kolosova, N. G.
+, 
+
+Lebedev, P. A.
+, 
+
+Fursova, A.
+, 
+
+Moroskova, T. S.
+, &amp; 
+
+Gusarevich, O. G.
+ 
+(2003). [Prematurely aging OXYS rats as an animal model of senile cataract in human]. Advances in gerontology=Uspekhi gerontologii / Rossiiskaia akademiia nauk. 
+Gerontologicheskoe Obshchestvo, 
+12, 143–148.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14743612"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Gerontologicheskoe Obshchestvo&amp;title=[Prematurely aging OXYS rats as an animal model of senile cataract in human]. Advances in gerontology=Uspekhi gerontologii / Rossiiskaia akademiia nauk&amp;author=N. G. Kolosova&amp;author=P. A. Lebedev&amp;author=A. Fursova&amp;author=T. S. Moroskova&amp;author=O. G. Gusarevich&amp;volume=12&amp;publication_year=2003&amp;pages=143-148&amp;pmid=14743612&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0021"><mixed-citation id="jcp26074-cit-0021"><named-content content-type="citation-string">
+
+Korlimbinis, A.
+, 
+
+Berry, Y.
+, 
+
+Thibault, D.
+, 
+
+Schey, K. L.
+, &amp; 
+
+Truscott, R. J.
+ 
+(2009). Protein aging: Truncation of aquaporin 0 in human lens regions is a continuous age‐dependent process. 
+Experimental Eye Research, 
+88(5), 966–973.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.exer.2008.12.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2713177"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19135052"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Protein aging: Truncation of aquaporin 0 in human lens regions is a continuous age‐dependent process&amp;author=A. Korlimbinis&amp;author=Y. Berry&amp;author=D. Thibault&amp;author=K. L. Schey&amp;author=R. J. Truscott&amp;volume=88&amp;issue=5&amp;publication_year=2009&amp;pages=966-973&amp;pmid=19135052&amp;doi=10.1016/j.exer.2008.12.008&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0022"><mixed-citation id="jcp26074-cit-0022"><named-content content-type="citation-string">
+
+Lampi, K. J.
+, 
+
+Ma, Z.
+, 
+
+Hanson, S. R.
+, 
+
+Azuma, M.
+, 
+
+Shih, M.
+, 
+
+Shearer, T. R.
+, … 
+
+David, L. L.
+ 
+(1998). Age‐related changes in human lens crystallins identified by two‐dimensional electrophoresis and mass spectrometry. 
+Experimental Eye Research, 
+67(1), 31–43.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/exer.1998.0481"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9702176"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Age‐related changes in human lens crystallins identified by two‐dimensional electrophoresis and mass spectrometry&amp;author=K. J. Lampi&amp;author=Z. Ma&amp;author=S. R. Hanson&amp;author=M. Azuma&amp;author=M. Shih&amp;volume=67&amp;issue=1&amp;publication_year=1998&amp;pages=31-43&amp;pmid=9702176&amp;doi=10.1006/exer.1998.0481&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0023"><mixed-citation id="jcp26074-cit-0023"><named-content content-type="citation-string">
+
+Lampi, K. J.
+, 
+
+Shih, M.
+, 
+
+Ueda, Y.
+, 
+
+Shearer, T. R.
+, &amp; 
+
+David, L. L.
+ 
+(2002). Lens proteomics: Analysis of rat crystallin sequences and two‐dimensional electrophoresis map. 
+Investigative Ophthalmology &amp; Visual Science, 
+43(1), 216–224.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11773034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Lens proteomics: Analysis of rat crystallin sequences and two‐dimensional electrophoresis map&amp;author=K. J. Lampi&amp;author=M. Shih&amp;author=Y. Ueda&amp;author=T. R. Shearer&amp;author=L. L. David&amp;volume=43&amp;issue=1&amp;publication_year=2002&amp;pages=216-224&amp;pmid=11773034&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0024"><mixed-citation id="jcp26074-cit-0024"><named-content content-type="citation-string">
+
+Lee, Y. I.
+, 
+
+Seo, M.
+, 
+
+Kim, Y.
+, 
+
+Kim, S. Y.
+, 
+
+Kang, U. G.
+, 
+
+Kim, Y. S.
+, &amp; 
+
+Juhnn, Y. S.
+ 
+(2005). Membrane depolarization induces the undulating phosphorylation/dephosphorylation of glycogen synthase kinase 3beta, and this dephosphorylation involves protein phosphatases 2A and 2B in SH‐SY5Y human neuroblastoma cells. 
+The Journal of Biological Chemistry, 
+280(23), 22044–22052.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1074/jbc.M413987200"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15799972"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=The Journal of Biological Chemistry&amp;title=Membrane depolarization induces the undulating phosphorylation/dephosphorylation of glycogen synthase kinase 3beta, and this dephosphorylation involves protein phosphatases 2A and 2B in SH‐SY5Y human neuroblastoma cells&amp;author=Y. I. Lee&amp;author=M. Seo&amp;author=Y. Kim&amp;author=S. Y. Kim&amp;author=U. G. Kang&amp;volume=280&amp;issue=23&amp;publication_year=2005&amp;pages=22044-22052&amp;pmid=15799972&amp;doi=10.1074/jbc.M413987200&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0025"><mixed-citation id="jcp26074-cit-0025"><named-content content-type="citation-string">
+
+Liu, J.
+, 
+
+Xu, J.
+, 
+
+Gu, S.
+, 
+
+Nicholson, B. J.
+, &amp; 
+
+Jiang, J. X.
+ 
+(2011). Aquaporin 0 enhances gap junction coupling via its cell adhesion function and interaction with connexin 50. 
+Journal of Cell Science, 
+124(Pt 2), 198–206.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.072652"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3010190"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21172802"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Cell Science&amp;title=Aquaporin 0 enhances gap junction coupling via its cell adhesion function and interaction with connexin 50&amp;author=J. Liu&amp;author=J. Xu&amp;author=S. Gu&amp;author=B. J. Nicholson&amp;author=J. X. Jiang&amp;volume=124&amp;issue=Pt 2&amp;publication_year=2011&amp;pages=198-206&amp;pmid=21172802&amp;doi=10.1242/jcs.072652&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0026"><mixed-citation id="jcp26074-cit-0026"><named-content content-type="citation-string">
+
+Lois, N.
+, 
+
+Reid, B.
+, 
+
+Song, B.
+, 
+
+Zhao, M.
+, 
+
+Forrester, J.
+, &amp; 
+
+McCaig, C.
+ 
+(2010). Electric currents and lens regeneration in the rat. 
+Experimental Eye Research, 
+90(2), 316–323.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.exer.2009.11.007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19931246"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Electric currents and lens regeneration in the rat&amp;author=N. Lois&amp;author=B. Reid&amp;author=B. Song&amp;author=M. Zhao&amp;author=J. Forrester&amp;volume=90&amp;issue=2&amp;publication_year=2010&amp;pages=316-323&amp;pmid=19931246&amp;doi=10.1016/j.exer.2009.11.007&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0027"><mixed-citation id="jcp26074-cit-0027"><named-content content-type="citation-string">
+
+Lovicu, F. J.
+, &amp; 
+
+McAvoy, J. W.
+ 
+(2005). Growth factor regulation of lens development. 
+Developmental Biology, 
+280(1), 1–14.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ydbio.2005.01.020"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15766743"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Developmental Biology&amp;title=Growth factor regulation of lens development&amp;author=F. J. Lovicu&amp;author=J. W. McAvoy&amp;volume=280&amp;issue=1&amp;publication_year=2005&amp;pages=1-14&amp;pmid=15766743&amp;doi=10.1016/j.ydbio.2005.01.020&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0028"><mixed-citation id="jcp26074-cit-0028"><named-content content-type="citation-string">
+
+Mathias, R. T.
+, 
+
+Rae, J. L.
+, &amp; 
+
+Baldo, G. J.
+ 
+(1997). Physiological properties of the normal lens. 
+Physiological Reviews, 
+77(1), 21–50.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/physrev.1997.77.1.21"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9016299"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Physiological Reviews&amp;title=Physiological properties of the normal lens&amp;author=R. T. Mathias&amp;author=J. L. Rae&amp;author=G. J. Baldo&amp;volume=77&amp;issue=1&amp;publication_year=1997&amp;pages=21-50&amp;pmid=9016299&amp;doi=10.1152/physrev.1997.77.1.21&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0029"><mixed-citation id="jcp26074-cit-0029"><named-content content-type="citation-string">
+
+McCaig, C. D.
+, 
+
+Rajnicek, A. M.
+, 
+
+Song, B.
+, &amp; 
+
+Zhao, M.
+ 
+(2005). Controlling cell behavior electrically: Current views and future potential. 
+Physiological Reviews, 
+85(3), 943–978.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/physrev.00020.2004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15987799"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Physiological Reviews&amp;title=Controlling cell behavior electrically: Current views and future potential&amp;author=C. D. McCaig&amp;author=A. M. Rajnicek&amp;author=B. Song&amp;author=M. Zhao&amp;volume=85&amp;issue=3&amp;publication_year=2005&amp;pages=943-978&amp;pmid=15987799&amp;doi=10.1152/physrev.00020.2004&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0030"><mixed-citation id="jcp26074-cit-0030"><named-content content-type="citation-string">
+
+Park, J. K.
+, 
+
+Jung, H. Y.
+, 
+
+Park, S. H.
+, 
+
+Kang, S. Y.
+, 
+
+Yi, M. R.
+, 
+
+Um, H. D.
+, &amp; 
+
+Hong, S. H.
+ 
+(2008). Combination of PTEN and gamma‐ionizing radiation enhances cell death and G(2)/M arrest through regulation of AKT activity and p21 induction in non‐small‐cell lung cancer cells. 
+International Journal of Radiation Oncology, Biology, Physics, 
+70(5), 1552–1560.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ijrobp.2007.11.069"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18374229"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=International Journal of Radiation Oncology, Biology, Physics&amp;title=Combination of PTEN and gamma‐ionizing radiation enhances cell death and G(2)/M arrest through regulation of AKT activity and p21 induction in non‐small‐cell lung cancer cells&amp;author=J. K. Park&amp;author=H. Y. Jung&amp;author=S. H. Park&amp;author=S. Y. Kang&amp;author=M. R. Yi&amp;volume=70&amp;issue=5&amp;publication_year=2008&amp;pages=1552-1560&amp;pmid=18374229&amp;doi=10.1016/j.ijrobp.2007.11.069&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0031"><mixed-citation id="jcp26074-cit-0031"><named-content content-type="citation-string">
+
+Patterson, J. W.
+ 
+(1988). Characterization of the equatorial current of the lens. 
+Ophthalmic Research, 
+20(3), 139–142.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1159/000266570"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3263600"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Ophthalmic Research&amp;title=Characterization of the equatorial current of the lens&amp;author=J. W. Patterson&amp;volume=20&amp;issue=3&amp;publication_year=1988&amp;pages=139-142&amp;pmid=3263600&amp;doi=10.1159/000266570&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0032"><mixed-citation id="jcp26074-cit-0032"><named-content content-type="citation-string">
+
+Piatigorsky, J.
+ 
+(1981). Lens differentiation in vertebrates. A review of cellular and molecular features. 
+Differentiation; Research in Biological Diversity, 
+19(3), 134–153.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1432-0436.1981.tb01141.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7030840"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Differentiation; Research in Biological Diversity&amp;title=Lens differentiation in vertebrates. A review of cellular and molecular features&amp;author=J. Piatigorsky&amp;volume=19&amp;issue=3&amp;publication_year=1981&amp;pages=134-153&amp;pmid=7030840&amp;doi=10.1111/j.1432-0436.1981.tb01141.x&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0033"><mixed-citation id="jcp26074-cit-0033"><named-content content-type="citation-string">
+
+Rajagopal, R.
+, 
+
+Dattilo, L. K.
+, 
+
+Kaartinen, V.
+, 
+
+Deng, C. X.
+, 
+
+Umans, L.
+, 
+
+Zwijsen, A.
+, … 
+
+Beebe, D. C.
+ 
+(2008). Functions of the type 1 BMP receptor Acvr1 (Alk2) in lens development: Cell proliferation, terminal differentiation, and survival. 
+Investigative Ophthalmology &amp; Visual Science, 
+49(11), 4953–4960.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1167/iovs.08-2217"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2654711"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18566469"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Functions of the type 1 BMP receptor Acvr1 (Alk2) in lens development: Cell proliferation, terminal differentiation, and survival&amp;author=R. Rajagopal&amp;author=L. K. Dattilo&amp;author=V. Kaartinen&amp;author=C. X. Deng&amp;author=L. Umans&amp;volume=49&amp;issue=11&amp;publication_year=2008&amp;pages=4953-4960&amp;pmid=18566469&amp;doi=10.1167/iovs.08-2217&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0034"><mixed-citation id="jcp26074-cit-0034"><named-content content-type="citation-string">
+
+Robinson, K. R.
+, &amp; 
+
+Patterson, J. W.
+ 
+(1982). Localization of steady currents in the lens. 
+Current Eye Research, 
+2(12), 843–847.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3109/02713688209020020"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7187641"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Current Eye Research&amp;title=Localization of steady currents in the lens&amp;author=K. R. Robinson&amp;author=J. W. Patterson&amp;volume=2&amp;issue=12&amp;publication_year=1982&amp;pages=843-847&amp;pmid=7187641&amp;doi=10.3109/02713688209020020&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0035"><mixed-citation id="jcp26074-cit-0035"><named-content content-type="citation-string">
+
+Robinson, M. L.
+ 
+(2006). An essential role for FGF receptor signaling in lens development. 
+Seminars in Cell &amp; Developmental Biology, 
+17(6), 726–740.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.semcdb.2006.10.002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1931569"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17116415"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Seminars in Cell &amp; Developmental Biology&amp;title=An essential role for FGF receptor signaling in lens development&amp;author=M. L. Robinson&amp;volume=17&amp;issue=6&amp;publication_year=2006&amp;pages=726-740&amp;pmid=17116415&amp;doi=10.1016/j.semcdb.2006.10.002&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0036"><mixed-citation id="jcp26074-cit-0036"><named-content content-type="citation-string">
+
+Sanderson, J.
+, 
+
+Marcantonio, J. M.
+, &amp; 
+
+Duncan, G.
+ 
+(2000). A human lens model of cortical cataract: Ca2+−induced protein loss, vimentin cleavage and opacification. 
+Investigative Ophthalmology &amp; Visual Science, 
+41(8), 2255–2261.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10892870"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=A human lens model of cortical cataract: Ca2+−induced protein loss, vimentin cleavage and opacification&amp;author=J. Sanderson&amp;author=J. M. Marcantonio&amp;author=G. Duncan&amp;volume=41&amp;issue=8&amp;publication_year=2000&amp;pages=2255-2261&amp;pmid=10892870&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0037"><mixed-citation id="jcp26074-cit-0037"><named-content content-type="citation-string">
+
+Sellitto, C.
+, 
+
+Li, L.
+, &amp; 
+
+White, T. W.
+ 
+(2004). Connexin50 is essential for normal postnatal lens cell proliferation. 
+Investigative Ophthalmology &amp; Visual Science, 
+45(9), 3196–3202.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1167/iovs.04-0194"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15326140"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Connexin50 is essential for normal postnatal lens cell proliferation&amp;author=C. Sellitto&amp;author=L. Li&amp;author=T. W. White&amp;volume=45&amp;issue=9&amp;publication_year=2004&amp;pages=3196-3202&amp;pmid=15326140&amp;doi=10.1167/iovs.04-0194&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0038"><mixed-citation id="jcp26074-cit-0038"><named-content content-type="citation-string">
+
+Shestopalov, V. I.
+, &amp; 
+
+Bassnett, S.
+ 
+(2000). Expression of autofluorescent proteins reveals a novel protein permeable pathway between cells in the lens core. 
+Journal of Cell Science, 
+113(Pt 11), 1913–1921.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.113.11.1913"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10806102"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Cell Science&amp;title=Expression of autofluorescent proteins reveals a novel protein permeable pathway between cells in the lens core&amp;author=V. I. Shestopalov&amp;author=S. Bassnett&amp;volume=113&amp;issue=Pt 11&amp;publication_year=2000&amp;pages=1913-1921&amp;pmid=10806102&amp;doi=10.1242/jcs.113.11.1913&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0039"><mixed-citation id="jcp26074-cit-0039"><named-content content-type="citation-string">
+
+Shestopalov, V. I.
+, &amp; 
+
+Bassnett, S.
+ 
+(2003). Development of a macromolecular diffusion pathway in the lens. 
+Journal of Cell Science, 
+116(Pt 20), 4191–4199.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.00738"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1401505"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12953070"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Journal of Cell Science&amp;title=Development of a macromolecular diffusion pathway in the lens&amp;author=V. I. Shestopalov&amp;author=S. Bassnett&amp;volume=116&amp;issue=Pt 20&amp;publication_year=2003&amp;pages=4191-4199&amp;pmid=12953070&amp;doi=10.1242/jcs.00738&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0040"><mixed-citation id="jcp26074-cit-0040"><named-content content-type="citation-string">
+
+Sundelacruz, S.
+, 
+
+Levin, M.
+, &amp; 
+
+Kaplan, D. L.
+ 
+(2009). Role of membrane potential in the regulation of cell proliferation and differentiation. 
+Stem Cell Reviews, 
+5(3), 231–246.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s12015-009-9080-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10467564"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19562527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Stem Cell Reviews&amp;title=Role of membrane potential in the regulation of cell proliferation and differentiation&amp;author=S. Sundelacruz&amp;author=M. Levin&amp;author=D. L. Kaplan&amp;volume=5&amp;issue=3&amp;publication_year=2009&amp;pages=231-246&amp;pmid=19562527&amp;doi=10.1007/s12015-009-9080-2&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0041"><mixed-citation id="jcp26074-cit-0041"><named-content content-type="citation-string">
+
+Sundelacruz, S.
+, 
+
+Levin, M.
+, &amp; 
+
+Kaplan, D. L.
+ 
+(2013). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. 
+Tissue Engineering Part A, 
+19(17‐18), 1889–1908.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1089/ten.tea.2012.0425.rev"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3726227"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23738690"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Tissue Engineering Part A&amp;title=Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells&amp;author=S. Sundelacruz&amp;author=M. Levin&amp;author=D. L. Kaplan&amp;volume=19&amp;issue=17‐18&amp;publication_year=2013&amp;pages=1889-1908&amp;pmid=23738690&amp;doi=10.1089/ten.tea.2012.0425.rev&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0042"><mixed-citation id="jcp26074-cit-0042"><named-content content-type="citation-string">
+
+Sundelacruz, S.
+, 
+
+Levin, M.
+, &amp; 
+
+Kaplan, D. L.
+ 
+(2015). Comparison of the depolarization response of human mesenchymal stem cells from different donors. 
+Scientific Reports, 
+5, 18279.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep18279"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4677319"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26658512"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Scientific Reports&amp;title=Comparison of the depolarization response of human mesenchymal stem cells from different donors&amp;author=S. Sundelacruz&amp;author=M. Levin&amp;author=D. L. Kaplan&amp;volume=5&amp;publication_year=2015&amp;pages=18279&amp;pmid=26658512&amp;doi=10.1038/srep18279&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0043"><mixed-citation id="jcp26074-cit-0043"><named-content content-type="citation-string">
+
+Thylefors, B.
+, 
+
+Negrel, A. D.
+, 
+
+Pararajasegaram, R.
+, &amp; 
+
+Dadzie, K. Y.
+ 
+(1995). Global data on blindness. 
+Bulletin of the World Health Organization, 
+73(1), 115–121.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2486591"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7704921"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bulletin of the World Health Organization&amp;title=Global data on blindness&amp;author=B. Thylefors&amp;author=A. D. Negrel&amp;author=R. Pararajasegaram&amp;author=K. Y. Dadzie&amp;volume=73&amp;issue=1&amp;publication_year=1995&amp;pages=115-121&amp;pmid=7704921&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0044"><mixed-citation id="jcp26074-cit-0044"><named-content content-type="citation-string">
+
+Ueda, Y.
+, 
+
+Duncan, M. K.
+, &amp; 
+
+David, L. L.
+ 
+(2002). Lens proteomics: The accumulation of crystallin modifications in the mouse lens with age. 
+Investigative Ophthalmology &amp; Visual Science, 
+43(1), 205–215.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11773033"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Lens proteomics: The accumulation of crystallin modifications in the mouse lens with age&amp;author=Y. Ueda&amp;author=M. K. Duncan&amp;author=L. L. David&amp;volume=43&amp;issue=1&amp;publication_year=2002&amp;pages=205-215&amp;pmid=11773033&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0045"><mixed-citation id="jcp26074-cit-0045"><named-content content-type="citation-string">
+
+Vaghefi, E.
+, 
+
+Liu, N.
+, &amp; 
+
+Donaldson, P. J.
+ 
+(2013). A computer model of lens structure and function predicts experimental changes to steady state properties and circulating currents. 
+Biomedical Engineering Online, 
+12, 85.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/1475-925X-12-85"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3848475"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23988187"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biomedical Engineering Online&amp;title=A computer model of lens structure and function predicts experimental changes to steady state properties and circulating currents&amp;author=E. Vaghefi&amp;author=N. Liu&amp;author=P. J. Donaldson&amp;volume=12&amp;publication_year=2013&amp;pages=85&amp;pmid=23988187&amp;doi=10.1186/1475-925X-12-85&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0046"><mixed-citation id="jcp26074-cit-0046"><named-content content-type="citation-string">
+
+Wang, W.
+, 
+
+Goswami, S.
+, 
+
+Sahai, E.
+, 
+
+Wyckoff, J. B.
+, 
+
+Segall, J. E.
+, &amp; 
+
+Condeelis, J. S.
+ 
+(2005). Tumor cells caught in the act of invading: Their strategy for enhanced cell motility. 
+Trends in Cell Biology, 
+15(3), 138–145.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.tcb.2005.01.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15752977"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Trends in Cell Biology&amp;title=Tumor cells caught in the act of invading: Their strategy for enhanced cell motility&amp;author=W. Wang&amp;author=S. Goswami&amp;author=E. Sahai&amp;author=J. B. Wyckoff&amp;author=J. E. Segall&amp;volume=15&amp;issue=3&amp;publication_year=2005&amp;pages=138-145&amp;pmid=15752977&amp;doi=10.1016/j.tcb.2005.01.003&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0047"><mixed-citation id="jcp26074-cit-0047"><named-content content-type="citation-string">
+
+Wang, E.
+, 
+
+Zhao, M.
+, 
+
+Forrester, J. V.
+, &amp; 
+
+MCCaig, C. D.
+ 
+(2000). Re‐orientation and faster, directed migration of lens epithelial cells in a physiological electric field. 
+Experimental Eye Research, 
+71(1), 91–98.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/exer.2000.0858"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10880279"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Re‐orientation and faster, directed migration of lens epithelial cells in a physiological electric field&amp;author=E. Wang&amp;author=M. Zhao&amp;author=J. V. Forrester&amp;author=C. D. MCCaig&amp;volume=71&amp;issue=1&amp;publication_year=2000&amp;pages=91-98&amp;pmid=10880279&amp;doi=10.1006/exer.2000.0858&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0048"><mixed-citation id="jcp26074-cit-0048"><named-content content-type="citation-string">
+
+Wang, E.
+, 
+
+Zhao, M.
+, 
+
+Forrester, J. V.
+, &amp; 
+
+McCaig, C. D.
+ 
+(2003). Bi‐directional migration of lens epithelial cells in a physiological electrical field. 
+Experimental Eye Research, 
+76(1), 29–37.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0014-4835(02)00257-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12589773"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Bi‐directional migration of lens epithelial cells in a physiological electrical field&amp;author=E. Wang&amp;author=M. Zhao&amp;author=J. V. Forrester&amp;author=C. D. McCaig&amp;volume=76&amp;issue=1&amp;publication_year=2003&amp;pages=29-37&amp;pmid=12589773&amp;doi=10.1016/s0014-4835(02)00257-9&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0049"><mixed-citation id="jcp26074-cit-0049"><named-content content-type="citation-string">
+
+White, T. W.
+, 
+
+Gao, Y.
+, 
+
+Li, L.
+, 
+
+Sellitto, C.
+, &amp; 
+
+Srinivas, M.
+ 
+(2007). Optimal lens epithelial cell proliferation is dependent on the connexin isoform providing gap junctional coupling. 
+Investigative Ophthalmology &amp; Visual Science, 
+48(12), 5630–5637.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1167/iovs.06-1540"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18055813"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Investigative Ophthalmology &amp; Visual Science&amp;title=Optimal lens epithelial cell proliferation is dependent on the connexin isoform providing gap junctional coupling&amp;author=T. W. White&amp;author=Y. Gao&amp;author=L. Li&amp;author=C. Sellitto&amp;author=M. Srinivas&amp;volume=48&amp;issue=12&amp;publication_year=2007&amp;pages=5630-5637&amp;pmid=18055813&amp;doi=10.1167/iovs.06-1540&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0050"><mixed-citation id="jcp26074-cit-0050"><named-content content-type="citation-string">
+
+Wind, B. E.
+, 
+
+Walsh, S.
+, &amp; 
+
+Patterson, J. W.
+ 
+(1988). Equatorial potassium currents in lenses. 
+Experimental Eye Research, 
+46(2), 117–130.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/s0014-4835(88)80070-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3258245"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Experimental Eye Research&amp;title=Equatorial potassium currents in lenses&amp;author=B. E. Wind&amp;author=S. Walsh&amp;author=J. W. Patterson&amp;volume=46&amp;issue=2&amp;publication_year=1988&amp;pages=117-130&amp;pmid=3258245&amp;doi=10.1016/s0014-4835(88)80070-8&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0051"><mixed-citation id="jcp26074-cit-0051"><named-content content-type="citation-string">
+
+Wormstone, I. M.
+, &amp; 
+
+Wride, M. A.
+ 
+(2011). The ocular lens: A classic model for development, physiology and disease. 
+Philosophical Transactions of the Royal Society of London Series B, Biological Sciences, 
+366, 1190–1192.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1098/rstb.2010.0377"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3061112"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21402579"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Philosophical Transactions of the Royal Society of London Series B, Biological Sciences&amp;title=The ocular lens: A classic model for development, physiology and disease&amp;author=I. M. Wormstone&amp;author=M. A. Wride&amp;volume=366&amp;publication_year=2011&amp;pages=1190-1192&amp;pmid=21402579&amp;doi=10.1098/rstb.2010.0377&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0052"><mixed-citation id="jcp26074-cit-0052"><named-content content-type="citation-string">
+
+Yang, M.
+, &amp; 
+
+Brackenbury, W. J.
+ 
+(2013). Membrane potential and cancer progression. 
+Frontiers in Physiology, 
+4, 185.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphys.2013.00185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3713347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23882223"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Frontiers in Physiology&amp;title=Membrane potential and cancer progression&amp;author=M. Yang&amp;author=W. J. Brackenbury&amp;volume=4&amp;publication_year=2013&amp;pages=185&amp;pmid=23882223&amp;doi=10.3389/fphys.2013.00185&amp;"/></mixed-citation></ref><ref id="jcp26074-bib-0053"><mixed-citation id="jcp26074-cit-0053"><named-content content-type="citation-string">
+
+Zhao, H.
+, 
+
+Yang, T.
+, 
+
+Madakashira, B. P.
+, 
+
+Thiels, C. A.
+, 
+
+Bechtle, C. A.
+, 
+
+Garcia, C. M.
+, … 
+
+Robinson, M. L.
+ 
+(2008). Fibroblast growth factor receptor signaling is essential for lens fiber cell differentiation. 
+Developmental Biology, 
+318(2), 276–288.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ydbio.2008.03.028"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2574794"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18455718"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Developmental Biology&amp;title=Fibroblast growth factor receptor signaling is essential for lens fiber cell differentiation&amp;author=H. Zhao&amp;author=T. Yang&amp;author=B. P. Madakashira&amp;author=C. A. Thiels&amp;author=C. A. Bechtle&amp;volume=318&amp;issue=2&amp;publication_year=2008&amp;pages=276-288&amp;pmid=18455718&amp;doi=10.1016/j.ydbio.2008.03.028&amp;"/></mixed-citation></ref></ref-list></sec></sec></body></article>

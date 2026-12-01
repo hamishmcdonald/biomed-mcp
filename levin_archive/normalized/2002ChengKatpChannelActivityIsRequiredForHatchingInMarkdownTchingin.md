@@ -3,7 +3,7 @@ title: "Katp channel activity is required for hatching in Xenopus embryos"
 year: "2002"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2002ChengKatpChannelActivityIsRequiredForHatchingIn.md"
+source_path: "levin_archive/papers/2002ChengKatpChannelActivityIsRequiredForHatchingIn.md"
 quality: "ok"
 quality_reasons: ""
 ---

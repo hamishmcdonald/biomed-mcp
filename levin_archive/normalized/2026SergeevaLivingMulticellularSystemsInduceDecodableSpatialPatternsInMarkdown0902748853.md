@@ -3,7 +3,7 @@ title: "Living multicellular systems induce decodable spatial patterns in bacter
 year: "2026"
 doi: "10.64898/2026.09.02.748853"
 source_format: "markdown"
-source_path: "levin_archive\papers\2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsIn.md"
+source_path: "levin_archive/papers/2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsIn.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
 ---

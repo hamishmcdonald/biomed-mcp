@@ -3,7 +3,7 @@ title: "Extending Iterated, Spatialized Prisoner’s Dilemma to Understand Multi
 year: "2025"
 doi: "10.1109/TMBMC.2025.3562358"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025ShreeshaExtendingIteratedSpatializedPrisonerSDilemmaToUnderst.pdf"
+source_path: "levin_archive/papers/2025ShreeshaExtendingIteratedSpatializedPrisonerSDilemmaToUnderst.pdf"
 pages: 36
 content_suspect: false
 quality: "ok"

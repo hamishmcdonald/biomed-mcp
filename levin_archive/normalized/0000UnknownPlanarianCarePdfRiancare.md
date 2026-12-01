@@ -3,7 +3,7 @@ title: "Planarian care"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownPlanarianCare.pdf"
+source_path: "levin_archive/papers/0000UnknownPlanarianCare.pdf"
 pages: 2
 content_suspect: false
 quality: "fail"

@@ -3,7 +3,7 @@ title: "Natural Induction: Spontaneous Adaptive Organisation without Natural Sel
 year: "2024"
 doi: "10.3390/e26090765"
 source_format: "xml"
-source_path: "levin_archive\papers\2024BuckleyNaturalInductionSpontaneousAdaptiveOrganisationWithout.xml"
+source_path: "levin_archive/papers/2024BuckleyNaturalInductionSpontaneousAdaptiveOrganisationWithout.xml"
 quality: "ok"
 quality_reasons: ""
 ---

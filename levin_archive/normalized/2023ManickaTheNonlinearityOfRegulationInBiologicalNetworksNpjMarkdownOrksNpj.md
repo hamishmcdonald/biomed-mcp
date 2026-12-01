@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2023ManickaTheNonlinearityOfRegulationInBiolo
 quality: "ok"
 quality_reasons: ""
 ---
+
 # The nonlinearity of regulation in biological networks , npj Systems Biology and Applications , 9(1): 10
 
 ## Abstract

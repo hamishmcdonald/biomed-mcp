@@ -3,7 +3,7 @@ title: "Toward Decoding Bioelectric Events in Xenopus Embryogenesis: New Methodo
 year: "2020"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2020McmillenTowardDecodingBioelectricEventsInXenopusEmbryogenesis.md"
+source_path: "levin_archive/papers/2020McmillenTowardDecodingBioelectricEventsInXenopusEmbryogenesis.md"
 quality: "ok"
 quality_reasons: ""
 ---

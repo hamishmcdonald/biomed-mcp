@@ -3,7 +3,7 @@ title: "H,K-ATPase Protein Localization and Kir4.1 Function Reveal Concordance o
 year: "2007"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2007AwHKAtpaseProteinLocalizationAndKir41.md"
+source_path: "levin_archive/papers/2007AwHKAtpaseProteinLocalizationAndKir41.md"
 quality: "ok"
 quality_reasons: ""
 ---

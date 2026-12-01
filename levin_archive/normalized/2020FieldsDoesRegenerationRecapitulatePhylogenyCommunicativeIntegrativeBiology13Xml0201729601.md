@@ -109,103 +109,98 @@ Invert Biol. 2010;129:1–16.[92]Kumar A, Brockes JP. Nerve dependence in tissue
 
 ## Bibliography
 
-- {{cite key="CIT0001" doi="10.1111/j.1525-142X.2008.00231.x" pmid="18315817" label="[1]" text="[1]"}}  (2008). Nielsen C.
-Six major steps in animal evolution: are we derived sponge larvae?. Evol Devel. 2008;10:241–257.
-- {{cite key="CIT0002" doi="10.1111/j.1440-169X.2009.01162.x" pmid="20078651" label="[2]" text="[2]"}}  (2010). Funayama N. The stem cell system in demosponges: insights into the origin of somatic stem cells. Devel Growth Diff. 2010;52:1–14.
-- {{cite key="CIT0003" doi="10.1098/rstb.2015.0286" pmid="26554050" label="[3]" text="[3]"}}  (2015). Arendt D, Benito-Gutierrez E, Brunet T, et al. Gastric pouches and the mucociliary sole: setting the stage for nervous system evolution. Philos Trans Royal Soc B. 2015;370:20150286.
-- {{cite key="CIT0004" doi="10.1038/ismej.2017.19" pmid="28362723" label="[4]" text="[4]"}}  (2017). Jauffred L, Vejborg RM, Korolev KS, et al. Chirality in microbial biofilms is mediated by close interactions between the cell surface and the substratum. Isme J. 2017;11:1688–1701.
-- {{cite key="CIT0005" doi="10.1016/j.cub.2004.12.016" pmid="15649348" label="[5]" text="[5]"}}  (2005). Miller DJ, Ball EE. Animal evolution: the enigmatic phylum Placozoa revisited. Curr Biol. 2005;15:R26–R28.
-- {{cite key="CIT0006" doi="10.1007/s00427-012-0399-3" pmid="22543423" label="[6]" text="[6]"}}  (2013). Ereskovsky AV, Renard E, Borchiellini C. Cellular and molecular processes leading to embryo formation in sponges: evidences for high conservation of processes throughout animal evolution. Devel Genes Evol. 2013;223:5–22.
-- {{cite key="CIT0007" doi="10.1016/j.gde.2016.06.017" pmid="27420173" label="[7]" text="[7]"}}  (2016). Martindale MQ. The onset of regenerative properties in ctenophores. Curr Opin Genet Devel. 2016;40:113–119.
-- {{cite key="CIT0008" doi="10.15252/embr.201643795" pmid="28747491" label="[8]" text="[8]"}}  (2017). Slack JMW. Animal regeneration: ancestral character or evolutionary novelty?
-EMBO Rep. 2017;18:1497–1508.
-- {{cite key="CIT0009" doi="10.1016/j.ydbio.2017.10.010" pmid="29198565" label="[9]" text="[9]"}}  (2018). Lai AG, Aboobaker AA. EvoRegen in animals: time to uncover deep conservation or convergence of adult stem cell evolution and regenerative processes. Dev Biol. 2018;433:118–131.
-- {{cite key="CIT0010" label="[10]" text="[10]"}}  (2015). Tiozzo S, Copley RR. Reconsidering regeneration in metazoans: an evo-devo approach. Front Ecol Evol. 2015;3:67.
-- {{cite key="CIT0011" doi="10.1002/wdev.82" pmid="23799578" label="[11]" text="[11]"}}  (2012). Elliott SA, Sánchez Alvarado A. The history and enduring contributions of planarians to the study of animal regeneration. WIRES Devel Biol. 2012;2:301–326.
-- {{cite key="CIT0012" doi="10.1007/978-1-4939-7802-1_2" pmid="29916155" label="[12]" text="[12]"}}  (2018). Rink JC. Stem cells, patterning and regeneration in planarians: self-organization at the organismal scale. In: Rink JC, editor. Planarian regeneration: methods and protocols (Methods in Molecular Biology). Vol. 1774. New York (NY): Springer
-- {{cite key="CIT0013" doi="10.1007/978-94-017-9642-2_20" label="[13]" text="[13]"}}  (2015). Adamska M. Developmental signalling and emergence of animal multicellularity. In: Ruiz-Trillo I, Nedelcu AM, editors. Evolutionary transitions to multicellular life. Dordrecht: Springer; 2015. p. 425–450. DOI: 10.1007/978-94-017-9642-2_20
-- {{cite key="CIT0014" doi="10.1242/dev.039651" pmid="20179091" label="[14]" text="[14]"}}  (2010). Niehrs C. On growth and form: a Cartesian coordinate system of Wnt and BMP signaling specifies bilaterian body axes. Development. 2010;137:845–857.
-- {{cite key="CIT0015" doi="10.1038/nrg.2017.21" pmid="28479598" label="[15]" text="[15]"}}  (2017). Sebé-Pedrós A, Degnan BM, Ruiz-Trillo I. The origin of Metazoa: a unicellular perspective. Nat Rev Genet. 2017;18:498–512.
-- {{cite key="CIT0016" doi="10.1007/978-94-017-9642-2_3" label="[16]" text="[16]"}}  (2015). Tweedt SM, Erwin DH. Origin of metazoan developmental toolkits and their expression in the fossil record. In: Ruiz-Trillo I, Nedelcu AM, editors. Evolutionary transitions to multicellular life. Dordrecht: Springer; 2015. p. 47–78. DOI: 10.1
-- {{cite key="CIT0017" doi="10.1016/j.devcel.2016.08.011" pmid="27676437" label="[17]" text="[17]"}}  (2016). Loh KM, van Amerongen R, Nusse R. Generating cellular diversity and spatial form: Wnt signaling and the evolution of multicellular animals. Devel Cell. 2016;38:643–655.
-- {{cite key="CIT0018" doi="10.1016/j.devcel.2009.07.024" pmid="19686678" label="[18]" text="[18]"}}  (2009). Martindale MQ, Hejnol A. A developmental perspective: changes in the position of the blastopore during bilaterian evolution. Devel Cell. 2009;17:162–174.
-- {{cite key="CIT0019" doi="10.1016/j.cell.2009.11.035" pmid="20005801" label="[19]" text="[19]"}}  (2009). Petersen CP, Reddien PW. Wnt signaling and the polarity of the primary body axis. Cell. 2009;139:1056–1068.
-- {{cite key="CIT0020" doi="10.1016/j.celrep.2015.02.035" pmid="25772352" label="[20]" text="[20]"}}  (2015). Genikhovich G, Fried P, Prünster MM, et al. Axis patterning by BMPs: cnidarian network reveals evolutionary constraints. Cell Rep. 2015;10:1646–1654.
-- {{cite key="CIT0021" doi="10.1126/science.aar8384" pmid="30262503" label="[21]" text="[21]"}}  (2018). He S, Del Viso F, Chen C-Y, et al. An axial Hox code controls tissue segmentation and body patterning in Nematostella vectensis. Science. 2018;361:1377–1380.
-- {{cite key="CIT0022" doi="10.1002/wdev.222" pmid="26894563" label="[22]" text="[22]"}}  (2016). Layden MJ, Rentzsch F, Röttinger E. The rise of the starlet sea anemone Nematostella vectensis as a model system to investigate development and regeneration. WIRES Devel Biol. 2016;5:408–428.
-- {{cite key="CIT0023" doi="10.1073/pnas.1701607114" pmid="28652368" label="[23]" text="[23]"}}  (2017). Wijesena N, Simmons DK, Martindale MQ. Antagonistic BMP–cWNT signaling in the cnidarian Nematostella vectensis reveals insight into the evolution of mesoderm. Proc Natl Acad Sci USA. 2017;114:E5608–E5615.
-- {{cite key="CIT0024" label="[24]" text="[24]"}}  (1976). Neville AC. Animal asymmetry. London: Edward Arnold; 1976.
-- {{cite key="CIT0025" doi="10.1016/j.cub.2009.04.006" pmid="19549490" label="[25]" text="[25]"}}  (2009). Palmer AR. Animal asymmetry. Curr Biol. 2009;19:R473–R477.
-- {{cite key="CIT0026" doi="10.1098/rstb.2015.0039" pmid="26598722" label="[26]" text="[26]"}}  (2016). Gavilán B, Perea-Atienza E, Martínez P. Xenacoelomorpha: a case of independent nervous system centralization?
-Philos Trans Royal Soc B. 2016;371:20150039.
-- {{cite key="CIT0027" doi="10.1016/j.cub.2015.08.001" pmid="26394095" label="[27]" text="[27]"}}  (2015). Hejnol A, Rentzsch F. Neural nets. Curr Biol. 2015;25:R775–R792.
-- {{cite key="CIT0028" label="[28]" text="[28]"}}  (2017). Martínez P, Perea-Atienza E, Gavilán B, et al. The study of xenacoelomorph nervous systems: molecular and morphological perspectives. Invert Zool. 2017;14:32–44.
-- {{cite key="CIT0029" doi="10.1186/2041-9139-3-10" pmid="22594622" label="[29]" text="[29]"}}  (2012). Gruhl A, Okamura B. Development and myogenesis of the vermiform Buddenbrockia (Myxozoa) and implications for cnidarian body plan evolution. EvoDevo. 2012;3:10.
-- {{cite key="CIT0030" doi="10.1126/science.1142024" pmid="17615357" label="[30]" text="[30]"}}  (2007). Jiménez-Guri E, Philippe H, Okamura B, et al. Buddenbrockia is a cnidarian worm. Science. 2007;317:116–118.
-- {{cite key="CIT0031" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="[31]" text="[31]"}}  (2010). Oviedo NJ, Morokuma J, Walentek P, et al. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol. 2010;339:188–199.
-- {{cite key="CIT0032" doi="10.1242/dev.020289" pmid="18287199" label="[32]" text="[32]"}}  (2008). Iglesias M, Gomez-Skarmeta JL, Saló E, et al. Silencing of Smed-βcatenin1 generates radial-like hypercephalized planarians. Development. 2008;135:1215–1221.
-- {{cite key="CIT0033" doi="10.1098/rstb.2015.0036" pmid="26554036" label="[33]" text="[33]"}}  (2015). Erwin DH. Early metazoan life: divergence, environment and ecology. Philos Trans Royal Soc B. 2015;370:20150036.
-- {{cite key="CIT0034" label="[34]" text="[34]"}}  (2002). Jondelius U, Ruiz-Trillo I, Baguñà J, et al. The Nemertodermatida are basal bilaterians and not members of the Platyhelminthes. Zool Scripta. 2002;31:201–215.
-- {{cite key="CIT0035" doi="10.1098/rstb.2007.2241" pmid="18192183" label="[35]" text="[35]"}}  (2008). Giribet G. Assembling the lophotrochozoan (=spiralian) tree of life. Philos Trans Royal Soc B. 2008;363:1513–1522.
-- {{cite key="CIT0036" doi="10.1098/rspb.2009.0896" pmid="19759036" label="[36]" text="[36]"}}  (2009). Hejnol A, Obst M, Stamatakis A, et al. Assessing the root of bilaterian animals with scalable phylogenomic methods. Proc R Soc B. 2009;276:4261–4270.
-- {{cite key="CIT0037" label="[37]" text="[37]"}}  (2014). Dunn CW, Giribet G, Edgecombe GD, et al. Animal phylogeny and its evolutionary implications. Annu Rev Ecol Evol Syst. 2014;45:371–395.
-- {{cite key="CIT0038" doi="10.1038/nature16520" pmid="26842059" label="[38]" text="[38]"}}  (2016). Cannon JT, Vellutini BC, Smith J III, et al. Xenacoelomorpha is the sister group to Nephrozoa. Nature. 2016;530:89–93.
-- {{cite key="CIT0039" doi="10.1371/journal.pone.0005502" pmid="19430533" label="[39]" text="[39]"}}  (2009). Egger B, Steinke D, Tarui H, et al. To be or not to be a flatworm: the Acoel controversy. PLoS ONE. 2009;4(5):e5502.
-- {{cite key="CIT0040" doi="10.1016/j.cub.2009.02.045" pmid="19368867" label="[40]" text="[40]"}}  (2009). Bouriat SJ, Hejnol A. Acoels. Curr Biol. 2009;19:R279–R280.
-- {{cite key="CIT0041" doi="10.1186/1471-213X-9-69" pmid="20017953" label="[41]" text="[41]"}}  (2009). De Mulder K, Kuales G, Willems M, et al. Characterization of the stem cell system of the acoel Isodiametra pulchra. BMC Devel Biol. 2009;9:69.
-- {{cite key="CIT0042" doi="10.1186/1742-9994-10-64" pmid="24160844" label="[42]" text="[42]"}}  (2013). Perea-Atienza E, Botta M, Salvenmoser W, et al. Posterior regeneration in Isodiametra pulchra (Acoela, Acoelomorpha). Front Zool. 2013;10:64.
-- {{cite key="CIT0043" doi="10.1126/science.aau6173" pmid="30872491" label="[43]" text="[43]"}}  (2019). Gehrke AR, Neverett E, Luo Y-J, et al. Acoel genome reveals the regulatory landscape of whole-body regeneration. Science. 2019;363:eaau6173.
-- {{cite key="CIT0044" doi="10.1038/s41467-017-01148-5" pmid="29084955" label="[44]" text="[44]"}}  (2017). Raz AA, Srivastava M, Salvamoser R, et al. Acoel regeneration mechanisms indicate an ancient role for muscle in regenerative patterning. Nat Comms. 2017;8:1260.
-- {{cite key="CIT0045" doi="10.1016/j.cub.2014.03.042" pmid="24768051" label="[45]" text="[45]"}}  (2014). Srivastava M, Mazza-Curll KL, van Wolfswinkel JC, et al. Whole-body acoel regeneration is controlled by Wnt and Bmp-Admp signaling. Curr Biol. 2014;24:1107–1113.
-- {{cite key="CIT0046" doi="10.1007/978-3-7091-1871-9_3" label="[46]" text="[46]"}}  (2015). Adell T, Martín-Durán JM, Saló E, et al. Platyhelminthes. In: Wanninger A, editor. Evolutionary developmental biology of invertebrates 2: lophotrochozoa (Spiralia). Wein: Springer; 2015. p. 21–40. DOI: 10.1007/978-3-7091-1871-9_3
-- {{cite key="CIT0047" doi="10.1007/978-3-7091-1862-7_9" label="[47]" text="[47]"}}  (2015). Hejnol A. Acoelomorpha and Xenoturbellida. In: Wanninger A, editor. Evolutionary developmental biology of invertebrates 1: introduction, non-bilateria, acoelomorpha, xenoturbellida, chaetognatha. Wein: Springer; 2015. p. 203–214. DOI: 10.10
-- {{cite key="CIT0048" doi="10.1016/j.arr.2014.05.003" pmid="24910306" label="[48]" text="[48]"}}  (2014). Petralia RS, Mattson MP, Yao PJ. Aging and longevity in the simplest animals and the quest for immortality. Ageing Res Rev. 2014;16:66–82.
-- {{cite key="CIT0049" doi="10.1007/978-90-481-2767-2_5" label="[49]" text="[49]"}}  (2009). Sköld HN, Obst M, Sköld M, et al. Stem cells in asexual reproduction of marine invertebrates. In: Rinkevich B, Matranga V, editors. Stem cells in marine organisms. Berlin: Springer; 2009. p. 105–137. DOI: 10.1007/978-90-481-2767-2_5
-- {{cite key="CIT0050" doi="10.1093/jhered/esq010" pmid="20421322" label="[50]" text="[50]"}}  (2010). Lively CM. A review of Red Queen models for the persistence of obligate sexual reproduction. J Hered. 2010;101:S13–S20.
-- {{cite key="CIT0051" label="[51]" text="[51]"}}  (2008). Maldonado M, Riesgo A. Reproduction in the phylum Porifera: a synoptic overview. Treb Soc Catalana Biol. 2008;59:29–49.
-- {{cite key="CIT0052" doi="10.1016/j.semcdb.2009.09.008" pmid="19761866" label="[52]" text="[52]"}}  (2009). Watanabe H, Hoang VT, Mättner R, et al. Immortality and the base of multicellular life: lessons from cnidarian stem cells. Sem Cell Devel Biol. 2009;20:1114–1125.
-- {{cite key="CIT0053" doi="10.1186/2041-9139-4-2" pmid="23294912" label="[53]" text="[53]"}}  (2013). Solana J. Closing the circle of germline and stem cells: the primordial stem cell hypothesis. EvoDevo. 2013;4:2.
-- {{cite key="CIT0054" doi="10.1007/978-1-4939-7802-1_3" pmid="29916156" label="[54]" text="[54]"}}  (2018). Vila-Farré M, Rink JC. The ecology of freshwater planarians. In: Rink JC, editor. Planarian regeneration: methods and protocols. New York (NY): Humana; 2018. p. 173–205. DOI: 10.1007/978-1-4939-7802-1_3
-- {{cite key="CIT0055" doi="10.1093/icb/43.2.242" pmid="21680428" label="[55]" text="[55]"}}  (2003). Hoshi M, Kobayashi K, Arioka S, et al. Switch from asexual to sexual reproduction in the planarian Dugesia ryukyuensis. Integr Comp Biol. 2003;43:242–246.
-- {{cite key="CIT0056" label="[56]" text="[56]"}}  (1999). Kobayashi K, Koyanagi R, Matsumoto M, et al. Switching from asexual to sexual reproduction in the planarian Dugesia ryukyuensis: bioassay system and basic description of sexualizing process. Zool Sci. 1999;16:291–298.
-- {{cite key="CIT0057" label="[57]" text="[57]"}}  (2018). Fields C, Levin M. Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity. Evol Biol. 2018;45:237–247.
-- {{cite key="CIT0058" doi="10.1038/nrg759" pmid="11972158" label="[58]" text="[58]"}}  (2002). Newmark PA, Sánchez Alvarado A. Not your father’s planarian: a classic model enters the era of functional genomics. Nat Rev Genet. 2002;3:210–219.
-- {{cite key="CIT0059" doi="10.1073/pnas.1700762114" pmid="28973880" label="[59]" text="[59]"}}  (2017). Malinowski PT, Cochet-Escartin O, Kaj KJ, et al. Mechanics dictate where and how freshwater planarians fission. Proc Natl Acad Sci USA. 2017;114:10888–10893.
-- {{cite key="CIT0060" doi="10.1038/s41586-019-1478-7" pmid="31413361" label="[60]" text="[60]"}}  (2019). Arnold CP, Bentham-Pyle BW, Lange JJ, et al. Wnt and TGFβ coordinate growth and patterning to regulate size-dependent behaviour. Nature. 2019;572:655–659.
-- {{cite key="CIT0061" doi="10.1371/journal.pcbi.1002481" pmid="22570595" label="[61]" text="[61]"}}  (2012). Lobo D, Beane WS, Levin M. Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comp Biol. 2012;8:ee1002481.
-- {{cite key="CIT0062" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="[62]" text="[62]"}}  (2015). Lobo D, Levin M. Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration. PLoS Comp Biol. 2015;11:e1004295.
-- {{cite key="CIT0063" doi="10.1002/reg2.56" pmid="27606065" label="[63]" text="[63]"}}  (2016). Owlarn S, Bartscherer K. Go ahead, grow a head! A planarian’s guide to anterior regeneration. Regeneration. 2016;3:139–155.
-- {{cite key="CIT0064" doi="10.1126/science.1202143" pmid="21566195" label="[64]" text="[64]"}}  (2011). Petersen CP, Reddien PW. Polarized notum activation at wounds inhibits Wnt function to promote planarian head regeneration. Science. 2011;332:852–855.
-- {{cite key="CIT0065" doi="10.1371/journal.pcbi.1006904" pmid="30990801" label="[65]" text="[65]"}}  (2019). Pietak A, Bischof J, LaPalme J, et al. Neural control of body-plan axis in regenerating planaria. PLoS Comp Biol. 2019;15:e1006904.
-- {{cite key="CIT0066" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="[66]" text="[66]"}}  (2019). Durant F, Bischof J, Fields C, et al. The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity. Biophys J. 2019;116:948–961.
-- {{cite key="CIT0067" doi="10.1073/pnas.0907464106" pmid="20018728" label="[67]" text="[67]"}}  (2009). Yazawa S, Umesono Y, Hayashi T, et al. Planarian Hedgehog/Patched establishes anterior-posterior polarity by regulating Wnt signaling. Proc Natl Acad Sci USA. 2009;106:22329–22334.
-- {{cite key="CIT0068" doi="10.1242/dev.101345" pmid="24700819" label="[68]" text="[68]"}}  (2014). Fraguas S, Barberán S, Iglesias M, et al. egr-4, a target of EGFR signaling, is required for the formation of the brain primordia and head regeneration in planarians. Development. 2014;141:1835–1847.
-- {{cite key="CIT0069" doi="10.1016/j.ydbio.2011.07.013" pmid="21806978" label="[69]" text="[69]"}}  (2011). Iglesias M, Almuedo-Castillo M, Aboobaker AA, et al. Early planarian brain regeneration is independent of blastema polarity mediated by the Wnt/β-catenin pathway. Devel Biol. 2011;358:68–78.
-- {{cite key="CIT0070" doi="10.1126/science.1150029" pmid="18063757" label="[70]" text="[70]"}}  (2008). Gurley KA, Rink JC, Sánchez Alvarado A. Beta-catenin defines head versus tail identity during planarian regeneration and homeostasis. Science. 2008;319:323–327.
-- {{cite key="CIT0071" doi="10.1126/science.1149943" pmid="18063755" label="[71]" text="[71]"}}  (2008). Petersen CP, Reddien PW. Smed-betacatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science. 2008;319:327–330.
-- {{cite key="CIT0072" doi="10.1101/815688" pmid="32882234" label="[72]" text="[72]"}}  (2019). Bischof J, Day ME, Miller KA, et al. Nervous system and tissue polarity dynamically adapt to new morphologies in planaria. Preprint bioRXiv:815688. 2019. DOI: 10.1101/815688
-- {{cite key="CIT0073" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="[73]" text="[73]"}}  (2017). Durant F, Morokuma J, Fields C, et al. Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys J. 2017;112:2231–2243.
-- {{cite key="CIT0074" doi="10.1016/j.ydbio.2009.10.033" pmid="19878663" label="[74]" text="[74]"}}  (2010). Sikes JM, Bely AE. Making heads from tails: development of a reversed anterior-posterior axis during budding in an acoel. Devel Biol. 2010;338:86–97.
-- {{cite key="CIT0075" pmid="9032017" label="[75]" text="[75]"}}  (1996). Müller WA. Head formation at the basal end and mirror-image pattern duplication in Hydra vulgaris. Int J Devel Biol. 1996;40: 1119–1141. PMID: 9032017.
-- {{cite key="CIT0076" doi="10.1016/j.bpj.2019.09.007" pmid="31570230" label="[76]" text="[76]"}}  (2019). Braun E, Ori H. Electric-induced reversal of morphogenesis in Hydra. Biophys J. 2019;117:1514–1523.
-- {{cite key="CIT0077" doi="10.1007/978-4-431-56469-0_3" label="[77]" text="[77]"}}  (2017). Watanable H. Back through time: how cnidarians and basal metazoans shed light on ancient nervous systems. In: Shigeno S, et al., editor. brain evolution by design, diversity and commonality in animals. Tokyo: Springer; 2017. p. 45–75. DOI:
-- {{cite key="CIT0078" doi="10.1007/978-1-4939-7802-1_1" pmid="29916154" label="[78]" text="[78]"}}  (2018). Sluys R, Riutort M. Planarian diversity and phylogeny. In: Rink JC, editor. Planarian regeneration: methods and protocols (Methods in Molecular Biology). Vol. 1774. New York (NY): Springer; 2018. p. 1–56.
-- {{cite key="CIT0079" doi="10.1016/j.cub.2017.11.008" pmid="29199080" label="[79]" text="[79]"}}  (2017). Feuda R, Dohrmann M, Pett W, et al. Improved modeling of compositional heterogeneity supports sponges as sister to all other animals. Curr Biol. 2017;37:3864–3870.
-- {{cite key="CIT0080" doi="10.1016/j.cub.2017.02.031" pmid="28318975" label="[80]" text="[80]"}}  (2017). Simion P, Philippe H, Baurain D, et al. A large and consistent phylogenomic dataset supports sponges as the sister group to all other animals. Curr Biol. 2017;27:958–967.
-- {{cite key="CIT0081" doi="10.1038/s41559-017-0331-3" pmid="28993654" label="[81]" text="[81]"}}  (2017). Whelan NV, Kocot KM, Moroz TP, et al. Ctenophore relationships and their placement as the sister group to all other animals. Nat Evol Ecol. 2017;1:1737–1746.
-- {{cite key="CIT0082" doi="10.1007/978-94-017-9642-2_9" label="[82]" text="[82]"}}  (2015). Hanschen ER, Shelton DE, Michod RE. Evolutionary transitions in individuality and recent models of multicellularity. In: Ruiz-Trillo I, Nedelcu AM, editors. Evolutionary transitions to multicellular life. Dordrecht: Springer; 2015. p. 165–1
-- {{cite key="CIT0083" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[83]" text="[83]"}}  (2019). Fields C, Levin M. Somatic multicellularity as a satisficing solution to the prediction-error minimization problem. Commun Integr Biol
-2019;12:119–132.
-- {{cite key="CIT0084" doi="10.1042/bj2490903" pmid="3355503" label="[84]" text="[84]"}}  (1988). Morris HR, Masento MS, Taylor GW, et al. Structure elucidation of two differentiation inducing factors (DIF-2 and DIF-3) from the cellular slime mould Dictyostelium discoideum. Biochem J. 1988;249:903–906.
-- {{cite key="CIT0085" doi="10.1038/328811a0" pmid="3627228" label="[85]" text="[85]"}}  (1987). Morris HR, Taylor GW, Masento MS, et al. Chemical structure of the morphogen differentiation inducing factor from Dictyostelium discoideum. Nature. 1987;328:811–814.
-- {{cite key="CIT0086" doi="10.1152/physiol.00027.2019" pmid="31799909" label="[86]" text="[86]"}}  (2020). Fields C, Bischof J, Levin M. Morphological coordination: a common ancestral function unifying neural and non-neural signaling. Physiology. 2020;35:16–30.
-- {{cite key="CIT0087" doi="10.1098/rstb.2015.0041" pmid="26598724" label="[87]" text="[87]"}}  (2016). Moroz LL, Kohn AB. Independent origins of neurons and synapses: insights from ctenophores. Philos Trans R Soc Lond B. 2016;371:20150041.
-- {{cite key="CIT0088" doi="10.1080/19420889.2018.1433440" pmid="29497473" label="[88]" text="[88]"}}  (2018). Herrera-Rincon C, Levin M. Booting up the organism during development: prebehavioral functions of the vertebrate brain in guiding body morphogenesis. Commun Integr Biol. 2018;11:e1433440.
-- {{cite key="CIT0089" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="[89]" text="[89]"}}  (2017). Herrera-Rincon C, Pai VP, Moran KM, et al. The brain is required for normal muscle and nerve patterning during early Xenopus development. Nat Commun. 2017;8:587.
-- {{cite key="CIT0090" doi="10.1016/j.cub.2017.11.042" pmid="29408263" label="[90]" text="[90]"}}  (2017). Schierwater B, DeSalle R. Placozoa. Curr Biol. 2017;28:R97–R98.
-- {{cite key="CIT0091" label="[91]" text="[91]"}}  (2010). Nickel M. Evolutionary emergence of synaptic nervous systems: what can we learn from the non-synaptic, nerveless Porifera?
-Invert Biol. 2010;129:1–16.
-- {{cite key="CIT0092" doi="10.1016/j.tins.2012.08.003" pmid="22989534" label="[92]" text="[92]"}}  (2012). Kumar A, Brockes JP. Nerve dependence in tissue, organ, and appendage regeneration. Trends Neurosci. 2012;35:691–699.
-- {{cite key="CIT0093" doi="10.1016/j.ccell.2017.02.005" pmid="28292437" label="[93]" text="[93]"}}  (2017). Boilly B, Faulkner S, Jobling P, et al. Nerve dependence: from regeneration to cancer. Cancer Cell. 2017;31:342–354.
-- {{cite key="CIT0094" doi="10.1186/s13046-018-0674-x" pmid="29334991" label="[94]" text="[94]"}}  (2018). Kuol N, Stojanovska L, Apostolopoulos V, et al. Role of the nervous system in cancer metastasis. J Exp Clin Cancer Res. 2018;37:5.
-- {{cite key="CIT0095" label="[95]" text="[95]"}}  (1967). Pawlowski A, Weddell G. Induction of tumors in denervated skin. Nature. 1967;213:1234–1236.
+- {{cite key="CIT0001" doi="10.1111/j.1525-142X.2008.00231.x" pmid="18315817" label="[1]" text="[1]"}}
+- {{cite key="CIT0002" doi="10.1111/j.1440-169X.2009.01162.x" pmid="20078651" label="[2]" text="[2]"}}
+- {{cite key="CIT0003" doi="10.1098/rstb.2015.0286" pmid="26554050" label="[3]" text="[3]"}}
+- {{cite key="CIT0004" doi="10.1038/ismej.2017.19" pmid="28362723" label="[4]" text="[4]"}}
+- {{cite key="CIT0005" doi="10.1016/j.cub.2004.12.016" pmid="15649348" label="[5]" text="[5]"}}
+- {{cite key="CIT0006" doi="10.1007/s00427-012-0399-3" pmid="22543423" label="[6]" text="[6]"}}
+- {{cite key="CIT0007" doi="10.1016/j.gde.2016.06.017" pmid="27420173" label="[7]" text="[7]"}}
+- {{cite key="CIT0008" doi="10.15252/embr.201643795" pmid="28747491" label="[8]" text="[8]"}}
+- {{cite key="CIT0010" label="[10]" text="[10]"}}
+- {{cite key="CIT0011" doi="10.1002/wdev.82" pmid="23799578" label="[11]" text="[11]"}}
+- {{cite key="CIT0012" doi="10.1007/978-1-4939-7802-1_2" pmid="29916155" label="[12]" text="[12]"}}
+- {{cite key="CIT0013" doi="10.1007/978-94-017-9642-2_20" label="[13]" text="[13]"}}
+- {{cite key="CIT0016" doi="10.1007/978-94-017-9642-2_3" label="[16]" text="[16]"}}
+- {{cite key="CIT0017" doi="10.1016/j.devcel.2016.08.011" pmid="27676437" label="[17]" text="[17]"}}
+- {{cite key="CIT0019" doi="10.1016/j.cell.2009.11.035" pmid="20005801" label="[19]" text="[19]"}}
+- {{cite key="CIT0020" doi="10.1016/j.celrep.2015.02.035" pmid="25772352" label="[20]" text="[20]"}}
+- {{cite key="CIT0023" doi="10.1073/pnas.1701607114" pmid="28652368" label="[23]" text="[23]"}}
+- {{cite key="CIT0024" label="[24]" text="[24]"}}
+- {{cite key="CIT0025" doi="10.1016/j.cub.2009.04.006" pmid="19549490" label="[25]" text="[25]"}}
+- {{cite key="CIT0026" doi="10.1098/rstb.2015.0039" pmid="26598722" label="[26]" text="[26]"}}
+- {{cite key="CIT0028" label="[28]" text="[28]"}}
+- {{cite key="CIT0029" doi="10.1186/2041-9139-3-10" pmid="22594622" label="[29]" text="[29]"}}
+- {{cite key="CIT0030" doi="10.1126/science.1142024" pmid="17615357" label="[30]" text="[30]"}}
+- {{cite key="CIT0031" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" label="[31]" text="[31]"}}
+- {{cite key="CIT0032" doi="10.1242/dev.020289" pmid="18287199" label="[32]" text="[32]"}}
+- {{cite key="CIT0015" doi="10.1038/nrg.2017.21" pmid="28479598" label="[15]" text="[15]"}}
+- {{cite key="CIT0033" doi="10.1098/rstb.2015.0036" pmid="26554036" label="[33]" text="[33]"}}
+- {{cite key="CIT0034" label="[34]" text="[34]"}}
+- {{cite key="CIT0038" doi="10.1038/nature16520" pmid="26842059" label="[38]" text="[38]"}}
+- {{cite key="CIT0039" doi="10.1371/journal.pone.0005502" pmid="19430533" label="[39]" text="[39]"}}
+- {{cite key="CIT0018" doi="10.1016/j.devcel.2009.07.024" pmid="19686678" label="[18]" text="[18]"}}
+- {{cite key="CIT0040" doi="10.1016/j.cub.2009.02.045" pmid="19368867" label="[40]" text="[40]"}}
+- {{cite key="CIT0041" doi="10.1186/1471-213X-9-69" pmid="20017953" label="[41]" text="[41]"}}
+- {{cite key="CIT0042" doi="10.1186/1742-9994-10-64" pmid="24160844" label="[42]" text="[42]"}}
+- {{cite key="CIT0043" doi="10.1126/science.aau6173" pmid="30872491" label="[43]" text="[43]"}}
+- {{cite key="CIT0045" doi="10.1016/j.cub.2014.03.042" pmid="24768051" label="[45]" text="[45]"}}
+- {{cite key="CIT0046" doi="10.1007/978-3-7091-1871-9_3" label="[46]" text="[46]"}}
+- {{cite key="CIT0047" doi="10.1007/978-3-7091-1862-7_9" label="[47]" text="[47]"}}
+- {{cite key="CIT0048" doi="10.1016/j.arr.2014.05.003" pmid="24910306" label="[48]" text="[48]"}}
+- {{cite key="CIT0049" doi="10.1007/978-90-481-2767-2_5" label="[49]" text="[49]"}}
+- {{cite key="CIT0050" doi="10.1093/jhered/esq010" pmid="20421322" label="[50]" text="[50]"}}
+- {{cite key="CIT0051" label="[51]" text="[51]"}}
+- {{cite key="CIT0052" doi="10.1016/j.semcdb.2009.09.008" pmid="19761866" label="[52]" text="[52]"}}
+- {{cite key="CIT0009" doi="10.1016/j.ydbio.2017.10.010" pmid="29198565" label="[9]" text="[9]"}}
+- {{cite key="CIT0053" doi="10.1186/2041-9139-4-2" pmid="23294912" label="[53]" text="[53]"}}
+- {{cite key="CIT0054" doi="10.1007/978-1-4939-7802-1_3" pmid="29916156" label="[54]" text="[54]"}}
+- {{cite key="CIT0055" doi="10.1093/icb/43.2.242" pmid="21680428" label="[55]" text="[55]"}}
+- {{cite key="CIT0056" label="[56]" text="[56]"}}
+- {{cite key="CIT0057" label="[57]" text="[57]"}}
+- {{cite key="CIT0058" doi="10.1038/nrg759" pmid="11972158" label="[58]" text="[58]"}}
+- {{cite key="CIT0059" doi="10.1073/pnas.1700762114" pmid="28973880" label="[59]" text="[59]"}}
+- {{cite key="CIT0060" doi="10.1038/s41586-019-1478-7" pmid="31413361" label="[60]" text="[60]"}}
+- {{cite key="CIT0061" doi="10.1371/journal.pcbi.1002481" pmid="22570595" label="[61]" text="[61]"}}
+- {{cite key="CIT0062" doi="10.1371/journal.pcbi.1004295" pmid="26042810" label="[62]" text="[62]"}}
+- {{cite key="CIT0065" doi="10.1371/journal.pcbi.1006904" pmid="30990801" label="[65]" text="[65]"}}
+- {{cite key="CIT0066" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" label="[66]" text="[66]"}}
+- {{cite key="CIT0067" doi="10.1073/pnas.0907464106" pmid="20018728" label="[67]" text="[67]"}}
+- {{cite key="CIT0068" doi="10.1242/dev.101345" pmid="24700819" label="[68]" text="[68]"}}
+- {{cite key="CIT0069" doi="10.1016/j.ydbio.2011.07.013" pmid="21806978" label="[69]" text="[69]"}}
+- {{cite key="CIT0014" doi="10.1242/dev.039651" pmid="20179091" label="[14]" text="[14]"}}
+- {{cite key="CIT0070" doi="10.1126/science.1150029" pmid="18063757" label="[70]" text="[70]"}}
+- {{cite key="CIT0071" doi="10.1126/science.1149943" pmid="18063755" label="[71]" text="[71]"}}
+- {{cite key="CIT0072" doi="10.1101/815688" pmid="32882234" label="[72]" text="[72]"}}
+- {{cite key="CIT0073" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" label="[73]" text="[73]"}}
+- {{cite key="CIT0074" doi="10.1016/j.ydbio.2009.10.033" pmid="19878663" label="[74]" text="[74]"}}
+- {{cite key="CIT0075" pmid="9032017" label="[75]" text="[75]"}}
+- {{cite key="CIT0076" doi="10.1016/j.bpj.2019.09.007" pmid="31570230" label="[76]" text="[76]"}}
+- {{cite key="CIT0077" doi="10.1007/978-4-431-56469-0_3" label="[77]" text="[77]"}}
+- {{cite key="CIT0078" doi="10.1007/978-1-4939-7802-1_1" pmid="29916154" label="[78]" text="[78]"}}
+- {{cite key="CIT0079" doi="10.1016/j.cub.2017.11.008" pmid="29199080" label="[79]" text="[79]"}}
+- {{cite key="CIT0081" doi="10.1038/s41559-017-0331-3" pmid="28993654" label="[81]" text="[81]"}}
+- {{cite key="CIT0082" doi="10.1007/978-94-017-9642-2_9" label="[82]" text="[82]"}}
+- {{cite key="CIT0083" doi="10.1080/19420889.2019.1643666" pmid="31413788" label="[83]" text="[83]"}}
+- {{cite key="CIT0084" doi="10.1042/bj2490903" pmid="3355503" label="[84]" text="[84]"}}
+- {{cite key="CIT0085" doi="10.1038/328811a0" pmid="3627228" label="[85]" text="[85]"}}
+- {{cite key="CIT0086" doi="10.1152/physiol.00027.2019" pmid="31799909" label="[86]" text="[86]"}}
+- {{cite key="CIT0087" doi="10.1098/rstb.2015.0041" pmid="26598724" label="[87]" text="[87]"}}
+- {{cite key="CIT0088" doi="10.1080/19420889.2018.1433440" pmid="29497473" label="[88]" text="[88]"}}
+- {{cite key="CIT0089" doi="10.1038/s41467-017-00597-2" pmid="28943634" label="[89]" text="[89]"}}
+- {{cite key="CIT0090" doi="10.1016/j.cub.2017.11.042" pmid="29408263" label="[90]" text="[90]"}}
+- {{cite key="CIT0091" label="[91]" text="[91]"}}
+- {{cite key="CIT0092" doi="10.1016/j.tins.2012.08.003" pmid="22989534" label="[92]" text="[92]"}}
+- {{cite key="CIT0093" doi="10.1016/j.ccell.2017.02.005" pmid="28292437" label="[93]" text="[93]"}}
+- {{cite key="CIT0095" label="[95]" text="[95]"}}
+- {{cite key="CIT0021" doi="10.1126/science.aar8384" pmid="30262503" label="[21]" text="[21]"}}
+- {{cite key="CIT0022" doi="10.1002/wdev.222" pmid="26894563" label="[22]" text="[22]"}}
+- {{cite key="CIT0027" doi="10.1016/j.cub.2015.08.001" pmid="26394095" label="[27]" text="[27]"}}
+- {{cite key="CIT0035" doi="10.1098/rstb.2007.2241" pmid="18192183" label="[35]" text="[35]"}}
+- {{cite key="CIT0036" doi="10.1098/rspb.2009.0896" pmid="19759036" label="[36]" text="[36]"}}
+- {{cite key="CIT0037" label="[37]" text="[37]"}}
+- {{cite key="CIT0044" doi="10.1038/s41467-017-01148-5" pmid="29084955" label="[44]" text="[44]"}}
+- {{cite key="CIT0063" doi="10.1002/reg2.56" pmid="27606065" label="[63]" text="[63]"}}
+- {{cite key="CIT0064" doi="10.1126/science.1202143" pmid="21566195" label="[64]" text="[64]"}}
+- {{cite key="CIT0080" doi="10.1016/j.cub.2017.02.031" pmid="28318975" label="[80]" text="[80]"}}
+- {{cite key="CIT0094" doi="10.1186/s13046-018-0674-x" pmid="29334991" label="[94]" text="[94]"}}

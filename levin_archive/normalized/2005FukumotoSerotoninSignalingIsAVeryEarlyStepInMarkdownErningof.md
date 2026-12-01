@@ -3,7 +3,7 @@ title: "Serotonin Signaling Is a Very Early Step in Patterning of the Left-Right
 year: "2005"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2005FukumotoSerotoninSignalingIsAVeryEarlyStepInPatterningOf.md"
+source_path: "levin_archive/papers/2005FukumotoSerotoninSignalingIsAVeryEarlyStepInPatterningOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

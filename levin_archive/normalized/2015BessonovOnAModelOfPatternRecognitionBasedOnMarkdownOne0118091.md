@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2015BessonovOnAModelOfPatternRecognitionBased
 quality: "ok"
 quality_reasons: ""
 ---
+
 # On a model of pattern recognition based on cell memory , PLoS One , 10(2): e0118091
 
 ## Abstract

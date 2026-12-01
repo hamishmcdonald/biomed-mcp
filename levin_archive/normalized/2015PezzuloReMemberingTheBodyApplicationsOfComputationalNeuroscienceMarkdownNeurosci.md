@@ -3,7 +3,7 @@ title: "Re-Membering the Body: applications of computational neuroscience to the
 year: "2015"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2015PezzuloReMemberingTheBodyApplicationsOfComputationalNeurosci.md"
+source_path: "levin_archive/papers/2015PezzuloReMemberingTheBodyApplicationsOfComputationalNeurosci.md"
 quality: "ok"
 quality_reasons: ""
 ---

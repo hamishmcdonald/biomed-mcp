@@ -3,7 +3,7 @@ title: "Modeling regenerative processes with Membrane Computing , Information Sc
 year: "2017"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2017GarciaQuismondoModelingRegenerativeProcessesWithMembraneComputingInfo.pdf"
+source_path: "levin_archive/papers/2017GarciaQuismondoModelingRegenerativeProcessesWithMembraneComputingInfo.pdf"
 pages: 21
 content_suspect: false
 quality: "ok"

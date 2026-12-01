@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2019ManickaModelingSomaticComputationWithNonN
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Modeling somatic computation with non-neural bioelectric networks , Scientific Reports , 9: 18612
 
 ## Abstract

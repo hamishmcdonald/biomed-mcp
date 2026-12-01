@@ -3,7 +3,7 @@ title: "Membrane potential depolarization causes alterations in neuron arrangeme
 year: "2015"
 doi: "10.1002/brb3.295/abstract"
 source_format: "xml"
-source_path: "levin_archive\papers\2015ZkucurMembranePotentialDepolarizationCausesAlterationsInNeur.xml"
+source_path: "levin_archive/papers/2015ZkucurMembranePotentialDepolarizationCausesAlterationsInNeur.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Optogenetics in Developmental Biology: using light to control ion flux-d
 year: "2014"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2014AdamsOptogeneticsInDevelopmentalBiologyUsingLightToControl.md"
+source_path: "levin_archive/papers/2014AdamsOptogeneticsInDevelopmentalBiologyUsingLightToControl.md"
 quality: "ok"
 quality_reasons: ""
 ---

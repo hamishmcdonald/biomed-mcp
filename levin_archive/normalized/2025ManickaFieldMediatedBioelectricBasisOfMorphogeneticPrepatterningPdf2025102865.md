@@ -3,7 +3,7 @@ title: "Field-mediated bioelectric basis of morphogenetic prepatterning"
 year: "2025"
 doi: "10.1016/j.xcrp.2025.102865"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025ManickaFieldMediatedBioelectricBasisOfMorphogeneticPrepattern.pdf"
+source_path: "levin_archive/papers/2025ManickaFieldMediatedBioelectricBasisOfMorphogeneticPrepattern.pdf"
 pages: 34
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Optical Estimation of Bioelectric Patterns in Living Embryos"
 year: "2024"
 doi: "10.1007/978-1-0716-3577-3_6"
 source_format: "pdf"
-source_path: "levin_archive\papers\2024McmillenOpticalEstimationOfBioelectricPatternsInLivingEmbryos.pdf"
+source_path: "levin_archive/papers/2024McmillenOpticalEstimationOfBioelectricPatternsInLivingEmbryos.pdf"
 pages: 6
 content_suspect: false
 quality: "ok"

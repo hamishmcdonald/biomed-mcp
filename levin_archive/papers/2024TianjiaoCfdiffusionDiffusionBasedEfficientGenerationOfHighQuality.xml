@@ -1,0 +1,1994 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Brief Bioinform</journal-id><journal-id journal-id-type="iso-abbrev">Brief Bioinform</journal-id><journal-id journal-id-type="pmc-domain-id">721</journal-id><journal-id journal-id-type="pmc-domain">bib</journal-id><journal-id journal-id-type="nlm-id">100912837</journal-id><journal-id journal-id-type="publisher-id">bib</journal-id><journal-title-group><journal-title>Briefings in Bioinformatics</journal-title></journal-title-group><issn pub-type="ppub">1467-5463</issn><issn pub-type="epub">1477-4054</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11846686</article-id><article-id pub-id-type="pmcid-ver">PMC11846686.1</article-id><article-id pub-id-type="pmcaid">11846686</article-id><article-id pub-id-type="pmcaiid">11846686</article-id><article-id pub-id-type="pmid">39987461</article-id><article-id pub-id-type="doi">10.1093/bib/bbaf071</article-id><article-id pub-id-type="publisher-id">bbaf071</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Problem Solving Protocol</subject></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/SCI01060</subject></subj-group></article-categories><title-group><article-title>cfDiffusion: diffusion-based efficient generation of high quality scRNA-seq data with classifier-free guidance</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9807-8620</contrib-id><name name-style="western"><surname>Zhang</surname><given-names initials="T">Tianjiao</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-6754-7109</contrib-id><name name-style="western"><surname>Zhao</surname><given-names initials="Z">Zhongqian</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ren</surname><given-names initials="J">Jixiang</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Z">Ziheng</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="H">Hongfei</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="G">Guohua</given-names></name><aff>
+<institution>College of Computer and Control Engineering, Northeast Forestry University</institution>, <addr-line>No. 26, Hexing Road, Xiangfang District, Harbin 150040</addr-line>, <country country="CN">China</country></aff><aff>
+<institution>Faculty of Computing, Harbin Institute of Technology</institution>, <addr-line>No. 92 Xidazhi Street, Nangang District, Harbin 150001</addr-line>, <country country="CN">China</country></aff><xref rid="cor1" ref-type="corresp"/></contrib></contrib-group><author-notes><corresp id="cor1">Corresponding author. College of Computer and Control Engineering, Northeast Forestry University, No. 26, Hexing Road, Xiangfang District, Harbin 150040, China. E-mail: <email>ghwang@nefu.edu.cn</email></corresp></author-notes><pub-date pub-type="collection"><month>1</month><year>2025</year></pub-date><pub-date pub-type="epub" iso-8601-date="2025-02-23"><day>23</day><month>2</month><year>2025</year></pub-date><volume>26</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">475602</issue-id><elocation-id>bbaf071</elocation-id><history><date date-type="received"><day>17</day><month>11</month><year>2024</year></date><date date-type="rev-recd"><day>23</day><month>1</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>2</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>23</day><month>02</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>23</day><month>02</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-02-26 06:25:32.987"><day>26</day><month>02</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2025. Published by Oxford University Press.</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="bbaf071.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bbaf071.pdf"/><abstract><title>Abstract</title><p>Single-cell RNA sequencing (scRNA-seq) technology provides a powerful means to measure gene expression at the individual cell level, thereby uncovering the intricate cellular heterogeneity that underlies various biological processes, including embryonic development, tumor metastasis, and microbial reproduction. However, the variable amounts of data generated across different cell types within tissues can compromise the accuracy of downstream analyses. Traditional approaches for generating scRNA-seq simulation data often rely on predefined data distributions, which can negatively impact the quality of the simulated data. Furthermore, these methods typically focus on simulating single-attribute cells, necessitating substantial additional data for the simulation of multi-attribute cells, which can lead to increased training times. To address these limitations, we propose cfDiffusion, a novel method grounded in diffusion models that incorporates Classifier-Free Guidance and a high-level feature caching mechanism. By leveraging Classifier-Free Guidance, cfDiffusion significantly reduces the training costs associated with model development compared to traditional Classifier Guidance methods. The integration of a caching mechanism further enhances efficiency by shortening inference times. While the inference duration of cfDiffusion remains longer than that of scDiffusion, it exhibits superior expressiveness and efficiency in generating multi-attribute single-cell data. Evaluated across datasets from multiple sequencing platforms, cfDiffusion consistently outperforms state-of-the-art models across various performance metrics. Additionally, cfDiffusion enables the simulation of single-cell data along a pseudo-time scale, facilitating advanced analyses such as tracking cell differentiation, investigating intercellular communication, and elucidating cellular heterogeneity.</p></abstract><kwd-group><kwd>scRNA-seq</kwd><kwd>data simulation</kwd><kwd>diffusion model</kwd><kwd>autoencoder</kwd></kwd-group><funding-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Science Foundation for Distinguished Young Scholars of China</institution></institution-wrap>
+</funding-source><award-id>62225109</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Heilongjiang Province, China</institution></institution-wrap>
+</funding-source><award-id>LH2024F003</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="DOI">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>62172087</award-id><award-id>62473094</award-id></award-group></funding-group><counts><page-count count="14"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec3"><title>Introduction</title><p>Single-cell RNA sequencing (scRNA-seq) has revolutionized traditional gene expression analysis, enabling high-throughput, comprehensive characterization of individual cell transcriptomes. Research utilizing scRNA-seq data plays a crucial role in various aspects. scRNA-seq aids in identifying and characterizing different cell types within heterogeneous cell populations [<xref rid="ref1" ref-type="bibr">1</xref>, <xref rid="ref2" ref-type="bibr">2</xref>], recognizing cancer cell heterogeneity [<xref rid="ref3" ref-type="bibr">3</xref>] and developing personalized therapies [<xref rid="ref4" ref-type="bibr">4</xref>], understanding the complexity of immune cell populations and their responses to stimuli [<xref rid="ref5" ref-type="bibr">5</xref>], dissecting stem cell differentiation and regulation, discovering stem cell markers, and deeply comprehending the regulatory networks controlling gene expression [<xref rid="ref29" ref-type="bibr">6</xref>].</p><p>In downstream analyses of scRNA-seq data, sufficient high-quality scRNA-seq data aids researchers in drawing relatively accurate conclusions. However, factors such as the high cost of sequencing, low measurement accuracy of rare cell types, and data privacy concerns can affect the quantity and quality of sequencing data, potentially impacting the accuracy of subsequent analyses. To address this issue, researchers can conduct multiple experiments using different sequencing technologies to collect more samples. This approach not only increases experimental costs but also introduces batch effects when integrating data from different sequencing platforms, which can compromise data quality. Additionally, due to privacy protection and other reasons, it is often challenging for researchers to augment existing data.</p><p>In recent years, an increasing number of researchers have proposed various computational methods to generate high-quality scRNA-seq data. These methods include deep learning generative algorithms such as LSH-GAN [<xref rid="ref6" ref-type="bibr">7</xref>], scGAN [<xref rid="ref7" ref-type="bibr">8</xref>], sciGANs [<xref rid="ref8" ref-type="bibr">9</xref>], and scDiffusion [<xref rid="ref9" ref-type="bibr">10</xref>], as well as statistical frameworks like Splatter [<xref rid="ref10" ref-type="bibr">11</xref>], which simulate single-cell samples of specific cell types or subpopulations. These approaches provide different insights into the challenge of obtaining high-dimensional, high-quality scRNA-seq data. However, most statistical methods assume that the distribution of single-cell data follows Gaussian, ZINB [<xref rid="ref11" ref-type="bibr">12</xref>], or other distributions. This assumption lacks robustness and may overlook potential biological significance, as the distribution of single-cell data is usually unknown and assumed distributions may fail to accurately simulate the data. This could lead to biased results, especially when the assumed distribution deviates significantly from the true distribution. Deep generative models can learn the biological patterns of single-cell gene expression and build corresponding models, making it possible to generate realistic scRNA-seq data. VQVAE [<xref rid="ref12" ref-type="bibr">13</xref>] enables efficient inference, making it suitable for large-scale data applications. The discrete latent space and vector quantization process help prevent overfitting, resulting in more generalizable models. However, VQVAE relies on a fixed set of discrete code vectors, which may limit its ability to capture complex distributions. Consequently, models like scVI [<xref rid="ref13" ref-type="bibr">14</xref>], which use VQVAE as the network framework, are not well-suited for generating diverse single-cell gene expression data. Furthermore, scVI assumes that the data follows a Zero-Inflated Negative Binomial (ZINB) distribution; however, the actual distribution of scRNA-seq data is highly complex. Thus, imposing such distributional assumptions on the data is not reasonable. Moreover, since our objective is to enhance the raw data, this approach may introduce additional noise, which could be detrimental to downstream analyses. GANs [<xref rid="ref14" ref-type="bibr">15</xref>] are particularly well-suited for tasks that require the generation of highly realistic and diverse samples, such as image synthesis, data augmentation, or style transfer. For example, scGAN employs deep learning models to learn the nonlinear relationships between genes from different cell samples, then generates realistic scRNA-seq data based on the learned information, achieving impressive results across many evaluation metrics. The adversarial training process involves iteratively updating both networks: the generator improves its ability to produce realistic samples to fool the discriminator, while the discriminator enhances its capability to accurately classify real and fake samples. This competition drives both networks towards convergence, ideally resulting in a generator that produces data indistinguishable from real samples when evaluated by the discriminator. Although GANs can model complex distributions, their training process is often unstable and may suffer from mode collapse, where the generator produces limited diverse data and fails to capture the full diversity of the data distribution. To mitigate this issue, careful design of the GAN network structure, hyperparameter selection, and loss function is required.</p><p>The Diffusion model [<xref rid="ref15" ref-type="bibr">16</xref>] is capable of flexibly generating realistic images, audio, and text, and it is more expressive compared to GANs. It has been applied to large models and various applications such as Stable Diffusion [<xref rid="ref16" ref-type="bibr">17</xref>], Grad-tts [<xref rid="ref17" ref-type="bibr">18</xref>], Diffwave [<xref rid="ref18" ref-type="bibr">19</xref>]. Diffusion is more stable during training and can learn complex data distributions. Single-cell data is not only high-dimensional but also exhibits different distributions across various cell types. Using Diffusion as a framework allows for the autonomous learning of single-cell gene expression data distributions without presupposing any specific probability distribution. This capability effectively generates single-cell data while preserving biological specificity. In gene expression matrices, the dependency between adjacent genes is relatively weak, whereas in images, adjacent pixels have strong dependencies. Therefore, replacing CNNs with MLPs [<xref rid="ref19" ref-type="bibr">20</xref>] can yield better generative results. Although Diffusion shows great potential for generating higher quality images compared to GANs, its slow sampling speed hinders its widespread practical application. Strategies to accelerate model inference primarily focus on model pruning [<xref rid="ref20" ref-type="bibr">21</xref>], model distillation [<xref rid="ref21" ref-type="bibr">22</xref>], and model quantization [<xref rid="ref22" ref-type="bibr">23</xref>]. Model pruning increases efficiency by removing redundant or insignificant weights to reduce model size. However, The search for the optimal pruning rate is difficult because there are risks of over-pruning or under-pruning. Model distillation involves transferring knowledge from a large, complex teacher model to a smaller, simpler student model. The performance of the student model depends heavily on the quality of the teacher model, and training student models through distillation requires high computational costs. Model quantization reduces the precision of model weights and activations to decrease memory usage. However, quantization can lead to underflow or overflow, making it inappropriate for models with very large or very small weights. To overcome these challenges, this study introduces a mechanism for caching high-level features. This ensures the generation quality of single-cell data and operational simplicity while speeding up model inference.</p><p>This study faces two major challenges: ensuring the quality of generated data while accelerating the inference process of Diffusion models without introducing additional training costs, and generating high-quality single-cell gene expression data of specific types without classifier gradient guidance. Ma, et al. [<xref rid="ref23" ref-type="bibr">24</xref>] revealed that the high-level features between consecutive time steps in the reverse process possess similarities, and proposed to save and reuse the high-level features of a certain time step in subsequent time steps under the U-Net [<xref rid="ref24" ref-type="bibr">25</xref>] architecture, with periodic updates of high-level features. This strategy does not incur any additional training costs and significantly improves the efficiency and speed of Diffusion inference. Furthermore, this model adopts the Classifier-free [<xref rid="ref25" ref-type="bibr">26</xref>] principle to guide the Diffusion model to generate high-quality, high-dimensional single-cell gene expression data of specific cell types under multiple or single conditions.</p></sec><sec id="sec4"><title>Materials and methods</title><sec id="sec5"><title>cfDiffusion framework</title><p>The cfDiffusion framework inspired by scDiffusion, consists of two components: an autoencoder (AE) and a Diffusion model, as shown in <xref rid="f1" ref-type="fig">Fig. 1a</xref>. Due to the high-dimensional and sparse nature of gene expression data, we employ an AE to denoise and reduce the dimensionality of the original data. The AE comprises an encoder and a decoder. The encoder maps the input data to a low-dimensional latent representation, while the decoder reconstructs the original data from the latent features. By optimizing the reconstruction loss, the AE can effectively extract the low-dimensional key features that preserve the essential information in the original data. The trained AE encoder is then used to extract features and reduce the dimensionality of the input data. The resulting latent features not only have a lower dimensionality but also encapsulate the critical semantic information of the original data.</p><table-wrap position="anchor" id="TB1" orientation="portrait"><label>Algorithm 1</label><caption><p>Improved U-net implement, given <inline-formula><tex-math notation="LaTeX" id="ineq01">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t,t,y.$\end{document}</tex-math></inline-formula></p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/></colgroup><tbody><tr><td align="left" rowspan="1" colspan="1">Input: class label <inline-formula><tex-math notation="LaTeX" id="ineq02">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$y$\end{document}</tex-math></inline-formula>, embedding <inline-formula><tex-math notation="LaTeX" id="ineq03">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula>, time <inline-formula><tex-math notation="LaTeX" id="ineq04">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t$\end{document}</tex-math></inline-formula>, Chunk size <inline-formula><tex-math notation="LaTeX" id="ineq05">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$n$\end{document}</tex-math></inline-formula><break/>Output: <inline-formula><tex-math notation="LaTeX" id="ineq06">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)$\end{document}</tex-math></inline-formula><break/>Stack stack<inline-formula><tex-math notation="LaTeX" id="ineq07">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\leftarrow \left\{\phi \right\}$\end{document}</tex-math></inline-formula> //Initialize an empty stack<break/><bold>for all</bold>  <inline-formula><tex-math notation="LaTeX" id="ineq08">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$i$\end{document}</tex-math></inline-formula> from <inline-formula><tex-math notation="LaTeX" id="ineq09">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$1$\end{document}</tex-math></inline-formula> to <inline-formula><tex-math notation="LaTeX" id="ineq10">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$n$\end{document}</tex-math></inline-formula>  <bold>do</bold><break/> <inline-formula><tex-math notation="LaTeX" id="ineq11">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t\leftarrow{x}_t\bigodot y+t$\end{document}</tex-math></inline-formula><break/> <bold>if</bold>  <inline-formula><tex-math notation="LaTeX" id="ineq12">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${Chunk}_i$\end{document}</tex-math></inline-formula>  <inline-formula><tex-math notation="LaTeX" id="ineq13">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\in$\end{document}</tex-math></inline-formula> Down sample Chunck:<break/>  put <inline-formula><tex-math notation="LaTeX" id="ineq14">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula> in stack<break/> <bold>else if</bold>  <inline-formula><tex-math notation="LaTeX" id="ineq15">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${Chunk}_i$\end{document}</tex-math></inline-formula>  <inline-formula><tex-math notation="LaTeX" id="ineq16">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\in$\end{document}</tex-math></inline-formula> Up sample Chunk:<break/>   take <inline-formula><tex-math notation="LaTeX" id="ineq17">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_s$\end{document}</tex-math></inline-formula> from the top of stack<break/>   stack pop //Drop the top element<break/>  <inline-formula><tex-math notation="LaTeX" id="ineq18">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t\leftarrow{x}_t+{x}_s$\end{document}</tex-math></inline-formula></td></tr><tr><td align="left" rowspan="1" colspan="1"> <inline-formula><tex-math notation="LaTeX" id="ineq19">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\epsilon = FC\left({x}_t\right)$\end{document}</tex-math></inline-formula>  <break/><bold>return</bold>  <inline-formula><tex-math notation="LaTeX" id="ineq20">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\epsilon$\end{document}</tex-math></inline-formula></td></tr></tbody></table></table-wrap><fig position="float" id="f1" orientation="portrait"><label>Figure 1</label><caption><p>The framework of the cfDiffusion model for generating single-cell gene expression data. (a) The cfDiffusion model framework consists of an encoder, a diffusion model, and a decoder. The encoder extracts important features from gene expression data, the diffusion model progressively adds noise and denoises these features, and the decoder reconstructs the final gene expression data. (b) the diffusion backbone network architecture, designed based on the UNet model, comprises modules <italic toggle="yes">D</italic><sub>1</sub>,<italic toggle="yes">D</italic><sub>2</sub>,<italic toggle="yes">U</italic><sub>1</sub>,<italic toggle="yes">U</italic><sub>2</sub>,<italic toggle="yes">FC</italic><sub>1</sub>,<italic toggle="yes">FC</italic><sub>2</sub>,<italic toggle="yes">mid</italic>, all of which employ MLP (multilayer perceptron). <italic toggle="yes">x<sub>t</sub></italic> represents the feature information at a specific time step. The model accelerates the generation of single-cell gene expression data during inference when the number of skip connection is 3 and the specified caching module is <italic toggle="yes">U</italic><sub>2</sub>. First, the feature information at time step t is cached from module <italic toggle="yes">U</italic><sub>2</sub>. In the subsequent time steps <italic toggle="yes">t-1,t-2,t-3</italic>, the cached feature information is input into module <italic toggle="yes">U<sub>1</sub></italic>, which processes the feature information and then fuses it with the feature information from module <italic toggle="yes">D<sub>1</sub></italic>. Throughout the feature processing process, only modules <italic toggle="yes">D<sub>1</sub>, U<sub>1</sub>, FC<sub>1</sub>, FC<sub>2</sub></italic> are involved, without passing through the gray modules (<italic toggle="yes">D<sub>2</sub>,mid,U<sub>2</sub></italic>). The operation process of time step <italic toggle="yes">t-4</italic> is the same as that of time step <italic toggle="yes">t</italic>, achieving an update of the cached information.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f1.jpg"/></fig><p>In the training of the diffusion model, the latent features extracted by the AE are used as input, along with the corresponding class label information. The diffusion model learns the transformation mapping from noise to the target distribution through an iterative process of adding and removing noise. During this process, the class label information is incorporated through a Classifier-Free mechanism, guiding the generation of the latent features to align more closely with the feature distribution of the target class. Finally, the trained diffusion model can transform random noise into new latent feature representations corresponding to a specified cell type, and the AE decoder can then reconstruct the corresponding gene expression data samples.</p><p>To accelerate the inference process, we introduce a caching mechanism for high-level features, as detailed in the Diffusion Inference Acceleration Section. In summary, the diffusion model is responsible for generating the latent features of the gene expression data, while the AE is responsible for reconstructing the original data from the latent features and extracting the latent features from the original data. The combination of the autoencoder and diffusion architecture enables more efficient training and inference, as well as reduced computational resource requirements. If only the diffusion model was used for data generation, it would have to handle high-dimensional and noisy gene expression data, making the data generation process more challenging and resource-intensive.</p></sec><sec id="sec6"><title>Diffusion overview</title><p>Given a sample <inline-formula><tex-math notation="LaTeX" id="ineq21">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_0\sim q\left(\mathbf{x}\right)$\end{document}</tex-math></inline-formula> from the true data distribution, we gradually add Gaussian noise <inline-formula><tex-math notation="LaTeX" id="ineq22">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\epsilon$\end{document}</tex-math></inline-formula> over <inline-formula><tex-math notation="LaTeX" id="ineq23">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$T$\end{document}</tex-math></inline-formula> continuous time steps, with the size of each time step controlled by <inline-formula><tex-math notation="LaTeX" id="ineq24">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\left\{{\beta}_t\in \left(0,1\right)\right\}}_{t=1}^T$\end{document}</tex-math></inline-formula>, as shown in Equation (<xref rid="deqn01" ref-type="disp-formula">1</xref>):</p><disp-formula id="deqn01">
+<label>(1)</label>
+<tex-math notation="LaTeX" id="DmEquation1">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} q\left({\mathbf{x}}_t|{\mathbf{x}}_{t-1}\right)=\mathcal{N}\left({\mathbf{x}}_t;\sqrt{1-{\beta}_t}{\mathbf{x}}_{t-1},{\beta}_t\mathrm{I}\right)\kern1.25em q\left({\mathbf{x}}_{1:T}|{\mathbf{x}}_0\right)=\prod_{t=1}^Tq\left({\mathbf{x}}_t|{\mathbf{x}}_{t-1}\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq25">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{I}$\end{document}</tex-math></inline-formula> follows a standard normal distribution. When <inline-formula><tex-math notation="LaTeX" id="ineq26">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$T\to \infty$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq27">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_T$\end{document}</tex-math></inline-formula> approximately follows a Gaussian distribution. We parameterize the Diffusion model as <inline-formula><tex-math notation="LaTeX" id="ineq28">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\epsilon}_{\theta}\left({\mathbf{x}}_t,t\right)$\end{document}</tex-math></inline-formula>, and during training, the Diffusion model learns to progressively denoise <inline-formula><tex-math notation="LaTeX" id="ineq29">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_t$\end{document}</tex-math></inline-formula> to <inline-formula><tex-math notation="LaTeX" id="ineq30">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_0$\end{document}</tex-math></inline-formula>, modeling the process <inline-formula><tex-math notation="LaTeX" id="ineq31">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${p}_{\theta}\left({\mathbf{x}}_{t-1}|{\mathbf{x}}_t\right)$\end{document}</tex-math></inline-formula> as a diagonal Gaussian <inline-formula><tex-math notation="LaTeX" id="ineq32">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathcal{N}\left({\mathbf{x}}_{t-1};{\mu}_{\theta}\left({\mathbf{x}}_t,t\right),{\Sigma}_{\theta}\left({\mathbf{x}}_t,t\right)\right)$\end{document}</tex-math></inline-formula>, where we view <inline-formula><tex-math notation="LaTeX" id="ineq33">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mu}_{\theta}\left({\mathbf{x}}_t,t\right)$\end{document}</tex-math></inline-formula> as <inline-formula><tex-math notation="LaTeX" id="ineq34">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\epsilon}_{\theta}\left({\mathbf{x}}_t,t\right)$\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math notation="LaTeX" id="ineq35">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\Sigma}_{\theta}\left({\mathbf{x}}_t,t\right)$\end{document}</tex-math></inline-formula> is fixed to a known constant or learned as a parameter using a neural network. The optimization objective is <inline-formula><tex-math notation="LaTeX" id="ineq36">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\left\Vert{\epsilon}_{\theta}\left({\mathbf{x}}_t,t\right)-\epsilon \right\Vert}^2$\end{document}</tex-math></inline-formula>, i.e., the mean squared error between the predicted noise and the true noise. In the inference stage, we cannot directly denoise the random Gaussian noise <inline-formula><tex-math notation="LaTeX" id="ineq37">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_t^{\prime }$\end{document}</tex-math></inline-formula> to obtain <inline-formula><tex-math notation="LaTeX" id="ineq38">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{x}}_0^{\prime }$\end{document}</tex-math></inline-formula>, but rather progressively denoise from <inline-formula><tex-math notation="LaTeX" id="ineq39">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t=1$\end{document}</tex-math></inline-formula> to obtain the final sample, according to the process <inline-formula><tex-math notation="LaTeX" id="ineq40">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${p}_{\theta}\left({\mathbf{x}}_{t-1}^{\prime }|{\mathbf{x}}_t^{\prime}\right)$\end{document}</tex-math></inline-formula>:</p><disp-formula id="deqn02">
+<label>(2)</label>
+<tex-math notation="LaTeX" id="DmEquation2">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{x}}_{t-1}^{\prime}\sim{p}_{\theta}\left({\mathbf{x}}_{t-1}^{\prime }|{\mathbf{x}}_t^{\prime}\right)=\mathcal{N}\left({\mathbf{x}}_{t-1}^{\prime };\frac{1}{\sqrt{\alpha_t}}\left({\mathbf{x}}_t^{\prime }-\frac{1-{\alpha}_t}{\sqrt{1-{\overline{\alpha}}_t}}{\epsilon}_{\theta}\left({\mathbf{x}}_t^{\prime },t\right)\right),{\beta}_t\mathrm{I}\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>Where <inline-formula><tex-math notation="LaTeX" id="ineq41">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\overline{\alpha}}_t=\prod_{i=1}^t{\alpha}_t$\end{document}</tex-math></inline-formula>，<inline-formula><tex-math notation="LaTeX" id="ineq42">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\alpha}_t=1-{\beta}_t$\end{document}</tex-math></inline-formula>.</p></sec><sec id="sec7"><title>AE training</title><p>The gene expression matrix <inline-formula><tex-math notation="LaTeX" id="ineq43">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${X}_{n\times m}$\end{document}</tex-math></inline-formula> is normalized to obtain <inline-formula><tex-math notation="LaTeX" id="ineq44">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{ori}$\end{document}</tex-math></inline-formula>, which is used as the input to the AE. Specifically, each cell’s total count is scaled to 10 000, and then a small offset of 1 is added, followed by taking the logarithm.</p><disp-formula id="deqn03">
+<label>(3)</label>
+<tex-math notation="LaTeX" id="DmEquation3">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {S}_{ori}=\ln \left(\frac{\mathrm{X}}{10^4}+1\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>This normalization step not only helps reduce the differences in sequencing depths between cells and the impact of extreme values on analysis but also stabilizes the data's variance, transforming the original data distribution into an approximate normal distribution. This is in line with the Gaussian distribution used in the diffusion process, making it easier for the Diffusion model to learn the reverse process. The AE's Encoder consists of two MLP layers, which processes <inline-formula><tex-math notation="LaTeX" id="ineq45">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{ori}$\end{document}</tex-math></inline-formula> to obtain a 128-dimensional embedding <inline-formula><tex-math notation="LaTeX" id="ineq46">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_0$\end{document}</tex-math></inline-formula>:</p><disp-formula id="deqn04">
+<label>(4)</label>
+<tex-math notation="LaTeX" id="DmEquation4">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_0= Encoder\left({S}_{ori}\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>The AE's Decoder consists of three MLP layers, which takes <inline-formula><tex-math notation="LaTeX" id="ineq47">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_0$\end{document}</tex-math></inline-formula>as input and outputs a reconstructed gene expression matrix <inline-formula><tex-math notation="LaTeX" id="ineq48">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{rec}$\end{document}</tex-math></inline-formula> with the same dimensions as <inline-formula><tex-math notation="LaTeX" id="ineq49">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{ori}$\end{document}</tex-math></inline-formula>:</p><disp-formula id="deqn05">
+<label>(5)</label>
+<tex-math notation="LaTeX" id="DmEquation5">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {S}_{rec}= Decoder\left({x}_0\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>The optimization goal is to reconstruct <inline-formula><tex-math notation="LaTeX" id="ineq50">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{rec}$\end{document}</tex-math></inline-formula> as closely as possible to <inline-formula><tex-math notation="LaTeX" id="ineq51">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${S}_{ori}$\end{document}</tex-math></inline-formula>:</p><disp-formula id="deqn06">
+<label>(6)</label>
+<tex-math notation="LaTeX" id="DmEquation6">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} Loss={\left\Vert{S}_{rec}-{S}_{ori}\right\Vert}_F^2 \end{equation*}\end{document}</tex-math>
+</disp-formula></sec><sec id="sec8"><title>Classifier-free diffusion training</title><p>In the forward process of Diffusion, noise is added to the embedding <inline-formula><tex-math notation="LaTeX" id="ineq52">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_0$\end{document}</tex-math></inline-formula> at a series of random time steps. According to formula (<xref rid="deqn01" ref-type="disp-formula">1</xref>), the embedding <inline-formula><tex-math notation="LaTeX" id="ineq53">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula> at the t-th time step can be obtained:</p><disp-formula id="deqn07">
+<label>(7)</label>
+<tex-math notation="LaTeX" id="DmEquation7">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_t=\sqrt{\alpha_t}{x}_{t-1}+\sqrt{1-{\alpha}_t}{\boldsymbol{\epsilon}}_{t-1}=\sqrt{{\overline{\alpha}}_t}{x}_0+\sqrt{1-{\overline{\alpha}}_t}\boldsymbol{\epsilon} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq54">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\boldsymbol{\epsilon}}_{t-1},{\boldsymbol{\epsilon}}_{t-2},{\boldsymbol{\epsilon}}_{t-3},\dots \sim \mathcal{N}\left(\mathbf{0},\mathbf{I}\right)$\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math notation="LaTeX" id="ineq55">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\boldsymbol{\epsilon}$\end{document}</tex-math></inline-formula> is a fusion of <inline-formula><tex-math notation="LaTeX" id="ineq56">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t-1$\end{document}</tex-math></inline-formula> Gaussian distributions. When <inline-formula><tex-math notation="LaTeX" id="ineq57">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t$\end{document}</tex-math></inline-formula> is large enough, <inline-formula><tex-math notation="LaTeX" id="ineq58">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula> approximately follows a Gaussian distribution. Due to the high sparsity and high dimensionality of the gene expression matrix, directly using U-Net’s convolutional operations cannot effectively capture the relationships between two genes that are far apart in the vector, or the captured relationships are weak. MLP can resolve this issue, so using fully connected networks instead of convolutional layers can improve the performance of generating single-cell data using Diffusion. An improved U-Net is shown in <xref rid="f1" ref-type="fig">Fig. 1b</xref>. Time information <inline-formula><tex-math notation="LaTeX" id="ineq59">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t$\end{document}</tex-math></inline-formula> and label information <inline-formula><tex-math notation="LaTeX" id="ineq60">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$y$\end{document}</tex-math></inline-formula> are incorporated into each chunk, and the first chunk is used as an example, as shown in formula (<xref rid="deqn08" ref-type="disp-formula">8</xref>):</p><disp-formula id="deqn08">
+<label>(8)</label>
+<tex-math notation="LaTeX" id="DmEquation8">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_t={x}_t\bigodot y+t \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq61">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\bigodot$\end{document}</tex-math></inline-formula> is the matrix dot product operation. Each chunk updates <inline-formula><tex-math notation="LaTeX" id="ineq62">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula>. In the improved U-Net, the number of chunks is set to <inline-formula><tex-math notation="LaTeX" id="ineq63">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$n$\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math notation="LaTeX" id="ineq64">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$n$\end{document}</tex-math></inline-formula> is an odd number. The information from the first <inline-formula><tex-math notation="LaTeX" id="ineq65">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\frac{n-1}{2}$\end{document}</tex-math></inline-formula> chunks is passed through skip connections, directly connecting the low-level information to the last <inline-formula><tex-math notation="LaTeX" id="ineq66">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\frac{n-1}{2}$\end{document}</tex-math></inline-formula> chunks, as shown in formula (<xref rid="deqn09" ref-type="disp-formula">9</xref>):</p><disp-formula id="deqn09">
+<label>(9)</label>
+<tex-math notation="LaTeX" id="DmEquation9">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {U}_{i+1}={U}_i\left(\cdot \right)+{D}_i\left(\cdot \right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq67">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$i=1,2\dots \frac{n-1}{2}$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq68">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_i$\end{document}</tex-math></inline-formula> is the last <inline-formula><tex-math notation="LaTeX" id="ineq69">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\frac{n-1}{2}$\end{document}</tex-math></inline-formula> chunks, <inline-formula><tex-math notation="LaTeX" id="ineq70">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${D}_i$\end{document}</tex-math></inline-formula> is the first <inline-formula><tex-math notation="LaTeX" id="ineq71">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\frac{n-1}{2}$\end{document}</tex-math></inline-formula> chunks, and the <inline-formula><tex-math notation="LaTeX" id="ineq72">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\frac{n+1}{2}$\end{document}</tex-math></inline-formula>-th chunk is equivalent to the intermediate layer of the U-Net network. The entire process of <inline-formula><tex-math notation="LaTeX" id="ineq73">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq74">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t$\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math notation="LaTeX" id="ineq75">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$y$\end{document}</tex-math></inline-formula> passing through the improved U-Net is shown in pseudo-code Algorithm 1.</p><p>Training the Diffusion model to learn the reverse process of denoising from <inline-formula><tex-math notation="LaTeX" id="ineq76">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula> to <inline-formula><tex-math notation="LaTeX" id="ineq77">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-1}$\end{document}</tex-math></inline-formula>, which can be represented as <inline-formula><tex-math notation="LaTeX" id="ineq78">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$p\left({x}_{t-1}|{x}_t\right)$\end{document}</tex-math></inline-formula>. The Diffusion model is parameterized as <inline-formula><tex-math notation="LaTeX" id="ineq79">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}$\end{document}</tex-math></inline-formula>, and label information <inline-formula><tex-math notation="LaTeX" id="ineq80">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$y$\end{document}</tex-math></inline-formula> is incorporated during training. Assuming <inline-formula><tex-math notation="LaTeX" id="ineq81">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)$\end{document}</tex-math></inline-formula> follows a standard normal distribution, according to formula (<xref rid="deqn07" ref-type="disp-formula">7</xref>), we can obtain:</p><disp-formula id="deqn10">
+<label>(10)</label>
+<tex-math notation="LaTeX" id="DmEquation10">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_t=\sqrt{{\overline{\alpha}}_t}{x}_0+\sqrt{1-{\overline{\alpha}}_t}{\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>In fact, the noise <inline-formula><tex-math notation="LaTeX" id="ineq82">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}$\end{document}</tex-math></inline-formula> learned by Diffusion is approximately normally distributed. Using the Tweedie Estimator, we can further derive formula (<xref rid="deqn11" ref-type="disp-formula">11</xref>):</p><disp-formula id="deqn11">
+<label>(11)</label>
+<tex-math notation="LaTeX" id="DmEquation11">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_t=\sqrt{{\overline{\alpha}}_t}{x}_0-\left(1-{\overline{\alpha}}_t\right){\nabla}_{x_t}\log p\left({x}_t|y\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>Then, using the Bayes’ formula and taking the logarithm, we can obtain:</p><disp-formula id="deqn12">
+<label>(12)</label>
+<tex-math notation="LaTeX" id="DmEquation12">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{align*} \log p\left({x}_t|y\right)&amp;=\log p\left(y|{x}_t\right)+\log p\left({x}_t\right)-\log p(y)\nonumber \\{}{\nabla}_{x_t}\log p\left(y|{x}_t\right)&amp;={\nabla}_{x_t}\log p\left({x}_t|y\right)-{\nabla}_{x_t}\log p\left({x}_t\right)+{\nabla}_{x_t}\log p(y) \nonumber \\{}&amp;={\nabla}_{x_t}\log p\left({x}_t|y\right)-{\nabla}_{x_t}\log p\left({x}_t\right) \nonumber \\{}&amp;=-\frac{1}{\sqrt{1-{\overline{\alpha}}_t}}{\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)+\frac{1}{\sqrt{1-{\overline{\alpha}}_t}}{\epsilon}_{\theta}\left({x}_t,t,y=\varnothing \right) \end{align*}\end{document}</tex-math>
+</disp-formula><p>Introducing a hyperparameter <inline-formula><tex-math notation="LaTeX" id="ineq83">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$k$\end{document}</tex-math></inline-formula>, we can get:</p><disp-formula id="deqn13">
+<label>(13)</label>
+<tex-math notation="LaTeX" id="DmEquation13">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{align*} {\hat{\boldsymbol{\epsilon}}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right) &amp;= {\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)-k\sqrt{1-{\overline{\alpha}}_t}{\nabla}_{x_t}\log p\left(y|{x}_t\right) \nonumber \\{}&amp;={\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)-k\left({\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y=\varnothing \right)-{\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)\right) \nonumber \\{}&amp;=\left(1-k\right){\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y\right)-k{\boldsymbol{\epsilon}}_{\boldsymbol{\theta}}\left({x}_t,t,y=\varnothing \right) \end{align*}\end{document}</tex-math>
+</disp-formula><p>The hyperparameter <inline-formula><tex-math notation="LaTeX" id="ineq84">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$k$\end{document}</tex-math></inline-formula> controls the trade-off between fidelity and diversity of the generated data, with a value range from 1 to 2.</p></sec><sec id="sec9"><title>Diffusion inference acceleration</title><p>Not In the reverse diffusion process, the features <inline-formula><tex-math notation="LaTeX" id="ineq85">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_i$\end{document}</tex-math></inline-formula> and its neighboring features <inline-formula><tex-math notation="LaTeX" id="ineq86">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{i-1}$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq87">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{i-2}$\end{document}</tex-math></inline-formula>, etc. are similar. In continuous time steps, we can skip redundant computations by jumping over certain U-Net layers. To better understand the entire accelerated inference process, we set the number of jumps to 3 (as shown in <xref rid="f1" ref-type="fig">Fig. 1b</xref>). Each jump goes to the <inline-formula><tex-math notation="LaTeX" id="ineq88">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${chunk}_5$\end{document}</tex-math></inline-formula>, which is the upsampling layer <inline-formula><tex-math notation="LaTeX" id="ineq89">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_1$\end{document}</tex-math></inline-formula>. The features on <inline-formula><tex-math notation="LaTeX" id="ineq90">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_i$\end{document}</tex-math></inline-formula> are called high-level features, and the features on <inline-formula><tex-math notation="LaTeX" id="ineq91">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${D}_i$\end{document}</tex-math></inline-formula> are called low-level features. A certain high-level feature will be saved for jump calculation. As shown in <xref rid="f1" ref-type="fig">Fig. 1b</xref>, we can observe that at the <inline-formula><tex-math notation="LaTeX" id="ineq92">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$T$\end{document}</tex-math></inline-formula>-th time step, the feature on <inline-formula><tex-math notation="LaTeX" id="ineq93">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_1$\end{document}</tex-math></inline-formula> is saved as <inline-formula><tex-math notation="LaTeX" id="ineq94">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{save}$\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math notation="LaTeX" id="ineq95">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_t$\end{document}</tex-math></inline-formula> goes through the entire U-Net and denoising to get the embedding <inline-formula><tex-math notation="LaTeX" id="ineq96">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-1}$\end{document}</tex-math></inline-formula>. At the <inline-formula><tex-math notation="LaTeX" id="ineq97">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left(T-1\right)$\end{document}</tex-math></inline-formula>-th time step, <inline-formula><tex-math notation="LaTeX" id="ineq98">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-1}$\end{document}</tex-math></inline-formula> does not go through <inline-formula><tex-math notation="LaTeX" id="ineq99">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${D}_2$\end{document}</tex-math></inline-formula>,<inline-formula><tex-math notation="LaTeX" id="ineq100">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$Mid$\end{document}</tex-math></inline-formula>,<inline-formula><tex-math notation="LaTeX" id="ineq101">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_1$\end{document}</tex-math></inline-formula> layers, but directly goes through <inline-formula><tex-math notation="LaTeX" id="ineq102">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${D}_1$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq103">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_2$\end{document}</tex-math></inline-formula>, and calculates <inline-formula><tex-math notation="LaTeX" id="ineq104">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\epsilon}_{t-2}$\end{document}</tex-math></inline-formula> as shown in formula (<xref rid="deqn14" ref-type="disp-formula">14</xref>):</p><disp-formula id="deqn14">
+<label>(14)</label>
+<tex-math notation="LaTeX" id="DmEquation14">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\epsilon}_{t-2}={FC}_2\left\{{FC}_1\left[{D}_1\left({x}_{t-1},t-1,y\right)+{U}_2\left({x}_{save},t-1,y\right)\right]\right\} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>Finally, we get <inline-formula><tex-math notation="LaTeX" id="ineq105">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-2}$\end{document}</tex-math></inline-formula> by further denoising:</p><disp-formula id="deqn15">
+<label>(15)</label>
+<tex-math notation="LaTeX" id="DmEquation15">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {x}_{t-2}= Denoise\left({x}_{t-1},{\epsilon}_{t-2}\right) \end{equation*}\end{document}</tex-math>
+</disp-formula><p>In the <inline-formula><tex-math notation="LaTeX" id="ineq106">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left(T-2\right)$\end{document}</tex-math></inline-formula>-th and <inline-formula><tex-math notation="LaTeX" id="ineq107">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left(T-3\right)$\end{document}</tex-math></inline-formula>-th time steps, we can get <inline-formula><tex-math notation="LaTeX" id="ineq108">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-3}$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq109">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-4}$\end{document}</tex-math></inline-formula> using the same jump calculation method, and so on. In the <inline-formula><tex-math notation="LaTeX" id="ineq110">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left(T-4\right)$\end{document}</tex-math></inline-formula>-th time step, <inline-formula><tex-math notation="LaTeX" id="ineq111">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-4}$\end{document}</tex-math></inline-formula> needs to go through the entire U-Net to update <inline-formula><tex-math notation="LaTeX" id="ineq112">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{save}$\end{document}</tex-math></inline-formula>, and then uses the same jump calculation method to get <inline-formula><tex-math notation="LaTeX" id="ineq113">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-5}$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq114">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-6}$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq115">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{t-7}$\end{document}</tex-math></inline-formula>. And so on, until we get <inline-formula><tex-math notation="LaTeX" id="ineq116">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_0$\end{document}</tex-math></inline-formula>.</p><p>Now, we generalize all conditions. First, we define a sequence <inline-formula><tex-math notation="LaTeX" id="ineq117">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\xi =\left\{{p}_1,{p}_2,\dots, {p}_m\right\}$\end{document}</tex-math></inline-formula> that updates <inline-formula><tex-math notation="LaTeX" id="ineq118">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{save}$\end{document}</tex-math></inline-formula> at certain time steps, where <inline-formula><tex-math notation="LaTeX" id="ineq119">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${p}_i\in \left[\mathrm{0,999}\right]$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq120">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$m\le 1000$\end{document}</tex-math></inline-formula>. If the jump step is fixed, then <inline-formula><tex-math notation="LaTeX" id="ineq121">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left|{p}_i-{p}_{i+1}\right|=c$\end{document}</tex-math></inline-formula>, where <inline-formula><tex-math notation="LaTeX" id="ineq122">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$c$\end{document}</tex-math></inline-formula> is a constant. If the jump step is dynamically changing, then <inline-formula><tex-math notation="LaTeX" id="ineq123">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$P\left(|{p}_i-{p}_{i+1}|=|{p}_{i+1}-{p}_{i+2}|\right)&gt;0$\end{document}</tex-math></inline-formula>, where <inline-formula><tex-math notation="LaTeX" id="ineq124">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$P\left(\cdot \right)$\end{document}</tex-math></inline-formula> represents the probability of an event. To specify the jump to an arbitrary <inline-formula><tex-math notation="LaTeX" id="ineq125">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_b$\end{document}</tex-math></inline-formula>, where <inline-formula><tex-math notation="LaTeX" id="ineq126">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$b$\end{document}</tex-math></inline-formula> represents the index, we note that the U-Net structure is symmetric, meaning <inline-formula><tex-math notation="LaTeX" id="ineq127">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_b$\end{document}</tex-math></inline-formula> corresponds to chunk <inline-formula><tex-math notation="LaTeX" id="ineq128">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${D}_b$\end{document}</tex-math></inline-formula>. The update of <inline-formula><tex-math notation="LaTeX" id="ineq129">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${x}_{save}$\end{document}</tex-math></inline-formula> and the jump process are illustrated in Equation (<xref rid="deqn16" ref-type="disp-formula">16</xref>):</p><disp-formula id="deqn16">
+<label>(16)</label>
+<tex-math notation="LaTeX" id="DmEquation16">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} \left\{\begin{array}{@{}ll}{x}_{save}={U}_{b-1}^t\left(\cdot \right), &amp; t\in \xi \\{}{U}_b^t\left({x}_{save},t,y\right)+{x}_{save}, &amp; t\notin \xi \end{array}\right. \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq130">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${U}_{b-1}^t$\end{document}</tex-math></inline-formula> represents the high-level feature at time step <inline-formula><tex-math notation="LaTeX" id="ineq131">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$t$\end{document}</tex-math></inline-formula> with index <inline-formula><tex-math notation="LaTeX" id="ineq132">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$b-1$\end{document}</tex-math></inline-formula>.</p></sec><sec id="sec10"><title>Datasets and preprocessing</title><p>We summarize the datasets in <xref rid="TB2" ref-type="table">Table 1</xref>. Each dataset is described in more detail in Supplementary Dataset.</p><table-wrap position="float" id="TB2" orientation="portrait"><label>Table 1</label><caption><p>The scRNA-seq dataset used in this paper</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Dataset name</th><th align="left" rowspan="1" colspan="1">Genes</th><th align="left" rowspan="1" colspan="1">Cells</th><th align="left" rowspan="1" colspan="1">Cell types</th><th align="left" rowspan="1" colspan="1">Zero ratio</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Tabula Muris [<xref rid="ref26" ref-type="bibr">27</xref>]</td><td align="left" rowspan="1" colspan="1">18,996</td><td align="left" rowspan="1" colspan="1">57,004</td><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">90.11%</td></tr><tr><td align="left" rowspan="1" colspan="1">PBMC68k [<xref rid="ref27" ref-type="bibr">28</xref>]</td><td align="left" rowspan="1" colspan="1">17,789</td><td align="left" rowspan="1" colspan="1">68,579</td><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">96.94%</td></tr><tr><td align="left" rowspan="1" colspan="1">Waddington-OT [<xref rid="ref28" ref-type="bibr">29</xref>]</td><td align="left" rowspan="1" colspan="1">19,423</td><td align="left" rowspan="1" colspan="1">82,920</td><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">83.61%</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">Homo Sapiens</italic> [<xref rid="ref9" ref-type="bibr">10</xref>]</td><td align="left" rowspan="1" colspan="1">28,231</td><td align="left" rowspan="1" colspan="1">46,177</td><td align="left" rowspan="1" colspan="1">(5, 6)<sup>*</sup></td><td align="left" rowspan="1" colspan="1">90.35%</td></tr><tr><td align="left" rowspan="1" colspan="1">Human_PF_Lung [<xref rid="ref9" ref-type="bibr">10</xref>]</td><td align="left" rowspan="1" colspan="1">27,281</td><td align="left" rowspan="1" colspan="1">114,396</td><td align="left" rowspan="1" colspan="1">31</td><td align="left" rowspan="1" colspan="1">91.42%</td></tr><tr><td align="left" rowspan="1" colspan="1">muris_mam_spl_T_B [<xref rid="ref9" ref-type="bibr">10</xref>]</td><td align="left" rowspan="1" colspan="1">14,652</td><td align="left" rowspan="1" colspan="1">11,330</td><td align="left" rowspan="1" colspan="1">(2, 2)<sup>*</sup></td><td align="left" rowspan="1" colspan="1">94.47%</td></tr><tr><td align="left" rowspan="1" colspan="1">Alles [<xref rid="ref30" ref-type="bibr">30</xref>]</td><td align="left" rowspan="1" colspan="1">14,850</td><td align="left" rowspan="1" colspan="1">4614</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">90.41%</td></tr><tr><td align="left" rowspan="1" colspan="1">Baron [<xref rid="ref31" ref-type="bibr">31</xref>]</td><td align="left" rowspan="1" colspan="1">16,359</td><td align="left" rowspan="1" colspan="1">8569</td><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">88.46%</td></tr><tr><td align="left" rowspan="1" colspan="1">MarShall [<xref rid="ref32" ref-type="bibr">32</xref>]</td><td align="left" rowspan="1" colspan="1">16,548</td><td align="left" rowspan="1" colspan="1">6022</td><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">87.77%</td></tr><tr><td align="left" rowspan="1" colspan="1">Mizrak [<xref rid="ref33" ref-type="bibr">33</xref>]</td><td align="left" rowspan="1" colspan="1">48,529</td><td align="left" rowspan="1" colspan="1">42,374</td><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1">97.40%</td></tr></tbody></table><table-wrap-foot><fn id="tblfn1"><p>
+<sup>a</sup>(5, 6)<sup>*</sup> indicates 6 cell types in 5 tissues and (2, 2)<sup>*</sup> indicates 2 cell types in 2 tissues.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec11"><title>Evaluation metrics</title><p>Note: To quantify the similarity between generated cells and real cells, we employed both numerical and non-numerical metrics. Numerical metrics used in this study include Pearson Correlation Coefficient (PCC), Maximum Mean Discrepancy (MMD), Local Inverse Simpson Index (ILISI), Spearman Correlation Coefficient (SCC), and Quantile-Quantile Plot (QQ-plot). Non-numerical metrics include Uniform Manifold Approximation and Projection (UMAP) visualization and random forest classification of single-cell real and fake data.</p><p>Spearman Correlation Coefficient: The SCC is used to measure the correlation between the gene expression levels of generated data <inline-formula><tex-math notation="LaTeX" id="ineq133">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${Y}_{n\times m}$\end{document}</tex-math></inline-formula> and real data <inline-formula><tex-math notation="LaTeX" id="ineq134">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${X}_{n\times m}$\end{document}</tex-math></inline-formula>. The mean expression levels of each gene in both samples are calculated as:</p><disp-formula id="deqn17">
+<label>(17)</label>
+<tex-math notation="LaTeX" id="DmEquation17">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{align*} {X}_{i\times 1}^{\prime}=&amp; \frac{1}{m}\sum_{j=1}^m{X}_{ij}\nonumber \\{}\ {Y}_{i\times 1}^{\prime }=&amp;\frac{1}{m}\sum_{j=1}^m{Y}_{ij} \end{align*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq135">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$n$\end{document}</tex-math></inline-formula> represents the number of cells, <inline-formula><tex-math notation="LaTeX" id="ineq136">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$m$\end{document}</tex-math></inline-formula> represents the number of genes. We calculate SCC as:</p><disp-formula id="deqn18">
+<label>(18)</label>
+<tex-math notation="LaTeX" id="DmEquation18">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} \rho =1-\frac{6\sum_i{\left|R\left({X}_{i\times 1}^{\prime}\right)-R\left({Y}_{i\times 1}^{\prime}\right)\right|}^2}{n\left({n}^2-1\right)} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq137">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$R\left({X}_{i\times 1}^{\prime}\right)$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq138">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$R\left({Y}_{i\times 1}^{\prime}\right)$\end{document}</tex-math></inline-formula> are the ranks of <inline-formula><tex-math notation="LaTeX" id="ineq139">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${X}_{i\times 1}^{\prime }$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq140">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${Y}_{i\times 1}^{\prime }$\end{document}</tex-math></inline-formula>, respectively. The SCC <inline-formula><tex-math notation="LaTeX" id="ineq141">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\rho$\end{document}</tex-math></inline-formula> ranges from −1 to 1, where <inline-formula><tex-math notation="LaTeX" id="ineq142">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\rho$\end{document}</tex-math></inline-formula> close to −1 indicates strong negative correlation, and <inline-formula><tex-math notation="LaTeX" id="ineq143">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\rho$\end{document}</tex-math></inline-formula> close to 1 indicates strong positive correlation. In all experiments, the SCC was greater than 0.9, indicating a strong positive correlation between the average gene expression levels of generated data and real data.</p><p>Pearson Correlation Coefficient: The PCC evaluates the linear correlation between the average gene expression levels in generated data and real data. The calculation formula is:</p><disp-formula id="deqn19">
+<label>(19)</label>
+<tex-math notation="LaTeX" id="DmEquation19">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} r=\frac{\sum_{i=1}^n\left({X}_{i\times 1}^{\prime }-{\overline{X}}^{\prime}\right)\left({Y}_{i\times 1}^{\prime }-{\overline{Y}}^{\prime}\right)}{\sqrt{\sum_{i=1}^n{\left({X}_{i\times 1}^{\prime }-{\overline{X}}^{\prime}\right)}^2\sum_{i=1}^n{\left({Y}_{i\times 1}^{\prime }-{\overline{Y}}^{\prime}\right)}^2}} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq144">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\overline{X}}^{\prime }=\frac{1}{n}\sum_{i=1}^n{X}_{i\times 1}^{\prime }$\end{document}</tex-math></inline-formula>，<inline-formula><tex-math notation="LaTeX" id="ineq145">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\overline{Y}}^{\prime }=\frac{1}{n}\sum_{i=1}^n{Y}_{i\times 1}^{\prime }$\end{document}</tex-math></inline-formula>. The PCC <inline-formula><tex-math notation="LaTeX" id="ineq146">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$r$\end{document}</tex-math></inline-formula> close to 1 indicates that the gene expression patterns of generated single-cell data are similar to those of real single-cell data.</p><p>Maximum Mean Discrepancy: MMD is used to highlight the differences between the distributions of two samples. It exists a well-behaved function <inline-formula><tex-math notation="LaTeX" id="ineq147">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$f:x\mapsto \mathbb{R}\in \mathcal{F}$\end{document}</tex-math></inline-formula> that computes the maximum mean discrepancy between the two samples:</p><disp-formula id="deqn20">
+<label>(20)</label>
+<tex-math notation="LaTeX" id="DmEquation20">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{align*} &amp; MMD =\underset{f\in \mathcal{F}}{{max}}\kern0.1em \left|{\mathbb{E}}_{X_{pc}\sim P\left({X}_{pc}\right)}f\left({X}_{pc}\right)-{\mathbb{E}}_{Y_{pc}\sim Q\left({Y}_{pc}\right)}f\left({Y}_{pc}\right)\right| \nonumber \\ &amp; \hat{MMD}=\underset{f\in \mathcal{F}}{{max}}\kern0.1em \frac{1}{n}\sum_{X_{pc}}\kern0.1em f\left({X}_{pc}\right)-\frac{1}{n}\sum_{Y_{pc}}\kern0.1em f\left({Y}_{pc}\right) \end{align*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq148">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${X}_{pc}= PCA(X)$\end{document}</tex-math></inline-formula>, <inline-formula><tex-math notation="LaTeX" id="ineq149">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${Y}_{pc}= PCA(Y)$\end{document}</tex-math></inline-formula>. We used principal component analysis to reduce the dimensionality of the real data and generated data, which helps alleviate the computational burden.</p><p>Local Inverse Simpson Index: The ILISI is a metric used to evaluate the diversity of single-cell datasets. It is based on the Simpson Index, which is a measure of diversity in ecology. In single-cell analysis, ILISI assesses the inverse probability of two cells originating from the same cell type. A higher ILISI value (&gt; 0.5) indicates a more diverse dataset, suggesting high-quality data that are well-integrated with the real data. The calculation is implemented using the `scib.me.ilisi_graph` function in Python.</p><p>Quantile-Quantile Plot: The QQ-plot is a widely applicable graphical method for comparing the distributions of two samples by plotting their quantiles against each other. If the generated data and real data are similar, the QQ-plot tends to fall along the <inline-formula><tex-math notation="LaTeX" id="ineq148a">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$ y=x $\end{document}</tex-math></inline-formula> line.</p><p>Uniform Manifold Approximation and Projection: UMAP is a nonlinear dimensionality reduction and visualization algorithm. It constructs a graph of neighboring relationships between data points and utilizes the graph’s topological structure to approximate and optimize the manifold, enabling the visualization of high-dimensional data. By reducing the data to 2 dimensions using UMAP, we can observe the distribution of the generated data and real data.</p><p>Random Forest: To evaluate the similarity between real and generated data, we label the real data as true and the generated data as fake. We then mix the two samples randomly to create a larger dataset, which is divided into 5 folds. Four folds are used to train a random forest model, and the remaining fold is used for model inference. The evaluation metric is Accuracy:</p><disp-formula id="deqn22">
+<label>(21)</label>
+<tex-math notation="LaTeX" id="DmEquation22">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} Accuracy=\frac{TP+ TN}{TP+ TN+ FP+ FN} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>A higher Accuracy value approaching 0.5 indicates that the random forest model struggles to distinguish between real and generated data, reflecting the effectiveness of the diffusion model in learning the data's features.</p><p>K-Nearest Neighbors: In addition to utilizing the random forest method to assess the quality of simulated data, we also employed the K-Nearest Neighbors (KNN) algorithm for evaluation. In this process, we set the ratio of training data to testing data at 7:3. The closer the prediction accuracy of the KNN algorithm is to 0.5, the higher the quality of the simulated data. Furthermore, we calculated the Receiver Operating Characteristic (ROC) curve and its corresponding Area Under the Curve (AUC) score to provide a more comprehensive assessment of the quality of simulated data.</p><p>The Adjusted Rand Index (ARI) is a measure used to evaluate the consistency of clustering results by comparing the similarity between the clustering outcome and true labels. The value of ARI ranges from −1 to 1, where higher values indicate greater agreement between the clustering result and the true labels. The adjustment mechanism accounts for the total number of sample pairs, thus mitigating accidental agreements in random clustering.</p><disp-formula id="deqn23">
+<label>(22)</label>
+<tex-math notation="LaTeX" id="DmEquation23">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} ARI=\frac{RI-E(RI)}{\max (RI)-E(RI)} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>Normalized Mutual Information (NMI) measures the shared information between clustering results and true labels. The value of NMI ranges from 0 to 1, where 0 signifies no mutual information and 1 signifies perfect alignment between clustering results and true labels. NMI integrates the concepts of mutual information and entropy to effectively evaluate the performance of clustering.</p><disp-formula id="deqn24">
+<label>(23)</label>
+<tex-math notation="LaTeX" id="DmEquation24">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} NMI\left(U,V\right)=\frac{2I\left(U;V\right)}{H(U)+H(V)} \end{equation*}\end{document}</tex-math>
+</disp-formula><p>
+<inline-formula>
+<tex-math notation="LaTeX" id="ineq150">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$I\left(U;V\right)$\end{document}</tex-math>
+</inline-formula>is the mutual information between clustering result<inline-formula><tex-math notation="LaTeX" id="ineq151">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$U$\end{document}</tex-math></inline-formula> and true labels <inline-formula><tex-math notation="LaTeX" id="ineq152">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$V$\end{document}</tex-math></inline-formula>. <inline-formula><tex-math notation="LaTeX" id="ineq153">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$H(U)$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq154">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$H(V)$\end{document}</tex-math></inline-formula> are the entropy of the clustering result and the true labels, respectively.</p><p>In an ideal scenario, we anticipate that a decrease in MMD and Wasserstein distances, coupled with an increase in ILISI, would result in the visualization of simulated data distributions being more aligned with real data in the UMAP plot. This relationship is also expected to correlate with higher PCC and SCC values.</p><p>Our experimental results generally corroborate this expectation. For instance, in the datasets muris_T_B, Baron_Human, Marshall, sapiens, and Human_PF_Lung, cfDiffusion exhibited the smallest MMD and Wasserstein distances alongside the highest ILISI value, indicating that the distribution of cfDiffusion's simulated data is the closest to that of the real data in the UMAP visualizations. In some cases, such as in the WOT and Alles datasets, cfDiffusion performed optimally in terms of ILISI and MMD, while its Wasserstein distance was only approximately 0.01 lower than that of the top-ranking method. Notably, across all datasets, both SCC and PCC values for cfDiffusion consistently exceeded 0.9.</p></sec></sec><sec id="sec12"><title>Results</title><sec id="sec13"><title>Accelerating inference with skipping</title><p>During the inference stage of the model, using a classifier-free guided generation approach to generate specific types of single-cell gene expression data can be computationally expensive. To accelerate the inference speed, we adopted a skipping strategy. However, if the skipping interval is too small, the comparison of experimental results may not be evident. Therefore, we set the skipping interval to start from 5. As shown in <xref rid="f2" ref-type="fig">Fig. 2</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 1</xref> and <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 5</xref>, the quality of generated single-cell gene expression data changes as the skipping interval increases. The most prominent trend is that the time cost decreases gradually, as shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 2</xref>. According to <xref rid="sup1" ref-type="supplementary-material">Supplemental Table 1</xref>, when the skipping interval increases from 5 to 20, the quality of generated single-cell expression data decreases slightly, indicating that the features between adjacent time steps are similar and there is some redundancy. When the skipping interval is 50, the quality of generated single-cell expression data degrades significantly, suggesting that some important features are deleted. Although the data quality decreases within the skipping interval of 5–20 steps, the overall performance of cfDiffusion is not inferior to scDiffusion from the perspective of evaluation metrics. For example, in the experiment on the WOT dataset, the random forest model finds it harder to distinguish cfDiffusion-generated data, and the increased ILISI index also indicates better integration of cfDiffusion-generated data with the original data.</p><fig position="float" id="f2" orientation="portrait"><label>Figure 2</label><caption><p>UMAP visualization of real data and generated data in Muris datasets on a 2D space, showing changes in generated data quality when the model skipping step size is 5, 10, 20, and 50.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f2.jpg"/></fig><p>We also explored the correlation of gene expression between generated cells and real cells in the pbmc68k and Muris datasets, visualized by QQ-plots (<xref rid="sup1" ref-type="supplementary-material">Supplemental Figs. 1</xref>, <xref rid="sup1" ref-type="supplementary-material">2</xref>). In the Muris dataset, we selected transcription factors with the highest average Gini index (Cnbp, Hnrnpk, Klf13, Ybx1) referenced scDiffusion. In the PBMC68k dataset, we selected two marker genes (CD3D, NKG7). We z-scored the entire gene expression matrix and plotted the curves. The closer the curves of different colors are to the middle dashed line, the more similar the gene expression distributions are between generated cells and real cells.</p></sec><sec id="sec14"><title>Comparison of the quality of scRNA-seq data generation on the same cell type dataset from different tissues</title><p>Traditional multi-attribute data generation techniques often rely on supervised classifiers to condition the generative model based on known attributes. This reliance may require extensive labeled datasets for effective training. The training data consists of original data, data generated by adding noise to the original data at each time step, and corresponding data labels. Each attribute of the data corresponds to a classifier, and for data with multiple attributes, a substantial amount of additional data is required to train multiple classifiers, significantly increasing training costs. During the inference phase, classifiers guide the diffusion model to generate specified types of data through gradients. Importantly, the performance of the classifiers affects the quality of the generated data, especially when the classifiers are not well-trained. However, Classifier-Free guidance does not have this limitation. Due to the integration of label information directly into the diffusion process through Classifier-Free Guidance, the model is able to effectively capture the latent distribution of specific types of data and dynamically adapt to multi-attribute scenarios.</p><p>The muris_mam_spl_T_B dataset consists of single-cell data with two attributes: organ type (mammary gland or spleen) and cell type (T cell or B cell). The dataset is composed of mammary T cells, mammary B cells, spleen T cells, and spleen B cells. During the training of cfDiffusion, we used both organ type and cell type as paired labels to train the Diffusion model. In the inference stage, we set the skipping step size of cfDiffusion to 5 and generated specific single-cell gene expression data by guiding the Diffusion model with label information. We combined the organ type and cell type labels to generate data for four specific labels: mammary T cells, mammary B cells, spleen T cells, and spleen B cells. The UMAP visualization (<xref rid="f3" ref-type="fig">Fig. 3a, b</xref>) shows that most of the generated data covers the real data, with some generated data scattered around the real data. This indicates that the model has learned the attribute features of organ type and cell type. We selected the marker gene Cd74 for mammary B cells and plotted the expression distribution of Cd74 in real cells (excluding mammary B cells), real mammary B cells, and generated mammary B cells referenced scDiffusion. The Wilcoxon rank-sum test yielded a p-value of 0.07618 for the comparison between the generated mammary B cell data and the real mammary B cell data, indicating no significant difference between the two distributions. In contrast, the p-value for the comparison between the scDiffusion-generated mammary B cell data and the real mammary B cell data was 0.00017, indicating a significant difference between the two distributions. Unlike scDiffusion, which requires training two classifiers for organ type and cell type, respectively, cfDiffusion does not require training any classifiers, resulting in significant savings in training costs. As shown in <xref rid="f3" ref-type="fig">Fig. 3b</xref> and <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 3</xref>, the distribution of single-cell data generated by scDiffusion deviates more significantly from the real data distribution, indicating that scDiffusion performs less well than cfDiffusion in multiple conditions. In this experiment, the performance of scDiffusion in generating multi-attribute single-cell data was significantly lower than that observed in Experiment 3.1, where single-attribute single-cell data was generated. This indicates that the two classifiers were unable to effectively guide the diffusion process during the inference stage.</p><fig position="float" id="f3" orientation="portrait"><label>Figure 3</label><caption><p>The quality assessment of simulated data by cfDiffusion and scDiffusion under multiple conditions is compared. (a) and (b) present UMAP visualizations of the simulated data for mammary T cells, mammary B cells, splenic T cells, and splenic B cells using the two methods. (c) and (d) depict box plots illustrating the distribution of Cd74 marker gene expression in simulated mammary B cell data. In these plots, ‘gen mammary_B’ represents the simulated gene expression data for mammary B cells generated by the models, ‘mammary_B’ denotes the real gene expression data for mammary B cells, and ‘other cell’ refers to the real gene expression data for mammary T cells, splenic T cells, and splenic B cells. Outliers in the distribution are indicated by circles. Finally, the Wilcoxon rank-sum test is employed to calculate the p-values between each pair of data groups.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f3.jpg"/></fig><p>In the Sapiens dataset, single-cell data possesses two attributes, differing from the muris_mam_spl_T_B dataset in that the organ type and cell type do not always correspond one-to-one. Therefore, we combined multiple conditions, such as organ type ‘Bladder’ and cell type ‘fibroblast’, into a single condition, denoted as ‘fibroblast_Bladder’. We trained both cfDiffusion and scDiffusion separately using this approach and visualized the simulated data. As shown in <xref rid="f4" ref-type="fig">Fig. 4a</xref>, the distributions of the simulated data and real data generated by both methods are roughly similar. The QQ-plot (<xref rid="f4" ref-type="fig">Fig. 4b</xref>) illustrates that the trends of the five colored lines, representing the expression distribution of the AKIRIN2 gene in five organs (Bladder, Blood, Spleen, Thymus, and Vasculate), are generally close to the reference line (dashed line), indicating that both methods simulate data with expression distributions similar to the real data. The simulation data generated by cfDiffusion under 16 labels are shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 4</xref>. The quality of the simulated data generated by cfDiffusion and scDiffusion is evaluated in <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 4 and Table 5</xref>, respectively. Under various evaluation metrics, cfDiffusion outperforms scDiffusion almost entirely. The experiment demonstrates that cfDiffusion exhibits good stability in performance across datasets of the same cell type from different tissues.</p><fig position="float" id="f4" orientation="portrait"><label>Figure 4</label><caption><p>Quality assessment of cfDiffusion and scDiffusion simulated data under combined conditions. (a) UMAP visualization of simulated sapiens data generated by the two methods. (b) QQ-plot comparing the expression of the AKIRIN2 gene in five organs (bladder, blood, spleen, thymus, and Vasculate) between simulated and real data, with five colors corresponding to the expression in each organ, and the dashed line <italic toggle="yes">y = x</italic> serving as a reference line, where the trend of the lines should approximately follow the reference line if the two datasets have identical distributions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f4.jpg"/></fig></sec><sec id="sec15"><title>Comparison of scRNA-seq data generation quality across multiple platforms</title><p>We compared cfDiffusion (using a jump step of 5 during inference) with four existing generative models, scDiffusion, cscGAN, LSH-GAN, and sciGAN, using SCC, PCC, Wasserstein, MMD, and ILISI metrics to evaluate the quality of the single-cell gene expression data generated by these models. We also employed UMAP visualization to depict the single-cell gene expression data. For this experiment, we selected the Alles, Baron_Human, Marshall, and Mizrak datasets. Alles and Mizrak were generated using Drop-seq sequencing technology, Baron_Human was generated using InDrop sequencing technology, and Marshall was generated using 10X sequencing technology. These are all mainstream technologies or platforms in the field of RNA sequencing, and they have their own applications in different scenarios. We selected RNA datasets under different sequencing technologies to demonstrate that cfDiffusion can simulate single-cell data under various sequencing technologies and has certain generalization capabilities. The four datasets encompass different cell types, allowing us to assess each model's robustness in generating single-cell gene expression data across various scenarios.</p><p>
+<xref rid="sup1" ref-type="supplementary-material">Supplementary Table 6</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 7</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 8</xref>, and <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 9</xref> present the performance of the five models across the five evaluation metrics. Our method, cfDiffusion, outperformed the others on the Baron_Human, Marshall, and Mizrak datasets, and achieved the highest ILISI score on the Alles dataset. The scores for the remaining metrics were comparable to those of scDiffusion, with only minor differences. Notably, the MMD and ILISI metrics indicated that the single-cell gene expression data generated by cfDiffusion had a smaller distribution difference and higher integration with the real single-cell gene expression data.</p><p>Furthermore, we used UMAP visualization to depict the high-variance genes, as shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 6</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 7</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 8</xref> and <xref rid="f5" ref-type="fig">Fig. 5</xref> (combined with performance metrics <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 6</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 7</xref>, <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 8</xref>, and <xref rid="sup1" ref-type="supplementary-material">Supplementary Table 9</xref>, respectively). The distributions of the single-cell gene expression data generated by cfDiffusion and scDiffusion were closer to those of the real single-cell gene expression data, while the distributions of the data generated by the other methods deviated more significantly from the real single-cell gene expression data distributions.</p><fig position="float" id="f5" orientation="portrait"><label>Figure 5</label><caption><p>UMAP visualization of the distribution of simulated Mizrak dataset generated by five methods. The ‘gen_cell’ designation represents the distribution of the simulated data, while ‘true_cell’ indicates the distribution of the real data; a closer alignment between gen_cell and true_cell is preferable.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f5.jpg"/></fig></sec><sec id="sec16"><title>Simulating pseudo-time data</title><p>Cell trajectory analysis typically employs dimensionality reduction and clustering techniques to identify cellular heterogeneity and reconstruct potential developmental paths. By elucidating how cells transition between developmental stages, cell trajectory analysis provides insights into normal biological processes and pathological conditions. We applied it to Wadding-OT dataset.</p><p>The Wadding-OT dataset captures the differentiation states of induced pluripotent stem cells (iPSCs) over 18 days, with a sampling interval of 0.5 days, totaling 254,197 cells, and retaining 19,423 genes. Due to the massive size of the dataset, we selected 15 time points, including Day 0, Day 0.5, Day 1, Day 1.5, Day 2, Day 2.5, Day 3, Day 4.5, Day 5, Day 5.5, Day 6, Day 6.5, Day 7, Day 7.5, and Day 8, resulting in 82,920 cells. We used these time points as labels for the gene expression data and trained cfDiffusion with paired gene expression data and labels. During the inference phase, we set the jump step of cfDiffusion to 5. For each time point, we generated 5600 cell states and evaluated the generated data using various metrics, as shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Tables 10</xref> and <xref rid="sup1" ref-type="supplementary-material">11</xref>.</p><p>In the UMAP dimensionality reduction and visualization (as shown in <xref rid="f6" ref-type="fig">Fig. 6</xref>), we observed that the generated data and real data distributions were largely similar, with SCC and PCC values exceeding 0.99, indicating that the gene expression patterns of the generated single-cell data were extremely similar to those of the real single-cell data. The ILISI value of 0.8198 represents that the generated single-cell data is essentially homogeneously mixed with the real single-cell data. Additionally, the random forest model showed no overfitting during training, testing, and AUC evaluation (as shown in <xref rid="f6" ref-type="fig">Fig. 6</xref> and <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 3</xref>), suggesting that the generated data were highly similar to the real data, making it difficult to distinguish between them. We trained K-nearest neighbors classifiers using the real data and model-generated data at different time points, and the average prediction accuracy was approximately 0.5, further highlighting the high quality of the single-cell data generated by cfDiffusion at each time point.</p><fig position="float" id="f6" orientation="portrait"><label>Figure 6</label><caption><p>UMAP visualization of WOT data distributions simulated by two methods and random forest ROC curves. (a) Represents the results using the cfDiffusion method, and (b) represents the results using the scDiffusion method.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbaf071f6.jpg"/></fig><p>Comparing cfDiffusion and scDiffusion across various evaluation metrics, we observed that cfDiffusion outperformed scDiffusion in terms of MMD, ILISI, and random forest evaluation results, while the other metrics showed only minor differences or equivalency. This suggests that cfDiffusion performs better than scDiffusion to a certain extent.</p><p>We applied the Leiden algorithm to cluster the data generated by cfDiffusion, scDiffusion, and the original data, with the clustering results shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 11</xref>. Based on three clustering metrics (ACC, ARI, NMI), the performance of cfDiffusion simulated data was the best, indicating that cfDiffusion effectively learns the feature distributions of different cell types, making the generated data more amenable to clustering. Additionally, after dimensionality reduction using UMAP, cfDiffusion retained the biological topological structure of the original data (as shown in <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 9</xref>).</p><p>To further explore the application of cfDiffusion-generated data in downstream analysis tasks at the single-cell level, we focused on pseudotime analysis. Pseudotime is a crucial tool for reconstructing cellular dynamics, encompassing differentiation pathways, developmental timelines, and disease trajectories. In this experiment, we used the Slingshot [<xref rid="ref34" ref-type="bibr">34</xref>] algorithm to analyze the reprogramming process of fibroblasts to iPSCs. Slingshot can construct cellular differentiation lineages and infer pseudotime from single-cell RNA-seq data, utilizing cell clustering and spatial dimensionality reduction information to learn the relationships between cell clusters in an unsupervised or semi-supervised manner, revealing the global structure between cell clusters and converting this structure into a smooth lineage represented by a one-dimensional variable, referred to as ‘pseudotime.’</p><p>We selected single cells from the WOT dataset that underwent differentiation over an 8-day period and generated these single-cell data using both cfDiffusion and scDiffusion methods. The states of cell differentiation from Day 0 to Day 8 are represented as D0 to D8. We employed the Slingshot algorithm to calculate the differentiation trends of the simulated data. In <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 9</xref>, the shading indicates the duration of differentiation, with the lightest color representing D0 and the darkest color representing D8. From <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 9</xref>, we can observe that the pseudo-time inference for the cfDiffusion simulated single-cell data is approximately: D0 - &gt; D0.5 - &gt; (D2, D2.5, D3) - &gt; (D4.5, D5, D5.5) - &gt; D8 - &gt; (D6, D6.5, D7.5), and D0 - &gt; D0.5 - &gt; (D1, D1.5). The true pseudo-time inference is: D0 - &gt; D0.5 - &gt; D1 - &gt; D1.5 - &gt; D2 - &gt; D2.5 - &gt; D3 - &gt; D4.5 - &gt; D5 - &gt; D6 - &gt; D6.5 - &gt; D7 - &gt; D7.5 - &gt; D8. Aside from some discrepancies at the ‘D8’ time point compared to the true differentiation trajectory, the movement trajectories of the other cells are similar to the actual trajectories. In contrast, the pseudo-time inference from the scDiffusion simulated data shows minimal alignment with the true differentiation trajectory (see <xref rid="sup1" ref-type="supplementary-material">Supplementary Fig. 10</xref>). This experiment demonstrates that cfDiffusion simulated data possesses a degree of reliability in complex biological explorations, such as cell trajectory and differentiation analysis.</p><p>Furthermore, to simulate varying degrees of noise, we randomly set 20%, 40%, and 60% of the gene expression values of each cell in the Wadding-OT data to zero (a process referred to as ‘dropout’) to test the robustness of the cfDiffusion model. The experimental results are presented in <xref rid="sup1" ref-type="supplementary-material">Supplementary Figs. 12</xref> and <xref rid="sup1" ref-type="supplementary-material">13</xref>, indicating that cfDiffusion can tolerate dropout rates of up to 20%. However, as the sparsity of the data increases, the loss of cell type features becomes more pronounced, resulting in the model's inability to effectively learn the features.</p></sec></sec><sec id="sec17"><title>Discussion</title><p>scDiffusion is a Classifier Guidance-based model designed for generating single-cell data of specified types. At each inference timestep, the model requires the computation of classifier gradients to guide the diffusion process. However, training the classifier requires a large amount of noisy data. When single-cell data exhibit multiple attributes, an equivalent number of classifiers must be trained, which significantly increases the model's training cost. Moreover, the increased gradient computation during inference impacts the model's efficiency. Additionally, the quality of the classifier directly affects the generated results according to specific categories, as demonstrated in the experimental results of Section 3.2. Therefore, Classifier Guidance methods are less suitable for applications involving data with multiple attributes. However, they are suitable for scenarios where data attributes change or the number of categories is uncertain. In such cases, only the classifier needs to be retrained, without the need to retrain the entire diffusion model. In contrast to Classifier Guidance, Classifier-Free Guidance does not require a classifier for guidance, yet is still capable of generating data of specified types. It is particularly suitable for data with multiple attributes and in situations where hardware resources are limited.</p><p>To address the limitations of scDiffusion, we propose an improved scRNA-seq data generation model based on the denoising diffusion probabilistic model structure, named cfDiffusion. This model employs a Classifier-Free approach to generate multi-condition single-cell data without the need for classifier-guided gradients, significantly reducing training costs and simplifying the training procedure compared to scDiffusion. During the inference phase, we introduce a mechanism for caching high-level features, which enables the model to rapidly generate single-cell gene expression data while ensuring data quality by setting different jump step sizes. We benchmark cfDiffusion against other generative models: cscGAN, LSH-GAN, sciGAN, and scDiffusion. The primary goal of these four methods is to generate high-quality data, with cscGAN and sciGAN capable of generating gene expression data under single conditions only, while LSH-GAN can only generate unconditional gene expression data. Although scDiffusion can generate gene expression data with multiple attributes, it requires the additional training of multiple classifiers, and the performance of these classifiers can impact the quality of the generated data, as validated on the muris_mam_spl_T_B dataset. In comparison to these four methods, cfDiffusion can generate gene expression data with multiple attributes without requiring gradient guidance from classifiers. Furthermore, cfDiffusion demonstrates relatively stable performance, achieving the highest overall data quality across various benchmark tests. Experimental results also demonstrate that cfDiffusion can simulate single-cell data from various sequencing platforms, outperforming other methods in terms of data quality and exhibiting superior performance across multiple evaluation metrics. In experiments inducing stem cell differentiation into mouse embryonic fibroblasts, the simulated single-cell data at different time points closely resembled the distribution of real single-cell data. we have included the sparsity rates (i.e., the proportion of zeros in the gene expression matrix) for each dataset in <xref rid="TB2" ref-type="table">Table 1</xref>. As detailed in <xref rid="sup1" ref-type="supplementary-material">Supplementary Tables 1</xref>–<xref rid="sup1" ref-type="supplementary-material">11</xref>, cfDiffusion consistently outperforms other methods across datasets of varying sizes and sparsity levels. Specifically, it demonstrates slightly better performance in datasets with lower sparsity rates (WOT, Baron) and larger dataset sizes (WOT). Importantly, even in datasets characterized by higher sparsity rates (Mizrak at 97.40% and PBMC68k at 96.94%) and smaller dataset sizes (Alles, Marshall, Baron), the performance of cfDiffusion remains relatively unaffected. Therefore, in future research, researchers can use cfDiffusion to simulate data reflecting different developmental stages or cell types [<xref rid="ref35" ref-type="bibr">35</xref>], infer cell trajectories and lineage relationships between different cell types, explore complex biological systems [<xref rid="ref36" ref-type="bibr">36</xref>], test hypotheses, and develop personalized therapeutic strategies. Theoretically, cfDiffusion can simulate any omics data, including but not limited to spatial transcriptomics, scATAC, proteomics, and DNA methylation data. We believe that with continuous iterations of Diffusion, it can be applied to other generative tasks, holding broader biological prospects and practical significance.</p><boxed-text id="box01" position="float" orientation="portrait"><sec id="sec24a"><title>Key Points</title><list list-type="bullet"><list-item><p>Integration of Classifier-Free Guidance Mechanism. The model innovatively incorporates a Classifier-Free Guidance approach in the diffusion framework for single-cell RNA sequencing data generation. This novel integration significantly reduces computational overhead during model training compared to traditional Classifier Guidance methods, while maintaining high fidelity in multi-attribute cellular data synthesis.</p></list-item><list-item><p>Integration of High-Level Feature Caching Mechanism. This optimization strategy diminishes inference latency without compromising the model’s generative capabilities within small steps, thereby enhancing the practical applicability of the system in computational biology workflows.</p></list-item><list-item><p>Compared to other methods, cfDiffusion demonstrates relatively stable performance in generating data from various sequencing platforms.</p></list-item></list></sec></boxed-text></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="sup1" position="float" content-type="local-data" orientation="portrait"><label>Supplementary_Materials(Figures_and_Tables)_Final_bbaf071</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="supplementary_materials(figures_and_tables)_final_bbaf071.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="sup2" position="float" content-type="local-data" orientation="portrait"><label>Supplementary_Dataset_and_Model_bbaf071</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="supplementary_dataset_and_model_bbaf071.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="bbaf071-ack"><title>Acknowledgements</title><p>The authors thank the anonymous reviewers for their constructive suggestions.</p></ack><sec id="sec21"><title>Author contributions</title><p>ZQ.Z. and T.Z. initiated the research concept. ZQ.Z. and T.Z. developed and executed the algorithm, conducting the analyses. ZQ.Z., T.Z., J.R., ZH.Z. and H.Z. interpreted the findings. T.Z. and G.W. supervised the research. ZQ.Z., T.Z., and G.W. collaborated on drafting the manuscript, incorporating input from all co-authors. All authors reviewed and endorsed the final manuscript.</p></sec><sec sec-type="COI-statement" id="sec22"><title>Conflict of interest</title><p>The authors declare that they have no conflict of interest.</p></sec><sec id="sec23"><title>Funding</title><p>This work was supported by the National Natural Science Foundation of China [62473094, 62172087], the Natural Science Foundation of Heilongjiang Province, China [LH2024F003] and the National Science Foundation for Distinguished Young Scholars of China [62225109].</p></sec><sec sec-type="data-availability" id="sec19"><title>Data availability</title><p>Tabular Muris, PBMC68k, Waddington-OT, <italic toggle="yes">Homo Sapiens</italic>, Human_PF_Lung, muris_mam_spl_T_B are available in figshare Dataset at (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.6084/m9.figshare.25335436.v2" ext-link-type="uri">https://doi.org/10.6084/m9.figshare.25335436.v2</ext-link>). Alles, Baron, Marshall, Mizrak are accessible from Gene Expression Omnibus (Accession number: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE89164">GSE89164</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE84133">GSE84133</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE109447">GSE109447</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE158002">GSE158002</ext-link>). Source codes for the cfDiffusion python packages and the related scripts are available at (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/SuperheroBetter/cfDiffusion" ext-link-type="uri">https://github.com/SuperheroBetter/cfDiffusion</ext-link>).</p></sec><ref-list id="bib1"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Du</surname>  <given-names>Z-H</given-names></string-name>, <string-name name-style="western"><surname>Hu</surname>  <given-names>W-L</given-names></string-name>, <string-name name-style="western"><surname>Li</surname>  <given-names>J-Q</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>scPML: pathway-based multi-view learning for cell type annotation from single-cell RNA-seq data</article-title>. <source>Commun Biol</source>  <year>2023</year>;<volume>6</volume>:<fpage>1268</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-023-05634-z</pub-id>.<pub-id pub-id-type="pmid">38097699</pub-id>
+<pub-id pub-id-type="pmcid">PMC10721875</pub-id></mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Cao</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Huang</surname>  <given-names>Y-A</given-names></string-name>, <string-name name-style="western"><surname>You</surname>  <given-names>Z-H</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>scPriorGraph: constructing biosemantic cell–cell graphs with prior gene set selection for cell type identification from scRNA-seq data</article-title>. <source>Genome Biol</source>  <year>2024</year>;<volume>25</volume>:<fpage>207</fpage>. <pub-id pub-id-type="doi">10.1186/s13059-024-03357-w</pub-id>.<pub-id pub-id-type="pmid">39103856</pub-id>
+<pub-id pub-id-type="pmcid">PMC11302842</pub-id></mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>  <given-names>X-F</given-names></string-name>, <string-name name-style="western"><surname>Huang</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>A multichannel graph neural network based on multisimilarity modality hypergraph contrastive learning for predicting unknown types of cancer biomarkers</article-title>. <source>Brief Bioinform</source>  <year>2024</year>;<volume>25</volume>:<fpage>bbae575</fpage>. <pub-id pub-id-type="doi">10.1093/bib/bbae575</pub-id>.<pub-id pub-id-type="pmid">39523624</pub-id>
+<pub-id pub-id-type="pmcid">PMC11551052</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Tirosh</surname>  <given-names>I</given-names></string-name>, <string-name name-style="western"><surname>Izar</surname>  <given-names>B</given-names></string-name>, <string-name name-style="western"><surname>Prakadan</surname>  <given-names>SM</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Dissecting the multicellular ecosystem of metastatic melanoma by single-cell RNA-seq</article-title>. <source>Science</source>  <year>2016</year>;<volume>352</volume>:<fpage>189</fpage>–<lpage>96</lpage>. <pub-id pub-id-type="doi">10.1126/science.aad0501</pub-id>.<pub-id pub-id-type="pmid">27124452</pub-id>
+<pub-id pub-id-type="pmcid">PMC4944528</pub-id></mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zheng</surname>  <given-names>GXY</given-names></string-name>, <string-name name-style="western"><surname>Terry</surname>  <given-names>JM</given-names></string-name>, <string-name name-style="western"><surname>Belgrader</surname>  <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Massively parallel digital transcriptional profiling of single cells</article-title>. <source>Nat Commun</source>  <year>2017</year>;<volume>8</volume>:14049. <pub-id pub-id-type="doi">10.1038/ncomms14049</pub-id>.<pub-id pub-id-type="pmcid">PMC5241818</pub-id><pub-id pub-id-type="pmid">28091601</pub-id></mixed-citation></ref><ref id="ref29"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hashimshony</surname>  <given-names>T</given-names></string-name>, <string-name name-style="western"><surname>Senderovich</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Avital</surname>  <given-names>G</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>CEL-Seq2: sensitive highly-multiplexed single-cell RNA-Seq</article-title>. <source>Genome Biol</source>  <year>2016</year>;<volume>17:77</volume>. <pub-id pub-id-type="doi">10.1186/s13059-016-0938-8</pub-id>.<pub-id pub-id-type="pmcid">PMC4848782</pub-id><pub-id pub-id-type="pmid">27121950</pub-id></mixed-citation></ref><ref id="ref6"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lall</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Ray</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Bandyopadhyay</surname>  <given-names>S</given-names></string-name></person-group>. <article-title>LSH-GAN enables in-silico generation of cells for small sample high dimensional scRNA-seq data</article-title>. <source>Commun Biol</source>  <year>2022</year>;<volume>5</volume>:<fpage>577</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-022-03473-y</pub-id>.<pub-id pub-id-type="pmid">35688990</pub-id>
+<pub-id pub-id-type="pmcid">PMC9187761</pub-id></mixed-citation></ref><ref id="ref7"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Marouf</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Machart</surname>  <given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Bansal</surname>  <given-names>V</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Realistic in silico generation and augmentation of single-cell RNA-seq data using generative adversarial networks</article-title>. <source>Nat Commun</source>  <year>2020</year>;<volume>11</volume>:<fpage>166</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-019-14018-z</pub-id>.<pub-id pub-id-type="pmid">31919373</pub-id>
+<pub-id pub-id-type="pmcid">PMC6952370</pub-id></mixed-citation></ref><ref id="ref8"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Xu</surname>  <given-names>YG</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>  <given-names>ZG</given-names></string-name>, <string-name name-style="western"><surname>You</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>scIGANs: single-cell RNA-seq imputation using generative adversarial networks</article-title>. <source>Nucleic Acids Res</source>  <year>2020</year>;<volume>48</volume>:<fpage>e85</fpage>. <pub-id pub-id-type="doi">10.1093/nar/gkaa506</pub-id>.<pub-id pub-id-type="pmid">32588900</pub-id>
+<pub-id pub-id-type="pmcid">PMC7470961</pub-id></mixed-citation></ref><ref id="ref9"><label>10.</label><mixed-citation publication-type="journal">Luo E, Hao M, Wei L, Zhang X. scDiffusion: conditional generation of high-quality single-cell data using diffusion model. <source>Bioinformatics</source> 2024;<volume>40</volume>:btae518.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btae518</pub-id><pub-id pub-id-type="pmcid">PMC11368386</pub-id><pub-id pub-id-type="pmid">39171840</pub-id></mixed-citation></ref><ref id="ref10"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zappia</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Phipson</surname>  <given-names>B</given-names></string-name>, <string-name name-style="western"><surname>Oshlack</surname>  <given-names>A</given-names></string-name></person-group>. <article-title>Splatter: simulation of single-cell RNA sequencing data</article-title>. <source>Genome Biol</source>  <year>2017</year>;<volume>18</volume>:<fpage>174</fpage>. <pub-id pub-id-type="doi">10.1186/s13059-017-1305-0</pub-id>.<pub-id pub-id-type="pmid">28899397</pub-id>
+<pub-id pub-id-type="pmcid">PMC5596896</pub-id></mixed-citation></ref><ref id="ref11"><label>12.</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Greene</surname>  <given-names>W</given-names></string-name>
+</person-group>. <source>Accounting for Excess Zeros and Sample Selection in Poisson and Negative Binomial Regression Models</source>. <publisher-name>New York University, Leonard N. Stern School of Business, Department of Economics</publisher-name>, <year>1994</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://hdl.handle.net/2451/26263" ext-link-type="uri">http://hdl.handle.net/2451/26263</ext-link>.</mixed-citation></ref><ref id="ref12"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Van Den Oord</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Vinyals</surname>  <given-names>O</given-names></string-name></person-group>. <article-title>Neural discrete representation learning</article-title>. <source>Advances in neural information processing systems</source>  <year>2017</year>;<volume>30</volume>:6309–18. <pub-id pub-id-type="doi">10.48550/arXiv.1711.00937</pub-id>.</mixed-citation></ref><ref id="ref13"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lopez</surname>  <given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Regier</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Cole</surname>  <given-names>MB</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Deep generative modeling for single-cell transcriptomics</article-title>. <source>Nat Methods</source>  <year>2018</year>;<volume>15</volume>:<fpage>1053</fpage>–<lpage>8</lpage>. <pub-id pub-id-type="doi">10.1038/s41592-018-0229-2</pub-id>.<pub-id pub-id-type="pmid">30504886</pub-id>
+<pub-id pub-id-type="pmcid">PMC6289068</pub-id></mixed-citation></ref><ref id="ref14"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Goodfellow</surname>  <given-names>I</given-names></string-name>, <string-name name-style="western"><surname>Pouget-Abadie</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Mirza</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Generative adversarial networks</article-title>. <source>Communications of the ACM</source>  <year>2020</year>;<volume>63</volume>:<fpage>139</fpage>–<lpage>44</lpage>. <pub-id pub-id-type="doi">10.1145/3422622</pub-id>.</mixed-citation></ref><ref id="ref15"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ho</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Jain</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Abbeel</surname>  <given-names>P</given-names></string-name></person-group>. <article-title>Denoising diffusion probabilistic models</article-title>. <source>Advances in neural information processing systems</source>  <year>2020</year>;<volume>33</volume>:<fpage>6840</fpage>–<lpage>51</lpage>.</mixed-citation></ref><ref id="ref16"><label>17.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rombach</surname>  <given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Blattmann</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Lorenz</surname>  <given-names>D</given-names></string-name>, <etal>et al.</etal></person-group> High-resolution image synthesis with latent diffusion models. <source>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition</source>, <year>2022</year>, Piscataway, NJ: IEEE,<fpage>10684</fpage>–<lpage>95</lpage>. <pub-id pub-id-type="doi">10.48550/arXiv.2112.10752</pub-id>.</mixed-citation></ref><ref id="ref17"><label>18.</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Popov</surname>  <given-names>V</given-names></string-name>, <string-name name-style="western"><surname>Vovk</surname>  <given-names>I</given-names></string-name>, <string-name name-style="western"><surname>Gogoryan</surname>  <given-names>V</given-names></string-name>, <etal>et al.</etal></person-group> Grad-tts: A diffusion probabilistic model for text-to-speech. <source>International Conference on Machine Learning</source>. <publisher-name>Proceedings of Machine Learning Research</publisher-name>, <year>2021</year>, <fpage>8599</fpage>–<lpage>608</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://proceedings.mlr.press/v139/popov21a/popov21a.pdf" ext-link-type="uri">https://proceedings.mlr.press/v139/popov21a/popov21a.pdf</ext-link>.</mixed-citation></ref><ref id="ref18"><label>19.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kong</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Ping</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Huang</surname>  <given-names>J</given-names></string-name>. <etal>et al.</etal></person-group>  <article-title>Diffwave: a versatile diffusion model for audio synthesis</article-title>. <year>2020</year>. arXiv preprint arXiv: 2009.09761. <pub-id pub-id-type="doi">10.48550/arXiv.2009.09761</pub-id>.</mixed-citation></ref><ref id="ref19"><label>20.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Allan</surname>  <given-names>P</given-names></string-name>
+</person-group>. <article-title>Approximation theory of the MLP model in neural networks</article-title>. <source>Acta Numerica</source>  <year>1999</year>;<volume>8</volume>:<fpage>143</fpage>–<lpage>95</lpage>. <pub-id pub-id-type="doi">10.1017/S0962492900002919</pub-id>.</mixed-citation></ref><ref id="ref20"><label>21.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Vadera</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Ameen</surname>  <given-names>S</given-names></string-name></person-group>. <article-title>Methods for pruning deep neural networks</article-title>. <source>Ieee Access</source>  <year>2022</year>;<volume>10</volume>:<fpage>63280</fpage>–<lpage>300</lpage>. <pub-id pub-id-type="doi">10.1109/ACCESS.2022.3182659</pub-id>.</mixed-citation></ref><ref id="ref21"><label>22.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hinton</surname>  <given-names>G</given-names></string-name>, <string-name name-style="western"><surname>Vinyals</surname>  <given-names>O</given-names></string-name>, <string-name name-style="western"><surname>Dean</surname>  <given-names>J</given-names></string-name></person-group>. <article-title>Distilling the knowledge in a neural network</article-title>. <source>Computer Science</source>  <year>2015</year>;<volume>14</volume>:<fpage>38</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="ref22"><label>23.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Nagel</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Fournarakis</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Amjad</surname>  <given-names>RA</given-names></string-name>. <etal>et al.</etal></person-group>  <article-title>A white paper on neural network quantization</article-title>. arXiv preprint arXiv:2106.08295, <year>2021</year>. <pub-id pub-id-type="doi">10.48550/arXiv.2106.08295</pub-id>.</mixed-citation></ref><ref id="ref23"><label>24.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ma</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Fang</surname>  <given-names>G</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>X</given-names></string-name></person-group>. Deepcache: Accelerating diffusion models for free. <source>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition</source>, <year>2024</year>, IEEE Computer Society, Piscataway, NJ, <fpage>15762</fpage>–<lpage>72</lpage>. <pub-id pub-id-type="doi">10.1109/CVPR52733.2024.01492</pub-id>.</mixed-citation></ref><ref id="ref24"><label>25.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ronneberger</surname>  <given-names>O</given-names></string-name>, <string-name name-style="western"><surname>Fischer</surname>  <given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Brox</surname>  <given-names>T</given-names></string-name></person-group>. U-Net: Convolutional Networks for Biomedical Image Segmentation. <source>International Conference on Medical Image Computing and Computer-Assisted</source><year>Intervention, 2015, Springer, Berlin, German</year>. <pub-id pub-id-type="doi">10.48550/arXiv.1505.04597</pub-id>.</mixed-citation></ref><ref id="ref25"><label>26.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ho</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Salimans</surname>  <given-names>T</given-names></string-name></person-group>. <article-title>Classifier-free diffusion guidance</article-title>. <year>2022</year>. arXiv preprint arXiv:2207.12598. <pub-id pub-id-type="doi">10.48550/arXiv.2207.12598</pub-id>.</mixed-citation></ref><ref id="ref26"><label>27.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Schaum</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Karkanias</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Neff</surname>  <given-names>NF</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Single-cell transcriptomics of 20 mouse organs creates a</article-title>. <source>Nature</source>  <year>2018</year>;<volume>562</volume>:<fpage>367</fpage>–<lpage>72</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0590-4</pub-id>.<pub-id pub-id-type="pmid">30283141</pub-id>
+<pub-id pub-id-type="pmcid">PMC6642641</pub-id></mixed-citation></ref><ref id="ref27"><label>28.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Derbois</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Palomares</surname>  <given-names>MA</given-names></string-name>, <string-name name-style="western"><surname>Deleuze</surname>  <given-names>JF</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Single cell transcriptome sequencing of stimulated and frozen human peripheral blood mononuclear cells</article-title>. <source>Scientific Data</source>  <year>2023</year>;<volume>10</volume>:<fpage>433</fpage>. <pub-id pub-id-type="doi">10.1038/s41597-023-02348-z</pub-id>.<pub-id pub-id-type="pmid">37414801</pub-id>
+<pub-id pub-id-type="pmcid">PMC10326076</pub-id></mixed-citation></ref><ref id="ref28"><label>29.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Schiebinger</surname>  <given-names>G</given-names></string-name>, <string-name name-style="western"><surname>Shu</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Tabaka</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming</article-title>. <source>Cell</source>  <year>2019</year>;<volume>176</volume>:<fpage>e922</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2019.02.026</pub-id><pub-id pub-id-type="pmcid">PMC6615720</pub-id><pub-id pub-id-type="pmid">30849376</pub-id></mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Alles</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Karaiskos</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Praktiknjo</surname>  <given-names>SD</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Cell fixation and preservation for droplet-based single-cell transcriptomics</article-title>. <source>BMC Biol</source>  <year>2017</year>;<volume>15</volume>:<fpage>44</fpage>. <pub-id pub-id-type="doi">10.1186/s12915-017-0383-5</pub-id>.<pub-id pub-id-type="pmid">28526029</pub-id>
+<pub-id pub-id-type="pmcid">PMC5438562</pub-id></mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Baron</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Veres</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Wolock</surname>  <given-names>SL</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>A single-cell transcriptomic map of the human and mouse pancreas reveals inter- and intra-cell population structure</article-title>. <source>Cell Syst</source>  <year>2016</year>;<volume>3</volume>:<fpage>346</fpage>–<lpage>360.e4</lpage>. <pub-id pub-id-type="doi">10.1016/j.cels.2016.08.011</pub-id>.<pub-id pub-id-type="pmid">27667365</pub-id>
+<pub-id pub-id-type="pmcid">PMC5228327</pub-id></mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Marshall</surname>  <given-names>JL</given-names></string-name>, <string-name name-style="western"><surname>Doughty</surname>  <given-names>BR</given-names></string-name>, <string-name name-style="western"><surname>Subramanian</surname>  <given-names>V</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>HyPR-seq: single-cell quantification of chosen RNAs via hybridization and sequencing of DNA probes</article-title>. <source>Proc Natl Acad Sci</source>  <year>2020</year>;<volume>117</volume>:<fpage>33404</fpage>–<lpage>13</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.2010738117</pub-id>.<pub-id pub-id-type="pmid">33376219</pub-id>
+<pub-id pub-id-type="pmcid">PMC7776864</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Mizrak</surname>  <given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Levitin</surname>  <given-names>HM</given-names></string-name>, <string-name name-style="western"><surname>Delgado</surname>  <given-names>AC</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Single-cell analysis of regional differences in adult V-SVZ neural stem cell lineages</article-title>. <source>Cell Rep</source>  <year>2019</year>;<volume>26</volume>:<fpage>394</fpage>–<lpage>406.e5</lpage>. <pub-id pub-id-type="doi">10.1016/j.celrep.2018.12.044</pub-id>.<pub-id pub-id-type="pmid">30625322</pub-id>
+<pub-id pub-id-type="pmcid">PMC6368857</pub-id></mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Street</surname>  <given-names>K</given-names></string-name>, <string-name name-style="western"><surname>Risso</surname>  <given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Fletcher</surname>  <given-names>RB</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics</article-title>. <source>BMC Genomics</source>  <year>2018</year>;<volume>19</volume>:<fpage>1</fpage>–<lpage>16</lpage>. <pub-id pub-id-type="doi">10.1186/s12864-018-4772-0</pub-id>.<pub-id pub-id-type="pmid">29914354</pub-id>
+<pub-id pub-id-type="pmcid">PMC6007078</pub-id></mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhang</surname>  <given-names>T</given-names></string-name>, <string-name name-style="western"><surname>Wu</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Li</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>CPPLS-MLP: a method for constructing cell–cell communication networks and identifying related highly variable genes based on single-cell sequencing and spatial transcriptomics data</article-title>. <source>Brief Bioinform</source>  <year>2024</year>;<volume>25</volume>:<fpage>bbae198</fpage>. <pub-id pub-id-type="doi">10.1093/bib/bbae198</pub-id>.<pub-id pub-id-type="pmid">38678387</pub-id>
+<pub-id pub-id-type="pmcid">PMC11056015</pub-id></mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhang</surname>  <given-names>T</given-names></string-name>, <string-name name-style="western"><surname>Ren</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Li</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>scZAG: integrating ZINB-based autoencoder with adaptive data augmentation graph contrastive learning for scRNA-seq clustering</article-title>. <source>Int J Mol Sci</source>  <year>2024</year>;<volume>25</volume>:<fpage>5976</fpage>. <pub-id pub-id-type="doi">10.3390/ijms25115976</pub-id>.<pub-id pub-id-type="pmid">38892162</pub-id>
+<pub-id pub-id-type="pmcid">PMC11172799</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

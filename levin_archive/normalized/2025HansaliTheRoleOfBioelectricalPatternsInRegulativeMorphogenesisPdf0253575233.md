@@ -1,16 +1,16 @@
 ---
-title: "The Role of Bioelectrical Patterns in Regulative Morphogenesis: an Evolutionary Simulation and Validation in Planarian Regeneration"
+title: "The Role of Bioelectrical Patterns in Regulative Morphogenesis: An Evolutionary Simulation and Validation in Planarian Regeneration"
 year: "2025"
 doi: "10.1109/TMBMC.2025.3575233"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025HansaliTheRoleOfBioelectricalPatternsInRegulativeMorphogenes.pdf"
+source_path: "levin_archive/papers/2025HansaliTheRoleOfBioelectricalPatternsInRegulativeMorphogenes.pdf"
 pages: 44
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# The Role of Bioelectrical Patterns in Regulative Morphogenesis: an Evolutionary Simulation and Validation in Planarian Regeneration
+# The Role of Bioelectrical Patterns in Regulative Morphogenesis: An Evolutionary Simulation and Validation in Planarian Regeneration
 
 The role of bioelectrical patterns in regulative morphogenesis: an evolutionary simulation and validation in planarian regeneration
 

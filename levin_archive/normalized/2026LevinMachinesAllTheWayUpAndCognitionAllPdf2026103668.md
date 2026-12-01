@@ -3,7 +3,7 @@ title: "Machines all the way up and cognition all the way down: Updating the mac
 year: "2026"
 doi: "10.1016/j.semcdb.2026.103668"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026LevinMachinesAllTheWayUpAndCognitionAll.pdf"
+source_path: "levin_archive/papers/2026LevinMachinesAllTheWayUpAndCognitionAll.pdf"
 pages: 45
 content_suspect: false
 quality: "ok"

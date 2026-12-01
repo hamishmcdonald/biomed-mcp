@@ -1,0 +1,858 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="eph13222" xml:lang="en" article-type="review-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Exp Physiol</journal-id><journal-id journal-id-type="iso-abbrev">Exp Physiol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9002940</journal-id><journal-id journal-id-type="publisher-id">EPH</journal-id><journal-title-group><journal-title>Experimental Physiology</journal-title></journal-title-group><issn pub-type="ppub">0958-0670</issn><issn pub-type="epub">1469-445X</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9543272</article-id><article-id pub-id-type="pmcid-ver">PMC9543272.1</article-id><article-id pub-id-type="pmcaid">9543272</article-id><article-id pub-id-type="pmcaiid">9543272</article-id><article-id pub-id-type="pmid">35871280</article-id><article-id pub-id-type="doi">10.1113/EP090133</article-id><article-id pub-id-type="publisher-id">EPH13222</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Modern physiology vindicates Darwin's dream</article-title><alt-title alt-title-type="left-running-head">NOBLE</alt-title></title-group><contrib-group><contrib id="eph13222-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Noble</surname><given-names initials="D">Denis</given-names></name><xref rid="eph13222-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>denis.noble@dpag.ox.ac.uk</email></address></contrib></contrib-group><aff id="eph13222-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Physiology</named-content>
+<named-content content-type="organisation-division">Anatomy &amp; Genetics</named-content>
+<institution>University of Oxford</institution>
+<city>Oxford</city>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Denis Noble, Department of Physiology, Anatomy &amp; Genetics Parks Road, Oxford OX1 3PT, UK.<break/>Email: <email>denis.noble@dpag.ox.ac.uk</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>14</day><month>8</month><year>2022</year></pub-date><pub-date pub-type="ppub"><day>01</day><month>9</month><year>2022</year></pub-date><volume>107</volume><issue seq="20">9</issue><issue-id pub-id-type="pmc-issue-id">418734</issue-id><issue-id pub-id-type="doi">10.1113/eph.v107.9</issue-id><fpage>1015</fpage><lpage>1028</lpage><history>
+<date date-type="received"><day>23</day><month>5</month><year>2022</year></date>
+<date date-type="accepted"><day>11</day><month>7</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>07</day><month>10</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>14</day><month>10</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-28 14:54:09.910"><day>28</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Experimental Physiology</italic> published by John Wiley &amp; Sons Ltd on behalf of The Physiological Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="EPH-107-1015.pdf"><?pdf-name EPH-107-1015.pdf?><?pdf-size 1077191?><?pdf-md5 24d8e67488c75dd904d977b5e559ca70?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:3253/9543272/24d8e67488c7/EPH-107-1015.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:EPH-107-1015.pdf"/><abstract><sec id="eph13222-sec-0010"><title>New Findings</title><p>
+<list list-type="bullet" id="eph13222-list-0001"><list-item><p>
+<bold>What is the topic of this review?</bold>
+</p><p>Revisiting the 2013 article ‘Physiology is rocking the foundations of evolutionary biology’.</p></list-item><list-item><p>
+<bold>What advances does it highlight?</bold>
+</p><p>The discovery that the genome is not isolated from the soma and the environment, and that there is no barrier preventing somatic characteristics being transmitted to the germline, means that Darwin's pangenetic ideas become relevant again.</p></list-item></list>
+</p></sec><sec id="eph13222-sec-0020"><title>Abstract</title><p>Charles Darwin spent the last decade of his life collaborating with physiologists in search of the biological processes of evolution. He viewed physiology as the way forward in answering fundamental questions about inheritance, acquired characteristics, and the mechanisms by which organisms could achieve their ends and survival. He collaborated with 19th century physiologists, notably John Burdon‐Sanderson and George Romanes, in his search for the mechanisms of transgenerational inheritance. The discovery that the genome is not isolated from the soma and the environment, and that there is no barrier preventing somatic characteristics being transmitted to the germline, means that Darwin's pangenetic ideas become relevant again. It is time for 21st century physiology to come to the rescue of evolutionary biology. This article outlines research lines by which this could be achieved.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="eph13222-kwd-0001">Charles Darwin</kwd><kwd id="eph13222-kwd-0002">evolutionary biology</kwd><kwd id="eph13222-kwd-0003">extracellular vesicles</kwd><kwd id="eph13222-kwd-0004">George Romanes</kwd><kwd id="eph13222-kwd-0005">inheritance of acquired characteristics</kwd><kwd id="eph13222-kwd-0006">John Burdon‐Sanderson</kwd><kwd id="eph13222-kwd-0007">pangenesis</kwd></kwd-group><counts><fig-count count="3"/><table-count count="0"/><page-count count="14"/><word-count count="11447"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>1 September 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.0 mode:remove_FC converted:07.10.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="eph13222-cit-0119">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2022</year>). <article-title>Modern physiology vindicates Darwin's dream</article-title>. <source>Experimental Physiology</source>, <volume>107</volume>, <fpage>1015</fpage>–<lpage>1028</lpage>. <pub-id pub-id-type="doi">10.1113/EP090133</pub-id>
+<pub-id pub-id-type="pmid">35871280</pub-id><pub-id pub-id-type="pmcid">PMC9543272</pub-id></mixed-citation>
+</p><fn-group><fn id="eph13222-note-0001"><p>Handling Editor: Jeremy Ward</p></fn><fn id="eph13222-note-0002"><p>
+<bold>Funding information</bold>
+</p><p>None</p></fn></fn-group></notes></front><body><sec id="eph13222-sec-0030"><label>1</label><title>HISTORICAL INTRODUCTION: DARWIN'S PHYSIOLOGICAL COLLABORATIONS</title><p>This article revisits an earlier article published in <italic toggle="yes">Experimental Physiology</italic> nearly a decade ago (Noble, <xref rid="eph13222-bib-0074" ref-type="bibr">2013</xref>) entitled ‘Physiology is rocking the foundations of evolutionary biology’. The justification for a revisit is that many new physiological experiments and interpretations of genomic data have appeared. The time is ripe for a reassessment.</p><p>I begin with a largely ignored historical fact: Charles Darwin's later ideas on evolution inspired new physiological experimentation on the processes that could be involved. He was also deeply involved in those experiments. In fact, in the last decade (1872–1882) of his life, he collaborated with three physiologists: Michael Foster, John Burdon‐Sanderson and George Romanes. These collaborations initially focused on the physiological processes that could explain some of Darwin's observations on plants at his home, Down House in Kent.</p><p>He was intrigued by plants capable of catching insects, such as Venus’ fly‐trap, <italic toggle="yes">Dionaea muscipula</italic>. The leaves develop rows of sensitive hairs which sense when an insect arrives on the plant. What intrigued Darwin was the rapidity with which the convex leaves can snap together while changing shape to become concave, so forming a cavity within which the insect becomes trapped (Hodick &amp; Sievers, <xref rid="eph13222-bib-0044" ref-type="bibr">1988</xref>). Plants are not generally capable of such rapid movement. The fly‐trap and similar insectivorous plants are unusual in reacting so quickly. He worked therefore with Burdon‐Sanderson to determine whether the rapid trigger might be electrical, just as 19th century physiologists had demonstrated rapid action potentials in nerves and muscles in animals. Burdon‐Sanderson (<xref rid="eph13222-bib-0011" ref-type="bibr">1873</xref>, <xref rid="eph13222-bib-0012" ref-type="bibr">1888</xref>) and Burdon‐Sanderson and Page (<xref rid="eph13222-bib-0013" ref-type="bibr">1876</xref>) showed that the mechanism does indeed involve an action potential (Williams, <xref rid="eph13222-bib-0111" ref-type="bibr">1973</xref>, <xref rid="eph13222-bib-0112" ref-type="bibr">2002</xref>). Modern experiments show that plants do this via calcium channels (Beilby, <xref rid="eph13222-bib-0007" ref-type="bibr">1984</xref>; Williamson &amp; Ashley, <xref rid="eph13222-bib-0113" ref-type="bibr">1982</xref>; see Krol et al., <xref rid="eph13222-bib-0054" ref-type="bibr">2006</xref> for discussion and further references). (Darwin did not put his name to the 1873 publication, as was his custom generally in such collaborations.)</p><p>Burdon‐Sanderson also introduced Darwin to his student at UCL, George Romanes, which led to a collaboration of great importance to evolutionary biology. In <italic toggle="yes">The Origin of Species</italic> (Darwin, <xref rid="eph13222-bib-0023" ref-type="bibr">1859</xref>) Darwin had already subscribed to the inheritance of acquired characteristics through use and disuse, in addition to the process of natural selection. He refers to such inheritance around 12 times in the book. In his Introduction to the 1964 Harvard reprint of Darwin's book (Mayr, <xref rid="eph13222-bib-0062" ref-type="bibr">1964</xref>, <xref rid="eph13222-bib-0063" ref-type="bibr">1982</xref>), Mayr writes:
+<disp-quote content-type="quotation"><p>Curiously few evolutionists have noted that, in addition to natural selection, Darwin admits use and disuse as an important evolutionary mechanism. In this he is perfectly clear. For instance… on page 137 he says that the reduced size of the eyes in moles and other burrowing mammals is ‘probably due to gradual reduction from disuse, but aided perhaps by natural selection’. In the case of cave animals, when speaking of the loss of eyes he says, ‘I attribute their loss wholly to disuse’ (p. 137). On page 455 he begins unequivocally, ‘At whatever period of life disuse or selection reduces an organ…’. The importance he gives to use or disuse is indicated by the frequency with which he invokes this agent of evolution in the Origin. I find references on pages 11, 43, 134, 135, 136, 137, 447, 454, 455, 472, 479, and 480.</p></disp-quote>
+</p><p>Nine years later, in <italic toggle="yes">The Variation of Animals and Plants Under Domestication</italic> (Darwin, <xref rid="eph13222-bib-0024" ref-type="bibr">1868</xref>), he speculated on the possible mechanisms of pangenesis since he realised that, in organisms with separate specialised germ‐lines, there would need to be communication between the soma and the germ‐line for such pangenetic inheritance to be possible. He treated his theory of pangenesis as a 'beloved child’ (Desmond &amp; Moore, <xref rid="eph13222-bib-0029" ref-type="bibr">1991</xref>, p 551), so this was no passing fancy. He very much wished it to be true. He postulated the existence of tiny particles, which he called gemmules, which could communicate from the soma to the germ‐line. He wrote:
+<disp-quote content-type="quotation"><p>Physiologists maintain, as we have seen, that each cell, though to a large extent dependent on others, is to a certain extent, independent or autonomous. I go one step further, and assume that each cell casts off a free gemmule, which is capable of reproducing a similar cell. (Darwin, <xref rid="eph13222-bib-0024" ref-type="bibr">1868</xref>, vol. 2, pp. 377)</p></disp-quote>
+</p><p>He fully acknowledged the speculative nature of his theory:
+<disp-quote content-type="quotation"><p>The existence of free gemmules is a gratuitous assumption, yet it can hardly be seen as very improbable, seeing that cells have the power of multiplication through the self‐division of their contents. (Darwin, <xref rid="eph13222-bib-0024" ref-type="bibr">1868</xref>, vol. 2, pp. 378)</p></disp-quote>
+</p><p>He therefore imagined his gemmules as rather like spores. As I will show in a later section of this article, Darwin was correct to see cells as ‘casting off a free gemmule’, and we have had to wait for more than a century for the resolution of microscopy of living tissues to become great enough to visualise what I will argue are Darwin's gemmules (see video ‘Rediscovering the real Darwin’: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.youtube.com/watch?v=H8jPyHFKU7I" ext-link-type="uri">https://www.youtube.com/watch?v=H8jPyHFKU7I</ext-link>).</p><p>But, in orthodox 20th century evolutionary biology, Darwin's idea was dismissed outright since, if true, it would break a cardinal, but unproven (see, e.g., Noble, <xref rid="eph13222-bib-0075" ref-type="bibr">2016</xref>, pp. 126–128), assumption of the Modern Synthesis, that is, the Weismann Barrier, which postulates that the germline is isolated from influences via the organism or its environment. It is important to note that Weismann's idea was first formulated after Darwin's death in 1882 (Weismann, <xref rid="eph13222-bib-0108" ref-type="bibr">1892</xref>, <xref rid="eph13222-bib-0109" ref-type="bibr">1893</xref>). Darwin therefore never had an opportunity to respond to Weismann's radical proposal.</p><p>Yet, the evidence shows that, had he lived to see it, Darwin would have opposed Weismann, since Darwin treated pangenesis as his ‘beloved child’, in the sense that he put a lot of effort into trying to prove it. This evidence is clear in his sustained collaboration with George Romanes. Their strategy was to perform experiments in which the tissues of different plant species were grafted together to see whether they could communicate their presumed gemmules, and so their characteristics, to each other, conceivably even fusing to form new species. Had they succeeded, they would have discovered a mechanism by which hybridisation could lead to a form of symbiogenesis.</p><p>Romanes became Darwin's staunch defender against Weismann. When Darwin passed away, Romanes persisted with the experiments, and eventually published an article in the <italic toggle="yes">Zoological Journal of the Linnean Society</italic> in which he proposed a theory of physiological selection in addition to natural selection (Romanes, <xref rid="eph13222-bib-0096" ref-type="bibr">1886</xref>). Romanes also became the Secretary of the Linnean Society. But his theory of physiological selection remained just that, an interesting and potentially ground‐breaking theory, but largely without the experimental evidence that he and Darwin had tried hard to find. The problem was that the methods of microscopy of the 19th century did not have the resolution required to visualise what might have existed as the postulated gemmules.</p><p>Romanes died in 1894, at the early age of 46. Had he lived just another few years he would have witnessed the rediscovery of Mendel's work on genetics and could have planned pangenesis experiments much more likely to succeed. He might even have predated Waddington (<xref rid="eph13222-bib-0106" ref-type="bibr">1942</xref>, <xref rid="eph13222-bib-0107" ref-type="bibr">1959</xref>) in his fruit fly experiments showing the inheritance of an acquired characteristic. As it was, Darwin's dream that his young colleague might vindicate his pet theory died with Romanes. It would take more than a century before that dream could be fully resurrected. Unfortunately, Weismann and his imagined Barrier, not Romanes's and Darwin's also‐imagined gemmules, became the basis on which the 20th century Modern Synthesis was developed. Romanes's and Darwin's ‘beloved child’ was still‐born.</p></sec><sec id="eph13222-sec-0040"><label>2</label><title>DARWIN AND THE FOUNDATION OF THE PHYSIOLOGICAL SOCIETY IN 1876</title><p>Further evidence for the close professional relations between Darwin and the early British physiologists comes from the minutes of the foundation meetings of The Physiological Society in 1876. The two titans of evolutionary biology, Charles Darwin and Thomas Henry Huxley, were foundation members. Figure <xref rid="eph13222-fig-0001" ref-type="fig">1</xref> shows that the first meeting was chaired by Burdon‐Sanderson at his London home with Huxley, Foster and Romanes all present as founding members. The minutes also show Charles Darwin elected to Honorary Membership at the subsequent meeting in Romanes's home, when the minutes were signed by Michael Foster. When I first noticed these minutes during the Centenary celebrations of the Society in 1976 (Noble, <xref rid="eph13222-bib-0070" ref-type="bibr">1976</xref>) I imagined that the founders simply wished to honour Charles Darwin as the greatest naturalist of the 19th century. I did not realise that the honour was also due to Darwin in his additional role in the science of physiology itself. Darwin clearly saw physiology as an essential cornerstone of the nuanced version of evolutionary theory that he was developing with Romanes in his last decade.</p><fig position="float" fig-type="FIGURE" id="eph13222-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>photographs of pages from the 1876 Minute Book showing that Burdon‐Sanderson chaired the inaugural meeting at which T. H. Huxley, Michael Foster and George Romanes were all present, and that Charles Darwin was elected one of the first Honorary Members</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="EPH-107-1015-g002.jpg"><?image-name EPH-107-1015-g002.jpg?><?image-size 43112?><?image-md5 fd8fbe22440a632dbeee7b8575e9d109?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 314?><?image-original-width 820?><?image-scaled-height 209?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/3253/9543272/fd8fbe22440a/EPH-107-1015-g002.jpg?><?thumb-name EPH-107-1015-g002.gif?><?thumb-size 13420?><?thumb-md5 07c5a3905dd649e543e9c7064b6ae229?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 77?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/3253/9543272/07c5a3905dd6/EPH-107-1015-g002.gif?></graphic></fig><p>With this historical introduction, I will now turn to the role of physiology in evolutionary biology today and how it can vindicate Darwin's ‘beloved child’. I will show how we can echo Darwin's and Romanes's search for a physiological understanding of the evolutionary process and so complete Darwin's dream.</p></sec><sec id="eph13222-sec-0050"><label>3</label><title>PHYSIOLOGY UNDERMINES THE FOUNDATIONS OF THE MODERN SYNTHESIS</title><sec id="eph13222-sec-0060"><label>3.1</label><title>Origin of the 2013 <italic toggle="yes">Experimental Physiology</italic> article</title><p>A decade ago, in 2012, I lectured to the Congress of the Chinese Association of Physiological Sciences in Suzhou (see video on <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.youtube.com/watch?v=kOKOacjdi40" ext-link-type="uri">https://www.youtube.com/watch?v=kOKOacjdi40</ext-link>), which was repeated as the President's Lecture at the 2013 International Congress of Physiological Sciences in Birmingham, UK, and subsequently published in <italic toggle="yes">Experimental Physiology</italic> (Noble, <xref rid="eph13222-bib-0074" ref-type="bibr">2013</xref>). That article has been highly cited, but it, and particularly the videoed lectures on which it is based, were also the subject of a wave of abusive critical comments on social media and weblogs challenging all the evidence presented for physiology ‘rocking the foundations of evolutionary biology’ (see 2016 video on <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.youtube.com/watch?v=KeVlBFX0qVc" ext-link-type="uri">https://www.youtube.com/watch?v=KeVlBFX0qVc</ext-link>). Yet, over the intervening decade, there has been no response published in a peer‐reviewed journal by any of the vociferous critics. So, the article still stands and it is worth summarizing the central points. They were:
+<list list-type="bullet" id="eph13222-list-0002"><list-item><p>Selection is at the level of organisms, not genes.</p></list-item><list-item><p>Acquired characteristics can be inherited, as Darwin also assumed.</p></list-item><list-item><p>There is no replicator separate from the vehicle.</p></list-item><list-item><p>Genomes are not isolated from the organism and its environment.</p></list-item></list>
+</p><p>There was sufficient evidence in 2013 to justify these points and that they require a fundamental revision of 20th century evolutionary theory which, incidentally, would bring it into line with Darwin's own later position. Selfish Gene theory (Noble, <xref rid="eph13222-bib-0073" ref-type="bibr">2011</xref>) and the associated ideas of genetic causation (Noble, <xref rid="eph13222-bib-0071" ref-type="bibr">2008a</xref>) need revising. One way to illustrate that need is to ask how the concept of the Tree of Life has developed. As illustrated in Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>, the tree idea as first sketched by Lamarck (<xref rid="eph13222-bib-0055" ref-type="bibr">1809</xref>) and Darwin (<xref rid="eph13222-bib-0021" ref-type="bibr">1837</xref>) has now become an extensive network as much as it is a tree.</p><fig position="float" fig-type="FIGURE" id="eph13222-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>The tree of life becomes a network. Black lines represent the classical tree; grey lines represent the extent to which the tree has become a network There is promiscuous exchange and development of nucleotide sequences between unicellular life forms. Later symbiotic fusions of cyanobacteria and proteobacteria enabled the development of multicellular plants and animals. In multicellular organisms, plants, animals and fungi, the exchange of nucleotide sequences and proteins between somatic and germline cells can influence the development of future generations. (Based on the work of Carl Woese, who identified the Archaea, and a diagram from Franklin Harold, <italic toggle="yes">In Search of Cell History</italic>, University of Chicago Press, 2014)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="EPH-107-1015-g003.jpg"><?image-name EPH-107-1015-g003.jpg?><?image-size 31388?><?image-md5 dfd53d3d2800d1d1aad8c405a62a16bf?><?image-image-server-status NEVER_LOAD?><?image-original-height 487?><?image-original-width 360?><?image-scaled-height 487?><?image-scaled-width 360?><?image-cloudpmc-urn urn:cdn:blobs/3253/9543272/dfd53d3d2800/EPH-107-1015-g003.jpg?><?thumb-name EPH-107-1015-g003.gif?><?thumb-size 3846?><?thumb-md5 0e396088611dd8392b6a6e91f72f4bd6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3253/9543272/0e396088611d/EPH-107-1015-g003.gif?></graphic></fig></sec><sec id="eph13222-sec-0070"><label>3.2</label><title>Species have frequently exchanged their components during evolution</title><p>The reason the tree has become an extensive network is that organisms have frequently exchanged their components, including nucleotide sequences, during their evolution. Several papers and books published recently document the details (Noble, <xref rid="eph13222-bib-0080" ref-type="bibr">2021a</xref>, <xref rid="eph13222-bib-0081" ref-type="bibr">2021b</xref>, <xref rid="eph13222-bib-0082" ref-type="bibr">2022</xref>; Shapiro, <xref rid="eph13222-bib-0099" ref-type="bibr">2022a</xref>, <xref rid="eph13222-bib-0100" ref-type="bibr">2022b</xref>; Shapiro &amp; Noble <xref rid="eph13222-bib-0101" ref-type="bibr">2021</xref>). Shapiro &amp; Noble (<xref rid="eph13222-bib-0101" ref-type="bibr">2021</xref>) document in detail the many experimental discoveries made over a period of many years that fall outside the range of the M.odern Synthesis, but are neglected or downplayed in modern textbooks and popularisations. Out of 40 such discoveries identified and referenced, only three are given any attention at all, and usually not accurately. Many of these discoveries relate to the way in which species exchange, develop and fuse their nucleotide sequences and genomes (the grey lines in Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>).</p><p>Symbiogenesis (the process most relevant to Darwin's and Romanes's efforts), for example, is hardly referred to at all in Futuyma and Kirkpatrick's (<xref rid="eph13222-bib-0035" ref-type="bibr">2018</xref>) standard textbook, <italic toggle="yes">Evolution</italic>, and its main champion, Lynn Margulis, is not even openly acknowledged. Yet, as Darwin would surely have recognised given its proximity to the processes he was researching with Romanes, symbiogenesis was a crucial evolutionary transition, creating greatly improved production of ATP, leading to the possibility of multicellular organisms. Metazoan life as we now know it on our planet, including humans, simply would not have been possible without this transition. Plants developed from fusion of cyanobacteria with eukaryote ancestors to generate what became plastids. Alphaproteobacteria fused with urkaryotes to form mitochondria in the eukaryotic cell line.</p><p>Darwin and Romanes were therefore correct to look for physiological processes by which different species could fuse their constituent components and properties. Today, we know that this has happened time and again during the evolution of life on earth.</p><p>Had Romanes lived to witness the work of Mereschkowsky (<xref rid="eph13222-bib-0067" ref-type="bibr">1910</xref>) and Kozo‐Polyansky (<xref rid="eph13222-bib-0053" ref-type="bibr">1924</xref>) on the fusion processes that gave plants their energy‐producing plastids, he would have had the clue he needed: the first indications that fusion of different species could succeed in generating new species. The 20th century development of evolutionary biology could have been based on Romanes's idea of physiological selection, meaning selection of a fusion process that resulted in new physiological processes. Instead, we had to wait until 1971 for Lynn Margulis (<xref rid="eph13222-bib-0060" ref-type="bibr">1970</xref>, <xref rid="eph13222-bib-0061" ref-type="bibr">1981</xref>) to show that a similar process had generated mitochondria in eukaryotes.</p></sec><sec id="eph13222-sec-0080"><label>3.3</label><title>The hardening of the Modern Synthesis</title><p>Noble (<xref rid="eph13222-bib-0080" ref-type="bibr">2021a</xref>) complements the article with Shapiro (Shapiro &amp; Noble, <xref rid="eph13222-bib-0101" ref-type="bibr">2021</xref>) since it unravels the historical process by which orthodox evolutionary biology became trapped in a highly restricted version of the Modern Synthesis. The evolutionary biologist Steven J. Gould (<xref rid="eph13222-bib-0042" ref-type="bibr">2002</xref>) called this historical change the ‘hardening’ of the Modern Synthesis. That hardening has recently been analysed from a historical perspective in Noble and Noble (<xref rid="eph13222-bib-0086" ref-type="bibr">2022</xref>), showing that it can be dated to around 1963, when Julian Huxley wrote an Introduction to the second edition of his book <italic toggle="yes">Evolution: The Modern Synthesis</italic> (Huxley, 1942, <xref rid="eph13222-bib-0046" ref-type="bibr">2010</xref>). Huxley's original book, the 1942 edition, was extraordinarily broad, with a substantial number of the discoveries identified by Shapiro and Noble (<xref rid="eph13222-bib-0101" ref-type="bibr">2021</xref>) acknowledged or foreseen. By contrast, the introduction to the 1963 edition is deeply influenced by the work of Watson and Crick on the double helix nature of DNA. Huxley writes:
+<disp-quote content-type="quotation"><p>I have left to the end the most important scientific event of our times – the discovery by Watson and Crick that the deoxyribonucleic acids – DNA for short – are the true physical basis for life, and provide the mechanism of heredity and evolution. Their chemical structure, combining two elongated linear sequences in a linked double spiral or bihelix, makes them self‐reproducing, and ensures that they can act as a code, providing an immense amount of genetical 'information,’ together with occasional variations of information (mutations) which also reproduce themselves. Linear constructions of DNA are, of course, the primary structures in the genetic organelles we call chromosomes. (Huxley, <xref rid="eph13222-bib-0047" ref-type="bibr">1963</xref>, p 614 in the 2010 reprint)</p></disp-quote>
+</p><p>This is the smoking gun in the story. In common with many other biologists at that time, Huxley was so impressed with the molecular biological discoveries of Watson and Crick and their interpretation as supporting the Central Dogma of molecular biology (Crick, <xref rid="eph13222-bib-0018" ref-type="bibr">1958</xref>, <xref rid="eph13222-bib-0019" ref-type="bibr">1970</xref>) that he did not stop to ask the question whether it really is true that the double helix ‘makes them self‐reproducing’, nor whether they really ‘act as a code’. Neither of Huxley's conclusions are correct. I am certainly not the first to point out the errors involved. Yet they are still not widely acknowledged.</p></sec><sec id="eph13222-sec-0090"><label>3.4</label><title>Summary of why DNA does not self‐replicate</title><p>The essence of this argument can be summarized in five stages:
+<list list-type="bullet" id="eph13222-list-0003"><list-item><p>DNA cannot replicate ‘like a crystal’ (Dawkins, <xref rid="eph13222-bib-0027" ref-type="bibr">1976</xref>). It is a flexible thread wound around the chromatin proteins that can be partially unwound when it needs to be used as a template to make RNAs and proteins.</p></list-item><list-item><p>The natural error‐rate of DNA replication is around 1 in 10<sup>4</sup> which, in a genome of 3 billion base pairs, would generate as many as hundreds of thousands of errors.</p></list-item><list-item><p>In normal cell division those errors are then corrected by the living cell which can reduce the error rate to just 1 in 10<sup>10</sup>.</p></list-item><list-item><p>.Mismatches in the double helix, and other molecular clues, are used by the cell to enable the highly accurate error‐correction process.</p></list-item><list-item><p>So far as we know, only the complex processes of a living cell make this possible.</p></list-item></list>
+</p><p>Therefore, there is no replicator separate from its vehicle. DNA cannot replicate faithfully outside a living cell. This fact alone destroys Selfish Gene theory as a valid scientific hypothesis (Noble &amp; Noble, <xref rid="eph13222-bib-0092" ref-type="bibr">2022b</xref>).</p></sec><sec id="eph13222-sec-0100"><label>3.5</label><title>‘Selfishness’ in genes is not physiologically testable</title><p>Dawkins's justification for calling genes ‘selfish’ is that they increase their number in the gene pool and that this can be experimentally counted: ‘Genes can be counted and their frequency is the measure of their success’ (Dawkins, <xref rid="eph13222-bib-0026" ref-type="bibr">2016</xref>, p 346). But this is vacuous since we cannot use the defining characteristic of a ‘selfish’ gene, that is, success in increasing its number in future generations, as the only experimental prediction the theory can make. The founding definitions of a valid theory cannot be used as experimental confirmation of the theory, since they are necessarily true. Nor can the problem be side‐stepped by defining all genes as selfish, as I earlier wrote:
+<disp-quote content-type="quotation"><p>What does ‘selfish’ mean in the selfish gene story? First we must decide whether ‘selfish’ defines a property that is universal to all genes (or even all DNA sequences) or whether it is a characteristic that distinguishes some DNA sequences from others. This is not as easy as it may seem. I suspect that the original intention was that all genes could be represented as ‘seeking’ their own success in the gene pool, regardless of how effective they might be in achieving this. One reason for thinking this is that so‐called junk DNA is represented in the selfish gene story as an arch‐example of selfishness: hitching a ride even with no function.</p></disp-quote>
+<disp-quote content-type="quotation"><p>But on that interpretation, the demonstration that the concept is of no utility in physiological science is trivially easy. Interpreted in this way, a gene cannot ‘help’ being selfish. That is simply the nature of any replicator. But since ‘selfishness’ would not itself be a difference between successful and unsuccessful genes (success being defined here as increasing frequency in the gene pool), nor between functional and non‐functional genes, there would be no cashable value whatsoever for the idea in physiology. Physiologists study what makes systems work. It matters to us whether something is successful or not. Attributing selfishness to all genes therefore leaves us with nothing we could measure to determine whether ‘selfishness’ is a correct attribute. As metaphor, it may work. But as a scientific hypothesis it is empty. (Noble, <xref rid="eph13222-bib-0073" ref-type="bibr">2011</xref>, p. 1010).</p></disp-quote>
+</p></sec><sec id="eph13222-sec-0110"><label>3.6</label><title>Physiological sensing and communication networks control the error‐correcting process</title><p>The fact that DNA is not a self‐replicator is what gives living organisms control over the error‐correcting process. The immune system uses this control to reduce error‐correction in the variable part of the DNA template for immunoglobulins and so generate millions of new DNA sequences from which the organism selects the very few that can work as the template for a successful antibody. The same process of hypermutation occurs in bacteria (e.g., in reaction to antibiotics) and in many other organisms when under stress. Organisms can therefore, at least partly, direct their own evolution. These are the reasons why evolution cannot be completely blind (Noble &amp; Noble, <xref rid="eph13222-bib-0087" ref-type="bibr">2017</xref>). Organisms have the ability to feel their way forwards in difficult times, which is when they employ hypermutation and other genetic processes to find a way through. The process is one in which disorder, such as random mutations, can be harnessed to serve the ordering regulatory processes in living systems (Noble, <xref rid="eph13222-bib-0075" ref-type="bibr">2016</xref>; Noble &amp; Noble, <xref rid="eph13222-bib-0088" ref-type="bibr">2018</xref>).</p><p>Controlling the error‐correcting process is a well‐documented way for organisms to react functionally since, in the immune system, it is functionally directed for two reasons. First, the process is activated in response to environmental challenges, and is therefore targeted at meeting those challenges. Second, it can be targeted at specific sequence regions in the genome (Odegard &amp; Schatz, <xref rid="eph13222-bib-0094" ref-type="bibr">2006</xref>). Understanding the ability for organisms to achieve such targeting depends on unravelling the extraordinary processes by which events at the cell surface can trigger messages travelling via the microfilaments to specific regions of the nucleus (e.g., Ma et al., <xref rid="eph13222-bib-0059" ref-type="bibr">2014</xref>; Kar et al., <xref rid="eph13222-bib-0052" ref-type="bibr">2016</xref>). So much for the idea that the genes are ‘sealed off from the outside world’ (Dawkins, <xref rid="eph13222-bib-0027" ref-type="bibr">1976</xref>). On the contrary, they are the most open to influences from the environment (Noble &amp; Noble, <xref rid="eph13222-bib-0085" ref-type="bibr">2021</xref>). For a valuable review of the physiological mechanisms of stress‐induced evolution see Mojica and Kueltz (<xref rid="eph13222-bib-0068" ref-type="bibr">2022</xref>), who list the five stress‐induced changes as: (1) mutation rates, (2) histone post‐translational modifications, (3) DNA methylation, (4) chromoanagenesis and (5) transposable element activity.</p><p>I will return to the role of signalling via microfilaments in a later section.</p></sec><sec id="eph13222-sec-0120"><label>3.7</label><title>Are extracellular vesicles capable of functioning as Darwin's gemmules?</title><p>Extracellular vesicles (EVs) were first identified using electron microscopy. Cells were found to be surrounded by a variety of what appeared to be debris, ‘cellular dust’ (Corbel &amp; Lorico, <xref rid="eph13222-bib-0016" ref-type="bibr">2019</xref>). They are known to be formed by cells in a variety of ways. They are called exosomes when formed from multi‐vesicular bodies in cells, ectosomes or micro‐vesicles when formed from the cell membrane, and apoptotic bodies when released during cell death. Raposo et al. (<xref rid="eph13222-bib-0095" ref-type="bibr">1996</xref>) were the first to show that exosomes could contain components that induce T cell responses. Since then, functional properties have been found in a wide variety of clinical conditions, summarised in <italic toggle="yes">Exosomes: A Clinical Compendium</italic> (Edelstein et al., <xref rid="eph13222-bib-0031" ref-type="bibr">2019</xref>). I was one of the editors of that volume and I was surprised by the wide variety of cell types and forms of communication that had been found in many different clinical conditions. It was impossible to avoid an obvious question. Darwin in 1868 had written ‘each cell casts off a free gemmule, which is capable of reproducing a similar cell’. His text only needs revising to read <italic toggle="yes">capable of influencing other cells</italic> (instead of ‘reproducing a similar cell’) for his gemmules to become the extracellular vesicles of today. After all, his idea did not need them to reproduce, only to influence characteristics. I therefore contributed an article myself to the book (Noble, <xref rid="eph13222-bib-0079" ref-type="bibr">2019</xref>) drawing attention to the possibility that EVs and exosomes could function as Darwin's supposed gemmules.</p></sec><sec id="eph13222-sec-0130"><label>3.8</label><title>Transmission of regulatory molecules and nucleotide sequences to the germline</title><p>Molecules capable of influencing gene regulation can be transmitted to the germ cells in a variety of circumstances, including in vitro transfers in which sperm cells act as vectors for introducing DNA into egg cells, transmission of regulatory small RNAs from the epididymus to epididymal spermatozoa, long distance transmission from the brain to the germline, and reverse transcription of nucleotide sequences into the genome (Cossetti et al., <xref rid="eph13222-bib-0017" ref-type="bibr">2014</xref>; Chen et al., <xref rid="eph13222-bib-0014" ref-type="bibr">2016</xref>; Chen, Yan &amp; Duan, <xref rid="eph13222-bib-0015" ref-type="bibr">2016</xref>; Lavitrano et al., <xref rid="eph13222-bib-0057" ref-type="bibr">1989</xref>, <xref rid="eph13222-bib-0058" ref-type="bibr">2006</xref>; Noble, <xref rid="eph13222-bib-0079" ref-type="bibr">2019</xref>; Skvortsova et al., <xref rid="eph13222-bib-0102" ref-type="bibr">2018</xref>; Spadafora, <xref rid="eph13222-bib-0103" ref-type="bibr">2018</xref>; Zhang et al., <xref rid="eph13222-bib-0118" ref-type="bibr">2018</xref>).</p><p>Good examples of functional transmission of soma characteristics include the work of Zhang et al. (<xref rid="eph13222-bib-0118" ref-type="bibr">2018</xref>) identifying the nucleotide sequences that transmit paternally acquired metabolic disorders, and Toker et al. (<xref rid="eph13222-bib-0104" ref-type="bibr">2022</xref>) showing the transgenerational inheritance of sexual attractiveness in <italic toggle="yes">C. elegans</italic> via small RNAs and HRDE‐1. The review by Skvortsova et al. (<xref rid="eph13222-bib-0102" ref-type="bibr">2018</xref>) is particularly valuable since it covers a very wide field of work on transgenerational inheritance and a wide variety of possible mechanisms.</p><p>The question now, therefore, is not whether Darwin's idea was correct in supposing that gemmules (aka EVs) exist, and that the soma can influence the germline, but rather what transgenerational forms of inheritance are actively promoted. This is a new field of research and it is full of opportunities for physiological approaches to clarify (see Allis et al., <xref rid="eph13222-bib-0002" ref-type="bibr">2015</xref>). As physiologists we have no difficulty with accepting the influence of parental transmission on the health and disease of their children. Gluckman and Hanson's book, <italic toggle="yes">The Fetal Matrix: Evolution, Development and Disease</italic> (<xref rid="eph13222-bib-0040" ref-type="bibr">2005</xref>), showed even 17 years ago that we already know that Darwin was correct both in accepting the existence of parental influences in inheritance, but also in recognising the importance of physiology in understanding the processes by which evolution is achieved.</p><p>In view of the immense impact that the Central Dogma had on Julian Huxley and the unnecessary hardening of the Modern Synthesis, it is time that the diagrams of the Central Dogma should be updated to include the physiological processes that control DNA replication, expression and reorganisation. Figure <xref rid="eph13222-fig-0003" ref-type="fig">3</xref> does that by placing the functional physiological networks in a central place in the chains of causes and effects between the environment, the organism, its DNAs, RNAs and proteins.</p><fig position="float" fig-type="FIGURE" id="eph13222-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>The Central Dogma of molecular biology (bottom row of the relations between DNA, RNA and proteins) placed in the context of physiological control by the functional physiological networks. Those networks are subject to environmental influences (black arrow) as well as contributing to the environment (white arrow). DNA expression and reorganisation is under control by the functional networks (hatched arrow). RNAs and proteins form important components of the functional networks (upward shaded arrows), while the functional networks determine how protein amino acid chains are folded (downward arrow from networks to proteins). The physical environment also has direct effects on DNA, for example, through radiation breakage. (Edited from Noble, <xref rid="eph13222-bib-0080" ref-type="bibr">2021a</xref>; Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="EPH-107-1015-g001.jpg"><?image-name EPH-107-1015-g001.jpg?><?image-size 90851?><?image-md5 c3627423bc16a7379b0c86b0aa757d5a?><?image-image-server-status NEVER_LOAD?><?image-original-height 537?><?image-original-width 540?><?image-scaled-height 537?><?image-scaled-width 540?><?image-cloudpmc-urn urn:cdn:blobs/3253/9543272/c3627423bc16/EPH-107-1015-g001.jpg?><?thumb-name EPH-107-1015-g001.gif?><?thumb-size 5490?><?thumb-md5 acc027e247ef16ffe0783dcb46b38bc9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 99?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3253/9543272/acc027e247ef/EPH-107-1015-g001.gif?></graphic></fig><p>Figure <xref rid="eph13222-fig-0003" ref-type="fig">3</xref> also represents the extent to which feedback control is involved in organisms, all the way from the environment to the genome. We owe this understanding to the application of control theory in physiology, pioneered by Claude Bernard in the 19th century and Walter Cannon in the 20th. Bernard can therefore be regarded as the first systems biologist (Noble, <xref rid="eph13222-bib-0072" ref-type="bibr">2008b</xref>). His work may well have been known to Darwin since the founders of The Physiological Society in 1876 much admired Bernard. He referred to the ‘constancy of the internal environment’, but today we know that none of the regulated variables are strictly constant. Organisms need to balance the regulation of one variable against another. Organisms are not simple thermostats. Bernard's ‘constancy of the internal environment’ has therefore been replaced by processes that require much more complex decisions in balancing the regulation of one controlled variable against that of many others.</p></sec></sec><sec id="eph13222-sec-0140"><label>4</label><title>SUMMARY OF EXPERIMENTAL FINDINGS CONTRARY TO THE MODERN SYNTHESIS</title><p>The unravelling of the fundamental bases of the Modern Synthesis depends on the accumulation of contrary experimental evidence by many scientists during the last 100 years. In this section I will briefly summarise those findings that are relevant to the diagrams in Figures <xref rid="eph13222-fig-0002" ref-type="fig">2</xref> and <xref rid="eph13222-fig-0003" ref-type="fig">3</xref>, and indicate who was responsible for them. In my experience many physiologists are unaware of the major changes that are underway in evolutionary biology and why those changes are very important for the future contributions physiology could make to those developments. The aim of this section of my paper is to point the way for physiologists to understand and catch up on knowledge of these important evolutionary processes and to propose areas for future research.</p><sec id="eph13222-sec-0150"><label>4.1</label><title>Symbiogenesis</title><p>The process by which symbiogenesis became recognised as a major step in understanding evolutionary biology is the subject of a short review by Gray (<xref rid="eph13222-bib-0043" ref-type="bibr">2017</xref>). Lynn Margulis was the scientist responsible for resurrecting an idea first proposed by Mereschkowsky (<xref rid="eph13222-bib-0067" ref-type="bibr">1910</xref>) and Kozo‐Polyansky (<xref rid="eph13222-bib-0053" ref-type="bibr">1924</xref>) for the cyanobacterial origin of plastids (chloroplasts) in plants. Margulis (<xref rid="eph13222-bib-0060" ref-type="bibr">1970</xref>, <xref rid="eph13222-bib-0061" ref-type="bibr">1981</xref>) identified alphaproteobacteria as the origin of mitochondria in eukaryotes. The evidence depends on:
+<disp-quote content-type="quotation"><p>a confluence of data — biochemical, molecular, and cell biological, coupled with the characterisation in a group of eukaryotic microbes (the jakobid flagellates) of a gene‐rich mitochondrial genome that strongly resembles a shrunken bacterial genome — now provides a compelling case for a single, endosymbiotic, alpha‐protobacterial origin of mitochondria. (Gray, <xref rid="eph13222-bib-0043" ref-type="bibr">2017</xref>, p 1286)</p></disp-quote>
+</p><p>In the case of plants ‘a compelling case for an endosymbiotic origin has always been easier to make for the plastid than for the mitochondrion.’ Gray also points out that ‘there is clearly much more to be discerned’ (p. 1287). This is an open invitation for physiology and genomics to investigate these issues further. There is also the open question: which other organelles might have originated through symbiogenesis? Recall that the lipid membranous structures do not depend on DNA templates. They must have had origins independent of DNA. Furthermore, the membranous structures of eukaryotic cells represent vast quantities of structural information which must be inherited in addition to DNA (Noble, <xref rid="eph13222-bib-0077" ref-type="bibr">2017b</xref>). Lipid membranes are also the true ‘crystal‐like’ replicators. Lipid molecules automatically insert themselves into membranes, which is how membranes grow between cell replication cycles.</p><p>This is a suitable point at which to note that all attempts to draw tree–network diagrams, such as Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>, are compromises. Just like maps, they should not be confused with what they aim to represent. We should not take even Woese's revision as sacrosanct (Vane‐Wright, <xref rid="eph13222-bib-0105" ref-type="bibr">2017</xref>).</p></sec><sec id="eph13222-sec-0160"><label>4.2</label><title>Discovery of archaea</title><p>Until the work of Carl Woese (Woese, <xref rid="eph13222-bib-0114" ref-type="bibr">1967</xref>; Woese &amp; Fox, <xref rid="eph13222-bib-0116" ref-type="bibr">1977</xref>) it was generally assumed that there was a linear progression of early life forms before the evolution of eukaryotes. Woese's great achievements were to identify a distinct group, the archaea, as phylogenetically distant from bacteria, and to show that eukaryotic forms have more biochemical properties in common with archaea than with bacteria. These discoveries (Woese, Kandler &amp; Wheelis, <xref rid="eph13222-bib-0117" ref-type="bibr">1990</xref>) led to the three‐part early Tree of Life forming the basis of Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>. Woese was trained and worked as a biophysical biochemist, the first sequence‐based phylogeneticist, but I also regard him as a brilliant physiologist. In 2005 he published an article in <italic toggle="yes">Current Biology</italic> in which he wrote:
+<disp-quote content-type="quotation"><p>I see the question of biological organization taking two prominent directions today. The first is the evolution of (proteinaceous) cellular organization, which includes sub‐questions such as the evolution of the translation apparatus and the genetic code, and <italic toggle="yes">the origin and nature of the hierarchies of control that fine‐tune and precisely interrelate the panoply of cellular processes that constitute cells</italic>. It also includes the question of the number of different basic cell types that exist on earth today: did all modern cells come from a single ancestral cellular organization? (Woese, <xref rid="eph13222-bib-0115" ref-type="bibr">2005</xref>, my emphasis)</p></disp-quote>
+</p><p>He correctly saw the significance of ‘hierarchies of control that fine‐tune cellular processes’ (represented here in Figure <xref rid="eph13222-fig-0003" ref-type="fig">3</xref>), which can be viewed as a perspective very similar to the principle of biological relativity, that is, causation from and to all levels of organisation (Noble, <xref rid="eph13222-bib-0075" ref-type="bibr">2016</xref>). His work was strongly resisted by evolutionary biologists adhering to the Modern Synthesis (Mayr, <xref rid="eph13222-bib-0064" ref-type="bibr">1998</xref>).</p></sec><sec id="eph13222-sec-0170"><label>4.3</label><title>Discovery of natural genetic engineering</title><p>The idea of ‘natural’ genetic engineering should be uncontroversial, yet it also has been strongly resisted. After all, what scientists now achieve in genetically engineering organisms is frequently based on the CRISPR techniques first discovered in prokaryotes, endowing them with the natural biochemical processes that form their equivalent of the immune system by generating acquired resistance to viruses (Barrangou et al., <xref rid="eph13222-bib-0004" ref-type="bibr">2007</xref>). This work led to the award of the Nobel Prize in Chemistry to Charpentier and Doudna in 2020.</p><p>But the idea that organisms can themselves engineer changes in their nucleotide sequences and change the organisation of their genomes originates much earlier with the work of Barbara McClintock who, in the 1940s and 1950s, showed that maize plants reorganise their chromosomes when under stress. As early as the 1930s she showed the link between chromosomal rearrangement and the recombination of genetic traits. Julian Huxley knew about similar work in his book <italic toggle="yes">Evolution: The Modern Synthesis</italic> (Huxley, <xref rid="eph13222-bib-0045" ref-type="bibr">1942</xref>; see Huxley, <xref rid="eph13222-bib-0048" ref-type="bibr">2010</xref>, p. 137). Yet, when McClintock (<xref rid="eph13222-bib-0065" ref-type="bibr">1953</xref>) published in the journal <italic toggle="yes">Genetics</italic> she was completely ignored. Three decades later (1983) she was awarded the Nobel Prize in Physiology and Medicine. In her Nobel lecture (McClintock, <xref rid="eph13222-bib-0066" ref-type="bibr">1984</xref>) she clearly enunciated the principle that the physiology of cellular control is the key in understanding these phenomena.</p><p>McClintock's mantle was then inherited by James Shapiro, a bacterial geneticist at the University of Chicago, who demonstrated the process of genetic engineering and reorganisation of genomes in bacteria (Shapiro, <xref rid="eph13222-bib-0097" ref-type="bibr">1992</xref>, <xref rid="eph13222-bib-0098" ref-type="bibr">2011</xref>, <xref rid="eph13222-bib-0099" ref-type="bibr">2022a</xref>, <xref rid="eph13222-bib-0100" ref-type="bibr">2022b</xref>). This major transformation of the molecular biology of evolutionary processes has also been strongly resisted by supporters of the Modern Synthesis, since his work involves non‐random and saltatory mutations as well as the violation of the Central Dogma that protein action cannot change the genome (and possibly because Shapiro has repeatedly described these capacities of organisms as a form of intelligence). He is in good company since Darwin also used ‘intelligence’ to characterise the capacities of worms and plants (Bradley, <xref rid="eph13222-bib-0008" ref-type="bibr">2020</xref>, pp. 63–67). The refusal by many evolutionary biologists to recognise how control processes in living systems form the basis of intelligence is a deep misunderstanding of evolution. No‐one doubts that humans and other primates show what we naturally call intelligence. Yet their, and our, intelligent abilities must themselves have evolved from other organisms, including single cell organisms. Evolution has generated those processes naturally through successive transitions, each of which enables further transitions with new characteristics. Those processes are properties of living organisms and are proper subjects for physiological research since stochasticity in living organisms is harnessed (used) by physiological control processes (Noble &amp; Noble, <xref rid="eph13222-bib-0088" ref-type="bibr">2018</xref>, <xref rid="eph13222-bib-0091" ref-type="bibr">2022a</xref>). Shapiro's work is now beautifully collated in the latest edition (Shapiro, <xref rid="eph13222-bib-0099" ref-type="bibr">2022a</xref>) of his book <italic toggle="yes">Evolution: A View from the 21st Century</italic>.</p><p>The use of the word ‘natural’ here is comparable to the distinction Darwin made between natural and artificial selection. In his 1859 book, Darwin invented the idea of natural selection by comparison with deliberate (artificial) selection by humans breeding animals and plants for desirable characteristics. But he also realised that the same deliberation is manifest in the choices (sexual selection) made by many organisms, including birds (Darwin, <xref rid="eph13222-bib-0023" ref-type="bibr">1859</xref>; <xref rid="eph13222-bib-0024" ref-type="bibr">1868</xref>, vol. 2, pp. 75; 1871, chap. 8).</p></sec><sec id="eph13222-sec-0180"><label>4.4</label><title>The tree becomes a network</title><p>In addition to the processes of natural genetic engineering, living organisms have been promiscuous in the exchange and reorganisation of nucleotide sequences. It was formerly thought that such exchange is limited to single‐cell organisms but, as discussed earlier, cells in multicellular organisms also convey nucleotide sequences to each other via extracellular vesicles.</p><p>Darwin is justly acknowledged for his famous ‘I Think’ tree sketch in one of his experimental notebooks (Darwin, <xref rid="eph13222-bib-0021" ref-type="bibr">1837</xref>), though it should be more widely known that Lamarck first drew a tree of life nearly three decades earlier in 1809 (see Gould, <xref rid="eph13222-bib-0041" ref-type="bibr">2000</xref>). I doubt whether either Darwin or Lamarck would be surprised that their 19th century attempts to capture the evolutionary connectedness of all species should now be supplanted by a tree–network, as in Figure <xref rid="eph13222-fig-0002" ref-type="fig">2</xref>. Both were flexible in the light of evidence, Darwin through his gemmules idea, leading to acknowledgement that natural selection is not the only process in evolution, and Lamarck through abandoning his original idea of a single ladder of life.</p><p>Yet, when the British Magazine <italic toggle="yes">The New Scientist</italic> published an editorial (Anon, <xref rid="eph13222-bib-0003" ref-type="bibr">2009</xref>) on this seemingly obvious and important development, it was immediately greeted with derision (Dennett et al., <xref rid="eph13222-bib-0028" ref-type="bibr">2009</xref>): ‘First it's false, and second, it's inflammatory.’ Why? Because ‘Your cover was handing the creationists a golden opportunity.’ I have some sympathy for this problem since I have myself been misrepresented by creationists. But we should be answering misrepresentation by patiently explaining the correct interpretation. Scientists should not be seeking to close down debate and discussion. Incidentally, Dennett et al. accepted that the tree has now become a network, but then downplayed the fundamental significance of interspecies and transgenerational transmission of nucleotide sequences and characteristics:
+<disp-quote content-type="quotation"><p>Of course there's a tree; it's just more of a banyan than an oak at its single‐celled‐organism base. The problem of horizontal gene‐transfer in most non‐bacterial species is not serious enough to obscure the branches we find by sequencing their DNA.</p></disp-quote>
+</p><p>This is the kind of reasoning that led supporters of the hardened version of the Modern Synthesis to strongly oppose Carl Woese's use of nucleotide sequencing of bacterial and other species to discover the archaea, leading to the significance of the processes of symbiogenesis. Playing down the significance of important discoveries hinders adventurous research by pretending that ‘nothing much/fundamental has changed’. Not for nothing was Carl Woese described in <italic toggle="yes">Science</italic> as ‘microbiology's scarred revolutionary’ (Morell, <xref rid="eph13222-bib-0069" ref-type="bibr">1997</xref>). Furthermore, unicellular life forms are by far the most numerous and probably responsible alone for 1–2 billion years of evolutionary history, while lateral transfer between cells in metazoa and plants is precisely what enables the inheritance of Lamarckian‐style use‐and‐disuse characteristics in species with specialised germlines.</p></sec><sec id="eph13222-sec-0190"><label>4.5</label><title>Communication between membrane receptors and nuclear DNA</title><p>The discovery of the functional significance of extracellular vesicles is not the only example in modern physiological research where the revolution in resolution in microscopy matters. The ability to visualise the extensive networks of fine filaments in living cells using fluorescent marking has also provided a solution to another problem in evolutionary biology: if organisms can manipulate their nucleotide sequences in ways that react functionally to environmental stress, how do nuclear components react to external influences sensed by the cell membrane receptors? The answer is that sub‐membranous changes, for example, in ion concentrations due to the opening of ion channels, trigger molecular messages that can travel on the molecular motors moving along the microfilaments and so travel to specific locations in the nucleus.</p><p>To visualise this, imagine a small protein around 1 nm in radius located near the cell membrane. The nucleus of a small cell around 20 μm in size would therefore be around 10 μm from the surface membrane. If we magnified the small protein to be around 1 cm (as it might be sketched in a diagram), a magnification of 10 million times, the nucleus would appear to be 100 km away, roughly the distance from Oxford to London. For a large cell around 100 μm, such as a human oocyte, the nucleus would appear to be 1000 km away, roughly the distance to the far north of Scotland. The microfilaments that transport the motors and their cargo are about 25 nm in diameter and, on the same magnification would be the size of a small footpath running the whole length of the country.</p><p>Yet accurate and targeted transport of messenger molecules over these tiny cell ‘roadways’ has been discovered in living cells. Examples of recent physiological studies that demonstrate this process can be found in the papers of Ma et al. (<xref rid="eph13222-bib-0059" ref-type="bibr">2014</xref>) and Kar et al. (<xref rid="eph13222-bib-0052" ref-type="bibr">2016</xref>), working on the transmission of signals from calcium concentration changes that control the relevant gene activity in the nucleus. The molecular motors can achieve this transport at a speed of up to 2 μm/s. The nucleus can therefore be reached within just a few seconds. Visualising these processes using fluorescent markers reveals a vast trafficking system with messenger molecules moving rapidly in all directions between the cell and its nucleus. The work of Kar et al. (<xref rid="eph13222-bib-0052" ref-type="bibr">2016</xref>) is ground‐breaking in showing the dependence on <italic toggle="yes">two</italic> calcium compartments. Multiple causation must surely be the norm in physiological control systems.</p><p>These studies open the way for many further physiological investigations on how cells control their genomes, and so may make major contributions to evolutionary biology. Barbara McClintock predicted in 1984 that the genome would be found to be: ‘an organ of the cell, monitoring genomic activities and correcting common errors, sensing the unusual and unexpected events, and responding to them by restructuring the genome’ (McClintock, <xref rid="eph13222-bib-0066" ref-type="bibr">1984</xref>). Physiology is now in a position to fulfil her dream too. Discovering the cellular signalling pathways that can regulate gene expression and proof‐correcting of DNA replication would be crucial to fulfilling that dream.</p></sec><sec id="eph13222-sec-0200"><label>4.6</label><title>Lamarckian forms of inheritance</title><p>The French biologist Jean‐Baptiste Lamarck was professor of natural history of insects and worms at the Botanical Garden in Paris when he published his great work on evolution, <italic toggle="yes">Philosophie Zoologique</italic>, in 1809. He investigated natural processes by which evolution could have occurred. One of these was the physiological process of use and disuse. In modern physiology, that process is evident everywhere in the body. Identical twins who choose different lifestyles naturally develop different muscular structure, and physiologists have now identified the RNAs that mediate differential expression of muscle proteins (Bathgate et al., <xref rid="eph13222-bib-0006" ref-type="bibr">2018</xref>). A crucial evolutionary question now is whether and how those control characteristics can be transmitted across generations. This work provides a specific goal for research on physiological signalling, particularly because it would ideally require identification of multiple causation pathways, since many genes are involved in the use–disuse regulation of muscle proteins (Ahmetov and Fedotovskaya, <xref rid="eph13222-bib-0001" ref-type="bibr">2015</xref>). The association levels with individual genes are very low.</p><p>When Lamarck wrote his book he also thought, initially, that the process of increasing complexity of life could be represented as a ladder of life, continuous with no branching. But, as I have already noted, he replaced this concept with his drawing of the first Tree of Life (Lamarck, <xref rid="eph13222-bib-0055" ref-type="bibr">1809</xref>, <xref rid="eph13222-bib-0056" ref-type="bibr">1994</xref>, p. 649 in 1994 reprint). Lamarck's tree of life is much more detailed than Darwin's sketch.</p><p>For championing evolution by natural processes he was praised by Darwin as ‘this justly celebrated naturalist … who upholds the doctrine that all species, including man, are descended from other species’ (Darwin, <xref rid="eph13222-bib-0025" ref-type="bibr">1869</xref>). But in his own time in Paris he was completely trashed by his arch rival at the natural history museum, Georges Cuvier, who was a serial creationist. When Neo‐Darwinism grew in ascendance in the early 20th century, based on eliminating the inheritance of acquired characteristics from evolutionary biology, Cuvier's ridicule was echoed by those who developed the Modern Synthesis. Lamarck's reputation as ‘this justly celebrated naturalist’ has never recovered.</p><p>Yet, there is ample evidence that Lamarck was essentially right (Allis et al., <xref rid="eph13222-bib-0002" ref-type="bibr">2015</xref>; Bateson &amp; Gluckman, <xref rid="eph13222-bib-0005" ref-type="bibr">2011</xref>; Escobar et al., <xref rid="eph13222-bib-0032" ref-type="bibr">2021</xref>; Gissis &amp; Jablonka, <xref rid="eph13222-bib-0037" ref-type="bibr">2011</xref>; Gluckman &amp; Hanson, <xref rid="eph13222-bib-0040" ref-type="bibr">2005</xref>; Gluckman et al., <xref rid="eph13222-bib-0039" ref-type="bibr">2016</xref>; Jablonka, <xref rid="eph13222-bib-0051" ref-type="bibr">2016</xref>; Jablonka &amp; Lamb, <xref rid="eph13222-bib-0049" ref-type="bibr">2005</xref>, <xref rid="eph13222-bib-0050" ref-type="bibr">2014</xref>; Noble, <xref rid="eph13222-bib-0081" ref-type="bibr">2021b</xref>; Skvortsova et al., <xref rid="eph13222-bib-0102" ref-type="bibr">2018</xref>). The demise of the Weismann Barrier, following the discovery that regulatory nucleotide sequences developed by soma cells can be transmitted to the germline, resurrects the valid question: how many such characteristics are transmitted in this way?</p><p>There are two factors standing in the way of research on this question. The first is that few funding agencies are currently likely to accept proposals. We must hope that will change with time as people become more aware of the changes that are rapidly developing in the field of evolutionary biology. The second is the multi‐genic nature of physiological control. As I have already noted in the work of Kar et al. (<xref rid="eph13222-bib-0052" ref-type="bibr">2016</xref>), identifying <italic toggle="yes">multiple</italic> pathways of gene regulation is challenging, but forms an essential part in unravelling the physiological control processes involved.</p></sec><sec id="eph13222-sec-0210"><label>4.7</label><title>Demise of gene‐centrism</title><p>Gene‐centric interpretations of physiology and evolution are far from achieving their goals. One reason for this impasse is that association studies do not reveal physiological causation (Felin et al., <xref rid="eph13222-bib-0033" ref-type="bibr">2021a</xref>, <xref rid="eph13222-bib-0034" ref-type="bibr">2021b</xref>). With Peter Hunter I have recently outlined how this impasse might be negotiated (Noble &amp; Hunter, <xref rid="eph13222-bib-0084" ref-type="bibr">2020</xref>). Modelling physiological regulatory networks could help to explain the low association scores and identify where causation exists even when the association score is very low. It all depends on how robust the networks are and how easily they can switch from one pathway to another.</p><p>The details on why we need to move on from Selfish Gene theory, as popularised by Dawkins (<xref rid="eph13222-bib-0026" ref-type="bibr">2016</xref>, <xref rid="eph13222-bib-0027" ref-type="bibr">1976</xref>), have been published in Noble and Noble (<xref rid="eph13222-bib-0092" ref-type="bibr">2022b</xref>). <italic toggle="yes">The Selfish Gene</italic> was a brilliant popular exposition of Neo‐Darwinism, but moving away from its simplicity is essential for the future of physiology and evolutionary biology. Dawkins himself has stated that ‘in some ways I would quite like to find ways to recant the central message of <italic toggle="yes">The Selfish Gene</italic>. So many things are fast happening in the world of genomics….’ (Dawkins, <xref rid="eph13222-bib-0026" ref-type="bibr">2016</xref>, p 345). Indeed they are, and I believe he can.</p></sec><sec id="eph13222-sec-0220"><label>4.8</label><title>Function, purpose and teleology</title><p>The purposive teleological language used in some parts of this article is deliberate. But I recognise that most scientists, including many physiologists, have been trained, as I was, to avoid such language in favour of a passive descriptive form. I now use purposive language because I think that the existence of purpose in organisms is a proper object of physiological study, as argued in a recent article with my brother, Raymond (Noble &amp; Noble, <xref rid="eph13222-bib-0091" ref-type="bibr">2022a</xref>). Living organisms are naturally purposive. They must use anticipation and creativity in behaviour to survive. The physiological processes involved must therefore have evolved. How purposive anticipatory behaviour can be explained physiologically and how explanations based on it can be tested empirically are the main foci of some of our recent articles. Here I briefly summarise the main conclusions.
+<list list-type="order" id="eph13222-list-0004"><list-item><p>The harnessing of stochasticity (first referred to in Noble, <xref rid="eph13222-bib-0076" ref-type="bibr">2017a</xref> and extensively developed in Noble et al., <xref rid="eph13222-bib-0093" ref-type="bibr">2019</xref>; Noble &amp; Noble, <xref rid="eph13222-bib-0087" ref-type="bibr">2017</xref>, <xref rid="eph13222-bib-0088" ref-type="bibr">2018</xref>, <xref rid="eph13222-bib-0090" ref-type="bibr">2021</xref>, <xref rid="eph13222-bib-0091" ref-type="bibr">2022a</xref>, <xref rid="eph13222-bib-0092" ref-type="bibr">2022b</xref>) is a necessary process since, if chance is merely experienced (the Neo‐Darwinist view) rather than used functionally, the faculty of choice is not possible. Purposive behaviour depends on that faculty. Without it, organisms would be automata. Purely passive descriptions of their behaviour would then suffice.</p></list-item><list-item><p>Organisms capable of choice exhibit unlimited associative learning, which is one of the empirical criteria for being able to attribute consciousness and deliberative anticipatory action (Ginsburg &amp; Jablonka, <xref rid="eph13222-bib-0036" ref-type="bibr">2019</xref>). Using that criterion those authors date the evolution of this faculty as around the time of the Cambrian Explosion, c. 500 million years ago, in which case it vastly predates the evolution of the human species, and must be more widespread than commonly assumed.</p></list-item><list-item><p>The unlimited nature of such learning also precludes representation of organisms with agency as following specific fixed algorithms. Fixed algorithms cannot generate behaviour dependent on the harnessing of stochasticity, since specific outcomes are then necessarily unpredictable, although they may be explicable in retrospect. The behaviour is more comparable to a game in which the participants alter the rules as the game progresses (see also item 6). Yet those flexible rules govern what happens.</p></list-item><list-item><p>The processes of choice in organisms with nervous systems may include neuronal circuits that are subject to neural selection, as first proposed by Gerald Edelman (<xref rid="eph13222-bib-0030" ref-type="bibr">1978</xref>) (and see Noble &amp; Noble, <xref rid="eph13222-bib-0085" ref-type="bibr">2021</xref> for explanation). Edelman's idea was summarily dismissed by Crick (<xref rid="eph13222-bib-0020" ref-type="bibr">1989</xref>) as incompatible with Neo‐Darwinist interpretations of evolution, which led to its neglect. This is yet another opportunity for physiological research, specifically neuroscience, to contribute to evolutionary biology. It is also an example of how the Neo‐Darwinist mind‐set restricts the questions that are regarded as valid. Crick's dismissal of Edelman's Neuronal Selection theory was based on the requirement of a strict separation between replicator and vehicle. Edelman's idea did not require that. Nor does such separation exist, even for the genome.</p></list-item><list-item><p>The forms of causation differ in important ways between the various levels of organisation in living organisms (Noble et al., <xref rid="eph13222-bib-0093" ref-type="bibr">2019</xref>). Most relevant to the question of agency and purpose, social factors have a primary role, as explained in Noble and Noble (<xref rid="eph13222-bib-0085" ref-type="bibr">2021</xref>) and in Noble and Ellis (<xref rid="eph13222-bib-0083" ref-type="bibr">2022</xref>). In principle, it is now possible to understand how immaterial social factors can play the role they must if agency is to be possible. Most importantly, it is not necessary to resort either to Cartesian dualism or to supernatural events to provide an explanation.</p></list-item><list-item><p>There is current interest in whether the development of artificial intelligence (AI) could achieve the criteria for the equivalent of agency in living organisms (Noble &amp; Noble, <xref rid="eph13222-bib-0089" ref-type="bibr">2019</xref>). In those discussions Raymond and I have suggested that this may be difficult or even impossible with silicon‐based materials. To the extent that a living organism can be compared to a computer (Bray, <xref rid="eph13222-bib-0010" ref-type="bibr">2011</xref>), organisms are aqueous ‘computers’, with access to a vastly greater degree of stochasticity at the molecular level. A significant challenge for AI research is whether it would be necessary to develop water‐based computational systems. It took evolution billions of years to do that. I doubt whether the achievement of agency in AI systems is just around the corner.</p></list-item></list>
+</p><p>The issue of agency and purpose in organisms is still strongly disputed in evolutionary biology. However, with the exception of agency itself, the majority of the possible research opportunities for physiology's future contributions to evolutionary biology outlined in this article do not depend directly on this issue. Readers who prefer to reject the idea of agency may still find valuable ideas for research in what I have outlined.</p></sec></sec><sec id="eph13222-sec-0230"><label>5</label><title>CONCLUSION</title><p>I would like to think that Charles Darwin would be delighted that, over a century later, his links with physiology through his work with Burdon‐Sanderson and with Romanes have been spectacularly reborn. His dream is now very much alive. It is time for physiology to come to the rescue of evolutionary biology by providing the evidence for the causal mechanisms of evolutionary change, which Darwin himself believed was lacking from his theories (Bradley, <xref rid="eph13222-bib-0009" ref-type="bibr">2022</xref>; see also West‐Eberhard, <xref rid="eph13222-bib-0110" ref-type="bibr">2008</xref>), and which are still lacking from the standard theories today.</p></sec><sec id="eph13222-sec-0250"><p>During the writing of this article, Denis Noble became a Fellow of the Linnean Society.</p></sec><sec sec-type="COI-statement" id="eph13222-sec-0260"><title>COMPETING INTERESTS</title><p>None.</p></sec><sec id="eph13222-sec-0270"><title>AUTHOR CONTRIBUTIONS</title><p>Sole author.</p></sec><sec id="eph13222-sec-0280"><title>FUNDING INFORMATION</title><p>None.</p></sec></body><back><ack id="eph13222-sec-0240"><title>ACKNOWLEDGEMENTS</title><p>This article would have been impossible without the cooperation of many dissenters from the Modern Synthesis view of evolution. For most of the last decade I have been privileged to be part of THETHIRDWAYOFEVOLUTION (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.thethirdwayofevolution.com/" ext-link-type="uri">http://www.thethirdwayofevolution.com/</ext-link>) which has become a stimulating forum for the exchange of ideas on new (and old!) trends in evolutionary biology. Many of the members of that forum have themselves made ground‐breaking discoveries and developed innovative ideas that have been ignored, downplayed and often ridiculed. I am far from being the first dissenter from the Modern Synthesis to be denigrated in this way. It has happened to a long line of scientists, starting with Lamarck (who was completely trashed at his own funeral, seemingly never to recover his reputation), followed by McClintock (ignored despite winning a Nobel Prize for mobile genetic elements in 1981), Waddington (excluded from the founding circle of the Modern Synthesis), Margulis (downplayed or ignored despite the great importance of symbiogenesis in evolution), and Jablonka and Lamb who pioneered reconsideration of Lamarck in the light of epigenetic inheritance. For a more complete list see Shapiro and Noble (<xref rid="eph13222-bib-0101" ref-type="bibr">2021</xref>). I also thank my colleagues in the International Union of Physiological Sciences for their support and encouragement during the periods when I was Secretary‐General (1994–2001) and President (2009–2017). Some of the key lectures on which the 2013 article in <italic toggle="yes">Experimental Physiology</italic> was based were given at IUPS Congresses. I thank my brother, Raymond Noble, who, as zoologist, neuroscientist and philosopher, has joined me in publications in many recent articles and books. Ben Bradley, Eva Jablonka, Perry Marshall, James Shapiro, Corrado Spadafora, Richard Tsien and Richard Vane‐Wright made valuable comments on earlier drafts. I am grateful to Sir Anthony Kenny for innumerable discussions on some of the more philosophical issues involved. Some sections of the article are based on my previous publications (all cited) but in journals less likely to be read by physiologists. This article presents the arguments from a specifically physiological viewpoint.</p></ack><ref-list id="eph13222-bibl-0001"><title>REFERENCES</title><ref id="eph13222-bib-0001"><mixed-citation publication-type="journal" id="eph13222-cit-0001">
+<string-name name-style="western">
+<surname>Ahmetov</surname>, <given-names>I. I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fedotovskaya</surname>, <given-names>O. N.</given-names>
+</string-name> (<year>2015</year>). <article-title>Current progress in sports genomics</article-title>. <source>Advances in Clinical Chemistry</source>, <volume>70</volume>, <fpage>247</fpage>–<lpage>314</lpage>.<pub-id pub-id-type="pmid">26231489</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/bs.acc.2015.03.003</pub-id></mixed-citation></ref><ref id="eph13222-bib-0002"><mixed-citation publication-type="book" id="eph13222-cit-0002">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Allis</surname>, <given-names>C.D.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Caparros</surname>, <given-names>M‐L.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Jenuwein</surname>, <given-names>T.</given-names>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Reinberg</surname>, <given-names>D</given-names>
+</string-name>
+</person-group> (Eds). (<year>2015</year>). <source>Epigenetics</source>. <publisher-loc>Cold Spring Harbor</publisher-loc>: <publisher-name>Cold Spring Harbor Laboratory Press</publisher-name>. ISBN 978‐1‐936113‐59‐0.</mixed-citation></ref><ref id="eph13222-bib-0003"><mixed-citation publication-type="miscellaneous" id="eph13222-cit-0003">
+<collab collab-type="authors">Anon</collab>
+(<year>2009</year>). <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.newscientist.com/article/mg20126923-000-editorial-uprooting-darwins-tree/" ext-link-type="uri">https://www.newscientist.com/article/mg20126923‐000‐editorial‐uprooting‐darwins‐tree/</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0004"><mixed-citation publication-type="journal" id="eph13222-cit-0004">
+<string-name name-style="western">
+<surname>Barrangou</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fremaux</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deveau</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richards</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyaval</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moineau</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romero</surname>, <given-names>D. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Horvath</surname>, <given-names>P.</given-names>
+</string-name> (<year>2007</year>). <article-title>CRISPR provides acquired resistance against viruses in prokaryotes</article-title>. <source>Science</source>, <volume>315</volume>(<issue>5819</issue>), <fpage>1709</fpage>–<lpage>1712</lpage>.<pub-id pub-id-type="pmid">17379808</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1138140</pub-id></mixed-citation></ref><ref id="eph13222-bib-0005"><mixed-citation publication-type="book" id="eph13222-cit-0005">
+<string-name name-style="western">
+<surname>Bateson</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gluckman</surname>, <given-names>P.</given-names>
+</string-name> (<year>2011</year>). <source>Plasticity, robustness, development and evolution</source>, <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>. ISBN 978‐0‐521‐73620‐6.</mixed-citation></ref><ref id="eph13222-bib-0006"><mixed-citation publication-type="journal" id="eph13222-cit-0006">
+<string-name name-style="western">
+<surname>Bathgate</surname>, <given-names>K. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bagley</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jo</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Talmadge</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tobias</surname>, <given-names>I. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coburn</surname>, <given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arevalo</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Segal</surname>, <given-names>N. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Galpin</surname>, <given-names>A. J.</given-names>
+</string-name> (<year>2018</year>). <article-title>Muscle health and performance in monozygotic twins with 30 years of discordant exercise habits</article-title>. <source>European Journal of Applied Physiology</source>, <volume>118</volume>(<issue>10</issue>), <fpage>2097</fpage>–<lpage>2110</lpage>.<pub-id pub-id-type="pmid">30006671</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00421-018-3943-7</pub-id></mixed-citation></ref><ref id="eph13222-bib-0007"><mixed-citation publication-type="journal" id="eph13222-cit-0007">
+<string-name name-style="western">
+<surname>Beilby</surname>, <given-names>M. J.</given-names>
+</string-name> (<year>1984</year>). <article-title>Calcium and plant action potentials</article-title>. <source>Plant, Cell and Environment</source>, <volume>7</volume>(<issue>6</issue>), <fpage>415</fpage>–<lpage>421</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0008"><mixed-citation publication-type="book" id="eph13222-cit-0008">
+<string-name name-style="western">
+<surname>Bradley</surname>, <given-names>B.</given-names>
+</string-name> (<year>2020</year>). <source>Darwin's psychology</source>. <publisher-loc>Oxford</publisher-loc>: <publisher-name>OUP</publisher-name>. ISBN: 9780198708216.</mixed-citation></ref><ref id="eph13222-bib-0009"><mixed-citation publication-type="journal" id="eph13222-cit-0009">
+<string-name name-style="western">
+<surname>Bradley</surname>, <given-names>B.</given-names>
+</string-name> (<year>2022</year>). <article-title>Natural selection according to Darwin: Cause or effect?</article-title>
+<source>History and Philosophy of the Life Sciences</source>, <volume>44</volume>(<issue>2</issue>), <fpage>13</fpage>.<pub-id pub-id-type="pmid">35411477</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40656-022-00485-z</pub-id><pub-id pub-id-type="pmcid">PMC9001397</pub-id></mixed-citation></ref><ref id="eph13222-bib-0010"><mixed-citation publication-type="book" id="eph13222-cit-0010">
+<string-name name-style="western">
+<surname>Bray</surname>, <given-names>D.</given-names>
+</string-name> (<year>2011</year>). <source>Wetware: A computer in every living cell</source>. <publisher-name>Yale University Press</publisher-name>. ISBN‐13: 978‐0300167849.</mixed-citation></ref><ref id="eph13222-bib-0011"><mixed-citation publication-type="journal" id="eph13222-cit-0011">
+<string-name name-style="western">
+<surname>Burdon‐Sanderson</surname>, <given-names>J. S.</given-names>
+</string-name> (<year>1873</year>). <article-title>Note on the electrical phenomena which accompany stimulation of the leaf of <italic toggle="yes">Dionæa muscipula</italic>
+</article-title>. <source>Proceedings of the Royal Society B</source>, <volume>21</volume>(<issue>139–147</issue>), <fpage>495</fpage>–<lpage>496</lpage>. <pub-id pub-id-type="doi">10.1098/rspl.1872.0092</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0012"><mixed-citation publication-type="journal" id="eph13222-cit-0012">
+<string-name name-style="western">
+<surname>Burdon‐Sanderson</surname>, <given-names>J. S.</given-names>
+</string-name> (<year>1888</year>). <article-title>On the electromotive properties of the leaf of <italic toggle="yes">Dionæa</italic> in the excited and unexcited states</article-title>. <source>Philosophical Transactions of the Royal Society</source>, <volume>179</volume>, <fpage>417</fpage>–<lpage>449</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0013"><mixed-citation publication-type="journal" id="eph13222-cit-0013">
+<string-name name-style="western">
+<surname>Burdon‐Sanderson</surname>, <given-names>J. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Page</surname>, <given-names>J. F. M.</given-names>
+</string-name> (<year>1876</year>). <article-title>On the mechanical effects and on the electrical disturbance consequent upon excitation of the leaf of <italic toggle="yes">Dionæa muscipula</italic>
+</article-title>. <source>Proceedings of the Royal Society</source>, <volume>25</volume>, <fpage>411</fpage>–<lpage>434</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0014"><mixed-citation publication-type="journal" id="eph13222-cit-0014">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waqas</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmed</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chen</surname>, <given-names>Q.</given-names>
+</string-name> (<year>2016</year>). <article-title>Cellular evidence for nano‐scale exosome secretion and interactions with spermatozoa in the epididymis of the Chinese soft‐shelled turtle, <italic toggle="yes">Pelodiscus sinensis</italic>
+</article-title>. <source>Oncotarget</source>, <volume>7</volume>(<issue>15</issue>), <fpage>19242</fpage>–<lpage>19250</lpage>.<pub-id pub-id-type="pmid">26992236</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.18632/oncotarget.8092</pub-id><pub-id pub-id-type="pmcid">PMC4991379</pub-id></mixed-citation></ref><ref id="eph13222-bib-0015"><mixed-citation publication-type="journal" id="eph13222-cit-0015">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Duan</surname>, <given-names>E.</given-names>
+</string-name> (<year>2016</year>). <article-title>Epigenetic inheritance of acquired traits through sperm RNAs and sperm RNA modifications</article-title>. <source>Nature Reviews. Genetics</source>, <volume>17</volume>(<issue>12</issue>), <fpage>733</fpage>–<lpage>743</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrg.2016.106</pub-id><pub-id pub-id-type="pmcid">PMC5441558</pub-id><pub-id pub-id-type="pmid">27694809</pub-id></mixed-citation></ref><ref id="eph13222-bib-0016"><mixed-citation publication-type="book" id="eph13222-cit-0016">
+<string-name name-style="western">
+<surname>Corbel</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lorico</surname>, <given-names>A.</given-names>
+</string-name> (<year>2019</year>). <part-title>Exosomes, microvesicles and their friends in solid tumors</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Edelstein</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Smithies</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Quesenberry</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Noble</surname>
+</string-name>
+</person-group> (Eds). <source>Exosomes, a clinical compendium</source> (pp. <fpage>39</fpage>–<lpage>80</lpage>). <publisher-name>Academic Press</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-0-12-816053-4.00021-3</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0017"><mixed-citation publication-type="journal" id="eph13222-cit-0017">
+<string-name name-style="western">
+<surname>Cossetti</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lugini</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Astrologo</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saggio</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fais</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Spadafora</surname>, <given-names>C.</given-names>
+</string-name> (<year>2014</year>). <article-title>Soma‐to‐germline transmission of RNA in mice xenografted with human tumour cells: Possible transport by exosomes</article-title>. <source>PLoS One</source>, <volume>9</volume>(<issue>7</issue>), <elocation-id>e101629</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0101629</pub-id>
+<pub-id pub-id-type="pmid">24992257</pub-id><pub-id pub-id-type="pmcid">PMC4081593</pub-id></mixed-citation></ref><ref id="eph13222-bib-0018"><mixed-citation publication-type="journal" id="eph13222-cit-0018">
+<string-name name-style="western">
+<surname>Crick</surname>, <given-names>F. H. C.</given-names>
+</string-name> (<year>1958</year>). <article-title>On protein synthesis</article-title>. <source>Symposia of the Society for Experimental Biology</source>, <volume>12</volume>, <fpage>138</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="pmid">13580867</pub-id></mixed-citation></ref><ref id="eph13222-bib-0019"><mixed-citation publication-type="journal" id="eph13222-cit-0019">
+<string-name name-style="western">
+<surname>Crick</surname>, <given-names>F. H. C.</given-names>
+</string-name> (<year>1970</year>). <article-title>Central dogma of molecular biology</article-title>. <source>Nature</source>, <volume>227</volume>(<issue>5258</issue>), <fpage>561</fpage>–<lpage>563</lpage>.<pub-id pub-id-type="pmid">4913914</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/227561a0</pub-id></mixed-citation></ref><ref id="eph13222-bib-0020"><mixed-citation publication-type="journal" id="eph13222-cit-0020">
+<string-name name-style="western">
+<surname>Crick</surname>, <given-names>F. H. C.</given-names>
+</string-name> (<year>1989</year>). <article-title>Neuronal edelmanism</article-title>. <source>Trends in Neurosciences</source>, <volume>12</volume>(<issue>7</issue>), <fpage>240</fpage>–<lpage>248</lpage>.<pub-id pub-id-type="pmid">2475933</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0166-2236(89)90019-2</pub-id></mixed-citation></ref><ref id="eph13222-bib-0021"><mixed-citation publication-type="book" id="eph13222-cit-0021">
+<string-name name-style="western">
+<surname>Darwin</surname>, <given-names>C.</given-names>
+</string-name> (<year>1837</year>). <source>Tree diagram</source>. Sketch in his <italic toggle="yes">Notebook B</italic>, page 36. <publisher-name>Now stored in Cambridge University Library</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0023"><mixed-citation publication-type="book" id="eph13222-cit-0023">
+<string-name name-style="western">
+<surname>Darwin</surname>, <given-names>C.</given-names>
+</string-name> (<year>1859</year>). <source>On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life</source>. <publisher-loc>London</publisher-loc>: <publisher-name>John Murray</publisher-name>.<pub-id pub-id-type="pmcid">PMC5184128</pub-id><pub-id pub-id-type="pmid">30164232</pub-id></mixed-citation></ref><ref id="eph13222-bib-0024"><mixed-citation publication-type="book" id="eph13222-cit-0024">
+<string-name name-style="western">
+<surname>Darwin</surname>, <given-names>C.</given-names>
+</string-name> (<year>1868</year>). <source>The variation of animals and plants under domestication (2 volumes)</source>. <publisher-loc>London</publisher-loc>: John Murray (reprinted 2010 by Cambridge University Press).</mixed-citation></ref><ref id="eph13222-bib-0025"><mixed-citation publication-type="book" id="eph13222-cit-0025">
+<string-name name-style="western">
+<surname>Darwin</surname>, <given-names>C.</given-names>
+</string-name> (<year>1869</year>). <source>The origin of species</source> (<edition>4th ed.</edition>). <publisher-loc>London</publisher-loc>: <publisher-name>John Murray</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0026"><mixed-citation publication-type="book" id="eph13222-cit-0026">
+<string-name name-style="western">
+<surname>Dawkins</surname>, <given-names>R.</given-names>
+</string-name> (<year>2016</year>). <source>The selfish gene</source> (<edition>40th Anniversary ed.</edition>). <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0027"><mixed-citation publication-type="book" id="eph13222-cit-0027">
+<string-name name-style="western">
+<surname>Dawkins</surname>, <given-names>R.</given-names>
+</string-name> (<year>1976</year>). <source>The selfish gene</source>. <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>. ISBN 13: 9780198575191.</mixed-citation></ref><ref id="eph13222-bib-0028"><mixed-citation publication-type="miscellaneous" id="eph13222-cit-0028">
+<string-name name-style="western">
+<surname>Dennett</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coyne</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dawkins</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Myers</surname>, <given-names>P.</given-names>
+</string-name> (<year>2009</year>). <article-title>Letter in New Scientist</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.newscientist.com/letter/mg20126960-100-darwin-was-right/" ext-link-type="uri">https://www.newscientist.com/letter/mg20126960‐100‐darwin‐was‐right/</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0029"><mixed-citation publication-type="book" id="eph13222-cit-0029">
+<string-name name-style="western">
+<surname>Desmond</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Moore</surname>, <given-names>J.</given-names>
+</string-name> (<year>1991</year>). <source>Darwin</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Michael Joseph</publisher-name>. ISBN: 0‐7181‐3430‐3.</mixed-citation></ref><ref id="eph13222-bib-0030"><mixed-citation publication-type="book" id="eph13222-cit-0030">
+<string-name name-style="western">
+<surname>Edelman</surname>, <given-names>G. M.</given-names>
+</string-name> (<year>1978</year>). <source>Neural darwinism: Theory of neuronal group selection</source>. <publisher-name>Basic Books</publisher-name>. ISBN‐13: 978–0465049349.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.240.4860.1802</pub-id><pub-id pub-id-type="pmid">17842436</pub-id></mixed-citation></ref><ref id="eph13222-bib-0031"><mixed-citation publication-type="book" id="eph13222-cit-0031">
+<string-name name-style="western">
+<surname>Edelstein</surname>, <given-names>L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smithies</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quesenberry</surname>, <given-names>P. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <source>Exosomes: a clinical compendium</source>. <publisher-name>Academic Press</publisher-name>. ISBN: 9780128160534.</mixed-citation></ref><ref id="eph13222-bib-0032"><mixed-citation publication-type="journal" id="eph13222-cit-0032">
+<string-name name-style="western">
+<surname>Escobar</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loyola</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Reinberg</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021</year>). <article-title>Parental nucleosome segregation and the inheritance of cellular identity</article-title>. <source>Nature Reviews. Genetics</source>, <volume>22</volume>(<issue>6</issue>), <fpage>379</fpage>–<lpage>392</lpage>. <pub-id pub-id-type="doi">10.1038/s41576-020-00312-w</pub-id>
+<pub-id pub-id-type="pmcid">PMC8609916</pub-id><pub-id pub-id-type="pmid">33500558</pub-id></mixed-citation></ref><ref id="eph13222-bib-0033"><mixed-citation publication-type="journal" id="eph13222-cit-0033">
+<string-name name-style="western">
+<surname>Felin</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koenderink</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krueger</surname>, <given-names>J. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F. R.</given-names>
+</string-name> (<year>2021a</year>). <article-title>The data‐hypothesis relationship</article-title>. <source>Genome Biology</source>, <volume>22</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>6</lpage>.<pub-id pub-id-type="pmid">33568195</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-021-02276-4</pub-id><pub-id pub-id-type="pmcid">PMC7874637</pub-id></mixed-citation></ref><ref id="eph13222-bib-0034"><mixed-citation publication-type="journal" id="eph13222-cit-0034">
+<string-name name-style="western">
+<surname>Felin</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koenderink</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krueger</surname>, <given-names>J. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F. R.</given-names>
+</string-name> (<year>2021b</year>). <article-title>Data bias</article-title>. <source>Genome Biology</source>, <volume>22</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>4</lpage>.<pub-id pub-id-type="pmid">33568166</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-021-02278-2</pub-id><pub-id pub-id-type="pmcid">PMC7874446</pub-id></mixed-citation></ref><ref id="eph13222-bib-0035"><mixed-citation publication-type="book" id="eph13222-cit-0035">
+<string-name name-style="western">
+<surname>Futuyma</surname>, <given-names>D. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kirkpatrick</surname>, <given-names>M.</given-names>
+</string-name> (<year>2018</year>). <source>Evolution</source>. <publisher-loc>Sunderland, MA</publisher-loc>: <publisher-name>Sinauer Associates, Inc.</publisher-name> and <publisher-loc>New York</publisher-loc>
+<publisher-name>: Oxford University Press</publisher-name>. ISBN: 9781605357409.</mixed-citation></ref><ref id="eph13222-bib-0036"><mixed-citation publication-type="book" id="eph13222-cit-0036">
+<string-name name-style="western">
+<surname>Ginsburg</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jablonka</surname>, <given-names>E.</given-names>
+</string-name> (<year>2019</year>). <source>The evolution of the sensitive soul. Learning and the origins of consciousness</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>. ISBN‐13: 978–0262039307.</mixed-citation></ref><ref id="eph13222-bib-0037"><mixed-citation publication-type="book" id="eph13222-cit-0037">
+<string-name name-style="western">
+<surname>Gissis</surname>, <given-names>S. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jablonka</surname>, <given-names>E.</given-names>
+</string-name> (<year>2011</year>). <source>Transformations of Lamarckism. From subtle fluids to molecular biology</source>. Vienna Series in Theoretical Biology. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0039"><mixed-citation publication-type="book" id="eph13222-cit-0039">
+<string-name name-style="western">
+<surname>Gluckman</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beedle</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buklijas</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Low</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hanson</surname>, <given-names>M.</given-names>
+</string-name> (<year>2016</year>). <source>Principles of evolutionary medicine</source> (<edition>2nd edn.</edition>), <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>, ISBN 9780199663934.</mixed-citation></ref><ref id="eph13222-bib-0040"><mixed-citation publication-type="book" id="eph13222-cit-0040">
+<string-name name-style="western">
+<surname>Gluckman</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hanson</surname>, <given-names>M.</given-names>
+</string-name> (<year>2005</year>). <source>The fetal matrix: Evolution, development and disease</source>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>. <pub-id pub-id-type="doi">10.1017/CBO9781139106955</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0041"><mixed-citation publication-type="book" id="eph13222-cit-0041">
+<string-name name-style="western">
+<surname>Gould</surname>, <given-names>S. J.</given-names>
+</string-name> (<year>2000</year>). <part-title>A tree grows in Paris: Lamarck's division of worms and revision of nature</part-title>. In <source>The lying stones of Marrakesh</source>. <publisher-name>Harmony Books</publisher-name>. ISBN‐13 : 978–0095031417.</mixed-citation></ref><ref id="eph13222-bib-0042"><mixed-citation publication-type="book" id="eph13222-cit-0042">
+<string-name name-style="western">
+<surname>Gould</surname>, <given-names>S. J.</given-names>
+</string-name> (<year>2002</year>). <source>The structure of evolutionary theory</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>. ISBN 9780674006133.</mixed-citation></ref><ref id="eph13222-bib-0043"><mixed-citation publication-type="journal" id="eph13222-cit-0043">
+<string-name name-style="western">
+<surname>Gray</surname>, <given-names>M. W.</given-names>
+</string-name> (<year>2017</year>). <article-title>Lynn Margulis and the endosymbiont hypothesis: 50 years later</article-title>. <source>Molecular Biology of the Cell</source>, <volume>28</volume>(<issue>10</issue>), <fpage>1285</fpage>–<lpage>1287</lpage>. doi: <pub-id pub-id-type="doi">10.1091/mbc.E16-07-0509</pub-id>
+<pub-id pub-id-type="pmid">28495966</pub-id><pub-id pub-id-type="pmcid">PMC5426843</pub-id></mixed-citation></ref><ref id="eph13222-bib-0044"><mixed-citation publication-type="journal" id="eph13222-cit-0044">
+<string-name name-style="western">
+<surname>Hodick</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sievers</surname>, <given-names>A.</given-names>
+</string-name> (<year>1988</year>). <article-title>On the mechanism of closure of Venus flytrap (<italic toggle="yes">Dionaea muscipula)</italic>
+</article-title>. <source>Planta</source>, <volume>179</volume>(<issue>1</issue>), <fpage>32</fpage>–<lpage>42</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF00395768</pub-id><pub-id pub-id-type="pmid">24201419</pub-id></mixed-citation></ref><ref id="eph13222-bib-0045"><mixed-citation publication-type="book" id="eph13222-cit-0045">
+<string-name name-style="western">
+<surname>Huxley</surname>, <given-names>J.</given-names>
+</string-name> (<year>1942</year>). <source>Evolution: The modern synthesis</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Allen &amp; Unwin</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0046"><mixed-citation publication-type="book" id="eph13222-cit-0046">
+<string-name name-style="western">
+<surname>Huxley</surname>, <given-names>J.</given-names>
+</string-name> (<year>1942, 2010</year>). <article-title>
+Evolution: The modern synthesis
+</article-title>. 2010 reprint of the original 1942 Edition, with foreword by Pigliucci, M. &amp; Mueller, G. B. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>. ISBN‐13 : 978–0262513661.</mixed-citation></ref><ref id="eph13222-bib-0047"><mixed-citation publication-type="book" id="eph13222-cit-0047">
+<string-name name-style="western">
+<surname>Huxley</surname>, <given-names>J.</given-names>
+</string-name> (<year>1963</year>). <source>Evolution: The modern synthesis</source> (<edition>2nd ed.</edition>). <publisher-loc>London</publisher-loc>, <publisher-name>Allen &amp; Unwin</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0048"><mixed-citation publication-type="book" id="eph13222-cit-0048">
+<string-name name-style="western">
+<surname>Huxley</surname>, <given-names>J.</given-names>
+</string-name> (<year>2010</year>). <source>Evolution: The modern synthesis</source>. 2010 reprint of the original 1942 Edition, with foreword by Pigliucci, M. &amp; Mueller, G. B. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>. ISBN‐13: 978–0262513661.</mixed-citation></ref><ref id="eph13222-bib-0049"><mixed-citation publication-type="book" id="eph13222-cit-0049">
+<string-name name-style="western">
+<surname>Jablonka</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lamb</surname>, <given-names>M.</given-names>
+</string-name> (<year>2005</year>). <source>Evolution in four dimensions</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>. ISBN: 9780262600699.</mixed-citation></ref><ref id="eph13222-bib-0050"><mixed-citation publication-type="book" id="eph13222-cit-0050">
+<string-name name-style="western">
+<surname>Jablonka</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lamb</surname>, <given-names>M.</given-names>
+</string-name> (<year>2014</year>). <source>Evolution in four dimensions</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>. ISBN: 9780262525848.</mixed-citation></ref><ref id="eph13222-bib-0051"><mixed-citation publication-type="journal" id="eph13222-cit-0051">
+<string-name name-style="western">
+<surname>Jablonka</surname>, <given-names>E.</given-names>
+</string-name> (<year>2016</year>). <article-title>The evolutionary implications of epigenetic inheritance</article-title>. <source>Interface Focus</source>, <volume>7</volume>, <elocation-id>20160135</elocation-id>. <pub-id pub-id-type="doi">10.1098/rsfs.2016.0135</pub-id> (2017)<pub-id pub-id-type="pmcid">PMC5566804</pub-id><pub-id pub-id-type="pmid">28839916</pub-id></mixed-citation></ref><ref id="eph13222-bib-0052"><mixed-citation publication-type="journal" id="eph13222-cit-0052">
+<string-name name-style="western">
+<surname>Kar</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mirams</surname>, <given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christian</surname>, <given-names>H. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Parekh</surname>, <given-names>A. B.</given-names>
+</string-name> (<year>2016</year>). <article-title>Control of NFAT isoform activation and NFAT‐ dependent gene expression through two coincident and spatially segregated intracellular Ca<sup>2+</sup> signals</article-title>. <source>Molecular Cell</source>, <volume>64</volume>(<issue>4</issue>), <fpage>746</fpage>–<lpage>759</lpage>.<pub-id pub-id-type="pmid">27863227</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molcel.2016.11.011</pub-id><pub-id pub-id-type="pmcid">PMC5128683</pub-id></mixed-citation></ref><ref id="eph13222-bib-0053"><mixed-citation publication-type="book" id="eph13222-cit-0053">
+<string-name name-style="western">
+<surname>Kozo‐Polyansky</surname>, <given-names>B. M.</given-names>
+</string-name> (<year>1924</year>). <source>Symbiogenesis: A new principle of evolution</source>. <publisher-loc>Cambridge MA</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>. Reprinted 2010 with commentaries by L. N. Khakhina, P. H. Raven, and L. Margulis. ISBN 978‐0‐674‐05045‐7.</mixed-citation></ref><ref id="eph13222-bib-0054"><mixed-citation publication-type="journal" id="eph13222-cit-0054">
+<string-name name-style="western">
+<surname>Krol</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dziubinska</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stolarz</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Trebacz</surname>, <given-names>K.</given-names>
+</string-name> (<year>2006</year>). <article-title>Effects of ion channel inhibitors on cold‐ and electrically‐induced action potentials in Dionaea muscipula</article-title>. <source>Biologia Plantarum</source>, <volume>50</volume>(<issue>3</issue>), <fpage>411</fpage>–<lpage>416</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0055"><mixed-citation publication-type="book" id="eph13222-cit-0055">
+<string-name name-style="western">
+<surname>Lamarck</surname>, <given-names>J.‐B.</given-names>
+</string-name> (<year>1809</year>). <source>Philosophie Zoologique</source>. <publisher-loc>Paris</publisher-loc>: <publisher-name>Dentu</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0056"><mixed-citation publication-type="book" id="eph13222-cit-0056">
+<string-name name-style="western">
+<surname>Lamarck</surname>, <given-names>J.‐B.</given-names>
+</string-name> (<year>1994</year>). <source>Philosophie Zoologique</source>. Original edition of 1809 with introduction by André Pichot. <publisher-loc>Paris</publisher-loc>: <publisher-name>Flammarion</publisher-name>. ISBN‐13 : 978–2080707079.</mixed-citation></ref><ref id="eph13222-bib-0057"><mixed-citation publication-type="journal" id="eph13222-cit-0057">
+<string-name name-style="western">
+<surname>Lavitrano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camaioni</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fazio</surname>, <given-names>V. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dolci</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farace</surname>, <given-names>M. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Spadafora</surname>, <given-names>C.</given-names>
+</string-name> (<year>1989</year>). <article-title>Sperm cells as vectors for introducing foreign DNA into eggs: Genetic transformation of mice</article-title>. <source>Cell</source>, <volume>57</volume>(<issue>5</issue>), <fpage>717</fpage>–<lpage>723</lpage>.<pub-id pub-id-type="pmid">2720785</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0092-8674(89)90787-3</pub-id></mixed-citation></ref><ref id="eph13222-bib-0058"><mixed-citation publication-type="journal" id="eph13222-cit-0058">
+<string-name name-style="western">
+<surname>Lavitrano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Busnelli</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cerrito</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giovannoni</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manzini</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vargiolu</surname>, <given-names>A.</given-names>
+</string-name> (<year>2006</year>). <article-title>Sperm‐mediated gene transfer</article-title>. <source>Reproduction, Fertility and Development</source>, <volume>18</volume>(<issue>2</issue>), <fpage>19</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="pmid">16478599</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1071/rd05124</pub-id></mixed-citation></ref><ref id="eph13222-bib-0059"><mixed-citation publication-type="journal" id="eph13222-cit-0059">
+<string-name name-style="western">
+<surname>Ma</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Groth</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emery</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoedt</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neubert</surname>, <given-names>T. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tsien</surname>, <given-names>R. W.</given-names>
+</string-name> (<year>2014</year>). <article-title>gCaMKII shuttles Ca<sup>2+</sup>/CaM to the nucleus to trigger CREB phosphorylation and gene expression</article-title>. <source>Cell</source>, <volume>159</volume>(<issue>2</issue>), <fpage>281</fpage>–<lpage>294</lpage>.<pub-id pub-id-type="pmid">25303525</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2014.09.019</pub-id><pub-id pub-id-type="pmcid">PMC4201038</pub-id></mixed-citation></ref><ref id="eph13222-bib-0060"><mixed-citation publication-type="book" id="eph13222-cit-0060">
+<string-name name-style="western">
+<surname>Margulis</surname>, <given-names>L.</given-names>
+</string-name> (<year>1970</year>). <source>Origin of eukaryotic cells</source>. <publisher-name>Yale University Press</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0061"><mixed-citation publication-type="book" id="eph13222-cit-0061">
+<string-name name-style="western">
+<surname>Margulis</surname>, <given-names>L.</given-names>
+</string-name> (<year>1981</year>). <source>Symbiosis in cell evolution</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Freeman</publisher-name>. <pub-id pub-id-type="doi">10.1002/jobm.19820220615</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0062"><mixed-citation publication-type="book" id="eph13222-cit-0062">
+<string-name name-style="western">
+<surname>Mayr</surname>, <given-names>E.</given-names>
+</string-name> (<year>1964</year>). <part-title>Introduction</part-title>. In <source>On the origin of species</source> (pp. <fpage>xxv</fpage>–<lpage>xxvi</lpage>). <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>. ISBN 9780674637528.</mixed-citation></ref><ref id="eph13222-bib-0063"><mixed-citation publication-type="book" id="eph13222-cit-0063">
+<string-name name-style="western">
+<surname>Mayr</surname>, <given-names>E.</given-names>
+</string-name> (<year>1982</year>). <source>The growth of biological thought</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0064"><mixed-citation publication-type="journal" id="eph13222-cit-0064">
+<string-name name-style="western">
+<surname>Mayr</surname>, <given-names>E.</given-names>
+</string-name> (<year>1998</year>). <article-title>Two empires or three?</article-title>. <source>Proceedings of the National Academy of Sciences, USA</source>, <volume>95</volume>(<issue>17</issue>), <fpage>9720</fpage>–<lpage>9723</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.95.17.9720</pub-id>
+<pub-id pub-id-type="pmcid">PMC33883</pub-id><pub-id pub-id-type="pmid">9707542</pub-id></mixed-citation></ref><ref id="eph13222-bib-0065"><mixed-citation publication-type="journal" id="eph13222-cit-0065">
+<string-name name-style="western">
+<surname>McClintock</surname>, <given-names>B.</given-names>
+</string-name> (<year>1953</year>). <article-title>Induction of instability at selected loci in maize</article-title>. <source>Genetics</source>, <volume>38</volume>(<issue>6</issue>), <fpage>579</fpage>–<lpage>599</lpage>. <pub-id pub-id-type="doi">10.1093/genetics/38.6.579</pub-id>
+<pub-id pub-id-type="pmid">17247459</pub-id><pub-id pub-id-type="pmcid">PMC1209627</pub-id></mixed-citation></ref><ref id="eph13222-bib-0066"><mixed-citation publication-type="journal" id="eph13222-cit-0066">
+<string-name name-style="western">
+<surname>McClintock</surname>, <given-names>B.</given-names>
+</string-name> (<year>1984</year>). <article-title>The significance of responses of the genome to challenge</article-title>. <source>Science</source>, <volume>226</volume>(<issue>4676</issue>), <fpage>792</fpage>–<lpage>801</lpage>. <pub-id pub-id-type="doi">10.1126/science.15739260</pub-id>
+<pub-id pub-id-type="pmid">15739260</pub-id></mixed-citation></ref><ref id="eph13222-bib-0067"><mixed-citation publication-type="journal" id="eph13222-cit-0067">
+<string-name name-style="western">
+<surname>Mereschkowsky</surname>, <given-names>K.</given-names>
+</string-name> (<year>1910</year>). <article-title>Theorie der zwei Plasmaarten als Grundlage der Symbiogenesis, einer neuen Lehre von der Entstehung der Organismen (Theory of the two plasma types as the basis of symbiogenesis, a new hypothesis for the development of organisms)</article-title>. <source>Biologisches Centralblatt</source>, <volume>34</volume>(<issue>3</issue>), <fpage>287</fpage>–<lpage>295</lpage>. English translation William Martin &amp; Klaus Kowallik (1999) <italic toggle="yes">European Journal of Phycology</italic>. 34, 287–295. <pub-id pub-id-type="doi">10.1080/09670269910001736342</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0068"><mixed-citation publication-type="journal" id="eph13222-cit-0068">
+<string-name name-style="western">
+<surname>Mojica</surname>, <given-names>E. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kueltz</surname>, <given-names>D.</given-names>
+</string-name> (<year>2022</year>). <article-title>Physiological mechanisms of stress‐induced evolution</article-title>. <source>Journal of Experimental Biology</source>, <volume>225</volume>((Suppl_)<issue>1</issue>), <elocation-id>jeb243264</elocation-id>. <pub-id pub-id-type="doi">10.1242/jeb.243264</pub-id>
+<pub-id pub-id-type="pmid">35258607</pub-id></mixed-citation></ref><ref id="eph13222-bib-0069"><mixed-citation publication-type="journal" id="eph13222-cit-0069">
+<string-name name-style="western">
+<surname>Morell</surname>, <given-names>V.</given-names>
+</string-name> (<year>1997</year>). <article-title>Microbial biology: Tracing the mother of all cells</article-title>. <source>Science</source>, <volume>276</volume>(<issue>5313</issue>), <fpage>700</fpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.science.org/doi/10.1126/science.276.5313.700" ext-link-type="uri">https://www.science.org/doi/10.1126/science.276.5313.700</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0070"><mixed-citation publication-type="journal" id="eph13222-cit-0070">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>1976</year>). <article-title>The early minute books of The Physiological Society</article-title>. <source>Journal of Physiology</source>, <volume>263</volume>, <fpage>29</fpage>–<lpage>37P</lpage>.<pub-id pub-id-type="pmid">796425</pub-id></mixed-citation></ref><ref id="eph13222-bib-0071"><mixed-citation publication-type="journal" id="eph13222-cit-0071">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2008a</year>). <article-title>Genes and Causation</article-title>. <source>Philosophical Transactions of the Royal Society, A</source>, <volume>366</volume>(<issue>1878</issue>), <fpage>3001</fpage>–<lpage>3015</lpage>. <pub-id pub-id-type="doi">10.1098/rsta.2008.0086</pub-id>
+<pub-id pub-id-type="pmid">18559318</pub-id></mixed-citation></ref><ref id="eph13222-bib-0072"><mixed-citation publication-type="journal" id="eph13222-cit-0072">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2008b</year>). <article-title>Claude Bernard, the first systems biologist, and the future of physiology</article-title>. <source>Experimental Physiology</source>, <volume>93</volume>(<issue>1</issue>), <fpage>16</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1113/expphysiol.2007.038695</pub-id>
+<pub-id pub-id-type="pmid">17951329</pub-id></mixed-citation></ref><ref id="eph13222-bib-0073"><mixed-citation publication-type="journal" id="eph13222-cit-0073">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2011</year>). <article-title>Neo‐Darwinism, the modern synthesis and selfish genes: Are they of use in physiology?</article-title>
+<source>Journal of Physiology</source>, <volume>589</volume>(<issue>5</issue>), <fpage>1007</fpage>–<lpage>1015</lpage>. <pub-id pub-id-type="doi">10.1113/jphysiol.2010.201384</pub-id>
+<pub-id pub-id-type="pmid">21135048</pub-id><pub-id pub-id-type="pmcid">PMC3060581</pub-id></mixed-citation></ref><ref id="eph13222-bib-0074"><mixed-citation publication-type="journal" id="eph13222-cit-0074">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2013</year>). <article-title>Physiology is rocking the foundations of evolutionary biology</article-title>. <source>Experimental Physiology</source>, <volume>98</volume>(<issue>8</issue>), <fpage>1235</fpage>–<lpage>1243</lpage>. <pub-id pub-id-type="doi">10.1113/expphysiol.2012.071134</pub-id>
+<pub-id pub-id-type="pmid">23585325</pub-id></mixed-citation></ref><ref id="eph13222-bib-0075"><mixed-citation publication-type="book" id="eph13222-cit-0075">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2016</year>). <source>Dance to the tune of life. Biological relativity</source>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>. <pub-id pub-id-type="doi">10.1017/9781316771488</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0076"><mixed-citation publication-type="journal" id="eph13222-cit-0076">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017a</year>). <article-title>Evolution viewed from physics, physiology and medicine</article-title>. <source>Interface Focus</source>, <volume>7</volume>(<issue>5</issue>), <elocation-id>20160159</elocation-id>. <pub-id pub-id-type="doi">10.1098/rsfs.2016.0159</pub-id>
+<pub-id pub-id-type="pmid">28839924</pub-id><pub-id pub-id-type="pmcid">PMC5566812</pub-id></mixed-citation></ref><ref id="eph13222-bib-0077"><mixed-citation publication-type="book" id="eph13222-cit-0077">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017b</year>). <part-title>Digital and analogue information in organisms</part-title>. In <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Walker</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P. C. W.</given-names>
+<surname>Davies</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G. F. R.</given-names>
+<surname>Ellis</surname>
+</string-name>
+</person-group> (Eds) <source>From matter to life: Information and causality</source> (pp. <fpage>114</fpage>–<lpage>129</lpage>). <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>. <pub-id pub-id-type="doi">10.1017/9781316584200</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0078"><mixed-citation publication-type="journal" id="eph13222-cit-0078">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2018</year>). <article-title>Central dogma or central debate?</article-title>
+<source>Physiology</source>, <volume>33</volume>(<issue>4</issue>), <fpage>246</fpage>–<lpage>249</lpage>. <pub-id pub-id-type="doi">10.1152/physiol.00017.2018</pub-id>
+<pub-id pub-id-type="pmid">29873598</pub-id></mixed-citation></ref><ref id="eph13222-bib-0079"><mixed-citation publication-type="book" id="eph13222-cit-0079">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <part-title>Exosomes, gemmules, pangenesis and Darwin</part-title>. In (<person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Edelstein</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Smithies</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Quesenberry</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Noble</surname>
+</string-name>
+</person-group> Eds.). <source>Exosomes, a clinical compendium</source> (pp. <fpage>487</fpage>–<lpage>501</lpage>). <publisher-name>Academic Press</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-0-12-816053-4.00021-3</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0080"><mixed-citation publication-type="journal" id="eph13222-cit-0080">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021a</year>). <article-title>The illusions of the modern synthesis</article-title>. <source>Biosemiotics</source>, <volume>14</volume>(<issue>1</issue>), <fpage>5</fpage>–<lpage>24</lpage>. <pub-id pub-id-type="doi">10.1007/s12304-021-09405-3</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0081"><mixed-citation publication-type="journal" id="eph13222-cit-0081">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021b</year>). <article-title>What future for evolutionary biology? Response to Commentaries on “the illusions of the modern synthesis</article-title>. <source>Biosemiotics</source>, <volume>14</volume>(<issue>3</issue>), <fpage>683</fpage>–<lpage>695</lpage>. <pub-id pub-id-type="doi">10.1007/s12304-021-09448-6</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0082"><mixed-citation publication-type="journal" id="eph13222-cit-0082">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2022</year>). <article-title>How the Hodgkin cycle became the principle of biological relativity</article-title>. <source>Journal of Physiology</source>. Advance online publication.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/JP283193</pub-id><pub-id pub-id-type="pmid">35980334</pub-id></mixed-citation></ref><ref id="eph13222-bib-0083"><mixed-citation publication-type="journal" id="eph13222-cit-0083">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G.</given-names>
+</string-name> (<year>2022</year>). <article-title>Biological relativity revisited: The pre‐eminent role of values</article-title>. <source>Theoretical Biology Forum</source>, in press.<pub-id pub-id-type="doi" assigning-authority="pmc">10.19272/202211402004</pub-id><pub-id pub-id-type="pmid">36325931</pub-id></mixed-citation></ref><ref id="eph13222-bib-0084"><mixed-citation publication-type="journal" id="eph13222-cit-0084">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hunter</surname>, <given-names>P.</given-names>
+</string-name> (<year>2020</year>). <article-title>How to link genomics to physiology through epigenomics</article-title>. <source>Epigenomics</source>, <volume>12</volume>(<issue>4</issue>), <fpage>285</fpage>–<lpage>287</lpage>.<pub-id pub-id-type="pmid">32081034</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2217/epi-2020-0012</pub-id></mixed-citation></ref><ref id="eph13222-bib-0085"><mixed-citation publication-type="book" id="eph13222-cit-0085">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name> (<year>2021</year>). <article-title>Rehabilitation of Karl Popper's ideas on evolutionary biology and the nature of biological science</article-title>. In (<person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Parusniková</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Merritt</surname>
+</string-name>
+</person-group> Eds.), <source>Karl Popper's Science and Philosophy</source> (pp. <fpage>193</fpage>–<lpage>209</lpage>). <pub-id pub-id-type="doi">10.1007/978-3-030-67036-8_11</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0086"><mixed-citation publication-type="book" id="eph13222-cit-0086">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name> (<year>2022</year>). <part-title>How purposive agency became banned from evolutionary biology</part-title>. In (<person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Corning</surname>
+</string-name>
+</person-group>, &amp; <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Vane‐Wright</surname>
+</string-name>
+</person-group> Eds.). <source>Teleonomy and Evolution</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0087"><mixed-citation publication-type="journal" id="eph13222-cit-0087">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017</year>). <article-title>Was the watchmaker blind? Or was she one‐eyed?</article-title>
+<source>Biology</source>, <volume>6</volume>(<issue>4</issue>), <fpage>47</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/biology6040047</pub-id><pub-id pub-id-type="pmcid">PMC5745452</pub-id><pub-id pub-id-type="pmid">29261138</pub-id></mixed-citation></ref><ref id="eph13222-bib-0088"><mixed-citation publication-type="journal" id="eph13222-cit-0088">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2018</year>). <article-title>Harnessing stochasticity. How organisms make choices</article-title>. <source>Chaos</source>, <volume>28</volume>(<issue>10</issue>), <elocation-id>106309</elocation-id>. <pub-id pub-id-type="doi">10.1063/1.5039668</pub-id>
+<pub-id pub-id-type="pmid">30384641</pub-id></mixed-citation></ref><ref id="eph13222-bib-0089"><mixed-citation publication-type="journal" id="eph13222-cit-0089">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <article-title>Could artificial intelligence (AI) become a responsible agent: Artificial agency (AA)?</article-title>
+<source>RUSI Journal</source>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pantar.com/wp-content/uploads/2020/05/Noble.pdf" ext-link-type="uri">https://pantar.com/wp‐content/uploads/2020/05/Noble.pdf</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0090"><mixed-citation publication-type="journal" id="eph13222-cit-0090">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021</year>). <article-title>Can reasons and values influence action: How might intentional agency work physiologically?</article-title>
+<source>Journal for General Philosophy of Science</source>, <volume>52</volume>(<issue>2</issue>), <fpage>277</fpage>–<lpage>295</lpage>. <pub-id pub-id-type="doi">10.1007/s10838-020-09525-3</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0091"><mixed-citation publication-type="journal" id="eph13222-cit-0091">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2022a</year>). <article-title>Physiology restores purpose to evolutionary biology</article-title>. <source>Biological Journal of the Linnean Society</source>, In press. <pub-id pub-id-type="doi">10.1093/biolinnean/blac049</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0092"><mixed-citation publication-type="miscellaneous" id="eph13222-cit-0092">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2022b</year>). <part-title>The origins and demise of selfish gene theory</part-title>. <article-title>
+Theoretical Biology Forum
+</article-title>. In press.<pub-id pub-id-type="doi" assigning-authority="pmc">10.19272/202211402003</pub-id><pub-id pub-id-type="pmid">36325930</pub-id></mixed-citation></ref><ref id="eph13222-bib-0093"><mixed-citation publication-type="journal" id="eph13222-cit-0093">
+<string-name name-style="western">
+<surname>Noble</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tasaki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noble</surname>, <given-names>P. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <article-title>Biological relativity requires circular causality but not symmetry of causation. So, where, when and what are the boundaries?</article-title>
+<source>Frontiers in Physiology</source>, <volume>10</volume>, <elocation-id>827</elocation-id>. <pub-id pub-id-type="doi">10.3389/fphys.2019.00827</pub-id>
+<pub-id pub-id-type="pmid">31379589</pub-id><pub-id pub-id-type="pmcid">PMC6656930</pub-id></mixed-citation></ref><ref id="eph13222-bib-0094"><mixed-citation publication-type="journal" id="eph13222-cit-0094">
+<string-name name-style="western">
+<surname>Odegard</surname>, <given-names>V. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Schatz</surname>, <given-names>D. G.</given-names>
+</string-name> (<year>2006</year>). <article-title>Targeting of somatic hypermutation</article-title>. <source>Nature Reviews. Immunology</source>, <volume>6</volume>(<issue>8</issue>), <fpage>573</fpage>–<lpage>583</lpage>. <pub-id pub-id-type="doi">10.1038/nri1896</pub-id>
+<pub-id pub-id-type="pmid">16868548</pub-id></mixed-citation></ref><ref id="eph13222-bib-0095"><mixed-citation publication-type="journal" id="eph13222-cit-0095">
+<string-name name-style="western">
+<surname>Raposo</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nijman</surname>, <given-names>H. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leijendekker</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harding</surname>, <given-names>C. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melief</surname>, <given-names>C. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Geuze</surname>, <given-names>H. J.</given-names>
+</string-name> (<year>1996</year>). <article-title>B lymphocytes secrete antigen‐presenting vesicles</article-title>. <source>Journal of Experimental Medicine</source>, <volume>183</volume>(<issue>3</issue>), <fpage>1161</fpage>–<lpage>1172</lpage>. <pub-id pub-id-type="doi">10.1084/jem.183.3.1161</pub-id>
+<pub-id pub-id-type="pmid">8642258</pub-id><pub-id pub-id-type="pmcid">PMC2192324</pub-id></mixed-citation></ref><ref id="eph13222-bib-0096"><mixed-citation publication-type="journal" id="eph13222-cit-0096">
+<string-name name-style="western">
+<surname>Romanes</surname>, <given-names>G.</given-names>
+</string-name> (<year>1886</year>). <article-title>Physiological selection: An additional suggestion on the origin of species</article-title>. <source>Zoological Journal of the Linnean Society</source>, <volume>19</volume>(<issue>115</issue>), <fpage>337</fpage>–<lpage>411</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0097"><mixed-citation publication-type="journal" id="eph13222-cit-0097">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>1992</year>). <article-title>Natural genetic engineering in evolution</article-title>. <source>Genetica</source>, <volume>86</volume>(<issue>1‐3</issue>), <fpage>99</fpage>–<lpage>111</lpage>. <pub-id pub-id-type="doi">10.1007/BF00133714</pub-id>
+<pub-id pub-id-type="pmid">1334920</pub-id></mixed-citation></ref><ref id="eph13222-bib-0098"><mixed-citation publication-type="book" id="eph13222-cit-0098">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>2011</year>). <source>Evolution: A View from the 21st Century</source>. <publisher-loc>Upper Saddle River, NJ</publisher-loc>: <publisher-name>Pearson Education Inc</publisher-name>.</mixed-citation></ref><ref id="eph13222-bib-0099"><mixed-citation publication-type="book" id="eph13222-cit-0099">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>2022a</year>). <source>Evolution: A View from the 21st Century</source>. <publisher-name>Cognition Press</publisher-name>. ASIN: B09TNRNMWK.</mixed-citation></ref><ref id="eph13222-bib-0100"><mixed-citation publication-type="journal" id="eph13222-cit-0100">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>J. A.</given-names>
+</string-name> (<year>2022b</year>). <article-title>Engines of innovation: Biological origins of genome evolution</article-title>. <source>Biological Journal of the Linnean Society</source>, In press.</mixed-citation></ref><ref id="eph13222-bib-0101"><mixed-citation publication-type="journal" id="eph13222-cit-0101">
+<string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>J. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Noble</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021</year>). <article-title>What prevents mainstream evolutionists Teaching the whole truth about how genomes evolve?</article-title>
+<source>Progress in Biophysics and Molecular Biology</source>, <volume>165</volume>, <fpage>140</fpage>–<lpage>152</lpage>. <pub-id pub-id-type="doi">10.1016/j.pbiomolbio.2021.04.004</pub-id>
+<pub-id pub-id-type="pmid">33933502</pub-id></mixed-citation></ref><ref id="eph13222-bib-0102"><mixed-citation publication-type="journal" id="eph13222-cit-0102">
+<string-name name-style="western">
+<surname>Skvortsova</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicola Iovino</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bogdanović</surname>, <given-names>O.</given-names>
+</string-name> (<year>2018</year>). <article-title>Functions and mechanisms of epigenetic inheritance in animals</article-title>. <source>Nature Reviews. Molecular Cell Biology</source>, <volume>19</volume>(<issue>12</issue>), <fpage>774</fpage>–<lpage>790</lpage>. <pub-id pub-id-type="doi">10.1038/s41580-018-0074-2</pub-id>
+<pub-id pub-id-type="pmid">30425324</pub-id></mixed-citation></ref><ref id="eph13222-bib-0103"><mixed-citation publication-type="journal" id="eph13222-cit-0103">
+<string-name name-style="western">
+<surname>Spadafora</surname>, <given-names>C.</given-names>
+</string-name> (<year>2018</year>). <article-title>The “evolutionary field” hypothesis. Non‐Mendelian transgenerational inheritance mediates diversification and evolution</article-title>. <source>Progress in Biophysics and Molecular Biology</source>, <volume>134</volume>, <fpage>27</fpage>–<lpage>37</lpage>.<pub-id pub-id-type="pmid">29223657</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pbiomolbio.2017.12.001</pub-id></mixed-citation></ref><ref id="eph13222-bib-0104"><mixed-citation publication-type="journal" id="eph13222-cit-0104">
+<string-name name-style="western">
+<surname>Toker</surname>, <given-names>I. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lev</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mor</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gurevich</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fisher</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houri‐Zeevi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Antonova</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doron</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snava</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gingold</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hadany</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaha</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rechavi</surname>, <given-names>O.</given-names>
+</string-name> (<year>2022</year>). <article-title>Transgenerational inheritance of sexual attractiveness via small RNAs enhances evolvability in C. Elegans</article-title>. <source>Developmental Cell</source>, <volume>57</volume>(<issue>3</issue>), <fpage>298</fpage>–<lpage>309.e9</lpage>.<pub-id pub-id-type="pmid">35134343</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.devcel.2022.01.005</pub-id><pub-id pub-id-type="pmcid">PMC8826646</pub-id></mixed-citation></ref><ref id="eph13222-bib-0105"><mixed-citation publication-type="miscellaneous" id="eph13222-cit-0105">
+<string-name name-style="western">
+<surname>Vane‐Wright</surname>, <given-names>R. I.</given-names>
+</string-name> (<year>2017</year>). Taxonomy, methods of. Reference Module in Life Sciences <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.sciencedirect.com/science/article/pii/B9780128096338023724?via%3Dihub" ext-link-type="uri">https://www.sciencedirect.com/science/article/pii/B9780128096338023724?via%3Dihub</ext-link> [<fpage>17</fpage>.</mixed-citation></ref><ref id="eph13222-bib-0106"><mixed-citation publication-type="journal" id="eph13222-cit-0106">
+<string-name name-style="western">
+<surname>Waddington</surname>, <given-names>C. H.</given-names>
+</string-name> (<year>1942</year>). <article-title>Canalization of development and the inheritance of acquired characteristics</article-title>. <source>Nature</source>, <volume>150</volume>(<issue>3811</issue>), <fpage>563</fpage>–<lpage>565</lpage>. <pub-id pub-id-type="doi">10.1038/150563a0</pub-id>
+</mixed-citation></ref><ref id="eph13222-bib-0107"><mixed-citation publication-type="journal" id="eph13222-cit-0107">
+<string-name name-style="western">
+<surname>Waddington</surname>, <given-names>C. H.</given-names>
+</string-name> (<year>1959</year>). <article-title>Canalization of development and genetic assimilation of acquired characteristics</article-title>. <source>Nature</source>, <volume>183</volume>(<issue>4676</issue>), <fpage>1654</fpage>–<lpage>1655</lpage>. <pub-id pub-id-type="doi">10.1038/1831654a0</pub-id>
+<pub-id pub-id-type="pmid">13666847</pub-id></mixed-citation></ref><ref id="eph13222-bib-0108"><mixed-citation publication-type="book" id="eph13222-cit-0108">
+<string-name name-style="western">
+<surname>Weismann</surname>, <given-names>A.</given-names>
+</string-name> (<year>1892</year>). <source>Das Keimplasma: Eine Theorie der Vererbung</source>. <publisher-loc>Jena</publisher-loc>: <publisher-name>Fischer</publisher-name>. OCLC number 14780079.</mixed-citation></ref><ref id="eph13222-bib-0109"><mixed-citation publication-type="journal" id="eph13222-cit-0109">
+<string-name name-style="western">
+<surname>Weismann</surname>, <given-names>A.</given-names>
+</string-name> (<year>1893</year>). <article-title>Die Allmacht der Naturzüchtung: Eine Erwiderung an Herbert Spencer. Jena: Fischer. Translated and published in 1893 as ‘The all‐sufficiency of natural selection. A reply to Herbert Spencer’</article-title>. <source>Contemporary Review</source>, <volume>64</volume>, <fpage>309</fpage>–<lpage>338</lpage>.</mixed-citation></ref><ref id="eph13222-bib-0110"><mixed-citation publication-type="journal" id="eph13222-cit-0110">
+<string-name name-style="western">
+<surname>West‐Eberhard</surname>, <given-names>M. J.</given-names>
+</string-name> (<year>2008</year>). <article-title>Toward a modern revival of Darwin's theory of evolutionary novelty</article-title>. <source>Philosophy of Science</source>, <volume>75</volume>(<issue>5</issue>), <fpage>899</fpage>–<lpage>908</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.jstor.org/stable/10.1086/594533" ext-link-type="uri">http://www.jstor.org/stable/10.1086/594533</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0111"><mixed-citation publication-type="journal" id="eph13222-cit-0111">
+<string-name name-style="western">
+<surname>Williams</surname>, <given-names>S. E.</given-names>
+</string-name> (<year>1973</year>). <article-title>A salute to Sir John Burdon‐Sanderson and Mr Charles Darwin on the centennial of the discovery of nerve‐like activity in the venus fly‐trap</article-title>. <source>Carnivorous Plant Newsletter</source>, <volume>2</volume>, <fpage>41</fpage>–<lpage>43</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cpn.carnivorousplants.org/articles/CPNv02n3p41_43.pdf" ext-link-type="uri">https://cpn.carnivorousplants.org/articles/CPNv02n3p41_43.pdf</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0112"><mixed-citation publication-type="book" id="eph13222-cit-0112">
+<string-name name-style="western">
+<surname>Williams</surname>, <given-names>S. E.</given-names>
+</string-name> (<year>2002</year>). <article-title>Comparative physiology of the Droseraceae sensu stricto – How do tentacles bend and traps close?</article-title>
+<article-title>
+Proceedings of the 4th International Carnivorous Plant Society Conference
+</article-title>. <publisher-loc>Tokyo, Japan</publisher-loc>. pp. <fpage>77</fpage>–<lpage>81</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cpn.carnivorousplants.org/articles/ICPS2002confp77_81.pdf" ext-link-type="uri">https://cpn.carnivorousplants.org/articles/ICPS2002confp77_81.pdf</ext-link>
+</mixed-citation></ref><ref id="eph13222-bib-0113"><mixed-citation publication-type="journal" id="eph13222-cit-0113">
+<string-name name-style="western">
+<surname>Williamson</surname>, <given-names>R. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ashley</surname>, <given-names>C. C.</given-names>
+</string-name> (<year>1982</year>). <article-title>Free Ca<sup>2+</sup> and cytoplasmic streaming in the alga <italic toggle="yes">Chara</italic>
+</article-title>. <source>Nature</source>, <volume>296</volume>(<issue>5858</issue>), <fpage>647</fpage>–<lpage>651</lpage>. <pub-id pub-id-type="doi">10.1038/296647a0</pub-id>
+<pub-id pub-id-type="pmid">7070508</pub-id></mixed-citation></ref><ref id="eph13222-bib-0114"><mixed-citation publication-type="book" id="eph13222-cit-0114">
+<string-name name-style="western">
+<surname>Woese</surname>, <given-names>C.</given-names>
+</string-name> (<year>1967</year>). <source>The Genetic Code: The Molecular basis for Genetic Expression</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Harper &amp; Row</publisher-name>. ISBN‐13 978–006047176.</mixed-citation></ref><ref id="eph13222-bib-0115"><mixed-citation publication-type="journal" id="eph13222-cit-0115">
+<string-name name-style="western">
+<surname>Woese</surname>, <given-names>C. R.</given-names>
+</string-name> (<year>2005</year>). <article-title>Q &amp; A</article-title>. <source>Current Biology</source>, <volume>15</volume>(<issue>4</issue>), <fpage>R111</fpage>–<lpage>R112</lpage>. <pub-id pub-id-type="doi">10.1016/j.cub.2005.02.003</pub-id>
+<pub-id pub-id-type="pmid">15723774</pub-id></mixed-citation></ref><ref id="eph13222-bib-0116"><mixed-citation publication-type="journal" id="eph13222-cit-0116">
+<string-name name-style="western">
+<surname>Woese</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fox</surname>, <given-names>G.</given-names>
+</string-name> (<year>1977</year>). <article-title>Phylogenetic structure of the prokaryotic domain: The primary kingdoms</article-title>. <source>Proceedings of the National Academy of Sciences, USA</source>, <volume>74</volume>(<issue>11</issue>), <fpage>5088</fpage>–<lpage>5090</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.74.11.5088</pub-id>
+<pub-id pub-id-type="pmcid">PMC432104</pub-id><pub-id pub-id-type="pmid">270744</pub-id></mixed-citation></ref><ref id="eph13222-bib-0117"><mixed-citation publication-type="journal" id="eph13222-cit-0117">
+<string-name name-style="western">
+<surname>Woese</surname>, <given-names>C. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kandler</surname>, <given-names>O.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wheelis</surname>, <given-names>M.</given-names>
+</string-name> (<year>1990</year>). <article-title>Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya</article-title>. <source>Proceedings National Academy of Sciences, USA</source>, <volume>87</volume>(<issue>12</issue>), <fpage>4576</fpage>–<lpage>4579</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.87.12.4576</pub-id>
+<pub-id pub-id-type="pmcid">PMC54159</pub-id><pub-id pub-id-type="pmid">2112744</pub-id></mixed-citation></ref><ref id="eph13222-bib-0118"><mixed-citation publication-type="journal" id="eph13222-cit-0118">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tuorto</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liebers</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qian</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pahima</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lei</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peng</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, …, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>Q.</given-names>
+</string-name> (<year>2018</year>). <article-title>Dnmt2 mediates intergenerational transmission of paternally acquired metabolic disorders through sperm small non‐coding RNAs</article-title>. <source>Nature Cell Biology</source>, <volume>20</volume>(<issue>5</issue>), <fpage>535</fpage>–<lpage>540</lpage>. <pub-id pub-id-type="doi">10.1038/s41556-018-0087-2</pub-id>
+<pub-id pub-id-type="pmid">29695786</pub-id><pub-id pub-id-type="pmcid">PMC5926820</pub-id></mixed-citation></ref></ref-list></back></article>

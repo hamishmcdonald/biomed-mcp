@@ -3,7 +3,7 @@ title: "Anticonvulsants Teratogenic Mechanism Involves Alteration of Bioelectric
 year: "2014"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2014HernandezDiazAlterationOfBioelectricallyControlledProcessesInTheEm.md"
+source_path: "levin_archive/papers/2014HernandezDiazAlterationOfBioelectricallyControlledProcessesInTheEm.md"
 quality: "ok"
 quality_reasons: ""
 ---

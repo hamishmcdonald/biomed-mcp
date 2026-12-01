@@ -3,7 +3,7 @@ title: "Ion Channel Drugs Suppress Cancer Phenotype in NG108-15 and U87 Cells: T
 year: "2022"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2022MathewsIonChannelDrugsSuppressCancerPhenotypeInNg108.xml"
+source_path: "levin_archive/papers/2022MathewsIonChannelDrugsSuppressCancerPhenotypeInNg108.xml"
 quality: "ok"
 quality_reasons: ""
 ---

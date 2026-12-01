@@ -3,7 +3,7 @@ title: "Selective depolarization of transmembrane potential alters muscle patter
 year: "2015"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2015LobikinSelectiveDepolarizationOfTransmembranePotentialAltersM.md"
+source_path: "levin_archive/papers/2015LobikinSelectiveDepolarizationOfTransmembranePotentialAltersM.md"
 quality: "ok"
 quality_reasons: ""
 ---

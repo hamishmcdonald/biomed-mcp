@@ -3,7 +3,7 @@ title: "Live imaging of intracellular pH in planarians using the ratiometric flu
 year: "2019"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2019BeaneLiveImagingOfIntracellularPhInPlanariansUsing.xml"
+source_path: "levin_archive/papers/2019BeaneLiveImagingOfIntracellularPhInPlanariansUsing.xml"
 quality: "ok"
 quality_reasons: ""
 ---

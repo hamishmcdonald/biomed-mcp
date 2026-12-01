@@ -1,13 +1,14 @@
 ---
-title: "Optogenetically induced cellular habituation in non-neuronal cells , PLOS One , 15(1): e0227230"
+title: "Optogenetically induced cellular habituation in non-neuronal cells"
 year: "2020"
 doi: "10.1371/journal.pone.0227230"
 source_format: "markdown"
-source_path: "levin_archive\papers\2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronal.md"
+source_path: "levin_archive/papers/2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronal.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Optogenetically induced cellular habituation in non-neuronal cells , PLOS One , 15(1): e0227230
+
+# Optogenetically induced cellular habituation in non-neuronal cells
 
 ## Abstract
 
@@ -15,7 +16,7 @@ Habituation, defined as the reversible decrement of a response during repetitive
 
 Citation: Bonzanni M, Rouleau N, Levin M, Kaplan DL 2020 Optogenetically induced cellular habituation in non-neuronal cells. PLoS ONE 15(1):
  e0227230.
-
+ 
  {{cite key="10.1371/journal.pone.0227230" doi="10.1371/journal.pone.0227230" text="10.1371/journal.pone.0227230"}}
 
 Editor: Mark S. Shapiro, University of Texas Health Science Center, UNITED STATES
@@ -48,6 +49,10 @@ Data were analyzed with Clampfit10 (Axon) and Origin Pro 9. To test the impact o
 
 To explore the habituation process in single aneural cells, human embryonic kidney (HEK) cells were transfected with a Channelrodopsin2 (ChR2)-expressing plasmid and the functional expression of the photocurrent was assessed in mCherry-positive cells ( S1 Fig ). Subsequently, ChR2-expressing cells were photostimulated (pulse train) and the membrane potential (V mem ) was simultaneously recorded using a patch clamp approach in the whole cell configuration. A representative stretch of the V mem profile during 1Hz/5V light stimulation is shown in Fig 1A , in which the depolarization induced by the photocurrent (hν, blue lines) is visibly reduced over time. A similar reduction is also observed when the stimulation was given as cosine waves rather the pulse train ( S2 Fig ) suggesting the independence of the cell’s response from the shape of the delivered stimulation. In the absence of the ChR2 channel expression, the light stimulation did not induce any change in the V mem ( S3 Fig ). The decremental reduction of the depolarization is summarized in Fig 1B . All data points were normalized by the magnitude of depolarization of the first event, obtaining the percentage of depolarization (y-axis, Fig 1B ); data were plotted against either the number of events or time. For each profile, the percentage of depolarization at the steady state and tau of habituation (% of dep. at s.s. and τ H , respectively) are computed using a monoexponential decay fitting and used to define the magnitude (% of dep. at s.s.) and kinetic (τ H ) characteristics of habituation. By definition, τ H is the number of events or time necessary to reach 37% of the amplitude value ( Fig 1B ). The observed asymptotical response reduction during repetitive stimulation is a key feature necessary to define any habituation profile.
 
+- PNG larger image
+
+- TIFF original image
+
 A) Representative trace of voltage recorded in the I/0 configuration during a light stimulation at 465 nm (blue lines). B) Normalized values of depolarization during 20 s of 1Hz/5V stimulation protocol. Monoexponential fitting curve of the plotted data (circle) is shown in red. Percentage of depolarization at the steady state (% of dep. at s.s.) and tau of habituation (τ H ) are indicated.
 
 A) Representative trace of voltage recorded in the I/0 configuration during a light stimulation at 465 nm (blue lines). B) Normalized values of depolarization during 20 s of 1Hz/5V stimulation protocol. Monoexponential fitting curve of the plotted data (circle) is shown in red. Percentage of depolarization at the steady state (% of dep. at s.s.) and tau of habituation (τ H ) are indicated.
@@ -57,6 +62,10 @@ A) Representative trace of voltage recorded in the I/0 configuration during a li
 ### The frequency and intensity of stimulation affects both magnitude and kinetic of habituation
 
 The frequency and intensity characteristics of the stimulation are well-known modulators of the habituation. First, we explored the impact of the frequency of stimulation on the habituation profile. In Fig 2 (top panel), HEK cells were stimulated at 5V for 20 s at three different frequencies as indicated (top panel, in Hz: 0.5, 1, 2; black square, purple circle and green triangle, respectively). The resulting mean traces are shown either superimposed ( Fig 2A ) or divided ( Fig 2B ) plotting the number of events on the x-axis. Mean τ H and % of dep. at s.s. values are summarized in Fig 2C and 2D in a frequency-dependent fashion. When we considered the number of events, other things being equal, higher stimulation frequencies were associated with a slower kinetic ( Fig 2C ; p<0.05 among groups) and more pronounced amplitude ( Fig 2D and 2H ; p<0.05). On the other hand, when we considered time rather than events as displayed on the x-axis ( S4 Fig ), higher stimulation frequency was associated with a faster kinetic ( S4 Fig ). From these results, the frequency of stimulation clearly affects both the kinetic and magnitude of the habituation profile indicating a frequency-dependent response.
+
+- PNG larger image
+
+- TIFF original image
 
 HEK cells were stimulated at 5V at three different frequencies as indicated (in Hz: 0.5, black square; 1, purple circle; 2 green triangle). A) Superimposed (solid line is the mean and colored area the S.E.M.) and B) separated mean profiles are shown plotting the number of events. C) Mean τ H (in events: 0.5Hz: 2.66±1.00, n = 21; 1Hz: 3.43±0.12, n = 43; 2Hz: 4.70±0.16, n = 43) and D) mean % of dep. at s.s. (0.5Hz: 19.87±1.00, n = 21; 1Hz: 23.00±0.23, n = 43; 2Hz: 29.84±0.19, n = 43) are shown. HEK cells were also stimulated at 1Hz at three different intensities as indicated (Low: 1V black square; Medium: 2V purple circle; High: 5V green triangle). E) Superimposed and F) separated mean profiles are shown, plotting the number of events. G) Mean τ H (in events: Low: 10.53±3.69, n = 12; Medium: 3.74±0.18, n = 9; High: 3.43±0.12, n = 43) and H) mean % of dep. at s.s. (Low: 16.00±2.96, n = 12; Medium: 21.11±0.32, n = 9; High: 23.00±0.23, n = 43) are shown in the event-domain. One-way Anova, *p<0.05 vs 0.5Hz or 1V; #p<0.05 vs 1Hz.
 
@@ -68,6 +77,10 @@ We also explored the impact of different intensities of stimulation on the habit
 
 A hallmark of habituation is the reversibility of the decremental response. We thus explored the recovery profile from the steady state condition (filled symbols, Fig 3 ) increasing the recovery time between consecutive series of stimulations. We evaluated the recovery profile in a frequency-dependent manner. After reaching the steady state of the habituation profile, we normalized the following stimulation profile based on the first event of the first stimulation (filled symbol) and reported on the graph the mean % of depolarization after increasing recovery times (unfilled symbols). In Fig 3A , the mean recovery profiles are shown for 0.5, 1 and 2Hz (square, circle and triangle, respectively). It is clear that the time necessary to reach again the 100% of the response is frequency-independent (26.7 s). On the other hand, the recovery trajectory appeared to be conserved at 1Hz and 2Hz and different at 0.5 Hz, suggesting potential different frequency-dependent mechanisms. We then analyzed both τ H ( Fig 3B ) and the % of dep. at s.s. ( Fig 3C ) of the profiles during the consecutive series of stimulation; the x-axis indicates the resting period between consecutive stimulations and the dotted line represent the value of the descriptor during the first stimulation (filled symbols). Both descriptors displayed a frequency signature; it is also interesting to notice that at 3.5 s and 4.2 s (1Hz stimulation) the kinetic is slower. We also reported the probability to generate a habituation profile (p(H)) ( Fig 3D ); we found that in all conditions, when examining cases where recovery time is below 2.3s, the probability to generate the habituation profile is null. Taken together, the results indicate that the decremental response was reversible and that, based on the recovery time, the kinetic and magnitude of the profiles have complex frequency-dependent behavior. Moreover, the probability to generate a habituation profile during consecutive stimulations is not an assumption that can be made a priori.
 
+- PNG larger image
+
+- TIFF original image
+
 HEK cells were stimulated at 5V at three different frequencies (in Hz: 0.5, square, top; 1, circle, middle; 2 triangle, bottom) for 20s and, after a recovery time, the same frequency protocol was applied. A) Mean profiles and normalized values of the first event (filled symbols) after different resting periods (unfilled symbols). B) Mean τ H (in events) and C) % of dep. at s.s. of the profiles at different recovery times (dot lines indicate the values of the initial profile). D) Mean bar graphs indicating the probability of habituation profile (p(H)) at different recovery times. Mean values are reported in S1 Table .
 
 HEK cells were stimulated at 5V at three different frequencies (in Hz: 0.5, square, top; 1, circle, middle; 2 triangle, bottom) for 20s and, after a recovery time, the same frequency protocol was applied. A) Mean profiles and normalized values of the first event (filled symbols) after different resting periods (unfilled symbols). B) Mean τ H (in events) and C) % of dep. at s.s. of the profiles at different recovery times (dot lines indicate the values of the initial profile). D) Mean bar graphs indicating the probability of habituation profile (p(H)) at different recovery times. Mean values are reported in S1 Table .
@@ -78,6 +91,10 @@ HEK cells were stimulated at 5V at three different frequencies (in Hz: 0.5, squa
 
 We then explored what would happen to the cell’s output if the photostimulation suddenly changed frequency without an intervening rest period. Our aim was to simulate the rhythmic transition changes that could occur in quasi-periodic biological systems. The mean profile during the 1Hz-2Hz-1Hz transition is shown in Fig 4A (1Hz purple; 2Hz green). The mean τ H and % of dep. at s.s. values are summarized in Fig 4B and 4C , respectively. Both the kinetic profile and magnitude at 2Hz are not affected by the previous 1Hz stimulation; indeed, the values are not different from the 2Hz stimulation alone ( Fig 2 ). However, after the 2Hz stimulation, the 1Hz profile is faster whereas the magnitude is invariant with respect to the 1Hz condition alone ( Fig 2 ). Moreover, after the first stimulation, the change of frequency reduces the probability of generating a habituation profile to 50% ( Fig 4D ). The mean profile during the 2Hz-1Hz-2Hz transition is shown in Fig 4E . The first 2Hz stimulation influences the 1Hz kinetic profile during the 2Hz-1Hz transition as shown in Fig 4F ; particularly, the τ H is significantly slower compared to the 1Hz stimulation alone but, again, reached the same magnitude with a p(H) of about 60% ( Fig 4H ). The following 1Hz-2Hz transition did not produce any habituation profile ( Fig 4H ). Collectively, these results indicated that the frequency transitions without resting periods in between affect the kinetic profile but did not affect the magnitude of the habituation.
 
+- PNG larger image
+
+- TIFF original image
+
 HEK cells were stimulated at 5V at either 1Hz (purple) or 2Hz (green) without a resting period in between. A) Mean profiles at 1Hz-2Hz-1Hz transition (solid line is the mean and colored area the S.E.M.). B) Mean τ H (in events: Alone: 1Hz: 3.43±0.12, n = 43; 2Hz: 4.70±0.16, n = 43. Transitions: First 1Hz: 3.52±0.71; 2Hz: 6.17±1.02; Second 1Hz: 1.55±0.62, n = 12), C) mean % of dep. at s.s. (Alone: 1Hz: 23.00±0.23, n = 43; 2Hz: 29.84±0.19, n = 43. Transitions: First 1Hz: 26.16±1.33; 2Hz: 33.56±3.66; Second 1Hz: 20.28±2.61, n = 12) and D) mean bar graphs indicating the probability of habituation profile (p(H): First 1Hz: 100±0; 2Hz: 55.56±17.57; Second 1Hz: 57.14±20.20, n = 8) are shown. E) Mean profiles at 2Hz-1Hz-2Hz transition (solid line is the mean and colored area the S.E.M.). F) Mean τ H (in events: Alone: 1Hz: 3.43±0.12, n = 43; 2Hz: 4.70±0.16, n = 43. Transitions: First 2Hz: 5.24±0.60; 1Hz: 17.59±7.0, n = 12) and G) mean % of dep. at s.s. (Alone: 1Hz: 23.00±0.23, n = 43; 2Hz: 29.84±0.19, n = 43. Transitions: First 2Hz: 29.73±1.79; 1Hz: 23.30±1.45, n = 12) and H) mean bar graphs indicating the probability of habituation profile (p(H): First 1Hz: 100±0; 2Hz: 66.67±21.08; Second 1Hz: 0, n = 12) are shown. Student’s T-test *p<0.05 vs Alone condition.
 
 HEK cells were stimulated at 5V at either 1Hz (purple) or 2Hz (green) without a resting period in between. A) Mean profiles at 1Hz-2Hz-1Hz transition (solid line is the mean and colored area the S.E.M.). B) Mean τ H (in events: Alone: 1Hz: 3.43±0.12, n = 43; 2Hz: 4.70±0.16, n = 43. Transitions: First 1Hz: 3.52±0.71; 2Hz: 6.17±1.02; Second 1Hz: 1.55±0.62, n = 12), C) mean % of dep. at s.s. (Alone: 1Hz: 23.00±0.23, n = 43; 2Hz: 29.84±0.19, n = 43. Transitions: First 1Hz: 26.16±1.33; 2Hz: 33.56±3.66; Second 1Hz: 20.28±2.61, n = 12) and D) mean bar graphs indicating the probability of habituation profile (p(H): First 1Hz: 100±0; 2Hz: 55.56±17.57; Second 1Hz: 57.14±20.20, n = 8) are shown. E) Mean profiles at 2Hz-1Hz-2Hz transition (solid line is the mean and colored area the S.E.M.). F) Mean τ H (in events: Alone: 1Hz: 3.43±0.12, n = 43; 2Hz: 4.70±0.16, n = 43. Transitions: First 2Hz: 5.24±0.60; 1Hz: 17.59±7.0, n = 12) and G) mean % of dep. at s.s. (Alone: 1Hz: 23.00±0.23, n = 43; 2Hz: 29.84±0.19, n = 43. Transitions: First 2Hz: 29.73±1.79; 1Hz: 23.30±1.45, n = 12) and H) mean bar graphs indicating the probability of habituation profile (p(H): First 1Hz: 100±0; 2Hz: 66.67±21.08; Second 1Hz: 0, n = 12) are shown. Student’s T-test *p<0.05 vs Alone condition.
@@ -85,6 +102,10 @@ HEK cells were stimulated at 5V at either 1Hz (purple) or 2Hz (green) without a 
 {{cite key="10.1371/journal.pone.0227230.g004" doi="10.1371/journal.pone.0227230.g004" text="10.1371/journal.pone.0227230.g004"}}
 
 Since habituation and desensitization share the same decremental response over time, we analyzed the ChR2 photocurrent profile upon stimulation to address any channel-related desensitization effect. In Fig 5A , representative traces of the photocurrent at -30, -40 and -50 mV (square, circle and triangle, respectively) are shown during the application of the 1Hz,5V stimulation protocol for 10 seconds (blue lines); we chose three voltage values near the mean value of the resting potential of HEK cells (-40.75±1.38 mV; n = 58). The steady current was then analyzed in an event- and voltage-dependent manner. The graph in Fig 5B shows the mean density current values of the photocurrent during the applied stimulations. No significant decrement of the density current appeared during repetitive stimulation. In order to address any active cell-autonomous processes, we explored the impact of native potassium channels in the habituation process; we thus blocked them using 10 μM of TEA, as previously reported[ 14 ]. After confirming that TEA does not influence the photocurrent ( Fig 5B ), we analyzed the effect of the drug on the habituation profile at 1Hz, 5V. The mean profile is shown in Fig 5D and mean τ H and % of dep. at s.s. values are summarized in Fig 5E and 5F indicating a significantly slower and more pronounced profile in the presence of TEA. This result highlights that the TEA-sensitive native potassium channels actively participate in defining the photocurrent-induced habituation process.
+
+- PNG larger image
+
+- TIFF original image
 
 A) Representative traces of the photocurrent at -30, -40 and -50 mV (square, circle and triangle, respectively) during a 1Hz,5V repetitive stimulation. B) Mean current density/event plot of the photocurrent. C) Mean photocurrent density currents with or without TEA (filled circle, empty square, respectively; n = 8 each). D) Mean habituation profiles with TEA 10 μM in the extracellular solution. E) Mean τ H (in events: CTRL: 3.43±0.27, n = 43; TEA: 4.27±0.30, n = 18) and F) amplitude (CTRL: 23.38±0.89, n = 43; TEA: 28.03±1.63, n = 18). Student’s T-test *p<0.05 vs CTRL.
 
@@ -96,11 +117,19 @@ We recently proposed a generalization of the habituation process which could be 
 
 In Table 1 we summarize the variables that can influence all the possible combinations of the significant (i.e. Δ) and not significant (i.e. ) parameters. In Table 2 we report the significant parameters among the indicated conditions, and the variables that can be neglected are also listed ( S1 File ); with this eliminative procedure, we then obtained the significant variables that can explain the observed parameter combinations (for numerical details, see S1 Table ). It emerges that the differences among 1Hz and 2Hz stimulations ( Fig 2A ) arose just from the different stimulation protocol (t (ns) ), whereas during the 0.5 Hz condition the differences must also be related to a different nature/composition of the habituation system (T’, H’). When we compare 2V vs 5V ( Fig 2B ), we can see that a different response of T’ is the explanation of the different output (in particular, reflecting the different intensities of stimulation). Upon TEA application at 1Hz 5V stimulation ( Fig 5D ), we can conclude that native K + -channels participate either in the composition of the translator (T’) or habituation element (H’ and/or H (ns)0 ). Finally, during the frequency transitions, the first 1Hz stimulation and the second 1Hz stimulation after the 2Hz stimulation ( Fig 4A ) differs because of either a difference in the pre-stimulation habituation elements (H (ns)0 ) or a difference in the nature of the translator element (T’). In conclusion, the previously proposed model could be instrumental in narrowing the biological processes involved in the different responses through an experimentally-driven eliminative procedure.
 
+- PNG larger image
+
+- TIFF original image
+
 In the table are indicated the variables when more than one parameter is different among conditions. B is the output of the background element, H(ns)0 is the output of the habituation element before the stimulation, T’ is the output of the transducer elements, int is the intensity of the stimulation, t(s) is the time of stimulation, t(ns) is the time of non-stimulation between two events and H’ is the output of the habituation element.
 
 In the table are indicated the variables when more than one parameter is different among conditions. B is the output of the background element, H(ns)0 is the output of the habituation element before the stimulation, T’ is the output of the transducer elements, int is the intensity of the stimulation, t(s) is the time of stimulation, t(ns) is the time of non-stimulation between two events and H’ is the output of the habituation element.
 
 {{cite key="10.1371/journal.pone.0227230.t001" doi="10.1371/journal.pone.0227230.t001" text="10.1371/journal.pone.0227230.t001"}}
+
+- PNG larger image
+
+- TIFF original image
 
 After the computation of Δ, σ and A in each group, we identified the statistically significant parameters and using Table 1 we highlight the significant variables. Moreover, based on each specific group comparison, we could also identify the variables which are invariant based on the applied stimulation.
 
@@ -168,45 +197,108 @@ HEK cells were stimulated at 5V at three different frequencies as indicated (in 
 
 - 1. Rankin CH, Abrams T, Barry RJ, Bhatnagar S, Clayton D, Colombo J et al. 2009 Habituation revisited: an updated and revised description of the behavioral characteristics of habituation. Neurobiol Learn Mem 92(2):135–138. pmid:18854219 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 2. Thompson RF & Spencer WA 1966 Habituation: a model phenomenon for the study of neuronal substrates of behavior. Psychol Rev 73(1):16–43. pmid:5324565 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 3. Groves PM & Thompson RF 1970 Habituation: a dual-process theory. Psychol Rev 77(5):419–450. pmid:4319167 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 4. Sokolov EN 1963 Higher nervous functions; the orienting reflex. Annu Rev Physiol 25:545–580. pmid:13977960 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 5. Ramaswami M 2014 Network plasticity in adaptive filtering and behavioral habituation. Neuron 82(6):1216–1229. pmid:24945768 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 6. Bonzanni M, Rouleau N, Levin M, & Kaplan DL 2019 On the Generalization of Habituation: How Discrete Biological Systems Respond to Repetitive Stimuli: A Novel Model of Habituation That Is Independent of Any Biological System. Bioessays 41(7):e1900028. pmid:31222777 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 7. Boisseau RP, Vogel D, & Dussutour A 2016 Habituation in non-neural organisms: evidence from slime moulds. Proc. R. Soc. B 283(1829):20160446. pmid:27122563 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 8. Eisenstein E, Brunder D, & Blair H 1982 Habituation and sensitization in an aneural cell: Some comparative and theoretical considerations. Neuroscience & Biobehavioral Reviews 6(2):183–194. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 9. Meins F Jr & Lutz J 1979 Tissue-specific variation in the cytokinin habituation of cultured tobacco cells. Differentiation 15(1–3):1–6. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 10. Pischke MS, Huttlin EL, Hegeman AD, & Sussman MR 2006 A transcriptome-based characterization of habituation in plant tissue culture. Plant Physiology 140(4):1255–1278. pmid:16489130 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 11. Lyon P 2006 The biogenic approach to cognition. Cogn Process 7(1):11–29. pmid:16628463 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 12. Baluska F & Levin M 2016 On Having No Head: Cognition throughout Biological Systems. Front Psychol 7:902. pmid:27445884 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 13. Katz Y, Yizhar O, Staiger J, & Lampl I 2013 Optopatcher—an electrode holder for simultaneous intracellular patch-clamp recording and optical manipulation. J Neurosci Methods 214(1):113–117. pmid:23370312 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 14. Ponce A, Castillo A, Hinojosa L, Martinez-Rendon J, & Cereijido M 2018 The expression of endogenous voltage-gated potassium channels in HEK293 cells is affected by culture conditions. Physiol Rep 6(8):e13663. pmid:29665277 View Article PubMed/NCBI Google Scholar
 
-## Bibliography
+- View Article
 
-- {{cite key="10.1371/journal.pone.0227230" doi="10.1371/journal.pone.0227230" text="10.1371/journal.pone.0227230"}}
-- {{cite key="10.1371/journal.pone.0227230.g001" doi="10.1371/journal.pone.0227230.g001" text="10.1371/journal.pone.0227230.g001"}}
-- {{cite key="10.1371/journal.pone.0227230.g002" doi="10.1371/journal.pone.0227230.g002" text="10.1371/journal.pone.0227230.g002"}}
-- {{cite key="10.1371/journal.pone.0227230.g003" doi="10.1371/journal.pone.0227230.g003" text="10.1371/journal.pone.0227230.g003"}}
-- {{cite key="10.1371/journal.pone.0227230.g004" doi="10.1371/journal.pone.0227230.g004" text="10.1371/journal.pone.0227230.g004"}}
-- {{cite key="10.1371/journal.pone.0227230.g005" doi="10.1371/journal.pone.0227230.g005" text="10.1371/journal.pone.0227230.g005"}}
-- {{cite key="10.1371/journal.pone.0227230.t001" doi="10.1371/journal.pone.0227230.t001" text="10.1371/journal.pone.0227230.t001"}}
-- {{cite key="10.1371/journal.pone.0227230.t002" doi="10.1371/journal.pone.0227230.t002" text="10.1371/journal.pone.0227230.t002"}}
-- {{cite key="10.1371/journal.pone.0227230.s001" doi="10.1371/journal.pone.0227230.s001" text="10.1371/journal.pone.0227230.s001"}}
-- {{cite key="10.1371/journal.pone.0227230.s002" doi="10.1371/journal.pone.0227230.s002" text="10.1371/journal.pone.0227230.s002"}}
-- {{cite key="10.1371/journal.pone.0227230.s003" doi="10.1371/journal.pone.0227230.s003" text="10.1371/journal.pone.0227230.s003"}}
-- {{cite key="10.1371/journal.pone.0227230.s004" doi="10.1371/journal.pone.0227230.s004" text="10.1371/journal.pone.0227230.s004"}}
-- {{cite key="10.1371/journal.pone.0227230.s005" doi="10.1371/journal.pone.0227230.s005" text="10.1371/journal.pone.0227230.s005"}}
-- {{cite key="10.1371/journal.pone.0227230.s006" doi="10.1371/journal.pone.0227230.s006" text="10.1371/journal.pone.0227230.s006"}}
+- PubMed/NCBI
+
+- Google Scholar

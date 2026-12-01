@@ -3,13 +3,12 @@ title: "Topological constraints on self-organisation in locally interacting syst
 year: "2026"
 doi: "10.1098/rsta.2025.0011"
 source_format: "latex"
-source_path: "levin_archive\papers\2026SaccoTopologicalConstraintsOnSelfOrganizationInLocallyInteLatex"
+source_path: "levin_archive/papers/2026SaccoTopologicalConstraintsOnSelfOrganizationInLocallyInteLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Topological constraints on self-organisation in locally interacting systems
-
 
 ## Abstract
 

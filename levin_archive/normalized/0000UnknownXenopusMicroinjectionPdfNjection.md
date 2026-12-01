@@ -3,7 +3,7 @@ title: "Xenopus microinjection"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownXenopusMicroinjection.pdf"
+source_path: "levin_archive/papers/0000UnknownXenopusMicroinjection.pdf"
 pages: 2
 content_suspect: true
 quality: "fail"

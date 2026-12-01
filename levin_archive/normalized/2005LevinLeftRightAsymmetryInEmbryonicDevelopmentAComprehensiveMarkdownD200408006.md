@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2005LevinLeftRightAsymmetryInEmbryonicDevelop
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Left-right asymmetry in embryonic development: a comprehensive review , Mechanisms of Development , 122(1): 3-25
 
 Issue date 2025 Nov.

@@ -3,7 +3,7 @@ title: "Molecular bioelectricity: how endogenous voltage potentials control cell
 year: "2014"
 doi: "10.1091/mbc.e13-12-0708"
 source_format: "xml"
-source_path: "levin_archive\papers\2014LevinMolecularBioelectricityHowEndogenousVoltagePotentialsC.xml"
+source_path: "levin_archive/papers/2014LevinMolecularBioelectricityHowEndogenousVoltagePotentialsC.xml"
 quality: "ok"
 quality_reasons: ""
 ---

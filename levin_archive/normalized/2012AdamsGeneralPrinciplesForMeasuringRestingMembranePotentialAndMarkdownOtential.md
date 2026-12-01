@@ -3,7 +3,7 @@ title: "General Principles for Measuring Resting Membrane Potential and Ion Conc
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012AdamsGeneralPrinciplesForMeasuringRestingMembranePotential.md"
+source_path: "levin_archive/papers/2012AdamsGeneralPrinciplesForMeasuringRestingMembranePotential.md"
 quality: "ok"
 quality_reasons: ""
 ---

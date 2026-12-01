@@ -3,7 +3,7 @@ title: "Computational discovery and in vivo validation of hnf4 as a regulatory g
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016LoboComputationalDiscoveryAndInVivoValidationOfHnf4.md"
+source_path: "levin_archive/papers/2016LoboComputationalDiscoveryAndInVivoValidationOfHnf4.md"
 quality: "ok"
 quality_reasons: ""
 ---

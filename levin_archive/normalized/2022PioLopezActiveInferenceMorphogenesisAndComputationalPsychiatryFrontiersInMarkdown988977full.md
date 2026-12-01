@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2022PioLopezActiveInferenceMorphogenesisAndCo
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Active Inference, Morphogenesis, and Computational Psychiatry , Frontiers in Computational Neuroscience , 16: 988977
 
 - L P Léo Pio-Lopez 1

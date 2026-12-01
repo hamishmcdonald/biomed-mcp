@@ -3,10 +3,11 @@ title: "Eya2 promotes cell cycle progression by regulating DNA damage response d
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020SousounisEya2PromotesCellCycleProgressionByRegulatingDna.xml"
+source_path: "levin_archive/papers/2020SousounisEya2PromotesCellCycleProgressionByRegulatingDna.xml"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration
 
 ## Abstract
@@ -239,7 +240,7 @@ NP_002096.1 – *Homo sapiens*, XP_001102040.1 - *Macaca mulatta*, XP_005619742.
 
 ## Protein 3D structure modeling
 
-The human Eya2 protein 3D structure was
+The human Eya2 protein 3D structure was downloaded from the Protein Data Bank ID 3HB1. Swiss –PdbViewer was used to predict Axolotl Eya2 and visualize its 3D structure.
 
 ## DNA Damage Response analysis
 
@@ -310,9 +311,17 @@ Conceptualization, Data curation, Formal analysis, Funding acquisition, Investig
 
 Conceptualization, Data curation, Formal analysis, Investigation, Methodology.
 
+Formal analysis, Investigation.
+
+Formal analysis, Investigation.
+
 Formal analysis, Investigation, Writing - review and editing.
 
 Formal analysis, Investigation, Writing - review and editing.
+
+Formal analysis, Investigation.
+
+Formal analysis, Investigation.
 
 Conceptualization, Funding acquisition.
 
@@ -348,80 +357,80 @@ Al Haj Baddar NW, Chithrala A, Voss SR. Amputation-induced reactive oxygen speci
 
 ## Bibliography
 
-- {{cite key="bib75" doi="10.1038/ncb2897" pmid="24366029" text="bib75"}}
-- {{cite key="bib65" doi="10.1016/j.molcel.2017.04.006" pmid="28475867" text="bib65"}}
-- {{cite key="bib27" doi="10.1038/cr.2007.109" pmid="18087291" text="bib27"}}
-- {{cite key="bib71" doi="10.1016/j.febslet.2010.05.021" pmid="20493860" text="bib71"}}
-- {{cite key="bib47" doi="10.1074/jbc.273.10.5858" pmid="9488723" text="bib47"}}
-- {{cite key="bib76" doi="10.1038/35044005" pmid="11100718" text="bib76"}}
-- {{cite key="bib5" doi="10.1016/S1535-6108(03)00110-7" pmid="12781359" text="bib5"}}
-- {{cite key="bib51" doi="10.1016/B978-0-12-380888-2.00003-0" pmid="21034966" text="bib51"}}
-- {{cite key="bib49" doi="10.1242/jcs.163766" pmid="25609713" text="bib49"}}
-- {{cite key="bib13" doi="10.1038/nature07849" pmid="19234442" text="bib13"}}
-- {{cite key="bib33" doi="10.1038/sj.onc.1203015" pmid="10618704" text="bib33"}}
-- {{cite key="bib10" doi="10.1016/j.ydbio.2017.02.013" pmid="28235582" text="bib10"}}
-- {{cite key="bib11" doi="10.1038/s41536-017-0034-z" pmid="29302364" text="bib11"}}
-- {{cite key="bib57" doi="10.7554/eLife.09594" pmid="26523389" text="bib57"}}
-- {{cite key="bib16" doi="10.1038/ncomms1389" pmid="21750538" text="bib16"}}
-- {{cite key="bib54" doi="10.1186/s40246-014-0022-y" pmid="25496664" text="bib54"}}
-- {{cite key="bib1" doi="10.1002/dvdy.5" pmid="30569660" text="bib1"}}
-- {{cite key="bib21" doi="10.1242/dev.142034" pmid="27827821" text="bib21"}}
-- {{cite key="bib73" doi="10.1073/pnas.1310519110" pmid="24101460" text="bib73"}}
-- {{cite key="bib64" doi="10.1186/1471-2148-7-180" pmid="17903248" text="bib64"}}
-- {{cite key="bib46" doi="10.1186/s13059-018-1582-2" pmid="30526646" text="bib46"}}
-- {{cite key="bib53" doi="10.1101/gr.241901.118" pmid="30679309" text="bib53"}}
-- {{cite key="bib43" doi="10.1038/nature25458" pmid="29364872" text="bib43"}}
-- {{cite key="bib18" doi="10.1038/s41467-017-01964-9" pmid="29273779" text="bib18"}}
-- {{cite key="bib55" doi="10.1016/B978-0-12-391498-9.00008-5" pmid="24512711" text="bib55"}}
-- {{cite key="bib15" doi="10.1073/pnas.1900475116" pmid="31270239" text="bib15"}}
-- {{cite key="bib4" doi="10.1016/j.semcdb.2018.04.013" pmid="29727725" text="bib4"}}
-- {{cite key="bib50" doi="10.1101/688168" text="bib50"}}
-- {{cite key="bib6" doi="10.1073/pnas.1000830107" pmid="20231440" text="bib6"}}
-- {{cite key="bib74" doi="10.7554/eLife.05505" pmid="25942455" text="bib74"}}
-- {{cite key="bib58" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="bib58"}}
-- {{cite key="bib56" doi="10.1002/reg2.25" pmid="27499863" text="bib56"}}
-- {{cite key="bib66" doi="10.1002/reg2.37" pmid="27168937" text="bib66"}}
-- {{cite key="bib20" doi="10.1016/j.dnarep.2004.03.024" pmid="15279782" text="bib20"}}
-- {{cite key="bib26" doi="10.1101/gad.13.24.3231" pmid="10617572" text="bib26"}}
-- {{cite key="bib68" doi="10.1242/dev.087734" pmid="23344705" text="bib68"}}
-- {{cite key="bib14" doi="10.1016/j.devcel.2016.10.013" pmid="27840105" text="bib14"}}
-- {{cite key="bib23" doi="10.1126/science.aaq0681" pmid="30262634" text="bib23"}}
-- {{cite key="bib34" doi="10.1038/s41467-018-07604-0" pmid="30514844" text="bib34"}}
-- {{cite key="bib40" doi="10.1016/j.ydbio.2016.05.032" pmid="27316294" text="bib40"}}
-- {{cite key="bib3" doi="10.1002/dvdy.22092" pmid="19777594" text="bib3"}}
-- {{cite key="bib19" doi="10.1073/pnas.1706855114" pmid="29087939" text="bib19"}}
-- {{cite key="bib63" doi="10.1046/j.1365-2184.2003.00266.x" pmid="12814430" text="bib63"}}
-- {{cite key="bib39" doi="10.1038/nrc2602" pmid="19238148" text="bib39"}}
-- {{cite key="bib42" doi="10.1002/stem.620" pmid="21319273" text="bib42"}}
-- {{cite key="bib25" doi="10.1091/mbc.e10-05-0393" pmid="20660152" text="bib25"}}
-- {{cite key="bib24" doi="10.1016/j.cub.2006.11.066" pmid="17208191" text="bib24"}}
-- {{cite key="bib41" doi="10.4161/cc.9.2.10475" pmid="20046100" text="bib41"}}
-- {{cite key="bib44" doi="10.2174/138161207780858401" pmid="17584115" text="bib44"}}
-- {{cite key="bib38" doi="10.1002/wrna.1212" pmid="24375939" text="bib38"}}
-- {{cite key="bib35" doi="10.1016/j.gde.2017.11.003" pmid="29179096" text="bib35"}}
-- {{cite key="bib37" doi="10.1073/pnas.1617636114" pmid="28289232" text="bib37"}}
-- {{cite key="bib32" doi="10.1074/jbc.M114.566729" pmid="24755226" text="bib32"}}
-- {{cite key="bib31" doi="10.1177/1087057112453936" pmid="22820394" text="bib31"}}
-- {{cite key="bib29" doi="10.1038/s41580-019-0107-5" pmid="30733603" text="bib29"}}
-- {{cite key="bib48" doi="10.1038/nature14580" pmid="26168398" text="bib48"}}
-- {{cite key="bib61" doi="10.7554/eLife.50765" pmid="31934849" text="bib61"}}
-- {{cite key="bib22" doi="10.1016/j.bbrc.2014.01.174" pmid="24508260" text="bib22"}}
-- {{cite key="bib72" doi="10.1093/abbs/gmv139" pmid="26837415" text="bib72"}}
-- {{cite key="bib67" doi="10.3892/ijmm.2017.3132" pmid="28901379" text="bib67"}}
-- {{cite key="bib62" doi="10.1016/j.febslet.2013.08.028" pmid="24021642" text="bib62"}}
-- {{cite key="bib9" doi="10.1016/j.fob.2012.09.008" pmid="23772364" text="bib9"}}
-- {{cite key="bib30" doi="10.1074/jbc.C900032200" pmid="19351884" text="bib30"}}
-- {{cite key="bib36" doi="10.1111/febs.13951" pmid="27813335" text="bib36"}}
-- {{cite key="bib28" doi="10.1146/annurev.biochem.76.052705.164916" pmid="17341163" text="bib28"}}
-- {{cite key="bib17" doi="10.1038/s41586-019-1064-z" pmid="30944477" text="bib17"}}
-- {{cite key="bib2" doi="10.5772/22504" text="bib2"}}
-- {{cite key="bib60" doi="10.1242/dev.169128" pmid="30602532" text="bib60"}}
-- {{cite key="bib52" doi="10.1101/373548" text="bib52"}}
-- {{cite key="bib12" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="bib12"}}
-- {{cite key="bib69" doi="10.1126/science.1056154" pmid="11181991" text="bib69"}}
-- {{cite key="bib70" doi="10.1016/j.mrfmmm.2005.03.007" pmid="15922366" text="bib70"}}
-- {{cite key="bib7" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="bib7"}}
-- {{cite key="bib8" doi="10.1038/nbt.3519" pmid="27043002" text="bib8"}}
-- {{cite key="bib45" doi="10.1038/nmeth.4324" pmid="28581496" text="bib45"}}
-- {{cite key="bib59" doi="10.1093/nar/gku1003" pmid="25352553" text="bib59"}}
-- {{cite key="_dbx_ref_dataset1" text="_dbx_ref_dataset1"}}
+- {{cite key="bib1" doi="10.1002/dvdy.5" pmid="30569660" text="bib1"}}  (2018). Al Haj Baddar NW, Chithrala A, Voss SR. Amputation-induced reactive oxygen species signaling is required for axolotl tail regeneration. Developmental Dynamics. 2018;248:189–196. doi: 10.1002/dvdy.5.
+- {{cite key="bib2" doi="10.5772/22504" text="bib2"}}  (2011). Azqueta A, Shaposhnikov S. DNA repair measured by the comet assay. In: Kruman I, editor. DNA Repair.  InTech; 2011. pp. 615–636.
+- {{cite key="bib3" doi="10.1002/dvdy.22092" pmid="19777594" text="bib3"}}  (2009). Balic A, Adams D, Mina M. Prx1 and Prx2 cooperatively regulate the morphogenesis of the medial region of the mandibular process. Developmental Dynamics. 2009;238:2599–2613. doi: 10.1002/dvdy.22092.
+- {{cite key="bib4" doi="10.1016/j.semcdb.2018.04.013" pmid="29727725" text="bib4"}}  (2019). Barghouth PG, Thiruvalluvan M, LeGro M, Oviedo NJ. DNA damage and tissue repair: what we can learn from Planaria. Seminars in Cell & Developmental Biology. 2019;87:145–159. doi: 10.1016/j.semcdb.2018.04.013.
+- {{cite key="bib5" doi="10.1016/S1535-6108(03)00110-7" pmid="12781359" text="bib5"}}  (2003). Bartek J, Lukas J. Chk1 and Chk2 kinases in checkpoint control and Cancer. Cancer Cell. 2003;3:421–429. doi: 10.1016/S1535-6108(03)00110-7.
+- {{cite key="bib6" doi="10.1073/pnas.1000830107" pmid="20231440" text="bib6"}}  (2010). Bedelbaeva K, Snyder A, Gourevitch D, Clark L, Zhang XM, Leferovich J, Cheverud JM, Lieberman P, Heber-Katz E. Lack of p21 expression links cell cycle control and appendage regeneration in mice. PNAS. 2010;107:5845–5850. doi: 10.1073/pnas.1
+- {{cite key="bib7" doi="10.1093/bioinformatics/btu170" pmid="24695404" text="bib7"}}  (2014). Bolger AM, Lohse M, Usadel B. Trimmomatic: a flexible trimmer for illumina sequence data. Bioinformatics. 2014;30:2114–2120. doi: 10.1093/bioinformatics/btu170.
+- {{cite key="bib8" doi="10.1038/nbt.3519" pmid="27043002" text="bib8"}}  (2016). Bray NL, Pimentel H, Melsted P, Pachter L. Near-optimal probabilistic RNA-seq quantification. Nature Biotechnology. 2016;34:3519. doi: 10.1038/nbt.3519.
+- {{cite key="bib9" doi="10.1016/j.fob.2012.09.008" pmid="23772364" text="bib9"}}  (2012). Brown JA, Eykelenboom JK, Lowndes NF. Co-mutation of histone H2AX S139A with Y142A rescues Y142A-induced ionising radiation sensitivity. FEBS Open Bio. 2012;2:313–317. doi: 10.1016/j.fob.2012.09.008.
+- {{cite key="bib10" doi="10.1016/j.ydbio.2017.02.013" pmid="28235582" text="bib10"}}  (2017). Bryant DM, Sousounis K, Farkas JE, Bryant S, Thao N, Guzikowski AR, Monaghan JR, Levin M, Whited JL. Repeated removal of developing limb buds permanently reduces appendage size in the highly-regenerative axolotl. Developmental Biology. 2017
+- {{cite key="bib11" doi="10.1038/s41536-017-0034-z" pmid="29302364" text="bib11"}}  (). Bryant DM, Sousounis K, Payzin-Dogru D, Bryant S, Sandoval AGW, Martinez Fernandez J, Mariano R, Oshiro R, Wong AY, Leigh ND, Johnson K, Whited JL. Identification of regenerative roadblocks via repeat deployment of limb regeneration in axol
+- {{cite key="bib12" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="bib12"}}  (2016). Bryant DM, Johnson K, DiTommaso T, Tickle T, Couger MB, Payzin-Dogru D, Lee TJ, Leigh ND, Kuo T-H, Davis FG, Bateman J, Bryant S, Guzikowski AR, Tsai SL, Coyne S, Ye WW, Freeman RM, Peshkin L, Tabin CJ, Regev A, Haas BJ, Whited JL. A Tissue
+- {{cite key="bib13" doi="10.1038/nature07849" pmid="19234442" text="bib13"}}  (2009). Cook PJ, Ju BG, Telese F, Wang X, Glass CK, Rosenfeld MG. Tyrosine dephosphorylation of H2AX modulates apoptosis and survival decisions. Nature. 2009;458:591–596. doi: 10.1038/nature07849.
+- {{cite key="bib14" doi="10.1016/j.devcel.2016.10.013" pmid="27840105" text="bib14"}}  (2016). Currie JD, Kawaguchi A, Traspas RM, Schuez M, Chara O, Tanaka EM. Live imaging of axolotl digit regeneration reveals spatiotemporal choreography of diverse connective tissue progenitor pools. Developmental Cell. 2016;39:411–423. doi: 10.101
+- {{cite key="bib15" doi="10.1073/pnas.1900475116" pmid="31270239" text="bib15"}}  (2019). Darnet S, Dragalzew AC, Amaral DB, Sousa JF, Thompson AW, Cass AN, Lorena J, Pires ES, Costa CM, Sousa MP, Fröbisch NB, Oliveira G, Schneider PN, Davis MC, Braasch I, Schneider I. Deep evolutionary origin of limb and fin regeneration. PNAS.
+- {{cite key="bib16" doi="10.1038/ncomms1389" pmid="21750538" text="bib16"}}  (2011). Eguchi G, Eguchi Y, Nakamura K, Yadav MC, Millán JL, Tsonis PA. Regenerative capacity in newts is not altered by repeated regeneration and ageing. Nature Communications. 2011;2:384. doi: 10.1038/ncomms1389.
+- {{cite key="bib17" doi="10.1038/s41586-019-1064-z" pmid="30944477" text="bib17"}}  (2019). El-Brolosy MA, Kontarakis Z, Rossi A, Kuenne C, Günther S, Fukuda N, Kikhi K, Boezio GLM, Takacs CM, Lai SL, Fukuda R, Gerri C, Giraldez AJ, Stainier DYR. Genetic compensation triggered by mutant mRNA degradation. Nature. 2019;568:193–197.
+- {{cite key="bib18" doi="10.1038/s41467-017-01964-9" pmid="29273779" text="bib18"}}  (2017). Elewa A, Wang H, Talavera-López C, Joven A, Brito G, Kumar A, Hameed LS, Penrad-Mobayed M, Yao Z, Zamani N, Abbas Y, Abdullayev I, Sandberg R, Grabherr M, Andersson B, Simon A. Reading and editing the Pleurodeles waltl genome reveals novel
+- {{cite key="bib19" doi="10.1073/pnas.1706855114" pmid="29087939" text="bib19"}}  (2017). Fei J-F, Schuez M, Knapp D, Taniguchi Y, Drechsel DN, Tanaka EM. Efficient gene knockin in axolotl and its use to test the role of satellite cells in limb regeneration. PNAS. 2017;114:12501–12506. doi: 10.1073/pnas.1706855114.
+- {{cite key="bib20" doi="10.1016/j.dnarep.2004.03.024" pmid="15279782" text="bib20"}}  (2004). Fernandez-Capetillo O, Lee A, Nussenzweig M, Nussenzweig A. H2AX: the histone guardian of the genome. DNA Repair. 2004;3:959–967. doi: 10.1016/j.dnarep.2004.03.024.
+- {{cite key="bib21" doi="10.1242/dev.142034" pmid="27827821" text="bib21"}}  (2016). Ferreira F, Luxardi G, Reid B, Zhao M. Early bioelectric activities mediate redox-modulated regeneration. Development. 2016;143:4582–4594. doi: 10.1242/dev.142034.
+- {{cite key="bib22" doi="10.1016/j.bbrc.2014.01.174" pmid="24508260" text="bib22"}}  (2014). Fu J, Xu X, Kang L, Zhou L, Wang S, Lu J, Cheng L, Fan Z, Yuan B, Tian P, Zheng X, Yu C, Ye Q, Lv Z. miR-30a suppresses breast Cancer cell proliferation and migration by targeting Eya2. Biochemical and Biophysical Research Communications. 2
+- {{cite key="bib23" doi="10.1126/science.aaq0681" pmid="30262634" text="bib23"}}  (2018). Gerber T, Murawala P, Knapp D, Masselink W, Schuez M, Hermann S, Gac-Santel M, Nowoshilow S, Kageyama J, Khattak S, Currie JD, Camp JG, Tanaka EM, Treutlein B. Single-cell analysis uncovers convergence of cell identities during axolotl limb
+- {{cite key="bib24" doi="10.1016/j.cub.2006.11.066" pmid="17208191" text="bib24"}}  (2007). Gong D, Pomerening JR, Myers JW, Gustavsson C, Jones JT, Hahn AT, Meyer T, Ferrell JE. Cyclin A2 regulates nuclear-envelope breakdown and the nuclear accumulation of cyclin B1. Current Biology. 2007;17:85–91. doi: 10.1016/j.cub.2006.11.066.
+- {{cite key="bib25" doi="10.1091/mbc.e10-05-0393" pmid="20660152" text="bib25"}}  (2010). Gong D, Ferrell JE. The roles of cyclin A2, B1, and B2 in early and late mitotic events. Molecular Biology of the Cell. 2010;21:3149–3161. doi: 10.1091/mbc.e10-05-0393.
+- {{cite key="bib26" doi="10.1101/gad.13.24.3231" pmid="10617572" text="bib26"}}  (1999). Heanue TA, Reshef R, Davis RJ, Mardon G, Oliver G, Tomarev S, Lassar AB, Tabin CJ. Synergistic regulation of vertebrate muscle development by Dach2, Eya2, and Six1, homologs of genes required for Drosophila eye formation. Genes & Developmen
+- {{cite key="bib27" doi="10.1038/cr.2007.109" pmid="18087291" text="bib27"}}  (2008). Huen MS, Chen J. The DNA damage response pathways: at the crossroad of protein modifications. Cell Research. 2008;18:8–16. doi: 10.1038/cr.2007.109.
+- {{cite key="bib28" doi="10.1146/annurev.biochem.76.052705.164916" pmid="17341163" text="bib28"}}  (2007). Jemc J, Rebay I. The eyes absent family of phosphotyrosine phosphatases: properties and roles in developmental regulation of transcription. Annual Review of Biochemistry. 2007;76:513–538. doi: 10.1146/annurev.biochem.76.052705.164916.
+- {{cite key="bib29" doi="10.1038/s41580-019-0107-5" pmid="30733603" text="bib29"}}  (2019). Junker JP. Detouring the roadblocks in gene expression. Nature Reviews Molecular Cell Biology. 2019;20:197. doi: 10.1038/s41580-019-0107-5.
+- {{cite key="bib30" doi="10.1074/jbc.C900032200" pmid="19351884" text="bib30"}}  (2009). Krishnan N, Jeong DG, Jung SK, Ryu SE, Xiao A, Allis CD, Kim SJ, Tonks NK. Dephosphorylation of the C-terminal tyrosyl residue of the DNA damage-related histone H2A.X is mediated by the protein phosphatase eyes absent. Journal of Biological
+- {{cite key="bib31" doi="10.1177/1087057112453936" pmid="22820394" text="bib31"}}  (2013). Krueger AB, Dehdashti SJ, Southall N, Marugan JJ, Ferrer M, Li X, Ford HL, Zheng W, Zhao R. Identification of a selective small-molecule inhibitor series targeting the eyes absent 2 (Eya2) phosphatase activity. Journal of Biomolecular Scree
+- {{cite key="bib32" doi="10.1074/jbc.M114.566729" pmid="24755226" text="bib32"}}  (2014). Krueger AB, Drasin DJ, Lea WA, Patrick AN, Patnaik S, Backos DS, Matheson CJ, Hu X, Barnaeva E, Holliday MJ, Blevins MA, Robin TP, Eisenmesser EZ, Ferrer M, Simeonov A, Southall N, Reigan P, Marugan J, Ford HL, Zhao R. Allosteric inhibitors
+- {{cite key="bib33" doi="10.1038/sj.onc.1203015" pmid="10618704" text="bib33"}}  (1999). Lakin ND, Jackson SP. Regulation of p53 in response to DNA damage. Oncogene. 1999;18:7644–7655. doi: 10.1038/sj.onc.1203015.
+- {{cite key="bib34" doi="10.1038/s41467-018-07604-0" pmid="30514844" text="bib34"}}  (2018). Leigh ND, Dunlap GS, Johnson K, Mariano R, Oshiro R, Wong AY, Bryant DM, Miller BM, Ratner A, Chen A, Ye WW, Haas BJ, Whited JL. Transcriptomic landscape of the blastema niche in regenerating adult axolotl limbs at single-cell resolution. N
+- {{cite key="bib35" doi="10.1016/j.gde.2017.11.003" pmid="29179096" text="bib35"}}  (2018). Lindqvist LM, Tandoc K, Topisirovic I, Furic L. Cross-talk between protein synthesis, energy metabolism and autophagy in Cancer. Current Opinion in Genetics & Development. 2018;48:104–111. doi: 10.1016/j.gde.2017.11.003.
+- {{cite key="bib36" doi="10.1111/febs.13951" pmid="27813335" text="bib36"}}  (2016). Liu Y, Long YH, Wang SQ, Li YF, Zhang JH. Phosphorylation of H2A.XTyr39 positively regulates DNA damage response and is linked to cancer progression. The FEBS Journal. 2016;283:4462–4473. doi: 10.1111/febs.13951.
+- {{cite key="bib37" doi="10.1073/pnas.1617636114" pmid="28289232" text="bib37"}}  (2017). Liu Y, Chen S, Wang S, Soares F, Fischer M, Meng F, Du Z, Lin C, Meyer C, DeCaprio JA, Brown M, Liu XS, He HH. Transcriptional landscape of the human cell cycle. PNAS. 2017;114:3473–3478. doi: 10.1073/pnas.1617636114.
+- {{cite key="bib38" doi="10.1002/wrna.1212" pmid="24375939" text="bib38"}}  (2014). Liu B, Qian SB. Translational reprogramming in cellular stress response. Wiley Interdisciplinary Reviews: RNA. 2014;5:301–305. doi: 10.1002/wrna.1212.
+- {{cite key="bib39" doi="10.1038/nrc2602" pmid="19238148" text="bib39"}}  (2009). Malumbres M, Barbacid M. Cell cycle, CDKs and Cancer: a changing paradigm. Nature Reviews Cancer. 2009;9:153–166. doi: 10.1038/nrc2602.
+- {{cite key="bib40" doi="10.1016/j.ydbio.2016.05.032" pmid="27316294" text="bib40"}}  (2016). McCusker CD, Diaz-Castillo C, Sosnik J, Q Phan A, Gardiner DM. Cartilage and bone cells do not participate in skeletal regeneration in Ambystoma mexicanum limbs. Developmental Biology. 2016;416:26–33. doi: 10.1016/j.ydbio.2016.05.032.
+- {{cite key="bib41" doi="10.4161/cc.9.2.10475" pmid="20046100" text="bib41"}}  (2010). Nakamura AJ, Rao VA, Pommier Y, Bonner WM. The complexity of phosphorylated H2AX foci formation and DNA repair assembly at DNA double-strand breaks. Cell Cycle. 2010;9:389–397. doi: 10.4161/cc.9.2.10475.
+- {{cite key="bib42" doi="10.1002/stem.620" pmid="21319273" text="bib42"}}  (2011). Neganova I, Vilella F, Atkinson SP, Lloret M, Passos JF, von Zglinicki T, O'Connor JE, Burks D, Jones R, Armstrong L, Lako M. An important role for CDK2 in G1 to S checkpoint activation and DNA damage response in human embryonic stem cells.
+- {{cite key="bib43" doi="10.1038/nature25458" pmid="29364872" text="bib43"}}  (2018). Nowoshilow S, Schloissnig S, Fei JF, Dahl A, Pang AWC, Pippel M, Winkler S, Hastie AR, Young G, Roscito JG, Falcon F, Knapp D, Powell S, Cruz A, Cao H, Habermann B, Hiller M, Tanaka EM, Myers EW. The axolotl genome and the evolution of key
+- {{cite key="bib44" doi="10.2174/138161207780858401" pmid="17584115" text="bib44"}}  (2007). Paschen W, Proud CG, Mies G. Shut-down of translation, a global neuronal stress response: mechanisms and pathological relevance. Current Pharmaceutical Design. 2007;13:1887–1902. doi: 10.2174/138161207780858401.
+- {{cite key="bib45" doi="10.1038/nmeth.4324" pmid="28581496" text="bib45"}}  (2017). Pimentel H, Bray NL, Puente S, Melsted P, Pachter L. Differential analysis of RNA-seq incorporating quantification uncertainty. Nature Methods. 2017;14:687–690. doi: 10.1038/nmeth.4324.
+- {{cite key="bib46" doi="10.1186/s13059-018-1582-2" pmid="30526646" text="bib46"}}  (2018). Poetsch AR, Boulton SJ, Luscombe NM. Genomic landscape of oxidative DNA damage and repair reveals regioselective protection from mutagenesis 06 biological sciences 0604 genetics. Genome Biology. 2018;19:215. doi: 10.1186/s13059-018-1582-2.
+- {{cite key="bib47" doi="10.1074/jbc.273.10.5858" pmid="9488723" text="bib47"}}  (1998). Rogakou EP, Pilch DR, Orr AH, Ivanova VS, Bonner WM. DNA Double-stranded breaks induce histone H2AX phosphorylation on serine 139. Journal of Biological Chemistry. 1998;273:5858–5868. doi: 10.1074/jbc.273.10.5858.
+- {{cite key="bib48" doi="10.1038/nature14580" pmid="26168398" text="bib48"}}  (2015). Rossi A, Kontarakis Z, Gerri C, Nolte H, Hölper S, Krüger M, Stainier DYR. Genetic compensation induced by deleterious mutations but not gene knockdowns. Nature. 2015;524:230–233. doi: 10.1038/nature14580.
+- {{cite key="bib49" doi="10.1242/jcs.163766" pmid="25609713" text="bib49"}}  (2015). Shaltiel IA, Krenning L, Bruinsma W, Medema RH. The same, only different - DNA damage checkpoints and their reversal throughout the cell cycle. Journal of Cell Science. 2015;128:607–620. doi: 10.1242/jcs.163766.
+- {{cite key="bib50" doi="10.1101/688168" text="bib50"}}  (2019). Shiroor DA, Bohr TE, Adler CE. Injury stimulates stem cells to resist radiation-induced apoptosis. bioRxiv. 2019 doi: 10.1101/688168.
+- {{cite key="bib51" doi="10.1016/B978-0-12-380888-2.00003-0" pmid="21034966" text="bib51"}}  (2010). Smith J, Tho LM, Xu N, Gillespie DA. The ATM-Chk2 and ATR-Chk1 pathways in DNA damage signaling and Cancer. Advances in Cancer Research. 2010;108:73–112. doi: 10.1016/B978-0-12-380888-2.00003-0.
+- {{cite key="bib52" doi="10.1101/373548" text="bib52"}}  (2018). Smith JJ. A Chromosome-Scale assembly of the enormous (32 gb) Axolotl genome. bioRxiv. 2018 doi: 10.1101/373548.
+- {{cite key="bib53" doi="10.1101/gr.241901.118" pmid="30679309" text="bib53"}}  (2019). Smith JJ, Timoshevskaya N, Timoshevskiy VA, Keinath MC, Hardy D, Voss SR. A chromosome-scale assembly of the axolotl genome. Genome Research. 2019;29:317–324. doi: 10.1101/gr.241901.118.
+- {{cite key="bib54" doi="10.1186/s40246-014-0022-y" pmid="25496664" text="bib54"}}  (2014). Sousounis K, Bhavsar R, Looso M, Krüger M, Beebe J, Braun T, Tsonis PA. Molecular signatures that correlate with induction of Lens regeneration in newts: lessons from proteomic analysis. Human Genomics. 2014;8:22. doi: 10.1186/s40246-014-00
+- {{cite key="bib55" doi="10.1016/B978-0-12-391498-9.00008-5" pmid="24512711" text="bib55"}}  (). Sousounis K, Baddour JA, Tsonis PA. Aging and regeneration in vertebrates. Current Topics in Developmental Biology. 2014a;108:217–246. doi: 10.1016/B978-0-12-391498-9.00008-5.
+- {{cite key="bib56" doi="10.1002/reg2.25" pmid="27499863" text="bib56"}}  (). Sousounis K, Athippozhy AT, Voss SR, Tsonis PA. Plasticity for axolotl Lens regeneration is associated with age-related changes in gene expression. Regeneration. 2014b;1:47–57. doi: 10.1002/reg2.25.
+- {{cite key="bib57" doi="10.7554/eLife.09594" pmid="26523389" text="bib57"}}  (2015). Sousounis K, Qi F, Yadav MC, Millán JL, Toyama F, Chiba C, Eguchi Y, Eguchi G, Tsonis PA. A robust transcriptional program in newts undergoing multiple events of Lens regeneration throughout their lifespan. eLife. 2015;4:e09594. doi: 10.755
+- {{cite key="bib58" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="bib58"}}  (2013). Stewart R, Rascón CA, Tian S, Nie J, Barry C, Chu LF, Ardalani H, Wagner RJ, Probasco MD, Bolin JM, Leng N, Sengupta S, Volkmer M, Habermann B, Tanaka EM, Thomson JA, Dewey CN. Comparative RNA-seq analysis in the unsequenced axolotl: the on
+- {{cite key="bib59" doi="10.1093/nar/gku1003" pmid="25352553" text="bib59"}}  (2015). Szklarczyk D, Franceschini A, Wyder S, Forslund K, Heller D, Huerta-Cepas J, Simonovic M, Roth A, Santos A, Tsafou KP, Kuhn M, Bork P, Jensen LJ, von Mering C. STRING v10: protein–protein interaction networks, integrated over the tree of li
+- {{cite key="bib60" doi="10.1242/dev.169128" pmid="30602532" text="bib60"}}  (2019). Tsai SL, Baselga-Garriga C, Melton DA. Blastemal progenitors modulate immune signaling during early limb regeneration. Development. 2019;146:dev169128. doi: 10.1242/dev.169128.
+- {{cite key="bib61" doi="10.7554/eLife.50765" pmid="31934849" text="bib61"}}  (2020). Tsai SL, Baselga-Garriga C, Melton DA. Midkine is a dual regulator of wound epidermis development and inflammation during the initiation of limb regeneration. eLife. 2020;9:e50765. doi: 10.7554/eLife.50765.
+- {{cite key="bib62" doi="10.1016/j.febslet.2013.08.028" pmid="24021642" text="bib62"}}  (2013). Tu WZ, Li B, Huang B, Wang Y, Liu XD, Guan H, Zhang SM, Tang Y, Rang WQ, Zhou PK. ??h2ax foci formation in the absence of DNA damage: mitotic H2AX phosphorylation is mediated by the DNA-PKcs/CHK2 pathway. FEBS Letters. 2013;587:3437–3443. d
+- {{cite key="bib63" doi="10.1046/j.1365-2184.2003.00266.x" pmid="12814430" text="bib63"}}  (2003). Vermeulen K, Van Bockstaele DR, Berneman ZN. The cell cycle: a review of regulation, deregulation and therapeutic targets in Cancer. Cell Proliferation. 2003;36:131–149. doi: 10.1046/j.1365-2184.2003.00266.x.
+- {{cite key="bib64" doi="10.1186/1471-2148-7-180" pmid="17903248" text="bib64"}}  (2007). Villiard E, Brinkmann H, Moiseeva O, Mallette FA, Ferbeyre G, Roy S. Urodele p53 tolerates amino acid changes found in p53 variants linked to human Cancer. BMC Evolutionary Biology. 2007;7:180. doi: 10.1186/1471-2148-7-180.
+- {{cite key="bib65" doi="10.1016/j.molcel.2017.04.006" pmid="28475867" text="bib65"}}  (2017). Vitale I, Manic G, De Maria R, Kroemer G, Galluzzi L. DNA damage in stem cells. Molecular Cell. 2017;66:306–319. doi: 10.1016/j.molcel.2017.04.006.
+- {{cite key="bib66" doi="10.1002/reg2.37" pmid="27168937" text="bib66"}}  (2015). Voss SR, Palumbo A, Nagarajan R, Gardiner DM, Muneoka K, Stromberg AJ, Athippozhy AT. Gene expression during the first 28 days of axolotl limb regeneration I: experimental design and global analysis of gene expression. Regeneration. 2015;2:
+- {{cite key="bib67" doi="10.3892/ijmm.2017.3132" pmid="28901379" text="bib67"}}  (2017). Wen Z, Liang C, Pan Q, Wang Y. Eya2 overexpression promotes the invasion of human astrocytoma through the regulation of ERK/MMP9 signaling. International Journal of Molecular Medicine. 2017;40:1315–1322. doi: 10.3892/ijmm.2017.3132.
+- {{cite key="bib68" doi="10.1242/dev.087734" pmid="23344705" text="bib68"}}  (2013). Whited JL, Tsai SL, Beier KT, White JN, Piekarski N, Hanken J, Cepko CL, Tabin CJ. Pseudotyped retroviruses for infecting axolotl in vivo and in vitro. Development. 2013;140:1137–1146. doi: 10.1242/dev.087734.
+- {{cite key="bib69" doi="10.1126/science.1056154" pmid="11181991" text="bib69"}}  (2001). Wood RD, Mitchell M, Sgouros J, Lindahl T. Human DNA repair genes. Science. 2001;291:1284–1289. doi: 10.1126/science.1056154.
+- {{cite key="bib70" doi="10.1016/j.mrfmmm.2005.03.007" pmid="15922366" text="bib70"}}  (2005). Wood RD, Mitchell M, Lindahl T. Human DNA repair genes, 2005. mutation research - Fundamental and molecular. Mechanisms of Mutagenesis. 2005;577:275–283. doi: 10.1016/j.mrfmmm.2005.03.007.
+- {{cite key="bib71" doi="10.1016/j.febslet.2010.05.021" pmid="20493860" text="bib71"}}  (2010). Yuan J, Adamski R, Chen J. Focus on histone variant H2AX: to be or not to be. FEBS Letters. 2010;584:3717–3724. doi: 10.1016/j.febslet.2010.05.021.
+- {{cite key="bib72" doi="10.1093/abbs/gmv139" pmid="26837415" text="bib72"}}  (2016). Yuan Y, Zheng S, Li Q, Xiang X, Gao T, Ran P, Sun L, Huang Q, Xie F, Du J, Xiao C. Overexpression of miR-30a in lung adenocarcinoma A549 cell line inhibits migration and invasion via targeting EYA2. Acta Biochimica Et Biophysica Sinica. 201
+- {{cite key="bib73" doi="10.1073/pnas.1310519110" pmid="24101460" text="bib73"}}  (2013). Yun MH, Gates PB, Brockes JP. Regulation of p53 is critical for vertebrate limb regeneration. PNAS. 2013;110:17392–17397. doi: 10.1073/pnas.1310519110.
+- {{cite key="bib74" doi="10.7554/eLife.05505" pmid="25942455" text="bib74"}}  (2015). Yun MH, Davaapil H, Brockes JP. Recurrent turnover of senescent cells during regeneration of a complex structure. eLife. 2015;4:e05505. doi: 10.7554/eLife.05505.
+- {{cite key="bib75" doi="10.1038/ncb2897" pmid="24366029" text="bib75"}}  (2014). Zeman MK, Cimprich KA. Causes and consequences of replication stress. Nature Cell Biology. 2014;16:2–9. doi: 10.1038/ncb2897.
+- {{cite key="bib76" doi="10.1038/35044005" pmid="11100718" text="bib76"}}  (2000). Zhou B-BS, Elledge SJ. The DNA damage response: putting checkpoints in perspective. Nature. 2000;408:433–439. doi: 10.1038/35044005.
+- {{cite key="_dbx_ref_dataset1" text="_dbx_ref_dataset1"}}  (2019). Sousounis K, Bryant DM, Martinez Fernandez J, Eddy SS, Tsai SL, Gundberg GC, Han J, Courtemanche K, Levin M, Whited JL. 2019. Eya2 and DNA damage response during axolotl limb regeneration. NCBI Sequence Read Archive. PRJNA573629

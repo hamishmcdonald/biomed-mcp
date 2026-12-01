@@ -3,7 +3,7 @@ title: "The evolution of understanding: A genetic algorithm model of the evoluti
 year: "1995"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1995LevinTheEvolutionOfUnderstandingAGeneticAlgorithmModel.pdf"
+source_path: "levin_archive/papers/1995LevinTheEvolutionOfUnderstandingAGeneticAlgorithmModel.pdf"
 pages: 27
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "AI-Guided Resetting of Memories in Gene Regulatory Network Models: biome
 year: "2025"
 doi: "10.1101/2025.09.10.675114"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025PigozziAiGuidedResettingOfMemoriesInGeneRegulatory.md"
+source_path: "levin_archive/papers/2025PigozziAiGuidedResettingOfMemoriesInGeneRegulatory.md"
 quality: "ok"
 quality_reasons: ""
 ---

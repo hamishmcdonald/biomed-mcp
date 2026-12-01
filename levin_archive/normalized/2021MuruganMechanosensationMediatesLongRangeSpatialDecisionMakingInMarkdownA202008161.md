@@ -3,7 +3,7 @@ title: "Mechanosensation Mediates Long-Range Spatial Decision-Making in an Aneur
 year: "2021"
 doi: "10.1002/adma.202008161"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021MuruganMechanosensationMediatesLongRangeSpatialDecisionMaking.md"
+source_path: "levin_archive/papers/2021MuruganMechanosensationMediatesLongRangeSpatialDecisionMaking.md"
 quality: "ok"
 quality_reasons: ""
 ---

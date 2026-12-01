@@ -3,7 +3,7 @@ title: "An automated training paradigm reveals long-term memory in planaria and 
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013ShomratAnAutomatedTrainingParadigmRevealsLongTermMemory.md"
+source_path: "levin_archive/papers/2013ShomratAnAutomatedTrainingParadigmRevealsLongTermMemory.md"
 quality: "ok"
 quality_reasons: ""
 ---

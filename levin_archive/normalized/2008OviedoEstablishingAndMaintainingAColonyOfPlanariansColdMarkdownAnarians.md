@@ -3,7 +3,7 @@ title: "Establishing and maintaining a colony of planarians , Cold Spring Harbor
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008OviedoEstablishingAndMaintainingAColonyOfPlanarians.md"
+source_path: "levin_archive/papers/2008OviedoEstablishingAndMaintainingAColonyOfPlanarians.md"
 quality: "ok"
 quality_reasons: ""
 ---

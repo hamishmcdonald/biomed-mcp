@@ -1,16 +1,16 @@
 ---
-title: "Cases of Unconventional Information Flow Across the Mind-Body Interface , Mind and Matter , 23(1)"
+title: "Cases of Unconventional Information Flow Across the Mind-Body Interface"
 year: "2025"
 doi: "10.53765/mm2025.13"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025KofmanCasesOfUnconventionalInformationFlowAcrossTheMind.pdf"
+source_path: "levin_archive/papers/2025KofmanCasesOfUnconventionalInformationFlowAcrossTheMind.pdf"
 pages: 61
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Cases of Unconventional Information Flow Across the Mind-Body Interface , Mind and Matter , 23(1)
+# Cases of Unconventional Information Flow Across the Mind-Body Interface
 
 Robustness of the Mind-Body Interface: case studies of unconventional information flow in the multiscale living architecture Karina Kofman1 and Michael Levin2,3* 1 Faculty of Dentistry, University of Toronto, Toronto, Canada 2 Allen Discovery Center at Tufts University 3 Wyss Institute for Biologically Inspired Engineering at Harvard University * Author for Correspondence 200 Boston Ave. Suite 4600 Medford, MA 02155 email:
 

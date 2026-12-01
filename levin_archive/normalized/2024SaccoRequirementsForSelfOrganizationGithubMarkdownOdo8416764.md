@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2024SaccoRequirementsForSelfOrganizationGithu
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Requirements for self organization
 
 What do you need to have a structure emerge spontaneously?

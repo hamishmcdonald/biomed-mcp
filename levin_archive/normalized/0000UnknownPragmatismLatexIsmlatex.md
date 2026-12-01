@@ -3,7 +3,7 @@ title: "Pragmatism"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownPragmatismLatex"
+source_path: "levin_archive/papers/0000UnknownPragmatismLatex"
 quality: "ok"
 quality_reasons: ""
 ---

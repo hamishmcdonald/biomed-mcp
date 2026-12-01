@@ -10,5 +10,4 @@ quality_reasons: "stub_or_too_short"
 
 # Scalable sim-to-real transfer of soft robot designs
 
-
 ## Abstract

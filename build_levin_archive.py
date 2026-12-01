@@ -43,7 +43,7 @@ HEADERS = {
 }
 
 # Unpaywall requires a contact email; used only for polite API access.
-UNPAYWALL_EMAIL = "archive@local.dev"
+UNPAYWALL_EMAIL = "hamishwmcd@gmail.com"
 
 # (content_type, page_url, parse_mode)
 # parse_mode:

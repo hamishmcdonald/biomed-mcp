@@ -3,7 +3,7 @@ title: "Evolutionary conservation of mechanisms upstream of asymmetric nodal exp
 year: "1998"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1998LevinEvolutionaryConservationOfMechanismsUpstreamOfAsymmetr.pdf"
+source_path: "levin_archive/papers/1998LevinEvolutionaryConservationOfMechanismsUpstreamOfAsymmetr.pdf"
 pages: 9
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "How Do Living Systems Create Meaning? , Philosophies , 5(4): 36"
 year: "2020"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2020FieldsHowDoLivingSystemsCreateMeaningPhilosophies5.md"
+source_path: "levin_archive/papers/2020FieldsHowDoLivingSystemsCreateMeaningPhilosophies5.md"
 quality: "ok"
 quality_reasons: ""
 ---

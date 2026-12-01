@@ -3,7 +3,7 @@ title: "When left does not seem right: epigenetic and bioelectric differences be
 year: "2022"
 doi: "10.1186/s10020-022-00440-5?sharing_token=lcTkZ2LMMe0utLRq8hPaJG_BpE1tBhCbnbw3BuzI2RNRGClR1no10eB-YMDuXJJLYMHCmzyeGwfGwlkQzVBZsEeaaJkVqjiconf1jLIPNdmhYlvqxNZTiVAJs4dFUrjc_I35U-pOgy9OpvNFpV3CgmbZmZ_E0_Cuk1CvJx9TWnU%3D"
 source_format: "xml"
-source_path: "levin_archive\papers\2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAnd.xml"
+source_path: "levin_archive/papers/2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAnd.xml"
 quality: "ok"
 quality_reasons: ""
 ---

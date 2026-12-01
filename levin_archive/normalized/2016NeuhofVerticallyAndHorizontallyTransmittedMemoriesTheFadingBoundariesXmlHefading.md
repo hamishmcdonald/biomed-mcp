@@ -3,7 +3,7 @@ title: "Vertically- and horizontally-transmitted memories – the fading boundar
 year: "2016"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2016NeuhofVerticallyAndHorizontallyTransmittedMemoriesTheFading.xml"
+source_path: "levin_archive/papers/2016NeuhofVerticallyAndHorizontallyTransmittedMemoriesTheFading.xml"
 quality: "ok"
 quality_reasons: ""
 ---

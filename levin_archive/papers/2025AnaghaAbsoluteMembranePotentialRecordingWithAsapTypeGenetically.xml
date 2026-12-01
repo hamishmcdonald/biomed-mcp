@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title><abbrev-journal-title>ACS Chem Neurosci</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12715753</article-id><article-id pub-id-type="pmcaid">12715753</article-id><article-id pub-id-type="pmcaiid">12715753</article-id><article-id pub-id-type="pmid">41273308</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.5c00670</article-id><title-group><article-title>Absolute Membrane
+Potential Recording with ASAP-Type
+Genetically Encoded Voltage Indicators Using Fluorescence Lifetime
+Imaging</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Nair</surname><given-names initials="AG">Anagha Gopalakrishnan</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Rodewald</surname><given-names initials="M">Marko</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Bae</surname><given-names initials="H">Hyeonsoo</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Rühl</surname><given-names initials="P">Philipp</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Popp</surname><given-names initials="J">Jürgen</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref ref-type="aff" rid="aff3">§</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Schmitt</surname><given-names initials="M">Michael</given-names></name><xref ref-type="aff" rid="aff3">§</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Meyer-Zedler</surname><given-names initials="T">Tobias</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Heinemann</surname><given-names initials="SH">Stefan H</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1">
+<label>†</label>
+Center
+for Molecular Biomedicine, Department of Biophysics, Friedrich Schiller University Jena and Jena University Hospital, Hans-Knöll-Straße 2, 07745
+Jena, Germany
+</aff><aff id="aff2">
+<label>‡</label>
+Member
+of Leibniz Health Technologies, Member of the Leibniz Centre for Photonics
+in Infection Research (LPI), Leibniz Institute
+of Photonic Technology, Albert-Einstein-Straße 9, 07745
+Jena, Germany
+</aff><aff id="aff3">
+<label>§</label>
+Institute
+of Physical Chemistry (IPC) and Abbe Center of Photonics (ACP), Friedrich Schiller University Jena, Helmholtzweg 4, 07743
+Jena, Germany
+</aff><aff id="aff4">
+<label>∥</label>
+The
+Cluster of Excellence Balance of the Microverse, Friedrich Schiller University Jena, 07743
+Jena, Germany
+</aff><author-notes><fn id="cor1"><label>*</label><p>
+Email: <email>stefan.h.heinemann@uni-jena.de</email>.</p></fn></author-notes><pub-date><day>22</day><month>11</month><year>2025</year></pub-date><volume>16</volume><issue>24</issue><fpage>4636</fpage><page-range>4636–4646</page-range><pub-history><event event-type="pmc-release"><date><day>20</day><month>12</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>This article is licensed under CC-BY 4.0</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn5c00670.pdf" content-type="pmc-pdf"><?cloudpmc-path 295f/12715753/145eafa7bd9a/cn5c00670.pdf?><?cloudpmc-bucket app?><?size 6550112?></self-uri><abstract id="abstract1"><title>Abstract</title><p>The electrical membrane voltage (<italic>V</italic>
+<sub>m</sub>) characterizes the functional state of biological cells,
+thus requiring
+precise, noninvasive <italic>V</italic>
+<sub>m</sub>-sensing techniques.
+While voltage-dependent fluorescence intensity changes from genetically
+encoded voltage indicators (GEVIs) indicate <italic>V</italic>
+<sub>m</sub> changes, variability in sensor expression confounds the determination
+of absolute <italic>V</italic>
+<sub>m</sub>. Fluorescence lifetime
+imaging microscopy (FLIM) promises a solution to this problem, as
+fluorescence lifetime is expected to be unaffected by sensor expression
+and excitation intensity. By examining ASAP1, ASAP3, JEDI-1P, rEstus,
+and rEstus-NI (G138N:T141I) with one-photon-excited FLIM measurements,
+we demonstrate that all sensors display a voltage-dependent lifetime.
+Based on the highest lifetime change in the <italic>V</italic>
+<sub>m</sub> range of −120 to 60 mV, rEstus-NI (798 ps) and ASAP3
+(726 ps) are preferred for FLIM recordings. At a physiologically relevant <italic>V</italic>
+<sub>m</sub> of −30 mV, the voltage sensitivity
+of rEstus-NI (6.6 ps/mV) is 3.6 and 1.4 times greater than that of
+ASAP1 and rEstus, respectively. As a proof of concept, we successfully
+used rEstus-NI to estimate absolute resting <italic>V</italic>
+<sub>m</sub> in HEK293T, A375 melanoma, and MCF7 breast cancer cells and
+quantified spontaneous <italic>V</italic>
+<sub>m</sub> fluctuations
+in A375 cells.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> voltage sensor, biosensor, GEVI, membrane
+voltage, FLIM</p></sec></abstract><abstract id="abstract2" abstract-type="graphical"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="cn5c00670_0007.jpg"><?cloudpmc-path blobs/295f/12715753/2ea903e2efbb/cn5c00670_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 534?><?original-width 1250?><?scaled-height 267?><?scaled-width 625?></graphic></abstract><abstract id="abstract3" abstract-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="tgr1" xlink:href="cn5c00670_0005.jpg"><?cloudpmc-path blobs/295f/12715753/2ea903e2efbb/cn5c00670_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 534?><?original-width 1250?><?scaled-height 267?><?scaled-width 625?></graphic></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2025 Aug 22; Accepted 2025 Nov 17; Revised 2025 Nov 4; Collection date 2025 Dec 17.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>The electrical membrane potential (<italic>V</italic>
+<sub>m</sub>) is a key physiological property of biological
+cells. During action
+potentials in neurons and muscle fibers, <italic>V</italic>
+<sub>m</sub> undergoes about 100 mV changes within milliseconds. <italic>V</italic>
+<sub>m</sub> changes of much smaller amplitude, occurring over seconds
+to hours, accompany essential processes such as cell-cycle progression,<italic>
+−
+
+</italic> cancer cell growth and migration,<italic>
+,
+</italic> tissue formation,
+and wound healing.<italic>
+,
+</italic> The causal relationship between <italic>V</italic>
+<sub>m</sub> changes and the aforementioned physiological
+and pathophysiological functions remains a matter of intensive research.
+Noninvasive sensors to accurately measure <italic>V</italic>
+<sub>m</sub> are therefore vital for gaining a deeper understanding of the underlying
+biological and physiological mechanisms.</p><p>Electrophysiological
+techniques are regarded as the gold standard
+for measuring <italic>V</italic>
+<sub>m</sub> but suffer from low throughput
+and high invasiveness. Optical methods employing voltage-sensitive
+dyes or genetically encoded voltage indicators (GEVIs) provide an
+alternative, offering spatial resolution, reduced invasiveness, ease
+of use, and high throughput. While voltage-sensitive
+dyes encounter challenges related to complex loading procedures, internalization,
+and interference with membrane proteins,<italic>
+,
+</italic> GEVIs address
+some of these drawbacks and serve as powerful tools for <italic>V</italic>
+<sub>m</sub> measurement.<italic>
+,
+</italic>
+</p><p>Fluorescence
+intensity (<italic>F</italic>) and fluorescence lifetime
+(τ<sub>lt</sub>) are the two most commonly used voltage-dependent
+factors for bioimaging of voltage-dependent chromophores. While intensity-based <italic>V</italic>
+<sub>m</sub> measurements can detect fast action potentials
+and subthreshold events, they cannot provide absolute <italic>V</italic>
+<sub>m</sub> values.<italic>
+,
+</italic> Single-color fluorescence intensity
+recording fails to measure absolute <italic>V</italic>
+<sub>m</sub> due to signal variability caused by sensor expression, cell morphology,
+photobleaching, and variations in light intensity. Even with individual calibration for each instrument, absolute <italic>V</italic>
+<sub>m</sub> measurements are problematic.<italic>
+,
+</italic> While ratio-based imaging strategies can correct for concentration-dependent
+fluorescence changes,<italic>
+,
+</italic> wavelength-dependent photobleaching
+can introduce errors. Analyzing the ratio
+of photon emission from two fluorophores within the same sensor can
+eliminate motion-induced optical signal changes.<italic>
+,
+</italic> The fusion of a second voltage-independent protein allows for absolute <italic>V</italic>
+<sub>m</sub> measurements, but incorporating a second protein
+can affect membrane trafficking, reduce sensor expression levels,
+and may be impacted by unequal pH sensitivity of the chromophores.
+</p><p>Fluorescence lifetime-based measurements
+of <italic>V</italic>
+<sub>m</sub> promise improved quantification
+for optical assessments of
+absolute <italic>V</italic>
+<sub>m</sub>. Fluorescence lifetime imaging
+microscopy (FLIM) measures the duration a molecule remains in an excited
+state before returning to a lower energy state by emission of a photon,
+a parameter that strongly depends on the chromophore’s molecular
+environment. Unlike fluorescence intensity, in a first approximation
+fluorescence lifetime is independent of the fluorophore concentration,
+bleaching, excitation intensity, and the spectral properties of the
+detection system.<italic>
+,
+</italic> In principle, this makes FLIM
+advantageous compared to intensity-based measurements, and attempts
+to use FLIM with GEVIs, voltage-sensitive dyes, and genetically encoded
+Ca<sup>2+</sup> indicators to report absolute <italic>V</italic>
+<sub>m</sub> or the intracellular Ca<sup>2+</sup> concentration have shown
+some promise.<italic>
+,−
+
+
+</italic>
+</p><p>In GEVIs employing Förster
+resonance energy transfer (FRET),
+changes in τ<sub>lt</sub> arise from variations in FRET efficiency. However, many of the top-performing GEVIs in
+terms of voltage sensitivity, brightness, and speed belong to the
+ASAP family of sensors, which contain a voltage-sensing domain (VSD)
+fused to a circularly permuted GFP (cpGFP) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S5A</ext-link>). The VSD undergoes a voltage-dependent conformational
+change, which in turn alters the fluorescence brightness of the cpGFP
+domain. As ASAP-type sensors do not rely on quenching of a FRET donor,
+the relationship between <italic>F</italic> and τ<sub>lt</sub> is nontrivial. Changes in <italic>F</italic> can result from alterations
+in the absorption coefficient or the fluorescence quantum yield, while
+only the latter directly affects the fluorescence lifetime. A previous study has demonstrated voltage-dependent
+changes in τ<sub>lt</sub> of ASAP1 under two-photon excitation.
+</p><p>Here we examined the voltage-dependent fluorescence lifetime of
+the state-of-the-art ASAP1-derived sensors ASAP3, rEstus, and JEDI-1P. We found that ASAP3 and rEstus exhibit substantially
+higher voltage-dependent lifetime changes compared to ASAP1 and JEDI-1P.
+For all ASAP derivatives, the voltage of maximal sensitivity for lifetime
+changes (<italic>V</italic>
+<sub>hτ</sub>) was shifted to more
+positive values compared to the voltage of maximal sensitivity for
+intensity changes (<italic>V</italic>
+<sub>hF</sub>). We thus selected
+a rEstus variant (rEstus-NI) for which the voltage of highest sensitivity
+of τ<sub>lt</sub> changes is aligned with physiologically relevant
+resting membrane potentials. rEstus-NI enabled absolute <italic>V</italic>
+<sub>m</sub> measurements of steady-state <italic>V</italic>
+<sub>rest</sub> in cancer cell lines, as well as the detection of spontaneous,
+dynamic <italic>V</italic>
+<sub>m</sub> changes in nonexcitable cells.</p></sec><sec id="sec2" disp-level="1"><title>Results and Discussion</title><sec id="sec2.1" disp-level="2"><title>Fluorescence Lifetime Imaging of <italic>V</italic>
+<sub>m</sub> Using ASAP1-Derived GEVIs</title><p>In 2015, Brinks et al. showed
+that τ<sub>lt</sub> of ASAP1 depends on voltage. Since then, several ASAP1-derived GEVIs with
+improved properties, such as increased sensitivity, speed, and brightness,
+have been developed. Given the brightness and high voltage sensitivity
+of <italic>F</italic> at <italic>V</italic>
+<sub>rest</sub> of rEstus, we examined the usefulness of this sensor and
+derivatives for τ<sub>lt</sub> recordings for absolute <italic>V</italic>
+<sub>m</sub> determination.</p><p>After expression of the
+GEVIs in HEK293T cells, <italic>F</italic> and τ<sub>lt</sub> were measured using a confocal laser-scanning microscope equipped
+with a white-light laser for excitation. <italic>V</italic>
+<sub>m</sub> of the cells was controlled with whole-cell patch clamp. For further
+analysis, we used the membrane-delimited <italic>F</italic> and the
+pixel-wise measured τ<sub>lt</sub> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S1A</ext-link>). The latter was determined by fitting the arrival time-distribution
+of photon counts after an excitation pulse with deconvoluted double-exponential
+functions (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S1B</ext-link>), then yielding the
+intensity-weighted average τ<sub>lt</sub>. Single-exponential
+fits did not sufficiently describe the data (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S1C</ext-link>), as also discussed in more detail below. Images were taken
+at a frame rate of about 1/100 ms while the voltage followed the protocol
+shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>A
+(top). The time course of mean <italic>F</italic> and τ<sub>lt</sub> values for rEstus are shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>A. As indicated earlier,
+<italic>F</italic> is strongly voltage-dependent, with
+a change by about 70% when the voltage is altered from −120
+to 60 mV. As is typical for cpGFP variants, there is an initial fluorescence
+loss, presumably due to photoswitching. Under the illumination paradigm used for FLIM applications, the
+time constant for photoswitching was about 1 s, thus becoming saturated
+before the calibration protocol began. During the course of this calibration
+experiment (132 s), <italic>F</italic> at −60 mV diminished
+by about 20%, presumably due to photobleaching. The mean τ<sub>lt</sub> exhibited a strong dependence on voltage, ranging from 2.68
+ns at −120 mV to 2.06 ns at 60 mV. Notably, τ<sub>lt</sub> was not affected by the prominent loss of fluorescence at the start
+of the recording. τ<sub>lt</sub> values at −60 mV decreased
+by 95 ps during the course of the calibration experiment. The time-dependent
+changes in <italic>F</italic> and τ<sub>lt</sub> were corrected
+for estimated exponential bleaching (<italic>F</italic>) and drift
+(τ<sub>lt</sub>), thereby considering the data values at 20
+s following image acquisition (black arrow in <xref rid="fig1" ref-type="fig">Figure 
+</xref>A, bottom) as a reference (<xref rid="fig1" ref-type="fig">Figure 
+</xref>B).</p><fig id="fig1" position="float"><?disp-level 3?><label>1</label><caption><p>Fluorescence lifetime
+recordings of rEstus (A–C) and rEstus-NI
+(D–G) in HEK293T cells under patch-clamp control. (A) Voltage
+profile (top), fluorescence normalized to the fluorescence at −60
+mV after 20 s of recording time (<italic>F</italic>/<italic>F</italic>
+<sub>–60 mV</sub>, middle) on a logarithmic scale, and
+fluorescence lifetime (τ<sub>lt</sub>, bottom). <italic>F</italic> and τ<sub>lt</sub> are mean values of 5 independent cells
+under voltage-clamp control; SEM indicated by shading. The green arrow
+indicates the loss of fluorescence at the beginning of the recording,
+presumably as a result of photoswitching. Estimates of time-dependent
+drifts, between 20 and 130 s, in fluorescence (bleaching) and fluorescence
+lifetime (red dashed lines) are also indicated. The continuous red
+line in the τ<sub>lt</sub> plot indicates the exponential approximation
+of the time-dependent drift in fluorescence lifetime. The arrow marks
+the reference time for drift correction. (B) As in (A) but after exponential
+correction of the time-dependent drifts; <italic>F</italic>/<italic>F</italic>
+<sub>–60 mV</sub> is shown on a linear scale.
+Vertical lines indicate the integration range of one voltage pulse.
+(C) Mean fluorescence lifetime (blue) and normalized fluorescence
+intensity (green) of the individual data that contributed to (B) as
+a function of voltage. The superimposed curves are data fits according
+to <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>, yielding: <italic>F</italic>
+<sub>max</sub> = 1.48, Δ<italic>F</italic> = 1.12, <italic>V</italic>
+<sub>hF</sub> = −49.4 mV, <italic>k</italic>
+<sub>hF</sub> = 34.6 mV; τ<sub>max</sub> = 2.70 ns, Δτ<sub>fl</sub> = 0.75 ns, <italic>V</italic>
+<sub>hτ</sub> = −3.2
+mV, <italic>k</italic>
+<sub>hτ</sub> = 34.1 mV. (D) As in (A)
+for rEstus-NI. (E) As in (B) for rEstus-NI. To estimate the kinetics
+of the change in fluorescence following stepwise voltage changes,
+resulting fit curves are superimposed for the recordings at −120
+and 0 mV (for full analysis, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>). (F) As in (C) for rEstus-NI. The superimposed curves are data
+fits according to <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>, yielding: <italic>F</italic>
+<sub>max</sub> = 2.60, Δ<italic>F</italic> = 2.19, <italic>V</italic>
+<sub>hF</sub> = −96.6
+mV, <italic>k</italic>
+<sub>hF</sub> = 36.6 mV; τ<sub>max</sub> = 2.81 ns, Δτ<sub>fl</sub> = 0.94 ns, <italic>V</italic>
+<sub>hτ</sub> = −29.4 mV, <italic>k</italic>
+<sub>hτ</sub> = 35.8 mV. (G) FLIM images of a single rEstus-NI-expressing HEK293T
+cell under whole-cell patch-clamp control at the indicated voltages.
+Scale bar: 10 μm. The mean lifetimes are indicated. For a more
+detailed analysis of the data shown in (G), see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figures S2–S4</ext-link>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="cn5c00670_0001.jpg"><?cloudpmc-path blobs/295f/12715753/ba41273642bc/cn5c00670_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1840?><?original-width 1558?><?scaled-height 920?><?scaled-width 779?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="cn5c00670_0001.gif"><?cloudpmc-path blobs/295f/12715753/fff641e8d675/cn5c00670_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>
+<italic>F</italic> and τ<sub>lt</sub> were
+averaged for the
+second half of the 4 s voltage pulses (20 frames) to account for the
+initial rising phase, which was particularly prominent in <italic>F</italic>(<italic>t</italic>). The voltage dependencies of the resulting
+mean values (<xref rid="fig1" ref-type="fig">Figure 
+</xref>C) were described using Boltzmann distributions (<xref rid="eq1" ref-type="disp-formula">eq 
+</xref>) to yield the maximal voltage-dependent
+signal change, as well as the half-maximal voltage (<italic>V</italic>
+<sub>h</sub>) and the slope factor (<italic>k</italic>
+<sub>h</sub>) characterizing the voltage dependence. The following parameters
+characterize rEstus as a FLIM-based sensor for <italic>V</italic>
+<sub>m</sub>: there is a change in τ<sub>lt</sub> (Δτ<sub>lt</sub>) of 620 ± 14 ps (<italic>n</italic> = 5) between −120
+and 60 mV, and τ<sub>lt</sub> is not affected by photoswitching. <italic>V</italic>
+<sub>h</sub> values derived from <italic>F</italic> (<italic>V</italic>
+<sub>hF</sub>) and τ<sub>lt</sub> (<italic>V</italic>
+<sub>hτ</sub>) differ by about 45 mV (−49.6 ± 2.3
+mV vs −3.2 ± 2.3 mV), while the voltage dependencies are
+about the same (<italic>k</italic>
+<sub>hF</sub> 34.8 ± 1.5 mV
+and <italic>k</italic>
+<sub>hτ</sub> 34.2 ± 1.0 mV, respectively).</p><p>The difference between the optimal voltage sensitivity of <italic>F</italic> and τ<sub>lt</sub> places <italic>V</italic>
+<sub>hτ</sub> near complete cell depolarization. For studying typical
+resting membrane voltages around −50 mV, a GEVI with a left-shifted <italic>V</italic>
+<sub>hτ</sub> would be desirable. Therefore, we evaluated
+rEstus variants originating from site-saturation mutagenesis of residues
+G138 and T141, located in segment 3 of
+the voltage-sensing domain (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S5A</ext-link>),
+and selected G138N:T141I (rEstus-NI or ASAP3:S318A:Y141I:Q396R) for
+further analysis in FLIM experiments because of its left-shifted voltage
+dependence of fluorescence change. As shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>D,E, Δτ<sub>lt</sub> of rEstus-NI
+was even larger than that for rEstus: 798 ± 35 ps between −120
+and 60 mV (<italic>n</italic> = 5, two-tailed <italic>t</italic> test: <italic>p</italic> = 0.004). As for rEstus, τ<sub>lt</sub> is not affected
+by photoswitching. Within the calibration of 132 s, <italic>F</italic> at −60 mV diminished by about 5.5% and τ<sub>lt</sub> values at −60 mV decreased by 63 ps. <italic>V</italic>
+<sub>h</sub> values derived from <italic>F</italic> (<italic>V</italic>
+<sub>hF</sub>) and τ<sub>lt</sub> (<italic>V</italic>
+<sub>hτ</sub>) differ by about 66 mV (−95.4 ± 1.9 mV vs −29.2
+± 1.7 mV), while the voltage dependencies are about the same
+(<italic>k</italic>
+<sub>hF</sub> 36.6 ± 1.2 mV and <italic>k</italic>
+<sub>hτ</sub> 35.9 ± 1.4 mV, respectively) (<xref rid="fig1" ref-type="fig">Figure 
+</xref>F). Thus, the midpoint of the
+τ<sub>lt</sub>–V relationship of rEstus-NI is left-shifted
+by about 25 mV relative to rEstus (two-tailed <italic>t</italic> test, <italic>p</italic> &lt; 0.001) and therefore better suitable for physiological
+applications.</p><p>Given these properties of rEstus-NI, pixel-wise
+analysis of the
+intensity-weighted fluorescence lifetime provides sharp FLIM images
+when pixels with low photon counts are excluded (<xref rid="fig1" ref-type="fig">Figure 
+</xref>G). In the Supporting Information
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figures S2–S4</ext-link>) it is furthermore
+demonstrated that τ<sub>lt</sub> of a given voltage-clamped
+cell is normally distributed, how τ<sub>lt</sub> is composed
+of voltage dependent fast and slow lifetime components, and how these
+components depend on the voltage.</p><p>To compare the lifetime-dependent
+signal of rEstus and rEstus-NI
+with other state-of-the-art sensors, we also measured the voltage-dependent
+τ<sub>lt</sub> of ASAP1 and its more recent derivatives, ASAP3
+and JEDI-1P. We confirmed the voltage dependence of τ<sub>lt</sub> for ASAP1, as previously shown by Brinks et al.: Δτ<sub>lt</sub> was 310 ± 31 ps (<italic>n</italic> = 6), varying from 2.14 to 1.83 ns (<xref rid="fig2" ref-type="fig">Figure 
+</xref>A,B). This change is less than half of the
+Δτ<sub>lt</sub> of rEstus-NI. Estimates based on fitting
+a Boltzmann distribution to τ<sub>lt</sub>(<italic>V</italic>) (<xref rid="eq1" ref-type="disp-formula">eq 
+</xref>) lead to the
+conclusion that ASAP1 is not suitable for FLIM measurements due to
+the very negative half-maximal voltage <italic>V</italic>
+<sub>hτ</sub> of −73.7 ± 3.8 mV, thus leaving most of the voltage-dependent
+Δτ<sub>lt</sub> outside the physiological <italic>V</italic>
+<sub>m</sub> range.</p><fig id="fig2" position="float"><?disp-level 3?><label>2</label><caption><p>Comparison of GEVIs from the ASAP family. Experiments,
+as described
+for rEstus and rEstus-NI in <xref rid="fig1" ref-type="fig">Figure 
+</xref>, were conducted for the GEVIs ASAP1, JEDI-1P, and
+ASAP3. (A) Bottom: Mean fluorescence intensity, normalized to −60
+mV, as a function of voltage for the indicated GEVIs, with superimposed
+fits according to <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>. Error bars indicate ± SEM, and the number of cells measured
+is given in parentheses. Top: First derivative of the fit functions
+to the <italic>F</italic>–<italic>V</italic> data, indicating
+the voltage sensitivity. The arrowheads mark the voltage of maximal
+sensitivity for ASAP3 (blue), rEstus (green), and rEstus-NI (red).
+(B) Analysis and symbols used as in (A) for fluorescence lifetime
+data. (C) Mean molecular brightness (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Suppl. Methods</ext-link>) at −120 mV, relative to the brightness of mKate2. For the
+full <italic>F</italic>–<italic>V</italic> relationships, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S5</ext-link>. (D) Estimated fluorescence bleaching
+(triangles) and relative drift in fluorescence lifetime (circles)
+during the 130-s period of repetitive image acquisition as needed
+for the calibration for the indicated GEVIs. (E) Parameters characterizing
+the voltage dependence of <italic>F</italic> (green) and τ<sub>lt</sub> (blue) from the data fits shown in (A) and (B), respectively.
+(F) Cumulative change in fluorescence lifetime for the indicated voltage
+ranges, derived from the data fits in (B).</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="cn5c00670_0002.jpg"><?cloudpmc-path blobs/295f/12715753/7dd4ae69a64b/cn5c00670_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1646?><?original-width 1335?><?scaled-height 822?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="cn5c00670_0002.gif"><?cloudpmc-path blobs/295f/12715753/bd21e94e4fde/cn5c00670_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>ASAP3 exhibited a total Δτ<sub>lt</sub> of 726 ±
+26 ps (<italic>n</italic> = 5) with <italic>V</italic>
+<sub>hτ</sub> of −13.2 ± 2.9 mVa midpoint voltage between
+that of rEstus and rEstus-NI. JEDI-1P performed less favorably in
+FLIM applications; its τ<sub>lt</sub> ranged from 2.42 ns (−120
+mV) to 2.14 ns (60 mV), resulting in a total Δτ<sub>lt</sub> of only 280 ± 25 ps (<italic>n</italic> = 5). <italic>V</italic>
+<sub>hτ</sub> of JEDI-1P was 2.1 mV, indicating a substantial
+rightward shift compared to ASAP1. It also showed an approximate 43
+mV shift relative to its own <italic>V</italic>
+<sub>hF</sub>. Of all
+tested sensors, rEstus-NI and ASAP3 performed best in FLIM recordings,
+with the largest lifetime change and a well-positioned <italic>V</italic>
+<sub>hτ</sub>; they were followed by rEstus, ASAP1, and JEDI-1P
+(<xref rid="fig2" ref-type="fig">Figure 
+</xref>F). rEstus,
+rEstus-NI, and ASAP3 all share the same linker connecting S3 of the
+VSD to cpGFP (<sup>147</sup>GT-FRGD<sup>151</sup>), whereas ASAP1
+(<sup>147</sup>LAAFNSH<sup>152</sup>) and JEDI-1P (<sup>147</sup>LAAFNSE<sup>152</sup>) differ in this region. Residues 151/152 are thought to
+directly interact with the chromophore, which might explain the similarity
+in the lifetime responses of rEstus, rEstus-NI, and ASAP3 compared
+with those of ASAP1 and JEDI-1P.</p><p>Since the sensor brightness
+is an important factor for the accuracy
+of τ<sub>lt</sub> determination, we estimated the molecular
+brightness of the voltage-sensitive cpGFP moiety of the sensors by
+generating N-terminal fusion proteins with voltage-independent red-fluorescent
+mKate2, which compensates for variations in expression levels. While ASAP3 and rEstus-NI provide a large Δτ<sub>lt</sub> within the physiological voltage range, rEstus and JEDI-1P
+(rEstus vs JEDI-1P Tukey posthoc test, <italic>p</italic> = 0.95),
+are approximately twice as bright as ASAP3 and ASAP1 (ASAP3 vs ASAP1, <italic>p</italic> = 0.99; e.g., rEstus vs ASAP1, <italic>p</italic> &lt;
+0.001) (<xref rid="fig2" ref-type="fig">Figures 
+</xref>C
+and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">S5</ext-link>); the brightness of rEstus-NI is
+intermediate. At present, we cannot infer the physical reason for
+the apparent difference in brightness. While it is possible that the
+structural differences between ASAP3, rEstus, and rEstus-NI affect
+the absorption coefficient or the total extent of voltage-sensor movement,
+it is also conceivable that differences in protein maturation contribute.</p><p>The Δτ<sub>lt</sub> of ASAP1 aligns well with results from earlier two-photon FLIM measurements. The sensitivity of ASAP1 at −50 mV of
+less than 2 ps/mV defines clear limits of this GEVI for FLIM-based <italic>V</italic>
+<sub>m</sub> measurements. The same applies to JEDI-1P (1 ps/mV). ASAP3 and rEstus, both very efficient <italic>F</italic>-based <italic>V</italic>
+<sub>m</sub> indicators, performed
+much better in FLIM with maximum sensitivities of about 5 ps/mV. rEstus-NI,
+with a peak sensitivity of about 6 ps at −50 mV and a Δτ<sub>lt</sub> of 798 ps, ranges on top of the ASAP family.</p><p>In addition
+to the absolute voltage-dependent changes in <italic>F</italic> or
+τ<sub>lt</sub>, the voltage of the largest sensitivity
+(<italic>V</italic>
+<sub>h</sub>) and the steepness factor (<italic>k</italic>
+<sub>h</sub>) are important parameters for sensor optimization.
+For all GEVIs investigated, <italic>V</italic>
+<sub>hτ</sub> values
+(blue squares) are right-shifted with respect to the <italic>V</italic>
+<sub>hF</sub> values (green circles), while the voltage sensitivities
+(<italic>k</italic>
+<sub>h</sub>) of <italic>F</italic>(<italic>V</italic>) and τ<sub>lt</sub>(<italic>V</italic>) are approximately
+the same (<xref rid="fig2" ref-type="fig">Figure 
+</xref>E);
+ASAP1 appears to be an exception, but for this sensor <italic>k</italic>
+<sub>h</sub> cannot be estimated well because of its strongly left-shifted <italic>V</italic>
+<sub>h</sub>. This difference could partly be related to
+an unequal voltage dependence of the quantum yield and the absorption
+coefficient.<italic>
+,
+</italic> Based solely on <italic>F</italic>(<italic>V</italic>), it cannot be predicted if a cpGFP-based GEVI
+is suitable for FLIM-based <italic>V</italic>
+<sub>m</sub> measurements.
+Furthermore, the similarity of <italic>k</italic>
+<sub>h</sub> between
+rEstus and rEstus-NI furthermore indicates that the mutation G138N:T141I
+did not affect the charge transfer associated with the voltage-sensor
+movement.</p><p>Conformational changes in the VSD may alter the absorption
+coefficient
+and/or the lifetime of the excited state. We observed a slow component
+in the <italic>F</italic> traces, which was predominantly seen at
+negative voltages and was absent in the lifetime recordings. It has
+been shown that the VSD of voltage-sensing phosphatases resides in
+the down or down-minus state at very negative voltages, while at positive
+voltages, it makes a transition to the up or up-plus state. As demonstrated for rEstus-NI in <xref rid="fig1" ref-type="fig">Figure 
+</xref>, the fraction of <italic>F</italic> related to lifetime-dependent changes was larger at positive voltages
+and strongly diminished at negative voltages. This suggests that during
+a depolarizing voltage step the initial section of the VSD movement
+from the bright down state primarily affects the absorption coefficientpotentially
+through recovery from reversible <italic>cis</italic>–<italic>trans</italic> isomerization of the chromophore and/or a change in
+the degree of the protonation of the chromophorewhile the
+later part of the movement predominantly influences the excited-state
+lifetime.</p><p>The initial photoswitching of rEstus-NI (<xref rid="fig1" ref-type="fig">Figure 
+</xref>D) was similar to
+that of rEstus (<xref rid="fig1" ref-type="fig">Figure 
+</xref>A); the slow loss
+of <italic>F</italic> during a calibration measurement, presumably
+resulting from photobleaching, was only 5.5%, and the drift in τ<sub>lt</sub> at −60 mV amounted to −63 ps. While a certain
+drift in τ<sub>lt</sub> was observed for all examined GEVIs,
+ASAP3 and rEstus-NI appear better than the others with respect to
+bleaching (<xref rid="fig2" ref-type="fig">Figure 
+</xref>D). In experiments in which τ<sub>lt</sub> was only measured
+at the begin and the end of the 130 s episode without any light application
+between, the drift in τ<sub>lt</sub> was diminished to −9.8
+± 2.2 ps (<italic>n</italic> = 9), indicating that the drift
+is primarily induced by photochemical modifications and not merely
+by the recording time. Perhaps there is a slight bias arising from
+a differential trend in the amplitudes of the fast and slow fluorescence
+lifetime components (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figures S2–S4</ext-link>) or an influence of background fluorescence with a different photosensitivity
+than the GEVIs. Whatever the reason for the minor decline in τ<sub>lt</sub>, it does not present a serious problem if calibration and
+final measurements are conducted within a similar time frame and illumination
+intensity.</p><p>The kinetics of <italic>F</italic> and τ<sub>lt</sub> following
+a sudden voltage step was markedly different. For voltage steps starting
+from −60 mV (termed “on”), there is a prominent
+slow phase in <italic>F</italic> with a time constant, τ<sub>s,on</sub>, of about 1.5 s with a relative fraction (<italic>r</italic>
+<sub>s</sub>) of 45% at −120 mV (<xref rid="fig1" ref-type="fig">Figure 
+</xref>E; for full analysis, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>); however, the fluorescence lifetime does not show
+this component, rendering its time course limited by the time resolution
+of the FLIM measurements. The slow components in <italic>F</italic> during the repolarizing voltage steps to −60 mV (τ<sub>s,off</sub>) were also partially observed in the time course of τ<sub>lt</sub> (<xref rid="fig1" ref-type="fig">Figure 
+</xref>E). Thus, only part of the voltage-dependent fluorescence emitted
+by rEstus-NI is directly related to <italic>F</italic> changes resulting
+from lifetime changes. The amplitude of this fraction exhibits an
+exponential voltage dependence, tending to about 18% at strongly depolarized
+membranes (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>). The voltage dependencies
+of the fast component and the maximum amplitude in <italic>F</italic>(<italic>t</italic>) after voltage changes (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>) suggest that the midvoltage of τ<sub>lt</sub>(<italic>V</italic>) (<italic>V</italic>
+<sub>hτ</sub> = −29.2
+± 1.4 mV) appears to be related to <italic>V</italic>
+<sub>hF</sub> of the fast component (−56.0 ± 2.3 mV) (<italic>V</italic>
+<sub>hF</sub> of the maximal fluorescence was −93.4 ±
+2.9 mV). The slow component is not seen in τ<sub>lt</sub> and,
+therefore, may result from equilibration of the fluorophore’s
+photoswitching.</p><p>In principle, ASAP-based GEVIs can be used ratiometrically
+by exciting
+at 400 and 480 nm. However, the GEVI’s
+fluorescence at 400 nm is not only small but also typically confounded
+by endogenous background fluorescence, such that recording the lifetime
+with excitation at 480 nm offers advantages. Moreover, τ<sub>lt</sub> does not seem to be affected by photoswitching. Since <italic>F</italic> is diminished by about 30% after the start of illumination,
+preillumination of more than 1 s is needed for the fluorophore to
+reach an equilibrium in the photoswitched state before <italic>F</italic> data can be collected. This initial transient component is absent
+in the time course of τ<sub>lt</sub>. In addition, while step-changes
+in <italic>V</italic>
+<sub>m</sub> result in a fast and slow <italic>F</italic> response, τ<sub>lt</sub> is dominated by a fast
+component. Although the underlying mechanisms remain to be investigated,
+the primary reason appears to be a voltage dependence of the photoswitching
+equilibrium, which affects <italic>F</italic> but which does not impact
+τ<sub>lt</sub>. The absence of a slow component, as seen in
+the <italic>F</italic>(<italic>t</italic>) traces, is an advantage
+when recording τ<sub>lt</sub>(<italic>t</italic>) in FLIM experiments,
+thus providing a stable <italic>V</italic>
+<sub>m</sub> signal about
+200 ms after a step-change in the applied voltage (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S6A</ext-link>). It must be noted that our experiments were not
+optimized for speed but rather aimed at collecting absolute <italic>V</italic>
+<sub>m</sub> information from many cells in parallel; recording
+speed can be improved at the expense of spatial resolution by increasing
+the frame rate. Furthermore, FLIM requires more photons for analysis
+and therefore longer recording time than fluorescence intensity measurements
+and, hence, is more prone to fluorophore bleaching.</p><p>Since it
+is not a priori clear if altered pH has the same impact
+on τ<sub>lt</sub> as it has on <italic>F</italic>, we performed
+a patch-clamp calibration of rEstus-NI in HEK293T cells in extracellular
+buffers with pH values between 6.4 and 7.9 and found a minor change
+in τ<sub>lt</sub> at −120 mV (&lt;50 ps), while <italic>F</italic> relative to the fluorescence intensity of mKate2, which
+is intracellular, underwent a marked change from 7.5 ± 0.2 at
+pH 7.9 to 2.0 ± 0.1 at pH 6.4. The median τ<sub>lt</sub> and the distribution measured for fixed HEK293T cells with a <italic>V</italic>
+<sub>m</sub> of approximately 0 mV supports that in the
+mentioned pH rangegiven prior calibration of τ<sub>lt</sub>rEstus-NI provides realistic estimates of <italic>V</italic>
+<sub>m</sub> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S7</ext-link>). It is remarkable
+how <italic>F</italic> at −120 mV is affected by pH variation
+compared with the rather pH-resistant fluorescence lifetime (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S7C</ext-link>). However, extracellular changes in
+pH still requires new calibration of the sensor due to pH-dependent
+shifts in <italic>V</italic>
+<sub>h</sub> and <italic>k</italic>
+<sub>h</sub> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S7D, E</ext-link>). At lower pH, <italic>V</italic>
+<sub>hF</sub> and <italic>V</italic>
+<sub>hτ</sub> are left-shifted, and <italic>k</italic>
+<sub>hF</sub> and <italic>k</italic>
+<sub>hτ</sub> become smaller. Both effects are compatible
+with progressive protonation of the voltage-sensing domain, resulting
+in an increased effective gating charge (smaller <italic>k</italic>
+<sub>h</sub>) and a shift in the equilibrium voltage (smaller <italic>V</italic>
+<sub>h</sub>).</p></sec><sec id="sec2.2" disp-level="2"><title>Analysis of K<sup>+</sup>-Channel Expressing Cells with FLIM
+Measurements</title><p>As shown above, all GEVIs tested exhibit voltage-dependent
+τ<sub>lt</sub> changes. We next examined whether ASAP-type GEVIs
+can be used to measure absolute <italic>V</italic>
+<sub>m</sub> by
+capturing FLIM images of independent cell populations. Since rEstus-NI
+performed best in terms of τ<sub>lt</sub> voltage sensitivity
+and brightness, we used this sensor to study the impact of overexpressing
+large-conductance Ca<sup>2+</sup>- and depolarization-activated K<sup>+</sup> channels (BK<sub>Ca</sub>, encoded by <italic>KCNMA1</italic>) in HEK293T cells on the resting membrane potential. BK<sub>Ca</sub> channels are coactivated by an increase in the intracellular Ca<sup>2+</sup> concentration ([Ca<sup>2+</sup>]<sub>i</sub>) and cell depolarization.
+Under resting conditions of HEK293T cells with low [Ca<sup>2+</sup>]<sub>i</sub> and <italic>V</italic>
+<sub>rest</sub> of about −40
+mV, the activity of wild-type BK<sub>Ca</sub> channels is expected to be close to the detection limit.
+Therefore, we also examined BK<sub>Ca</sub> together with its auxiliary
+subunit BKγ1 (encoded by <italic>LRRC26</italic>), which increases
+the channel’s activity even under resting conditions. For current traces in HEK293T cells, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>.</p><p>Using rEstus-NI in HEK293T cells
+overexpressing BK<sub>Ca</sub>, we observed that this channel hyperpolarized
+the cells from a median <italic>V</italic>
+<sub>m</sub> of −39.9
+mV for HEK293T cells expressing rEstus-NI only to −48.3 mV
+(Wilcoxon Rank Test: <italic>p</italic> &lt; 0.001). When the cells
+were treated with the ionophore gramicidin, their median <italic>V</italic>
+<sub>m</sub> changed to −1.4 mV under control conditions and
+to −11.8 mV for BK<sub>Ca</sub>-containing cells (<xref rid="fig3" ref-type="fig">Figure 
+</xref>). In the presence
+of BKγ1, the cells hyperpolarized even further (median −68.6
+mV), and <italic>V</italic>
+<sub>m</sub> was shunted with subsequent
+gramicidin application to −6.1 mV (<xref rid="fig3" ref-type="fig">Figure 
+</xref>C,F,H).</p><fig id="fig3" position="float"><?disp-level 3?><label>3</label><caption><p>rEstus-NI in HEK293T with BK<sub>Ca</sub>-channel overexpression.
+(A–C) FLIM images of HEK293T cells expressing rEstus-NI alone
+(A), rEstus-NI coexpressed with BK<sub>Ca</sub> channels (B), and
+BK<sub>Ca</sub> α subunits together with the auxiliary subunit
+BKγ1 (C), without and with treating the cells with gramicidin
+(1 μM). Scale bar: 10 μm. (D–F) Lifetime values
+of HEK293T without (D), and with coexpression of BK<sub>Ca</sub> channels
+(E) or BK<sub>Ca</sub> together with BKγ1 (F) without (blue)
+and after application of gramicidin (green) for the cells shown in
+(A-C). The small open symbols are the mean lifetime values determined
+from the masked mean images shown in (A–C). The filled symbols
+are median lifetime values of 300 frames with standard deviation from
+an ROI-based analysis. (G) Lifetime values of HEK293T cells without
+and with overexpression of the indicated K<sup>+</sup> channels, and
+without and with gramicidin. The black rhombi indicate the medians
+of all cells examined, <italic>n</italic> in parentheses. (H) The
+calculated voltages corresponding to each condition, based on the
+data from (G) and the calibration shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S8</ext-link>. The values are the median <italic>V</italic>
+<sub>m</sub> estimates. Recordings were performed in extracellular solutions
+containing 2 mM K<sup>+</sup> in order to increase the Nernst potential
+of K<sup>+</sup> ions; the corresponding calibration in these solutions
+is shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S8</ext-link>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="cn5c00670_0003.jpg"><?cloudpmc-path blobs/295f/12715753/9797217de821/cn5c00670_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1513?><?original-width 1417?><?scaled-height 756?><?scaled-width 708?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="cn5c00670_0003.gif"><?cloudpmc-path blobs/295f/12715753/83302658524d/cn5c00670_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The estimates of τ<sub>lt</sub> were homogeneous
+in the plasma
+membrane area of individual cells, provided that fluorescence originating
+from intracellular components is masked. However, there was considerable
+variability in τ<sub>lt</sub> between cells (<xref rid="fig3" ref-type="fig">Figure 
+</xref>A–F). As expected from
+the saturation of the τ<sub>fl</sub>(<italic>V</italic>
+<sub>m</sub>) characteristics at extreme low and high <italic>V</italic>
+<sub>m</sub> values (<xref rid="fig2" ref-type="fig">Figure 
+</xref>B) and as applicable to all GEVIs with high sensitivity, there
+are noticeably more outliers after conversion of τ<sub>fl</sub> to <italic>V</italic>
+<sub>m</sub> values outside the sensor’s
+optimum voltage range (<xref rid="fig3" ref-type="fig">Figure 
+</xref>H), thus justifying the use of medians for estimating the
+average <italic>V</italic>
+<sub>m</sub> of an ensemble of cells. For
+rEstus-NI, τ<sub>fl</sub>(<italic>V</italic>) becomes shallow
+at strong hyperpolarization (≈−100 mV) so that the sensitivity
+approaches values as determined for ASAP1 (<xref rid="fig2" ref-type="fig">Figure 
+</xref>B). However, in its optimum voltage range,
+the sensitivity of rEstus-NI permitted detecting a slight hyperpolarization
+of the cells induced by the expression of BK<sub>Ca</sub> channels
+(from −40 to −48 mV) when considering the median of
+&gt;50 cells (<xref rid="fig3" ref-type="fig">Figure 
+</xref>H). This result is remarkable because BK<sub>Ca</sub> channels are
+not expected to be activated, and hence K<sup>+</sup> conducting,
+under resting conditions of <italic>V</italic>
+<sub>m</sub> and the
+intracellular Ca<sup>2+</sup> concentration of about 100 nM (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>). It is conceivable that the small
+hyperpolarization is mediated by occasional BK<sub>Ca</sub> opening
+events, triggered by noise in <italic>V</italic>
+<sub>m</sub> and/or
+[Ca<sup>2+</sup>]<sub>i</sub> of resting HEK293T cells. The activity
+of BK<sub>Ca</sub> channels is augmented at resting <italic>V</italic>
+<sub>m</sub> and [Ca<sup>2+</sup>]<sub>i</sub> by coexpression of
+the BKγ1 subunit (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>), and
+this effect was clearly detected in the FLIM measurements as an additional
+hyperpolarization to about −69 mV. Thus, the combination of
+BK<sub>Ca</sub> and rEstus-NI or ASAP3 in HEK293T cells should be
+suitable for FLIM-based pharmacological screening for BK<sub>Ca</sub> agonists (so-called BK<sub>Ca</sub> openers) without the need to
+manipulate [Ca<sup>2+</sup>]<sub>i</sub>. In the additional presence
+of BKγ1, also the effect of BK<sub>Ca</sub> antagonists should
+be accessible with FLIM by measuring cell depolarization.</p></sec><sec id="sec2.3" disp-level="2"><title>Application of rEstus-NI in Mammalian Cancer Cell Lines</title><p>The applicability of rEstus-NI to other cell lines was examined by
+calibrating the sensor in MCF-7 epithelial breast cancer cells (adenocarcinoma)
+and A375 malignant melanoma cells. The voltage dependencies of <italic>F</italic> and τ<sub>lt</sub> were similar to the results obtained
+in HEK293T cells (<xref rid="fig4" ref-type="fig">Figure 
+</xref>A,B); for calibration constants see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Table S3</ext-link>.</p><fig id="fig4" position="float"><?disp-level 3?><label>4</label><caption><p>
+<italic>V</italic>
+<sub>m</sub> measurements in cancer cell lines.
+(A) Fluorescence images of A375 melanoma and MCF-7 breast cancer cells,
+transfected with plasmids coding for rEstus-NI. Scale bars: 50 μm.
+(B) Mean fluorescence intensity, normalized to −60 mV (green),
+and mean fluorescence lifetime (blue) as a function of voltage for
+rEstus-NI expressed in A375 and MCF-7 cells, with superimposed fits
+according to <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>. Error
+bars indicate ± SEM, and the number of cells measured is given
+in parentheses. (C) Top: Lifetime values of A375 and MCF-7 cells,
+without or with 1 μM gramicidin. Each point corresponds to the
+median lifetime of an individual cell, and the black rhombi indicate
+the overall median of the cell medians for each condition. Bottom:
+The calculated voltages corresponding to each condition, based on
+the calibration data from (B). (D) Time course of <italic>F</italic> (green), τ<sub>lt</sub> (blue), and <italic>V</italic>
+<sub>m</sub> calculated from τ<sub>lt</sub> (red) for A375 cells
+expressing rEstus-NI, demonstrating that FLIM can detect spontaneous
+fluctuations in <italic>V</italic>
+<sub>m</sub> in these cells. A recording
+from a cell under voltage-clamp control (−40 mV) is shown as
+dim lines for comparison to differentiate the intrinsic experimental
+noise from true voltage fluctuations of A375 cells. For more examples,
+see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S10</ext-link>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="cn5c00670_0004.jpg"><?cloudpmc-path blobs/295f/12715753/350c1e270e3f/cn5c00670_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 872?><?original-width 1750?><?scaled-height 349?><?scaled-width 700?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="cn5c00670_0004.gif"><?cloudpmc-path blobs/295f/12715753/a0bf816cf14c/cn5c00670_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The distribution of lifetimes in larger cell populations
+without
+voltage-clamp control was measured after transient transfection of
+A375 and MCF-7 cells with plasmid coding for rEstus-NI. Subsequently,
+the cells were treated with 1 μM gramicidin; gramicidin is a
+cation ionophore with weak selectivity that equilibrates the ion gradients
+across the membrane and drives <italic>V</italic>
+<sub>m</sub> toward
+0 mV. The lifetimes were converted to apparent <italic>V</italic>
+<sub>m</sub> values according to the above calibration. From the data
+shown in <xref rid="fig4" ref-type="fig">Figure 
+</xref>C
+we can derive several conclusions: (i) The violin plots indicate that
+for A375 and MCF-7 cells there is a wide distribution of apparent <italic>V</italic>
+<sub>m</sub> values with obvious extreme outliers. It is
+therefore appropriate to consider the median of the distributions,
+which yields a median resting <italic>V</italic>
+<sub>m</sub> of −50.2
+mV for A375 and −62.7 mV for MCF-7 cells. (ii) After gramicidin
+application, A375 and MCF-7 cells depolarized as expected, reaching
+median <italic>V</italic>
+<sub>m</sub> values of 3.7 and −11.4
+mV, respectively (Wilcoxon Rank Test: <italic>p</italic> &lt; 0.001
+for both). (iii) Especially for MCF-7 cells the distribution became
+substantially narrower (standard deviation of 21.7 mV under control
+conditions reduces to 8.0 mV in gramicidin; Wilcoxon Rank Test for
+the deviations from the median: <italic>p</italic> &lt; 0.001), suggesting
+that part of the large <italic>V</italic>
+<sub>m</sub> scatter under
+control conditions must be related to <italic>V</italic>
+<sub>m</sub>. The same conclusion cannot be drawn directly for A375 cells because
+the scatter in <italic>V</italic>
+<sub>m</sub> was not much affected
+by gramicidin (<italic>p</italic> = 0.29). If the calibration is based
+on a representative set of cells, the median <italic>V</italic>
+<sub>m</sub> value of a population of cells may still yield realistic
+estimates, but this estimate does not necessarily apply on a single-cell
+basis.</p><p>We furthermore investigated whether rEstus-NI could detect
+endogenous <italic>V</italic>
+<sub>m</sub> fluctuations in nonexcitable
+cells, potentially
+by associating true <italic>V</italic>
+<sub>m</sub> amplitudes. For
+this purpose, we recorded the time dependence of <italic>F</italic> and τ<sub>lt</sub> of individual A375 cells and converted
+the lifetimes to <italic>V</italic>
+<sub>m</sub> estimates. As shown
+for one such example in <xref rid="fig4" ref-type="fig">Figure 
+</xref>D, disregarding the initial drop in fluorescence due to photoswitching, <italic>F</italic> and τ<sub>lt</sub> fluctuated in a highly correlated
+manner, with lifetime excursions being on the order of more than 100
+ps (blue, median τ<sub>lt</sub> = 2.37 ns, s.d. = 0.04 ns).
+In the converted <italic>V</italic>
+<sub>m</sub> trace (red), these
+fluctuations are seen as hyperpolarizing events of about 20–30
+mV from a resting voltage of about −40 mV (median <italic>V</italic>
+<sub>m</sub> = −42.3 mV, s.d. = 7.8 mV). The events lasted
+up to about 10 s. For more examples, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figure S10</ext-link>.</p><p>These spontaneous hyperpolarizing events observed
+here might be
+caused by the spontaneous opening of Ca<sup>2+</sup>-activated K<sup>+</sup> channels (<italic>KCNN4</italic>), which are present in A375
+cells. Recent studies by our group and
+others have revealed that various nonexcitable cells exhibit endogenous
+electrical activity.<italic>
+,
+</italic> Quicke et al. reported spontaneous <italic>V</italic>
+<sub>m</sub> fluctuations in various breast cancer cell
+lines, including the highly aggressive MDA-MB-231 cells. While the dynamic nature of <italic>V</italic>
+<sub>m</sub> in nonexcitable cells has only recently gained attention,
+it is well established that ion channels can contribute to tumor development.
+For instance, the blockade of <italic>KCNN4</italic>-encoded channels
+in A375 cells enhances apoptosis. However,
+mechanistic insights into the mode of action of ion channels during
+development and disease progression require
+tools capable of measuring absolute <italic>V</italic>
+<sub>m</sub> and its dynamics, and FLIM of ASAP3-, rEstus-, or rEstus-NI-expressing
+cells can contribute to this emerging field of science.</p></sec></sec><sec id="sec3" disp-level="1"><title>Conclusions</title><p>Fueled by the demand for noninvasive sensors
+of the cellular membrane
+potential, recent developments have resulted in a plethora of fluorescent
+genetically encoded voltage indicators. Some GEVIs of the ASAP family
+feature high voltage sensitivity of fluorescence intensity, thus requiring
+the voltage of maximum sensitivity to be aligned with the sensor application.
+Moreover, the fluorescence intensity is strongly affected by factors,
+such as photobleaching, photoswitching, and cell motility. Here we
+showed how fluorescence lifetime imaging microscopy eliminates some
+of these confounding factors. Among the ASAP family of GEVIs, ASAP3
+and rEstus-NI provide a voltage sensitivity of the fluorescence lifetime
+suitable for measuring absolute <italic>V</italic>
+<sub>m</sub>. As
+demonstrated for rEstus-NI, these sensors detect minute alterations
+of <italic>V</italic>
+<sub>m</sub> induced by ion channel activity,
+are applicable to cancer cell lines, and provide experimental access
+to the noninvasive recording to membrane voltage dynamics.</p></sec><sec id="sec4" disp-level="1"><title>Methods</title><sec id="sec4.1" disp-level="2"><title>Generation of DNA Plasmids for Expression in Mammalian Cell
+Lines</title><p>Expression plasmids of the following genetically encoded
+voltage indicators were constructed using standard molecular biology
+methods: ASAP1, ASAP3, rEstus, and JEDI-1P. rEstus was derived from ASAP3, harboring the
+mutations N138G, Y141T, and Q396R in the voltage-sensing domain and
+S318A in the cpGFP part of the sensor (rEstus = ASAP3-N138G:Y141T:S318A:Q396R).
+During the optimization for FLIM applications, the following variant
+was selected from a previous mutagenesis screen: rEstus-G138N:T141I (rEstus-NI), which is equivalent to
+ASAP3-Y141I:S318A:Q396R. All mutation positions are given relative
+to the N terminus of ASAP3. To determine the relative molecular brightness,
+all GEVI constructs were also produced as fusion constructs with the
+red fluorescent protein mKate2 being placed at the N terminus (thus
+intracellular) of the GEVI, as previously described.
+</p><p>To study the impact of K<sup>+</sup> channel expression
+on <italic>V</italic>
+<sub>m</sub>, we used the human large-conductance
+Ca<sup>2+</sup>- and depolarization-activated K<sup>+</sup> channel
+α subunit (<italic>KCNMA1</italic>, BKα, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/protein/NP_002238" ext-link-type="uri">NP_002238</ext-link>). LRRC26
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/protein/NP_001013675" ext-link-type="uri">NP_001013675</ext-link>), a leucine-rich repeat-containing protein that functions
+as an auxiliary γ1 subunit of BK<sub>Ca</sub> channels (BKγ1),
+was fused to the C-terminus of BKα with a short linker (encoding
+the sequence “KLT”) using a <italic>Hind</italic>III
+site. The BKα and BKγ1 proteins form a complex after cleavage
+by endogenous peptidases at an endogenous signal peptide within LRRC26,
+as described previously.
+</p><p>All variants
+were inserted into a pcDNA3.1 vector with a CMV promoter.
+Cloning primers were synthesized using Sigma-Aldrich’s DNA
+oligos service. All constructs were verified by DNA sequencing.</p></sec><sec id="sec4.2" disp-level="2"><title>Cell Culture and Transfection</title><p>Human embryonic kidney
+293T (HEK293T, CAMR; Porton Down, Salisbury, UK) cells and MCF-7 cells
+(ECACC; Porton Down, Salisbury, UK) were cultured in a medium consisting
+of a 1:1 mixture of Dulbecco’s Modified Eagle’s Medium
+and Nutrient Mixture F-12 (DMEM-F12, Thermo Fisher Scientific, Waltham,
+MA, USA), supplemented with 10% fetal bovine serum (FBS). The cells
+were maintained in a humidified incubator at 37 °C with 5% CO<sub>2</sub>. A375 cells (ATCC, Manassas, VA, USA) were cultured in DMEM
+(Sigma-Aldrich) supplemented with 10% FBS, at 37 °C with 10%
+CO<sub>2</sub>.</p><p>For combined electrophysiology and FLIM experiments,
+cells were plated on 35 mm glass-bottom dishes (Ibidi, Martinsried,
+Germany) at a density of 10,000 cells per dish. HEK293T cells were
+transfected with 1 μg of plasmid DNA per dish using the ROTIFect
+transfection kit (Carl Roth, Karlsruhe, Germany) the following day.
+MCF-7 and A375 cells were transfected with 1 μg of DNA using
+the SF Cell Line 4D-Nucleofector kit (Lonza, Basel, Switzerland) according
+to the manufacturer’s instructions by electroporation (4D-Nucleofector,
+Lonza).</p><p>For FLIM imaging experiments, 0.5 μg of <italic>KCNMA1</italic> or <italic>KCNMA1</italic>-<italic>LRRC26</italic> plasmid was cotransfected
+with 0.5 μg of rEstus-NI DNA per dish. To minimize cell–cell
+contacts, cells were trypsinized and reseeded 1 day after transfection.
+The actual recordings were obtained 2 days post-transfection.</p><p>In indicated cases, cells were fixed with 1 mL of 4% paraformaldehyde
+(PFA) for 5 min. After removing the PFA, the cells were washed with
+1 mL PBS and subsequently kept in 2 mL PBS for recording.</p></sec><sec id="sec4.3" disp-level="2"><title>Electrophysiological Control of the Membrane Voltage</title><p>The fluorescent voltage sensors were calibrated using simultaneous
+fluorescence and fluorescence lifetime measurements and electrophysiological
+patch-clamp recordings. Whole-cell patch-clamp measurements were conducted
+with an EPC10 amplifier and PatchMaster acquisition software (HEKA
+Elektronik, Lambrecht, Germany). Pipettes were fabricated from borosilicate
+glass with filament; tips were coated with dental wax and fire-polished
+to yield resistances between 1.0 and 2.0 MΩ. The series resistance
+was corrected electronically by up to 75%. The holding membrane voltage
+was −60 mV, and membrane voltages ranging from −120
+to 60 mV in steps of 20 mV were examined, each step lasting 4 s, during
+which 42 FLIM frames were acquired (<xref rid="fig1" ref-type="fig">Figure 
+</xref>A, top). The first segment at −60
+mV was longer than the subsequent segments in order to saturate the
+loss of fluorescence intensity caused by photoswitching.</p><p>The
+bath solution was (in mM) 146 NaCl, 4 KCl, 2 CaCl<sub>2</sub>, 2 MgCl<sub>2</sub>, and 10 HEPES; pH 7.4 (NaOH). The pipet solution contained
+(in mM) 130 KCl, 2.5 MgCl<sub>2</sub>, 10 EGTA, and 10 HEPES; pH 7.4
+(KOH). For the indicated experiments, the concentration of KCl in
+the extracellular recording buffer was reduced to 2 mM. All recordings
+were obtained at room temperature (20–23 °C).</p><p>For
+FLIM measurements of cells without voltage-clamp control, cell
+culture dishes were prepared in the same manner as for patch-clamp
+experiments. A375 and MCF-7 cells were transiently transfected with
+DNA coding for rEstus-NI. Before the experiment, the transfected cells
+were washed with 1 mL of external solution containing 5 mM glucose,
+and then kept in 2 mL of the same solution. For experiments involving
+gramicidin, a cation channel with weak ion selectivity, to short-circuit
+the membrane voltage, 1 μL of a 2 mM stock solution of gramicidin
+D (G5002, Sigma-Aldrich) in ethanol was added to 2 mL of external
+solution with 5 mM glucose. Imaging was performed 10–20 min
+after the medium was exchanged.</p></sec><sec id="sec4.4" disp-level="2"><title>Fluorescence Lifetime Imaging</title><p>Fluorescence lifetime
+imaging experiments were conducted using an inverted confocal laser-scanning
+microscope equipped with a white-light laser (DMI8 inverted microscope
+and SP8 Falcon confocal laser scanner, Leica, Germany). Data were
+acquired with Leica Application Suite X version 3.5.7 software. To
+integrate confocal FLIM imaging with patch-clamp electrophysiology,
+the live data mode software module and trigger box were employed.
+The white-light laser (NKT Photonics, Denmark) was operated at 85%
+power; 20% of the laser power at 480 nm was used for excitation, with
+a repetition rate of 40 MHz. Full laser power at 480 nm corresponds
+to 20 μW of average laser power in the focal plane of the 63×
+oil immersion microscope objective (HC Plan Apo CS2, Leica). Fluorescence
+lifetime images were measured with a confocal hybrid detector (HyD
+SMD, Leica) by time-correlated single-photon counting in the spectral
+range of 490 to 600 nm in xyt scanning mode using the following scanning
+parameters: zoom 5, 36.9 μm field of view, 128 × 128 pixels,
+scan speed of 1400 lines/s, and an 88.12 μm pinhole size corresponding
+to 1 airy unit at 535 nm. Lifetime data acquisition was performed
+with a 100 ps sampling interval and a 25 ns time window, thus collecting
+250 temporal data points.</p><p>For calibration measurement of voltage-clamped
+cells, 1350 images were recorded, resulting in a total acquisition
+time of about 2 min. The frame rate of 10.29 frames per second allowed
+for the acquisition of dynamic changes on a time scale of 100 ms.</p><p>Data analysis was performed using the LAS X FLIM/FCS software (Version
+3.5.6, Leica). A region of interest was manually drawn to select the
+cell membrane; it was verified that the cells did not move out of
+the ROI during the recording. The individual images were analyzed
+using the all-photon filter, and the lifetime was fitted using the <italic>n</italic>-exponential deconvolution function with two exponential
+components and five fitting parameters (two lifetimes, two amplitudes,
+and an offset, also see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Suppl. Material</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Figures S1–S4</ext-link>). The time interval
+for analysis was adjusted to exclude reflection peaks. Intensity-weighted
+mean lifetimes (τ<sub>lt</sub>, also termed fraction-weighted
+mean lifetimes) were used as the resulting parameter to limit the
+errors introduced by the fast lifetime component, which was close
+to the resolution limit of the photon counting system.</p><p>For FLIM
+imaging experiments without patch-clamp control, fluorescence
+lifetime was measured using the same excitation and emission settings
+as described earlier. The scanning parameters included a zoom factor
+of 2, a field of view measuring 92.26 μm, a resolution of 128
+× 128 pixels, a scan speed of 700 lines per second, and a pinhole
+size corresponding to 1 airy unit at 535 nm. Lifetime data acquisition
+was carried out with about 10 frames/s. For each field of view, 400
+images were recorded. To mitigate the effects of photoswitching, the
+median lifetime values were calculated using only the second half
+of the total images obtained from cells under various conditions.
+The corresponding voltage for each median lifetime was subsequently
+determined using the τ<sub>lt</sub>–V calibration curve
+for each cell line. For image processing, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">Suppl. Material</ext-link>.</p></sec><sec id="sec4.5" disp-level="2"><title>Analysis of Voltage Dependence</title><p>In GEVI calibration
+experiments, mean fluorescence (<italic>F</italic>) and intensity-weighted
+lifetimes (τ<sub>lt</sub>) for the respective ROI were measured
+as a function of time using the voltage-clamp protocol shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>A. Fluorescence was
+normalized to the <italic>F</italic> values obtained in the first
+−60 mV segment. Drifts in <italic>F</italic> (mostly due to
+bleaching) and τ<sub>lt</sub> over time were corrected by fitting
+single-exponential functions to the time courses at −60 mV
+and by subtracting the fit function relative to the end of the first
+segment at −60 mV.</p><p>For the compilation of fluorescence–voltage
+(<italic>F</italic>–<italic>V</italic>) and fluorescence lifetime–voltage
+(τ<sub>lt</sub>–<italic>V</italic>) relationships under
+voltage-clamp control, drift-corrected <italic>F</italic> and intensity-weighted
+τ<sub>lt</sub> values during the last 20 frames (corresponding
+to about 2 s) at the respective voltage were averaged and plotted
+as a function of voltage (<italic>V</italic>
+<sub>m</sub>). The voltage
+dependence was described with a Boltzmann distribution, characterized
+by a value at saturating voltage (<italic>F</italic>
+<sub>∞</sub> or τ<sub>∞</sub>), the maximal voltage-dependent change
+(Δ<italic>F</italic>, Δτ<sub>fl</sub>), the voltage
+of half-maximal change (<italic>V</italic>
+<sub>hF</sub>, <italic>V</italic>
+<sub>hτ</sub>), and the steepness factor (<italic>k</italic>
+<sub>hF</sub>, <italic>k</italic>
+<sub>hτ</sub>). For the example
+of the voltage dependence of fluorescence lifetime:</p><disp-formula id="eq1"><label>1</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="d1e2045" display="block"><mml:msub><mml:mi>τ</mml:mi><mml:mi>lt</mml:mi></mml:msub><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mi mathvariant="normal">m</mml:mi></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>τ</mml:mi><mml:mrow><mml:mi>lt</mml:mi><mml:mo>,</mml:mo><mml:mi>∞</mml:mi></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:mfrac><mml:mrow><mml:mi mathvariant="normal">Δ</mml:mi><mml:msub><mml:mi>τ</mml:mi><mml:mi>lt</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:msup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mi mathvariant="normal">m</mml:mi></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mrow><mml:mi mathvariant="normal">h</mml:mi><mml:mi>τ</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>/</mml:mo><mml:msub><mml:mi>k</mml:mi><mml:mrow><mml:mi mathvariant="normal">h</mml:mi><mml:mi>τ</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:msup></mml:mrow></mml:mfrac></mml:math></disp-formula><p>Final data analysis
+and figure generation were performed with Igor
+Pro 9 software (WaveMetrics, Lake Oswego, OR, USA).</p></sec><sec id="sec4.6" disp-level="2"><title>Statistical Analysis</title><p>Data are presented as means ±
+SEM, unless specified otherwise. The number of individual measurements
+is denoted as <italic>n</italic>. Statistical tests are given in the
+text.</p></sec></sec><sec id="sec14" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn5c00670_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 295f/12715753/5ba0d09af3ad/cn5c00670_si_001.pdf?><?cloudpmc-bucket app?><?size 4277241?></media></supplementary-material></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>Support by the Simons Foundation Autism Research
+Initiative (SFARI) (SHH, 705944SH), German Academic Exchange Service
+(AGN, 91819480), and the German Research Foundation, DFG (JP, EXC
+2051, Project-ID 390713860). Research infrastructure was supported
+by the Thüringer Innovationszentrum für Medizintechnik-Lösungen
+(ThIMEDOP) funded by the European Union within the framework of European
+Regional Development Fund (ERDF) (IZN 2018 0002), and Freistaat Thüringen/European
+Funds for Regional Development (EFRE) (2023 HSB 0025). This work is
+supported by the BMBF, funding program Photonics Research Germany
+(FKZ: 13N15464.) and is integrated into the Leibniz Center for Photonics
+in Infection Research (LPI). The LPI initiated by Leibniz-IPHT, Leibniz-HKI,
+UKJ and FSU Jena is part of the BMBF national roadmap for research
+infrastructures.</p></sec><sec id="glossary1" sec-type="glossary" disp-level="1"><title>Glossary</title><def-list id="dl1"><title>Abbreviations</title><def-item><term>ASAP</term><def><p>accelerated
+sensor of action potentials</p></def></def-item><def-item><term>BK<sub>Ca</sub>
+</term><def><p>large-conductance
+Ca<sup>2+</sup>- and depolarization-activated K<sup>+</sup> channel</p></def></def-item><def-item><term>DMEM</term><def><p>Dulbecco′s
+modified media</p></def></def-item><def-item><term>FBS</term><def><p>fetal bovine serum</p></def></def-item><def-item><term>FLIM</term><def><p>fluorescence lifetime imaging microscopy</p></def></def-item><def-item><term>FRET</term><def><p>Förster resonance energy
+transfer</p></def></def-item><def-item><term>GEVI</term><def><p>genetically
+encoded voltage indicator</p></def></def-item><def-item><term>GFP</term><def><p>green fluorescent protein</p></def></def-item><def-item><term>IRF</term><def><p>instrument response function</p></def></def-item><def-item><term>PFA</term><def><p>paraformaldehyde</p></def></def-item><def-item><term>
+<italic>V</italic>
+<sub>m</sub>
+</term><def><p>membrane
+voltage</p></def></def-item><def-item><term>VSD</term><def><p>voltage-sensing
+domain</p></def></def-item></def-list></sec><sec id="notes4" disp-level="1"><p>The data that
+support the findings of this study are available from the corresponding
+author upon reasonable request.</p></sec><sec id="notes2" disp-level="1"><p>The Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acschemneuro.5c00670?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acschemneuro.5c00670</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>Additional experimental methods; transmission images
+and lifetime fits; cartoon and molecular brightness calibration, kinetics
+of fluorescence intensity and lifetime following voltage steps; pH
+dependence of rEstus-NI; sensor calibration at low K<sup>+</sup> concentration;
+BK<sub>Ca</sub> current recordings; and examples of spontaneous voltage
+fluctuations in A375 cells (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.5c00670/suppl_file/cn5c00670_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes1" disp-level="1"><label>⊥.</label><p>Department
+of Physics, Polytecnico di Milano, Piazza Leonardo da
+Vinci 32, 20133 Milan, Italy</p></sec><sec id="notes3" disp-level="1"><p>A.G.N.: generation
+of expression plasmids and cell lines, electrophysiological and FLIM
+experiments, data analysis; M.R.: FLIM experiments, image analysis;
+H.B.: FLIM experiments, data analysis; P.R.: generation of expression
+plasmids, data analysis; J.P. &amp; M.S.: infrastructure, FLIM technology,
+fund raising; T.M.Z.: FLIM experiments, data analysis; S.H.H.: study
+design, data analysis, fund raising, writing. All authors contributed
+to manuscript editing.</p></sec><sec id="notes5" disp-level="1"><p>The authors
+declare no competing financial interest.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Binggeli R., Weinstein R. C.. Membrane potentials and sodium channels: hypotheses
+for growth regulation and cancer formation based on changes in sodium
+channels and gap junctions. J. Theor. Biol. 1986;123(4):377–401. doi: 10.1016/S0022-5193(86)80209-0.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0022-5193(86)80209-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2443763"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Theor. Biol.&amp;title=Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions&amp;author=R. Binggeli&amp;author=R. C. Weinstein&amp;volume=123&amp;issue=4&amp;publication_year=1986&amp;pages=377-401&amp;pmid=2443763&amp;doi=10.1016/S0022-5193(86)80209-0&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Cone C. D. Jr.. Electroosmotic interactions accompanying mitosis initation
+in sarcoma cells in vitro. Trans N Y Acad. Sci. 1969;31(4):404–427. doi: 10.1111/j.2164-0947.1969.tb02926.x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.2164-0947.1969.tb02926.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="5257510"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Trans N Y Acad. Sci.&amp;title=Electroosmotic interactions accompanying mitosis initation in sarcoma cells in vitro&amp;author=C. D. Cone&amp;volume=31&amp;issue=4&amp;publication_year=1969&amp;pages=404-427&amp;pmid=5257510&amp;doi=10.1111/j.2164-0947.1969.tb02926.x&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">MacFarlane S. N., Sontheimer H.. Changes in ion channel expression accompany cell cycle
+progression of spinal cord astrocytes. Glia. 2000;30(1):39–48. doi: 10.1002/(SICI)1098-1136(200003)30:1&lt;39::AID-GLIA5&gt;3.0.CO;2-S.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/(SICI)1098-1136(200003)30:1&lt;39::AID-GLIA5&gt;3.0.CO;2-S"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10696143"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Glia&amp;title=Changes in ion channel expression accompany cell cycle progression of spinal cord astrocytes&amp;author=S. N. MacFarlane&amp;author=H. Sontheimer&amp;volume=30&amp;issue=1&amp;publication_year=2000&amp;pages=39-48&amp;pmid=10696143&amp;doi=10.1002/(SICI)1098-1136(200003)30:1&lt;39::AID-GLIA5&gt;3.0.CO;2-S&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Yang M., Brackenbury W. J.. Membrane
+potential and cancer progression. Front Physiol. 2013;4:185. doi: 10.3389/fphys.2013.00185.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphys.2013.00185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3713347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23882223"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front Physiol&amp;title=Membrane potential and cancer progression&amp;author=M. Yang&amp;author=W. J. Brackenbury&amp;volume=4&amp;publication_year=2013&amp;pages=185&amp;pmid=23882223&amp;doi=10.3389/fphys.2013.00185&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Lobikin M., Chernet B., Lobo D., Levin M.. Resting potential,
+oncogene-induced tumorigenesis, and metastasis: the bioelectric basis
+of cancer in vivo. Phys. Biol. 2012;9(6):065002.  doi: 10.1088/1478-3975/9/6/065002.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/1478-3975/9/6/065002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3528107"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23196890"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Biol.&amp;title=Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo&amp;author=M. Lobikin&amp;author=B. Chernet&amp;author=D. Lobo&amp;author=M. Levin&amp;volume=9&amp;issue=6&amp;publication_year=2012&amp;pages=065002&amp;pmid=23196890&amp;doi=10.1088/1478-3975/9/6/065002&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Nuccitelli R.. Endogenous
+electric fields in embryos during development, regeneration and wound
+healing. Radiat Prot Dosimetry. 2003;106(4):375–383. doi: 10.1093/oxfordjournals.rpd.a006375.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1093/oxfordjournals.rpd.a006375"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14690282"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Radiat Prot Dosimetry&amp;title=Endogenous electric fields in embryos during development, regeneration and wound healing&amp;author=R. Nuccitelli&amp;volume=106&amp;issue=4&amp;publication_year=2003&amp;pages=375-383&amp;pmid=14690282&amp;doi=10.1093/oxfordjournals.rpd.a006375&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Levin M.. Bioelectric
+signaling: Reprogrammable circuits underlying embryogenesis, regeneration,
+and cancer. Cell. 2021;184(8):1971–1989. doi: 10.1016/j.cell.2021.02.034.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cell.2021.02.034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33826908"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer&amp;author=M. Levin&amp;volume=184&amp;issue=8&amp;publication_year=2021&amp;pages=1971-1989&amp;pmid=33826908&amp;doi=10.1016/j.cell.2021.02.034&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Xu Y., Zou P., Cohen A. E.. Voltage
+imaging with genetically encoded indicators. Curr. Opin Chem. Biol. 2017;39:1–10. doi: 10.1016/j.cbpa.2017.04.005.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cbpa.2017.04.005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5581692"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28460291"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin Chem. Biol.&amp;title=Voltage imaging with genetically encoded indicators&amp;author=Y. Xu&amp;author=P. Zou&amp;author=A. E. Cohen&amp;volume=39&amp;publication_year=2017&amp;pages=1-10&amp;pmid=28460291&amp;doi=10.1016/j.cbpa.2017.04.005&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Salzberg B. M., Davila H. V., Cohen L. B.. Optical recording
+of impulses in
+individual neurones of an invertebrate central nervous system. Nature. 1973;246(5434):508–509. doi: 10.1038/246508a0.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/246508a0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="4357630"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Optical recording of impulses in individual neurones of an invertebrate central nervous system&amp;author=B. M. Salzberg&amp;author=H. V. Davila&amp;author=L. B. Cohen&amp;volume=246&amp;issue=5434&amp;publication_year=1973&amp;pages=508-509&amp;pmid=4357630&amp;doi=10.1038/246508a0&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Morimoto T., Sakamoto K., Sade H., Ohya S., Muraki K., Imaizumi Y.. Voltage-sensitive oxonol
+dyes are novel large-conductance
+Ca2+-activated K+ channel activators selective
+for β1 and β4 but not for β2 subunits. Mol. Pharmacol. 2007;71(4):1075–1088. doi: 10.1124/mol.106.031146.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1124/mol.106.031146"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17209121"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Pharmacol.&amp;title=Voltage-sensitive oxonol dyes are novel large-conductance Ca2+-activated K+ channel activators selective for β1 and β4 but not for β2 subunits&amp;author=T. Morimoto&amp;author=K. Sakamoto&amp;author=H. Sade&amp;author=S. Ohya&amp;author=K. Muraki&amp;volume=71&amp;issue=4&amp;publication_year=2007&amp;pages=1075-1088&amp;pmid=17209121&amp;doi=10.1124/mol.106.031146&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Rühl P., Langner J. M., Reidel J., Schönherr R., Hoshi T., Heinemann S. H.. Monitoring
+of compound resting membrane
+potentials of cell cultures with ratiometric genetically encoded voltage
+indicators. Commun. Biol. 2021;4(1):1164. doi: 10.1038/s42003-021-02675-0.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s42003-021-02675-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8497494"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34620975"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Commun. Biol.&amp;title=Monitoring of compound resting membrane potentials of cell cultures with ratiometric genetically encoded voltage indicators&amp;author=P. Rühl&amp;author=J. M. Langner&amp;author=J. Reidel&amp;author=R. Schönherr&amp;author=T. Hoshi&amp;volume=4&amp;issue=1&amp;publication_year=2021&amp;pages=1164&amp;pmid=34620975&amp;doi=10.1038/s42003-021-02675-0&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Rühl P., Nair A. G., Gawande N., Dehiwalage S., Münster L., Schönherr R., Heinemann S. H.. An ultrasensitive
+genetically encoded voltage indicator uncovers the electrical activity
+of non-excitable cells. Adv. Sci. 2024;11:e2307938.  doi: 10.1002/advs.202307938.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/advs.202307938"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11132041"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38526185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Sci.&amp;title=An ultrasensitive genetically encoded voltage indicator uncovers the electrical activity of non-excitable cells&amp;author=P. Rühl&amp;author=A. G. Nair&amp;author=N. Gawande&amp;author=S. Dehiwalage&amp;author=L. Münster&amp;volume=11&amp;publication_year=2024&amp;pages=e2307938&amp;pmid=38526185&amp;doi=10.1002/advs.202307938&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Hou J. H., Venkatachalam V., Cohen A. E.. Temporal dynamics
+of microbial rhodopsin
+fluorescence reports absolute membrane voltage. Biophys. J. 2014;106(3):639–648. doi: 10.1016/j.bpj.2013.11.4493.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bpj.2013.11.4493"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3945107"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24507604"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=Temporal dynamics of microbial rhodopsin fluorescence reports absolute membrane voltage&amp;author=J. H. Hou&amp;author=V. Venkatachalam&amp;author=A. E. Cohen&amp;volume=106&amp;issue=3&amp;publication_year=2014&amp;pages=639-648&amp;pmid=24507604&amp;doi=10.1016/j.bpj.2013.11.4493&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Peterka D. S., Takahashi H., Yuste R.. Imaging voltage in
+neurons. Neuron. 2011;69(1):9–21. doi: 10.1016/j.neuron.2010.12.010.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuron.2010.12.010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3387979"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21220095"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;title=Imaging voltage in neurons&amp;author=D. S. Peterka&amp;author=H. Takahashi&amp;author=R. Yuste&amp;volume=69&amp;issue=1&amp;publication_year=2011&amp;pages=9-21&amp;pmid=21220095&amp;doi=10.1016/j.neuron.2010.12.010&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Lazzari-Dean J. R., Gest A. M. M., Miller E. W.. Measuring
+absolute membrane potential
+across space and time. Annu. Rev. Biophys. 2021;50:447–468. doi: 10.1146/annurev-biophys-062920-063555.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1146/annurev-biophys-062920-063555"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8327616"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33651949"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Annu. Rev. Biophys&amp;title=Measuring absolute membrane potential across space and time&amp;author=J. R. Lazzari-Dean&amp;author=A. M. M. Gest&amp;author=E. W. Miller&amp;volume=50&amp;publication_year=2021&amp;pages=447-468&amp;pmid=33651949&amp;doi=10.1146/annurev-biophys-062920-063555&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Lazzari-Dean J. R., Gest A. M., Miller E. W.. Optical
+estimation of absolute membrane
+potential using fluorescence lifetime imaging. Elife. 2019;8:e44522.  doi: 10.7554/eLife.44522.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.7554/eLife.44522"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6814365"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31545164"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Elife&amp;title=Optical estimation of absolute membrane potential using fluorescence lifetime imaging&amp;author=J. R. Lazzari-Dean&amp;author=A. M. Gest&amp;author=E. W. Miller&amp;volume=8&amp;publication_year=2019&amp;pages=e44522&amp;pmid=31545164&amp;doi=10.7554/eLife.44522&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Beach J. M., McGahren E. D., Xia J., Duling B. R.. Ratiometric
+measurement
+of endothelial depolarization in arterioles with a potential-sensitive
+dye. Am. J. Physiol. 1996;270(6 Pt 2):H2216–H2227. doi: 10.1152/ajpheart.1996.270.6.H2216.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/ajpheart.1996.270.6.H2216"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8764277"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Am. J. Physiol.&amp;title=Ratiometric measurement of endothelial depolarization in arterioles with a potential-sensitive dye&amp;author=J. M. Beach&amp;author=E. D. McGahren&amp;author=J. Xia&amp;author=B. R. Duling&amp;volume=270&amp;issue=6 Pt 2&amp;publication_year=1996&amp;pages=H2216-H2227&amp;pmid=8764277&amp;doi=10.1152/ajpheart.1996.270.6.H2216&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Knisley S. B., Justice R. K., Kong W., Johnson P. L.. Ratiometry of transmembrane
+voltage-sensitive fluorescent dye emission in hearts. Am. J. Physiol Heart Circ Physiol. 2000;279(3):H1421–H1433. doi: 10.1152/ajpheart.2000.279.3.H1421.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/ajpheart.2000.279.3.H1421"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10993810"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Am. J. Physiol Heart Circ Physiol&amp;title=Ratiometry of transmembrane voltage-sensitive fluorescent dye emission in hearts&amp;author=S. B. Knisley&amp;author=R. K. Justice&amp;author=W. Kong&amp;author=P. L. Johnson&amp;volume=279&amp;issue=3&amp;publication_year=2000&amp;pages=H1421-H1433&amp;pmid=10993810&amp;doi=10.1152/ajpheart.2000.279.3.H1421&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">González J. E., Tsien R. Y.. Voltage sensing
+by fluorescence resonance energy transfer
+in single cells. Biophys. J. 1995;69(4):1272–1280. doi: 10.1016/S0006-3495(95)80029-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0006-3495(95)80029-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1236357"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8534797"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=Voltage sensing by fluorescence resonance energy transfer in single cells&amp;author=J. E. González&amp;author=R. Y. Tsien&amp;volume=69&amp;issue=4&amp;publication_year=1995&amp;pages=1272-1280&amp;pmid=8534797&amp;doi=10.1016/S0006-3495(95)80029-9&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">González J. E., Tsien R. Y.. Improved indicators
+of cell membrane potential that
+use fluorescence resonance energy transfer. Chem. Biol. 1997;4(4):269–277. doi: 10.1016/S1074-5521(97)90070-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S1074-5521(97)90070-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9195864"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Biol.&amp;title=Improved indicators of cell membrane potential that use fluorescence resonance energy transfer&amp;author=J. E. González&amp;author=R. Y. Tsien&amp;volume=4&amp;issue=4&amp;publication_year=1997&amp;pages=269-277&amp;pmid=9195864&amp;doi=10.1016/S1074-5521(97)90070-3&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Berezin M. Y., Achilefu S.. Fluorescence lifetime measurements
+and biological imaging. Chem. Rev. 2010;110(5):2641–2684. doi: 10.1021/cr900343z.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/cr900343z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2924670"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20356094"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Rev.&amp;title=Fluorescence lifetime measurements and biological imaging&amp;author=M. Y. Berezin&amp;author=S. Achilefu&amp;volume=110&amp;issue=5&amp;publication_year=2010&amp;pages=2641-2684&amp;pmid=20356094&amp;doi=10.1021/cr900343z&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Yellen G., Mongeon R.. Quantitative two-photon
+imaging of fluorescent biosensors. Curr. Opin
+Chem. Biol. 2015;27:24–30. doi: 10.1016/j.cbpa.2015.05.024.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cbpa.2015.05.024"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4553104"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26079046"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin Chem. Biol.&amp;title=Quantitative two-photon imaging of fluorescent biosensors&amp;author=G. Yellen&amp;author=R. Mongeon&amp;volume=27&amp;publication_year=2015&amp;pages=24-30&amp;pmid=26079046&amp;doi=10.1016/j.cbpa.2015.05.024&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Brinks D., Klein A. J., Cohen A. E.. Two-photon lifetime imaging of voltage
+indicating proteins as a probe of absolute membrane voltage. Biophys. J. 2015;109(5):914–921. doi: 10.1016/j.bpj.2015.07.038.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bpj.2015.07.038"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4564826"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26331249"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=Two-photon lifetime imaging of voltage indicating proteins as a probe of absolute membrane voltage&amp;author=D. Brinks&amp;author=A. J. Klein&amp;author=A. E. Cohen&amp;volume=109&amp;issue=5&amp;publication_year=2015&amp;pages=914-921&amp;pmid=26331249&amp;doi=10.1016/j.bpj.2015.07.038&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Gest A. M. M., Lazzari-Dean J. R., Ortiz G., Yaeger-Weiss S. K., Boggess S. C., Miller E. W.. A red-emitting carborhodamine for
+monitoring and measuring membrane potential. Proc. Natl. Acad. Sci. U. S. A. 2024;121(14):e2315264121.  doi: 10.1073/pnas.2315264121.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.2315264121"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10998576"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38551837"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=A red-emitting carborhodamine for monitoring and measuring membrane potential&amp;author=A. M. M. Gest&amp;author=J. R. Lazzari-Dean&amp;author=G. Ortiz&amp;author=S. K. Yaeger-Weiss&amp;author=S. C. Boggess&amp;volume=121&amp;issue=14&amp;publication_year=2024&amp;pages=e2315264121&amp;pmid=38551837&amp;doi=10.1073/pnas.2315264121&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">
+
+Yang, J.
+; 
+Zhu, S.
+; 
+Yang, L.
+; 
+Peng, L.
+; 
+Han, Y.
+; 
+Hayward, R. F.
+; 
+Park, P.
+; 
+Hu, D.
+; 
+Cohen, A. E.
+; 
+Zou, P.
+. 
+Solaris:
+a panel
+of bright and sensitive hybrid voltage indicators for imaging membrane
+potential in cultured neurons. bioRxiv, 2024, 2024.02.02.578569.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=bioRxiv&amp;title=Solaris: a panel of bright and sensitive hybrid voltage indicators for imaging membrane potential in cultured neurons&amp;publication_year=2024&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Bowman A. J., Huang C., Schnitzer M. J., Kasevich M. A.. Wide-field fluorescence
+lifetime imaging of neuron spiking and subthreshold activity in vivo. Science. 2023;380(6651):1270–1275. doi: 10.1126/science.adf9725.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.adf9725"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10361454"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37347862"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Wide-field fluorescence lifetime imaging of neuron spiking and subthreshold activity in vivo&amp;author=A. J. Bowman&amp;author=C. Huang&amp;author=M. J. Schnitzer&amp;author=M. A. Kasevich&amp;volume=380&amp;issue=6651&amp;publication_year=2023&amp;pages=1270-1275&amp;pmid=37347862&amp;doi=10.1126/science.adf9725&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">van
+der Linden F. H., Mahlandt E. K., Arts J. J. G., Beumer J., Puschhof J., de Man S. M. A., Chertkova A. O., Ponsioen B., Clevers H., van Buul J. D., Postma M., Gadella T. W. J. Jr., Goedhart J.. A turquoise fluorescence
+lifetime-based biosensor for quantitative imaging of intracellular
+calcium. Nat. Commun. 2021;12(1):7159. doi: 10.1038/s41467-021-27249-w.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-021-27249-w"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8660884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34887382"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=A turquoise fluorescence lifetime-based biosensor for quantitative imaging of intracellular calcium&amp;author=F. H. van der Linden&amp;author=E. K. Mahlandt&amp;author=J. J. G. Arts&amp;author=J. Beumer&amp;author=J. Puschhof&amp;volume=12&amp;issue=1&amp;publication_year=2021&amp;pages=7159&amp;pmid=34887382&amp;doi=10.1038/s41467-021-27249-w&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">St-Pierre F., Marshall J. D., Yang Y., Gong Y., Schnitzer M. J., Lin M. Z.. High-fidelity optical reporting of
+neuronal electrical
+activity with an ultrafast fluorescent voltage sensor. Nat. Neurosci. 2014;17(6):884–889. doi: 10.1038/nn.3709.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nn.3709"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4494739"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24755780"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Neurosci&amp;title=High-fidelity optical reporting of neuronal electrical activity with an ultrafast fluorescent voltage sensor&amp;author=F. St-Pierre&amp;author=J. D. Marshall&amp;author=Y. Yang&amp;author=Y. Gong&amp;author=M. J. Schnitzer&amp;volume=17&amp;issue=6&amp;publication_year=2014&amp;pages=884-889&amp;pmid=24755780&amp;doi=10.1038/nn.3709&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Villette V., Chavarha M., Dimov I. K., Bradley J., Pradhan L., Mathieu B., Evans S. W., Chamberland S., Shi D., Yang R., Kim B. B., Ayon A., Jalil A., St-Pierre F., Schnitzer M. J., Bi G., Toth K., Ding J., Dieudonné S., Lin M. Z.. Ultrafast two-photon
+imaging of a high-gain voltage indicator in awake behaving mice. Cell. 2019;179(7):1590–1608.e23. doi: 10.1016/j.cell.2019.11.004.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cell.2019.11.004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6941988"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31835034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Ultrafast two-photon imaging of a high-gain voltage indicator in awake behaving mice&amp;author=V. Villette&amp;author=M. Chavarha&amp;author=I. K. Dimov&amp;author=J. Bradley&amp;author=L. Pradhan&amp;volume=179&amp;issue=7&amp;publication_year=2019&amp;pages=1590-1608.e23&amp;pmid=31835034&amp;doi=10.1016/j.cell.2019.11.004&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Lu X., Wang Y., Liu Z., Gou Y., Jaeger D., St-Pierre F.. Widefield
+imaging of rapid pan-cortical voltage dynamics
+with an indicator evolved for one-photon microscopy. Nat. Commun. 2023;14(1):6423. doi: 10.1038/s41467-023-41975-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-023-41975-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10570354"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37828037"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Widefield imaging of rapid pan-cortical voltage dynamics with an indicator evolved for one-photon microscopy&amp;author=X. Lu&amp;author=Y. Wang&amp;author=Z. Liu&amp;author=Y. Gou&amp;author=D. Jaeger&amp;volume=14&amp;issue=1&amp;publication_year=2023&amp;pages=6423&amp;pmid=37828037&amp;doi=10.1038/s41467-023-41975-3&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Xu F., Shi D. Q., Lau P. M., Lin M. Z., Bi G. Q.. Excitation
+wavelength optimization improves photostability of ASAP-family GEVIs. Mol. Brain. 2018;11(1):32. doi: 10.1186/s13041-018-0374-7.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s13041-018-0374-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5987426"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29866136"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Brain&amp;title=Excitation wavelength optimization improves photostability of ASAP-family GEVIs&amp;author=F. Xu&amp;author=D. Q. Shi&amp;author=P. M. Lau&amp;author=M. Z. Lin&amp;author=G. Q. Bi&amp;volume=11&amp;issue=1&amp;publication_year=2018&amp;pages=32&amp;pmid=29866136&amp;doi=10.1186/s13041-018-0374-7&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Zheng K., Jensen T. P., Rusakov D. A.. Monitoring
+intracellular nanomolar
+calcium using fluorescence lifetime imaging. Nat. Protoc. 2018;13(3):581–597. doi: 10.1038/nprot.2017.154.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nprot.2017.154"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29470463"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Protoc&amp;title=Monitoring intracellular nanomolar calcium using fluorescence lifetime imaging&amp;author=K. Zheng&amp;author=T. P. Jensen&amp;author=D. A. Rusakov&amp;volume=13&amp;issue=3&amp;publication_year=2018&amp;pages=581-597&amp;pmid=29470463&amp;doi=10.1038/nprot.2017.154&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Shen R., Meng Y., Roux B., Perozo E.. Mechanism of voltage
+gating in the voltage-sensing phosphatase Ci-VSP. Proc. Natl. Acad. Sci. U. S. A. 2022;119(44):e2206649119.  doi: 10.1073/pnas.2206649119.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.2206649119"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9636939"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36279472"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=Mechanism of voltage gating in the voltage-sensing phosphatase Ci-VSP&amp;author=R. Shen&amp;author=Y. Meng&amp;author=B. Roux&amp;author=E. Perozo&amp;volume=119&amp;issue=44&amp;publication_year=2022&amp;pages=e2206649119&amp;pmid=36279472&amp;doi=10.1073/pnas.2206649119&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Yan J., Aldrich R. W.. BK potassium channel modulation by leucine-rich repeat-containing
+proteins. Proc. Natl. Acad. Sci. U. S. A. 2012;109(20):7917–22. doi: 10.1073/pnas.1205435109.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1205435109"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3356614"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22547800"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=BK potassium channel modulation by leucine-rich repeat-containing proteins&amp;author=J. Yan&amp;author=R. W. Aldrich&amp;volume=109&amp;issue=20&amp;publication_year=2012&amp;pages=7917-22&amp;pmid=22547800&amp;doi=10.1073/pnas.1205435109&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Olivan-Viguera A., Garcia-Otin A. L., Lozano-Gerona J., Abarca-Lachen E., Garcia-Malinis A. J., Hamilton K. L., Gilaberte Y., Pueyo E., Köhler R.. Pharmacological activation of TRPV4
+produces immediate cell damage and induction of apoptosis in human
+melanoma cells and HaCaT keratinocytes. PLoS
+One. 2018;13(1):e0190307.  doi: 10.1371/journal.pone.0190307.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0190307"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5749757"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29293584"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=Pharmacological activation of TRPV4 produces immediate cell damage and induction of apoptosis in human melanoma cells and HaCaT keratinocytes&amp;author=A. Olivan-Viguera&amp;author=A. L. Garcia-Otin&amp;author=J. Lozano-Gerona&amp;author=E. Abarca-Lachen&amp;author=A. J. Garcia-Malinis&amp;volume=13&amp;issue=1&amp;publication_year=2018&amp;pages=e0190307&amp;pmid=29293584&amp;doi=10.1371/journal.pone.0190307&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Yu S. M., Granick S.. Electric spiking activity in epithelial
+cells. Proc. Natl. Acad. Sci. U. S. A. 2025;122(12):e2427123122.  doi: 10.1073/pnas.2427123122.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.2427123122"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11962502"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40096608"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=Electric spiking activity in epithelial cells&amp;author=S. M. Yu&amp;author=S. Granick&amp;volume=122&amp;issue=12&amp;publication_year=2025&amp;pages=e2427123122&amp;pmid=40096608&amp;doi=10.1073/pnas.2427123122&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Quicke P., Sun Y., Arias-Garcia M., Beykou M., Acker C. D., Djamgoz M. B. A., Bakal C., Foust A. J.. Voltage imaging reveals the dynamic
+electrical signatures of human breast cancer cells. Commun. Biol. 2022;5(1):1178. doi: 10.1038/s42003-022-04077-2.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s42003-022-04077-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9652252"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36369329"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Commun. Biol.&amp;title=Voltage imaging reveals the dynamic electrical signatures of human breast cancer cells&amp;author=P. Quicke&amp;author=Y. Sun&amp;author=M. Arias-Garcia&amp;author=M. Beykou&amp;author=C. D. Acker&amp;volume=5&amp;issue=1&amp;publication_year=2022&amp;pages=1178&amp;pmid=36369329&amp;doi=10.1038/s42003-022-04077-2&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Quast S. A., Berger A., Buttstädt N., Friebel K., Schönherr R., Eberle J.. General Sensitization
+of melanoma cells for TRAIL-induced
+apoptosis by the potassium channel inhibitor TRAM-34 depends on release
+of SMAC. PLoS One. 2012;7(6):e39290.  doi: 10.1371/journal.pone.0039290.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0039290"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3377761"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22723988"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=General Sensitization of melanoma cells for TRAIL-induced apoptosis by the potassium channel inhibitor TRAM-34 depends on release of SMAC&amp;author=S. A. Quast&amp;author=A. Berger&amp;author=N. Buttstädt&amp;author=K. Friebel&amp;author=R. Schönherr&amp;volume=7&amp;issue=6&amp;publication_year=2012&amp;pages=e39290&amp;pmid=22723988&amp;doi=10.1371/journal.pone.0039290&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn5c00670_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 295f/12715753/5ba0d09af3ad/cn5c00670_si_001.pdf?><?cloudpmc-bucket app?><?size 4277241?></media></supplementary-material></sec><sec id="_adda93_" xml:lang="en" sec-type="data-availability-statement" disp-level="2"><title>Data Availability Statement</title><p>The data that
+support the findings of this study are available from the corresponding
+author upon reasonable request.</p></sec></sec></body></article>

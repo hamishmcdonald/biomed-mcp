@@ -3,13 +3,12 @@ title: "Agnosiophobia in a virtual agent: behavioral and dynamical architecture 
 year: "2026"
 doi: "10.1162/ISAL.a.1012"
 source_format: "latex"
-source_path: "levin_archive\papers\2026CoolAgnosiophobiaInAVirtualAgentBehaviorAndDynamicalLatex"
+source_path: "levin_archive/papers/2026CoolAgnosiophobiaInAVirtualAgentBehaviorAndDynamicalLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Agnosiophobia in a virtual agent: behavioral and dynamical architecture in Lenia
-
 
 ## Abstract
 

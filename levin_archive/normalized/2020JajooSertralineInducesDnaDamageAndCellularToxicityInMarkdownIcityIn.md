@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2020JajooSertralineInducesDnaDamageAndCellula
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants , Scientific Reports , 10: 4512
 
 ## Abstract

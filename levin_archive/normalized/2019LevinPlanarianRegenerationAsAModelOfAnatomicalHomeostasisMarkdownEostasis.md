@@ -3,7 +3,7 @@ title: "Planarian Regeneration as a Model of Anatomical Homeostasis: Recent Prog
 year: "2019"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2019LevinPlanarianRegenerationAsAModelOfAnatomicalHomeostasis.md"
+source_path: "levin_archive/papers/2019LevinPlanarianRegenerationAsAModelOfAnatomicalHomeostasis.md"
 quality: "ok"
 quality_reasons: ""
 ---

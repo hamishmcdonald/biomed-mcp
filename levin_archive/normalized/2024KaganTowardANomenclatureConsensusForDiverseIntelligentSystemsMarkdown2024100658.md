@@ -3,7 +3,7 @@ title: "Toward a nomenclature consensus for diverse intelligent systems: Call fo
 year: "2024"
 doi: "10.1016/j.xinn.2024.100658"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024KaganTowardANomenclatureConsensusForDiverseIntelligentSyst.md"
+source_path: "levin_archive/papers/2024KaganTowardANomenclatureConsensusForDiverseIntelligentSyst.md"
 quality: "ok"
 quality_reasons: ""
 ---

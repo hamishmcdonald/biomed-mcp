@@ -3,7 +3,7 @@ title: "Hyperosmolar potassium inhibits myofibroblast conversion and reduces sca
 year: "2019"
 doi: "10.1021/acsbiomaterials.9b00810"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019GrasmanHyperosmolarPotassiumInhibitsMyofibroblastConversionAnd.md"
+source_path: "levin_archive/papers/2019GrasmanHyperosmolarPotassiumInhibitsMyofibroblastConversionAnd.md"
 quality: "ok"
 quality_reasons: ""
 ---

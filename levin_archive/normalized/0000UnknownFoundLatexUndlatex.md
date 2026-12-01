@@ -3,13 +3,12 @@ title: "found"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownFoundLatex"
+source_path: "levin_archive/papers/0000UnknownFoundLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # found
-
 
 ## Abstract
 

@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2019PunjiyaAFlowThroughDeviceForSimultaneousD
 quality: "ok"
 quality_reasons: ""
 ---
+
 # A flow through device for simultaneous dielectrophoretic cell trapping and AC electroporation , Scientific Reports , 9: 11988
 
 ## Abstract

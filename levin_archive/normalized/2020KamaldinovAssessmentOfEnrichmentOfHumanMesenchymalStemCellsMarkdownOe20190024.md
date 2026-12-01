@@ -3,7 +3,7 @@ title: "Assessment of Enrichment of Human Mesenchymal Stem Cells Based on Plasma
 year: "2020"
 doi: "10.1089/bioe.2019.0024"
 source_format: "markdown"
-source_path: "levin_archive\papers\2020KamaldinovAssessmentOfEnrichmentOfHumanMesenchymalStemCells.md"
+source_path: "levin_archive/papers/2020KamaldinovAssessmentOfEnrichmentOfHumanMesenchymalStemCells.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -1,14 +1,14 @@
 ---
-title: "\\\\\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity,\\\\\" npj Regenerative Medicine , 2: 8"
+title: "Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity , npj Regenerative Medicine , 2: 8"
 year: "2017"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2017BlackistonSerotonergicStimulationInducesNerveGrowthAndPromotesV.md"
+source_path: "levin_archive/papers/2017BlackistonSerotonergicStimulationInducesNerveGrowthAndPromotesV.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# \\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity,\\" npj Regenerative Medicine , 2: 8
+# Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity , npj Regenerative Medicine , 2: 8
 
 ## Abstract
 
@@ -431,11 +431,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="Mosby_1988" text="Mosby, 1988"}}
-- {{cite key="Demos_Vermande_1995" text="Demos-Vermande, 1995"}}
-- {{cite key="Press_2000" text="Press, 2000"}}
-- {{cite key="Company_1967" text="Company, 1967"}}
-- {{cite key="10.1038/s41536-017-0012-5" doi="10.1038/s41536-017-0012-5" text="10.1038/s41536-017-0012-5"}}

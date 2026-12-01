@@ -3,7 +3,7 @@ title: "Light Activated Serotonin for Exploring Its Action in Biological Systems
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013ReaLightActivatedSerotoninForExploringItsActionIn.md"
+source_path: "levin_archive/papers/2013ReaLightActivatedSerotoninForExploringItsActionIn.md"
 quality: "ok"
 quality_reasons: ""
 ---

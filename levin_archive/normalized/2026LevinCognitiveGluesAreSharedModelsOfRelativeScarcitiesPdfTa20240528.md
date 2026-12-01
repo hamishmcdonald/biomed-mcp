@@ -3,7 +3,7 @@ title: "Cognitive glues are shared models of relative scarcities: the economics 
 year: "2026"
 doi: "10.1098/rsta.2024.0528"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026LevinCognitiveGluesAreSharedModelsOfRelativeScarcities.pdf"
+source_path: "levin_archive/papers/2026LevinCognitiveGluesAreSharedModelsOfRelativeScarcities.pdf"
 pages: 53
 content_suspect: false
 quality: "ok"

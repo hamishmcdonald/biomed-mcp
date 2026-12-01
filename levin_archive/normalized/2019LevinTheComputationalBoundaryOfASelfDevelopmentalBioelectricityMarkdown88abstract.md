@@ -3,10 +3,11 @@ title: "The Computational Boundary of a “Self”: Developmental Bioelectricity
 year: "2019"
 doi: "10.3389/fpsyg.2019.02688/abstract"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019LevinTheComputationalBoundaryOfASelfDevelopmentalBioelectr.md"
+source_path: "levin_archive/papers/2019LevinTheComputationalBoundaryOfASelfDevelopmentalBioelectr.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition
 
 - M L Michael Levin 1,2 † *
@@ -297,17 +298,25 @@ The author declares that the research was conducted in the absence of any commer
 
 Albrecht-Buehler G. ( 1985 ). Is cytoplasm intelligent too? Cell Muscle Motil. 6 , 1 – 21 .
 
+- Google Scholar
+
 - 2 Amdam G. V. Seehuus S. C. ( 2006 ). Order, disorder, death: lessons from a superorganism . Adv. Cancer Res. 95 , 31 – 60 . doi: 10.1016/S0065-230X(06)95002-7 CrossRef Google Scholar
 
 Amdam G. V. Seehuus S. C. ( 2006 ). Order, disorder, death: lessons from a superorganism . Adv. Cancer Res. 95 , 31 – 60 . doi: 10.1016/S0065-230X(06)95002-7
 
 - CrossRef
 
+- Google Scholar
+
 - 3 Ariazi J. Benowitz A. De Biasi V. Den Boer M. L. Cherqui S. Cui H. et al . ( 2017 ). Tunneling nanotubes and gap junctions-their role in long-range intercellular communication during development, health, and disease conditions . Front. Mol. Neurosci. 10 : 333 . doi: 10.3389/fnmol.2017.00333 Pubmed Abstract CrossRef Google Scholar
 
 Ariazi J. Benowitz A. De Biasi V. Den Boer M. L. Cherqui S. Cui H. et al . ( 2017 ). Tunneling nanotubes and gap junctions-their role in long-range intercellular communication during development, health, and disease conditions . Front. Mol. Neurosci. 10 : 333 . doi: 10.3389/fnmol.2017.00333
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 4 Arnellos A. Moreno A. ( 2015 ). Multicellular agency: an organizational view . Biol. Philos. 30 , 333 – 357 . doi: 10.1007/s10539-015-9484-0 CrossRef Google Scholar
 
@@ -315,1715 +324,3297 @@ Arnellos A. Moreno A. ( 2015 ). Multicellular agency: an organizational view . B
 
 - CrossRef
 
+- Google Scholar
+
 - 5 Arntfield M. E. Van Der Kooy D. ( 2011 ). Beta-cell evolution: how the pancreas borrowed from the brain: the shared toolbox of genes expressed by neural and pancreatic endocrine cells may reflect their evolutionary relationship . BioEssays 33 , 582 – 587 . doi: 10.1002/bies.201100015 Pubmed Abstract CrossRef Google Scholar
 
 Arntfield M. E. Van Der Kooy D. ( 2011 ). Beta-cell evolution: how the pancreas borrowed from the brain: the shared toolbox of genes expressed by neural and pancreatic endocrine cells may reflect their evolutionary relationship . BioEssays 33 , 582 – 587 . doi: 10.1002/bies.201100015
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 6 Ay N. Lohr W. ( 2015 ). The Umwelt of an embodied agent--a measure-theoretic definition . Theory Biosci. 134 , 105 – 116 . doi: 10.1007/s12064-015-0217-3 Pubmed Abstract CrossRef Google Scholar
 
 Ay N. Lohr W. ( 2015 ). The Umwelt of an embodied agent--a measure-theoretic definition . Theory Biosci. 134 , 105 – 116 . doi: 10.1007/s12064-015-0217-3
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 7 Badcock P. B. Friston K. J. Ramstead M. J. D. Ploeger A. Hohwy J. ( 2019 ). The hierarchically mechanistic mind: an evolutionary systems theory of the human brain, cognition, and behavior . Cogn. Affect. Behav. Neurosci. 19 , 1319 – 1351 . doi: 10.3758/s13415-019-00721-3 Pubmed Abstract CrossRef Google Scholar
 
 Badcock P. B. Friston K. J. Ramstead M. J. D. Ploeger A. Hohwy J. ( 2019 ). The hierarchically mechanistic mind: an evolutionary systems theory of the human brain, cognition, and behavior . Cogn. Affect. Behav. Neurosci. 19 , 1319 – 1351 . doi: 10.3758/s13415-019-00721-3
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 8 Balazsi G. Van Oudenaarden A. Collins J. J. ( 2011 ). Cellular decision making and biological noise: from microbes to mammals . Cell 144 , 910 – 925 . doi: 10.1016/j.cell.2011.01.030 Pubmed Abstract CrossRef Google Scholar
 
 Balazsi G. Van Oudenaarden A. Collins J. J. ( 2011 ). Cellular decision making and biological noise: from microbes to mammals . Cell 144 , 910 – 925 . doi: 10.1016/j.cell.2011.01.030
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 9 Balduzzi D. Tononi G. ( 2009 ). Qualia: the geometry of integrated information . PLoS Comput. Biol. 5 : e1000462 . doi: 10.1371/journal.pcbi.1000462 Pubmed Abstract CrossRef Google Scholar
 
 Balduzzi D. Tononi G. ( 2009 ). Qualia: the geometry of integrated information . PLoS Comput. Biol. 5 : e1000462 . doi: 10.1371/journal.pcbi.1000462
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 10 Baluška F. Levin M. ( 2016 ). On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . doi: 10.3389/fpsyg.2016.00902 Pubmed Abstract CrossRef Google Scholar
 
+10
+
 Baluška F. Levin M. ( 2016 ). On having no head: cognition throughout biological systems . Front. Psychol. 7 : 902 . doi: 10.3389/fpsyg.2016.00902
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 11 Baluska F. Yokawa K. Mancuso S. Baverstock K. ( 2016 ). Understanding of anesthesia - why consciousness is essential for life and not based on genes . Commun. Integr. Biol. 9 : e1238118 . doi: 10.1080/19420889.2016.1238118 Pubmed Abstract CrossRef Google Scholar
 
+11
+
 Baluska F. Yokawa K. Mancuso S. Baverstock K. ( 2016 ). Understanding of anesthesia - why consciousness is essential for life and not based on genes . Commun. Integr. Biol. 9 : e1238118 . doi: 10.1080/19420889.2016.1238118
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 12 Barandiaran X. E. Di Paolo E. Rohde M. ( 2009 ). Defining agency: individuality, normativity, asymmetry, and spatio-temporality in action . Adapt. Behav. 17 , 367 – 386 . doi: 10.1177/1059712309343819 CrossRef Google Scholar
+
+12
 
 Barandiaran X. E. Di Paolo E. Rohde M. ( 2009 ). Defining agency: individuality, normativity, asymmetry, and spatio-temporality in action . Adapt. Behav. 17 , 367 – 386 . doi: 10.1177/1059712309343819
 
 - CrossRef
 
+- Google Scholar
+
 - 13 Barandiaran X. Moreno A. ( 2006 ). On what makes certain dynamical systems cognitive: a minimally cognitive organization program . Adapt. Behav. 14 , 171 – 185 . doi: 10.1177/105971230601400208 CrossRef Google Scholar
+
+13
 
 Barandiaran X. Moreno A. ( 2006 ). On what makes certain dynamical systems cognitive: a minimally cognitive organization program . Adapt. Behav. 14 , 171 – 185 . doi: 10.1177/105971230601400208
 
 - CrossRef
 
+- Google Scholar
+
 - 14 Barvitenko N. Lawen A. Aslam M. Pantaleo A. Saldanha C. Skverchinskaya E. et al . ( 2018 ). Integration of intracellular signaling: biological analogues of wires, processors and memories organized by a centrosome 3D reference system . Biosystems 173 , 191 – 206 . doi: 10.1016/j.biosystems.2018.08.007 Pubmed Abstract CrossRef Google Scholar
+
+14
 
 Barvitenko N. Lawen A. Aslam M. Pantaleo A. Saldanha C. Skverchinskaya E. et al . ( 2018 ). Integration of intracellular signaling: biological analogues of wires, processors and memories organized by a centrosome 3D reference system . Biosystems 173 , 191 – 206 . doi: 10.1016/j.biosystems.2018.08.007
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 15 Bates E. ( 2015 ). Ion channels in development and cancer . Annu. Rev. Cell Dev. Biol. 31 , 231 – 247 . doi: 10.1146/annurev-cellbio-100814-125338 Pubmed Abstract CrossRef Google Scholar
 
+15
+
 Bates E. ( 2015 ). Ion channels in development and cancer . Annu. Rev. Cell Dev. Biol. 31 , 231 – 247 . doi: 10.1146/annurev-cellbio-100814-125338
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 16 Beekman M. Latty T. ( 2015 ). Brainless but multi-headed: decision making by the acellular slime mould Physarum polycephalum . J. Mol. Biol. 427 , 3734 – 3743 . doi: 10.1016/j.jmb.2015.07.007 Pubmed Abstract CrossRef Google Scholar
 
+16
+
 Beekman M. Latty T. ( 2015 ). Brainless but multi-headed: decision making by the acellular slime mould Physarum polycephalum . J. Mol. Biol. 427 , 3734 – 3743 . doi: 10.1016/j.jmb.2015.07.007
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 17 Beekman M. Oldroyd B. P. ( 2008 ). When workers disunite: intraspecific parasitism by eusocial bees . Annu. Rev. Entomol. 53 , 19 – 37 . doi: 10.1146/annurev.ento.53.103106.093515 Pubmed Abstract CrossRef Google Scholar
 
+17
+
 Beekman M. Oldroyd B. P. ( 2008 ). When workers disunite: intraspecific parasitism by eusocial bees . Annu. Rev. Entomol. 53 , 19 – 37 . doi: 10.1146/annurev.ento.53.103106.093515
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 18 Beer R. D. ( 2014 ). The cognitive domain of a glider in the game of life . Art&Life 20 , 183 – 206 . doi: 10.1162/ARTL_a_00125 Pubmed Abstract CrossRef Google Scholar
 
+18
+
 Beer R. D. ( 2014 ). The cognitive domain of a glider in the game of life . Art&Life 20 , 183 – 206 . doi: 10.1162/ARTL_a_00125
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 19 Benndorf R. Bielka H. ( 1997 ). Cellular stress response: stress proteins--physiology and implications for cancer . Recent Results Cancer Res. 143 , 129 – 144 . Google Scholar
 
+19
+
 Benndorf R. Bielka H. ( 1997 ). Cellular stress response: stress proteins--physiology and implications for cancer . Recent Results Cancer Res. 143 , 129 – 144 .
+
+- Google Scholar
 
 - 20 Bernard C. ( 1865 ). An introduction to the study of experimental medicine . Paris : Macmillan & Co., Ltd . Google Scholar
 
+20
+
 Bernard C. ( 1865 ). An introduction to the study of experimental medicine . Paris : Macmillan & Co., Ltd .
+
+- Google Scholar
 
 - 21 Bischoff F. Bryson G. ( 1964 ). Carcinogenesis through solid state surfaces . Prog. Exp. Tumor Res. 5 , 85 – 133 . Google Scholar
 
+21
+
 Bischoff F. Bryson G. ( 1964 ). Carcinogenesis through solid state surfaces . Prog. Exp. Tumor Res. 5 , 85 – 133 .
+
+- Google Scholar
 
 - 22 Blackiston D. J. Levin M. ( 2013 ). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning . J. Exp. Biol. 216 , 1031 – 1040 . doi: 10.1242/jeb.074963 Pubmed Abstract CrossRef Google Scholar
 
+22
+
 Blackiston D. J. Levin M. ( 2013 ). Ectopic eyes outside the head in Xenopus tadpoles provide sensory data for light-mediated learning . J. Exp. Biol. 216 , 1031 – 1040 . doi: 10.1242/jeb.074963
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 23 Blackiston D. J. Vien K. Levin M. ( 2017 ). Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity . NPJ Regen. Med. 2 : 8 . doi: 10.1038/s41536-017-0012-5 Pubmed Abstract CrossRef Google Scholar
 
+23
+
 Blackiston D. J. Vien K. Levin M. ( 2017 ). Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity . NPJ Regen. Med. 2 : 8 . doi: 10.1038/s41536-017-0012-5
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 24 Blackwell K. T. ( 2006 ). Subcellular, cellular, and circuit mechanisms underlying classical conditioning in Hermissenda crassicornis . Anat. Rec. B New Anat. 289 , 25 – 37 . doi: 10.1002/ar.b.20090 Pubmed Abstract CrossRef Google Scholar
 
+24
+
 Blackwell K. T. ( 2006 ). Subcellular, cellular, and circuit mechanisms underlying classical conditioning in Hermissenda crassicornis . Anat. Rec. B New Anat. 289 , 25 – 37 . doi: 10.1002/ar.b.20090
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 25 Bohm J. Scherzer S. Krol E. Kreuzer I. Von Meyer K. Lorey C. et al . ( 2016 ). The Venus flytrap Dionaea muscipula counts prey-induced action potentials to induce sodium uptake . Curr. Biol. 26 , 286 – 295 . doi: 10.1016/j.cub.2015.11.057 Pubmed Abstract CrossRef Google Scholar
 
+25
+
 Bohm J. Scherzer S. Krol E. Kreuzer I. Von Meyer K. Lorey C. et al . ( 2016 ). The Venus flytrap Dionaea muscipula counts prey-induced action potentials to induce sodium uptake . Curr. Biol. 26 , 286 – 295 . doi: 10.1016/j.cub.2015.11.057
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 26 Boisseau R. P. Vogel D. Dussutour A. ( 2016 ). Habituation in non-neural organisms: evidence from slime moulds . Proc. Biol. Sci. 283 :pii: 20160446 . doi: 10.1098/rspb.2016.0446 CrossRef Google Scholar
+
+26
 
 Boisseau R. P. Vogel D. Dussutour A. ( 2016 ). Habituation in non-neural organisms: evidence from slime moulds . Proc. Biol. Sci. 283 :pii: 20160446 . doi: 10.1098/rspb.2016.0446
 
 - CrossRef
 
+- Google Scholar
+
 - 27 Bongard J. Zykov V. Lipson H. ( 2006 ). Resilient machines through continuous self-modeling . Science 314 , 1118 – 1121 . doi: 10.1126/science.1133687 Pubmed Abstract CrossRef Google Scholar
+
+27
 
 Bongard J. Zykov V. Lipson H. ( 2006 ). Resilient machines through continuous self-modeling . Science 314 , 1118 – 1121 . doi: 10.1126/science.1133687
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 28 Bouso J. C. Palhano-Fontes F. Rodriguez-Fornells A. Ribeiro S. Sanches R. Crippa J. A. et al . ( 2015 ). Long-term use of psychedelic drugs is associated with differences in brain structure and personality in humans . Eur. Neuropsychopharmacol. 25 , 483 – 492 . doi: 10.1016/j.euroneuro.2015.01.008 Pubmed Abstract CrossRef Google Scholar
 
+28
+
 Bouso J. C. Palhano-Fontes F. Rodriguez-Fornells A. Ribeiro S. Sanches R. Crippa J. A. et al . ( 2015 ). Long-term use of psychedelic drugs is associated with differences in brain structure and personality in humans . Eur. Neuropsychopharmacol. 25 , 483 – 492 . doi: 10.1016/j.euroneuro.2015.01.008
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 29 Boussard A. Delescluse J. Perez-Escudero A. Dussutour A. ( 2019 ). Memory inception and preservation in slime moulds: the quest for a common mechanism . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 374 : 20180368 . doi: 10.1098/rstb.2018.0368 CrossRef Google Scholar
+
+29
 
 Boussard A. Delescluse J. Perez-Escudero A. Dussutour A. ( 2019 ). Memory inception and preservation in slime moulds: the quest for a common mechanism . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 374 : 20180368 . doi: 10.1098/rstb.2018.0368
 
 - CrossRef
 
+- Google Scholar
+
 - 30 Brockes J. P. ( 1987 ). The nerve dependence of amphibian limb regeneration . J. Exp. Biol. 132 , 79 – 91 . PMID: Pubmed Abstract Google Scholar
+
+30
 
 Brockes J. P. ( 1987 ). The nerve dependence of amphibian limb regeneration . J. Exp. Biol. 132 , 79 – 91 . PMID:
 
+- Pubmed Abstract
+
+- Google Scholar
+
 - 31 Bronfman Z. Z. Ginsburg S. Jablonka E. ( 2016 ). The transition to minimal consciousness through the evolution of associative learning . Front. Psychol. 7 : 1954 . doi: 10.3389/fpsyg.2016.01954 Pubmed Abstract CrossRef Google Scholar
+
+31
 
 Bronfman Z. Z. Ginsburg S. Jablonka E. ( 2016 ). The transition to minimal consciousness through the evolution of associative learning . Front. Psychol. 7 : 1954 . doi: 10.3389/fpsyg.2016.01954
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 32 Buchanan J. W. ( 1922 ). The control of head formation in Planaria by means of anesthetics . Chicago, USA : Hull Zoological Laboratory, University of Chicago . Google Scholar
 
+32
+
 Buchanan J. W. ( 1922 ). The control of head formation in Planaria by means of anesthetics . Chicago, USA : Hull Zoological Laboratory, University of Chicago .
+
+- Google Scholar
 
 - 33 Bugaj L. J. O’donoghue G. P. Lim W. A. ( 2017 ). Interrogating cellular perception and decision making with optogenetic tools . J. Cell Biol. 216 , 25 – 28 . doi: 10.1083/jcb.201612094 Pubmed Abstract CrossRef Google Scholar
 
+33
+
 Bugaj L. J. O’donoghue G. P. Lim W. A. ( 2017 ). Interrogating cellular perception and decision making with optogenetic tools . J. Cell Biol. 216 , 25 – 28 . doi: 10.1083/jcb.201612094
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 34 Bugaj L. J. Sabnis A. J. Mitchell A. Garbarino J. E. Toettcher J. E. Bivona T. G. et al . ( 2018 ). Cancer mutations and targeted drugs can disrupt dynamic signal encoding by the Ras-Erk pathway . Science 361 : eaao3048 . doi: 10.1126/science.aao3048 Pubmed Abstract CrossRef Google Scholar
 
+34
+
 Bugaj L. J. Sabnis A. J. Mitchell A. Garbarino J. E. Toettcher J. E. Bivona T. G. et al . ( 2018 ). Cancer mutations and targeted drugs can disrupt dynamic signal encoding by the Ras-Erk pathway . Science 361 : eaao3048 . doi: 10.1126/science.aao3048
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 35 Bulcha J. T. Giese G. E. Ali M. Z. Lee Y. U. Walker M. D. Holdorf A. D. et al . ( 2019 ). A persistence detector for metabolic network rewiring in an animal . Cell Rep. 26 , 460 – 468 . doi: 10.1016/j.celrep.2018.12.064 Pubmed Abstract CrossRef Google Scholar
 
+35
+
 Bulcha J. T. Giese G. E. Ali M. Z. Lee Y. U. Walker M. D. Holdorf A. D. et al . ( 2019 ). A persistence detector for metabolic network rewiring in an animal . Cell Rep. 26 , 460 – 468 . doi: 10.1016/j.celrep.2018.12.064
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 36 Burkhardt P. ( 2015 ). The origin and evolution of synaptic proteins - choanoflagellates lead the way . J. Exp. Biol. 218 , 506 – 514 . doi: 10.1242/jeb.110247 Pubmed Abstract CrossRef Google Scholar
 
+36
+
 Burkhardt P. ( 2015 ). The origin and evolution of synaptic proteins - choanoflagellates lead the way . J. Exp. Biol. 218 , 506 – 514 . doi: 10.1242/jeb.110247
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 37 Bussey K. J. Cisneros L. H. Lineweaver C. H. Davies P. C. W. ( 2017 ). Ancestral gene regulatory networks drive cancer . Proc. Natl. Acad. Sci. USA 114 , 6160 – 6162 . doi: 10.1073/pnas.1706990114 Pubmed Abstract CrossRef Google Scholar
 
+37
+
 Bussey K. J. Cisneros L. H. Lineweaver C. H. Davies P. C. W. ( 2017 ). Ancestral gene regulatory networks drive cancer . Proc. Natl. Acad. Sci. USA 114 , 6160 – 6162 . doi: 10.1073/pnas.1706990114
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 38 Buznikov G. A. Shmukler Y. B. ( 1981 ). Possible role of “prenervous” neurotransmitters in cellular interactions of early embryogenesis: a hypothesis . Neurochem. Res. 6 , 55 – 68 . doi: 10.1007/BF00963906 Pubmed Abstract CrossRef Google Scholar
 
+38
+
 Buznikov G. A. Shmukler Y. B. ( 1981 ). Possible role of “prenervous” neurotransmitters in cellular interactions of early embryogenesis: a hypothesis . Neurochem. Res. 6 , 55 – 68 . doi: 10.1007/BF00963906
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 39 Calcagni G. ( 2018 ). The geometry of learning . J. Math. Psychol. 84 , 74 – 88 . doi: 10.1016/j.jmp.2018.03.007 CrossRef Google Scholar
+
+39
 
 Calcagni G. ( 2018 ). The geometry of learning . J. Math. Psychol. 84 , 74 – 88 . doi: 10.1016/j.jmp.2018.03.007
 
 - CrossRef
 
+- Google Scholar
+
 - 40 Cannon W. B. ( 1932 ). The wisdom of the body . New York : Norton . Google Scholar
+
+40
 
 Cannon W. B. ( 1932 ). The wisdom of the body . New York : Norton .
 
+- Google Scholar
+
 - 41 Carhart-Harris R. L. Muthukumaraswamy S. Roseman L. Kaelen M. Droog W. Murphy K. et al . ( 2016 ). Neural correlates of the LSD experience revealed by multimodal neuroimaging . Proc. Natl. Acad. Sci. USA 113 , 4853 – 4858 . doi: 10.1073/pnas.1518377113 Pubmed Abstract CrossRef Google Scholar
+
+41
 
 Carhart-Harris R. L. Muthukumaraswamy S. Roseman L. Kaelen M. Droog W. Murphy K. et al . ( 2016 ). Neural correlates of the LSD experience revealed by multimodal neuroimaging . Proc. Natl. Acad. Sci. USA 113 , 4853 – 4858 . doi: 10.1073/pnas.1518377113
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 42 Cenek M. ( 2011 ). Information processing in two-dimensional cellular automata . PhD thesis. Portland State University . Google Scholar
 
+42
+
 Cenek M. ( 2011 ). Information processing in two-dimensional cellular automata . PhD thesis. Portland State University .
+
+- Google Scholar
 
 - 43 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach . Bioelectrochemistry 123 , 45 – 61 . doi: 10.1016/j.bioelechem.2018.04.013 Pubmed Abstract CrossRef Google Scholar
 
+43
+
 Cervera J. Pietak A. Levin M. Mafe S. ( 2018 ). Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach . Bioelectrochemistry 123 , 45 – 61 . doi: 10.1016/j.bioelechem.2018.04.013
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 44 Chakravarthy S. V. Ghosh J. ( 1997 ). On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’ . Biol. Cybern. 76 , 207 – 215 . doi: 10.1007/s004220050333 Pubmed Abstract CrossRef Google Scholar
 
+44
+
 Chakravarthy S. V. Ghosh J. ( 1997 ). On Hebbian-like adaptation in heart muscle: a proposal for ‘cardiac memory’ . Biol. Cybern. 76 , 207 – 215 . doi: 10.1007/s004220050333
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 45 Chalmers D. ( 2013 ). Panpsychism and panprotopsychism . Amherst Lect. Philos. 8 . doi: 10.1093/acprof:oso/9780199359943.003.0002 CrossRef Google Scholar
+
+45
 
 Chalmers D. ( 2013 ). Panpsychism and panprotopsychism . Amherst Lect. Philos. 8 . doi: 10.1093/acprof:oso/9780199359943.003.0002
 
 - CrossRef
 
+- Google Scholar
+
 - 46 Cheney N. Clune J. Lipson H. ( 2014 ). Evolved electrophysiological soft robots . ALIFE 14 , 222 – 229 . doi: 10.7551/978-0-262-32621-6-ch037 CrossRef Google Scholar
+
+46
 
 Cheney N. Clune J. Lipson H. ( 2014 ). Evolved electrophysiological soft robots . ALIFE 14 , 222 – 229 . doi: 10.7551/978-0-262-32621-6-ch037
 
 - CrossRef
 
+- Google Scholar
+
 - 47 Chernet B. T. Adams D. S. Lobikin M. Levin M. ( 2016 ). Use of genetically encoded, light-gated ion translocators to control tumorigenesis . Oncotarget 7 , 19575 – 19588 . doi: 10.18632/oncotarget.8036 Pubmed Abstract CrossRef Google Scholar
+
+47
 
 Chernet B. T. Adams D. S. Lobikin M. Levin M. ( 2016 ). Use of genetically encoded, light-gated ion translocators to control tumorigenesis . Oncotarget 7 , 19575 – 19588 . doi: 10.18632/oncotarget.8036
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 48 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . doi: 10.3389/fphys.2014.00519 Pubmed Abstract CrossRef Google Scholar
 
+48
+
 Chernet B. T. Fields C. Levin M. ( 2015 ). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos . Front. Physiol. 5 : 519 . doi: 10.3389/fphys.2014.00519
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 49 Chernet B. Levin M. ( 2013a ). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer . J. Clin. Exp. Oncol. ( Suppl. 1 ), pii : S1-002 . doi: 10.4172/2324-9110.S1-002 CrossRef Google Scholar
+
+49
 
 Chernet B. Levin M. ( 2013a ). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer . J. Clin. Exp. Oncol. ( Suppl. 1 ), pii : S1-002 . doi: 10.4172/2324-9110.S1-002
 
 - CrossRef
 
+- Google Scholar
+
 - 50 Chernet B. T. Levin M. ( 2013b ). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model . Dis. Model. Mech. 6 , 595 – 607 . doi: 10.1242/dmm.010835 CrossRef Google Scholar
+
+50
 
 Chernet B. T. Levin M. ( 2013b ). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model . Dis. Model. Mech. 6 , 595 – 607 . doi: 10.1242/dmm.010835
 
 - CrossRef
 
+- Google Scholar
+
 - 51 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . doi: 10.18632/oncotarget.1935 Pubmed Abstract CrossRef Google Scholar
+
+51
 
 Chernet B. T. Levin M. ( 2014 ). Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range . Oncotarget 5 , 3287 – 3306 . doi: 10.18632/oncotarget.1935
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 52 Child C. M. ( 1915 ). Individuality in organisms . Chicago : University of Chicago Press . Google Scholar
 
+52
+
 Child C. M. ( 1915 ). Individuality in organisms . Chicago : University of Chicago Press .
+
+- Google Scholar
 
 - 53 Cook N. D. Carvalho G. B. Damasio A. ( 2014 ). From membrane excitability to metazoan psychology . Trends Neurosci. 37 , 698 – 705 . doi: 10.1016/j.tins.2014.07.011 Pubmed Abstract CrossRef Google Scholar
 
+53
+
 Cook N. D. Carvalho G. B. Damasio A. ( 2014 ). From membrane excitability to metazoan psychology . Trends Neurosci. 37 , 698 – 705 . doi: 10.1016/j.tins.2014.07.011
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 54 Couzin I. D. ( 2009 ). Collective cognition in animal groups . Trends Cogn. Sci. 13 , 36 – 43 . doi: 10.1016/j.tics.2008.10.002 CrossRef Google Scholar
+
+54
 
 Couzin I. D. ( 2009 ). Collective cognition in animal groups . Trends Cogn. Sci. 13 , 36 – 43 . doi: 10.1016/j.tics.2008.10.002
 
 - CrossRef
 
+- Google Scholar
+
 - 55 Cragg B. G. Temperley H. N. ( 1955 ). Memory: the analogy with ferromagnetic hysteresis . Brain 78 , 304 – 316 . doi: 10.1093/brain/78.2.304 Pubmed Abstract CrossRef Google Scholar
+
+55
 
 Cragg B. G. Temperley H. N. ( 1955 ). Memory: the analogy with ferromagnetic hysteresis . Brain 78 , 304 – 316 . doi: 10.1093/brain/78.2.304
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 56 Crutchfield J. P. Mitchell M. Das R. ( 1998 ). The evolutionary design of collective computation in cellular automata . arXiv e-prints [Preprint]. Available at: https://ui.adsabs.harvard.edu/abs/1998adap.org..9001C (Accessed September 01, 1998) . Google Scholar
 
+56
+
 Crutchfield J. P. Mitchell M. Das R. ( 1998 ). The evolutionary design of collective computation in cellular automata . arXiv e-prints [Preprint]. Available at: https://ui.adsabs.harvard.edu/abs/1998adap.org..9001C (Accessed September 01, 1998) .
+
+- Google Scholar
 
 - 57 Cudhea P. W. Brooks R. A. ( 1986 ). Coordinating multiple goals for a mobile robot, preprints of intelligent autonomous systems . Proceedings of the International Conference on Intelligent Autonomous Systems , 168 – 174 . Google Scholar
 
+57
+
 Cudhea P. W. Brooks R. A. ( 1986 ). Coordinating multiple goals for a mobile robot, preprints of intelligent autonomous systems . Proceedings of the International Conference on Intelligent Autonomous Systems , 168 – 174 .
+
+- Google Scholar
 
 - 58 Daniels B. C. Ellison C. J. Krakauer D. C. Flack J. C. ( 2016 ). Quantifying collectivity . Curr. Opin. Neurobiol. 37 , 106 – 113 . doi: 10.1016/j.conb.2016.01.012 Pubmed Abstract CrossRef Google Scholar
 
+58
+
 Daniels B. C. Ellison C. J. Krakauer D. C. Flack J. C. ( 2016 ). Quantifying collectivity . Curr. Opin. Neurobiol. 37 , 106 – 113 . doi: 10.1016/j.conb.2016.01.012
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 59 Davies P. C. W. Lineweaver C. H. ( 2011 ). Cancer tumors as Metazoa 1.0: tapping genes of ancient ancestors . Phys. Biol. 8 : 015001 . doi: 10.1088/1478-3975/8/1/015001 Pubmed Abstract CrossRef Google Scholar
 
+59
+
 Davies P. C. W. Lineweaver C. H. ( 2011 ). Cancer tumors as Metazoa 1.0: tapping genes of ancient ancestors . Phys. Biol. 8 : 015001 . doi: 10.1088/1478-3975/8/1/015001
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 60 Dawkins R. ( 1989 ). The selfish gene . New York : Oxford . Google Scholar
+
+60
 
 Dawkins R. ( 1989 ). The selfish gene . New York : Oxford .
 
+- Google Scholar
+
 - 61 De Berker A. O. Rutledge R. B. Mathys C. Marshall L. Cross G. F. Dolan R. J. et al . ( 2016 ). Computations of uncertainty mediate acute stress responses in humans . Nat. Commun. 7 : 10996 . doi: 10.1038/ncomms10996 CrossRef Google Scholar
+
+61
 
 De Berker A. O. Rutledge R. B. Mathys C. Marshall L. Cross G. F. Dolan R. J. et al . ( 2016 ). Computations of uncertainty mediate acute stress responses in humans . Nat. Commun. 7 : 10996 . doi: 10.1038/ncomms10996
 
 - CrossRef
 
+- Google Scholar
+
 - 62 Degregori J. Eldredge N. ( 2019 ). Parallel causation in oncogenic and anthropogenic degradation and extinction . Biol. Theory . doi: 10.1007/s13752-019-00331-9 CrossRef Google Scholar
+
+62
 
 Degregori J. Eldredge N. ( 2019 ). Parallel causation in oncogenic and anthropogenic degradation and extinction . Biol. Theory . doi: 10.1007/s13752-019-00331-9
 
 - CrossRef
 
+- Google Scholar
+
 - 63 Deisboeck T. S. Couzin I. D. ( 2009 ). Collective behavior in cancer cell populations . BioEssays 31 , 190 – 197 . doi: 10.1002/bies.200800084 Pubmed Abstract CrossRef Google Scholar
+
+63
 
 Deisboeck T. S. Couzin I. D. ( 2009 ). Collective behavior in cancer cell populations . BioEssays 31 , 190 – 197 . doi: 10.1002/bies.200800084
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 64 Dennett D. ( 1987 ). The intentional stance . Cambridge, Mass : MIT Press . Google Scholar
 
+64
+
 Dennett D. ( 1987 ). The intentional stance . Cambridge, Mass : MIT Press .
+
+- Google Scholar
 
 - 65 Dennett D. ( 1991 ). Consciousness explained . Boston : Little, Brown and Co. Google Scholar
 
+65
+
 Dennett D. ( 1991 ). Consciousness explained . Boston : Little, Brown and Co.
+
+- Google Scholar
 
 - 66 Dennett D. C. ( 2017 ). From bacteria to Bach and back: The evolution of minds . New York : W.W. Norton & Company . Google Scholar
 
+66
+
 Dennett D. C. ( 2017 ). From bacteria to Bach and back: The evolution of minds . New York : W.W. Norton & Company .
 
+- Google Scholar
+
 - 67 Dent E. W. ( 2017 ). Of microtubules and memory: implications for microtubule dynamics in dendrites and spines . Mol. Biol. Cell 28 , 1 – 8 . doi: 10.1091/mbc.E15-11-0769 CrossRef Google Scholar
+
+67
 
 Dent E. W. ( 2017 ). Of microtubules and memory: implications for microtubule dynamics in dendrites and spines . Mol. Biol. Cell 28 , 1 – 8 . doi: 10.1091/mbc.E15-11-0769
 
 - CrossRef
 
+- Google Scholar
+
 - 68 Dewan E. M. ( 1976 ). “ Consciousness as an emergent causal agent in the context of control system theory ” in Consciousness and the brain: A scientific and philosophical inquiry . eds. Globus G. M. G. Savodnik I. ( New York : Plenum Press ), 181 – 198 . Google Scholar
+
+68
 
 Dewan E. M. ( 1976 ). “ Consciousness as an emergent causal agent in the context of control system theory ” in Consciousness and the brain: A scientific and philosophical inquiry . eds. Globus G. M. G. Savodnik I. ( New York : Plenum Press ), 181 – 198 .
 
+- Google Scholar
+
 - 69 Dhar R. Sagesser R. Weikert C. Wagner A. ( 2013 ). Yeast adapts to a changing stressful environment by evolving cross-protection and anticipatory gene regulation . Mol. Biol. Evol. 30 , 573 – 588 . doi: 10.1093/molbev/mss253 Pubmed Abstract CrossRef Google Scholar
+
+69
 
 Dhar R. Sagesser R. Weikert C. Wagner A. ( 2013 ). Yeast adapts to a changing stressful environment by evolving cross-protection and anticipatory gene regulation . Mol. Biol. Evol. 30 , 573 – 588 . doi: 10.1093/molbev/mss253
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 70 Dingle K. Camargo C. Q. Louis A. A. ( 2018 ). Input-output maps are strongly biased towards simple outputs . Nat. Commun. 9 : 761 . doi: 10.1038/s41467-018-03101-6 Pubmed Abstract CrossRef Google Scholar
 
+70
+
 Dingle K. Camargo C. Q. Louis A. A. ( 2018 ). Input-output maps are strongly biased towards simple outputs . Nat. Commun. 9 : 761 . doi: 10.1038/s41467-018-03101-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 71 Durant F. Morokuma J. Fields C. Williams K. Adams D. S. Levin M. ( 2017 ). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients . Biophys. J. 112 , 2231 – 2243 . doi: 10.1016/j.bpj.2017.04.011 Pubmed Abstract CrossRef Google Scholar
 
+71
+
 Durant F. Morokuma J. Fields C. Williams K. Adams D. S. Levin M. ( 2017 ). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients . Biophys. J. 112 , 2231 – 2243 . doi: 10.1016/j.bpj.2017.04.011
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 72 Egeblad M. Nakasone E. S. Werb Z. ( 2010 ). Tumors as organs: complex tissues that interface with the entire organism . Dev. Cell 18 , 884 – 901 . doi: 10.1016/j.devcel.2010.05.012 Pubmed Abstract CrossRef Google Scholar
 
+72
+
 Egeblad M. Nakasone E. S. Werb Z. ( 2010 ). Tumors as organs: complex tissues that interface with the entire organism . Dev. Cell 18 , 884 – 901 . doi: 10.1016/j.devcel.2010.05.012
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 73 Eisenstein E. M. ( 1975 ). Aneural organisms in neurobiology . New York : Plenum Press . Google Scholar
+
+73
 
 Eisenstein E. M. ( 1975 ). Aneural organisms in neurobiology . New York : Plenum Press .
 
+- Google Scholar
+
 - 74 Elgart M. Snir O. Soen Y. ( 2015 ). Stress-mediated tuning of developmental robustness and plasticity in flies . Biochim. Biophys. Acta 1849 , 462 – 466 . doi: 10.1016/j.bbagrm.2014.08.004 CrossRef Google Scholar
+
+74
 
 Elgart M. Snir O. Soen Y. ( 2015 ). Stress-mediated tuning of developmental robustness and plasticity in flies . Biochim. Biophys. Acta 1849 , 462 – 466 . doi: 10.1016/j.bbagrm.2014.08.004
 
 - CrossRef
 
+- Google Scholar
+
 - 75 Elgart M. Stern S. Salton O. Gnainsky Y. Heifetz Y. Soen Y. ( 2016 ). Impact of gut microbiota on the fly's germ line . Nat. Commun. 7 : 11280 . doi: 10.1038/ncomms11280 Pubmed Abstract CrossRef Google Scholar
+
+75
 
 Elgart M. Stern S. Salton O. Gnainsky Y. Heifetz Y. Soen Y. ( 2016 ). Impact of gut microbiota on the fly's germ line . Nat. Commun. 7 : 11280 . doi: 10.1038/ncomms11280
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 76 Erkenbrack E. M. Maziarz J. D. Griffith O. W. Liang C. Chavan A. R. Nnamani M. C. et al . ( 2018 ). The mammalian decidual cell evolved from a cellular stress response . PLoS Biol. 16 : e2005594 . doi: 10.1371/journal.pbio.2005594 Pubmed Abstract CrossRef Google Scholar
 
+76
+
 Erkenbrack E. M. Maziarz J. D. Griffith O. W. Liang C. Chavan A. R. Nnamani M. C. et al . ( 2018 ). The mammalian decidual cell evolved from a cellular stress response . PLoS Biol. 16 : e2005594 . doi: 10.1371/journal.pbio.2005594
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 77 Fankhauser G. ( 1945 ). Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape . J. Exp. Zool. 100 , 445 – 455 . doi: 10.1002/jez.1401000310 Pubmed Abstract CrossRef Google Scholar
 
+77
+
 Fankhauser G. ( 1945 ). Maintenance of normal structure in heteroploid salamander larvae, through compensation of changes in cell size by adjustment of cell number and cell shape . J. Exp. Zool. 100 , 445 – 455 . doi: 10.1002/jez.1401000310
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 78 Farinella-Ferruzza N. ( 1956 ). The transformation of a tail into a limb after xenoplastic transformation . Experientia 15 , 304 – 305 . Google Scholar
 
+78
+
 Farinella-Ferruzza N. ( 1956 ). The transformation of a tail into a limb after xenoplastic transformation . Experientia 15 , 304 – 305 .
+
+- Google Scholar
 
 - 79 Faure-Fremiet E. ( 1953 ). Morphology of protozoa . Annu. Rev. Microbiol. 7 , 1 – 18 . doi: 10.1146/annurev.mi.07.100153.000245 Pubmed Abstract CrossRef Google Scholar
 
+79
+
 Faure-Fremiet E. ( 1953 ). Morphology of protozoa . Annu. Rev. Microbiol. 7 , 1 – 18 . doi: 10.1146/annurev.mi.07.100153.000245
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 80 Fields C. Bischof J. Levin M. ( 2019 ). Morphological coordination: Unifying neural and non-neural signaling . Physiology (in press). Google Scholar
 
+80
+
 Fields C. Bischof J. Levin M. ( 2019 ). Morphological coordination: Unifying neural and non-neural signaling . Physiology (in press).
+
+- Google Scholar
 
 - 81 Fields C. Levin M. ( 2019 ). Somatic multicellularity as a satisficing solution to the prediction-error minimization problem . Commun. Integrative Biol. 12 , 119 – 132 . doi: 10.1080/19420889.2019.1643666 Pubmed Abstract CrossRef Google Scholar
 
+81
+
 Fields C. Levin M. ( 2019 ). Somatic multicellularity as a satisficing solution to the prediction-error minimization problem . Commun. Integrative Biol. 12 , 119 – 132 . doi: 10.1080/19420889.2019.1643666
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 82 Flack J. C. ( 2012 ). Multiple time-scales and the developmental dynamics of social systems . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 367 , 1802 – 1810 . doi: 10.1098/rstb.2011.0214 CrossRef Google Scholar
+
+82
 
 Flack J. C. ( 2012 ). Multiple time-scales and the developmental dynamics of social systems . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 367 , 1802 – 1810 . doi: 10.1098/rstb.2011.0214
 
 - CrossRef
 
+- Google Scholar
+
 - 83 Flack J. C. ( 2017 ). Coarse-graining as a downward causation mechanism . Philos. Trans. A Math. Phys. Eng. Sci. 375 , pii : 20160338 . doi: 10.1098/rsta.2016.0338 CrossRef Google Scholar
+
+83
 
 Flack J. C. ( 2017 ). Coarse-graining as a downward causation mechanism . Philos. Trans. A Math. Phys. Eng. Sci. 375 , pii : 20160338 . doi: 10.1098/rsta.2016.0338
 
 - CrossRef
 
+- Google Scholar
+
 - 84 Flanagan O. ( 2011 ). The Bodhisattva's brain: Buddhism naturalized . Cambridge, MA : MIT Press . Google Scholar
+
+84
 
 Flanagan O. ( 2011 ). The Bodhisattva's brain: Buddhism naturalized . Cambridge, MA : MIT Press .
 
+- Google Scholar
+
 - 85 Ford B. J. ( 2017 ). Cellular intelligence: microphenomenology and the realities of being . Prog. Biophys. Mol. Biol. 131 , 273 – 287 . doi: 10.1016/j.pbiomolbio.2017.08.012 Pubmed Abstract CrossRef Google Scholar
+
+85
 
 Ford B. J. ( 2017 ). Cellular intelligence: microphenomenology and the realities of being . Prog. Biophys. Mol. Biol. 131 , 273 – 287 . doi: 10.1016/j.pbiomolbio.2017.08.012
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 86 Frankl V. E. Vance S. ( 2007 ). Man's search for meaning . Ashland, Or : Blackstone Audio . Google Scholar
 
+86
+
 Frankl V. E. Vance S. ( 2007 ). Man's search for meaning . Ashland, Or : Blackstone Audio .
+
+- Google Scholar
 
 - 87 Friston K. ( 2013 ). Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475 Pubmed Abstract CrossRef Google Scholar
 
+87
+
 Friston K. ( 2013 ). Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 88 Friston K. Ao P. ( 2012 ). Free energy, value, and attractors . Comput. Math. Methods Med. 2012 : 937860 . doi: 10.1155/2012/937860 Pubmed Abstract CrossRef Google Scholar
 
+88
+
 Friston K. Ao P. ( 2012 ). Free energy, value, and attractors . Comput. Math. Methods Med. 2012 : 937860 . doi: 10.1155/2012/937860
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 89 Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one’s place: a free-energy approach to pattern regulation . J. R. Soc. Interface 12 , pii : 20141383 . doi: 10.1098/rsif.2014.1383 Pubmed Abstract CrossRef Google Scholar
 
+89
+
 Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one’s place: a free-energy approach to pattern regulation . J. R. Soc. Interface 12 , pii : 20141383 . doi: 10.1098/rsif.2014.1383
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 90 Friston K. Samothrakis S. Montague R. ( 2012 ). Active inference and agency: optimal control without cost functions . Biol. Cybern. 106 , 523 – 541 . doi: 10.1007/s00422-012-0512-8 Pubmed Abstract CrossRef Google Scholar
 
+90
+
 Friston K. Samothrakis S. Montague R. ( 2012 ). Active inference and agency: optimal control without cost functions . Biol. Cybern. 106 , 523 – 541 . doi: 10.1007/s00422-012-0512-8
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 91 Funk R. ( 2013 ). Ion gradients in tissue and organ biology . Bio Systems 2 : 105 . doi: 10.4172/2329-6577.1000105 CrossRef Google Scholar
+
+91
 
 Funk R. ( 2013 ). Ion gradients in tissue and organ biology . Bio Systems 2 : 105 . doi: 10.4172/2329-6577.1000105
 
 - CrossRef
 
+- Google Scholar
+
 - 92 Gabalda-Sagarra M. Carey L. B. Garcia-Ojalvo J. ( 2018 ). Recurrence-based information processing in gene regulatory networks . Chaos 28 : 106313 . doi: 10.1063/1.5039861 Pubmed Abstract CrossRef Google Scholar
+
+92
 
 Gabalda-Sagarra M. Carey L. B. Garcia-Ojalvo J. ( 2018 ). Recurrence-based information processing in gene regulatory networks . Chaos 28 : 106313 . doi: 10.1063/1.5039861
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 93 Gabrilovich D. I. ( 2017 ). Myeloid-derived suppressor cells . Cancer Immunol. Res. 5 , 3 – 8 . doi: 10.1158/2326-6066.CIR-16-0297 Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Gabrilovich D. I. ( 2017 ). Myeloid-derived suppressor cells . Cancer Immunol. Res. 5 , 3 – 8 . doi: 10.1158/2326-6066.CIR-16-0297
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 94 Gagliano M. Abramson C. I. Depczynski M. ( 2018 ). Plants learn and remember: lets get used to it . Oecologia 186 , 29 – 31 . doi: 10.1007/s00442-017-4029-7 Pubmed Abstract CrossRef Google Scholar
 
+94
+
 Gagliano M. Abramson C. I. Depczynski M. ( 2018 ). Plants learn and remember: lets get used to it . Oecologia 186 , 29 – 31 . doi: 10.1007/s00442-017-4029-7
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 95 Gatenby R. A. Frieden B. R. ( 2017 ). Cellular information dynamics through transmembrane flow of ions . Sci. Rep. 7 : 15075 . doi: 10.1038/s41598-017-15182-2 Pubmed Abstract CrossRef Google Scholar
 
+95
+
 Gatenby R. A. Frieden B. R. ( 2017 ). Cellular information dynamics through transmembrane flow of ions . Sci. Rep. 7 : 15075 . doi: 10.1038/s41598-017-15182-2
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 96 Gilead M. Trope Y. Liberman N. ( 2019 ). Above and beyond the concrete: the diverse representational substrates of the predictive brain . Behav. Brain Sci. 18 , 1 – 63 . doi: 10.1017/S0140525X19002000 CrossRef Google Scholar
+
+96
 
 Gilead M. Trope Y. Liberman N. ( 2019 ). Above and beyond the concrete: the diverse representational substrates of the predictive brain . Behav. Brain Sci. 18 , 1 – 63 . doi: 10.1017/S0140525X19002000
 
 - CrossRef
 
+- Google Scholar
+
 - 97 Ginsburg S. Jablonka E. Zeligowski A. ( 2019 ). The evolution of the sensitive soul: Learning and the origins of consciousness . Cambridge, Massachusetts : The MIT Press . Google Scholar
+
+97
 
 Ginsburg S. Jablonka E. Zeligowski A. ( 2019 ). The evolution of the sensitive soul: Learning and the origins of consciousness . Cambridge, Massachusetts : The MIT Press .
 
+- Google Scholar
+
 - 98 Godfrey-Smith P. ( 2009 ). Darwinian populations and natural selection . Oxford : Oxford University Press . Google Scholar
+
+98
 
 Godfrey-Smith P. ( 2009 ). Darwinian populations and natural selection . Oxford : Oxford University Press .
 
+- Google Scholar
+
 - 99 Godfrey-Smith P. ( 2016 ). Individuality, subjectivity, and minimal cognition . Biol. Philos. 31 , 775 – 796 . doi: 10.1007/s10539-016-9543-1 CrossRef Google Scholar
+
+99
 
 Godfrey-Smith P. ( 2016 ). Individuality, subjectivity, and minimal cognition . Biol. Philos. 31 , 775 – 796 . doi: 10.1007/s10539-016-9543-1
 
 - CrossRef
 
+- Google Scholar
+
 - 100 Godfrey-Smith P. ( 2017 ). The subject as cause and effect of evolution . Interface Focus 7 : 20170022 . doi: 10.1098/rsfs.2017.0022 Pubmed Abstract CrossRef Google Scholar
+
+100
 
 Godfrey-Smith P. ( 2017 ). The subject as cause and effect of evolution . Interface Focus 7 : 20170022 . doi: 10.1098/rsfs.2017.0022
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 101 Goel P. Mehta A. ( 2013 ). Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response . PLoS One 8 : e70366 . doi: 10.1371/journal.pone.0070366 Pubmed Abstract CrossRef Google Scholar
 
+101
+
 Goel P. Mehta A. ( 2013 ). Learning theories reveal loss of pancreatic electrical connectivity in diabetes as an adaptive response . PLoS One 8 : e70366 . doi: 10.1371/journal.pone.0070366
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 102 Gogna R. Shee K. Moreno E. ( 2015 ). Cell competition during growth and regeneration . Annu. Rev. Genet. 49 , 697 – 718 . doi: 10.1146/annurev-genet-112414-055214 Pubmed Abstract CrossRef Google Scholar
 
+102
+
 Gogna R. Shee K. Moreno E. ( 2015 ). Cell competition during growth and regeneration . Annu. Rev. Genet. 49 , 697 – 718 . doi: 10.1146/annurev-genet-112414-055214
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 103 Gomes J. Urbano P. Christensen A. L. ( 2013 ). Evolution of swarm robotics systems with novelty search . Swarm Intell. 7 , 115 – 144 . doi: 10.1007/s11721-013-0081-z CrossRef Google Scholar
+
+103
 
 Gomes J. Urbano P. Christensen A. L. ( 2013 ). Evolution of swarm robotics systems with novelty search . Swarm Intell. 7 , 115 – 144 . doi: 10.1007/s11721-013-0081-z
 
 - CrossRef
 
+- Google Scholar
+
 - 104 Gordeeva A. V. Labas Y. A. Zvyagilskaya R. A. ( 2004 ). Apoptosis in unicellular organisms: mechanisms and evolution . Biochemistry 69 , 1055 – 1066 . doi: 10.1023/B:BIRY.0000046879.54211.ab Pubmed Abstract CrossRef Google Scholar
+
+104
 
 Gordeeva A. V. Labas Y. A. Zvyagilskaya R. A. ( 2004 ). Apoptosis in unicellular organisms: mechanisms and evolution . Biochemistry 69 , 1055 – 1066 . doi: 10.1023/B:BIRY.0000046879.54211.ab
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 105 Graham D. M. Andersen T. Sharek L. Uzer G. Rothenberg K. Hoffman B. D. et al . ( 2018 ). Enucleated cells reveal differential roles of the nucleus in cell migration, polarity, and mechanotransduction . J. Cell Biol. 217 , 895 – 914 . doi: 10.1083/jcb.201706097 Pubmed Abstract CrossRef Google Scholar
 
+105
+
 Graham D. M. Andersen T. Sharek L. Uzer G. Rothenberg K. Hoffman B. D. et al . ( 2018 ). Enucleated cells reveal differential roles of the nucleus in cell migration, polarity, and mechanotransduction . J. Cell Biol. 217 , 895 – 914 . doi: 10.1083/jcb.201706097
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 106 Gregg J. R. ( 1959 ). On deciding whether protistans are cells . Philos. Sci. 26 , 338 – 346 . doi: 10.1086/287688 CrossRef Google Scholar
+
+106
 
 Gregg J. R. ( 1959 ). On deciding whether protistans are cells . Philos. Sci. 26 , 338 – 346 . doi: 10.1086/287688
 
 - CrossRef
 
+- Google Scholar
+
 - 107 Gremiaux A. Yokawa K. Mancuso S. Baluska F. ( 2014 ). Plant anesthesia supports similarities between animals and plants: Claude Bernard’s forgotten studies . Plant Signal. Behav. 9 : e27886 . doi: 10.4161/psb.27886 Pubmed Abstract CrossRef Google Scholar
+
+107
 
 Gremiaux A. Yokawa K. Mancuso S. Baluska F. ( 2014 ). Plant anesthesia supports similarities between animals and plants: Claude Bernard’s forgotten studies . Plant Signal. Behav. 9 : e27886 . doi: 10.4161/psb.27886
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 108 Grossberg S. ( 1978 ). “ Communication, memory, and development ” in Progress in theoretical biology . eds. Rosen R. Snell F. ( New York : Academic Press ). Google Scholar
 
+108
+
 Grossberg S. ( 1978 ). “ Communication, memory, and development ” in Progress in theoretical biology . eds. Rosen R. Snell F. ( New York : Academic Press ).
+
+- Google Scholar
 
 - 109 Haig D. Dennett D. ( 2017 ). Haig’s ‘strange inversion of reasoning’ and Making sense: information interpreted as meaning [Preprint] . Avilable at: http://philsci-archive.pitt.edu/13259/ Google Scholar
 
+109
+
 Haig D. Dennett D. ( 2017 ). Haig’s ‘strange inversion of reasoning’ and Making sense: information interpreted as meaning [Preprint] . Avilable at: http://philsci-archive.pitt.edu/13259/
+
+- Google Scholar
 
 - 110 Heams T. ( 2012 ). Selection within organisms in the nineteenth century: Wilhelm Roux’s complex legacy . Prog. Biophys. Mol. Biol. 110 , 24 – 33 . doi: 10.1016/j.pbiomolbio.2012.04.004 Pubmed Abstract CrossRef Google Scholar
 
+110
+
 Heams T. ( 2012 ). Selection within organisms in the nineteenth century: Wilhelm Roux’s complex legacy . Prog. Biophys. Mol. Biol. 110 , 24 – 33 . doi: 10.1016/j.pbiomolbio.2012.04.004
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 111 Hernandez-Diaz S. Levin M. ( 2014 ). Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants . Reprod. Toxicol. 47 , 111 – 114 . doi: 10.1016/j.reprotox.2014.04.008 Pubmed Abstract CrossRef Google Scholar
 
+111
+
 Hernandez-Diaz S. Levin M. ( 2014 ). Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants . Reprod. Toxicol. 47 , 111 – 114 . doi: 10.1016/j.reprotox.2014.04.008
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 112 Herrera-Delgado E. Perez-Carrasco R. Briscoe J. Sollich P. ( 2018 ). Memory functions reveal structural properties of gene regulatory networks . PLoS Comput. Biol. 14 : e1006003 . doi: 10.1371/journal.pcbi.1006003 Pubmed Abstract CrossRef Google Scholar
 
+112
+
 Herrera-Delgado E. Perez-Carrasco R. Briscoe J. Sollich P. ( 2018 ). Memory functions reveal structural properties of gene regulatory networks . PLoS Comput. Biol. 14 : e1006003 . doi: 10.1371/journal.pcbi.1006003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 113 Herrera-Rincon C. Golding A. S. Moran K. M. Harrison C. Martyniuk C. J. Guay J. A. et al . ( 2018 ). Brief local application of progesterone via a wearable bioreactor induces long-term regenerative response in adult Xenopus hindlimb . Cell Rep. 25 , 1593 – 1609.e7 . doi: 10.1016/j.celrep.2018.10.010 Pubmed Abstract CrossRef Google Scholar
 
+113
+
 Herrera-Rincon C. Golding A. S. Moran K. M. Harrison C. Martyniuk C. J. Guay J. A. et al . ( 2018 ). Brief local application of progesterone via a wearable bioreactor induces long-term regenerative response in adult Xenopus hindlimb . Cell Rep. 25 , 1593 – 1609.e7 . doi: 10.1016/j.celrep.2018.10.010
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 114 Herrera-Rincon C. Levin M. ( 2018 ). Booting up the organism during development: pre-behavioral functions of the vertebrate brain in guiding body morphogenesis . Commun. Integr. Biol. 11 : e1433440 . doi: 10.1080/19420889.2018.1433440 CrossRef Google Scholar
+
+114
 
 Herrera-Rincon C. Levin M. ( 2018 ). Booting up the organism during development: pre-behavioral functions of the vertebrate brain in guiding body morphogenesis . Commun. Integr. Biol. 11 : e1433440 . doi: 10.1080/19420889.2018.1433440
 
 - CrossRef
 
+- Google Scholar
+
 - 115 Herrera-Rincon C. Pai V. P. Moran K. M. Lemire J. M. Levin M. ( 2017 ). The brain is required for normal muscle and nerve patterning during early Xenopus development . Nat. Commun. 8 : 587 . doi: 10.1038/s41467-017-00597-2 Pubmed Abstract CrossRef Google Scholar
+
+115
 
 Herrera-Rincon C. Pai V. P. Moran K. M. Lemire J. M. Levin M. ( 2017 ). The brain is required for normal muscle and nerve patterning during early Xenopus development . Nat. Commun. 8 : 587 . doi: 10.1038/s41467-017-00597-2
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 116 Hoel E. P. Albantakis L. Marshall W. Tononi G. ( 2016 ). Can the macro beat the micro? Integrated information across spatiotemporal scales . Neurosci. Conscious. 2016 : niw012 . doi: 10.1093/nc/niw012 Pubmed Abstract CrossRef Google Scholar
 
+116
+
 Hoel E. P. Albantakis L. Marshall W. Tononi G. ( 2016 ). Can the macro beat the micro? Integrated information across spatiotemporal scales . Neurosci. Conscious. 2016 : niw012 . doi: 10.1093/nc/niw012
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 117 Hoel E. P. Albantakis L. Tononi G. ( 2013 ). Quantifying causal emergence shows that macro can beat micro . Proc. Natl. Acad. Sci. USA 110 , 19790 – 19795 . doi: 10.1073/pnas.1314922110 Pubmed Abstract CrossRef Google Scholar
 
+117
+
 Hoel E. P. Albantakis L. Tononi G. ( 2013 ). Quantifying causal emergence shows that macro can beat micro . Proc. Natl. Acad. Sci. USA 110 , 19790 – 19795 . doi: 10.1073/pnas.1314922110
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 118 Hofstadter D. R. ( 1979 ). Godel, Escher, Bach: an eternal golden braid . New York : Basic Books . Google Scholar
 
+118
+
 Hofstadter D. R. ( 1979 ). Godel, Escher, Bach: an eternal golden braid . New York : Basic Books .
+
+- Google Scholar
 
 - 119 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al . ( 2017 ). Species-independent attraction to biofilms through electrical signaling . Cell 168 : e212 . doi: 10.1016/j.cell.2016.12.014 Pubmed Abstract CrossRef Google Scholar
 
+119
+
 Humphries J. Xiong L. Liu J. Prindle A. Yuan F. Arjes H. A. et al . ( 2017 ). Species-independent attraction to biofilms through electrical signaling . Cell 168 : e212 . doi: 10.1016/j.cell.2016.12.014
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 120 Hutchinson J. F. Sharp R. ( 2008 ). Karma, reincarnation, and medicine: Hindu perspectives on biomedical research . Genomic Med. 2 , 107 – 111 . doi: 10.1007/s11568-009-9079-4 Pubmed Abstract CrossRef Google Scholar
 
+120
+
 Hutchinson J. F. Sharp R. ( 2008 ). Karma, reincarnation, and medicine: Hindu perspectives on biomedical research . Genomic Med. 2 , 107 – 111 . doi: 10.1007/s11568-009-9079-4
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 121 Huxley T. H. ( 1852 ). “ Upon animal individuality ” in The scientific memoirs of Thomas Henri Huxley . eds. Foster M. Lankester W. R. ( London : Macmillan ), 146 – 151 . Google Scholar
 
+121
+
 Huxley T. H. ( 1852 ). “ Upon animal individuality ” in The scientific memoirs of Thomas Henri Huxley . eds. Foster M. Lankester W. R. ( London : Macmillan ), 146 – 151 .
+
+- Google Scholar
 
 - 122 Illmensee K. Mintz B. ( 1976 ). Totipotency and normal differentiation of single teratocarcinoma cells cloned by injection into blastocysts . Proc. Natl. Acad. Sci. USA 73 , 549 – 553 . Google Scholar
 
+122
+
 Illmensee K. Mintz B. ( 1976 ). Totipotency and normal differentiation of single teratocarcinoma cells cloned by injection into blastocysts . Proc. Natl. Acad. Sci. USA 73 , 549 – 553 .
+
+- Google Scholar
 
 - 123 Jaeger J. Irons D. Monk N. ( 2008 ). Regulative feedback in pattern formation: towards a general relativistic theory of positional information . Development 135 , 3175 – 3183 . doi: 10.1242/dev.018697 Pubmed Abstract CrossRef Google Scholar
 
+123
+
 Jaeger J. Irons D. Monk N. ( 2008 ). Regulative feedback in pattern formation: towards a general relativistic theory of positional information . Development 135 , 3175 – 3183 . doi: 10.1242/dev.018697
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 124 Jaeger J. Monk N. ( 2014 ). Bioattractors: dynamical systems theory and the evolution of regulatory processes . J. Physiol. 592 , 2267 – 2281 . doi: 10.1113/jphysiol.2014.272385 Pubmed Abstract CrossRef Google Scholar
 
+124
+
 Jaeger J. Monk N. ( 2014 ). Bioattractors: dynamical systems theory and the evolution of regulatory processes . J. Physiol. 592 , 2267 – 2281 . doi: 10.1113/jphysiol.2014.272385
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 125 Jayaram D. T. Luo Q. Thourson S. B. Finlay A. H. Payne C. K. ( 2017 ). Controlling the resting membrane potential of cells with conducting polymer microwires . Small 13 . doi: 10.1002/smll.201700789 Pubmed Abstract CrossRef Google Scholar
 
+125
+
 Jayaram D. T. Luo Q. Thourson S. B. Finlay A. H. Payne C. K. ( 2017 ). Controlling the resting membrane potential of cells with conducting polymer microwires . Small 13 . doi: 10.1002/smll.201700789
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 126 Jekely G. Keijzer F. Godfrey-Smith P. ( 2015 ). An option space for early neural evolution . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 370 : pii : 20150181 . doi: 10.1098/rstb.2015.0181 CrossRef Google Scholar
+
+126
 
 Jekely G. Keijzer F. Godfrey-Smith P. ( 2015 ). An option space for early neural evolution . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 370 : pii : 20150181 . doi: 10.1098/rstb.2015.0181
 
 - CrossRef
 
+- Google Scholar
+
 - 127 Josipovic Z. ( 2014 ). Neural correlates of nondual awareness in meditation . Ann. N. Y. Acad. Sci. 1307 , 9 – 18 . doi: 10.1111/nyas.12261 Pubmed Abstract CrossRef Google Scholar
+
+127
 
 Josipovic Z. ( 2014 ). Neural correlates of nondual awareness in meditation . Ann. N. Y. Acad. Sci. 1307 , 9 – 18 . doi: 10.1111/nyas.12261
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 128 Josipovic Z. ( 2019 ). Nondual awareness: consciousness-as-such as non-representational reflexivity . Prog. Brain Res. 244 , 273 – 298 . doi: 10.1016/bs.pbr.2018.10.021 CrossRef Google Scholar
+
+128
 
 Josipovic Z. ( 2019 ). Nondual awareness: consciousness-as-such as non-representational reflexivity . Prog. Brain Res. 244 , 273 – 298 . doi: 10.1016/bs.pbr.2018.10.021
 
 - CrossRef
 
+- Google Scholar
+
 - 129 Juel B. E. Comolatti R. Tononi G. Albantakis L. ( 2019 ). When is an action caused from within? Quantifying the causal chain leading to actions in simulated agents . arXiv e-prints [Preprint]. Available at: https://ui.adsabs.harvard.edu/abs/2019arXiv190402995J (Accessed April 01, 2019) . Google Scholar
+
+129
 
 Juel B. E. Comolatti R. Tononi G. Albantakis L. ( 2019 ). When is an action caused from within? Quantifying the causal chain leading to actions in simulated agents . arXiv e-prints [Preprint]. Available at: https://ui.adsabs.harvard.edu/abs/2019arXiv190402995J (Accessed April 01, 2019) .
 
+- Google Scholar
+
 - 130 Kasemeier-Kulesa J. C. Teddy J. M. Postovit L. M. Seftor E. A. Seftor R. E. Hendrix M. J. et al . ( 2008 ). Reprogramming multipotent tumor cells with the embryonic neural crest microenvironment . Dev. Dyn. 237 , 2657 – 2666 . doi: 10.1002/dvdy.21613 CrossRef Google Scholar
+
+130
 
 Kasemeier-Kulesa J. C. Teddy J. M. Postovit L. M. Seftor E. A. Seftor R. E. Hendrix M. J. et al . ( 2008 ). Reprogramming multipotent tumor cells with the embryonic neural crest microenvironment . Dev. Dyn. 237 , 2657 – 2666 . doi: 10.1002/dvdy.21613
 
 - CrossRef
 
+- Google Scholar
+
 - 131 Katz Y. ( 2018 ). Embodying probabilistic inference in biochemical circuits . ArXiv [Preprint]. eprint arXiv:1806.10161. Google Scholar
+
+131
 
 Katz Y. ( 2018 ). Embodying probabilistic inference in biochemical circuits . ArXiv [Preprint]. eprint arXiv:1806.10161.
 
+- Google Scholar
+
 - 132 Katz Y. Goodman N. D. Kersting K. Kemp C. Tenenbaum J. B. ( 2018 ). Modeling semantic cognition as logical dimensionality reduction . Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology . Google Scholar
+
+132
 
 Katz Y. Goodman N. D. Kersting K. Kemp C. Tenenbaum J. B. ( 2018 ). Modeling semantic cognition as logical dimensionality reduction . Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology .
 
+- Google Scholar
+
 - 133 Katz Y. Springer M. ( 2016 ). Probabilistic adaptation in changing microbial environments . PeerJ 4 : e2716 . doi: 10.7717/peerj.2716 Pubmed Abstract CrossRef Google Scholar
+
+133
 
 Katz Y. Springer M. ( 2016 ). Probabilistic adaptation in changing microbial environments . PeerJ 4 : e2716 . doi: 10.7717/peerj.2716
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 134 Kauffman S. A. ( 1993 ). The origins of order: Self organization and selection in evolution . New York : Oxford University Press . Google Scholar
 
+134
+
 Kauffman S. A. ( 1993 ). The origins of order: Self organization and selection in evolution . New York : Oxford University Press .
 
+- Google Scholar
+
 - 135 Keijzer F. Van Duijn M. Lyon P. ( 2013 ). What nervous systems do: early evolution, input-output, and the skin brain thesis . Adapt. Behav. 21 , 67 – 85 . doi: 10.1177/1059712312465330 CrossRef Google Scholar
+
+135
 
 Keijzer F. Van Duijn M. Lyon P. ( 2013 ). What nervous systems do: early evolution, input-output, and the skin brain thesis . Adapt. Behav. 21 , 67 – 85 . doi: 10.1177/1059712312465330
 
 - CrossRef
 
+- Google Scholar
+
 - 136 Kingsbury L. Huang S. Wang J. Gu K. Golshani P. Wu Y. E. et al . ( 2019 ). Correlated neural activity and encoding of behavior across brains of socially interacting animals . Cell 178 , 429 – 446 . doi: 10.1016/j.cell.2019.05.022 Pubmed Abstract CrossRef Google Scholar
+
+136
 
 Kingsbury L. Huang S. Wang J. Gu K. Golshani P. Wu Y. E. et al . ( 2019 ). Correlated neural activity and encoding of behavior across brains of socially interacting animals . Cell 178 , 429 – 446 . doi: 10.1016/j.cell.2019.05.022
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 137 Klein B. Hoel E. ( 2019 ). Uncertainty and causal emergence in complex networks . arXiv e-prints [Preprint]. Available: https://ui.adsabs.harvard.edu/abs/2019arXiv190703902K (Accessed July 01, 2019) . Google Scholar
 
+137
+
 Klein B. Hoel E. ( 2019 ). Uncertainty and causal emergence in complex networks . arXiv e-prints [Preprint]. Available: https://ui.adsabs.harvard.edu/abs/2019arXiv190703902K (Accessed July 01, 2019) .
+
+- Google Scholar
 
 - 138 Koch R. Kupczok A. Stucken K. Ilhan J. Hammerschmidt K. Dagan T. ( 2017 ). Plasticity first: molecular signatures of a complex morphological trait in filamentous cyanobacteria . BMC Evol. Biol. 17 : 209 . doi: 10.1186/s12862-017-1053-5 Pubmed Abstract CrossRef Google Scholar
 
+138
+
 Koch R. Kupczok A. Stucken K. Ilhan J. Hammerschmidt K. Dagan T. ( 2017 ). Plasticity first: molecular signatures of a complex morphological trait in filamentous cyanobacteria . BMC Evol. Biol. 17 : 209 . doi: 10.1186/s12862-017-1053-5
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 139 Kolchinsky A. Wolpert D. H. ( 2018 ). Semantic information, agency, and nonequilibrium statistical physics . arXiv. [Preprint] . Google Scholar
+
+139
 
 Kolchinsky A. Wolpert D. H. ( 2018 ). Semantic information, agency, and nonequilibrium statistical physics . arXiv. [Preprint] .
 
+- Google Scholar
+
 - 140 Koshland D. E. ( 1983 ). The bacterium as a model neuron . Trends Neurosci. 6 , 133 – 137 . doi: 10.1016/0166-2236(83)90066-8 CrossRef Google Scholar
+
+140
 
 Koshland D. E. ( 1983 ). The bacterium as a model neuron . Trends Neurosci. 6 , 133 – 137 . doi: 10.1016/0166-2236(83)90066-8
 
 - CrossRef
 
+- Google Scholar
+
 - 141 Kourilsky P. ( 2012 ). Selfish cellular networks and the evolution of complex organisms . C. R. Biol. 335 , 169 – 179 . doi: 10.1016/j.crvi.2012.01.003 Pubmed Abstract CrossRef Google Scholar
+
+141
 
 Kourilsky P. ( 2012 ). Selfish cellular networks and the evolution of complex organisms . C. R. Biol. 335 , 169 – 179 . doi: 10.1016/j.crvi.2012.01.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 142 Kouvaris K. Clune J. Kounios L. Brede M. Watson R. A. ( 2017 ). How evolution learns to generalise: using the principles of learning theory to understand the evolution of developmental organisation . PLoS Comput. Biol. 13 : e1005358 . doi: 10.1371/journal.pcbi.1005358 Pubmed Abstract CrossRef Google Scholar
 
+142
+
 Kouvaris K. Clune J. Kounios L. Brede M. Watson R. A. ( 2017 ). How evolution learns to generalise: using the principles of learning theory to understand the evolution of developmental organisation . PLoS Comput. Biol. 13 : e1005358 . doi: 10.1371/journal.pcbi.1005358
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 143 Krakauer D. Bertschinger N. Olbrich E. Ay N. Flack J. C. ( 2014 ). The information theory of individuality . ArXiv [Preprint]. eprint arXiv:1412.2447. Google Scholar
+
+143
 
 Krakauer D. Bertschinger N. Olbrich E. Ay N. Flack J. C. ( 2014 ). The information theory of individuality . ArXiv [Preprint]. eprint arXiv:1412.2447.
 
+- Google Scholar
+
 - 144 Kulesa P. M. Kasemeier-Kulesa J. C. Teddy J. M. Margaryan N. V. Seftor E. A. Seftor R. E. et al . ( 2006 ). Reprogramming metastatic melanoma cells to assume a neural crest cell-like phenotype in an embryonic microenvironment . Proc. Natl. Acad. Sci. USA 103 , 3752 – 3757 . doi: 10.1073/pnas.0506977103 CrossRef Google Scholar
+
+144
 
 Kulesa P. M. Kasemeier-Kulesa J. C. Teddy J. M. Margaryan N. V. Seftor E. A. Seftor R. E. et al . ( 2006 ). Reprogramming metastatic melanoma cells to assume a neural crest cell-like phenotype in an embryonic microenvironment . Proc. Natl. Acad. Sci. USA 103 , 3752 – 3757 . doi: 10.1073/pnas.0506977103
 
 - CrossRef
 
+- Google Scholar
+
 - 145 Kull K. ( 2000 ). Active motion, communicative aggregations, and the spatial closure of Umwelt . Ann. N. Y. Acad. Sci. 901 , 272 – 279 . doi: 10.1111/j.1749-6632.2000.tb06286.x Pubmed Abstract CrossRef Google Scholar
+
+145
 
 Kull K. ( 2000 ). Active motion, communicative aggregations, and the spatial closure of Umwelt . Ann. N. Y. Acad. Sci. 901 , 272 – 279 . doi: 10.1111/j.1749-6632.2000.tb06286.x
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 146 Langton C. G. ( 1995 ). Artificial life: An overview . Cambridge, Mass. : MIT Press . Google Scholar
 
+146
+
 Langton C. G. ( 1995 ). Artificial life: An overview . Cambridge, Mass. : MIT Press .
+
+- Google Scholar
 
 - 147 Lee D. D. Prindle A. Liu J. Suel G. M. ( 2017 ). SnapShot: electrochemical communication in biofilms . Cell 170 : e211 . doi: 10.1016/j.cell.2017.06.026 Pubmed Abstract CrossRef Google Scholar
 
+147
+
 Lee D. D. Prindle A. Liu J. Suel G. M. ( 2017 ). SnapShot: electrochemical communication in biofilms . Cell 170 : e211 . doi: 10.1016/j.cell.2017.06.026
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 148 Levin M. ( 2003 ). Motor protein control of ion flux is an early step in embryonic left-right asymmetry . BioEssays 25 , 1002 – 1010 . doi: 10.1002/bies.10339 Pubmed Abstract CrossRef Google Scholar
 
+148
+
 Levin M. ( 2003 ). Motor protein control of ion flux is an early step in embryonic left-right asymmetry . BioEssays 25 , 1002 – 1010 . doi: 10.1002/bies.10339
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 149 Levin M. ( 2006 ). Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry . Birth Defects Res. C Embryo Today 78 , 191 – 223 . doi: 10.1002/bdrc.20078 CrossRef Google Scholar
+
+149
 
 Levin M. ( 2006 ). Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry . Birth Defects Res. C Embryo Today 78 , 191 – 223 . doi: 10.1002/bdrc.20078
 
 - CrossRef
 
+- Google Scholar
+
 - 150 Levin M. ( 2011 ). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer . Regen. Med. 6 , 667 – 673 . doi: 10.2217/rme.11.69 Pubmed Abstract CrossRef Google Scholar
+
+150
 
 Levin M. ( 2011 ). The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine, developmental biology and cancer . Regen. Med. 6 , 667 – 673 . doi: 10.2217/rme.11.69
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 151 Levin M. ( 2012 ). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning . Bio Systems 109 , 243 – 261 . doi: 10.1016/j.biosystems.2012.04.005 Pubmed Abstract CrossRef Google Scholar
 
+151
+
 Levin M. ( 2012 ). Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning . Bio Systems 109 , 243 – 261 . doi: 10.1016/j.biosystems.2012.04.005
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 152 Levin M. ( 2014 ). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell 25 , 3835 – 3850 . doi: 10.1091/mbc.e13-12-0708 Pubmed Abstract CrossRef Google Scholar
 
+152
+
 Levin M. ( 2014 ). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell 25 , 3835 – 3850 . doi: 10.1091/mbc.e13-12-0708
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 153 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . doi: 10.1016/j.biosystems.2017.08.009 Pubmed Abstract CrossRef Google Scholar
 
+153
+
 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form . Biosystems 164 , 76 – 93 . doi: 10.1016/j.biosystems.2017.08.009
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 154 Levin M. Pezzulo G. Finkelstein J. M. ( 2017 ). Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form . Annu. Rev. Biomed. Eng. 19 , 353 – 387 . doi: 10.1146/annurev-bioeng-071114-040647 Pubmed Abstract CrossRef Google Scholar
 
+154
+
 Levin M. Pezzulo G. Finkelstein J. M. ( 2017 ). Endogenous bioelectric signaling networks: exploiting voltage gradients for control of growth and form . Annu. Rev. Biomed. Eng. 19 , 353 – 387 . doi: 10.1146/annurev-bioeng-071114-040647
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 155 Levin M. Pietak A. M. Bischof J. ( 2018 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches . Semin. Cell Dev. Biol. 87 , 125 – 144 . doi: 10.1016/j.semcdb.2018.04.003 CrossRef Google Scholar
+
+155
 
 Levin M. Pietak A. M. Bischof J. ( 2018 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches . Semin. Cell Dev. Biol. 87 , 125 – 144 . doi: 10.1016/j.semcdb.2018.04.003
 
 - CrossRef
 
+- Google Scholar
+
 - 156 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning . Cell 111 , 77 – 89 . doi: 10.1016/S0092-8674(02)00939-X Pubmed Abstract CrossRef Google Scholar
+
+156
 
 Levin M. Thorlin T. Robinson K. R. Nogi T. Mercola M. ( 2002 ). Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning . Cell 111 , 77 – 89 . doi: 10.1016/S0092-8674(02)00939-X
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 157 Liebeskind B. J. Hillis D. M. Zakon H. H. ( 2011 ). Evolution of sodium channels predates the origin of nervous systems in animals . Proc. Natl. Acad. Sci. USA 108 , 9154 – 9159 . doi: 10.1073/pnas.1106363108 CrossRef Google Scholar
+
+157
 
 Liebeskind B. J. Hillis D. M. Zakon H. H. ( 2011 ). Evolution of sodium channels predates the origin of nervous systems in animals . Proc. Natl. Acad. Sci. USA 108 , 9154 – 9159 . doi: 10.1073/pnas.1106363108
 
 - CrossRef
 
+- Google Scholar
+
 - 158 Liebeskind B. J. Hillis D. M. Zakon H. H. ( 2012 ). Phylogeny unites animal sodium leak channels with fungal calcium channels in an ancient, voltage-insensitive clade . Mol. Biol. Evol. 29 , 3613 – 3616 . doi: 10.1093/molbev/mss182 Pubmed Abstract CrossRef Google Scholar
+
+158
 
 Liebeskind B. J. Hillis D. M. Zakon H. H. ( 2012 ). Phylogeny unites animal sodium leak channels with fungal calcium channels in an ancient, voltage-insensitive clade . Mol. Biol. Evol. 29 , 3613 – 3616 . doi: 10.1093/molbev/mss182
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 159 Liu Z. Liu Y. Zhao B. Du L. Xia Z. Chen X. et al . ( 2012 ). The gap junction blocker carbenoxolone enhances propofol and sevoflurane-induced loss of consciousness . Neural Regen. Res. 7 , 492 – 495 . doi: 10.3969/j.issn.1673-5374.2012.07.002 Pubmed Abstract CrossRef Google Scholar
 
+159
+
 Liu Z. Liu Y. Zhao B. Du L. Xia Z. Chen X. et al . ( 2012 ). The gap junction blocker carbenoxolone enhances propofol and sevoflurane-induced loss of consciousness . Neural Regen. Res. 7 , 492 – 495 . doi: 10.3969/j.issn.1673-5374.2012.07.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 160 Liu J. Martinez-Corral R. Prindle A. Lee D. D. Larkin J. Gabalda-Sagarra M. et al . ( 2017 ). Coupling between distant biofilms and emergence of nutrient time-sharing . Science 356 , 638 – 642 . doi: 10.1126/science.aah4204 Pubmed Abstract CrossRef Google Scholar
 
+160
+
 Liu J. Martinez-Corral R. Prindle A. Lee D. D. Larkin J. Gabalda-Sagarra M. et al . ( 2017 ). Coupling between distant biofilms and emergence of nutrient time-sharing . Science 356 , 638 – 642 . doi: 10.1126/science.aah4204
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 161 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Phys. Biol. 9 : 065002 . doi: 10.1088/1478-3975/9/6/065002 Pubmed Abstract CrossRef Google Scholar
 
+161
+
 Lobikin M. Chernet B. Lobo D. Levin M. ( 2012 ). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Phys. Biol. 9 : 065002 . doi: 10.1088/1478-3975/9/6/065002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 162 Lobikin M. Lobo D. Blackiston D. J. Martyniuk C. J. Tkachenko E. Levin M. ( 2015 ). Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation . Sci. Signal. 8 : ra99 . doi: 10.1126/scisignal.aac6609 Pubmed Abstract CrossRef Google Scholar
 
+162
+
 Lobikin M. Lobo D. Blackiston D. J. Martyniuk C. J. Tkachenko E. Levin M. ( 2015 ). Serotonergic regulation of melanocyte conversion: a bioelectrically regulated network for stochastic all-or-none hyperpigmentation . Sci. Signal. 8 : ra99 . doi: 10.1126/scisignal.aac6609
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 163 Lobo D. Solano M. Bubenik G. A. Levin M. ( 2014 ). A linear-encoding model explains the variability of the target morphology in regeneration . J. R. Soc. Interface 11 : 20130918 . doi: 10.1098/rsif.2013.0918 Pubmed Abstract CrossRef Google Scholar
 
+163
+
 Lobo D. Solano M. Bubenik G. A. Levin M. ( 2014 ). A linear-encoding model explains the variability of the target morphology in regeneration . J. R. Soc. Interface 11 : 20130918 . doi: 10.1098/rsif.2013.0918
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 164 Loeb J. ( 1916 ). The organism as a whole from a physiochemical viewpoint . New York : Putnam . Google Scholar
 
+164
+
 Loeb J. ( 1916 ). The organism as a whole from a physiochemical viewpoint . New York : Putnam .
+
+- Google Scholar
 
 - 165 Loeb J. ( 1937 ). The biological basis of individuality . Science 86 , 1 – 5 . doi: 10.1126/science.86.2218.1 Pubmed Abstract CrossRef Google Scholar
 
+165
+
 Loeb J. ( 1937 ). The biological basis of individuality . Science 86 , 1 – 5 . doi: 10.1126/science.86.2218.1
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 166 Lopez Garcia De Lomana A. Kaur A. Turkarslan S. Beer K. D. Mast F. D. Smith J. J. et al . ( 2017 ). Adaptive prediction emerges over short evolutionary time scales . Genome Biol. Evol. 9 , 1616 – 1623 . doi: 10.1093/gbe/evx116 Pubmed Abstract CrossRef Google Scholar
 
+166
+
 Lopez Garcia De Lomana A. Kaur A. Turkarslan S. Beer K. D. Mast F. D. Smith J. J. et al . ( 2017 ). Adaptive prediction emerges over short evolutionary time scales . Genome Biol. Evol. 9 , 1616 – 1623 . doi: 10.1093/gbe/evx116
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 167 Luisi P. L. ( 2014 ). The minimal autopoietic unit . Orig. Life Evol. Biosph. 44 , 335 – 338 . doi: 10.1007/s11084-014-9388-z Pubmed Abstract CrossRef Google Scholar
 
+167
+
 Luisi P. L. ( 2014 ). The minimal autopoietic unit . Orig. Life Evol. Biosph. 44 , 335 – 338 . doi: 10.1007/s11084-014-9388-z
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 168 Lyon P. ( 2006 ). The biogenic approach to cognition . Cogn. Process. 7 , 11 – 29 . doi: 10.1007/s10339-005-0016-8 Pubmed Abstract CrossRef Google Scholar
 
+168
+
 Lyon P. ( 2006 ). The biogenic approach to cognition . Cogn. Process. 7 , 11 – 29 . doi: 10.1007/s10339-005-0016-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 169 Lyon P. ( 2015 ). The cognitive cell: bacterial behavior reconsidered . Front. Microbiol. 6 : 264 . doi: 10.3389/fmicb.2015.00264 Pubmed Abstract CrossRef Google Scholar
 
+169
+
 Lyon P. ( 2015 ). The cognitive cell: bacterial behavior reconsidered . Front. Microbiol. 6 : 264 . doi: 10.3389/fmicb.2015.00264
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 170 Maier L. Pruteanu M. Kuhn M. Zeller G. Telzerow A. Anderson E. E. et al . ( 2018 ). Extensive impact of non-antibiotic drugs on human gut bacteria . Nature 555 , 623 – 628 . doi: 10.1038/nature25979 Pubmed Abstract CrossRef Google Scholar
 
+170
+
 Maier L. Pruteanu M. Kuhn M. Zeller G. Telzerow A. Anderson E. E. et al . ( 2018 ). Extensive impact of non-antibiotic drugs on human gut bacteria . Nature 555 , 623 – 628 . doi: 10.1038/nature25979
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 171 Man K. Damasio A. ( 2019 ). Homeostasis and soft robotics in the design of feeling machines . Nat. Machine Intell. 1 , 446 – 452 . doi: 10.1038/s42256-019-0103-7 CrossRef Google Scholar
+
+171
 
 Man K. Damasio A. ( 2019 ). Homeostasis and soft robotics in the design of feeling machines . Nat. Machine Intell. 1 , 446 – 452 . doi: 10.1038/s42256-019-0103-7
 
 - CrossRef
 
+- Google Scholar
+
 - 172 Mantz J. Cordier J. Giaume C. ( 1993 ). Effects of general anesthetics on intercellular communications mediated by gap junctions between astrocytes in primary culture . Anesthesiology 78 , 892 – 901 . doi: 10.1097/00000542-199305000-00014 Pubmed Abstract CrossRef Google Scholar
+
+172
 
 Mantz J. Cordier J. Giaume C. ( 1993 ). Effects of general anesthetics on intercellular communications mediated by gap junctions between astrocytes in primary culture . Anesthesiology 78 , 892 – 901 . doi: 10.1097/00000542-199305000-00014
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 173 Mar R. A. Kelley W. M. Heatherton T. F. Macrae C. N. ( 2007 ). Detecting agency from the biological motion of veridical vs animated agents . Soc. Cogn. Affect. Neurosci. 2 , 199 – 205 . doi: 10.1093/scan/nsm011 Pubmed Abstract CrossRef Google Scholar
 
+173
+
 Mar R. A. Kelley W. M. Heatherton T. F. Macrae C. N. ( 2007 ). Detecting agency from the biological motion of veridical vs animated agents . Soc. Cogn. Affect. Neurosci. 2 , 199 – 205 . doi: 10.1093/scan/nsm011
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 174 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form . Dev. Neurobiol. 77 , 643 – 673 . doi: 10.1002/dneu.22405 Pubmed Abstract CrossRef Google Scholar
 
+174
+
 Mathews J. Levin M. ( 2017 ). Gap junctional signaling in pattern regulation: physiological network connectivity instructs growth and form . Dev. Neurobiol. 77 , 643 – 673 . doi: 10.1002/dneu.22405
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 175 Mathews J. Levin M. ( 2018 ). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . doi: 10.1016/j.copbio.2018.03.008 Pubmed Abstract CrossRef Google Scholar
 
+175
+
 Mathews J. Levin M. ( 2018 ). The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering . Curr. Opin. Biotechnol. 52 , 134 – 144 . doi: 10.1016/j.copbio.2018.03.008
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 176 Maturana H. R. Varela F. J. ( 1980 ). Autopoiesis and cognition: The realization of the living . Dordrecht, Holland, Boston : D. Reidel Pub. Co. Google Scholar
 
+176
+
 Maturana H. R. Varela F. J. ( 1980 ). Autopoiesis and cognition: The realization of the living . Dordrecht, Holland, Boston : D. Reidel Pub. Co.
+
+- Google Scholar
 
 - 177 Maynard Smith J. Szathmáry E. ( 1995 ). The major transitions in evolution . Oxford, New York : W.H. Freeman Spektrum . Google Scholar
 
+177
+
 Maynard Smith J. Szathmáry E. ( 1995 ). The major transitions in evolution . Oxford, New York : W.H. Freeman Spektrum .
+
+- Google Scholar
 
 - 178 McCulloch W. S. ( 1951 ). “ Why the mind is in the head? ” in Cerebral mechanisms in behavior: The Hixon symposium . ed. Jeffress L. A. ( New York : Wiley ), 42 – 81 . Google Scholar
 
+178
+
 McCulloch W. S. ( 1951 ). “ Why the mind is in the head? ” in Cerebral mechanisms in behavior: The Hixon symposium . ed. Jeffress L. A. ( New York : Wiley ), 42 – 81 .
+
+- Google Scholar
 
 - 179 Mcgregor S. Vasas V. Husbands P. Fernando C. ( 2012 ). Evolution of associative learning in chemical networks . PLoS Comput. Biol. 8 : e1002739 . doi: 10.1371/journal.pcbi.1002739 Pubmed Abstract CrossRef Google Scholar
 
+179
+
 Mcgregor S. Vasas V. Husbands P. Fernando C. ( 2012 ). Evolution of associative learning in chemical networks . PLoS Comput. Biol. 8 : e1002739 . doi: 10.1371/journal.pcbi.1002739
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 180 Mclaughlin K. A. Levin M. ( 2018 ). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form . Dev. Biol. 433 , 177 – 189 . doi: 10.1016/j.ydbio.2017.08.032 Pubmed Abstract CrossRef Google Scholar
 
+180
+
 Mclaughlin K. A. Levin M. ( 2018 ). Bioelectric signaling in regeneration: mechanisms of ionic controls of growth and form . Dev. Biol. 433 , 177 – 189 . doi: 10.1016/j.ydbio.2017.08.032
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 181 McShea D. W. ( 2012 ). Upper-directed systems: a new approach to teleology in biology . Biol. Philos. 27 , 663 – 684 . doi: 10.1007/s10539-012-9326-2 CrossRef Google Scholar
+
+181
 
 McShea D. W. ( 2012 ). Upper-directed systems: a new approach to teleology in biology . Biol. Philos. 27 , 663 – 684 . doi: 10.1007/s10539-012-9326-2
 
 - CrossRef
 
+- Google Scholar
+
 - 182 McShea D. W. ( 2013 ). Machine wanting . Stud. Hist. Phil. Biol. Biomed. Sci. 44 , 679 – 687 . doi: 10.1016/j.shpsc.2013.05.015 CrossRef Google Scholar
+
+182
 
 McShea D. W. ( 2013 ). Machine wanting . Stud. Hist. Phil. Biol. Biomed. Sci. 44 , 679 – 687 . doi: 10.1016/j.shpsc.2013.05.015
 
 - CrossRef
 
+- Google Scholar
+
 - 183 McShea D. W. ( 2016 ). Freedom and purpose in biology . Stud. Hist. Phil. Biol. Biomed. Sci. 58 , 64 – 72 . doi: 10.1016/j.shpsc.2015.12.002 CrossRef Google Scholar
+
+183
 
 McShea D. W. ( 2016 ). Freedom and purpose in biology . Stud. Hist. Phil. Biol. Biomed. Sci. 58 , 64 – 72 . doi: 10.1016/j.shpsc.2015.12.002
 
 - CrossRef
 
+- Google Scholar
+
 - 184 Michod R. E. ( 2007 ). Evolution of individuality during the transition from unicellular to multicellular life . Proc. Natl. Acad. Sci. USA 104 ( Suppl. 1 ), 8613 – 8618 . doi: 10.1073/pnas.0701489104 CrossRef Google Scholar
+
+184
 
 Michod R. E. ( 2007 ). Evolution of individuality during the transition from unicellular to multicellular life . Proc. Natl. Acad. Sci. USA 104 ( Suppl. 1 ), 8613 – 8618 . doi: 10.1073/pnas.0701489104
 
 - CrossRef
 
+- Google Scholar
+
 - 185 Miller G. A. Galanter E. Pribram K. H. ( 1960 ). Plans and the structure of behavior . New York : Holt, Rinehart and Winston . Google Scholar
+
+185
 
 Miller G. A. Galanter E. Pribram K. H. ( 1960 ). Plans and the structure of behavior . New York : Holt, Rinehart and Winston .
 
+- Google Scholar
+
 - 186 Miller W. B. Jr. Torday J. S. Baluska F. ( 2018 ). Biological evolution as defense of ‘self’ . Prog. Biophys. Mol. Biol. 142 , 54 – 74 . doi: 10.1016/j.pbiomolbio.2018.10.002 CrossRef Google Scholar
+
+186
 
 Miller W. B. Jr. Torday J. S. Baluska F. ( 2018 ). Biological evolution as defense of ‘self’ . Prog. Biophys. Mol. Biol. 142 , 54 – 74 . doi: 10.1016/j.pbiomolbio.2018.10.002
 
 - CrossRef
 
+- Google Scholar
+
 - 187 Mintz B. Illmensee K. ( 1975 ). Normal genetically mosaic mice produced from malignant teratocarcinoma cells . Proc. Natl. Acad. Sci. USA 72 , 3585 – 3589 . Google Scholar
+
+187
 
 Mintz B. Illmensee K. ( 1975 ). Normal genetically mosaic mice produced from malignant teratocarcinoma cells . Proc. Natl. Acad. Sci. USA 72 , 3585 – 3589 .
 
+- Google Scholar
+
 - 188 Mitchell A. Lim W. ( 2016 ). Cellular perception and misperception: internal models for decision-making shaped by evolutionary experience . BioEssays 38 , 845 – 849 . doi: 10.1002/bies.201600090 Pubmed Abstract CrossRef Google Scholar
+
+188
 
 Mitchell A. Lim W. ( 2016 ). Cellular perception and misperception: internal models for decision-making shaped by evolutionary experience . BioEssays 38 , 845 – 849 . doi: 10.1002/bies.201600090
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 189 Molnar-Szakacs I. Uddin L. Q. ( 2013 ). Self-processing and the default mode network: interactions with the mirror neuron system . Front. Hum. Neurosci. 7 : 571 . doi: 10.3389/fnhum.2013.00571 Pubmed Abstract CrossRef Google Scholar
 
+189
+
 Molnar-Szakacs I. Uddin L. Q. ( 2013 ). Self-processing and the default mode network: interactions with the mirror neuron system . Front. Hum. Neurosci. 7 : 571 . doi: 10.3389/fnhum.2013.00571
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 190 Moore D. Walker S. I. Levin M. ( 2017 ). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem . Conver. Sci. Phys. Oncol. 3 : 043001 . doi: 10.1088/2057-1739/aa8548 CrossRef Google Scholar
+
+190
 
 Moore D. Walker S. I. Levin M. ( 2017 ). Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem . Conver. Sci. Phys. Oncol. 3 : 043001 . doi: 10.1088/2057-1739/aa8548
 
 - CrossRef
 
+- Google Scholar
+
 - 191 Morgan T. H. ( 1901 ). Regeneration of proportionate structures in Stentor . Biol. Bull. 2 , 311 – 328 . doi: 10.2307/1535709 CrossRef Google Scholar
+
+191
 
 Morgan T. H. ( 1901 ). Regeneration of proportionate structures in Stentor . Biol. Bull. 2 , 311 – 328 . doi: 10.2307/1535709
 
 - CrossRef
 
+- Google Scholar
+
 - 192 Morimoto B. H. Koshland D. E. J. ( 1991 ). Short-term and long-term memory in single cells . FASEB J. 5 , 2061 – 2067 . doi: 10.1096/fasebj.5.7.2010059 Pubmed Abstract CrossRef Google Scholar
+
+192
 
 Morimoto B. H. Koshland D. E. J. ( 1991 ). Short-term and long-term memory in single cells . FASEB J. 5 , 2061 – 2067 . doi: 10.1096/fasebj.5.7.2010059
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 193 Mossbridge J. Tressoldi P. Utts J. ( 2012 ). Predictive physiological anticipation preceding seemingly unpredictable stimuli: a meta-analysis . Front. Psychol. 3 : 390 . doi: 10.3389/fpsyg.2012.00390 Pubmed Abstract CrossRef Google Scholar
 
+193
+
 Mossbridge J. Tressoldi P. Utts J. ( 2012 ). Predictive physiological anticipation preceding seemingly unpredictable stimuli: a meta-analysis . Front. Psychol. 3 : 390 . doi: 10.3389/fpsyg.2012.00390
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 194 Murase K. Asakura T. ( 2003 ). Dynamic systems approach for embodiment and sociality: From ecological psychology to robotics . Adelaide : Advanced Knowledge International . Google Scholar
 
+194
+
 Murase K. Asakura T. ( 2003 ). Dynamic systems approach for embodiment and sociality: From ecological psychology to robotics . Adelaide : Advanced Knowledge International .
+
+- Google Scholar
 
 - 195 Murray R. J. Debbane M. Fox P. T. Bzdok D. Eickhoff S. B. ( 2015 ). Functional connectivity mapping of regions associated with self- and other-processing . Hum. Brain Mapp. 36 , 1304 – 1324 . doi: 10.1002/hbm.22703 Pubmed Abstract CrossRef Google Scholar
 
+195
+
 Murray R. J. Debbane M. Fox P. T. Bzdok D. Eickhoff S. B. ( 2015 ). Functional connectivity mapping of regions associated with self- and other-processing . Hum. Brain Mapp. 36 , 1304 – 1324 . doi: 10.1002/hbm.22703
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 196 Nagel E. ( 1979 ). Teleology revisited and other essays in the philosophy and history of science . New York : Columbia University Press . Google Scholar
 
+196
+
 Nagel E. ( 1979 ). Teleology revisited and other essays in the philosophy and history of science . New York : Columbia University Press .
+
+- Google Scholar
 
 - 197 Nilius B. Honore E. ( 2012 ). Sensing pressure with ion channels . Trends Neurosci. 35 , 477 – 486 . doi: 10.1016/j.tins.2012.04.002 Pubmed Abstract CrossRef Google Scholar
 
+197
+
 Nilius B. Honore E. ( 2012 ). Sensing pressure with ion channels . Trends Neurosci. 35 , 477 – 486 . doi: 10.1016/j.tins.2012.04.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 198 Novák B. Bentrup F. W. ( 1972 ). An electrophysiological study of regeneration in Acetabularia mediterranea . Planta 108 , 227 – 244 . doi: 10.1007/BF00384111 Pubmed Abstract CrossRef Google Scholar
 
+198
+
 Novák B. Bentrup F. W. ( 1972 ). An electrophysiological study of regeneration in Acetabularia mediterranea . Planta 108 , 227 – 244 . doi: 10.1007/BF00384111
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 199 Oizumi M. Tsuchiya N. Amari S. I. ( 2016 ). Unified framework for information integration based on information geometry . Proc. Natl. Acad. Sci. USA 113 , 14817 – 14822 . doi: 10.1073/pnas.1603583113 Pubmed Abstract CrossRef Google Scholar
 
+199
+
 Oizumi M. Tsuchiya N. Amari S. I. ( 2016 ). Unified framework for information integration based on information geometry . Proc. Natl. Acad. Sci. USA 113 , 14817 – 14822 . doi: 10.1073/pnas.1603583113
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 200 Oppenheimer B. S. Oppenheimer E. T. Stout A. P. Danishefsky I. ( 1953 ). Malignant tumors resulting from embedding plastics in rodents . Science 118 , 305 – 306 . doi: 10.1126/science.118.3063.305 Pubmed Abstract CrossRef Google Scholar
 
+200
+
 Oppenheimer B. S. Oppenheimer E. T. Stout A. P. Danishefsky I. ( 1953 ). Malignant tumors resulting from embedding plastics in rodents . Science 118 , 305 – 306 . doi: 10.1126/science.118.3063.305
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 201 Oviedo N. J. Beane W. S. ( 2009 ). Regeneration: the origin of cancer or a possible cure? Semin. Cell Dev. Biol. 20 , 557 – 564 . doi: 10.1016/j.semcdb.2009.04.005 Pubmed Abstract CrossRef Google Scholar
 
+201
+
 Oviedo N. J. Beane W. S. ( 2009 ). Regeneration: the origin of cancer or a possible cure? Semin. Cell Dev. Biol. 20 , 557 – 564 . doi: 10.1016/j.semcdb.2009.04.005
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 202 Oviedo N. J. Morokuma J. Walentek P. Kema I. P. Gu M. B. Ahn J. M. et al . ( 2010 ). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 , 188 – 199 . doi: 10.1016/j.ydbio.2009.12.012 Pubmed Abstract CrossRef Google Scholar
 
+202
+
 Oviedo N. J. Morokuma J. Walentek P. Kema I. P. Gu M. B. Ahn J. M. et al . ( 2010 ). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration . Dev. Biol. 339 , 188 – 199 . doi: 10.1016/j.ydbio.2009.12.012
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 203 Pai V. P. Aw S. Shomrat T. Lemire J. M. Levin M. ( 2012 ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . doi: 10.1242/dev.073759 CrossRef Google Scholar
+
+203
 
 Pai V. P. Aw S. Shomrat T. Lemire J. M. Levin M. ( 2012 ). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development 139 , 313 – 323 . doi: 10.1242/dev.073759
 
 - CrossRef
 
+- Google Scholar
+
 - 204 Pais-Vieira M. Lebedev M. Kunicki C. Wang J. Nicolelis M. A. ( 2013 ). A brain-to-brain interface for real-time sharing of sensorimotor information . Sci. Rep. 3 : 1319 . doi: 10.1038/srep01319 Pubmed Abstract CrossRef Google Scholar
+
+204
 
 Pais-Vieira M. Lebedev M. Kunicki C. Wang J. Nicolelis M. A. ( 2013 ). A brain-to-brain interface for real-time sharing of sensorimotor information . Sci. Rep. 3 : 1319 . doi: 10.1038/srep01319
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 205 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling . Proc. Natl. Acad. Sci. USA 106 , 14855 – 14860 . doi: 10.1073/pnas.0901923106 CrossRef Google Scholar
+
+205
 
 Palacios-Prado N. Bukauskas F. F. ( 2009 ). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling . Proc. Natl. Acad. Sci. USA 106 , 14855 – 14860 . doi: 10.1073/pnas.0901923106
 
 - CrossRef
 
+- Google Scholar
+
 - 206 Palanivelu R. Preuss D. ( 2000 ). Pollen tube targeting and axon guidance: parallels in tip growth mechanisms . Trends Cell Biol. 10 , 517 – 524 . doi: 10.1016/S0962-8924(00)01849-3 Pubmed Abstract CrossRef Google Scholar
+
+206
 
 Palanivelu R. Preuss D. ( 2000 ). Pollen tube targeting and axon guidance: parallels in tip growth mechanisms . Trends Cell Biol. 10 , 517 – 524 . doi: 10.1016/S0962-8924(00)01849-3
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 207 Paul C. D. Shea D. J. Mahoney M. R. Chai A. Laney V. Hung W. C. et al . ( 2016 ). Interplay of the physical microenvironment, contact guidance, and intracellular signaling in cell decision making . FASEB J. 30 , 2161 – 2170 . doi: 10.1096/fj.201500199R Pubmed Abstract CrossRef Google Scholar
 
+207
+
 Paul C. D. Shea D. J. Mahoney M. R. Chai A. Laney V. Hung W. C. et al . ( 2016 ). Interplay of the physical microenvironment, contact guidance, and intracellular signaling in cell decision making . FASEB J. 30 , 2161 – 2170 . doi: 10.1096/fj.201500199R
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 208 Perkins M. L. Benzinger D. Arcak M. Khammash M. ( 2019 ). Cell-in-the-loop pattern formation with optogenetically emulated cell-to-cell signaling . 679597. bioRxiv [Preprint]. Google Scholar
 
+208
+
 Perkins M. L. Benzinger D. Arcak M. Khammash M. ( 2019 ). Cell-in-the-loop pattern formation with optogenetically emulated cell-to-cell signaling . 679597. bioRxiv [Preprint].
+
+- Google Scholar
 
 - 209 Perkins T. J. Swain P. S. ( 2009 ). Strategies for cellular decision-making . Mol. Syst. Biol. 5 : 326 . doi: 10.1038/msb.2009.83 Pubmed Abstract CrossRef Google Scholar
 
+209
+
 Perkins T. J. Swain P. S. ( 2009 ). Strategies for cellular decision-making . Mol. Syst. Biol. 5 : 326 . doi: 10.1038/msb.2009.83
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 210 Peters A. Mcewen B. S. Friston K. ( 2017 ). Uncertainty and stress: why it causes diseases and how it is mastered by the brain . Prog. Neurobiol. 156 , 164 – 188 . doi: 10.1016/j.pneurobio.2017.05.004 Pubmed Abstract CrossRef Google Scholar
 
+210
+
 Peters A. Mcewen B. S. Friston K. ( 2017 ). Uncertainty and stress: why it causes diseases and how it is mastered by the brain . Prog. Neurobiol. 156 , 164 – 188 . doi: 10.1016/j.pneurobio.2017.05.004
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 211 Pezzulo G. Castelfranchi C. ( 2009 ). Intentional action: from anticipation to goal-directed behavior . Psychol. Res. 73 , 437 – 440 . doi: 10.1007/s00426-009-0241-3 Pubmed Abstract CrossRef Google Scholar
 
+211
+
 Pezzulo G. Castelfranchi C. ( 2009 ). Intentional action: from anticipation to goal-directed behavior . Psychol. Res. 73 , 437 – 440 . doi: 10.1007/s00426-009-0241-3
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 212 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 , 1487 – 1517 . doi: 10.1039/C5IB00221D Pubmed Abstract CrossRef Google Scholar
 
+212
+
 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs . Integr. Biol. 7 , 1487 – 1517 . doi: 10.1039/C5IB00221D
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 213 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 , pii : 20160555 . doi: 10.1098/rsif.2016.0555 Pubmed Abstract CrossRef Google Scholar
 
+213
+
 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level . J. R. Soc. Interface 13 , pii : 20160555 . doi: 10.1098/rsif.2016.0555
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 214 Pezzulo G. Rigoli F. Friston K. ( 2015 ). Active inference, homeostatic regulation and adaptive behavioural control . Prog. Neurobiol. 134 , 17 – 35 . doi: 10.1016/j.pneurobio.2015.09.001 Pubmed Abstract CrossRef Google Scholar
 
+214
+
 Pezzulo G. Rigoli F. Friston K. ( 2015 ). Active inference, homeostatic regulation and adaptive behavioural control . Prog. Neurobiol. 134 , 17 – 35 . doi: 10.1016/j.pneurobio.2015.09.001
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 215 Pfeifer R. Bongard J. Grand S. ( 2007a ). How the body shapes the way we think: A new view of intelligence . Cambridge, Mass : MIT Press . Google Scholar
+
+215
 
 Pfeifer R. Bongard J. Grand S. ( 2007a ). How the body shapes the way we think: A new view of intelligence . Cambridge, Mass : MIT Press .
 
+- Google Scholar
+
 - 216 Pfeifer R. Gomez G. ( 2009 ). Morphological computation - connecting brain, body, and environment . Creat. Brain-Like Intell. 5436 , 66 – 83 . doi: 10.1007/978-3-642-00616-6_5 CrossRef Google Scholar
+
+216
 
 Pfeifer R. Gomez G. ( 2009 ). Morphological computation - connecting brain, body, and environment . Creat. Brain-Like Intell. 5436 , 66 – 83 . doi: 10.1007/978-3-642-00616-6_5
 
 - CrossRef
 
+- Google Scholar
+
 - 217 Pfeifer R. Lungarella M. Iida F. ( 2007b ). Self-organization, embodiment, and biologically inspired robotics . Science 318 , 1088 – 1093 . doi: 10.1126/science.1145803 CrossRef Google Scholar
+
+217
 
 Pfeifer R. Lungarella M. Iida F. ( 2007b ). Self-organization, embodiment, and biologically inspired robotics . Science 318 , 1088 – 1093 . doi: 10.1126/science.1145803
 
 - CrossRef
 
+- Google Scholar
+
 - 218 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 , pii : 20170425 . doi: 10.1098/rsif.2017.0425 Pubmed Abstract CrossRef Google Scholar
+
+218
 
 Pietak A. Levin M. ( 2017 ). Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation . J. R. Soc. Interface 14 , pii : 20170425 . doi: 10.1098/rsif.2017.0425
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 219 Pietak A. Levin M. ( 2018 ). Bioelectrical control of positional information in development and regeneration: a review of conceptual and computational advances . Prog. Biophys. Mol. Biol. 137 , 52 – 68 . doi: 10.1016/j.pbiomolbio.2018.03.008 Pubmed Abstract CrossRef Google Scholar
 
+219
+
 Pietak A. Levin M. ( 2018 ). Bioelectrical control of positional information in development and regeneration: a review of conceptual and computational advances . Prog. Biophys. Mol. Biol. 137 , 52 – 68 . doi: 10.1016/j.pbiomolbio.2018.03.008
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 220 Pinet K. Mclaughlin K. A. ( 2019 ). Mechanisms of physiological tissue remodeling in animals: manipulating tissue, organ, and organism morphology . Dev. Biol. 451 , 134 – 145 . doi: 10.1016/j.ydbio.2019.04.001 Pubmed Abstract CrossRef Google Scholar
 
+220
+
 Pinet K. Mclaughlin K. A. ( 2019 ). Mechanisms of physiological tissue remodeling in animals: manipulating tissue, organ, and organism morphology . Dev. Biol. 451 , 134 – 145 . doi: 10.1016/j.ydbio.2019.04.001
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 221 Power D. A. Watson R. A. Szathmary E. Mills R. Powers S. T. Doncaster C. P. et al . ( 2015 ). What can ecosystems learn? Expanding evolutionary ecology with learning theory . Biol. Direct 10 : 69 . doi: 10.1186/s13062-015-0094-1 Pubmed Abstract CrossRef Google Scholar
 
+221
+
 Power D. A. Watson R. A. Szathmary E. Mills R. Powers S. T. Doncaster C. P. et al . ( 2015 ). What can ecosystems learn? Expanding evolutionary ecology with learning theory . Biol. Direct 10 : 69 . doi: 10.1186/s13062-015-0094-1
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 222 Powers W. T. ( 1973 ). Behavior: The control of perception . Chicago : Aldine Pub. Co. Google Scholar
+
+222
 
 Powers W. T. ( 1973 ). Behavior: The control of perception . Chicago : Aldine Pub. Co.
 
+- Google Scholar
+
 - 223 Pradeu T. ( 2012 ). The limits of the self immunology and biological identity . New York : Oxford University Press . Google Scholar
+
+223
 
 Pradeu T. ( 2012 ). The limits of the self immunology and biological identity . New York : Oxford University Press .
 
+- Google Scholar
+
 - 224 Pradeu T. ( 2016 ). Organisms or biological individuals? Combining physiological and evolutionary individuality . Biol. Philos. 31 , 797 – 817 . doi: 10.1007/s10539-016-9551-1 CrossRef Google Scholar
+
+224
 
 Pradeu T. ( 2016 ). Organisms or biological individuals? Combining physiological and evolutionary individuality . Biol. Philos. 31 , 797 – 817 . doi: 10.1007/s10539-016-9551-1
 
 - CrossRef
 
+- Google Scholar
+
 - 225 Pradeu T. Carosella E. D. ( 2006 ). The self model and the conception of biological identity in immunology . Biol. Philos. 21 , 235 – 252 . doi: 10.1007/s10539-005-8621-6 CrossRef Google Scholar
+
+225
 
 Pradeu T. Carosella E. D. ( 2006 ). The self model and the conception of biological identity in immunology . Biol. Philos. 21 , 235 – 252 . doi: 10.1007/s10539-005-8621-6
 
 - CrossRef
 
+- Google Scholar
+
 - 226 Prentice-Mott H. V. Meroz Y. Carlson A. Levine M. A. Davidson M. W. Irimia D. et al . ( 2016 ). Directional memory arises from long-lived cytoskeletal asymmetries in polarized chemotactic cells . Proc. Natl. Acad. Sci. USA 113 , 1267 – 1272 . doi: 10.1073/pnas.1513289113 Pubmed Abstract CrossRef Google Scholar
+
+226
 
 Prentice-Mott H. V. Meroz Y. Carlson A. Levine M. A. Davidson M. W. Irimia D. et al . ( 2016 ). Directional memory arises from long-lived cytoskeletal asymmetries in polarized chemotactic cells . Proc. Natl. Acad. Sci. USA 113 , 1267 – 1272 . doi: 10.1073/pnas.1513289113
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 227 Prigogine I. ( 1980 ). From being to becoming: Time and complexity in the physical sciences . San Francisco : W. H. Freeman . Google Scholar
 
+227
+
 Prigogine I. ( 1980 ). From being to becoming: Time and complexity in the physical sciences . San Francisco : W. H. Freeman .
+
+- Google Scholar
 
 - 228 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Suel G. M. ( 2015 ). Ion channels enable electrical communication in bacterial communities . Nature 527 , 59 – 63 . doi: 10.1038/nature15709 Pubmed Abstract CrossRef Google Scholar
 
+228
+
 Prindle A. Liu J. Asally M. Ly S. Garcia-Ojalvo J. Suel G. M. ( 2015 ). Ion channels enable electrical communication in bacterial communities . Nature 527 , 59 – 63 . doi: 10.1038/nature15709
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 229 Queller D. C. Strassmann J. E. ( 2009 ). Beyond society: the evolution of organismality . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 364 , 3143 – 3155 . doi: 10.1098/rstb.2009.0095 CrossRef Google Scholar
+
+229
 
 Queller D. C. Strassmann J. E. ( 2009 ). Beyond society: the evolution of organismality . Philos. Trans. R. Soc. Lond. Ser. B Biol. Sci. 364 , 3143 – 3155 . doi: 10.1098/rstb.2009.0095
 
 - CrossRef
 
+- Google Scholar
+
 - 230 Ramesh S. A. Tyerman S. D. Xu B. Bose J. Kaur S. Conn V. et al . ( 2015 ). GABA signalling modulates plant growth by directly regulating the activity of plant-specific anion transporters . Nat. Commun. 6 : 7879 . doi: 10.1038/ncomms9293 Pubmed Abstract CrossRef Google Scholar
+
+230
 
 Ramesh S. A. Tyerman S. D. Xu B. Bose J. Kaur S. Conn V. et al . ( 2015 ). GABA signalling modulates plant growth by directly regulating the activity of plant-specific anion transporters . Nat. Commun. 6 : 7879 . doi: 10.1038/ncomms9293
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 231 Ramstead M. J. D. Constant A. Badcock P. B. Friston K. J. ( 2019 ). Variational ecology and the physics of sentient systems . Phys. Life Rev. pii : S1571-0645(19)30003-X . doi: 10.1016/j.plrev.2018.12.002 [Epub ahead of print]. PMID: Pubmed Abstract CrossRef Google Scholar
 
+231
+
 Ramstead M. J. D. Constant A. Badcock P. B. Friston K. J. ( 2019 ). Variational ecology and the physics of sentient systems . Phys. Life Rev. pii : S1571-0645(19)30003-X . doi: 10.1016/j.plrev.2018.12.002 [Epub ahead of print]. PMID:
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 232 Reid C. R. Beekman M. Latty T. Dussutour A. ( 2013 ). Amoeboid organism uses extracellular secretions to make smart foraging decisions . Behav. Ecol. 24 , 812 – 818 . doi: 10.1093/beheco/art032 CrossRef Google Scholar
+
+232
 
 Reid C. R. Beekman M. Latty T. Dussutour A. ( 2013 ). Amoeboid organism uses extracellular secretions to make smart foraging decisions . Behav. Ecol. 24 , 812 – 818 . doi: 10.1093/beheco/art032
 
 - CrossRef
 
+- Google Scholar
+
 - 233 Reid C. R. Macdonald H. Mann R. P. Marshall J. A. Latty T. Garnier S. ( 2016 ). Decision-making without a brain: how an amoeboid organism solves the two-armed bandit . J. R. Soc. Interface 13 , pii : 20160030 . doi: 10.1098/rsif.2016.0030 Pubmed Abstract CrossRef Google Scholar
+
+233
 
 Reid C. R. Macdonald H. Mann R. P. Marshall J. A. Latty T. Garnier S. ( 2016 ). Decision-making without a brain: how an amoeboid organism solves the two-armed bandit . J. R. Soc. Interface 13 , pii : 20160030 . doi: 10.1098/rsif.2016.0030
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 234 Roper K. ( 2013 ). Supracellular actomyosin assemblies during development . BioArchitecture 3 , 45 – 49 . doi: 10.4161/bioa.25339 CrossRef Google Scholar
+
+234
 
 Roper K. ( 2013 ). Supracellular actomyosin assemblies during development . BioArchitecture 3 , 45 – 49 . doi: 10.4161/bioa.25339
 
 - CrossRef
 
+- Google Scholar
+
 - 235 Rosen R. ( 1985 ). Anticipatory systems: Philosophical, mathematical, and methodological foundations . Oxford, England, New York : Pergamon Press . Google Scholar
+
+235
 
 Rosen R. ( 1985 ). Anticipatory systems: Philosophical, mathematical, and methodological foundations . Oxford, England, New York : Pergamon Press .
 
+- Google Scholar
+
 - 236 Rosenblueth A. Wiener N. Bigelow J. ( 1943 ). Behavior, purpose, and teleology . Philos. Sci. 10 , 18 – 24 . doi: 10.1086/286788 CrossRef Google Scholar
+
+236
 
 Rosenblueth A. Wiener N. Bigelow J. ( 1943 ). Behavior, purpose, and teleology . Philos. Sci. 10 , 18 – 24 . doi: 10.1086/286788
 
 - CrossRef
 
+- Google Scholar
+
 - 237 Rubenstein M. Cornejo A. Nagpal R. ( 2014 ). Programmable self-assembly in a thousand-robot swarm . Science 345 , 795 – 799 . doi: 10.1126/science.1254295 Pubmed Abstract CrossRef Google Scholar
+
+237
 
 Rubenstein M. Cornejo A. Nagpal R. ( 2014 ). Programmable self-assembly in a thousand-robot swarm . Science 345 , 795 – 799 . doi: 10.1126/science.1254295
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 238 Ruch R. J. Trosko J. E. ( 2001 ). Gap-junction communication in chemical carcinogenesis . Drug Metab. Rev. 33 , 117 – 124 . doi: 10.1081/DMR-100000137 Pubmed Abstract CrossRef Google Scholar
 
+238
+
 Ruch R. J. Trosko J. E. ( 2001 ). Gap-junction communication in chemical carcinogenesis . Drug Metab. Rev. 33 , 117 – 124 . doi: 10.1081/DMR-100000137
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 239 Ruse M. ( 1989 ). Teleology in biology: is it a cause for concern? Trends Ecol. Evol. 4 , 51 – 54 . doi: 10.1016/0169-5347(89)90143-2 CrossRef Google Scholar
+
+239
 
 Ruse M. ( 1989 ). Teleology in biology: is it a cause for concern? Trends Ecol. Evol. 4 , 51 – 54 . doi: 10.1016/0169-5347(89)90143-2
 
 - CrossRef
 
+- Google Scholar
+
 - 240 Saigusa T. Tero A. Nakagaki T. Kuramoto Y. ( 2008 ). Amoebae anticipate periodic events . Phys. Rev. Lett. 100 : 018101 . doi: 10.1103/PhysRevLett.100.018101 Pubmed Abstract CrossRef Google Scholar
+
+240
 
 Saigusa T. Tero A. Nakagaki T. Kuramoto Y. ( 2008 ). Amoebae anticipate periodic events . Phys. Rev. Lett. 100 : 018101 . doi: 10.1103/PhysRevLett.100.018101
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 241 Sakiyama T. Gunji Y. P. ( 2013 ). The Muller-Lyer illusion in ant foraging . PLoS One 8 : e81714 . doi: 10.1371/journal.pone.0081714 Pubmed Abstract CrossRef Google Scholar
 
+241
+
 Sakiyama T. Gunji Y. P. ( 2013 ). The Muller-Lyer illusion in ant foraging . PLoS One 8 : e81714 . doi: 10.1371/journal.pone.0081714
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 242 Sakiyama T. Gunji Y. P. ( 2016 ). The Kanizsa triangle illusion in foraging ants . Biosystems 142-143 , 9 – 14 . doi: 10.1016/j.biosystems.2016.02.003 Pubmed Abstract CrossRef Google Scholar
 
+242
+
 Sakiyama T. Gunji Y. P. ( 2016 ). The Kanizsa triangle illusion in foraging ants . Biosystems 142-143 , 9 – 14 . doi: 10.1016/j.biosystems.2016.02.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 243 Sarto-Jackson I. Tomaska L. ( 2016 ). How to bake a brain: yeast as a model neuron . Curr. Genet. 62 , 347 – 370 . doi: 10.1007/s00294-015-0554-2 Pubmed Abstract CrossRef Google Scholar
 
+243
+
 Sarto-Jackson I. Tomaska L. ( 2016 ). How to bake a brain: yeast as a model neuron . Curr. Genet. 62 , 347 – 370 . doi: 10.1007/s00294-015-0554-2
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 244 Scherber C. Aranyosi A. J. Kulemann B. Thayer S. P. Toner M. Iliopoulos O. et al . ( 2012 ). Epithelial cell guidance by self-generated EGF gradients . Integr. Biol. 4 , 259 – 269 . doi: 10.1039/c2ib00106c Pubmed Abstract CrossRef Google Scholar
 
+244
+
 Scherber C. Aranyosi A. J. Kulemann B. Thayer S. P. Toner M. Iliopoulos O. et al . ( 2012 ). Epithelial cell guidance by self-generated EGF gradients . Integr. Biol. 4 , 259 – 269 . doi: 10.1039/c2ib00106c
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 245 Schlosser G. Wagner G. P. ( 2004 ). Modularity in development and evolution . Chicago : University of Chicago Press . Google Scholar
 
+245
+
 Schlosser G. Wagner G. P. ( 2004 ). Modularity in development and evolution . Chicago : University of Chicago Press .
+
+- Google Scholar
 
 - 246 Schreier H. I. Soen Y. Brenner N. ( 2017 ). Exploratory adaptation in large random networks . Nat. Commun. 8 : 14826 . doi: 10.1038/ncomms14826 Pubmed Abstract CrossRef Google Scholar
 
+246
+
 Schreier H. I. Soen Y. Brenner N. ( 2017 ). Exploratory adaptation in large random networks . Nat. Commun. 8 : 14826 . doi: 10.1038/ncomms14826
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 247 Schulkin J. Sterling P. ( 2019 ). Allostasis: a brain-centered, predictive mode of physiological regulation . Trends Neurosci. 42 , 740 – 752 . doi: 10.1016/j.tins.2019.07.010 Pubmed Abstract CrossRef Google Scholar
 
+247
+
 Schulkin J. Sterling P. ( 2019 ). Allostasis: a brain-centered, predictive mode of physiological regulation . Trends Neurosci. 42 , 740 – 752 . doi: 10.1016/j.tins.2019.07.010
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 248 Seeley T. D. ( 2009 ). The wisdom of the hive . Cambridge : Harvard University Press . Google Scholar
 
+248
+
 Seeley T. D. ( 2009 ). The wisdom of the hive . Cambridge : Harvard University Press .
+
+- Google Scholar
 
 - 249 Sengupta B. Tozzi A. Cooray G. K. Douglas P. K. Friston K. J. ( 2016 ). Towards a neuronal gauge theory . PLoS Biol. 14 : e1002400 . doi: 10.1371/journal.pbio.1002400 Pubmed Abstract CrossRef Google Scholar
 
+249
+
 Sengupta B. Tozzi A. Cooray G. K. Douglas P. K. Friston K. J. ( 2016 ). Towards a neuronal gauge theory . PLoS Biol. 14 : e1002400 . doi: 10.1371/journal.pbio.1002400
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 250 Seoane L. F. Sole R. V. ( 2018 ). Information theory, predictability and the emergence of complex life . R. Soc. Open Sci. 5 : 172221 . doi: 10.1098/rsos.172221 Pubmed Abstract CrossRef Google Scholar
 
+250
+
 Seoane L. F. Sole R. V. ( 2018 ). Information theory, predictability and the emergence of complex life . R. Soc. Open Sci. 5 : 172221 . doi: 10.1098/rsos.172221
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 251 Shemesh H. Ovadia O. Novoplansky A. ( 2010 ). Anticipating future conditions via trajectory sensitivity . Plant Signal. Behav. 5 , 1501 – 1503 . doi: 10.4161/psb.5.11.13660 CrossRef Google Scholar
+
+251
 
 Shemesh H. Ovadia O. Novoplansky A. ( 2010 ). Anticipating future conditions via trajectory sensitivity . Plant Signal. Behav. 5 , 1501 – 1503 . doi: 10.4161/psb.5.11.13660
 
 - CrossRef
 
+- Google Scholar
+
 - 252 Sherer N. M. ( 2013 ). Long-distance relationships: do membrane nanotubes regulate cell-cell communication and disease progression? Mol. Biol. Cell 24 , 1095 – 1098 . doi: 10.1091/mbc.e12-08-0622 Pubmed Abstract CrossRef Google Scholar
+
+252
 
 Sherer N. M. ( 2013 ). Long-distance relationships: do membrane nanotubes regulate cell-cell communication and disease progression? Mol. Biol. Cell 24 , 1095 – 1098 . doi: 10.1091/mbc.e12-08-0622
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 253 Siccardi S. Adamatzky A. ( 2017 ). “ Models of computing on actin filaments ” in Advances in unconventional computing: Volume 2: Prototypes, models and algorithms . ed. Adamatzky A. ( Cham : Springer International Publishing ), 309 – 346 . Google Scholar
 
+253
+
 Siccardi S. Adamatzky A. ( 2017 ). “ Models of computing on actin filaments ” in Advances in unconventional computing: Volume 2: Prototypes, models and algorithms . ed. Adamatzky A. ( Cham : Springer International Publishing ), 309 – 346 .
+
+- Google Scholar
 
 - 254 Smythies J. ( 2015 ). On the possible role of protein vibrations in information processing in the brain: three Russian dolls . Front. Mol. Neurosci. 8 : 38 . doi: 10.3389/fnmol.2015.00038 Pubmed Abstract CrossRef Google Scholar
 
+254
+
 Smythies J. ( 2015 ). On the possible role of protein vibrations in information processing in the brain: three Russian dolls . Front. Mol. Neurosci. 8 : 38 . doi: 10.3389/fnmol.2015.00038
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 255 Sober E. ( 1991 ). “ Organism and the origin of self ” in Organisms, individuals, and units of selection . ed. Tauber A. ( Dordrecht : Kluwer ), 273 – 296 . Google Scholar
 
+255
+
 Sober E. ( 1991 ). “ Organism and the origin of self ” in Organisms, individuals, and units of selection . ed. Tauber A. ( Dordrecht : Kluwer ), 273 – 296 .
+
+- Google Scholar
 
 - 256 Soen Y. Knafo M. Elgart M. ( 2015 ). A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation . Biol. Direct 10 : 68 . doi: 10.1186/s13062-015-0097-y Pubmed Abstract CrossRef Google Scholar
 
+256
+
 Soen Y. Knafo M. Elgart M. ( 2015 ). A principle of organization which facilitates broad Lamarckian-like adaptations by improvisation . Biol. Direct 10 : 68 . doi: 10.1186/s13062-015-0097-y
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 257 Sogabe S. Hatleberg W. L. Kocot K. M. Say T. E. Stoupin D. Roper K. E. et al . ( 2019 ). Pluripotency and the origin of animal multicellularity . Nature 570 , 519 – 522 . doi: 10.1038/s41586-019-1290-4 Pubmed Abstract CrossRef Google Scholar
 
+257
+
 Sogabe S. Hatleberg W. L. Kocot K. M. Say T. E. Stoupin D. Roper K. E. et al . ( 2019 ). Pluripotency and the origin of animal multicellularity . Nature 570 , 519 – 522 . doi: 10.1038/s41586-019-1290-4
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 258 Sonnenschein C. Soto A. M. ( 2015 ). Cancer metastases: so close and so far . J. Natl. Cancer Inst. 107 : djv236 . doi: 10.1093/jnci/djv236 CrossRef Google Scholar
+
+258
 
 Sonnenschein C. Soto A. M. ( 2015 ). Cancer metastases: so close and so far . J. Natl. Cancer Inst. 107 : djv236 . doi: 10.1093/jnci/djv236
 
 - CrossRef
 
+- Google Scholar
+
 - 259 Soto A. M. Sonnenschein C. ( 2013 ). Paradoxes in carcinogenesis: there is light at the end of that tunnel! Disruptive Sci. Technol. 1 , 154 – 156 . doi: 10.1089/dst.2013.0008 Pubmed Abstract CrossRef Google Scholar
+
+259
 
 Soto A. M. Sonnenschein C. ( 2013 ). Paradoxes in carcinogenesis: there is light at the end of that tunnel! Disruptive Sci. Technol. 1 , 154 – 156 . doi: 10.1089/dst.2013.0008
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 260 Spencer G. J. Genever P. G. ( 2003 ). Long-term potentiation in bone--a role for glutamate in strain-induced cellular memory? BMC Cell Biol. 4 : 9 . doi: 10.1186/1471-2121-4-9 Pubmed Abstract CrossRef Google Scholar
 
+260
+
 Spencer G. J. Genever P. G. ( 2003 ). Long-term potentiation in bone--a role for glutamate in strain-induced cellular memory? BMC Cell Biol. 4 : 9 . doi: 10.1186/1471-2121-4-9
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 261 Stepp N. ( 2009 ). Anticipation in feedback-delayed manual tracking of a chaotic oscillator . Exp. Brain Res. 198 , 521 – 525 . doi: 10.1007/s00221-009-1940-0 Pubmed Abstract CrossRef Google Scholar
 
+261
+
 Stepp N. ( 2009 ). Anticipation in feedback-delayed manual tracking of a chaotic oscillator . Exp. Brain Res. 198 , 521 – 525 . doi: 10.1007/s00221-009-1940-0
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 262 Stepp N. Turvey M. T. ( 2010 ). On strong anticipation . Cogn. Syst. Res. 11 , 148 – 164 . doi: 10.1016/j.cogsys.2009.03.003 Pubmed Abstract CrossRef Google Scholar
 
+262
+
 Stepp N. Turvey M. T. ( 2010 ). On strong anticipation . Cogn. Syst. Res. 11 , 148 – 164 . doi: 10.1016/j.cogsys.2009.03.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 263 Stockwell S. R. Landry C. R. Rifkin S. A. ( 2015 ). The yeast galactose network as a quantitative model for cellular memory . Mol. BioSyst. 11 , 28 – 37 . doi: 10.1039/C4MB00448E Pubmed Abstract CrossRef Google Scholar
 
+263
+
 Stockwell S. R. Landry C. R. Rifkin S. A. ( 2015 ). The yeast galactose network as a quantitative model for cellular memory . Mol. BioSyst. 11 , 28 – 37 . doi: 10.1039/C4MB00448E
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 264 Stovold J. H. O’Keefe S. E. M. ( 2017 ). “ Associative memory in reaction-diffusion chemistry ” in Advances in unconventional computing, emergence, complexity and computation book series , Vol. 23 , 141 – 165 . Google Scholar
 
+264
+
 Stovold J. H. O’Keefe S. E. M. ( 2017 ). “ Associative memory in reaction-diffusion chemistry ” in Advances in unconventional computing, emergence, complexity and computation book series , Vol. 23 , 141 – 165 .
+
+- Google Scholar
 
 - 265 Strassmann J. E. Queller D. C. ( 2010 ). The social organism: congresses, parties, and committees . Evolution 64 , 605 – 616 . doi: 10.1111/j.1558-5646.2009.00929.x Pubmed Abstract CrossRef Google Scholar
 
+265
+
 Strassmann J. E. Queller D. C. ( 2010 ). The social organism: congresses, parties, and committees . Evolution 64 , 605 – 616 . doi: 10.1111/j.1558-5646.2009.00929.x
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 266 Sullivan K. G. Emmons-Bell M. Levin M. ( 2016 ). Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration . Commun. Integr. Biol. 9 : e1192733 . doi: 10.1080/19420889.2016.1192733 Pubmed Abstract CrossRef Google Scholar
 
+266
+
 Sullivan K. G. Emmons-Bell M. Levin M. ( 2016 ). Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration . Commun. Integr. Biol. 9 : e1192733 . doi: 10.1080/19420889.2016.1192733
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 267 Sullivan K. G. Levin M. ( 2016 ). Neurotransmitter signaling pathways required for normal development in Xenopus laevis embryos: a pharmacological survey screen . J. Anat. 229 , 483 – 502 . doi: 10.1111/joa.12467 Pubmed Abstract CrossRef Google Scholar
 
+267
+
 Sullivan K. G. Levin M. ( 2016 ). Neurotransmitter signaling pathways required for normal development in Xenopus laevis embryos: a pharmacological survey screen . J. Anat. 229 , 483 – 502 . doi: 10.1111/joa.12467
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 268 Sundelacruz S. Levin M. Kaplan D. L. ( 2009 ). Role of membrane potential in the regulation of cell proliferation and differentiation . Stem Cell Rev. Rep. 5 , 231 – 246 . doi: 10.1007/s12015-009-9080-2 Pubmed Abstract CrossRef Google Scholar
 
+268
+
 Sundelacruz S. Levin M. Kaplan D. L. ( 2009 ). Role of membrane potential in the regulation of cell proliferation and differentiation . Stem Cell Rev. Rep. 5 , 231 – 246 . doi: 10.1007/s12015-009-9080-2
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 269 Szabó Á. Vattay G. Kondor D. ( 2012 ). A cell signaling model as a trainable neural nanonetwork . Nano Commun. Net. 3 , 57 – 64 . doi: 10.1016/j.nancom.2012.01.002 CrossRef Google Scholar
+
+269
 
 Szabó Á. Vattay G. Kondor D. ( 2012 ). A cell signaling model as a trainable neural nanonetwork . Nano Commun. Net. 3 , 57 – 64 . doi: 10.1016/j.nancom.2012.01.002
 
 - CrossRef
 
+- Google Scholar
+
 - 270 Tani I. Yamachiyo M. Shirakawa T. Gunji Y. P. ( 2014 ). Kanizsa illusory contours appearing in the plasmodium pattern of Physarum polycephalum . Front. Cell. Infect. Microbiol. 4 : 10 . doi: 10.3389/fcimb.2014.00010 Pubmed Abstract CrossRef Google Scholar
+
+270
 
 Tani I. Yamachiyo M. Shirakawa T. Gunji Y. P. ( 2014 ). Kanizsa illusory contours appearing in the plasmodium pattern of Physarum polycephalum . Front. Cell. Infect. Microbiol. 4 : 10 . doi: 10.3389/fcimb.2014.00010
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 271 Tarnita C. E. Taubes C. H. Nowak M. A. ( 2013 ). Evolutionary construction by staying together and coming together . J. Theor. Biol. 320 , 10 – 22 . doi: 10.1016/j.jtbi.2012.11.022 Pubmed Abstract CrossRef Google Scholar
 
+271
+
 Tarnita C. E. Taubes C. H. Nowak M. A. ( 2013 ). Evolutionary construction by staying together and coming together . J. Theor. Biol. 320 , 10 – 22 . doi: 10.1016/j.jtbi.2012.11.022
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 272 Tasneem A. Iyer L. M. Jakobsson E. Aravind L. ( 2005 ). Identification of the prokaryotic ligand-gated ion channels and their implications for the mechanisms and origins of animal Cys-loop ion channels . Genome Biol. 6 : R4 . doi: 10.1186/gb-2004-6-1-r4 Pubmed Abstract CrossRef Google Scholar
 
+272
+
 Tasneem A. Iyer L. M. Jakobsson E. Aravind L. ( 2005 ). Identification of the prokaryotic ligand-gated ion channels and their implications for the mechanisms and origins of animal Cys-loop ion channels . Genome Biol. 6 : R4 . doi: 10.1186/gb-2004-6-1-r4
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 273 Teufel T. ( 2011 ). Wholes that cause their parts: organic self-reproduction and the reality of biological teleology . Stud. Hist. Phil. Biol. Biomed. Sci. 42 , 252 – 260 . doi: 10.1016/j.shpsc.2010.12.002 Pubmed Abstract CrossRef Google Scholar
 
+273
+
 Teufel T. ( 2011 ). Wholes that cause their parts: organic self-reproduction and the reality of biological teleology . Stud. Hist. Phil. Biol. Biomed. Sci. 42 , 252 – 260 . doi: 10.1016/j.shpsc.2010.12.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 274 Toettcher J. E. Weiner O. D. Lim W. A. ( 2013 ). Using optogenetics to interrogate the dynamic control of signal transmission by the Ras/Erk module . Cell 155 , 1422 – 1434 . doi: 10.1016/j.cell.2013.11.004 Pubmed Abstract CrossRef Google Scholar
 
+274
+
 Toettcher J. E. Weiner O. D. Lim W. A. ( 2013 ). Using optogenetics to interrogate the dynamic control of signal transmission by the Ras/Erk module . Cell 155 , 1422 – 1434 . doi: 10.1016/j.cell.2013.11.004
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 275 Tononi G. ( 2008 ). Consciousness as integrated information: a provisional manifesto . Biol. Bull. 215 , 216 – 242 . doi: 10.2307/25470707 Pubmed Abstract CrossRef Google Scholar
 
+275
+
 Tononi G. ( 2008 ). Consciousness as integrated information: a provisional manifesto . Biol. Bull. 215 , 216 – 242 . doi: 10.2307/25470707
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 276 Tseng A. S. Beane W. S. Lemire J. M. Masi A. Levin M. ( 2010 ). Induction of vertebrate regeneration by a transient sodium current . J. Neurosci. 30 , 13192 – 13200 . doi: 10.1523/JNEUROSCI.3315-10.2010 Pubmed Abstract CrossRef Google Scholar
 
+276
+
 Tseng A. S. Beane W. S. Lemire J. M. Masi A. Levin M. ( 2010 ). Induction of vertebrate regeneration by a transient sodium current . J. Neurosci. 30 , 13192 – 13200 . doi: 10.1523/JNEUROSCI.3315-10.2010
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 277 Turner J. S. ( 2011 ). Termites as models of swarm cognition . Swarm Intell. 5 , 19 – 43 . doi: 10.1007/s11721-010-0049-1 CrossRef Google Scholar
+
+277
 
 Turner J. S. ( 2011 ). Termites as models of swarm cognition . Swarm Intell. 5 , 19 – 43 . doi: 10.1007/s11721-010-0049-1
 
 - CrossRef
 
+- Google Scholar
+
 - 278 Turner J. S. ( 2016 ). Semiotics of a Superorganism . Biosemiotics 9 , 85 – 102 . doi: 10.1007/s12304-016-9256-5 CrossRef Google Scholar
+
+278
 
 Turner J. S. ( 2016 ). Semiotics of a Superorganism . Biosemiotics 9 , 85 – 102 . doi: 10.1007/s12304-016-9256-5
 
 - CrossRef
 
+- Google Scholar
+
 - 279 Turner C. H. Robling A. G. Duncan R. L. Burr D. B. ( 2002 ). Do bone cells behave like a neuronal network? Calcif. Tissue Int. 70 , 435 – 442 . doi: 10.1007/s00223-001-1024-z Pubmed Abstract CrossRef Google Scholar
+
+279
 
 Turner C. H. Robling A. G. Duncan R. L. Burr D. B. ( 2002 ). Do bone cells behave like a neuronal network? Calcif. Tissue Int. 70 , 435 – 442 . doi: 10.1007/s00223-001-1024-z
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 280 Van Duijn M. Keijzer F. Franken D. ( 2006 ). Principles of minimal cognition: casting cognition as sensorimotor coordination . Adapt. Behav. 14 , 157 – 170 . doi: 10.1177/105971230601400207 CrossRef Google Scholar
+
+280
 
 Van Duijn M. Keijzer F. Franken D. ( 2006 ). Principles of minimal cognition: casting cognition as sensorimotor coordination . Adapt. Behav. 14 , 157 – 170 . doi: 10.1177/105971230601400207
 
 - CrossRef
 
+- Google Scholar
+
 - 281 Van Houten J. ( 1979 ). Membrane potential changes during chemokinesis in paramecium . Science 204 , 1100 – 1103 . doi: 10.1126/science.572085 Pubmed Abstract CrossRef Google Scholar
+
+281
 
 Van Houten J. ( 1979 ). Membrane potential changes during chemokinesis in paramecium . Science 204 , 1100 – 1103 . doi: 10.1126/science.572085
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 282 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 , 863 – 878 . doi: 10.1002/dvdy.23770 Pubmed Abstract CrossRef Google Scholar
 
+282
+
 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology . Dev. Dyn. 241 , 863 – 878 . doi: 10.1002/dvdy.23770
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 283 Varela F. G. Maturana H. R. Uribe R. ( 1974 ). Autopoiesis: the organization of living systems, its characterization and a model . Curr. Mod. Biol. 5 , 187 – 196 . doi: 10.1016/0303-2647(74)90031-8 Pubmed Abstract CrossRef Google Scholar
 
+283
+
 Varela F. G. Maturana H. R. Uribe R. ( 1974 ). Autopoiesis: the organization of living systems, its characterization and a model . Curr. Mod. Biol. 5 , 187 – 196 . doi: 10.1016/0303-2647(74)90031-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 284 Vergassola M. Villermaux E. Shraiman B. I. ( 2007 ). 'Infotaxis' as a strategy for searching without gradients . Nature 445 , 406 – 409 . doi: 10.1038/nature05464 Pubmed Abstract CrossRef Google Scholar
 
+284
+
 Vergassola M. Villermaux E. Shraiman B. I. ( 2007 ). 'Infotaxis' as a strategy for searching without gradients . Nature 445 , 406 – 409 . doi: 10.1038/nature05464
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 285 Vesty E. F. Saidi Y. Moody L. A. Holloway D. Whitbread A. Needs S. et al . ( 2016 ). The decision to germinate is regulated by divergent molecular networks in spores and seeds . New Phytol. 211 , 952 – 966 . doi: 10.1111/nph.14018 Pubmed Abstract CrossRef Google Scholar
 
+285
+
 Vesty E. F. Saidi Y. Moody L. A. Holloway D. Whitbread A. Needs S. et al . ( 2016 ). The decision to germinate is regulated by divergent molecular networks in spores and seeds . New Phytol. 211 , 952 – 966 . doi: 10.1111/nph.14018
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 286 Vieira W. A. Mccusker C. D. ( 2019 ). Hierarchical pattern formation during amphibian limb regeneration . Biosystems 183 : 103989 . doi: 10.1016/j.biosystems.2019.103989 Pubmed Abstract CrossRef Google Scholar
 
+286
+
 Vieira W. A. Mccusker C. D. ( 2019 ). Hierarchical pattern formation during amphibian limb regeneration . Biosystems 183 : 103989 . doi: 10.1016/j.biosystems.2019.103989
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 287 Vladimirov N. Sourjik V. ( 2009 ). Chemotaxis: how bacteria use memory . Biol. Chem. 390 , 1097 – 1104 . doi: 10.1515/BC.2009.130 Pubmed Abstract CrossRef Google Scholar
 
+287
+
 Vladimirov N. Sourjik V. ( 2009 ). Chemotaxis: how bacteria use memory . Biol. Chem. 390 , 1097 – 1104 . doi: 10.1515/BC.2009.130
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 288 Vogel D. Dussutour A. ( 2016 ). Direct transfer of learned behaviour via cell fusion in non-neural organisms . Proc. R. Soc. B Biol. Sci. 283 , pii : 20162382 . doi: 10.1098/rspb.2016.2382 Pubmed Abstract CrossRef Google Scholar
 
+288
+
 Vogel D. Dussutour A. ( 2016 ). Direct transfer of learned behaviour via cell fusion in non-neural organisms . Proc. R. Soc. B Biol. Sci. 283 , pii : 20162382 . doi: 10.1098/rspb.2016.2382
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 289 Wagner G. P. Erkenbrack E. M. Love A. C. ( 2019 ). Stress-induced evolutionary innovation: a mechanism for the origin of cell types . BioEssays 41 : e1800188 . doi: 10.1002/bies.201800188 Pubmed Abstract CrossRef Google Scholar
 
+289
+
 Wagner G. P. Erkenbrack E. M. Love A. C. ( 2019 ). Stress-induced evolutionary innovation: a mechanism for the origin of cell types . BioEssays 41 : e1800188 . doi: 10.1002/bies.201800188
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 290 Wagner G. P. Pavlicev M. Cheverud J. M. ( 2007 ). The road to modularity . Nat. Rev. Genet. 8 , 921 – 931 . doi: 10.1038/nrg2267 Pubmed Abstract CrossRef Google Scholar
 
+290
+
 Wagner G. P. Pavlicev M. Cheverud J. M. ( 2007 ). The road to modularity . Nat. Rev. Genet. 8 , 921 – 931 . doi: 10.1038/nrg2267
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 291 Walker S. I. Davies P. C. ( 2013 ). The algorithmic origins of life . J. R. Soc. Interface 10 : 20120869 . doi: 10.1098/rsif.2012.0869 Pubmed Abstract CrossRef Google Scholar
 
+291
+
 Walker S. I. Davies P. C. ( 2013 ). The algorithmic origins of life . J. R. Soc. Interface 10 : 20120869 . doi: 10.1098/rsif.2012.0869
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 292 Walker S. I. Kim H. Davies P. C. ( 2016 ). The informational architecture of the cell . Philos. Trans. A Math. Phys. Eng. Sci. 374 , pii : 20150057 . doi: 10.1098/rsta.2015.0057 CrossRef Google Scholar
+
+292
 
 Walker S. I. Kim H. Davies P. C. ( 2016 ). The informational architecture of the cell . Philos. Trans. A Math. Phys. Eng. Sci. 374 , pii : 20150057 . doi: 10.1098/rsta.2015.0057
 
 - CrossRef
 
+- Google Scholar
+
 - 293 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels . Proc. Natl. Acad. Sci. USA 107 , 17194 – 17199 . doi: 10.1073/pnas.1006785107 CrossRef Google Scholar
+
+293
 
 Wang X. Veruki M. L. Bukoreshtliev N. V. Hartveit E. Gerdes H. H. ( 2010 ). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels . Proc. Natl. Acad. Sci. USA 107 , 17194 – 17199 . doi: 10.1073/pnas.1006785107
 
 - CrossRef
 
+- Google Scholar
+
 - 294 Watson R. A. Buckley C. L. Mills R. Davies A. ( 2010 ). “ Associative memory in gene regulation networks ” in Artificial Life Conference XII ( Cambridge : MIT Press ), 194 – 201 . Google Scholar
+
+294
 
 Watson R. A. Buckley C. L. Mills R. Davies A. ( 2010 ). “ Associative memory in gene regulation networks ” in Artificial Life Conference XII ( Cambridge : MIT Press ), 194 – 201 .
 
+- Google Scholar
+
 - 295 Watson R. A. Szathmary E. ( 2016 ). How can evolution learn? Trends Ecol. Evol. 31 , 147 – 157 . doi: 10.1016/j.tree.2015.11.009 Pubmed Abstract CrossRef Google Scholar
+
+295
 
 Watson R. A. Szathmary E. ( 2016 ). How can evolution learn? Trends Ecol. Evol. 31 , 147 – 157 . doi: 10.1016/j.tree.2015.11.009
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 296 Weippert M. Rickler M. Kluck S. Behrens K. Bastian M. Mau-Moeller A. et al . ( 2018 ). It’s harder to push, when I have to push hard-physical exertion and fatigue changes reasoning and decision-making on hypothetical moral dilemmas in males . Front. Behav. Neurosci. 12 : 268 . doi: 10.3389/fnbeh.2018.00268 Pubmed Abstract CrossRef Google Scholar
 
+296
+
 Weippert M. Rickler M. Kluck S. Behrens K. Bastian M. Mau-Moeller A. et al . ( 2018 ). It’s harder to push, when I have to push hard-physical exertion and fatigue changes reasoning and decision-making on hypothetical moral dilemmas in males . Front. Behav. Neurosci. 12 : 268 . doi: 10.3389/fnbeh.2018.00268
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 297 Weiss P. A. ( 1967 ). “ 1 + 1 =/= 2 (one plus one does not equal two) ” in The neurosciences: A study program . eds. Gardner C. Q. Melnechuk T. ( New York : Rockefeller University Press ), 801 – 821 . Google Scholar
 
+297
+
 Weiss P. A. ( 1967 ). “ 1 + 1 =/= 2 (one plus one does not equal two) ” in The neurosciences: A study program . eds. Gardner C. Q. Melnechuk T. ( New York : Rockefeller University Press ), 801 – 821 .
+
+- Google Scholar
 
 - 298 Wentlandt K. Samoilova M. Carlen P. L. El Beheiry H. ( 2006 ). General anesthetics inhibit gap junction communication in cultured organotypic hippocampal slices . Anesth. Analg. 102 , 1692 – 1698 . doi: 10.1213/01.ane.0000202472.41103.78 Pubmed Abstract CrossRef Google Scholar
 
+298
+
 Wentlandt K. Samoilova M. Carlen P. L. El Beheiry H. ( 2006 ). General anesthetics inhibit gap junction communication in cultured organotypic hippocampal slices . Anesth. Analg. 102 , 1692 – 1698 . doi: 10.1213/01.ane.0000202472.41103.78
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 299 Werren J. H. ( 2011 ). Selfish genetic elements, genetic conflict, and evolutionary innovation . Proc. Natl. Acad. Sci. USA 108 ( Suppl. 2 ), 10863 – 10870 . doi: 10.1073/pnas.1102343108 CrossRef Google Scholar
+
+299
 
 Werren J. H. ( 2011 ). Selfish genetic elements, genetic conflict, and evolutionary innovation . Proc. Natl. Acad. Sci. USA 108 ( Suppl. 2 ), 10863 – 10870 . doi: 10.1073/pnas.1102343108
 
 - CrossRef
 
+- Google Scholar
+
 - 300 West S. A. Fisher R. M. Gardner A. Kiers E. T. ( 2015 ). Major evolutionary transitions in individuality . Proc. Natl. Acad. Sci. USA 112 , 10112 – 10119 . doi: 10.1073/pnas.1421402112 Pubmed Abstract CrossRef Google Scholar
+
+300
 
 West S. A. Fisher R. M. Gardner A. Kiers E. T. ( 2015 ). Major evolutionary transitions in individuality . Proc. Natl. Acad. Sci. USA 112 , 10112 – 10119 . doi: 10.1073/pnas.1421402112
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 301 Wiener N. ( 1961 ). Cybernetics; or, control and communication in the animal and the machine . New York : M.I.T. Press . Google Scholar
 
+301
+
 Wiener N. ( 1961 ). Cybernetics; or, control and communication in the animal and the machine . New York : M.I.T. Press .
+
+- Google Scholar
 
 - 302 Wilson M. Z. Ravindran P. T. Lim W. A. Toettcher J. E. ( 2017 ). Tracing information flow from Erk to target gene induction reveals mechanisms of dynamic and combinatorial control . Mol. Cell 67 : e755 . doi: 10.1016/j.molcel.2017.07.016 Pubmed Abstract CrossRef Google Scholar
 
+302
+
 Wilson M. Z. Ravindran P. T. Lim W. A. Toettcher J. E. ( 2017 ). Tracing information flow from Erk to target gene induction reveals mechanisms of dynamic and combinatorial control . Mol. Cell 67 : e755 . doi: 10.1016/j.molcel.2017.07.016
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 303 Yamasaki H. Mesnil M. Omori Y. Mironov N. Krutovskikh V. ( 1995 ). Intercellular communication and carcinogenesis . Mutat. Res. 333 , 181 – 188 . doi: 10.1016/0027-5107(95)00144-1 Pubmed Abstract CrossRef Google Scholar
 
+303
+
 Yamasaki H. Mesnil M. Omori Y. Mironov N. Krutovskikh V. ( 1995 ). Intercellular communication and carcinogenesis . Mutat. Res. 333 , 181 – 188 . doi: 10.1016/0027-5107(95)00144-1
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 304 Zeng Y. Lv X. Zeng S. Shi J. ( 2009 ). Activity-dependent neuronal control of gap-junctional communication in fibroblasts . Brain Res. 1280 , 13 – 22 . doi: 10.1016/j.brainres.2009.05.037 Pubmed Abstract CrossRef Google Scholar
 
+304
+
 Zeng Y. Lv X. Zeng S. Shi J. ( 2009 ). Activity-dependent neuronal control of gap-junctional communication in fibroblasts . Brain Res. 1280 , 13 – 22 . doi: 10.1016/j.brainres.2009.05.037
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 305 Zhang W. Yartsev M. M. ( 2019 ). Correlated neural activity across the brains of socially interacting bats . Cell 178 , 413 – 428 . doi: 10.1016/j.cell.2019.05.023 Pubmed Abstract CrossRef Google Scholar
 
+305
+
 Zhang W. Yartsev M. M. ( 2019 ). Correlated neural activity across the brains of socially interacting bats . Cell 178 , 413 – 428 . doi: 10.1016/j.cell.2019.05.023
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 306 Zhou J. X. Cisneros L. Knijnenburg T. Trachana K. Davies P. Huang S. ( 2018a ). Phylostratigraphic analysis of tumor and developmental transcriptomes reveals relationship between oncogenesis, phylogenesis and ontogenesis . Conver. Sci. Phys. Oncol. 4 : 025002 . doi: 10.1088/2057-1739/aab1b0 CrossRef Google Scholar
+
+306
 
 Zhou J. X. Cisneros L. Knijnenburg T. Trachana K. Davies P. Huang S. ( 2018a ). Phylostratigraphic analysis of tumor and developmental transcriptomes reveals relationship between oncogenesis, phylogenesis and ontogenesis . Conver. Sci. Phys. Oncol. 4 : 025002 . doi: 10.1088/2057-1739/aab1b0
 
 - CrossRef
 
+- Google Scholar
+
 - 307 Zhou Y. Smith B. H. Sharpee T. O. ( 2018b ). Hyperbolic geometry of the olfactory space . Sci. Adv. 4 : eaaq1458 . doi: 10.1126/sciadv.aaq1458 CrossRef Google Scholar
+
+307
 
 Zhou Y. Smith B. H. Sharpee T. O. ( 2018b ). Hyperbolic geometry of the olfactory space . Sci. Adv. 4 : eaaq1458 . doi: 10.1126/sciadv.aaq1458
 
 - CrossRef
 
+- Google Scholar
+
 - 308 Zoghi M. ( 2004 ). Cardiac memory: do the heart and the brain remember the same? J. Interv. Card. Electrophysiol. 11 , 177 – 182 . doi: 10.1023/B:JICE.0000048567.18088.a2 Pubmed Abstract CrossRef Google Scholar
+
+308
 
 Zoghi M. ( 2004 ). Cardiac memory: do the heart and the brain remember the same? J. Interv. Card. Electrophysiol. 11 , 177 – 182 . doi: 10.1023/B:JICE.0000048567.18088.a2
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 ## Summary
 
@@ -2108,146 +3699,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Tarnita_et_al__2013" text="Tarnita et al., 2013"}}
-- {{cite key="Child_1915" text="Child, 1915"}}
-- {{cite key="Queller_and_Strassmann_2009" text="Queller and Strassmann, 2009"}}
-- {{cite key="Levin_2016" text="Levin, 2016"}}
-- {{cite key="Dennett_1987" text="Dennett, 1987"}}
-- {{cite key="Dennett_2017" text="Dennett, 2017"}}
-- {{cite key="Ginsburg_et_al__2019" text="Ginsburg et al., 2019"}}
-- {{cite key="Nagel_1979" text="Nagel, 1979"}}
-- {{cite key="Ruse_1989" text="Ruse, 1989"}}
-- {{cite key="Teufel_2011" text="Teufel, 2011"}}
-- {{cite key="McShea_2012" text="McShea, 2012"}}
-- {{cite key="Kolchinsky_and_Wolpert_2018" text="Kolchinsky and Wolpert, 2018"}}
-- {{cite key="Murray_et_al__2015" text="Murray et al., 2015"}}
-- {{cite key="Mar_et_al__2007" text="Mar et al., 2007"}}
-- {{cite key="Daniels_et_al__2016" text="Daniels et al., 2016"}}
-- {{cite key="Loeb_1916" text="Loeb, 1916"}}
-- {{cite key="Sober_1991" text="Sober, 1991"}}
-- {{cite key="West_et_al__2015" text="West et al., 2015"}}
-- {{cite key="Prigogine_1980" text="Prigogine, 1980"}}
-- {{cite key="Rosen_1985" text="Rosen, 1985"}}
-- {{cite key="Pradeu_and_Carosella_2006" text="Pradeu and Carosella, 2006"}}
-- {{cite key="Strassmann_and_Queller_2010" text="Strassmann and Queller, 2010"}}
-- {{cite key="Pradeu_2012" text="Pradeu, 2012"}}
-- {{cite key="Godfrey_Smith_2016" text="Godfrey-Smith, 2016"}}
-- {{cite key="Walker_et_al__2016" text="Walker et al., 2016"}}
-- {{cite key="Man_and_Damasio_2019" text="Man and Damasio, 2019"}}
-- {{cite key="Smythies_2015" text="Smythies, 2015"}}
-- {{cite key="Bentrup_1972" text="Bentrup, 1972"}}
-- {{cite key="Albrecht_Buehler_1985" text="Albrecht-Buehler, 1985"}}
-- {{cite key="Ford_2017" text="Ford, 2017"}}
-- {{cite key="Siccardi_and_Adamatzky_2017" text="Siccardi and Adamatzky, 2017"}}
-- {{cite key="Barvitenko_et_al__2018" text="Barvitenko et al., 2018"}}
-- {{cite key="Graham_et_al__2018" text="Graham et al., 2018"}}
-- {{cite key="Gregg_1959" text="Gregg, 1959"}}
-- {{cite key="Sogabe_et_al__2019" text="Sogabe et al., 2019"}}
-- {{cite key="Koch_et_al__2017" text="Koch et al., 2017"}}
-- {{cite key="Gordeeva_et_al__2004" text="Gordeeva et al., 2004"}}
-- {{cite key="Morgan_1901" text="Morgan, 1901"}}
-- {{cite key="Tasneem_et_al__2005" text="Tasneem et al., 2005"}}
-- {{cite key="Liebeskind_et_al__2011" text="Liebeskind et al., 2011"}}
-- {{cite key="Burkhardt_2015" text="Burkhardt, 2015"}}
-- {{cite key="Saigusa_et_al__2008" text="Saigusa et al., 2008"}}
-- {{cite key="Pezzulo_and_Castelfranchi_2009" text="Pezzulo and Castelfranchi, 2009"}}
-- {{cite key="Stepp_2009" text="Stepp, 2009"}}
-- {{cite key="Shemesh_et_al__2010" text="Shemesh et al., 2010"}}
-- {{cite key="Stepp_and_Turvey_2010" text="Stepp and Turvey, 2010"}}
-- {{cite key="Mossbridge_et_al__2012" text="Mossbridge et al., 2012"}}
-- {{cite key="Dhar_et_al__2013" text="Dhar et al., 2013"}}
-- {{cite key="Goel_and_Mehta_2013" text="Goel and Mehta, 2013"}}
-- {{cite key="Bohm_et_al__2016" text="Bohm et al., 2016"}}
-- {{cite key="Berker_et_al__2016" text="Berker et al., 2016"}}
-- {{cite key="Katz_and_Springer_2016" text="Katz and Springer, 2016"}}
-- {{cite key="Peters_et_al__2017" text="Peters et al., 2017"}}
-- {{cite key="Wilson_et_al__2017" text="Wilson et al., 2017"}}
-- {{cite key="Gagliano_et_al__2018" text="Gagliano et al., 2018"}}
-- {{cite key="Katz_et_al__2018" text="Katz et al., 2018"}}
-- {{cite key="Koshland_1983" text="Koshland, 1983"}}
-- {{cite key="Morimoto_and_Koshland_1991" text="Morimoto and Koshland, 1991"}}
-- {{cite key="Sarto_Jackson_and_Tomaska_2016" text="Sarto-Jackson and Tomaska, 2016"}}
-- {{cite key="Eisenstein_1975" text="Eisenstein, 1975"}}
-- {{cite key="Boisseau_et_al__2016" text="Boisseau et al., 2016"}}
-- {{cite key="Lyon_2006" text="Lyon, 2006"}}
-- {{cite key="Watson_et_al__2010" text="Watson et al., 2010"}}
-- {{cite key="Stockwell_et_al__2015" text="Stockwell et al., 2015"}}
-- {{cite key="Prentice_Mott_et_al__2016" text="Prentice-Mott et al., 2016"}}
-- {{cite key="Dent_2017" text="Dent, 2017"}}
-- {{cite key="Keefe_2017" text="Keefe, 2017"}}
-- {{cite key="Gabalda_Sagarra_et_al__2018" text="Gabalda-Sagarra et al., 2018"}}
-- {{cite key="Bulcha_et_al__2019" text="Bulcha et al., 2019"}}
-- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-- {{cite key="Vandenberg_et_al__2012" text="Vandenberg et al., 2012"}}
-- {{cite key="Pinet_and_McLaughlin_2019" text="Pinet and McLaughlin, 2019"}}
-- {{cite key="Farinella_Ferruzza_1956" text="Farinella-Ferruzza, 1956"}}
-- {{cite key="Fankhauser_1945" text="Fankhauser, 1945"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Lobikin_et_al__2015" text="Lobikin et al., 2015"}}
-- {{cite key="Sullivan_et_al__2016" text="Sullivan et al., 2016"}}
-- {{cite key="Mathews_and_Levin_2018" text="Mathews and Levin, 2018"}}
-- {{cite key="Mclaughlin_and_Levin_2018" text="Mclaughlin and Levin, 2018"}}
-- {{cite key="Duijn_et_al__2006" text="Duijn et al., 2006"}}
-- {{cite key="Funk_2013" text="Funk, 2013"}}
-- {{cite key="Levin_and_Martyniuk_2018" text="Levin and Martyniuk, 2018"}}
-- {{cite key="Prindle_et_al__2015" text="Prindle et al., 2015"}}
-- {{cite key="Bates_2015" text="Bates, 2015"}}
-- {{cite key="Houten_1979" text="Houten, 1979"}}
-- {{cite key="Sundelacruz_et_al__2009" text="Sundelacruz et al., 2009"}}
-- {{cite key="Levin_2014" text="Levin, 2014"}}
-- {{cite key="Hernandez_Diaz_and_Levin_2014" text="Hernandez-Diaz and Levin, 2014"}}
-- {{cite key="Buchanan_1922" text="Buchanan, 1922"}}
-- {{cite key="Tseng_et_al__2010" text="Tseng et al., 2010"}}
-- {{cite key="Grossberg_1978" text="Grossberg, 1978"}}
-- {{cite key="Cook_et_al__2014" text="Cook et al., 2014"}}
-- {{cite key="Pfeifer_et_al__2007a" text="Pfeifer et al., 2007a"}}
-- {{cite key="Pfeifer_and_Gomez_2009" text="Pfeifer and Gomez, 2009"}}
-- {{cite key="Chernet_and_Levin_2013a" text="Chernet and Levin, 2013a"}}
-- {{cite key="Moore_et_al__2017" text="Moore et al., 2017"}}
-- {{cite key="Yamasaki_et_al__1995" text="Yamasaki et al., 1995"}}
-- {{cite key="Ruch_and_Trosko_2001" text="Ruch and Trosko, 2001"}}
-- {{cite key="Davies_and_Lineweaver_2011" text="Davies and Lineweaver, 2011"}}
-- {{cite key="Bussey_et_al__2017" text="Bussey et al., 2017"}}
-- {{cite key="Zhou_et_al__2018a" text="Zhou et al., 2018a"}}
-- {{cite key="Kull_2000" text="Kull, 2000"}}
-- {{cite key="Ay_and_Lohr_2015" text="Ay and Lohr, 2015"}}
-- {{cite key="Krakauer_et_al__2014" text="Krakauer et al., 2014"}}
-- {{cite key="Illmensee_and_Mintz_1976" text="Illmensee and Mintz, 1976"}}
-- {{cite key="Kasemeier_Kulesa_et_al__2008" text="Kasemeier-Kulesa et al., 2008"}}
-- {{cite key="Oviedo_and_Beane_2009" text="Oviedo and Beane, 2009"}}
-- {{cite key="Lobikin_et_al__2012" text="Lobikin et al., 2012"}}
-- {{cite key="Chernet_and_Levin_2013b" text="Chernet and Levin, 2013b"}}
-- {{cite key="Chernet_et_al__2015" text="Chernet et al., 2015"}}
-- {{cite key="Werren_2011" text="Werren, 2011"}}
-- {{cite key="Kourilsky_2012" text="Kourilsky, 2012"}}
-- {{cite key="Tononi_2008" text="Tononi, 2008"}}
-- {{cite key="Gogna_et_al__2015" text="Gogna et al., 2015"}}
-- {{cite key="Heams_2012" text="Heams, 2012"}}
-- {{cite key="Egeblad_et_al__2010" text="Egeblad et al., 2010"}}
-- {{cite key="Gabrilovich_2017" text="Gabrilovich, 2017"}}
-- {{cite key="Vieira_and_McCusker_2019" text="Vieira and McCusker, 2019"}}
-- {{cite key="Hoel_et_al__2013" text="Hoel et al., 2013"}}
-- {{cite key="Mintz_and_Illmensee_1975" text="Mintz and Illmensee, 1975"}}
-- {{cite key="Kulesa_et_al__2006" text="Kulesa et al., 2006"}}
-- {{cite key="Soto_and_Sonnenschein_2013" text="Soto and Sonnenschein, 2013"}}
-- {{cite key="Sonnenschein_and_Soto_2015" text="Sonnenschein and Soto, 2015"}}
-- {{cite key="Couzin_2009" text="Couzin, 2009"}}
-- {{cite key="Deisboeck_and_Couzin_2009" text="Deisboeck and Couzin, 2009"}}
-- {{cite key="Gomes_et_al__2013" text="Gomes et al., 2013"}}
-- {{cite key="Rubenstein_et_al__2014" text="Rubenstein et al., 2014"}}
-- {{cite key="Beekman_and_Oldroyd_2008" text="Beekman and Oldroyd, 2008"}}
-- {{cite key="Turner_2016" text="Turner, 2016"}}
-- {{cite key="Seeley_2009" text="Seeley, 2009"}}
-- {{cite key="Turner_2011" text="Turner, 2011"}}
-- {{cite key="Barandiaran_et_al__2009" text="Barandiaran et al., 2009"}}
-- {{cite key="Weiss_1967" text="Weiss, 1967"}}
-- {{cite key="Michod_2007" text="Michod, 2007"}}
-- {{cite key="Godfrey_Smith_2009" text="Godfrey-Smith, 2009"}}
-- {{cite key="Murase_and_Asakura_2003" text="Murase and Asakura, 2003"}}
-- {{cite key="Beer_2014" text="Beer, 2014"}}
-- {{cite key="Cannon_1932" text="Cannon, 1932"}}
-- {{cite key="Wiener_1961" text="Wiener, 1961"}}
-- {{cite key="Maturana_and_Varela_1980" text="Maturana and Varela, 1980"}}

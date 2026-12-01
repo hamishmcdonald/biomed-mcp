@@ -3,7 +3,7 @@ title: "Gene knockdown in planarians using RNA interference , Cold Spring Harbor
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008OviedoGeneKnockdownInPlanariansUsingRnaInterference.md"
+source_path: "levin_archive/papers/2008OviedoGeneKnockdownInPlanariansUsingRnaInterference.md"
 quality: "ok"
 quality_reasons: ""
 ---

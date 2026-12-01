@@ -3,7 +3,7 @@ title: "Local and long-range endogenous resting potential gradients antagonistic
 year: "2015"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2015PaiLocalAndLongRangeEndogenousRestingPotentialGradients.md"
+source_path: "levin_archive/papers/2015PaiLocalAndLongRangeEndogenousRestingPotentialGradients.md"
 quality: "ok"
 quality_reasons: ""
 ---

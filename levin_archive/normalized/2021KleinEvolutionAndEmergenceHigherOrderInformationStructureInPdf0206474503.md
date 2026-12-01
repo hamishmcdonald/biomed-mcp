@@ -3,7 +3,7 @@ title: "Evolution and emergence: higher order information structure in protein i
 year: "2021"
 doi: "10.1093/intbio/zyab020/6474503"
 source_format: "pdf"
-source_path: "levin_archive\papers\2021KleinEvolutionAndEmergenceHigherOrderInformationStructureI.pdf"
+source_path: "levin_archive/papers/2021KleinEvolutionAndEmergenceHigherOrderInformationStructureI.pdf"
 pages: 17
 content_suspect: false
 quality: "ok"

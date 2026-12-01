@@ -3,7 +3,7 @@ title: "The body electric 2.0: recent advances in developmental bioelectricity f
 year: "2018"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2018MathewsTheBodyElectric20RecentAdvancesIn.md"
+source_path: "levin_archive/papers/2018MathewsTheBodyElectric20RecentAdvancesIn.md"
 quality: "ok"
 quality_reasons: ""
 ---

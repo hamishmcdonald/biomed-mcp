@@ -3,7 +3,7 @@ title: "Synthetic living machines: A new window on life"
 year: "2021"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2021EbrahimkhaniSyntheticLivingMachinesANewWindowOnLife.xml"
+source_path: "levin_archive/papers/2021EbrahimkhaniSyntheticLivingMachinesANewWindowOnLife.xml"
 quality: "ok"
 quality_reasons: ""
 ---

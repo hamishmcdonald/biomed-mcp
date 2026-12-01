@@ -3,7 +3,7 @@ title: "IK channel activation increases tumor growth and induces differential be
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017ThurberIkChannelActivationIncreasesTumorGrowthAndInduces.xml"
+source_path: "levin_archive/papers/2017ThurberIkChannelActivationIncreasesTumorGrowthAndInduces.xml"
 quality: "ok"
 quality_reasons: ""
 ---

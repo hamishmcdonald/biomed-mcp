@@ -3,13 +3,12 @@ title: "The Artificial Experimentalist: Discovery and Control of Self-Organizing
 year: "2026"
 doi: "10.1162/ISAL.a.971"
 source_format: "latex"
-source_path: "levin_archive\papers\2026CvjetkoTheArtificialExperimentalistDiscoveryAndControlOfSelfLatex"
+source_path: "levin_archive/papers/2026CvjetkoTheArtificialExperimentalistDiscoveryAndControlOfSelfLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # The Artificial Experimentalist: Discovery and Control of Self-Organizing Phenomena with Autotelic Reinforcement Learning
-
 
 ## Abstract
 

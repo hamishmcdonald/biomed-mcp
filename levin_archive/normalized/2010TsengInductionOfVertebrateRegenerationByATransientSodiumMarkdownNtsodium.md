@@ -3,7 +3,7 @@ title: "Induction of Vertebrate Regeneration by a Transient Sodium Current"
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010TsengInductionOfVertebrateRegenerationByATransientSodium.md"
+source_path: "levin_archive/papers/2010TsengInductionOfVertebrateRegenerationByATransientSodium.md"
 quality: "ok"
 quality_reasons: ""
 ---

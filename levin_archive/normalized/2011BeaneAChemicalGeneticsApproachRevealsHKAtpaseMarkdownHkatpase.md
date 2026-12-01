@@ -3,7 +3,7 @@ title: "A Chemical Genetics Approach Reveals H,K-ATPase-Mediated Membrane Voltag
 year: "2011"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2011BeaneAChemicalGeneticsApproachRevealsHKAtpase.md"
+source_path: "levin_archive/papers/2011BeaneAChemicalGeneticsApproachRevealsHKAtpase.md"
 quality: "ok"
 quality_reasons: ""
 ---

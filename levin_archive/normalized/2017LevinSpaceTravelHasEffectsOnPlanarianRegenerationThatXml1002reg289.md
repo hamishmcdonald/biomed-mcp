@@ -3,7 +3,7 @@ title: "Space travel has effects on planarian regeneration that cannot be explai
 year: "2017"
 doi: "10.1002/reg2.89"
 source_format: "xml"
-source_path: "levin_archive\papers\2017LevinSpaceTravelHasEffectsOnPlanarianRegenerationThat.xml"
+source_path: "levin_archive/papers/2017LevinSpaceTravelHasEffectsOnPlanarianRegenerationThat.xml"
 quality: "ok"
 quality_reasons: ""
 ---

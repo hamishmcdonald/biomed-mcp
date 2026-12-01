@@ -3,7 +3,7 @@ title: "Introduction to provocative questions in Left-Right asymmetry , Philosop
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016LevinIntroductionToProvocativeQuestionsInLeftRightAsymmetr.md"
+source_path: "levin_archive/papers/2016LevinIntroductionToProvocativeQuestionsInLeftRightAsymmetr.md"
 quality: "ok"
 quality_reasons: ""
 ---

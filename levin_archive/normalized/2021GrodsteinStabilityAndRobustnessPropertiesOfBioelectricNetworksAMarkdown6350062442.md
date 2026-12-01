@@ -3,7 +3,7 @@ title: "Stability and robustness properties of bioelectric networks: A computati
 year: "2021"
 doi: "10.1063/5.0062442"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021GrodsteinStabilityAndRobustnessPropertiesOfBioelectricNetworks.md"
+source_path: "levin_archive/papers/2021GrodsteinStabilityAndRobustnessPropertiesOfBioelectricNetworks.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,10 +3,11 @@ title: "Bioelectric regulation of innate immune system function in regenerating 
 year: "2017"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2017ParBioelectricRegulationOfInnateImmuneSystemFunctionIn.md"
+source_path: "levin_archive/papers/2017ParBioelectricRegulationOfInnateImmuneSystemFunctionIn.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis , npj Regenerative Medicine , 2: 15
 
 ## Abstract
@@ -181,6 +182,8 @@ Sub-network enrichment analysis (SNEA) was performed in Pathway Studio 10.0 (Els
 
 Delves, P. J. & Roitt, I. M. The immune system. First of two parts. N. Engl. J. Med. 343 , 37–49 2000.
 
+Article CAS PubMed Google Scholar
+
 - Mescher, A. L. & Neff, A. W. Regenerative capacity and the developing immune system. Adv. Biochem. Eng. Biotechnol. 93 , 39–66 2005. CAS PubMed Google Scholar
 
 Mescher, A. L. & Neff, A. W. Regenerative capacity and the developing immune system. Adv. Biochem. Eng. Biotechnol. 93 , 39–66 2005.
@@ -191,6 +194,8 @@ CAS PubMed Google Scholar
 
 Fukazawa, T., Naora, Y., Kunieda, T. & Kubo, T. Suppression of the immune response potentiates tadpole tail regeneration during the refractory period. Development 136 , 2323–2327 2009.
 
+Article CAS PubMed Google Scholar
+
 - Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Chasing the recipe for a pro-regenerative immune system. Semin. Cell. Dev. Biol . doi: 10.1016/j.semcdb.2016.08.008 2016.
 
 Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Chasing the recipe for a pro-regenerative immune system. Semin. Cell. Dev. Biol . doi: 10.1016/j.semcdb.2016.08.008 2016.
@@ -199,37 +204,55 @@ Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Chasing the recipe for a pro-rege
 
 Godwin, J. W. & Rosenthal, N. Scar-free wound healing and regeneration in amphibians: immunological influences on regenerative success. Differentiation 87 , 66–75 2014.
 
+Article CAS PubMed Google Scholar
+
 - Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Macrophages are required for adult salamander limb regeneration. Proc. Natl Acad. Sci. U. S. A. 110 , 9415–9420 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Macrophages are required for adult salamander limb regeneration. Proc. Natl Acad. Sci. U. S. A. 110 , 9415–9420 2013.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Robert, J. & Cohen, N. The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century. Dev. Comp. Immunol. 35 , 916–923 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Robert, J. & Cohen, N. The genus Xenopus as a multispecies model for evolutionary and comparative immunobiology of the 21st century. Dev. Comp. Immunol. 35 , 916–923 2011.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Vogel, G. Stem cells. Immune reactions help reprogram cells. Science 338 , 590 2012. Article CAS PubMed Google Scholar
 
 Vogel, G. Stem cells. Immune reactions help reprogram cells. Science 338 , 590 2012.
+
+Article CAS PubMed Google Scholar
 
 - Delves, P. J. & Roitt, I. M. The immune system. Second of two parts. N. Engl. J. Med. 343 , 108–117 2000. Article CAS PubMed Google Scholar
 
 Delves, P. J. & Roitt, I. M. The immune system. Second of two parts. N. Engl. J. Med. 343 , 108–117 2000.
 
+Article CAS PubMed Google Scholar
+
 - Pashine, A., Valiante, N. M. & Ulmer, J. B. Targeting the innate immune response with improved vaccine adjuvants. Nat. Med. 11 , S63–S68 2005. Article CAS PubMed Google Scholar
 
 Pashine, A., Valiante, N. M. & Ulmer, J. B. Targeting the innate immune response with improved vaccine adjuvants. Nat. Med. 11 , S63–S68 2005.
+
+Article CAS PubMed Google Scholar
 
 - Mustard, J. & Levin, M. Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics. Soft Robot. 1 , 169–191 2014. Article Google Scholar
 
 Mustard, J. & Levin, M. Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics. Soft Robot. 1 , 169–191 2014.
 
+Article Google Scholar
+
 - Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol. 592 , 2295–2305 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. J. Physiol. 592 , 2295–2305 2014.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med. 5 , 657–676 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdiscip. Rev. Syst. Biol. Med. 5 , 657–676 2013.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Funk, R. Ion gradients in tissue and organ biology. Biol. Syst . doi: 10.4172/bso.1000105 2013.
 
@@ -239,17 +262,25 @@ Funk, R. Ion gradients in tissue and organ biology. Biol. Syst . doi: 10.4172/bs
 
 Bates, E. Ion channels in development and cancer. Annu. Rev. Cell Dev. Biol. 31 , 231–247 2015.
 
+Article CAS PubMed Google Scholar
+
 - Li, C., Levin, M. & Kaplan, D. L. Bioelectric modulation of macrophage polarization. Sci. Rep. 6 , 21044 2016. Article CAS PubMed PubMed Central Google Scholar
 
 Li, C., Levin, M. & Kaplan, D. L. Bioelectric modulation of macrophage polarization. Sci. Rep. 6 , 21044 2016.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P. et al. Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci. 35 , 4366–4385 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al. Endogenous gradients of resting potential instructively pattern embryonic neural tissue via Notch signaling and regulation of proliferation. J. Neurosci. 35 , 4366–4385 2015.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Schmitt, S. M., Gull, M. & Brandli, A. W. Engineering Xenopus embryos for phenotypic drug discovery screening. Adv. Drug. Deliv. Rev. 69-70 , 225–246 2014. Article CAS PubMed Google Scholar
 
 Schmitt, S. M., Gull, M. & Brandli, A. W. Engineering Xenopus embryos for phenotypic drug discovery screening. Adv. Drug. Deliv. Rev. 69-70 , 225–246 2014.
+
+Article CAS PubMed Google Scholar
 
 - King, M. W., Neff, A. W. & Mescher, A. L. The developing Xenopus limb as a model for studies on the balance between inflammation and regeneration. Anat. Rec . doi: 10.1002/ar.22443 2012.
 
@@ -259,17 +290,25 @@ King, M. W., Neff, A. W. & Mescher, A. L. The developing Xenopus limb as a model
 
 Robert, J. & Ohta, Y. Comparative and developmental study of the immune system in Xenopus. Dev. Dyn. 238 , 1249–1270 2009.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Tseng, A. S. & Levin, M. Tail regeneration in Xenopus laevis as a model for understanding tissue repair. J. Dent. Res. 87 , 806–816 2008. Article CAS PubMed Google Scholar
 
 Tseng, A. S. & Levin, M. Tail regeneration in Xenopus laevis as a model for understanding tissue repair. J. Dent. Res. 87 , 806–816 2008.
+
+Article CAS PubMed Google Scholar
 
 - Beck, C. W., Izpisua Belmonte, J. C. & Christen, B. Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms. Dev. Dyn. 238 , 1226–1248 2009. Article CAS PubMed Google Scholar
 
 Beck, C. W., Izpisua Belmonte, J. C. & Christen, B. Beyond early development: Xenopus as an emerging model for the study of regenerative mechanisms. Dev. Dyn. 238 , 1226–1248 2009.
 
+Article CAS PubMed Google Scholar
+
 - Aurora, A. B. & Olson, E. N. Immune modulation of stem cells and regeneration. Cell Stem Cell 15 , 14–25 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Aurora, A. B. & Olson, E. N. Immune modulation of stem cells and regeneration. Cell Stem Cell 15 , 14–25 2014.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Mescher, A. L., Neff, A. W. & King, M. W. Inflammation and immunity in organ regeneration. Dev. Comp. Immunol . doi: 10.1016/j.dci.2016.02.015 2016.
 
@@ -279,29 +318,43 @@ Mescher, A. L., Neff, A. W. & King, M. W. Inflammation and immunity in organ reg
 
 Wiles, T. J., Bower, J. M., Redd, M. J. & Mulvey, M. A. Use of zebrafish to probe the divergent virulence potentials and toxin requirements of extraintestinal pathogenic Escherichia coli . PLoS Pathog. 5 , e1000697 2009.
 
+Article PubMed PubMed Central Google Scholar
+
 - Levin, M. Bioelectric mechanisms in regeneration: unique aspects and future perspectives. Semin. Cell Dev. Biol. 20 , 543–556 2009. Article PubMed PubMed Central Google Scholar
 
 Levin, M. Bioelectric mechanisms in regeneration: unique aspects and future perspectives. Semin. Cell Dev. Biol. 20 , 543–556 2009.
+
+Article PubMed PubMed Central Google Scholar
 
 - Levin, M. & Stevenson, C. G. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu. Rev. Biomed. Eng. 14 , 295–323 2012. Article CAS PubMed Google Scholar
 
 Levin, M. & Stevenson, C. G. Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu. Rev. Biomed. Eng. 14 , 295–323 2012.
 
+Article CAS PubMed Google Scholar
+
 - Stewart, S., Rojas-Munoz, A. & Izpisua Belmonte, J. C. Bioelectricity and epimorphic regeneration. BioEssays 29 , 1133–1137 2007. Article PubMed Google Scholar
 
 Stewart, S., Rojas-Munoz, A. & Izpisua Belmonte, J. C. Bioelectricity and epimorphic regeneration. BioEssays 29 , 1133–1137 2007.
+
+Article PubMed Google Scholar
 
 - Adams, D. S. A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration. Tissue Eng. 14 , 1461–1468 2008. Article CAS Google Scholar
 
 Adams, D. S. A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration. Tissue Eng. 14 , 1461–1468 2008.
 
+Article CAS Google Scholar
+
 - Nuccitelli, R. Endogenous electric fields in embryos during development, regeneration and wound healing. Radiat. Prot. Dosimetry 106 , 375–383 2003. Article CAS PubMed Google Scholar
 
 Nuccitelli, R. Endogenous electric fields in embryos during development, regeneration and wound healing. Radiat. Prot. Dosimetry 106 , 375–383 2003.
 
+Article CAS PubMed Google Scholar
+
 - Blackiston, D. J., Anderson, G. M., Rahman, N., Bieck, C. & Levin, M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics 12 , 170–184 2015. Article CAS PubMed Google Scholar
 
 Blackiston, D. J., Anderson, G. M., Rahman, N., Bieck, C. & Levin, M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics 12 , 170–184 2015.
+
+Article CAS PubMed Google Scholar
 
 - Lobikin, M., Pare, J. F., Kaplan, D. L. & Levin, M. Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos. Int. J. Dev. Biol . doi: 10.1387/ijdb.150198ml 2015.
 
@@ -311,29 +364,43 @@ Lobikin, M., Pare, J. F., Kaplan, D. L. & Levin, M. Selective depolarization of 
 
 Lobikin, M. et al. Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8 , ra99 2015.
 
+Article PubMed Google Scholar
+
 - Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Models Mech. 4 , 67–85 2011. Article CAS Google Scholar
 
 Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Models Mech. 4 , 67–85 2011.
+
+Article CAS Google Scholar
 
 - Pettengill, M. A., Lam, V. W., Ollawa, I., Marques-da-Silva, C. & Ojcius, D. M. Ivermectin inhibits growth of Chlamydia trachomatis in epithelial cells. PLoS ONE 7 , e48456 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pettengill, M. A., Lam, V. W., Ollawa, I., Marques-da-Silva, C. & Ojcius, D. M. Ivermectin inhibits growth of Chlamydia trachomatis in epithelial cells. PLoS ONE 7 , e48456 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Lim, L. E. et al. Anthelmintic avermectins kill Mycobacterium tuberculosis, including multidrug-resistant clinical strains. Antimicrob. Agents Chemother. 57 , 1040–1046 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Lim, L. E. et al. Anthelmintic avermectins kill Mycobacterium tuberculosis, including multidrug-resistant clinical strains. Antimicrob. Agents Chemother. 57 , 1040–1046 2013.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Sundelacruz, S., Li, C., Choi, Y. J., Levin, M. & Kaplan, D. L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials 34 , 6695–6705 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Sundelacruz, S., Li, C., Choi, Y. J., Levin, M. & Kaplan, D. L. Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone. Biomaterials 34 , 6695–6705 2013.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Levin, M., Thorlin, T., Robinson, K. R., Nogi, T. & Mercola, M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 , 77–89 2002. Article CAS PubMed Google Scholar
 
 Levin, M., Thorlin, T., Robinson, K. R., Nogi, T. & Mercola, M. Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111 , 77–89 2002.
 
+Article CAS PubMed Google Scholar
+
 - Liu, J. H. et al. Role of an inward rectifier K+ current and of hyperpolarization in human myoblast fusion. J. Physiol. 510 , 467–476 1998. Pt 2. Article CAS PubMed PubMed Central Google Scholar
 
 Liu, J. H. et al. Role of an inward rectifier K+ current and of hyperpolarization in human myoblast fusion. J. Physiol. 510 , 467–476 1998. Pt 2.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P. et al. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration (Oxford, England) 3 , 3–25 2016. CAS Google Scholar
 
@@ -345,77 +412,115 @@ CAS Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan, D. L. Comparison of the depolarization response of human mesenchymal stem cells from different donors. Sci. Rep. 5 , 18279 2015.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 30 , 13192–13200 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J. Neurosci. 30 , 13192–13200 2010.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Kralj, J. M., Hochbaum, D. R., Douglass, A. D. & Cohen, A. E. Electrical spiking in Escherichia coli probed with a fluorescent voltage-indicating protein. Science 333 , 345–348 2011. Article CAS PubMed Google Scholar
 
 Kralj, J. M., Hochbaum, D. R., Douglass, A. D. & Cohen, A. E. Electrical spiking in Escherichia coli probed with a fluorescent voltage-indicating protein. Science 333 , 345–348 2011.
 
+Article CAS PubMed Google Scholar
+
 - Humphries, J. et al. Species-independent attraction to biofilms through electrical signaling. Cell 168 , 200–209 2017. e212. Article CAS PubMed Google Scholar
 
 Humphries, J. et al. Species-independent attraction to biofilms through electrical signaling. Cell 168 , 200–209 2017. e212.
+
+Article CAS PubMed Google Scholar
 
 - Adams, D. S. & Levin, M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. 352 , 95–122 2013. Article CAS PubMed Google Scholar
 
 Adams, D. S. & Levin, M. Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation. Cell Tissue Res. 352 , 95–122 2013.
 
+Article CAS PubMed Google Scholar
+
 - Beg, A. A. & Jorgensen, E. M. EXP-1 is an excitatory GABA-gated cation channel. Nat. Neurosci. 6 , 1145–1152 2003. Article CAS PubMed Google Scholar
 
 Beg, A. A. & Jorgensen, E. M. EXP-1 is an excitatory GABA-gated cation channel. Nat. Neurosci. 6 , 1145–1152 2003.
+
+Article CAS PubMed Google Scholar
 
 - Hinard, V., Belin, D., Konig, S., Bader, C. R. & Bernheim, L. Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242. Development 135 , 859–867 2008. Article CAS PubMed Google Scholar
 
 Hinard, V., Belin, D., Konig, S., Bader, C. R. & Bernheim, L. Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242. Development 135 , 859–867 2008.
 
+Article CAS PubMed Google Scholar
+
 - Bertoli, A., Moran, O. & Conti, F. Activation and deactivation properties of rat brain K+ channels of the Shaker-related subfamily. Eur. Biophys. J. 23 , 379–384 1994. Article CAS PubMed Google Scholar
 
 Bertoli, A., Moran, O. & Conti, F. Activation and deactivation properties of rat brain K+ channels of the Shaker-related subfamily. Eur. Biophys. J. 23 , 379–384 1994.
+
+Article CAS PubMed Google Scholar
 
 - Strutz-Seebohm, N. et al. Comparison of potent Kv1.5 potassium channel inhibitors reveals the molecular basis for blocking kinetics and binding mode. Cell. Physiol. Biochem. 20 , 791–800 2007. Article CAS PubMed Google Scholar
 
 Strutz-Seebohm, N. et al. Comparison of potent Kv1.5 potassium channel inhibitors reveals the molecular basis for blocking kinetics and binding mode. Cell. Physiol. Biochem. 20 , 791–800 2007.
 
+Article CAS PubMed Google Scholar
+
 - Adams, D. S., Lemire, J. M., Kramer, R. H. & Levin, M. Optogenetics in developmental biology: using light to control ion flux-dependent signals in Xenopus embryos. Int. J. Dev. Biol. 58 , 851–861 2014. Article CAS Google Scholar
 
 Adams, D. S., Lemire, J. M., Kramer, R. H. & Levin, M. Optogenetics in developmental biology: using light to control ion flux-dependent signals in Xenopus embryos. Int. J. Dev. Biol. 58 , 851–861 2014.
+
+Article CAS Google Scholar
 
 - Adams, D. S. et al. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133 , 1657–1671 2006. Article CAS PubMed PubMed Central Google Scholar
 
 Adams, D. S. et al. Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133 , 1657–1671 2006.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Miyanaga, Y., Shiurba, R., Nagata, S., Pfeiffer, C. J. & Asashima, M. Induction of blood cells in Xenopus embryo explants. Dev. Genes Evol. 207 , 417–426 1998. Article CAS PubMed Google Scholar
 
 Miyanaga, Y., Shiurba, R., Nagata, S., Pfeiffer, C. J. & Asashima, M. Induction of blood cells in Xenopus embryo explants. Dev. Genes Evol. 207 , 417–426 1998.
+
+Article CAS PubMed Google Scholar
 
 - Lobikin, M., Chernet, B., Lobo, D. & Levin, M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 9 , 065002 2012. Article PubMed PubMed Central Google Scholar
 
 Lobikin, M., Chernet, B., Lobo, D. & Levin, M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo. Phys. Biol. 9 , 065002 2012.
 
+Article PubMed PubMed Central Google Scholar
+
 - Fukumoto, T., Kema, I. P. & Levin, M. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 , 794–803 2005. Article CAS PubMed Google Scholar
 
 Fukumoto, T., Kema, I. P. & Levin, M. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 , 794–803 2005.
+
+Article CAS PubMed Google Scholar
 
 - Fukumoto, T., Blakely, R. & Levin, M. Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci. 27 , 349–363 2005. Article CAS PubMed Google Scholar
 
 Fukumoto, T., Blakely, R. & Levin, M. Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci. 27 , 349–363 2005.
 
+Article CAS PubMed Google Scholar
+
 - Conners, D. E., Rogers, E. D., Armbrust, K. L., Kwon, J. W. & Black, M. C. Growth and development of tadpoles (Xenopus laevis) exposed to selective serotonin reuptake inhibitors, fluoxetine and sertraline, throughout metamorphosis. Environ. Toxicol. Chem. 28 , 2671–2676 2009. Article CAS PubMed Google Scholar
 
 Conners, D. E., Rogers, E. D., Armbrust, K. L., Kwon, J. W. & Black, M. C. Growth and development of tadpoles (Xenopus laevis) exposed to selective serotonin reuptake inhibitors, fluoxetine and sertraline, throughout metamorphosis. Environ. Toxicol. Chem. 28 , 2671–2676 2009.
+
+Article CAS PubMed Google Scholar
 
 - Lemberger, L. et al. Fluoxetine, a selective serotonin uptake inhibitor. Clin. Pharmacol. Ther. 23 , 421–429 1978. Article CAS PubMed Google Scholar
 
 Lemberger, L. et al. Fluoxetine, a selective serotonin uptake inhibitor. Clin. Pharmacol. Ther. 23 , 421–429 1978.
 
+Article CAS PubMed Google Scholar
+
 - Patel, H. B., Montero-Melendez, T., Greco, K. V. & Perretti, M. Melanocortin receptors as novel effectors of macrophage responses in inflammation. Front. Immunol. 2 , 41 2011. Article PubMed PubMed Central Google Scholar
 
 Patel, H. B., Montero-Melendez, T., Greco, K. V. & Perretti, M. Melanocortin receptors as novel effectors of macrophage responses in inflammation. Front. Immunol. 2 , 41 2011.
 
+Article PubMed PubMed Central Google Scholar
+
 - Getting, S. J. et al. Redundancy of a functional melanocortin 1 receptor in the anti-inflammatory actions of melanocortin peptides: studies in the recessive yellow (e/e) mouse suggest an important role for melanocortin 3 receptor. J. Immunol. 170 , 3323–3330 2003. Article CAS PubMed Google Scholar
 
 Getting, S. J. et al. Redundancy of a functional melanocortin 1 receptor in the anti-inflammatory actions of melanocortin peptides: studies in the recessive yellow (e/e) mouse suggest an important role for melanocortin 3 receptor. J. Immunol. 170 , 3323–3330 2003.
+
+Article CAS PubMed Google Scholar
 
 - Ramsey, I. S. & DeFelice, L. J. Serotonin transporter function and pharmacology are sensitive to expression level: evidence for an endogenous regulatory factor. J. Biol. Chem. 277 , 14475–14482 2002. CAS PubMed Google Scholar
 
@@ -427,33 +532,49 @@ CAS PubMed Google Scholar
 
 Levesque, M., Feng, Y., Jones, R. A. & Martin, P. Inflammation drives wound hyperpigmentation in zebrafish by recruiting pigment cells to sites of tissue damage. Dis. Models Mech. 6 , 508–515 2013.
 
+Article CAS Google Scholar
+
 - Agricola, Z. N. et al. Identification of genes expressed in the migrating primitive myeloid lineage of Xenopus laevis. Dev. Dyn. 245 , 47–55 2016. Article CAS PubMed Google Scholar
 
 Agricola, Z. N. et al. Identification of genes expressed in the migrating primitive myeloid lineage of Xenopus laevis. Dev. Dyn. 245 , 47–55 2016.
+
+Article CAS PubMed Google Scholar
 
 - Harrison, M. et al. Matrix metalloproteinase genes in Xenopus development. Dev. Dyn. 231 , 214–220 2004. Article CAS PubMed Google Scholar
 
 Harrison, M. et al. Matrix metalloproteinase genes in Xenopus development. Dev. Dyn. 231 , 214–220 2004.
 
+Article CAS PubMed Google Scholar
+
 - Borgens, R. B. What is the role of naturally produced electric current in vertebrate regeneration and healing. Int. Rev. Cytol. 76 , 245–298 1982. Article CAS PubMed Google Scholar
 
 Borgens, R. B. What is the role of naturally produced electric current in vertebrate regeneration and healing. Int. Rev. Cytol. 76 , 245–298 1982.
+
+Article CAS PubMed Google Scholar
 
 - Levin, M. Large-scale biophysics: ion flows and regeneration. Trends Cell Biol. 17 , 262–271 2007. Article Google Scholar
 
 Levin, M. Large-scale biophysics: ion flows and regeneration. Trends Cell Biol. 17 , 262–271 2007.
 
+Article Google Scholar
+
 - Tseng, A. & Levin, M. Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun. Integr. Biol. 6 , 1–8 2013. Article Google Scholar
 
 Tseng, A. & Levin, M. Cracking the bioelectric code: probing endogenous ionic controls of pattern formation. Commun. Integr. Biol. 6 , 1–8 2013.
+
+Article Google Scholar
 
 - Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007. Article CAS PubMed Google Scholar
 
 Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 2007.
 
+Article CAS PubMed Google Scholar
+
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. Rep. 5 , 231–246 2009. Article Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan, D. L. Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. Rep. 5 , 231–246 2009.
+
+Article Google Scholar
 
 - Blackiston, D. J., McLaughlin, K. A. & Levin, M. Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle. Cell Cycle 8 , 3519–3528 2009. Article PubMed Central Google Scholar
 
@@ -465,81 +586,121 @@ Article PubMed Central Google Scholar
 
 Adams, D. S. et al. Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J. Physiol. 594 , 3245–3270 2016.
 
+Article CAS PubMed Google Scholar
+
 - Barragan, A., Weidner, J. M., Jin, Z., Korpi, E. R. & Birnir, B. GABAergic signalling in the immune system. Acta Physiol. (Oxf). 213 , 819–827 2015. Article CAS PubMed Google Scholar
 
 Barragan, A., Weidner, J. M., Jin, Z., Korpi, E. R. & Birnir, B. GABAergic signalling in the immune system. Acta Physiol. (Oxf). 213 , 819–827 2015.
+
+Article CAS PubMed Google Scholar
 
 - Zhang, X. et al. Ivermectin inhibits LPS-induced production of inflammatory cytokines and improves LPS-induced survival in mice. Inflamm. Res. 57 , 524–529 2008. Article CAS PubMed Google Scholar
 
 Zhang, X. et al. Ivermectin inhibits LPS-induced production of inflammatory cytokines and improves LPS-induced survival in mice. Inflamm. Res. 57 , 524–529 2008.
 
+Article CAS PubMed Google Scholar
+
 - Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323 2012.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Li, L., Yan, B., Shi, Y. Q., Zhang, W. Q. & Wen, Z. L. Live imaging reveals differing roles of macrophages and neutrophils during zebrafish tail fin regeneration. J. Biol. Chem. 287 , 25353–25360 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Li, L., Yan, B., Shi, Y. Q., Zhang, W. Q. & Wen, Z. L. Live imaging reveals differing roles of macrophages and neutrophils during zebrafish tail fin regeneration. J. Biol. Chem. 287 , 25353–25360 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Petrie, T. A., Strand, N. S., Yang, C. T., Rabinowitz, J. S. & Moon, R. T. Macrophages modulate adult zebrafish tail fin regeneration. Development 141 , 2581–2591 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Petrie, T. A., Strand, N. S., Yang, C. T., Rabinowitz, J. S. & Moon, R. T. Macrophages modulate adult zebrafish tail fin regeneration. Development 141 , 2581–2591 2014.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Randow, F., MacMicking, J. D. & James, L. C. Cellular self-defense: how cell-autonomous immunity protects against pathogens. Science 340 , 701–706 2013. Article CAS PubMed Google Scholar
 
 Randow, F., MacMicking, J. D. & James, L. C. Cellular self-defense: how cell-autonomous immunity protects against pathogens. Science 340 , 701–706 2013.
 
+Article CAS PubMed Google Scholar
+
 - Dormann, P. et al. Cell-autonomous defense, re-organization and trafficking of membranes in plant-microbe interactions. New Phytol. 204 , 815–822 2014. Article PubMed Google Scholar
 
 Dormann, P. et al. Cell-autonomous defense, re-organization and trafficking of membranes in plant-microbe interactions. New Phytol. 204 , 815–822 2014.
+
+Article PubMed Google Scholar
 
 - Krasowska, M., Grzywna, Z. J., Mycielska, M. E. & Djamgoz, M. B. Patterning of endocytic vesicles and its control by voltage-gated Na+ channel activity in rat prostate cancer cells: fractal analyses. Eur. Biophys. J. 33 , 535–542 2004. Article CAS PubMed Google Scholar
 
 Krasowska, M., Grzywna, Z. J., Mycielska, M. E. & Djamgoz, M. B. Patterning of endocytic vesicles and its control by voltage-gated Na+ channel activity in rat prostate cancer cells: fractal analyses. Eur. Biophys. J. 33 , 535–542 2004.
 
+Article CAS PubMed Google Scholar
+
 - Kanner, B. I. Modulation of neurotransmitter transport by the activity of the action potential sodium ion channel in membrane vesicles from rat brain. Biochem 19 , 692–697 1980. Article CAS Google Scholar
 
 Kanner, B. I. Modulation of neurotransmitter transport by the activity of the action potential sodium ion channel in membrane vesicles from rat brain. Biochem 19 , 692–697 1980.
+
+Article CAS Google Scholar
 
 - Miao, Y., Li, G., Zhang, X., Xu, H. & Abraham, S. N. A. TRP channel senses lysosome neutralization by pathogens to trigger their expulsion. Cell 161 , 1306–1319 2015. Article CAS PubMed PubMed Central Google Scholar
 
 Miao, Y., Li, G., Zhang, X., Xu, H. & Abraham, S. N. A. TRP channel senses lysosome neutralization by pathogens to trigger their expulsion. Cell 161 , 1306–1319 2015.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Jackson, J. C., Walker, R. F., Brooks, W. H. & Roszman, T. L. Specific uptake of serotonin by murine macrophages. Life Sci. 42 , 1641–1650 1988. Article CAS PubMed Google Scholar
 
 Jackson, J. C., Walker, R. F., Brooks, W. H. & Roszman, T. L. Specific uptake of serotonin by murine macrophages. Life Sci. 42 , 1641–1650 1988.
+
+Article CAS PubMed Google Scholar
 
 - Gobin, V., Van Steendam, K., Denys, D. & Deforce, D. Selective serotonin reuptake inhibitors as a novel class of immunosuppressants. Int. Immunopharmacol. 20 , 148–156 2014. Article CAS PubMed Google Scholar
 
 Gobin, V., Van Steendam, K., Denys, D. & Deforce, D. Selective serotonin reuptake inhibitors as a novel class of immunosuppressants. Int. Immunopharmacol. 20 , 148–156 2014.
 
+Article CAS PubMed Google Scholar
+
 - Avitsur, R. et al. Prenatal fluoxetine exposure affects cytokine and behavioral response to an immune challenge. J. Neuroimmunol. 284 , 49–56 2015. Article CAS PubMed Google Scholar
 
 Avitsur, R. et al. Prenatal fluoxetine exposure affects cytokine and behavioral response to an immune challenge. J. Neuroimmunol. 284 , 49–56 2015.
+
+Article CAS PubMed Google Scholar
 
 - Hong, Y., Song, B., Chen, H. D. & Gao, X. H. Melanocytes and skin immunity. J. Investig. Dermatol. Symp. Proc. 17 , 37–39 2015. Article CAS PubMed Google Scholar
 
 Hong, Y., Song, B., Chen, H. D. & Gao, X. H. Melanocytes and skin immunity. J. Investig. Dermatol. Symp. Proc. 17 , 37–39 2015.
 
+Article CAS PubMed Google Scholar
+
 - Burkhart, C. G. & Burkhart, C. N. The mole theory: primary function of melanocytes and melanin may be antimicrobial defense and immunomodulation (not solar protection). Int. J. Dermatol. 44 , 340–342 2005. Article PubMed Google Scholar
 
 Burkhart, C. G. & Burkhart, C. N. The mole theory: primary function of melanocytes and melanin may be antimicrobial defense and immunomodulation (not solar protection). Int. J. Dermatol. 44 , 340–342 2005.
+
+Article PubMed Google Scholar
 
 - Arnold, L. et al. Inflammatory monocytes recruited after skeletal muscle injury switch into antiinflammatory macrophages to support myogenesis. J. Exp. Med. 204 , 1057–1069 2007. Article CAS PubMed PubMed Central Google Scholar
 
 Arnold, L. et al. Inflammatory monocytes recruited after skeletal muscle injury switch into antiinflammatory macrophages to support myogenesis. J. Exp. Med. 204 , 1057–1069 2007.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Chernet, B. T. & Levin, M. Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 , 3287–3306 2014. Article PubMed PubMed Central Google Scholar
 
 Chernet, B. T. & Levin, M. Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range. Oncotarget 5 , 3287–3306 2014.
+
+Article PubMed PubMed Central Google Scholar
 
 - Chernet, B. T. & Levin, M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Models Mech. 6 , 595–607 2013. Article CAS Google Scholar
 
 Chernet, B. T. & Levin, M. Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Models Mech. 6 , 595–607 2013.
 
+Article CAS Google Scholar
+
 - Tseng, A. S. & Levin, M. Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec. 295 , 1541–1551 2012. Article Google Scholar
 
 Tseng, A. S. & Levin, M. Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec. 295 , 1541–1551 2012.
+
+Article Google Scholar
 
 - Harland, R. M. In Xenopus laevis: Practical uses in Cell and Molecular Biology Vol. 36 (eds Kay, B. K. & Peng,H. B.) 685-695 Academic {{cite key="Press_1991" text="Press, 1991"}}.
 
@@ -557,9 +718,13 @@ Nieuwkoop, P. D.. & Faber, J. Normal Table of Xenopus laevis (Daudin) , {{cite k
 
 Dmochowski, I. J., Dmochowski, J. E., Oliveri, P., Davidson, E. H. & Fraser, S. E. Quantitative imaging of cis-regulatory reporters in living embryos. Proc. Natl Acad. Sci. U.S.A. 99 , 12895–12900 2002.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Yamada, A. et al. Usefulness and limitation of DiBAC4(3), a voltage-sensitive fluorescent dye, for the measurement of membrane potentials regulated by recombinant large conductance Ca2+-activated K+ channels in HEK293 cells. Jpn. J. Pharmacol. 86 , 342–350 2001. Article CAS PubMed Google Scholar
 
 Yamada, A. et al. Usefulness and limitation of DiBAC4(3), a voltage-sensitive fluorescent dye, for the measurement of membrane potentials regulated by recombinant large conductance Ca2+-activated K+ channels in HEK293 cells. Jpn. J. Pharmacol. 86 , 342–350 2001.
+
+Article CAS PubMed Google Scholar
 
 - Adams, D. S. & Levin, M. Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE. Cold Spring Harb. Protoc. 2012 , 459–464 2012. PubMed PubMed Central Google Scholar
 
@@ -650,10 +815,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="Press_1991" text="Press, 1991"}}
-- {{cite key="Press_2000" text="Press, 2000"}}
-- {{cite key="North_Holland_1967" text="North-Holland, 1967"}}
-- {{cite key="10.1038/s41536-017-0019-y" doi="10.1038/s41536-017-0019-y" text="10.1038/s41536-017-0019-y"}}

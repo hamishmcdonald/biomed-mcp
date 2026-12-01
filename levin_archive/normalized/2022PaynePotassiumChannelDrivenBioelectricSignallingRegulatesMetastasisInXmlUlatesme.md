@@ -3,7 +3,7 @@ title: "Potassium channel-driven bioelectric signalling regulates metastasis in 
 year: "2022"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2022PaynePotassiumChannelDrivenBioelectricSignallingRegulatesMe.xml"
+source_path: "levin_archive/papers/2022PaynePotassiumChannelDrivenBioelectricSignallingRegulatesMe.xml"
 quality: "ok"
 quality_reasons: ""
 ---

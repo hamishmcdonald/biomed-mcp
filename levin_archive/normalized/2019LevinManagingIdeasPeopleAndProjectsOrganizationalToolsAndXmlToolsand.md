@@ -3,7 +3,7 @@ title: "Managing Ideas, People, and Projects: Organizational Tools and Strategie
 year: "2019"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2019LevinManagingIdeasPeopleAndProjectsOrganizationalToolsAnd.xml"
+source_path: "levin_archive/papers/2019LevinManagingIdeasPeopleAndProjectsOrganizationalToolsAnd.xml"
 quality: "ok"
 quality_reasons: ""
 ---

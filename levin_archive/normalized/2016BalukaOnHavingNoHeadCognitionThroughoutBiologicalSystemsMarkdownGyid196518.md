@@ -3,7 +3,7 @@ title: "On Having No Head: Cognition throughout Biological Systems"
 year: "2016"
 doi: "10.3389/fpsyg.2016.00902/full?&utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Psychology&id=196518"
 source_format: "markdown"
-source_path: "levin_archive\papers\2016BaluKaOnHavingNoHeadCognitionThroughoutBiologicalSystems.md"
+source_path: "levin_archive/papers/2016BaluKaOnHavingNoHeadCognitionThroughoutBiologicalSystems.md"
 quality: "ok"
 quality_reasons: ""
 ---

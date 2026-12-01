@@ -1,0 +1,1100 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="acel14358" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="pmc-domain-id">2481</journal-id><journal-id journal-id-type="pmc-domain">acel</journal-id><journal-id journal-id-type="nlm-id">101130839</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11709101</article-id><article-id pub-id-type="pmcid-ver">PMC11709101.1</article-id><article-id pub-id-type="pmcaid">11709101</article-id><article-id pub-id-type="pmcaiid">11709101</article-id><article-id pub-id-type="pmid">39370688</article-id><article-id pub-id-type="doi">10.1111/acel.14358</article-id><article-id pub-id-type="publisher-id">ACEL14358</article-id><article-id pub-id-type="other">ACE-24-0479.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Mapping epidermal and dermal cellular senescence in human skin aging</article-title><alt-title alt-title-type="left-running-head">Yu et al.</alt-title></title-group><contrib-group><contrib id="acel14358-cr-0001" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="GT">Grace T.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7161-0787</contrib-id><xref rid="acel14358-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14358-cr-0002" contrib-type="author"><name name-style="western"><surname>Ganier</surname><given-names initials="C">Clarisse</given-names></name><xref rid="acel14358-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="acel14358-cr-0003" contrib-type="author"><name name-style="western"><surname>Allison</surname><given-names initials="DB">David B.</given-names></name><xref rid="acel14358-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="acel14358-cr-0004" contrib-type="author"><name name-style="western"><surname>Tchkonia</surname><given-names initials="T">Tamara</given-names></name><xref rid="acel14358-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="acel14358-cr-0005" contrib-type="author"><name name-style="western"><surname>Khosla</surname><given-names initials="S">Sundeep</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2936-4372</contrib-id><xref rid="acel14358-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="acel14358-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="acel14358-cr-0006" contrib-type="author"><name name-style="western"><surname>Kirkland</surname><given-names initials="JL">James L.</given-names></name><xref rid="acel14358-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="acel14358-cr-0007" contrib-type="author"><name name-style="western"><surname>Lynch</surname><given-names initials="MD">Magnus D.</given-names></name><xref rid="acel14358-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="acel14358-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="acel14358-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wyles</surname><given-names initials="SP">Saranya P.</given-names></name><xref rid="acel14358-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="acel14358-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><address><email>wyles.saranya@mayo.edu</email></address></contrib></contrib-group><aff id="acel14358-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Mayo Clinic Medical Scientist Training Program</named-content>
+<institution>Mayo Clinic Graduate School of Biomedical Sciences, Mayo Clinic Alix School of Medicine</institution>
+<city>Rochester</city>
+<named-content content-type="country-part">Minnesota</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel14358-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Centre for Gene Therapy and Regenerative Medicine</named-content>
+<institution>King's College London, Guy's Hospital</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="acel14358-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Indiana University School of Public Health</institution>
+<city>Bloomington</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel14358-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Division of Endocrinology and Metabolism, Department of Medicine</named-content>
+<institution>Center for Gerotherapeutics, Cedars‐Sinai Medical Center</institution>
+<city>Los Angeles</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel14358-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Division of Endocrinology, Department of Medicine</named-content>
+<institution>Mayo Clinic</institution>
+<city>Rochester</city>
+<named-content content-type="country-part">Minnesota</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel14358-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Robert and Arlene Kogod Center on Aging</named-content>
+<institution>Mayo Clinic</institution>
+<city>Rochester</city>
+<named-content content-type="country-part">Minnesota</named-content>
+<country country="US">USA</country>
+</aff><aff id="acel14358-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">St. John's Institute of Dermatology</named-content>
+<institution>King's College London, Guy's Hospital</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="acel14358-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Dermatology</named-content>
+<institution>Mayo Clinic</institution>
+<city>Rochester</city>
+<named-content content-type="country-part">Minnesota</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Saranya P. Wyles, Robert and Arlene Kogod Center on Aging, Mayo Clinic, 200 First Street SW, Rochester, MN, USA.<break/>
+Email: <email>wyles.saranya@mayo.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>10</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2025</year></pub-date><volume>24</volume><issue seq="240">1</issue><issue-id pub-id-type="pmc-issue-id">479008</issue-id><issue-id pub-id-type="doi">10.1111/acel.v24.1</issue-id><elocation-id>e14358</elocation-id><history>
+<date date-type="rev-recd"><day>27</day><month>8</month><year>2024</year></date>
+<date date-type="received"><day>12</day><month>5</month><year>2024</year></date>
+<date date-type="accepted"><day>13</day><month>9</month><year>2024</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>06</day><month>10</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>09</day><month>01</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-08 03:25:14.023"><day>08</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Aging Cell</italic> published by Anatomical Society and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ACEL-24-e14358.pdf"><?pdf-name ACEL-24-e14358.pdf?><?pdf-size 5583509?><?pdf-md5 809871036df2aed526387c40946e6a57?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:5492/11709101/809871036df2/ACEL-24-e14358.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ACEL-24-e14358.pdf"/><abstract><title>Abstract</title><p>Single‐cell RNA sequencing and spatial transcriptomics enable unprecedented insight into cellular and molecular pathways implicated in human skin aging and regeneration. Senescent cells are individual cells that are irreversibly cell cycle arrested and can accumulate across the human lifespan due to cell‐intrinsic and ‐extrinsic stressors. With an atlas of single‐cell RNA‐sequencing and spatial transcriptomics, epidermal and dermal senescence and its effects were investigated, with a focus on melanocytes and fibroblasts. Photoaging due to ultraviolet light exposure was associated with higher burdens of senescent cells, a sign of biological aging, compared to chronological aging. A skin‐specific cellular senescence gene set, termed SenSkin™, was curated and confirmed to be elevated in the context of photoaging, chronological aging, and non‐replicating <italic toggle="no">CDKN1A</italic>+ (p21) cells. In the epidermis, senescent melanocytes were associated with elevated melanin synthesis, suggesting haphazard pigmentation, while in the dermis, senescent reticular dermal fibroblasts were associated with decreased collagen and elastic fiber synthesis. Spatial analysis revealed the tendency for senescent cells to cluster, particularly in photoaged skin. This work proposes a strategy for characterizing age‐related skin dysfunction through the lens of cellular senescence and suggests a role for senescent epidermal cells (i.e., melanocytes) and senescent dermal cells (i.e., reticular dermal fibroblasts) in age‐related skin sequelae.</p></abstract><abstract abstract-type="graphical"><p>Bioinformatic analysis of scRNA‐seq and spatial transcriptomics of human skin aging revealed increased senescent cells, identified as <italic toggle="no">CDKN1A</italic>+ non‐replicating cells, with sun exposure and chronological age. Senescent melanocytes in the epidermis expressed increased melanin biosynthesis, while senescent fibroblasts in the reticular dermis expressed decreased collagen and elastic fiber genes. Senescent cells showed a tendency to cluster, and their phenotypes were inferred to change with time. The graphical abstract figure was created with <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://biorender.com" ext-link-type="uri">BioRender.com</ext-link>.<boxed-text position="anchor" content-type="graphic" id="acel14358-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ACEL-24-e14358-g003.jpg"><?image-name ACEL-24-e14358-g003.jpg?><?image-size 37608?><?image-md5 95d6824280cc0f9b693b499c5c5c3051?><?image-image-server-status NEVER_LOAD?><?image-original-height 288?><?image-original-width 331?><?image-scaled-height 288?><?image-scaled-width 331?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/95d6824280cc/ACEL-24-e14358-g003.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel14358-kwd-0001">cellular senescence</kwd><kwd id="acel14358-kwd-0002">dermis</kwd><kwd id="acel14358-kwd-0003">epidermis</kwd><kwd id="acel14358-kwd-0004">single‐cell gene expression analysis</kwd><kwd id="acel14358-kwd-0005">skin aging</kwd><kwd id="acel14358-kwd-0006">skin pathology</kwd><kwd id="acel14358-kwd-0007">spatial analysis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Gordon and Betty Moore Foundation
+</institution><institution-id institution-id-type="doi">10.13039/100000936</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>National Cattlemen's Beef Association
+</institution><institution-id institution-id-type="doi">10.13039/100016537</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0003"><funding-source><institution-wrap><institution>National Institutes of Health
+</institution><institution-id institution-id-type="doi">10.13039/100000002</institution-id></institution-wrap></funding-source><award-id>P01AG062413</award-id><award-id>P30AG050886</award-id><award-id>R01AG076515</award-id><award-id>R03AG082919‐01</award-id><award-id>R33AG061456</award-id><award-id>R37AG013825</award-id><award-id>T32GM065841</award-id><award-id>U24AG056053</award-id><award-id>U54AG079754</award-id></award-group><award-group id="funding-0004"><funding-source><institution-wrap><institution>Noaber Foundation
+</institution><institution-id institution-id-type="doi">10.13039/100016997</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0005"><funding-source>the Connor Fund</funding-source></award-group><award-group id="funding-0006"><funding-source><institution-wrap><institution>Pfizer, Inc
+</institution><institution-id institution-id-type="doi">10.13039/100004319</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0007"><funding-source><institution-wrap><institution>Wellcome Trust
+</institution><institution-id institution-id-type="doi">10.13039/100010269</institution-id></institution-wrap></funding-source><award-id>096540/Z/11/Z</award-id><award-id>211276/E/18/Z</award-id></award-group><award-group id="funding-0008"><funding-source>Weight Watchers</funding-source></award-group><award-group id="funding-0009"><funding-source><institution-wrap><institution>Novo Nordisk Fonden
+</institution><institution-id institution-id-type="doi">10.13039/501100009708</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0010"><funding-source><institution-wrap><institution>National Pork Board
+</institution><institution-id institution-id-type="doi">10.13039/100008370</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0011"><funding-source>Hevolution Foundation</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="14"/><word-count count="9000"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.2 mode:remove_FC converted:08.01.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ACEL14358-cit-2001">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>G. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ganier</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allison</surname>, <given-names>D. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khosla</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkland</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynch</surname>, <given-names>M. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wyles</surname>, <given-names>S. P.</given-names>
+</string-name> (<year>2025</year>). <article-title>Mapping epidermal and dermal cellular senescence in human skin aging</article-title>. <source>Aging Cell</source>, <volume>24</volume>, <elocation-id>e14358</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.14358</pub-id>
+<pub-id pub-id-type="pmcid">PMC11709101</pub-id><pub-id pub-id-type="pmid">39370688</pub-id></mixed-citation>
+</p></notes></front><body id="acel14358-body-0001"><def-list list-content="abbreviations" id="acel14358-dl-0001"><title>Abbreviations</title><def-item><term id="acel14358-li-0001">E</term><def id="acel14358-li-0002"><p>early</p></def></def-item><def-item><term id="acel14358-li-0003">ECM</term><def id="acel14358-li-0004"><p>extracellular matrix</p></def></def-item><def-item><term id="acel14358-li-0005">L1</term><def id="acel14358-li-0006"><p>late 1</p></def></def-item><def-item><term id="acel14358-li-0007">L2</term><def id="acel14358-li-0008"><p>late 2</p></def></def-item><def-item><term id="acel14358-li-0009">miRNA</term><def id="acel14358-li-0010"><p>microRNA</p></def></def-item><def-item><term id="acel14358-li-0011">NIH</term><def id="acel14358-li-0012"><p>National Institutes of Health</p></def></def-item><def-item><term id="acel14358-li-0013">OCT</term><def id="acel14358-li-0014"><p>optimal cutting temperature</p></def></def-item><def-item><term id="acel14358-li-0015">PCA</term><def id="acel14358-li-0016"><p>principal component analysis</p></def></def-item><def-item><term id="acel14358-li-0017">QQ plot</term><def id="acel14358-li-0018"><p>quantile‐quantile plot</p></def></def-item><def-item><term id="acel14358-li-0019">RNA</term><def id="acel14358-li-0020"><p>ribonucleic acid</p></def></def-item><def-item><term id="acel14358-li-0021">SASP</term><def id="acel14358-li-0022"><p>senescence‐associated secretory phenotype</p></def></def-item><def-item><term id="acel14358-li-0023">scRNA‐seq</term><def id="acel14358-li-0024"><p>single‐cell RNA sequencing</p></def></def-item><def-item><term id="acel14358-li-0025">UV</term><def id="acel14358-li-0026"><p>ultraviolet</p></def></def-item></def-list><sec id="acel14358-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Advances in single‐cell RNA sequencing (scRNA‐seq) and spatial transcriptomic platforms are revolutionizing our understanding of skin health across lifespan (Almet et al., <xref rid="acel14358-bib-0002" ref-type="bibr">2023</xref>; Farlik &amp; Weninger, <xref rid="acel14358-bib-0008" ref-type="bibr">2023</xref>). Multiscale skin atlases, such as the developing Human Skin Cell Atlas, provide opportunities to uncover novel cell types, cell lineages, and their spatial localization (Almet et al., <xref rid="acel14358-bib-0002" ref-type="bibr">2023</xref>; Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>). These atlases facilitate deep investigation of skin aging, across a wide range of chronological ages and skin dermatomes, including sun‐exposed and sun‐protected areas, at single‐cell resolution to identify senescent cells.</p><p>'Beyond chronological aging, biological aging is a functional definition that describes the loss of physiological integrity that progresses with chronological age and accelerates with stressors, such as ultraviolet (UV) light exposure (López‐Otín et al., <xref rid="acel14358-bib-0019" ref-type="bibr">2013</xref>, <xref rid="acel14358-bib-0020" ref-type="bibr">2023</xref>). scRNA‐seq and spatial technologies can measure the hallmarks of biological aging, including cellular senescence, altered intercellular communication, loss of proteostasis, and chronic inflammation. Notably, single‐cell resolution is crucial in identifying senescent cells and associated transcriptional alterations.</p><p>Both intrinsic and extrinsic stressors can induce cellular senescence as a defense mechanism, which is characterized by irreversible cell cycle arrest, apoptotic resistance, and the senescence‐associated secretory phenotype (SASP). Heterogeneity in senescent cell phenotypes has impeded the identification of sensitive and specific biomarkers, resulting in new initiatives, such as the National Institutes of Health (NIH) SenNet Consortium, to identify high‐resolution and cell‐specific characterization of cellular senescence as relevant to human lifespan (Lee et al., <xref rid="acel14358-bib-0018" ref-type="bibr">2022</xref>). Moreover, scRNA‐seq facilitates simultaneous analysis of the expression of tens of thousands of genes that could altogether provide a coherent identification of skin senescence‐associated features. Furthermore, spatial transcriptomics can provide spatial maps of senescent cells, including compartmentalization to specific tissue locations or patterns of spatial behaviors, such as clustering or dispersing.</p><p>Herein, we mapped epidermal and dermal senescent cells using scRNA‐seq and spatial transcriptomic human skin atlases (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>; Solé‐Boldo et al., <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>; Tabib et al., <xref rid="acel14358-bib-0035" ref-type="bibr">2018</xref>). In this quest, we identified novel combinations of differentially expressed genes and gene sets to define cellular senescence in skin, induced by chronological aging and photoaging, in epidermal melanocytes and dermal fibroblasts. Using these definitions of senescent skin cells, we discerned the effects of cellular senescence on epidermal and dermal functions of human skin, including skin pigmentation and extracellular matrix (ECM) synthesis. Moreover, we elucidated changes in gene expression underlying early and late senescent phenotypes. Finally, we evaluated the spatial localization of senescent skin cells. To our knowledge, this is the first study to integrate scRNA‐seq with spatial transcriptomic profiling for the characterization of senescent cells in human adult skin.</p></sec><sec sec-type="results" id="acel14358-sec-0002"><label>2</label><title>RESULTS</title><sec id="acel14358-sec-0003"><label>2.1</label><title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CDKN1A</italic>
+</styled-content> (p21) versus <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CDKN2A</italic>
+</styled-content> (p16) as cellular senescence markers in human adult skin</title><p>Three scRNA‐seq datasets of human skin were integrated, and their batch effects were corrected, amounting to a total of 116,627 cells of 15 cell types and 27 subtypes (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S1a,b</xref>) (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>;Solé‐Boldo et al., <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>; Tabib et al., <xref rid="acel14358-bib-0035" ref-type="bibr">2018</xref>). One dataset contained samples of skin from the face (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>) where there is greater sun exposure, while the other two datasets contained samples of skin from the body (Solé‐Boldo et al., <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>; Tabib et al., <xref rid="acel14358-bib-0035" ref-type="bibr">2018</xref>), which has less to minimal sun exposure. Chronological age could confound these results as the average age of the face samples was higher than the body samples, but like sun exposure, chronological age is also associated with increased senescent cell burden. Well‐established transcriptomic markers for cellular senescence include the cell cycle inhibitors, <italic toggle="yes">CDKN1A</italic>, which produces the protein p21, and <italic toggle="yes">CDKN2A</italic>, which yields p16. Moreover, senescent cells are, by definition, non‐replicating (G0/G1 phases). Hence, we evaluated <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression of non‐replicating cells in the scRNA‐seq skin datasets after cell cycle analysis (Figures <xref rid="acel14358-fig-0001" ref-type="fig">1a,c</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S1c</xref>). Both <italic toggle="yes">CDKN1A+</italic> and <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells increased with greater sun exposure in skin of the face versus the body. Increases in <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells were also notable in fibroblasts, pericytes, macrophages, and dendritic cells (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1a</xref>), while increases in <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells were notable in fibroblasts, melanocytes, and B cells/plasma cells (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1c</xref>). <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells comprised 4%–52% of skin cell types (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1b</xref>). Substantially fewer <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells were observed; <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells ranged from 0% to 4% of skin cell types (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1d</xref>). Hundreds to thousands of non‐replicating cells of each cell type expressed <italic toggle="yes">CDKN1A</italic>, providing robust numbers for analysis, while <italic toggle="yes">CDKN2A</italic> expression was only observed in 1 to 257 cells of each cell type, limiting the power to analyze <italic toggle="yes">CDKN2A</italic>+ cells in these datasets.</p><fig position="float" fig-type="FIGURE" id="acel14358-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>
+<italic toggle="yes">CDKN1A</italic> (p21) versus <italic toggle="yes">CDKN2A</italic> (p16) as cellular senescence markers. (a, b) <italic toggle="yes">CDKN1A</italic>+ cells in G0/G1 of cell cycle. (c, d) <italic toggle="yes">CDKN2A</italic>+ cells in G0/G1 of cell cycle. (e) <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression versus anatomic location and sun exposure in fibroblasts and melanocytes. (f) <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression versus age in fibroblasts and melanocytes in sun‐exposed skin. ns: <italic toggle="yes">p</italic> &gt; 0.05; *<italic toggle="yes">p</italic> ≤ 0.05; **<italic toggle="yes">p</italic> ≤ 0.01; ***<italic toggle="yes">p</italic> ≤ 0.001; ****<italic toggle="yes">p</italic> ≤ 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ACEL-24-e14358-g002.jpg"><?image-name ACEL-24-e14358-g002.jpg?><?image-size 110909?><?image-md5 41605cf84b75abcada84d2ee9cc22e0a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 884?><?image-original-width 1064?><?image-scaled-height 589?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/41605cf84b75/ACEL-24-e14358-g002.jpg?><?thumb-name ACEL-24-e14358-g002.gif?><?thumb-size 4151?><?thumb-md5 cfc5088265006e1fe5816115674072a3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/5492/11709101/cfc508826500/ACEL-24-e14358-g002.gif?></graphic></fig><p>In the epidermis and dermis, senescent cell types that drive human skin aging are primarily melanocytes and fibroblasts, respectively (Victorelli et al., <xref rid="acel14358-bib-0038" ref-type="bibr">2019</xref>; Wlaschek et al., <xref rid="acel14358-bib-0041" ref-type="bibr">2021</xref>; Wyles et al., <xref rid="acel14358-bib-0042" ref-type="bibr">2023</xref>). Hence, <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression was compared in the context of photoaging and chronological aging. Both <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> increased significantly with greater sun exposure in fibroblasts located in the face versus the body (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1e</xref>). We did not observe compelling evidence to support changes in <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression with sun exposure in melanocytes. Changes in <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression with chronological aging in sun‐exposed skin were mixed; <italic toggle="yes">CDKN1A</italic> decreased in melanocytes from the 70 to 89‐year‐old category compared to the 50 to 69‐year‐old category, and, in fibroblasts, it decreased then increased going from the 50 to 69‐year‐old to the 70 to 89‐year‐old to the 90+ year‐old categories (Figure <xref rid="acel14358-fig-0001" ref-type="fig">1f</xref>). However, as damage from sun exposure could accumulate with age, analyses of chronological aging could be confounded by photoaging.</p></sec><sec id="acel14358-sec-0004"><label>2.2</label><title>A novel panel of skin senescence markers, <styled-content style="fixed-case" toggle="no">SenSkin™</styled-content>
+</title><p>Although <italic toggle="yes">CDKN1A</italic> is a marker of cellular senescence, further analysis with a set of genes could improve sensitivity and specificity of senescent cell identification. A new panel of genes associated with cellular senescence in skin, termed SenSkin™, was curated by two domain experts who reviewed peer‐reviewed papers (Table <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S1</xref>) (Ahlers et al., <xref rid="acel14358-bib-0001" ref-type="bibr">2021</xref>; Solé‐Boldo et al., <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>; Zou et al., <xref rid="acel14358-bib-0043" ref-type="bibr">2021</xref>). The SenSkin™ collection includes genes related to apoptosis, ferroptosis, metabolism, cell migration, and the SASP, including pro‐inflammatory and ECM‐related genes. In total, 166 genes were identified in the literature, of which 165 were detected on scRNA‐seq; 164 genes were upregulated and one, <italic toggle="yes">LMNB1</italic>, was downregulated in senescent cells.</p><p>Gene expression of SenSkin™ was compared in <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells versus all other cells (i.e., <italic toggle="yes">CDKN1A</italic>‐ cells or replicating cells) and <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells versus all other cells (i.e., <italic toggle="yes">CDKN2A</italic>‐ cells or replicating cells) (Figure <xref rid="acel14358-fig-0002" ref-type="fig">2a,b</xref>). Specifically, congruence was evaluated as the sum of the number of genes upregulated in senescent skin cells that were upregulated in the subpopulation of interest and number of genes downregulated in senescent skin cells, namely <italic toggle="yes">LMNB1</italic>, that were downregulated in the subpopulation of interest. The SenSkin™ expression profile had 139/165 = 84% genes congruent with <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells and only 44/165 = 27% genes congruent with <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells, suggesting greater congruence with <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells than <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells (<italic toggle="yes">p</italic> &lt; 2.2 × 10<sup>−16</sup>). When evaluating specific cell types, SenSkin™ gene expression was more congruent with <italic toggle="yes">CDKN1A</italic>+ non‐replicating melanocytes (64%) than <italic toggle="yes">CDKN2A</italic>+ non‐replicating melanocytes (39%) (<italic toggle="yes">p</italic> = 1.0 × 10<sup>−10</sup>) (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2a,b</xref>). SenSkin™ genes upregulated in <italic toggle="yes">CDKN1A</italic>+ non‐replicating melanocytes were related to wound healing, coagulation, and apoptosis pathways (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2e</xref>). Similarly, SenSkin™ was more congruent with <italic toggle="yes">CDKN1A</italic>+ non‐replicating fibroblasts (73%) than <italic toggle="yes">CDKN2A</italic>+ non‐replicating fibroblasts (47%) (<italic toggle="yes">p</italic> = 2.8 × 10<sup>−11</sup>) (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2c,d</xref>). In <italic toggle="yes">CDKN1A</italic>+ non‐replicating fibroblasts, upregulated SenSkin™ genes were related to alpha‐beta T cell activation, apoptosis, and mononuclear cell differentiation pathways (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2f</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14358-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>A novel panel of skin senescence markers, SenSkin™. SenSkin™, were grouped approximately by gene function based on review of GeneCards (Stelzer et al., <xref rid="acel14358-bib-0031" ref-type="bibr">2016</xref>), in (a) <italic toggle="yes">CDKN1A</italic>+ cells in G0/G1 (139/165 genes congruent) and (b) <italic toggle="yes">CDKN2A</italic>+ cells in G0/G1 (44/165 genes congruent) versus all other cells. SenSkin™ was more congruent with <italic toggle="yes">CDKN1A</italic>+ cells in G0/G1 than <italic toggle="yes">CDKN2A</italic>+ cells in G0/G1 (<italic toggle="yes">p</italic> &lt; 2.2 × 10<sup>−16</sup>). Red dots represent gene upregulation, and blue dots represent gene downregulation. Dot size represents percent of cells expressing the gene. (c) SenSkin™ composite score versus sun exposure. (d) SenSkin™ composite score in sun‐exposed skin versus age.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ACEL-24-e14358-g005.jpg"><?image-name ACEL-24-e14358-g005.jpg?><?image-size 96531?><?image-md5 9645d5dc872357d0db717a7eb85c4efe?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 755?><?image-original-width 1064?><?image-scaled-height 503?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/9645d5dc8723/ACEL-24-e14358-g005.jpg?><?thumb-name ACEL-24-e14358-g005.gif?><?thumb-size 4037?><?thumb-md5 5b18cde8baa40c8c503009c3c747551d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 112?><?thumb-cloudpmc-urn urn:cdn:blobs/5492/11709101/5b18cde8baa4/ACEL-24-e14358-g005.gif?></graphic></fig><p>Because cellular senescence phenotypes are thought to be tissue‐specific, the same analysis was performed with genes from the SenMayo gene set (Saul et al., <xref rid="acel14358-bib-0027" ref-type="bibr">2022</xref>), an established panel that was tested on bone marrow and adipose tissue in humans and mice, but not on skin. Likewise, SenMayo was more congruent with <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells (74%) than <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells (40%) (<italic toggle="yes">p</italic> = 6.2 × 10<sup>−15</sup>) (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S3a,b</xref>). However, SenSkin™ genes (84%) displayed more congruence with <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells than SenMayo genes (74%) in this human skin dataset (<italic toggle="yes">p</italic> = 0.0017).</p><p>Gene expression in SenSkin™ was then evaluated as a composite score, specifically, a normalized sum of <italic toggle="yes">z</italic>‐scores of upregulated genes subtracted by the downregulated gene. In evaluating SenSkin™ across all cell types, fibroblasts, vascular endothelial cells, and pericytes displayed the highest SenSkin™ composite scores (Figures <xref rid="acel14358-fig-0002" ref-type="fig">2c</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2g</xref>). As expected, the SenSkin™ composite score increased with sun exposure, particularly in keratinocytes and fibroblasts (Figures <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S5c</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S6a</xref>). No consistent increases or decreases in the SenSkin™ composite score were observed in facial skin across the three age groups, but it increased in keratinocytes, fibroblasts, pericytes, and vascular endothelial cells in the above‐90‐year‐old group (Figures <xref rid="acel14358-fig-0002" ref-type="fig">2d</xref>, <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S2h</xref>, <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S5d</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S6b</xref>). In contrast, the SenMayo composite score was higher in fibroblasts, vascular endothelial cells, chondrocytes, and macrophages (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S3c</xref>). Chronological aging was not observed to have consistent increases or decreases in SenMayo composite scores across the three age groups, but photoaging was associated with higher SenMayo in fibroblasts, macrophages, and vascular endothelial cells (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S3d,e</xref>). Hence, the SenSkin™ gene set could serve as a valuable tool for investigating cellular senescence specific to human skin.</p></sec><sec id="acel14358-sec-0005"><label>2.3</label><title>Senescent melanocytes are associated with features of epidermal aging</title><p>Senescent melanocytes have been described as the primary driver of epidermal aging (Victorelli et al., <xref rid="acel14358-bib-0038" ref-type="bibr">2019</xref>; Waaijer et al., <xref rid="acel14358-bib-0039" ref-type="bibr">2015</xref>; Wyles et al., <xref rid="acel14358-bib-0042" ref-type="bibr">2023</xref>). First, the SenSkin™ composite score in melanocytes was evaluated in the context of photoaging and chronological aging. The dataset did not reveal compelling evidence supporting changes in the SenSkin™ composite score in the context of photoaging or chronological aging of sun‐exposed skin (Figure <xref rid="acel14358-fig-0003" ref-type="fig">3a,b</xref>). However, SenSkin™ composite score was significantly higher in non‐replicating <italic toggle="yes">CDKN1A</italic>+ melanocytes compared to all other melanocytes, suggesting that SenSkin™ is associated with a subset of melanocytes, such as senescent melanocytes, rather than global changes due to aging (Figure <xref rid="acel14358-fig-0003" ref-type="fig">3c</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14358-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Epidermal senescence is driven by <italic toggle="yes">CDKN1A</italic>+ non‐replicating melanocytes in human adult skin. SenSkin™ composite score in (a) non‐sun‐exposed versus sun‐exposed melanocytes, (b) sun‐exposed melanocytes with age, and (c), non‐replicating <italic toggle="yes">CDKN1A</italic>+ versus all other melanocytes. (d) Melanin synthesis gene expression in non‐replicating <italic toggle="yes">CDKN1A</italic>+ melanocytes versus all other melanocytes in sun‐exposed skin; specifically, the Reactome melanin biosynthesis gene set and genes for c‐kit (<italic toggle="yes">KIT</italic>), eumelanin (<italic toggle="yes">MC1R</italic>), pheomelanin (<italic toggle="yes">SLC7A11</italic>), and carotenoid metabolism (<italic toggle="yes">BCO2</italic>). Red dots represent gene upregulation, and blue dots represent gene downregulation. Dot size represents percent of cells expressing the gene. (e) <italic toggle="yes">CDKN1A</italic> expression across non‐replicating melanocyte clusters from sun‐exposed skin, labelled clusters E (early), L1 (late 1), and L2 (late 2). (f) Pseudotime across clusters. Higher pseudotimes represents later timepoints in cell trajectories. (g) Immune‐related genes across non‐replicating melanocyte clusters. (h) Melanin synthesis genes across non‐replicating melanocyte clusters. ns: <italic toggle="yes">p</italic> &gt; 0.05; *<italic toggle="yes">p</italic> ≤ 0.05; **<italic toggle="yes">p</italic> ≤ 0.01; ***<italic toggle="yes">p</italic> ≤ 0.001; ****<italic toggle="yes">p</italic> ≤ 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ACEL-24-e14358-g001.jpg"><?image-name ACEL-24-e14358-g001.jpg?><?image-size 95840?><?image-md5 e3183a2d81bc42227aa0959f993f91fb?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 904?><?image-original-width 1064?><?image-scaled-height 602?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/e3183a2d81bc/ACEL-24-e14358-g001.jpg?><?thumb-name ACEL-24-e14358-g001.gif?><?thumb-size 3459?><?thumb-md5 cc2a740537400e84bc8f68e1c200b1f6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 85?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/5492/11709101/cc2a74053740/ACEL-24-e14358-g001.gif?></graphic></fig><p>The primary role of melanocytes is to produce melanin to protect the skin from UV damage. Hence, to evaluate the functional effect of cellular senescence in melanocytes, melanin biosynthesis‐associated gene expression was compared. Melanocyte populations from facial skin and body skin clustered separately; as such, analysis was performed on melanocytes from facial skin, a context in which melanin synthesis is stimulated. <italic toggle="yes">CDKN1A</italic>+ non‐replicating melanocytes had upregulation of all genes in Reactome's melanin biosynthesis gene set (Jupe, <xref rid="acel14358-bib-0015" ref-type="bibr">2015</xref>) (Figure <xref rid="acel14358-fig-0003" ref-type="fig">3d</xref>). Differentiating by pigment type, they had upregulation of eumelanin‐related gene <italic toggle="yes">MC1R</italic> (Nasti &amp; Timares, <xref rid="acel14358-bib-0023" ref-type="bibr">2015</xref>), but they had downregulation of the pheomelanin‐related gene, <italic toggle="yes">SLC7A11</italic> (Chintala et al., <xref rid="acel14358-bib-0005" ref-type="bibr">2005</xref>), and carotenoid‐related gene, <italic toggle="yes">BCO2</italic> (Suzuki &amp; Tomita, <xref rid="acel14358-bib-0034" ref-type="bibr">2022</xref>). Eumelanin is a brown to black pigment that is highly effective in dissipating UV radiation. Hence, increased eumelanin and melanin production could be a result of cellular senescence or a melanocytic response to UV exposure (Nasti &amp; Timares, <xref rid="acel14358-bib-0023" ref-type="bibr">2015</xref>). <italic toggle="yes">KIT</italic>, a melanocyte proliferation and survival gene, was downregulated in <italic toggle="yes">CDKN1A</italic>+ non‐replicating melanocytes, further corroborating the possibility that these melanocytes are non‐replicating and senescent (Wehrle‐Haller, <xref rid="acel14358-bib-0040" ref-type="bibr">2003</xref>).</p><p>To make preliminary inferences about cellular senescence as a melanocyte cell fate, pseudotime analysis was performed on all non‐replicating melanocytes from sun‐exposed skin. Pseudotime describes methods of trajectory inference that orders cells based on dimension reduction or inferring topology (Saelens et al., <xref rid="acel14358-bib-0025" ref-type="bibr">2019</xref>). The method we used in this analysis, Monocle, is based on independent component analysis reduction to one dimension, which allows for inference of linear or tree trajectories but does not allow for the inference of cycles or disconnected trajectories (Trapnell et al., <xref rid="acel14358-bib-0037" ref-type="bibr">2014</xref>). Since melanocytes from sun‐protected skin clustered separately from melanocytes from sun‐exposed skin; as, sun‐exposed melanocytes were analyzed because UV exposure is expected to induce cellular senescence. After clustering melanocytes (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S4a</xref>), low <italic toggle="yes">CDKN1A</italic> expression and low SenSkin™ composite scores were used to infer the origin, or root node, of pseudotime (Figures <xref rid="acel14358-fig-0003" ref-type="fig">3e</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S4b</xref>). Trajectory inference revealed a linear relationship between three clusters, from early (E) to late 1 (L1) to late 2 (L2) (Figures <xref rid="acel14358-fig-0003" ref-type="fig">3f</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S4c</xref>). Cluster L2 (late 2) had higher <italic toggle="yes">CDKN1A</italic> than E (early), and <italic toggle="yes">CDKN2A</italic> and SenSkin™ appeared to increase with pseudotime, suggesting that they could represent groups of early and late senescent melanocytes respectively (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S4d</xref>). As pseudotime progressed, <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> decreased slightly before increasing, consistent with the time it takes cellular senescence to develop following cellular damage (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S4e</xref>).</p><p>Differential expression analysis was performed on the clusters, revealing significant differences in immune and melanin synthesis‐related genes (Figure <xref rid="acel14358-fig-0003" ref-type="fig">3g,h</xref>). Specifically, HLA genes appeared upregulated in L1 (late 1), suggesting that early senescent cells attempted to attract immune cells for clearance before expression was dampened in L2 (late 2). Melanin synthesis genes were primarily upregulated in E (early), suggesting that melanin synthesis decreased in later phases of senescence.</p><p>Emerging evidence suggests that keratinocytes could become senescent and contribute to skin aging as well (Contrepois et al., <xref rid="acel14358-bib-0006" ref-type="bibr">2017</xref>; Rübe et al., <xref rid="acel14358-bib-0024" ref-type="bibr">2021</xref>). Expression of <italic toggle="yes">CDKN1A</italic> and the SenSkin™ composite score increased with sun exposure but decreased with chronological age, while <italic toggle="yes">CDKN2A</italic> expression did not change significantly (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S5a–d</xref>). Like melanocytes, <italic toggle="yes">CDKN1A</italic>+ non‐replicating keratinocytes had a higher SenSkin™ composite score than other keratinocytes (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S5e</xref>). SenSkin™ genes had 48% congruence with <italic toggle="yes">CDKN1A</italic>+ non‐replicating keratinocytes and 45% congruence with <italic toggle="yes">CDKN2A</italic>+ non‐replicating keratinocytes, in contrast to 84% congruence with melanocytes (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S5f,g</xref>).</p></sec><sec id="acel14358-sec-0006"><label>2.4</label><title>Senescent fibroblasts are associated with features of reticular dermal aging</title><p>Fibroblasts are the most abundant cell type in the dermis, and they are responsible for dermal structural integrity, which declines with age and UV exposure and results in the clinical appearance of aged skin. Human dermal fibroblasts can be grouped into four subpopulations by their spatial localization, as previously described: F1 <italic toggle="yes">APOD</italic>+ fibroblasts associated with vasculature, F2 <italic toggle="yes">SFRP2</italic>+ fibroblasts associated with the reticular dermis, F3 <italic toggle="yes">POSTN</italic>+ fibroblasts associated with hair follicles, and F4 <italic toggle="yes">PTGDS</italic>+ fibroblasts associated with the papillary dermis and hair follicles (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4a</xref>) (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>). All fibroblast subpopulations had higher SenSkin™ composite scores in the <italic toggle="yes">CDKN1A</italic>+ non‐replicating group (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4b</xref>). Overall, the SenSkin™ composite score of fibroblasts was elevated with sun exposure but mixed with chronological age (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S6a,b</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14358-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Dermal senescence is driven by <italic toggle="yes">CDKN1A</italic>+ non‐replicating reticular fibroblasts in human adult skin. (a) Localization of fibroblast subpopulations. Created with <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://biorender.com" ext-link-type="uri">BioRender.com</ext-link>. (b) SenSkin™ composite score across fibroblast subpopulations in non‐replicating <italic toggle="yes">CDKN1A</italic>+ fibroblasts versus other fibroblasts in the same subpopulation. (c) Collagen‐related genes and (d) elastic fiber‐related genes given by Reactome Elastic Fibre Formation gene set (except BMP10, which did not meet scRNA‐seq quality control) in <italic toggle="yes">CDKN1A</italic>+ non‐replicating reticular dermal (F2) fibroblasts versus other reticular dermal fibroblasts. Red dots represent gene upregulation, and blue dots represent gene downregulation. Dot size represents percent of cells expressing the gene. (e) <italic toggle="yes">CDKN1A</italic> expression across clusters of non‐replicating F2 fibroblasts from sun‐exposed skin, labelled clusters E (early) and L (late). (f) Pseudotime across clusters. Higher pseudotimes represent later timepoints in cell trajectories. (g) Proinflammatory gene expression across clusters. (h) Heat shock protein genes across clusters. ns: <italic toggle="yes">p</italic> &gt; 0.05; *<italic toggle="yes">p</italic> ≤ 0.05; **<italic toggle="yes">p</italic> ≤ 0.01; ***<italic toggle="yes">p</italic> ≤ 0.001; ****<italic toggle="yes">p</italic> ≤ 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ACEL-24-e14358-g004.jpg"><?image-name ACEL-24-e14358-g004.jpg?><?image-size 145236?><?image-md5 69ddd5fe8a38ef06c33fb168f26eefcf?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1133?><?image-original-width 1064?><?image-scaled-height 755?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/69ddd5fe8a38/ACEL-24-e14358-g004.jpg?><?thumb-name ACEL-24-e14358-g004.gif?><?thumb-size 4993?><?thumb-md5 1af1ce61357f596105c382a69912d732?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 106?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/5492/11709101/1af1ce61357f/ACEL-24-e14358-g004.gif?></graphic></fig><p>Reticular dermal (F2 <italic toggle="yes">SFRP2</italic>+) fibroblasts maintain the ECM proteins of the dermis, an important structural component of skin. Hence, changes to reticular dermal fibroblasts with cellular senescence were investigated. The primary role of reticular dermal fibroblasts is ECM maintenance. Hence, the effects of cellular senescence on the synthesis of two major ECM components, collagen and elastic fibers, were elucidated. <italic toggle="yes">CDKN1A</italic>+ non‐replicating reticular dermal fibroblasts had downregulation of all the major collagen genes except <italic toggle="yes">COL6A2</italic> (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4c</xref>) (McGrath et al., <xref rid="acel14358-bib-0022" ref-type="bibr">2012</xref>). Similarly, <italic toggle="yes">CDKN1A</italic>+ non‐replicating reticular dermal fibroblasts had downregulation of the majority of genes in Reactome's elastic fiber formation gene set (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4d</xref>) (Jupe, <xref rid="acel14358-bib-0014" ref-type="bibr">2012</xref>). These trends were not observed in other fibroblast subpopulations with this dataset; vascular F1 <italic toggle="yes">APOD</italic>+ fibroblasts and papillary/follicular F4 <italic toggle="yes">PTGDS</italic>+ fibroblasts showed upregulation and downregulation of different collagen and elastic fiber‐related genes with <italic toggle="yes">CDKN1A</italic> expression, and follicular F3 <italic toggle="yes">POSTN</italic>+ fibroblasts displayed upregulation of collagen and elastic fiber‐related genes with <italic toggle="yes">CDKN1A</italic> expression, consistent with previous observations of different senescent phenotypes depending on cell types and lineages (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S6c–h</xref>).</p><p>For preliminary investigation into UV‐induced cellular senescence, pseudotime analysis was performed on reticular dermal fibroblasts from sun‐exposed skin, as they clustered separately from reticular dermal fibroblasts from sun‐protected skin. After clustering the reticular dermal fibroblasts from facial skin (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S7a</xref>), the cluster of reticular dermal fibroblasts with the lowest <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression as well as SenSkin™ composite scores was designated the origin for pseudotime analysis (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4e</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S7b,d</xref>). Of the two connected clusters, because one cluster had lower <italic toggle="yes">CDKN1A</italic> than the other, they were labeled as early (E) and late (L) respectively (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4f</xref> and <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S7c</xref>). Progression of pseudotime was associated with an increase then decrease of <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S7e</xref>). Differential expression analysis of clusters E (early) and L (late) revealed significant differences in pro‐inflammatory and heat shock protein genes (Figure <xref rid="acel14358-fig-0004" ref-type="fig">4g,h</xref>). Pro‐inflammatory gene expression was upregulated in cluster L (late), suggesting development of a SASP. Expression of heat shock proteins decreased in cluster L (late), suggesting a loss of proteostasis, which is a distinct hallmark of aging (López‐Otín et al., <xref rid="acel14358-bib-0019" ref-type="bibr">2013</xref>; López‐Otín et al., <xref rid="acel14358-bib-0020" ref-type="bibr">2023</xref>).</p></sec><sec id="acel14358-sec-0007"><label>2.5</label><title>Spatial transcriptomics localization of cellular senescence markers in human adult skin</title><p>Spatial transcriptomic (Visium platform) datasets displayed spatial patterns of <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression in sun‐exposed and non‐sun‐exposed human skin (Figure <xref rid="acel14358-fig-0005" ref-type="fig">5a,b</xref>). Emerging studies have introduced the concept that senescent cells often exist in spatial clusters (Gurkar et al., <xref rid="acel14358-bib-0010" ref-type="bibr">2023</xref>; Lee et al., <xref rid="acel14358-bib-0017" ref-type="bibr">2018</xref>). To define clusters of senescent cells in Visium sections, any positive spots that were directly adjacent to each other, as computed using point‐to‐point distances, were designated as forming a cluster (Figure <xref rid="acel14358-fig-0005" ref-type="fig">5c</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14358-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Spatial transcriptomics localization of cellular senescence markers in human adult skin. <italic toggle="yes">CDKN1A</italic> (p21) and <italic toggle="yes">CDKN2A</italic> (p16) spatial localization compared to <italic toggle="yes">SDHA</italic> housekeeping gene in (a) body skin (less sun‐exposed) and (b) facial (more sun‐exposed) skin. The color at each grid location corresponds to the magnitude of expression for each marker in the tissue section (blue representing none or low expression, yellow, medium expression, and red, high expression). (c) Example of clustering, with colored spots signifying high <italic toggle="yes">CDKN1A</italic> expression. Yellow spots represent spots that are in a cluster, that is, spots that have positive adjacent dots, and blue dots represent dots that are not in clusters, that is, have no positive adjacent dots. (d) Proportion of spots in clusters of highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots. (e) Tendency for clustering of highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots, where percentile &gt;0.5 indicates a tendency for spots to cluster, and percentile &lt;0.5 indicate a tendency for spots to disperse. *Samples removed if not express gene at threshold (SCT‐transformed gene expression values of 1 for <italic toggle="yes">CDKN1A</italic>‐highly‐expressing).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ACEL-24-e14358-g006.jpg"><?image-name ACEL-24-e14358-g006.jpg?><?image-size 106625?><?image-md5 8b9575510d075dd3803d821d669a43d1?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 579?><?image-original-width 1064?><?image-scaled-height 386?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5492/11709101/8b9575510d07/ACEL-24-e14358-g006.jpg?><?thumb-name ACEL-24-e14358-g006.gif?><?thumb-size 6909?><?thumb-md5 1d714d8da5d66dfacfc0446bc8211982?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 147?><?thumb-cloudpmc-urn urn:cdn:blobs/5492/11709101/1d714d8da5d6/ACEL-24-e14358-g006.gif?></graphic></fig><p>First, the proportion of highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots that were in clusters increased with sun exposure and had a weak association with chronological age (Figure <xref rid="acel14358-fig-0005" ref-type="fig">5d</xref>). In contrast, a weaker trend was observed in <italic toggle="yes">CDKN1A</italic>+ spots, and no trends were observed in <italic toggle="yes">CDKN2A</italic>+ spots (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S8a,b</xref>). As a control, the housekeeping gene <italic toggle="yes">SDHA</italic> and fibroblast marker <italic toggle="yes">PDGFRA</italic> did not trend with age or sun exposure (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S8c,d</xref>). Moreover, the tendency for spots to cluster or disperse was evaluated using statistical simulations. To investigate clustering in both sun‐exposed and non‐sun‐exposed skin, highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots were defined with a normalized threshold of 1.0, which translated to the top 15% of <italic toggle="yes">CDKN1A</italic> expression in sun‐protected skin of the body and the top 46% of <italic toggle="yes">CDKN1A</italic> expression in sun‐exposed skin of the face. Higher thresholds excluded most non‐sun‐exposed samples from the body because they had lower <italic toggle="yes">CDKN1A</italic> expression overall. Highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots in sun‐exposed human skin samples clustered significantly more than expected given random chance, with five out of eleven of the sun‐exposed samples clustering significantly (Figure <xref rid="acel14358-fig-0005" ref-type="fig">5e</xref>). No significant tendencies for highly‐<italic toggle="yes">CDKN1A</italic>‐expressing spots to cluster or disperse were observed in non‐sun‐exposed samples. A similar finding was observed in <italic toggle="yes">CDKN2A</italic>+ spots, but two sun‐exposed samples in <italic toggle="yes">CDKN1A</italic>+ spots dispersed significantly more than expected, while four non‐sun‐exposed samples clustered significantly more than expected (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S8e,f</xref>). In comparison, the housekeeping gene <italic toggle="yes">SDHA</italic> clustered significantly more than expected in only two of eleven sun‐exposed samples (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S8g</xref>), and no tendencies for the fibroblast marker <italic toggle="yes">PDGFRA</italic> to cluster or disperse were observed in any samples (Figure <xref rid="acel14358-supitem-0001" ref-type="supplementary-material">S8h</xref>).</p></sec></sec><sec sec-type="discussion" id="acel14358-sec-0008"><label>3</label><title>DISCUSSION</title><p>In human adult skin, a distinct profile of senescent cells contributes to epidermal vs. dermal aging. Senescent melanocytes in the epidermis and senescent fibroblasts in the dermis exhibit variable expression depending on inducers of senescence, that is, chronological aging versus photoaging. We describe a method to identify senescent cells in scRNA‐seq and spatial transcriptomic data, by combining high <italic toggle="yes">CDKN1A</italic> expression and cell cycle arrest, which can be applied to study normal and diseased human skin. We also developed SenSkin™, a novel gene set of cellular senescence markers in human skin, which could be used in analyses to further investigate the contribution of senescent skin cells in aging and age‐related diseases.</p><p>Current efforts are focused on expanding scRNA‐seq and spatial transcriptomic datasets in skin, that is, the Human Skin Cell Atlas (Almet et al., <xref rid="acel14358-bib-0002" ref-type="bibr">2023</xref>), and for cellular senescence research, that is, NIH SenNet Consortium (Lee et al., <xref rid="acel14358-bib-0018" ref-type="bibr">2022</xref>). This work exemplifies analyses that could be conducted with these databases. However, the datasets used in this work had a total of 26 samples, limiting the range of age, sex, skin locations, and Fitzpatrick skin types. Moreover, facial skin was assumed to have more sun or UV exposure than skin from locations on the body; however, skin from different parts of the face or body have varying amounts of sun exposure. Additional samples will be crucial for understanding differences due to these factors. However, the statistical methodology ensured robustness of the observed results. The limited sample size and use of Bonferroni corrections increased the chances of type II error, that is, that existent effects were not detected because of limited power. On the other hand, the chance that non‐existent effects were observed as significant, or type I error, was controlled by setting the significance level to 0.05 and using Bonferroni corrections. Wilcoxon signed‐rank tests used are also relatively robust to assumption violations and did not rely on asymptotic properties.</p><p>Biological aging accounts for intrinsic factors, such as chronological aging, and extrinsic factors, such as photoaging. This study suggested that photoaging plays a larger role than chronological aging in senescent cell accumulation, consistent with a study on photoaging and chronological aging in skin miRNAs (Srivastava et al., <xref rid="acel14358-bib-0030" ref-type="bibr">2018</xref>). It has also been proposed that different methods or pathways of senescence induction yield variable senescent cell phenotypes. Here, strong associations were observed with sun exposure, high <italic toggle="yes">CDKN1A</italic> expression, and SenSkin™, which included SASP genes, suggesting that sun exposure, like other damage stimuli such as fracture (Chandra et al., <xref rid="acel14358-bib-0004" ref-type="bibr">2022</xref>; Saul et al., <xref rid="acel14358-bib-0026" ref-type="bibr">2024</xref>) or acute lung injury (Blázquez‐Prieto et al., <xref rid="acel14358-bib-0003" ref-type="bibr">2021</xref>), tended to activate p21‐related pathways of cellular senescence. <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells were more congruent with SenSkin™ and SenMayo than <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells, suggesting that <italic toggle="yes">CDKN1A</italic>+ non‐replicating cells in vivo produced a more pronounced SASP, as previously suggested (Sturmlechner et al., <xref rid="acel14358-bib-0032" ref-type="bibr">2021</xref>), and other senescence‐associated genes identified in human skin. Differences observed between <italic toggle="yes">CDKN1A</italic>+ and <italic toggle="yes">CDKN2A</italic>+ non‐replicating cells could suggest that senescence induction in the skin predominantly originates from oxidative stress, telomere attrition, or oncogenic stress (Kumari &amp; Jat, <xref rid="acel14358-bib-0016" ref-type="bibr">2021</xref>), and it could also reflect a tendency for cells in the skin, especially the dermis, to express p21 rather than p16 (McClusky et al., <xref rid="acel14358-bib-0021" ref-type="bibr">2020</xref>). Finally, supporting the unitary theory of fundamental aging processes, cellular senescence in dermal fibroblasts, particularly in late phases, was associated with loss of proteostasis.</p><p>This study also connects senescent cells to clinical signs of skin aging. In the epidermis, senescent melanocytes were associated with increased melanin synthesis, consistent with the role of melanin in protection from UV radiation and oxidative stress (Hughes &amp; Bishop, <xref rid="acel14358-bib-0012" ref-type="bibr">2022</xref>). Elevated melanin synthesis could be associated with age‐related dyschromia or dyspigmentation, particularly in the context of photoaging. In the dermis, senescent reticular dermal fibroblasts were associated with reduced collagen and elastic fiber synthesis, which is also consistent with age‐related changes such as soft tissue volume loss and wrinkling. This finding is also consistent with the senescence‐dependent restriction of fibrosis observed in acute cutaneous wounds (Jun &amp; Lau, <xref rid="acel14358-bib-0013" ref-type="bibr">2010</xref>). However, senescent fibroblasts have been implicated in lung and heart fibrosis, indicating a location‐ or lineage‐dependent effect of cellular senescence on fibroblasts (Schafer et al., <xref rid="acel14358-bib-0028" ref-type="bibr">2017</xref>; Suda et al., <xref rid="acel14358-bib-0033" ref-type="bibr">2023</xref>). These results suggest that senescent cell elimination or modulation may reduce clinical signs of skin aging. Future in vitro and in vivo studies are needed to confirm the changes to melanin and ECM synthesis in melanocytes and fibroblast subpopulations. Moreover, additional studies are required to corroborate findings in senescent cell lineage trajectories due to limitations in current trajectory inference techniques.</p><p>In this study, the spatial transcriptomic analyses support the hypothesis that senescent cells display a tendency to cluster. Including spatial orientation and clustering behaviors of senescent cells could guide accurate in vitro models of aging tissues. Moreover, future studies could be directed at understanding how senescent cells cluster, whether paracrine signaling causes neighboring cells to become senescent, or if senescent cells migrate towards each other. Analyses could also be performed to explore the heterogeneity and organization of senescent cell clusters. Methods we developed to assess spatial clustering or dispersion of cells could be applied generally to evaluate the tendency for any subpopulation of cells to cluster or disperse, given Visium sequencing data, which is based on discrete hexagonal grids. These findings portend a novel architectural blueprint of the epidermis and dermis based on hallmarks of aging for human skin.</p></sec><sec sec-type="materials-and-methods" id="acel14358-sec-0009"><label>4</label><title>MATERIALS AND METHODS</title><sec id="acel14358-sec-0010"><label>4.1</label><title>Experimental design</title><p>To characterize senescent cells in skin, scRNA‐seq datasets of normal human full‐thickness skin were obtained. Datasets that sequenced skin from locations on the face, which is more sun‐exposed, and the body, which is less sun‐exposed, were compared to evaluate differences due to sun exposure, a known cause of skin aging. Specifically, scRNA‐seq data were from Ganier, et al., from the Human Cell Atlas (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>), a study by Solé‐Boldo et al. <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>, and a study by Tabib et al. <xref rid="acel14358-bib-0035" ref-type="bibr">2018</xref>. Altogether, they included scRNA‐seq of 15 normal human full‐thickness skin samples collected from sun‐exposed skin in the face (13 male, 2 female; average age: 77 years) and 11 from non‐sun‐exposed areas in the body (8 male, 3 female; average age: 49 years). For scRNA‐seq, samples were immediately dissociated into single‐cell suspension or stored in MACS Tissue Storage Solution no longer than overnight prior to dissociation; more details on sample processing can be found in the primary articles (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>; Solé‐Boldo et al., <xref rid="acel14358-bib-0029" ref-type="bibr">2020</xref>; Tabib et al., <xref rid="acel14358-bib-0035" ref-type="bibr">2018</xref>).</p><p>Because of the high‐dimensional scRNA‐seq data, senescent cells could be identified by combining canonical cellular senescence markers, <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic>, cell cycle analysis, and other senescence‐associated genes, including SASP. We tested our method for identifying senescent cells by observing senescent cell burdens with sun exposure and chronological age. Further, we explored and characterized senescent cell.</p><p>To observe the spatial distribution of senescent cells in skin, Visium spatial transcriptomic sequencing data were obtained from Ganier, et al. and included 13 samples of sun‐exposed skin from the face (11 male, 2 female; average age: 61 years) and 9 samples of non‐sun‐exposed skin from the body (8 male, 1 female; average age: 54 years) (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>). Samples were fresh frozen and OCT‐embedded, then cryosectioned at 10 μm onto Visium slides (10X Genomics) and processed according to the manufacturer's protocol (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>). Because senescent cells have been described to cluster in other tissues, we statistically tested their tendency to cluster. We observed whether the tendency for senescent cells to cluster changed with sun exposure and chronological age. Because Visium spatial transcriptomic sequencing data had a lower gene limit, we used high <italic toggle="yes">CDKN1A</italic> expression to identify senescent cells.</p></sec><sec id="acel14358-sec-0011"><label>4.2</label><title>
+<styled-content style="fixed-case" toggle="no">ScRNA</styled-content>‐seq preprocessing and analysis</title><p>All scRNA‐seq analysis was performed in R v4.3.2. ScRNA‐seq datasets that had first been preprocessed using CellRanger, v6.1.1 (10X Genomics). Next, Seurat v5.0.1 was used to further preprocess and analyze the data (Hao et al., <xref rid="acel14358-bib-0011" ref-type="bibr">2021</xref>). As previously described, datasets were combined using Seurat's merge() function with the criteria “min.cells = 3” and “min.features = 200” (Ganier et al., <xref rid="acel14358-bib-0009" ref-type="bibr">2024</xref>). To exclude potential cell doublets, cells with greater than 5000 expressed genes were removed and to exclude apoptotic cells, cells with greater than 5% mitochondrial reads were removed.</p><p>Datasets were then integrated using Seurat's reference‐based integration protocols with correction of batch effects from differences among samples. First, data were log‐normalized by unique molecular identifier counts and identification of the 2000 most variable genes in each sample. Then, integration anchors were identified using the FindIntegrationAnchors() function with default parameters and 20 canonical correlation analysis dimensions. The anchors were used to integrate the data using IntegrateData() function. The integrated data, which include the 2000 most variable genes, were used for cell clustering and visualization, while the full dataset was used for gene and gene set analysis to maximize genes available for analysis.</p><p>Data were scaled using the ScaleData() function, log‐normalized using the NormalizeData() function, and principal component analysis (PCA) was performed using the RunPCA() function. Unsupervised clustering of cells was performed using the FindNeighbors() and FindClusters() functions, using the first 20 PCA dimensions and a resolution of 0.65. Dimension reduction was performed using the RunUMAP() function with default parameters and 20 PCA dimensions for visualization. Differential gene expression for different clusters or subsets of cells was evaluated using the FindMarkers() and FindAllMarkers() functions, which use Wilcoxon rank‐sum tests with a fold change cutoff of 0.25 (natural log scale) and a Bonferroni‐adjusted p‐value cutoff of 0.05. Cell types were described based on independent established markers of human skin cell types.</p><p>A cell's positivity for a marker, that is, <italic toggle="yes">CDKN1A</italic> or <italic toggle="yes">CDKN2A</italic>, was defined by a log‐normalized expression threshold greater than 0.5 after observing the distribution of <italic toggle="yes">CDKN1A</italic> and <italic toggle="yes">CDKN2A</italic> expression. For cell cycle analysis, each cell was classified as being in either G2M (G2 or mitosis), S, or G1 (including G0) phase using the CellCycleScoring() function. Standard cell cycle markers for S phase and G2M phase from Seurat were used to calculate scores for classification (Tirosh et al., <xref rid="acel14358-bib-0036" ref-type="bibr">2016</xref>).</p><p>R packages ggplot2 v3.4.4, ggrepel v0.9.4, and RColorBrewer v1.1.3 were used to improve clarity of visualizations. R package ggpubr v0.6.0 was used for violin plot statistics. Specifically, the function stat_compare_means() was used to perform Wilcoxon signed‐rank tests between two groups or Kruskal–Wallis tests between three or more groups.</p></sec><sec id="acel14358-sec-0012"><label>4.3</label><title>Pathway enrichment analysis</title><p>A web‐based gene set analysis toolkit (WebGestalt; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.webgestalt.org/" ext-link-type="uri">www.webgestalt.org/</ext-link>) was used for pathway enrichment analysis to identify gene sets overrepresented by upregulated SenSkin™ genes. Inputs were represented by lists of gene symbols, and they were analyzed for overrepresentation against the <italic toggle="yes">Homo sapiens</italic> genome reference set. Pathways were obtained from the non‐redundant biological process functional database from Gene Ontology (Elizarraras et al., <xref rid="acel14358-bib-0007" ref-type="bibr">2024</xref>).</p></sec><sec id="acel14358-sec-0013"><label>4.4</label><title>Single‐cell gene set scoring</title><p>Composite scores to evaluate overall enrichment of expression in sets of genes for each cell were calculated using a normalized sum of <italic toggle="yes">z</italic>‐scores. All gene expression values were log‐normalized. Then, expression values of each gene in the gene set were standardized to obtain <italic toggle="yes">z</italic>‐scores. For each cell, the sum of <italic toggle="yes">z</italic>‐scores for all genes in the gene set was obtained and normalized by the number of genes in the gene set.</p><p>The precise mathematical expression of composite scores is given for each cell <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:mrow></mml:math> by equation (1):<disp-formula id="acel14358-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtext>Composite score</mml:mtext><mml:mo linebreak="goodbreak">=</mml:mo><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>j</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:msub><mml:mi>m</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:munderover><mml:mfrac><mml:msub><mml:mi>z</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub><mml:msub><mml:mi>m</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mfrac><mml:mo linebreak="goodbreak">−</mml:mo><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>l</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:msub><mml:mi>k</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:munderover><mml:mfrac><mml:msub><mml:mi>z</mml:mi><mml:mi mathvariant="italic">ik</mml:mi></mml:msub><mml:msub><mml:mi>k</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mfrac></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where there exists <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>n</mml:mi></mml:mrow></mml:mrow></mml:math> cells, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-4" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:msub><mml:mi>m</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:mrow></mml:math> genes that are expected to be upregulated, and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-5" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:msub><mml:mi>k</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:mrow></mml:math> genes that are expected to be downregulated. Gene value standardizations for each cell are given by equation (<xref rid="acel14358-disp-0002" ref-type="disp-formula">2</xref>):<disp-formula id="acel14358-disp-0002">
+<label>(2)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-6" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd><mml:msub><mml:mi>z</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub><mml:mo linebreak="goodbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>x</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub><mml:mo>−</mml:mo><mml:mover accent="true"><mml:msub><mml:mi>x</mml:mi><mml:mi>j</mml:mi></mml:msub><mml:mo stretchy="true">¯</mml:mo></mml:mover></mml:mrow><mml:msub><mml:mi>σ</mml:mi><mml:msub><mml:mi>x</mml:mi><mml:mi>j</mml:mi></mml:msub></mml:msub></mml:mfrac><mml:mspace width="0.25em"/></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-7" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:msub><mml:mi>x</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub></mml:mrow></mml:mrow></mml:math> is the log‐normalized gene expression value for cell <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-8" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:mrow></mml:math> and gene <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-9" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>j</mml:mi></mml:mrow></mml:mrow></mml:math>, the mean is given by <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-10" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mover accent="true"><mml:msub><mml:mi>x</mml:mi><mml:mi>j</mml:mi></mml:msub><mml:mo stretchy="true">¯</mml:mo></mml:mover><mml:mo>=</mml:mo><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:munderover><mml:mfrac><mml:msub><mml:mi>x</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub><mml:mi>n</mml:mi></mml:mfrac></mml:mrow></mml:mrow></mml:math>, and the standard deviation is given by <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-11" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:msub><mml:mi>σ</mml:mi><mml:msub><mml:mi>x</mml:mi><mml:mi>j</mml:mi></mml:msub></mml:msub><mml:mo>=</mml:mo><mml:msqrt><mml:mfrac><mml:mrow><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>n</mml:mi></mml:munderover><mml:msup><mml:mfenced close=")" open="("><mml:mrow><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>−</mml:mo><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo stretchy="true">¯</mml:mo></mml:mover></mml:mrow></mml:mfenced><mml:mn>2</mml:mn></mml:msup></mml:mrow><mml:mi>n</mml:mi></mml:mfrac></mml:msqrt></mml:mrow></mml:mrow></mml:math>.</p></sec><sec id="acel14358-sec-0014"><label>4.5</label><title>Trajectory inference (pseudotime) analysis</title><p>Trajectory inference analysis was performed using Monocle 3 v1.2.7 after transforming the Seurat dataset to a Monocle 3 cds dataset using SeuratWrappers v0.3.2. The function preprocess_cds() was used to normalize the data, reduce_dimension() to perform UMAP dimension reduction to 25 dimensions, and cluster_cells() to cluster the cells with the default resolution of 1 × 10<sup>−5</sup>. Root nodes of pseudotime genes were selected by identifying cell clusters with lowest <italic toggle="yes">CDKN1A</italic> expression. Top markers in each cell cluster were identified using the fit_models() function for regression analysis, followed by the top_markers() function. Genes that changed as a function of pseudotime were identified using the graph_test() function.</p></sec><sec id="acel14358-sec-0015"><label>4.6</label><title>Spatial transcriptomic (Visium) data analysis</title><p>Space Ranger v1.3.0 (10X Genomics) outputs were imported into Seurat. As previously described, spots with greater than 30% mitochondrial genes and less than 200 genes, or spots containing necrotic or damaged areas were removed. Normalization was performed using the SCTranform() function. PCA and dimension reduction were performed using the same method as for scRNA‐seq. Data were visualized as overlaid on hematoxylin and eosin images using the SpatialFeaturePlot() function.</p><p>Spatial clustering of <italic toggle="yes">CDKN1A</italic> or <italic toggle="yes">CDKN2A</italic>‐expressing or highly expressing spots was calculated using point distances with the raster v3.6.26 package. Positive spots were defined to be in clusters if they had a minimum point distance of 1, which indicated being adjacent to another positive spot. For each sample, the number of positive spots and the spatial distribution of all spots were used to simulate the number of spots in clusters given random chance. Ten thousand simulations were used to produce a null distribution for numbers of spots in clusters, because this yielded an approximately normal distribution for most cases as evaluated by QQ plots. The number of spots in clusters in each sample was compared to the simulated distribution, yielding the percentile, and a one‐sided Wilcoxon signed‐rank test was performed, yielding a <italic toggle="yes">p</italic>‐value. Full code for the spatial clustering analysis can be found at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/grace-y/spatialcluster" ext-link-type="uri">https://github.com/grace‐y/spatialcluster</ext-link>.</p></sec><sec id="acel14358-sec-0016"><label>4.7</label><title>Statistical analysis</title><p>Differential gene expression for different clusters or subsets of cells was evaluated using the FindMarkers() and FindAllMarkers() functions, which use Wilcoxon rank‐sum tests with a fold change cutoff of 0.25 (natural log scale) and a Bonferroni‐adjusted <italic toggle="yes">p</italic>‐value cutoff of 0.05. Violin plot statistics were performed using the function stat_compare_means(), which performed Wilcoxon signed‐rank tests between two groups or Kruskal–Wallis tests between three or more groups. Congruence statistics were performed using a binomial distribution. The proportion of congruent genes in one group was compared to the proportion of congruent genes in the other group using a one‐sided exact binomial test. Other specific statistical analyses were described in the corresponding method sections.</p></sec></sec><sec id="acel14358-sec-0017"><title>AUTHOR CONTRIBUTIONS</title><p>Conceptualization: G.T.Y., C.G., T.T., J.L.K., M.D.L., and S.P.W. Methodology: G.T.Y., C.G., D.B.A., T.T., J.L.K., M.D.L., and S.P.W. Investigation: G.T.Y., C.G., M.D.L., and S.P.W. Visualization: G.T.Y. and C.G. Supervision: D.B.A., T.T., J.L.M., M.D.L., and S.P.W. Writing – original draft: G.T.Y. Writing – reviewing and editing: G.T.Y., C.G., D.B.A., T.T., S.K., J.L.K., M.D.L., and SPW.</p></sec><sec id="acel14358-sec-0019"><title>FUNDING INFORMATION</title><p>This work was supported by the National Institutes of Health [grant numbers T32 GM065841, R03AG082919–01, R37AG013825, R33AG061456, P01AG062413, R01 AG076515, U54AG079754, P30AG050886, U24AG056053]. It was also supported by the Wellcome Trust [grant numbers 211276/E/18/Z, 096540/Z/11/Z]. In addition, the work was supported by Hevolution Foundation, the Connor Fund, the Noaber Foundation, Pfizer, Inc, the Gordon and Betty Moore Foundation, the National Cattlemen's Beef Association, Weight Watchers, the National Pork Board, and the Novo Nordisk Foundation.</p></sec><sec sec-type="COI-statement" id="acel14358-sec-0020"><title>CONFLICT OF INTEREST STATEMENT</title><p>J.L.K. and T.T. have financial interest related to this research, including patents, and pending patents covering senolytic drugs and their uses that are held by Mayo Clinic. This research has been reviewed by the Mayo Clinic Conflict of Interest Review Board and was conducted in compliance with Mayo Clinic and Cedars‐Sinai conflict of interest policies. M.D.L. is a co‐founder of Fibrodyne and has two patents related to skin fibroblasts. In the last twenty‐four months, D.B.A. has received personal payments or promises for same from: Novo Nordisk Foundation; and Zero Longevity Science (as stock options). D.B.A.'s institution, Indiana University, and the Indiana University Foundation have received funds or donations to support his research or educational activities from: Eli Lilly and Company; Pfizer, Inc.; and numerous other for‐profit and non‐profit organizations to support the work of the School of Public Health and the university more broadly.</p></sec><sec id="acel14358-sec-0023"><title>PERMISSION STATEMENT</title><p>No material enclosed was reproduced. Reproduction, distribution or transmission is prohibited, except as otherwise permitted by law.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel14358-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Data S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ACEL-24-e14358-s001.docx" position="float" orientation="portrait"><?suppdata-name ACEL-24-e14358-s001.docx?><?suppdata-size 66465227?><?suppdata-md5 7b2b00a4ed19bb79d4719c7220b3d859?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:5492/11709101/7b2b00a4ed19/ACEL-24-e14358-s001.docx?></media></supplementary-material></sec></body><back><ack id="acel14358-sec-0018"><title>ACKNOWLEDGMENTS</title><p>We gratefully acknowledge Professor Fiona Watt for her expertise in skin biology and Dr. Yongmin Yu for his statistical expertise.</p></ack><sec sec-type="data-availability" id="acel14358-sec-0022"><title>DATA AVAILABILITY STATEMENT</title><p>No primary data generation was performed in this study. All code is available in the main text or the supplementary materials.</p></sec><ref-list content-type="cited-references" id="acel14358-bibl-0001"><title>REFERENCES</title><ref id="acel14358-bib-0001"><mixed-citation publication-type="journal" id="acel14358-cit-0001">
+<string-name name-style="western">
+<surname>Ahlers</surname>, <given-names>J. M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Falckenhayn</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holzscheck</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solé‐Boldo</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schütz</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wenck</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winnefeld</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lyko</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grönniger</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Siracusa</surname>, <given-names>A.</given-names>
+</string-name> (<year>2021</year>). <article-title>Single‐cell rna profiling of human skin reveals age‐related loss of dermal sheath cells and their contribution to a juvenile phenotype</article-title>. <source>Frontiers in Genetics</source>, <volume>12</volume>, <elocation-id>797747</elocation-id>. <pub-id pub-id-type="doi">10.3389/fgene.2021.797747</pub-id>
+<pub-id pub-id-type="pmid">35069694</pub-id>
+<pub-id pub-id-type="pmcid">PMC8776708</pub-id></mixed-citation></ref><ref id="acel14358-bib-0002"><mixed-citation publication-type="journal" id="acel14358-cit-0002">
+<string-name name-style="western">
+<surname>Almet</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Annusver</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramos</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiedemann</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sorkin</surname>, <given-names>D. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Landén</surname>, <given-names>N. X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sonkoly</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haniffa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nie</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lichtenberger</surname>, <given-names>B. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luecken</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsoi</surname>, <given-names>L. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watt</surname>, <given-names>F. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gudjonsson</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plikus</surname>, <given-names>M. V.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kasper</surname>, <given-names>M.</given-names>
+</string-name> (<year>2023</year>). <article-title>A roadmap for a consensus human skin cell atlas and single‐cell data standardization</article-title>. <source>Journal of Investigative Dermatology</source>, <volume>143</volume>(<issue>9</issue>), <fpage>1667</fpage>–<lpage>1677</lpage>. <pub-id pub-id-type="doi">10.1016/j.jid.2023.03.1679</pub-id>
+<pub-id pub-id-type="pmid">37612031</pub-id>
+<pub-id pub-id-type="pmcid">PMC10610458</pub-id></mixed-citation></ref><ref id="acel14358-bib-0003"><mixed-citation publication-type="journal" id="acel14358-cit-0003">
+<string-name name-style="western">
+<surname>Blázquez‐Prieto</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huidobro</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>López‐Alonso</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amado‐Rodriguez</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martín‐Vicente</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>López‐Martínez</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crespo</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pantoja</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez‐Marcos</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serrano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sznajder</surname>, <given-names>J. I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Albaiceta</surname>, <given-names>G. M.</given-names>
+</string-name> (<year>2021</year>). <article-title>Activation of p21 limits acute lung injury and induces early senescence after acid aspiration and mechanical ventilation</article-title>. <source>Translational Research</source>, <volume>233</volume>, <fpage>104</fpage>–<lpage>116</lpage>. <pub-id pub-id-type="doi">10.1016/j.trsl.2021.01.008</pub-id>
+<pub-id pub-id-type="pmid">33515780</pub-id>
+<pub-id pub-id-type="pmcid">PMC7838583</pub-id></mixed-citation></ref><ref id="acel14358-bib-0004"><mixed-citation publication-type="journal" id="acel14358-cit-0004">
+<string-name name-style="western">
+<surname>Chandra</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lagnado</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farr</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doolittle</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkland</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeBrasseur</surname>, <given-names>N. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robbins</surname>, <given-names>P. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niedernhofer</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikeno</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monroe</surname>, <given-names>D. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pignolo</surname>, <given-names>R. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khosla</surname>, <given-names>S.</given-names>
+</string-name> (<year>2022</year>). <article-title>Targeted clearance of p21‐ but not p16‐positive senescent cells prevents radiation‐induced osteoporosis and increased marrow adiposity</article-title>. <source>Aging Cell</source>, <volume>21</volume>(<issue>5</issue>), <elocation-id>e13602</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13602</pub-id>
+<pub-id pub-id-type="pmid">35363946</pub-id>
+<pub-id pub-id-type="pmcid">PMC9124310</pub-id></mixed-citation></ref><ref id="acel14358-bib-0005"><mixed-citation publication-type="journal" id="acel14358-cit-0005">
+<string-name name-style="western">
+<surname>Chintala</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamoreux</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wakamatsu</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sviderskaya</surname>, <given-names>E. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennett</surname>, <given-names>D. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>, <given-names>Y. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gahl</surname>, <given-names>W. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huizing</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spritz</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ben</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Novak</surname>, <given-names>E. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Swank</surname>, <given-names>R. T.</given-names>
+</string-name> (<year>2005</year>). <article-title>Slc7a11 gene controls production of pheomelanin pigment and proliferation of cultured cells</article-title>. <source>Proceedings of the National Academy of Sciences of the United States of America</source>, <volume>102</volume>(<issue>31</issue>), <fpage>10964</fpage>–<lpage>10969</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0502856102</pub-id>
+<pub-id pub-id-type="pmid">16037214</pub-id>
+<pub-id pub-id-type="pmcid">PMC1178012</pub-id></mixed-citation></ref><ref id="acel14358-bib-0006"><mixed-citation publication-type="journal" id="acel14358-cit-0006">
+<string-name name-style="western">
+<surname>Contrepois</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coudereau</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benayoun</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuler</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roux</surname>, <given-names>P.‐F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bischof</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courbeyrette</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carvalho</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thuret</surname>, <given-names>J. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Derbois</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nevers</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volland</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Redon</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonner</surname>, <given-names>W. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deleuze</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiel</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernard</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snyder</surname>, <given-names>M. P.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Mann</surname>, <given-names>C.</given-names>
+</string-name> (<year>2017</year>). <article-title>Histone variant H<sub>2</sub>A.J accumulates in senescent cells and promotes inflammatory gene expression</article-title>. <source>Nature Communications</source>, <volume>8</volume>(<issue>1</issue>), <elocation-id>14995</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms14995</pub-id>
+<pub-id pub-id-type="pmcid">PMC5436145</pub-id><pub-id pub-id-type="pmid">28489069</pub-id></mixed-citation></ref><ref id="acel14358-bib-0007"><mixed-citation publication-type="journal" id="acel14358-cit-0007">
+<string-name name-style="western">
+<surname>Elizarraras</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liao</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pico</surname>, <given-names>A. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>B.</given-names>
+</string-name> (<year>2024</year>). <article-title>Webgestalt 2024: Faster gene set analysis and new support for metabolomics and multi‐omics</article-title>. <source>Nucleic Acids Research</source>, <volume>52</volume>(<issue>W1</issue>), <fpage>W415</fpage>–<lpage>W421</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkae456</pub-id>
+<pub-id pub-id-type="pmid">38808672</pub-id>
+<pub-id pub-id-type="pmcid">PMC11223849</pub-id></mixed-citation></ref><ref id="acel14358-bib-0008"><mixed-citation publication-type="journal" id="acel14358-cit-0008">
+<string-name name-style="western">
+<surname>Farlik</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weninger</surname>, <given-names>W.</given-names>
+</string-name> (<year>2023</year>). <article-title>The human skin cell atlas: Mapping the organ at unprecedented depth</article-title>. <source>Journal of Investigative Dermatology</source>, <volume>143</volume>(<issue>9</issue>), <fpage>1623</fpage>–<lpage>1624</lpage>. <pub-id pub-id-type="doi">10.1016/j.jid.2023.05.031</pub-id>
+<pub-id pub-id-type="pmid">37612029</pub-id>
+</mixed-citation></ref><ref id="acel14358-bib-0009"><mixed-citation publication-type="journal" id="acel14358-cit-0009">
+<string-name name-style="western">
+<surname>Ganier</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazin</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herrera‐Oropeza</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Du‐Harpur</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blakeley</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabriel</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Predeus</surname>, <given-names>A. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cakir</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prete</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harun</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Darrigrand</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haiser</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wyles</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teichmann</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haniffa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watt</surname>, <given-names>F. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lynch</surname>, <given-names>M. D.</given-names>
+</string-name> (<year>2024</year>). <article-title>Multiscale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma</article-title>. <source>Proceedings of the National Academy of Sciences</source>, <volume>121</volume>(<issue>2</issue>), <elocation-id>e2313326120</elocation-id>. <pub-id pub-id-type="doi">10.1073/pnas.2313326120</pub-id>
+<pub-id pub-id-type="pmcid">PMC10786309</pub-id><pub-id pub-id-type="pmid">38165934</pub-id></mixed-citation></ref><ref id="acel14358-bib-0010"><mixed-citation publication-type="journal" id="acel14358-cit-0010">
+<string-name name-style="western">
+<surname>Gurkar</surname>, <given-names>A. U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gerencser</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mora</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lagnado</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Enninful</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benz</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furman</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beaulieu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jurk</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>E. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barthel</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phatnani</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heckenbach</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chuang</surname>, <given-names>J. H.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name> (<year>2023</year>). <article-title>Spatial mapping of cellular senescence: Emerging challenges and opportunities</article-title>. <source>Nature Aging</source>, <volume>3</volume>(<issue>7</issue>), <fpage>776</fpage>–<lpage>790</lpage>. <pub-id pub-id-type="doi">10.1038/s43587-023-00446-6</pub-id>
+<pub-id pub-id-type="pmid">37400722</pub-id>
+<pub-id pub-id-type="pmcid">PMC10505496</pub-id></mixed-citation></ref><ref id="acel14358-bib-0011"><mixed-citation publication-type="journal" id="acel14358-cit-0011">
+<string-name name-style="western">
+<surname>Hao</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hao</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen‐Nissen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mauck</surname>, <given-names>W. M.</given-names>, <suffix>3rd</suffix>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Butler</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilk</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Darby</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zager</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffman</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stoeckius</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papalexi</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mimitou</surname>, <given-names>E. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jain</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srivastava</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stuart</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fleming</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yeung</surname>, <given-names>B.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Satija</surname>, <given-names>R.</given-names>
+</string-name> (<year>2021</year>). <article-title>Integrated analysis of multimodal single‐cell data</article-title>. <source>Cell</source>, <volume>184</volume>(<issue>13</issue>), <fpage>3573</fpage>–<lpage>3587.e3529</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2021.04.048</pub-id>
+<pub-id pub-id-type="pmid">34062119</pub-id>
+<pub-id pub-id-type="pmcid">PMC8238499</pub-id></mixed-citation></ref><ref id="acel14358-bib-0012"><mixed-citation publication-type="journal" id="acel14358-cit-0012">
+<string-name name-style="western">
+<surname>Hughes</surname>, <given-names>B. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bishop</surname>, <given-names>C. L.</given-names>
+</string-name> (<year>2022</year>). <article-title>Current understanding of the role of senescent melanocytes in skin ageing</article-title>. <source>Biomedicine</source>, <volume>10</volume>(<issue>12</issue>), <elocation-id>3111</elocation-id>. <pub-id pub-id-type="doi">10.3390/biomedicines10123111</pub-id>
+<pub-id pub-id-type="pmcid">PMC9775966</pub-id><pub-id pub-id-type="pmid">36551868</pub-id></mixed-citation></ref><ref id="acel14358-bib-0013"><mixed-citation publication-type="journal" id="acel14358-cit-0013">
+<string-name name-style="western">
+<surname>Jun</surname>, <given-names>J. I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lau</surname>, <given-names>L. F.</given-names>
+</string-name> (<year>2010</year>). <article-title>The matricellular protein ccn1 induces fibroblast senescence and restricts fibrosis in cutaneous wound healing</article-title>. <source>Nature Cell Biology</source>, <volume>12</volume>(<issue>7</issue>), <fpage>676</fpage>–<lpage>685</lpage>. <pub-id pub-id-type="doi">10.1038/ncb2070</pub-id>
+<pub-id pub-id-type="pmid">20526329</pub-id>
+<pub-id pub-id-type="pmcid">PMC2919364</pub-id></mixed-citation></ref><ref id="acel14358-bib-0014"><mixed-citation publication-type="miscellaneous" id="acel14358-cit-0014">
+<string-name name-style="western">
+<surname>Jupe</surname>, <given-names>S.</given-names>
+</string-name> (<year>2012</year>). <article-title>Elastic fibre formation</article-title>. Retrieved January 2024.</mixed-citation></ref><ref id="acel14358-bib-0015"><mixed-citation publication-type="miscellaneous" id="acel14358-cit-0015">
+<string-name name-style="western">
+<surname>Jupe</surname>, <given-names>S.</given-names>
+</string-name> (<year>2015</year>). <article-title>Melanin biosynthesis</article-title>. Retrieved January 2024.</mixed-citation></ref><ref id="acel14358-bib-0016"><mixed-citation publication-type="journal" id="acel14358-cit-0016">
+<string-name name-style="western">
+<surname>Kumari</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jat</surname>, <given-names>P.</given-names>
+</string-name> (<year>2021</year>). <article-title>Mechanisms of cellular senescence: Cell cycle arrest and senescence associated secretory phenotype</article-title>. <source>Frontiers in Cell and Developmental Biology</source>, <volume>9</volume>, <elocation-id>645593</elocation-id>. <pub-id pub-id-type="doi">10.3389/fcell.2021.645593</pub-id>
+<pub-id pub-id-type="pmid">33855023</pub-id>
+<pub-id pub-id-type="pmcid">PMC8039141</pub-id></mixed-citation></ref><ref id="acel14358-bib-0017"><mixed-citation publication-type="journal" id="acel14358-cit-0017">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>H.‐G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>J. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chi</surname>, <given-names>S.‐G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lee</surname>, <given-names>K. J.</given-names>
+</string-name> (<year>2018</year>). <article-title>Senescent tumor cells building three‐dimensional tumor clusters</article-title>. <source>Scientific Reports</source>, <volume>8</volume>(<issue>1</issue>), <fpage>10503</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-018-28963-0</pub-id>
+<pub-id pub-id-type="pmid">30002435</pub-id>
+<pub-id pub-id-type="pmcid">PMC6043561</pub-id></mixed-citation></ref><ref id="acel14358-bib-0018"><mixed-citation publication-type="journal" id="acel14358-cit-0018">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benz</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blood</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Börner</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campisi</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>F.</given-names>
+</string-name>, Daldrup‐Link, H., De Jager, P., Ding, L., Duncan, F. E., Eickelberg, O., Fan, R., Finkel, T., Garovic, V., Gehlenborg, N., Glass, C., Bar Joseph, Z., Katiyar, P., Kuchel, G. A., … <string-name name-style="western">
+<surname>Yale</surname>, <given-names>T. M. C.</given-names>
+</string-name> (<year>2022</year>). <article-title>NIH SenNet Consortium to map senescent cells throughout the human lifespan to understand physiological health</article-title>. <source>Nature Aging</source>, <volume>2</volume>(<issue>12</issue>), <fpage>1090</fpage>–<lpage>1100</lpage>. <pub-id pub-id-type="doi">10.1038/s43587-022-00326-5</pub-id>
+<pub-id pub-id-type="pmid">36936385</pub-id>
+<pub-id pub-id-type="pmcid">PMC10019484</pub-id></mixed-citation></ref><ref id="acel14358-bib-0019"><mixed-citation publication-type="journal" id="acel14358-cit-0019">
+<string-name name-style="western">
+<surname>López‐Otín</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blasco</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Partridge</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serrano</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kroemer</surname>, <given-names>G.</given-names>
+</string-name> (<year>2013</year>). <article-title>The hallmarks of aging</article-title>. <source>Cell</source>, <volume>153</volume>(<issue>6</issue>), <fpage>1194</fpage>–<lpage>1217</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2013.05.039</pub-id>
+<pub-id pub-id-type="pmid">23746838</pub-id>
+<pub-id pub-id-type="pmcid">PMC3836174</pub-id></mixed-citation></ref><ref id="acel14358-bib-0020"><mixed-citation publication-type="journal" id="acel14358-cit-0020">
+<string-name name-style="western">
+<surname>López‐Otín</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blasco</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Partridge</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serrano</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kroemer</surname>, <given-names>G.</given-names>
+</string-name> (<year>2023</year>). <article-title>Hallmarks of aging: An expanding universe</article-title>. <source>Cell</source>, <volume>186</volume>(<issue>2</issue>), <fpage>243</fpage>–<lpage>278</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2022.11.001</pub-id>
+<pub-id pub-id-type="pmid">36599349</pub-id>
+</mixed-citation></ref><ref id="acel14358-bib-0021"><mixed-citation publication-type="journal" id="acel14358-cit-0021">
+<string-name name-style="western">
+<surname>McClusky</surname>, <given-names>W. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lodde</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munk</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdelmohsen</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rossi</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gorospe</surname>, <given-names>M.</given-names>
+</string-name> (<year>2020</year>). <article-title>Survey of senescent cell markers with age in human tissues</article-title>. <source>Aging</source>, <volume>12</volume>(<issue>5</issue>), <fpage>4052</fpage>–<lpage>4066</lpage>. <pub-id pub-id-type="doi">10.18632/aging.102903</pub-id>
+<pub-id pub-id-type="pmid">32160592</pub-id>
+<pub-id pub-id-type="pmcid">PMC7093180</pub-id></mixed-citation></ref><ref id="acel14358-bib-0022"><mixed-citation publication-type="journal" id="acel14358-cit-0022">
+<string-name name-style="western">
+<surname>McGrath</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>, <given-names>M. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Binder</surname>, <given-names>R. L.</given-names>
+</string-name> (<year>2012</year>). <article-title>Skin differences based on age and chronicity of ultraviolet exposure: Results from a gene expression profiling study</article-title>. <source>British Journal of Dermatology</source>, <volume>166</volume>(<issue>s2</issue>), <fpage>9</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2133.2012.10860.x</pub-id>
+<pub-id pub-id-type="pmid">22670613</pub-id>
+</mixed-citation></ref><ref id="acel14358-bib-0023"><mixed-citation publication-type="journal" id="acel14358-cit-0023">
+<string-name name-style="western">
+<surname>Nasti</surname>, <given-names>T. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Timares</surname>, <given-names>L.</given-names>
+</string-name> (<year>2015</year>). <article-title>Mc1r, eumelanin and pheomelanin: Their role in determining the susceptibility to skin cancer</article-title>. <source>Photochemistry and Photobiology</source>, <volume>91</volume>(<issue>1</issue>), <fpage>188</fpage>–<lpage>200</lpage>. <pub-id pub-id-type="doi">10.1111/php.12335</pub-id>
+<pub-id pub-id-type="pmid">25155575</pub-id>
+<pub-id pub-id-type="pmcid">PMC4299862</pub-id></mixed-citation></ref><ref id="acel14358-bib-0024"><mixed-citation publication-type="journal" id="acel14358-cit-0024">
+<string-name name-style="western">
+<surname>Rübe</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bäumert</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuler</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Isermann</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmal</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glanemann</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mann</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Scherthan</surname>, <given-names>H.</given-names>
+</string-name> (<year>2021</year>). <article-title>Human skin aging is associated with increased expression of the histone variant H<sub>2</sub>A.J in the epidermis</article-title>. <source>NPJ Aging and Mechanisms of Disease</source>, <volume>7</volume>(<issue>1</issue>), <fpage>7</fpage>. <pub-id pub-id-type="doi">10.1038/s41514-021-00060-z</pub-id>
+<pub-id pub-id-type="pmid">33795696</pub-id>
+<pub-id pub-id-type="pmcid">PMC8016850</pub-id></mixed-citation></ref><ref id="acel14358-bib-0025"><mixed-citation publication-type="journal" id="acel14358-cit-0025">
+<string-name name-style="western">
+<surname>Saelens</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cannoodt</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Todorov</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Saeys</surname>, <given-names>Y.</given-names>
+</string-name> (<year>2019</year>). <article-title>A comparison of single‐cell trajectory inference methods</article-title>. <source>Nature Biotechnology</source>, <volume>37</volume>(<issue>5</issue>), <fpage>547</fpage>–<lpage>554</lpage>. <pub-id pub-id-type="doi">10.1038/s41587-019-0071-9</pub-id>
+<pub-id pub-id-type="pmid">30936559</pub-id></mixed-citation></ref><ref id="acel14358-bib-0026"><mixed-citation publication-type="journal" id="acel14358-cit-0026">
+<string-name name-style="western">
+<surname>Saul</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doolittle</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowsey</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Froemming</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kosinsky</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vos</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeBrasseur</surname>, <given-names>N. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chandra</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pignolo</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farr</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monroe</surname>, <given-names>D. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khosla</surname>, <given-names>S.</given-names>
+</string-name> (<year>2024</year>). <article-title>Osteochondroprogenitor cells and neutrophils expressing p21 and senescence markers modulate fracture repair</article-title>. <source>The Journal of Clinical Investigation</source>, <volume>134</volume>(<issue>12</issue>), <elocation-id>e179834</elocation-id>. <pub-id pub-id-type="doi">10.1172/JCI179834</pub-id>
+<pub-id pub-id-type="pmid">38753433</pub-id>
+<pub-id pub-id-type="pmcid">PMC11178538</pub-id></mixed-citation></ref><ref id="acel14358-bib-0027"><mixed-citation publication-type="journal" id="acel14358-cit-0027">
+<string-name name-style="western">
+<surname>Saul</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kosinsky</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkinson</surname>, <given-names>E. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doolittle</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LeBrasseur</surname>, <given-names>N. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pignolo</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robbins</surname>, <given-names>P. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niedernhofer</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikeno</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jurk</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hickson</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xue</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monroe</surname>, <given-names>D. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkland</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farr</surname>, <given-names>J. N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khosla</surname>, <given-names>S.</given-names>
+</string-name> (<year>2022</year>). <article-title>A new gene set identifies senescent cells and predicts senescence‐associated pathways across tissues</article-title>. <source>Nature Communications</source>, <volume>13</volume>(<issue>1</issue>), <fpage>4827</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-022-32552-1</pub-id>
+<pub-id pub-id-type="pmcid">PMC9381717</pub-id><pub-id pub-id-type="pmid">35974106</pub-id></mixed-citation></ref><ref id="acel14358-bib-0028"><mixed-citation publication-type="journal" id="acel14358-cit-0028">
+<string-name name-style="western">
+<surname>Schafer</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iijima</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haak</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ligresti</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atkinson</surname>, <given-names>E. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oberg</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birch</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salmonowicz</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazula</surname>, <given-names>D. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>, <given-names>R. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuhrmann‐Stroissnigg</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pirtskhalava</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prakash</surname>, <given-names>Y. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robbins</surname>, <given-names>P. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aubry</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>LeBrasseur</surname>, <given-names>N. K.</given-names>
+</string-name> (<year>2017</year>). <article-title>Cellular senescence mediates fibrotic pulmonary disease</article-title>. <source>Nature Communications</source>, <volume>8</volume>(<issue>1</issue>), <elocation-id>14532</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms14532</pub-id>
+<pub-id pub-id-type="pmcid">PMC5331226</pub-id><pub-id pub-id-type="pmid">28230051</pub-id></mixed-citation></ref><ref id="acel14358-bib-0029"><mixed-citation publication-type="journal" id="acel14358-cit-0029">
+<string-name name-style="western">
+<surname>Solé‐Boldo</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raddatz</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schütz</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mallm</surname>, <given-names>J.‐P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rippe</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lonsdorf</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodríguez‐Paredes</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lyko</surname>, <given-names>F.</given-names>
+</string-name> (<year>2020</year>). <article-title>Single‐cell transcriptomes of the human skin reveal age‐related loss of fibroblast priming</article-title>. <source>Communications Biology</source>, <volume>3</volume>(<issue>1</issue>), <fpage>188</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-020-0922-4</pub-id>
+<pub-id pub-id-type="pmid">32327715</pub-id>
+<pub-id pub-id-type="pmcid">PMC7181753</pub-id></mixed-citation></ref><ref id="acel14358-bib-0030"><mixed-citation publication-type="journal" id="acel14358-cit-0030">
+<string-name name-style="western">
+<surname>Srivastava</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karlsson</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marionnet</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernerd</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gueniche</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rawadi</surname>, <given-names>C. E. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ståhle</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sonkoly</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breton</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pivarcsi</surname>, <given-names>A.</given-names>
+</string-name> (<year>2018</year>). <article-title>Identification of chronological and photoageing‐associated micrornas in human skin</article-title>. <source>Scientific Reports</source>, <volume>8</volume>(<issue>1</issue>), <fpage>12990</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-018-31217-8</pub-id>
+<pub-id pub-id-type="pmid">30154427</pub-id>
+<pub-id pub-id-type="pmcid">PMC6113407</pub-id></mixed-citation></ref><ref id="acel14358-bib-0031"><mixed-citation publication-type="journal" id="acel14358-cit-0031">
+<string-name name-style="western">
+<surname>Stelzer</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosen</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plaschkes</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zimmerman</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Twik</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fishilevich</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>, <given-names>T. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nudel</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lieder</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazor</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaplan</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dahary</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warshawsky</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guan‐Golan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kohn</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rappaport</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Safran</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lancet</surname>, <given-names>D.</given-names>
+</string-name> (<year>2016</year>). <article-title>The genecards suite: From gene data mining to disease genome sequence analyses</article-title>. <source>Current Protocols in Bioinformatics</source>, <volume>54</volume>, <fpage>1.30.31</fpage>–<lpage>31.30.33</lpage>. <pub-id pub-id-type="doi">10.1002/cpbi.5</pub-id>
+<pub-id pub-id-type="pmid">27322403</pub-id></mixed-citation></ref><ref id="acel14358-bib-0032"><mixed-citation publication-type="journal" id="acel14358-cit-0032">
+<string-name name-style="western">
+<surname>Sturmlechner</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sine</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Deursen</surname>, <given-names>E. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeganathan</surname>, <given-names>K. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamada</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>D. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>J. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ordog</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laberge</surname>, <given-names>R. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shapiro</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>, <given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>van Deursen</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2021</year>). <article-title>p21 produces a bioactive secretome that places stressed cells under immunosurveillance</article-title>. <source>Science</source>, <volume>374</volume>(<issue>6567</issue>), <elocation-id>eabb3420</elocation-id>. <pub-id pub-id-type="doi">10.1126/science.abb3420</pub-id>
+<pub-id pub-id-type="pmid">34709885</pub-id>
+<pub-id pub-id-type="pmcid">PMC8985214</pub-id></mixed-citation></ref><ref id="acel14358-bib-0033"><mixed-citation publication-type="journal" id="acel14358-cit-0033">
+<string-name name-style="western">
+<surname>Suda</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paul</surname>, <given-names>K. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minamino</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lerman</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ellison‐Hughes</surname>, <given-names>G. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kirkland</surname>, <given-names>J. L.</given-names>
+</string-name> (<year>2023</year>). <article-title>Senescent cells: A therapeutic target in cardiovascular diseases</article-title>. <source>Cells</source>, <volume>12</volume>(<issue>9</issue>), <elocation-id>1296</elocation-id>. <pub-id pub-id-type="doi">10.3390/cells12091296</pub-id>
+<pub-id pub-id-type="pmid">37174697</pub-id>
+<pub-id pub-id-type="pmcid">PMC10177324</pub-id></mixed-citation></ref><ref id="acel14358-bib-0034"><mixed-citation publication-type="journal" id="acel14358-cit-0034">
+<string-name name-style="western">
+<surname>Suzuki</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tomita</surname>, <given-names>M.</given-names>
+</string-name> (<year>2022</year>). <article-title>Genetic variations of vitamin a‐absorption and storage‐related genes, and their potential contribution to vitamin a deficiency risks among different ethnic groups</article-title>. <source>Frontiers in Nutrition</source>, <volume>9</volume>, <elocation-id>861619</elocation-id>. <pub-id pub-id-type="doi">10.3389/fnut.2022.861619</pub-id>
+<pub-id pub-id-type="pmid">35571879</pub-id>
+<pub-id pub-id-type="pmcid">PMC9096837</pub-id></mixed-citation></ref><ref id="acel14358-bib-0035"><mixed-citation publication-type="journal" id="acel14358-cit-0035">
+<string-name name-style="western">
+<surname>Tabib</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morse</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lafyatis</surname>, <given-names>R.</given-names>
+</string-name> (<year>2018</year>). <article-title>
+<italic toggle="yes">SFRP2</italic>/dpp4 and fmo1/lsp1 define major fibroblast populations in human skin</article-title>. <source>The Journal of Investigative Dermatology</source>, <volume>138</volume>(<issue>4</issue>), <fpage>802</fpage>–<lpage>810</lpage>. <pub-id pub-id-type="doi">10.1016/j.jid.2017.09.045</pub-id>
+<pub-id pub-id-type="pmid">29080679</pub-id>
+<pub-id pub-id-type="pmcid">PMC7444611</pub-id></mixed-citation></ref><ref id="acel14358-bib-0036"><mixed-citation publication-type="journal" id="acel14358-cit-0036">
+<string-name name-style="western">
+<surname>Tirosh</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izar</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prakadan</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wadsworth</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treacy</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trombetta</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rotem</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodman</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lian</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fallahi‐Sichani</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dutton‐Regester</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shah</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Genshaft</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>, <given-names>T. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziegler</surname>, <given-names>C. G.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Garraway</surname>, <given-names>L. A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Dissecting the multicellular ecosystem of metastatic melanoma by single‐cell rna‐seq</article-title>. <source>Science</source>, <volume>352</volume>(<issue>6282</issue>), <fpage>189</fpage>–<lpage>196</lpage>. <pub-id pub-id-type="doi">10.1126/science.aad0501</pub-id>
+<pub-id pub-id-type="pmid">27124452</pub-id>
+<pub-id pub-id-type="pmcid">PMC4944528</pub-id></mixed-citation></ref><ref id="acel14358-bib-0037"><mixed-citation publication-type="journal" id="acel14358-cit-0037">
+<string-name name-style="western">
+<surname>Trapnell</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cacchiarelli</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grimsby</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pokharel</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morse</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lennon</surname>, <given-names>N. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Livak</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mikkelsen</surname>, <given-names>T. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rinn</surname>, <given-names>J. L.</given-names>
+</string-name> (<year>2014</year>). <article-title>The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells</article-title>. <source>Nature Biotechnology</source>, <volume>32</volume>(<issue>4</issue>), <fpage>381</fpage>–<lpage>386</lpage>. <pub-id pub-id-type="doi">10.1038/nbt.2859</pub-id>
+<pub-id pub-id-type="pmcid">PMC4122333</pub-id><pub-id pub-id-type="pmid">24658644</pub-id></mixed-citation></ref><ref id="acel14358-bib-0038"><mixed-citation publication-type="journal" id="acel14358-cit-0038">
+<string-name name-style="western">
+<surname>Victorelli</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lagnado</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halim</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Talbot</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chapman</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birch</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogrodnik</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meves</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pawlikowski</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jurk</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>, <given-names>P. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Heemst</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beekman</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slagboom</surname>, <given-names>P. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunn</surname>, <given-names>D. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Passos</surname>, <given-names>J. F.</given-names>
+</string-name> (<year>2019</year>). <article-title>Senescent human melanocytes drive skin ageing via paracrine telomere dysfunction</article-title>. <source>The EMBO Journal</source>, <volume>38</volume>(<issue>23</issue>), <elocation-id>e101982</elocation-id>. <pub-id pub-id-type="doi">10.15252/embj.2019101982</pub-id>
+<pub-id pub-id-type="pmid">31633821</pub-id>
+<pub-id pub-id-type="pmcid">PMC6885734</pub-id></mixed-citation></ref><ref id="acel14358-bib-0039"><mixed-citation publication-type="journal" id="acel14358-cit-0039">
+<string-name name-style="western">
+<surname>Waaijer</surname>, <given-names>M. E. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunn</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>, <given-names>P. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pawlikowski</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffiths</surname>, <given-names>C. E. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Heemst</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slagboom</surname>, <given-names>P. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westendorp</surname>, <given-names>R. G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Maier</surname>, <given-names>A. B.</given-names>
+</string-name> (<year>2015</year>). <article-title>P16ink4a positive cells in human skin are indicative of local elastic fiber morphology, facial wrinkling, and perceived age</article-title>. <source>The Journals of Gerontology: Series A</source>, <volume>71</volume>(<issue>8</issue>), <fpage>1022</fpage>–<lpage>1028</lpage>. <pub-id pub-id-type="doi">10.1093/gerona/glv114</pub-id>
+<pub-id pub-id-type="pmcid">PMC4945882</pub-id><pub-id pub-id-type="pmid">26286607</pub-id></mixed-citation></ref><ref id="acel14358-bib-0040"><mixed-citation publication-type="journal" id="acel14358-cit-0040">
+<string-name name-style="western">
+<surname>Wehrle‐Haller</surname>, <given-names>B.</given-names>
+</string-name> (<year>2003</year>). <article-title>The role of kit‐ligand in melanocyte development and epidermal homeostasis</article-title>. <source>Pigment Cell Research</source>, <volume>16</volume>(<issue>3</issue>), <fpage>287</fpage>–<lpage>296</lpage>. <pub-id pub-id-type="doi">10.1034/j.1600-0749.2003.00055.x</pub-id>
+<pub-id pub-id-type="pmid">12753403</pub-id>
+</mixed-citation></ref><ref id="acel14358-bib-0041"><mixed-citation publication-type="journal" id="acel14358-cit-0041">
+<string-name name-style="western">
+<surname>Wlaschek</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maity</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makrantonaki</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Scharffetter‐Kochanek</surname>, <given-names>K.</given-names>
+</string-name> (<year>2021</year>). <article-title>Connective tissue and fibroblast senescence in skin aging</article-title>. <source>The Journal of Investigative Dermatology</source>, <volume>141</volume>(<issue>4s</issue>), <fpage>985</fpage>–<lpage>992</lpage>. <pub-id pub-id-type="doi">10.1016/j.jid.2020.11.010</pub-id>
+<pub-id pub-id-type="pmid">33563466</pub-id>
+</mixed-citation></ref><ref id="acel14358-bib-0042"><mixed-citation publication-type="journal" id="acel14358-cit-0042">
+<string-name name-style="western">
+<surname>Wyles</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carruthers</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dashti</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yap</surname>, <given-names>J. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gingery</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tchkonia</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kirkland</surname>, <given-names>J.</given-names>
+</string-name> (<year>2023</year>). <article-title>Cellular senescence in human skin aging: Leveraging senotherapeutics</article-title>. <source>Gerontology</source>, <volume>70</volume>(<issue>1</issue>), <fpage>7</fpage>–<lpage>14</lpage>. <pub-id pub-id-type="doi">10.1159/000534756</pub-id>
+<pub-id pub-id-type="pmid">37879300</pub-id>
+<pub-id pub-id-type="pmcid">PMC10873061</pub-id></mixed-citation></ref><ref id="acel14358-bib-0043"><mixed-citation publication-type="journal" id="acel14358-cit-0043">
+<string-name name-style="western">
+<surname>Zou</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jing</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Esteban</surname>, <given-names>C. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izpisua Belmonte</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qu</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Liu</surname>, <given-names>G. H.</given-names>
+</string-name> (<year>2021</year>). <article-title>A single‐cell transcriptomic atlas of human skin aging</article-title>. <source>Developmental Cell</source>, <volume>56</volume>(<issue>3</issue>), <fpage>383</fpage>–<lpage>397.e388</lpage>. <pub-id pub-id-type="doi">10.1016/j.devcel.2020.11.002</pub-id>
+<pub-id pub-id-type="pmid">33238152</pub-id>
+</mixed-citation></ref></ref-list></back></article>

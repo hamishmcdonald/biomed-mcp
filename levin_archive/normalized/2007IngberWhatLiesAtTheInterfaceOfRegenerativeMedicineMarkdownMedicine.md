@@ -3,7 +3,7 @@ title: "What lies at the interface of regenerative medicine and developmental bi
 year: "2007"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2007IngberWhatLiesAtTheInterfaceOfRegenerativeMedicine.md"
+source_path: "levin_archive/papers/2007IngberWhatLiesAtTheInterfaceOfRegenerativeMedicine.md"
 quality: "ok"
 quality_reasons: ""
 ---
@@ -97,50 +97,3 @@ The emergence of regenerative medicine has created a new and larger tent,within 
 ## Acknowledgements
 
 We thank G. Vunjak-Novakovic, R. T. Moon and D. Kaplan for organizing the meeting, P. G. Chao and N. Tandon for sharing their presentation notes, and Kristin Johnson for artwork. We apologize to those whose work could not be discussed because of space constraints. D.E.I. and M.L. gratefully acknowledge support from NIH, NSF, AHA and NHTSA.
-
-## Bibliography
-
-- {{cite key="Mendelson_and_Schoen_2006" text="Mendelson and Schoen, 2006"}}
-- {{cite key="Hill_et_al__2006" text="Hill et al., 2006"}}
-- {{cite key="Klimanskaya_et_al__2006" text="Klimanskaya et al., 2006"}}
-- {{cite key="Hofmann_et_al__2005" text="Hofmann et al., 2005"}}
-- {{cite key="Moutos_et_al__2007" text="Moutos et al., 2007"}}
-- {{cite key="Alvarado_2003" text="Alvarado, 2003"}}
-- {{cite key="Stoick_Cooper_et_al__2007" text="Stoick-Cooper et al., 2007"}}
-- {{cite key="Trowbridge_et_al__2006" text="Trowbridge et al., 2006"}}
-- {{cite key="Kikuchi_2003" text="Kikuchi, 2003"}}
-- {{cite key="Ober_et_al__2006" text="Ober et al., 2006"}}
-- {{cite key="Lamba_et_al__2006" text="Lamba et al., 2006"}}
-- {{cite key="Robin_and_Nadeau_2001" text="Robin and Nadeau, 2001"}}
-- {{cite key="Wakitani_et_al__2003" text="Wakitani et al., 2003"}}
-- {{cite key="Sakakura_et_al__1976" text="Sakakura et al., 1976"}}
-- {{cite key="Moore_et_al__2005" text="Moore et al., 2005"}}
-- {{cite key="Farge_2003" text="Farge, 2003"}}
-- {{cite key="Beloussov_et_al__1990" text="Beloussov et al., 1990"}}
-- {{cite key="Rooij_et_al__2007" text="Rooij et al., 2007"}}
-- {{cite key="Singhvi_et_al__1994" text="Singhvi et al., 1994"}}
-- {{cite key="Chen_et_al__1997" text="Chen et al., 1997"}}
-- {{cite key="McBeath_et_al__2004" text="McBeath et al., 2004"}}
-- {{cite key="Engler_et_al__2006" text="Engler et al., 2006"}}
-- {{cite key="Sarasa_Renedo_et_al__2006" text="Sarasa-Renedo et al., 2006"}}
-- {{cite key="Nelson_et_al__2005" text="Nelson et al., 2005"}}
-- {{cite key="Hao_et_al__2007" text="Hao et al., 2007"}}
-- {{cite key="Davey_and_Zandstra_2006" text="Davey and Zandstra, 2006"}}
-- {{cite key="Giurumescu_et_al__2006" text="Giurumescu et al., 2006"}}
-- {{cite key="Rzhetsky_et_al__2004" text="Rzhetsky et al., 2004"}}
-- {{cite key="Kauffman_2004" text="Kauffman, 2004"}}
-- {{cite key="Huang_et_al__2005" text="Huang et al., 2005"}}
-- {{cite key="Silva_and_Mooney_2007" text="Silva and Mooney, 2007"}}
-- {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-- {{cite key="Gerecht_Nir_et_al__2006" text="Gerecht-Nir et al., 2006"}}
-- {{cite key="Mondrinos_et_al__2006" text="Mondrinos et al., 2006"}}
-- {{cite key="Foo_et_al__2006" text="Foo et al., 2006"}}
-- {{cite key="Caplan_and_Dennis_2006" text="Caplan and Dennis, 2006"}}
-- {{cite key="McDevitt_et_al__2003" text="McDevitt et al., 2003"}}
-- {{cite key="Caspi_et_al__2007" text="Caspi et al., 2007"}}
-- {{cite key="Aslan_et_al__2006" text="Aslan et al., 2006"}}
-- {{cite key="Giraldez_et_al__2006" text="Giraldez et al., 2006"}}
-- {{cite key="Funayama_et_al__1995" text="Funayama et al., 1995"}}
-- {{cite key="Aberg_et_al__2004" text="Aberg et al., 2004"}}
-- {{cite key="Cone_and_Cone_1976" text="Cone and Cone, 1976"}}
-- {{cite key="Stillwell_et_al__1973" text="Stillwell et al., 1973"}}

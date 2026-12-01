@@ -3,7 +3,7 @@ title: "Centenary of ``Researches on irritability of plants'' by Jagadis Chandra
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownJagadisChandraBoseLatex"
+source_path: "levin_archive/papers/0000UnknownJagadisChandraBoseLatex"
 quality: "ok"
 quality_reasons: ""
 ---

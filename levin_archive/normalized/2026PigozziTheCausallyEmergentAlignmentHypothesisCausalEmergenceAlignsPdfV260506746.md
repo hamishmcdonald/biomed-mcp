@@ -1,16 +1,16 @@
 ---
-title: "The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents , arXiv"
+title: "The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents"
 year: "2026"
 doi: "10.48550/arXiv.2605.06746"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026PigozziTheCausallyEmergentAlignmentHypothesisCausalEmergenceAligns.pdf"
+source_path: "levin_archive/papers/2026PigozziTheCausallyEmergentAlignmentHypothesisCausalEmergenceAligns.pdf"
 pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents , arXiv
+# The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents
 
 © 2026 [AUTHORS' NAMES]. Published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.
 

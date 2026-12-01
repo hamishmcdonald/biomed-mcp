@@ -3,7 +3,7 @@ title: "The ATP-sensitive K + -channel (K ATP ) controls early left-right patter
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010AwTheAtpSensitiveKChannelKatpControlsEarly.md"
+source_path: "levin_archive/papers/2010AwTheAtpSensitiveKChannelKatpControlsEarly.md"
 quality: "ok"
 quality_reasons: ""
 ---

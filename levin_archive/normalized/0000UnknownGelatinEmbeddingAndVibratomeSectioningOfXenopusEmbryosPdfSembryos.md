@@ -3,7 +3,7 @@ title: "Gelatin embedding and vibratome sectioning of Xenopus embryos"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownGelatinEmbeddingAndVibratomeSectioningOfXenopusEmbryos.pdf"
+source_path: "levin_archive/papers/0000UnknownGelatinEmbeddingAndVibratomeSectioningOfXenopusEmbryos.pdf"
 pages: 2
 content_suspect: false
 quality: "ok"

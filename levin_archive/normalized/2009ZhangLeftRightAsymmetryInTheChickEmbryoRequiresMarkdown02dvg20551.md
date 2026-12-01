@@ -3,7 +3,7 @@ title: "Left-right asymmetry in the chick embryo requires core planar cell polar
 year: "2009"
 doi: "10.1002/dvg.20551"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009ZhangLeftRightAsymmetryInTheChickEmbryoRequires.md"
+source_path: "levin_archive/papers/2009ZhangLeftRightAsymmetryInTheChickEmbryoRequires.md"
 quality: "ok"
 quality_reasons: ""
 ---

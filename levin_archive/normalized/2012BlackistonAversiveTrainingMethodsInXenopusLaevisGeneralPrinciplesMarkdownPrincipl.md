@@ -3,7 +3,7 @@ title: "Aversive training methods in Xenopus laevis : general principles , Cold 
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012BlackistonAversiveTrainingMethodsInXenopusLaevisGeneralPrincipl.md"
+source_path: "levin_archive/papers/2012BlackistonAversiveTrainingMethodsInXenopusLaevisGeneralPrincipl.md"
 quality: "ok"
 quality_reasons: ""
 ---

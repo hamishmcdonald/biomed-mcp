@@ -1,16 +1,16 @@
 ---
-title: "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191"
+title: "Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype"
 year: "2024"
 doi: "10.1016/j.pbiomolbio.2024.07.005"
 source_format: "pdf"
-source_path: "levin_archive\papers\2024KofmanBioelectricPharmacologyOfCancerASystematicReviewOf.pdf"
+source_path: "levin_archive/papers/2024KofmanBioelectricPharmacologyOfCancerASystematicReviewOf.pdf"
 pages: 39
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191
+# Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype
 
 Bioelectric Pharmacology of Cancer: A Meta-Analysis of Ion Channel Drugs Affecting the Cancer Phenotype
 

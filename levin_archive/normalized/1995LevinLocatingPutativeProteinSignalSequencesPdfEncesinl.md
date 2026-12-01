@@ -3,7 +3,7 @@ title: "Locating putative protein signal sequences"
 year: "1995"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1995LevinLocatingPutativeProteinSignalSequencesInL.pdf"
+source_path: "levin_archive/papers/1995LevinLocatingPutativeProteinSignalSequencesInL.pdf"
 pages: 24
 content_suspect: false
 quality: "ok"

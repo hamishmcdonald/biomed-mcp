@@ -3,7 +3,7 @@ title: "attempting"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownAttemptingLatex"
+source_path: "levin_archive/papers/0000UnknownAttemptingLatex"
 quality: "ok"
 quality_reasons: ""
 ---
@@ -11,28 +11,29 @@ quality_reasons: ""
 # attempting
 
 part by the U. S. Army
- June 7, 2020; revised
+ June 7, 2020; revised 
 [section]
  We study several extensions of the notion of perfect graphs to $k$-uniform hypergraphs.
  One main definition extends to hypergraphs the notion of perfect graphs based on coloring. Let $G$ be a $k$-uniform hypergraph.
 A coloring of a $k$-uniform hypergraph $G$ is proper if it is a coloring of the $(k-1)$-tuples with
 elements in $V(G)$ in such a way that no edge of $G$ is a monochromatic
 $K_k^k-1$.
-A $k$-uniform hypergraph $G$ is $C_$-perfect if
+A $k$-uniform hypergraph $G$ is $C_$-perfect if 
 for every induced subhypergraph $G'$ of
 $G$ we have:
- if $X V(G')$ with $|X|<k-1$, then
+ if $X V(G')$ with $|X|<k-1$, then 
+there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
-Another main definition is the following:
+$(k-|X|-1)$-tuples are colored).
+Another main definition is the following: 
 A $k$-uniform hypergraph $G$ is hereditary perfect (or, briefly, $H$-perfect) if all links of sets of $(k-2)$ vertices
-are perfect graphs.
+are perfect graphs. 
 The notion of $C_$ perfectness is not closed under complementation (for $k>2$) and we define $G$ to be doubly perfect if both $G$ and its complement are $C_$ perfect.
 We study doubly-perfect
 hypergraphs: In addition to
-perfect graphs nontrivial doubly-perfect graphs consist of a restricted interesting class of 3-uniform hypergraphs, and within this class we give a complete characterization of doubly-perfect $H$-perfect hypergraphs.
-
+perfect graphs nontrivial doubly-perfect graphs consist of a restricted interesting class of 3-uniform hypergraphs, and within this class we give a complete characterization of doubly-perfect $H$-perfect hypergraphs. 
 ## Introduction
-
 The purpose of this paper is to study some extensions of the notion of perfect graphs to $k$-uniform hypergraphs, $k>2$.
 We start with basic notation and terminology regarding hypergraphs
 followed by basic definitions and properties of perfect graphs.
@@ -54,55 +55,58 @@ A graph $G$ is perfect if for every induced subgraph $H$ of $G$, $ (H)=(H)$. The
 asserts that $G$ is perfect iff its complement $G^c$ is perfect. The Strong Perfect Graph Theorem CRST06 asserts
 that $G$ is perfect iff $G$ is
 a Berge graph, namely neither $G$ nor $G^c$ contains an induced cycle of odd length greater than 3. The class of perfect graphs
-is a remarkable class of graphs with profound connections in mathematics, theoretical computer science and optimization.
+is a remarkable class of graphs with profound connections in mathematics, theoretical computer science and optimization. 
 There is also a rich area of graph theory devoted to the study of graphs with forbidden induced subgraphs, and perfect graphs
-play a central role in this study.
+play a central role in this study. 
 Our purpose here is to propose several extensions of the notion of perfect graphs to $k$-uniform hypergraphs, $k>2$.
 Our main definition extends to hypergraphs the notion of perfect graphs based on coloring.
 Let $G$ be a $k$-uniform hypergraph.
 A coloring of $G$ is proper if it is a coloring of the $(k-1)$-tuples with
 elements in $V(G)$ in such a way that no edge of $G$ is a monochromatic
 $K_k^k-1$.
-A $k$-uniform hypergraph is $C_$-perfect if
+A $k$-uniform hypergraph is $C_$-perfect if 
 for every induced subhypergraph $G'$ of
 $G$ we have:
- if $X V(G')$ with $|X|<k-1$, then
+ if $X V(G')$ with $|X|<k-1$, then 
+there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $( (G')-k+2)$-coloring of $lk_G'(X)$ (so
-In Section s:coloring
+$(k-|X|-1)$-tuples are colored).
+In Section s:coloring 
 we show that a weaker coloring
 property which resembles the Berge property for graphs suffices for $C_$-perfectness.
 Define next $G$ to be $C_$-perfect if its complement $G^c$ is $C_$-perfect. Now, call
-$G$ doubly perfect if $G$ is both $C_$-perfect and $C_$-perfect.
-We study the class of doubly-perfect hypergraphs in Section s:co.
+$G$ doubly perfect if $G$ is both $C_$-perfect and $C_$-perfect. 
+We study the class of doubly-perfect hypergraphs in Section s:co. 
 A $k$-uniform hypergraph is clique friendly if
 every set of $k+1$ vertices contains either $k+1$ edges or at most two edges.
 It follows easily from the definition that $C_$-perfect hypergraphs are clique friendly and this implies that
 if $G$ is a doubly-perfect hypergraph which is neither complete nor
 empty, then $k 3$. Moreover, for $k=3$ to be doubly perfect $G$ must be
- a cocycle, namely every 4 vertices span an even number of edges.
- An equivalent definition of cocycles which we rely on in Section s:co is the following: for a graph $G$ we write $co(G)$ to be
- the 3-uniform hypergraph whose edges correspond to triples of vertices of $G$ that span an odd number of edges.
- Every 3-uniform cocycle $C$ can be written
- as $co(G)$ for some graph $G$.
+ a cocycle, namely every 4 vertices span an even number of edges. 
+ An equivalent definition of cocycles which we rely on in Section s:co is the following: for a graph $G$ we write $co(G)$ to be 
+ the 3-uniform hypergraph whose edges correspond to triples of vertices of $G$ that span an odd number of edges. 
+ Every 3-uniform cocycle $C$ can be written 
+ as $co(G)$ for some graph $G$. 
 A $k$-uniform hypergraph $G$ is $H$-perfect (or hereditary perfect) if the link $lk_G(X)$
-of every set $X$ of $k-2$ vertices is a perfect graph.
+of every set $X$ of $k-2$ vertices is a perfect graph. 
 A $k$-uniform hypergraph is $H_$-perfect if it is $H$-perfect and
 clique friendly.
-In Section s:coloring we also prove that $H_$-perfect hypergraphs are $C_$-perfect. (The converse is not true.)
+In Section s:coloring we also prove that $H_$-perfect hypergraphs are $C_$-perfect. (The converse is not true.) 
 Examples of $H_$-perfect (hence also $C_$-perfect) hypergraphs include $k$-partite hypergraphs,
 simple hypergraphs and hypergraphs of
 $k$-cliques of perfect graphs.
 In Section s:co
 we also give a full description of
-doubly-perfect hypergraphs which are also $H$-perfect.
+doubly-perfect hypergraphs which are also $H$-perfect. 
 Our notion of doubly-perfect hypergraphs is closely related (and yet not identical)
 to Simonyi's notion of
-``entropy splitting hypergraphs'' Sim95. This is also discussed in Section s:co.
+``entropy splitting hypergraphs'' Sim95. This is also discussed in Section s:co. 
 Our concluding Section s:o discusses other related notions of perfectness and possible connections.
 We note that a different notion of perfectness for hypergraphs was pioneered by Voloshin Vol95,Vol02
 and further studied by Bujt 'as and Tuza BujTuz09.
 Seeking hypergraph analogs of
-perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial {{cite key="Lin08" text="Lin08"}} {{cite key="Lin18" text="Lin18"}}.
+perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial {{cite key="Lin08" text="Lin08"}} {{cite key="Lin18" text="Lin18"}}. 
  Perfect hypergraphs and proper colorings
  s:coloring
  Basic properties of $C_$ perfect hypergraphs
@@ -112,11 +116,12 @@ perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial
  that $lk_G(X)$ is a clique. Then $G$ is a clique.
  Consequently, every $C_$-perfect hypergraph is clique friendly.
  Suppose $G$ is not a clique, and so $(G)=k$. Let
- $a,b,c V(G) X$.
+ $a,b,c V(G) X$. 
  Since $G$ is $C_$-perfect,
  there exists a proper $2$-coloring of $G$ (so the $(k-1)$-tuples are colored)
  that restricts to a proper $2$-coloring of the complete graph with vertex set
  $ a,b,c $ (so the vertices are colored), a contradiction.
+ This proves .
  theorem CFwtetra
  Let $G$ be a clique-friendly $k$-uniform hypergraph with $|V(G)|=k+1$.
  Let $X V(G)$ with $|X|<k-1$, and suppose
@@ -124,13 +129,14 @@ perfect graphs fits the ‘high-dimensional combinatorics’ programme of Linial
  Suppose $G$ is not a clique. Then $|E(G)|<k+1$. Since $lk_G(X)$ is a clique,
  and $|V(G)|-|X| 3$, we have that $|E(G)| 3$, contrary to the fact
  that $G$ is clique friendly.
+ This proves .
  If $G$ is clique friendly then for every $X V(G)$ with
  $|X|<k-1$, and every clique $K$ in $lk_G(X)$, we have that
  $K X$ is a clique of $G$. Consequently,
  $(lk_G(X)) (G)-|X|$.
 First we prove the first statement.
  Induction on $|X|$.
- Let $K$ be a clique in $lk_G(X)$.
+ Let $K$ be a clique in $lk_G(X)$. 
  Assume first that $X= x $. By , $K x $ is a clique of
  $G$, as required.
  Now let $x X$; write $X'=X x $.
@@ -142,21 +148,25 @@ First we prove the first statement.
  To prove the second statement, let $K$ be a clique in $lk_G(X)$ of size
  $(lk_G(X)$. We have proved that $K X$ is a clique of $G$,
  and consequently $(G) (lk_G(X))+|X|$.
+ This proves .
 Now tetra and imply:
  If $G$ is $C_$-perfect then for every $X V(G)$ with $|X|<k-1$, $(lk_G(X)) (G)-|X|$.
  Berge is perfect
 A $k$-uniform hypergraph is Berge if
 for every induced subhypergraph $G'$ of $G$ we have:
- If $X V(G')$ with $|X|=k-2$, then
+ If $X V(G')$ with $|X|=k-2$, then 
+there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
-A $k$-uniform hypergraph is Berge2 if $G$ and $G^c$ are
+$(k-|X|-1)$-tuples are colored).
+A $k$-uniform hypergraph is Berge2 if $G$ and $G^c$ are 
 clique friendly, and for every induced subhypergraph $G'$ of $G$ we have:
  If $X V(G')$ with $|X|<k-1$, and
 every clique of $G'$ containing $X$ has size $k$,
 there is a proper 2-coloring of $G'$ (that
 restricts to a proper 2-coloring of $lk_G'(X)$).
  If $X V(G')$ with $|X|<k-1$, and every stable set
- of $G'$ containing $X$ has size $k$, then
+ of $G'$ containing $X$ has size $k$, then 
 there is a proper $(G')-|X|$-coloring of $G'$ (that
 restricts to a proper $((G')-|X|)$-coloring of $lk_G'(X)$).
  If a $k$-uniform hypergraph is Berge2, then it is $H_$-perfect.
@@ -170,7 +180,7 @@ restricts to a proper $((G')-|X|)$-coloring of $lk_G'(X)$).
  If $(lk_G(X)[Y])=2$, then $lk_G(X)[Y]$ is
  $(lk_G(X)[Y])$-colorable.
  Thus let $Y V(G) X$. Suppose first that
- $(lk_G(X)[Y])=2$. Since $G$ is clique friendly,
+ $(lk_G(X)[Y])=2$. Since $G$ is clique friendly, 
  implies that every clique of $G[X Y]$ containing $X$ has size
  $|X|+2=k$. Now it follows from the
  first bullet in the definition of Berge2 that there is a proper
@@ -183,31 +193,35 @@ restricts to a proper $((G')-|X|)$-coloring of $lk_G'(X)$).
  second bullet in the definition of Berge2 that there is a proper
 $(G[X Y])-|X|$-coloring of $G[X Y]$, that
  restricts to a proper $((G[X Y])-|X|)$-coloring of
- $lk_G[X Y](X)=lk_G(X)[Y]$. By
+ $lk_G[X Y](X)=lk_G(X)[Y]$. By 
  applied in $G[X Y]$,
  we have that $(lk_G[X Y](X))=(G[X Y])-|X|$,
  and we deduce that $lk_G(X)[Y]$ is $(lk_G(X)[Y])$-colorable.
+ This proves .
  t:berge
 A $k$-uniform hypergraph $G$ is Berge iff it is $C_$-perfect.
 Clearly if $G$ is $C_$-perfect, then $G$ is Berge.
  Thus we assume that $G$ is Berge and show that $G$ is $C_$-perfect.
  Since being Berge and being $C_$-perfect are both closed under taking
  induced subhypergraphs, it is enough to prove that:
-If $X V(G)$ with $|X| k-2$, then
+If $X V(G)$ with $|X| k-2$, then 
 there is a proper $((G)-k+2)$-coloring of $G$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $((G)-k+2)$-coloring of $lk_G(X)$ (so
-Let $X V(G)$.
+$(k-|X|-1)$-tuples are colored).
+Let $X V(G)$. 
 If $|X|=k-2$, the statement follows immediately from the first bullet in the
 definition of Bergeness. So we may assume that $|X|<k-2$.
 Order the vertices of $V(G)$ as $v_1, , v_n$ so that
 $X= v_1, v_|X| $.
-Let $Y V(G)$ with $|Y|=k-2$
+Let $Y V(G)$ with $|Y|=k-2$ 
 and let $i$ be maximum such that
  $v_i Y$.
  Let $R(Y)=lk_G(Y)[v_i+1, , v_n]$.
 Then $R(Y)$ is a graph.
  Since $|Y|=k-2$, the first bullet of the definition of Bergeness implies that
 there is a proper $((G)-k+2)$-coloring $c_Y$ of $G$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $((G)-k+2)$-coloring of $lk_G(Y)$ (so
 vertices are colored). Since $R(Y)$ is a subgraph of
 $lk_G(Y)$, the coloring $c_Y$ is also a coloring of $R(Y)$.
@@ -217,7 +231,7 @@ We show that $c$ is proper.
 Let $F E(G)$, and let $Y$ be the initial $(k-2)$-segment of $F$.
 Then $F Y$ is an edge $ab$, say, of $R(Y)$ and so
 $c_Y(a) c_Y(b)$. But now $c(Y a ) c(Y b )$, and
-so $F$ is not a monochromatic $K_k^k-1$ in $c$.
+so $F$ is not a monochromatic $K_k^k-1$ in $c$. 
 Next we show that $c$ restricts to a proper coloring of $lk_G(X)$.
 Let $F E(lk_G(X))$, let $Z$ be the initial $(k-2-|X|)$-segment of
 $F$, and let $Y=X Z$.
@@ -231,23 +245,26 @@ coloring of $lk_G(X)$. This proves that $G$ is $C_$-perfect.
 We now prove:
  t:main
 An $H_$-perfect hypergraph is $C_$-perfect.
- Let $G$ be an $H_$-perfect $k$-uniform hypergraph.
+ Let $G$ be an $H_$-perfect $k$-uniform hypergraph. 
  By it is enough to prove that $G$ is Berge.
  We need to show that for every induced subhypergraph $G'$ of
 $G$ we have
-If $X V(G')$ with $|X|=k-2$, then
+If $X V(G')$ with $|X|=k-2$, then 
+there is a proper $((G')-k+2)$-coloring of $G'$ (so $(k-1)$-tuples are
+colored) that
 restricts to a proper $((G')-k+2)$-coloring of $lk_G'(X)$ (so
+$(k-|X|-1)$-tuples are colored).
  Let $G'$ be an induced subhypergraph of $G$, and let $X V(G')$ with
- $|X|=k-2$.
+ $|X|=k-2$. 
  Order the vertices of $V(G)$ as $v_1, , v_n$ so that
 $X= v_1, v_|X| $.
-Let $Y V(G')$ with $|Y|=k-2$
+Let $Y V(G')$ with $|Y|=k-2$ 
 and let $i$ be maximum such that
  $v_i Y$.
  Let $R(Y)=lk_G'(Y)[v_i+1, , v_n]$.
  Then $R(Y)$ is a graph.
  Moreover, $lk_G'(Y)$ is an induced subgraph of $lk_G(Y)$,
- and therefore $R(Y)$ is an induced subgraph of
+ and therefore $R(Y)$ is an induced subgraph of 
 $lk_G(Y)[v_i+1, , v_n]$.
  Since $|Y|=k-2$ and $G$ is $H_$-perfect (and therefore $H$-perfect),
  we have that $lk_G(Y)$ is a perfect graph. It follows that $R(Y)$ is a
@@ -263,7 +280,7 @@ We show that $c$ is proper.
 Let $F E(G')$, and let $Y$ be the initial $(k-2)$-segment of $F$.
 Then $F Y$ is an edge $ab$, say, of $R(Y)$ and so
 $c_Y(a) c_Y(b)$. But now $c(Y a ) c(Y b )$, and
-so $F$ is not a monochromatic $K_k^k-1$ in $c$.
+so $F$ is not a monochromatic $K_k^k-1$ in $c$. 
 Since $lk_G'(X)=R(X)$, and the restriction of $c$ to $R(X)$ is $c_X$,
 it follows that $c$ restricts to a proper coloring of $lk_G'(X)$.
 This proves
@@ -271,9 +288,7 @@ that $G$ is Berge. Now follows from .
 To summarize we have:
  $H_$-perfect $$ Berge $ C_$-perfect,
  and $C_$-perfect $$ Berge.
-
 ### Proper coloring and Ramsey numbers
-
 A well-known equivalent definition Lov72 of perfect graphs (at the heart of the alternative proof of the Weak Perfect Graph
 Theorem given in {{cite key="Gas96" text="Gas96"}}) is the
 following key fact:
@@ -296,17 +311,17 @@ The connection to proper coloring is seen by the following proposition
  ]
  $G$ admits a proper coloring with $(G)-k+2$ colors
  and its complement $G^c$ admits a proper coloring
- with $ (G)-k+2$ coloring
+ with $ (G)-k+2$ coloring 
  e:ram
  |V(G)|<R_((G)-k+2)((G)-k+2)(k).
-Let $c^G$ be the $((G)-k+2)$-coloring of $K^k-1_[V(G)]$
+Let $c^G$ be the $((G)-k+2)$-coloring of $K^k-1_[V(G)]$ 
 and let $c^G^c$ be the $((G)-k+2)$-coloring of $K^k-1_[V(G)]$.
 For every $(k-1)$-tuple $e$ let $c(e)=(c^G(e),c^G^c(e))$.
 Then $c$ is a coloring of $K^k-1_[V(G)]$ with $((G)-k+2)((G)-k+2)$ colors.
 It remains to show that there is no monochromatic $K^k-1_k$ in $c$.
  Suppose that $Y V(G)$ is a monochromatic $K^k-1_k$ in $c$.
  If $Y E(G)$, then the coloring is not monochromatic in
- the first coordinate, and if
+ the first coordinate, and if 
  $Y E(G)$, then the coloring is not monochromatic
  in the second coordinate, a contradiction. This proves .
  The class of $k$-uniform hypergraphs described by property [PC] for all induced subhypergraphs (but not necessarily links),
@@ -324,7 +339,7 @@ A simple induction gives another natural family:
  Let $G$ be a $H_$- perfect $k$-uniform hypergraph, and let $H$ be the hypergraph of cliques
  of size $r$ ($r>k$) in $G$. Then
  $H$ is $H_$-perfect.
- Remark: The class of graphs $ P_k$ for which the hypergraphs of cliques
+ Remark: The class of graphs $ P_k$ for which the hypergraphs of cliques 
 of size $k$
 are $H_$-perfect seems an interesting extension of the class of perfect graphs.
  $H_$-perfect triangulated spheres
@@ -334,28 +349,26 @@ are $H_$-perfect and they can have arbitrary large chromatic number NesRod79.
 Here is an especially nice class of $H_$-perfect hypergraphs.
  Let $G$ be an $r$-uniform hypergraph whose edges form a triangulation of an $(r-1)$-dimensional sphere other than $K_r+1^r $.
  Then if $G$ is $H_$-perfect it is
- $r$-partite.
+ $r$-partite. 
 For $r=3$ this is a reformulation of Ore's theorem for planar graphs. The general case
 follows from known high dimensional extensions of Ore's theorem
 that asserts that if all links of $(r-3)$-faces of an $(r-1)$-dimensional sphere $S$ are even cycles then
 the graph of $S$ is $r$-colorable.
-See, e.g., GooOni78 (mainly for $r=4$), Jos02 (for arbitrary dimensions),
+See, e.g., GooOni78 (mainly for $r=4$), Jos02 (for arbitrary dimensions), 
 and references in these papers.
-
 ## Perfect cocycles
-
  s:co
  $H$-perfect cocycles
 A graph whose cocycle is doubly perfect yet not $H$-perfect since $lk_co(G)(v) C_7$.
 Let $G$ be a graph. An unordered triple $ x,y,z V(G)$
-is $G$-odd if $|E(G[ x,y,z ])|$ is odd.
+is $G$-odd if $|E(G[ x,y,z ])|$ is odd. 
 We denote by $co(G)$ the $3$-uniform hypergraph with
-vertex set $V(G)$ and such that
+vertex set $V(G)$ and such that 
 $ x,y,z E(co(G))$ if and only $ x,y,z $ is $G$-odd.
 Hypergraphs in $co(G)$ are called 3-cocycles or two-graphs ( Sei76).
 Note that every cocyle and every complement of a cocycle is
 clique friendly. Moreover, by doubly perfect 3-uniform
-hypergraphs are cocycles.
+hypergraphs are cocycles. 
 We start with two observations.
  Let $G$ be a graph. Then
  $co(G)^c=co(G^c)$.
@@ -389,22 +402,23 @@ Note that $G^+(v)=lk_co(G)(v)$.
  $ (G^+(v)) (co(G))-1$, and
  $(G^+(v)) (co(G)-1$.
  By .2 it is enough to prove the first statement.
- Let $K$ be a clique in $G^+(v)$. Then by
- $K v $ is a clique in $co(G)$,
+ Let $K$ be a clique in $G^+(v)$. Then by 
+ $K v $ is a clique in $co(G)$, 
 and so $(G^+(v)) (co(G)-1)$.
+This proves .
  Let $G$ be a graph such that $co(G)$ is perfect.
-Then for every $v V(G)$ the graph $G^+(v)$ is
+Then for every $v V(G)$ the graph $G^+(v)$ is 
  $(co(G))-1$-colorable.
  This follows immediately from the definition of perfection applied with
  $X= v $.
 Repeating the proof of we also deduce the converse
  (Maria: of course what I should do is rephrase in such a way
 that this follows, but I didn't want to make changes in Section 1 at this point).
- Let $G$ be a graph such that for every $v V(G)$ the graph $G^+(v)$ is
- $(co(G))-1$-colorable, and the graph $(G^+(v))^c$ is
+ Let $G$ be a graph such that for every $v V(G)$ the graph $G^+(v)$ is 
+ $(co(G))-1$-colorable, and the graph $(G^+(v))^c$ is 
  $(co(G))-1$-colorable. The $co(G)$ is perfect.
  allows us to strengthen further:
- Let $G$ be a graph such that for every $v V(G)$ the graph $G^+(v)$ is
+ Let $G$ be a graph such that for every $v V(G)$ the graph $G^+(v)$ is 
 perfect. The $co(G)$ is perfect.
 Next we define a family of graphs that we call ``pre-odd-holes''.
 A pair $(G,v)$ where $G$ is a graph with an even number $ 6$ of vertices,
@@ -412,7 +426,7 @@ and $v V(G)$ is a
  pre-odd-hole centered at $v$ if there exists an even integer $k$ such that
 $V(G) v $ can be partitioned into $k$ disjoint non-empty subsets
 $P_1, , P_k$
-and the edges of $G$ are as follows.
+and the edges of $G$ are as follows. 
  $N_G(v)=_i P_i$.
  For every $i$, $G[P_i]$ is a path with vertices $p_1^i, , p_n_i^i$
  in order.
@@ -448,15 +462,15 @@ We say that $G$ is pure if
 We prove:
  $co(G)$ is $H$-perfect if and only if $G$ is
  pure.
- By
+ By 
  the Strong Perfect Graph theorem,
  it is enough to prove that $G$ is pure if and only if for every $v V(G)$,
  the graph $G^+(v)$ is Berge.
 Let us say that $v V(G)$ is pure if all of the following hold.
- $v$ is not a center for an odd hole of $G$.
+ $v$ is not a center for an odd hole of $G$. 
  $v$ is not a center for an odd antihole of $G$.
  $v$ is not an anticenter for an odd hole of $G$.
- $v$ is not an anticenter for an odd antihole of $G$.
+ $v$ is not an anticenter for an odd antihole of $G$. 
  $(H,v)$ is not a pre-odd-hole with center $v$ for any induced subgraph
  $H$ of $G$.
  $(H,v)$ is not a pre-odd-antihole with center $v$ for any induced
@@ -474,12 +488,12 @@ Now assume that $C$ meets both $N$ and $M$.
  Let $ A,B = N,M $.
  Note that
  if $x$ and $y$ are two consecutive vertices of $C$, and they are both
- in $A$ or both in $B$, then
+ in $A$ or both in $B$, then 
  $xy E(G)$,
  if $x$ and $y$ are two consecutive vertices of $C$, and $x A$ and
  $y B$, then $xy E(G)$
  if $x,y$ are non-consecutive vertices of $C$, and they are both
- in $A$ or both in $B$, then
+ in $A$ or both in $B$, then 
  $xy E(G)$,
  if $x,y$ are non-consecutive vertices of $C$, and $x A$ and $y B$,
  then $xy E(G)$.
@@ -487,7 +501,7 @@ A sector of $C$ is the vertex set of a maximal path of $C$ that is contained in 
 $ c_1, , c_2t+1 $ can be partitioned into sectors
 $P_1, , P_k$ where
 $ c_1, , c_2t+1 N=_i P_i$.
-Now it is easy to check that $G[ v,c_1, , c_2t+1 ]$ is
+Now it is easy to check that $G[ v,c_1, , c_2t+1 ]$ is 
 a pre-odd-hole centered at $v$.
 Conversly, if $(H,v)$ is a pre-odd-hole centered at $v$, then traversing
 the paths $P_1, , P_k$ (from the defintion of a pre-odd-hole) in order
@@ -516,7 +530,7 @@ $x A$ and $y V(H) A$, $e E(G)$ iff $e E(H)$. For all other edges
 $e E(G)$ iff $e E(H)$. (In other words, we switch between edges and nonedges between $A$ and $V(H)
  A$.)
  $co(G)$ is not $C_$-perfect.
-We need two claims.
+We need two claims. 
 Let $v V(G)$. Then $lk_co(G)(v) =H$
 A triple $ v,a,b $ belongs to $co(G)$ if it has an odd number of edges from $G$.
 If $a$ and $b$ are both in $A$ or in $V(H) A$ this occurs iff $ab$ is an edge in $H$.
@@ -529,7 +543,7 @@ we note that a proper coloring of pairs of vertices of $co (G)$ with $t$ colors 
 with $t$ colors, and since
  $(H) >3 = (co(G))-1$, we deduce that $co(G)$ is not $C_$-perfect.
  Simonyi's characterization of entropy splitting hyperhraphs
-Now we describe a notion of perfect hypergraphs
+Now we describe a notion of perfect hypergraphs 
 which is closely
 related to (and yet interestingly different from) our notion of doubly-perfect hypergraphs.
 In CKLMS90 Csisz 'ar, K "orner, Lov 'asz, Marton, and Simonyi gave a characterization of perfect graphs in
@@ -561,14 +575,14 @@ below are several equivalent characterizations of this class:
  point of the three paths $x-y, y-z, x-z$ is labeled with 1.
  enumerate
 The equivalence of the classes given by the first and second items requires work
-and it turned out that this equivalence goes back to a 1984 paper by Gurvich Gur84.
+and it turned out that this equivalence goes back to a 1984 paper by Gurvich Gur84. 
 It follows that entropy-splitting 3-uniform hypergraphs form a subclass of $H$-perfect 3-uniform cocycles
 (and hence also of doubly perfect 3-uniform hypergraphs). It is easy to see that cographs are pure. The first four
 obstruction to purity contain holes or antiholes, and therefore contain paths on four vertices.
 The last two require a little more analysis, but it is still true
 that they contain four-verex paths.
 $C_5$ is pure simply because all obstruction to purity have at least 6 vertices.
-Therefore the 5-vertex hypergraph $co(C_5)$ is an $H$-perfect cocycle and it is not an entropy splitting hypergaph.
+Therefore the 5-vertex hypergraph $co(C_5)$ is an $H$-perfect cocycle and it is not an entropy splitting hypergaph. 
  Remark: Gabor
 Simonyi pointed out to us also a direct inductive argument that entropy-splitting hypergraphs are doubly perfect.
  Connections, problems, and other notions of perfectness
@@ -579,7 +593,7 @@ in terms of forbidden induced subhypergraphs. The study of families of
 graphs described in terms of forbidden induced subgraphs is
 a rich part of graph theory and extensions for uniform hypergraphs are of interest.
 In our definitions we replaced vertex coloring for perfect graphs with proper
-colorings of sets of $(k-1)$ vertices but it is of interest to also examine vertex colorings.
+colorings of sets of $(k-1)$ vertices but it is of interest to also examine vertex colorings. 
  A family of $k$-uniform hypergraphs is $$-bounded if for some
  function $f$ the vertices of every hypergraph $G$
  in the family can be covered by $f( (G))$ independent sets.
@@ -612,7 +626,7 @@ A different avenue for perfect hypergraphs could start with various high dimensi
 extensions from the literature for chordal graphs. One definition is that a $k$-uniform
 hypergraph $G$ is ``chordal''
 if its clique complex $C(G)$ is $(k-1)$-Leray, meaning that $H_i(K)=0$ for every $i k-1$ and
-every induced subcomplex $K$ of $C(G)$. (Here, the clique complex $C(G)$ of a hypergraph $G$
+every induced subcomplex $K$ of $C(G)$. (Here, the clique complex $C(G)$ of a hypergraph $G$ 
 is the simplicial complex on the vertices of $G$ whose faces correspond to sets of vertices that span a complete hypergraph.)
 This definition of chordality coincided with the
 definition of chordal graphs for $k=2$, namely
@@ -630,12 +644,12 @@ We do not know if -boundedness still holds.
 of perfect graphs for $k=2$.)
 A special case of chordal $k$-uniform hypergraphs (which motivated their definition)
 are those represented by collections of convex sets in $R^k-1$. Given such a collection we consider the hypergraph where
-vertices correspond to sets of the collection, and edges correspond to $k$ sets with non-empty intersection.
+vertices correspond to sets of the collection, and edges correspond to $k$ sets with non-empty intersection. 
 When $k=2$ we obtain the class of interval graphs.
  The Hadwiger--Debrunner property
-Another notion worth considering
+Another notion worth considering 
 is the following:
-Consider the class of $k$-uniform hypergraphs $G$ with the following property (that we call the $HD_r$-property):
+Consider the class of $k$-uniform hypergraphs $G$ with the following property (that we call the $HD_r$-property): 
 If $H$ is an induced subhypegraph of $G$ and if $p$ and $q$, $V(H) p > q k$, are integers satisfying
  p(r-1)<(q-1)r,
 and if every set of $p$ vertices, contains a complete subhypergraph of size $q$
@@ -644,35 +658,35 @@ then $V(G)$ can be covered by $p-q+1$ cliques.
  interested in the case that $r=k-1$.
  Perfect graphs are graphs with the $H_1$-property.
  A proof of the $HD_k-1$-property
- for $k$-uniform hypergraphs associated with families of convex sets in $R^k-1$ goes back to Hadwiger and Debrunner HD57.
+ for $k$-uniform hypergraphs associated with families of convex sets in $R^k-1$ goes back to Hadwiger and Debrunner HD57. 
  Voloshin's C-perfectness
 A different notion of perfectness for hypergraphs was pioneered by Voloshin Vol95,Vol02
 and further studied by Bujt 'as and Tuza BujTuz09. Voloshin considered colorings of hypergraphs $G$ where
 no edge is multicolored (or rainbow). He defined $ (G)$ as the maximum number of colors in such
-a coloring. Clearly, $ (G) (G)$,
+a coloring. Clearly, $ (G) (G)$, 
 and $G$ is perfect according to Voloshin if for every induced subhypergraph $H$,
-$ (H)= (H)$.
+$ (H)= (H)$. 
  Is there a homological description of perfect graphs?
-We mentioned that chordal graphs have a simple homological description: $G$ is chordal if and only if for every induced subgraph $H$ of $G$, $H_i(C(H))=0$, for every $i>0$, where $C(H)$ is the clique complex of $H$.
-It is an interesting question if a similar homological definition exists for perfect graphs.
+We mentioned that chordal graphs have a simple homological description: $G$ is chordal if and only if for every induced subgraph $H$ of $G$, $H_i(C(H))=0$, for every $i>0$, where $C(H)$ is the clique complex of $H$. 
+It is an interesting question if a similar homological definition exists for perfect graphs. 
  *Acknowledgment We are thankful to Gabor Simonyi, Vitaly Voloshin and an anonymous
 referee for helpful remarks. We thank
-the referee especially for detecting several mistakes in an earlier version of the paper.
- Adi17 K. Adiprasito, Toric chordality, J. Math. Pures Appl. 108 (2017), 783--807.
+the referee especially for detecting several mistakes in an earlier version of the paper. 
+ Adi17 K. Adiprasito, Toric chordality, J. Math. Pures Appl. 108 (2017), 783--807. 
  ANS16 K. Adiprasito, E. Nevo, A. Samper,
  Higher chordality: from graphs to complexes. Proc. Amer. Math. Soc. 144 (2016), 3317--3329.
  AKMM02 N. Alon, G. Kalai, J. Matousek, and R. Meshulam,
- Transversal numbers for hypergraphs arising in geometry, Adv. Appl. Math. 29 (2002), 79--101.
+ Transversal numbers for hypergraphs arising in geometry, Adv. Appl. Math. 29 (2002), 79--101. 
  BujTuz09 C. Bujt 'as and Z. Tuza, C-perfect hypergraphs, J. Graph theory 64 (2009), 132--149.
  CRST06 M. Chudnovsky, N. Robertson, P. Seymour, R. Thomas,
  The strong perfect graph theorem, Annals of Mathematics,
- 164 (2006), 51--229.
+ 164 (2006), 51--229. 
  CKLMS90 I. Csisz 'ar, J. K "orner, L. Lov 'asz, K. Marton, G. Simonyi, Entropy splitting for
 antiblocking corners and perfect graphs, Combinatorica, 10 (1990), 27--40.
  Eck03 J. Eckhoff, A Survey of Hadwiger-Debrunner $(p,q)$-problem, Discrete and
 Computational Geometry, The Goodman-Pollack Festschrift Algorithms
 and Combinatorics, 25 (2003), 347--377.
- Gas96 G. S. Gasparian,
+ Gas96 G. S. Gasparian, 
 Minimal imperfect graphs: A simple approach
  Combinatorica 16(1996), 209--212.
  GooOni78
@@ -716,6 +730,6 @@ Nova Science Publishers, New York, 2009.
 
 ## Bibliography
 
-- {{cite key="Lin08" text="Lin08"}}
-- {{cite key="Lin18" text="Lin18"}}
-- {{cite key="Gas96" text="Gas96"}}
+- {{cite key="Lin08" text="Lin08"}}  ().
+- {{cite key="Lin18" text="Lin18"}}  ().
+- {{cite key="Gas96" text="Gas96"}}  ().

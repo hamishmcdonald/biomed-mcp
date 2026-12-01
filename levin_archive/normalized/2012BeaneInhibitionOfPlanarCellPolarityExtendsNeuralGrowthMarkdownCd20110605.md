@@ -3,7 +3,7 @@ title: "Inhibition of Planar Cell Polarity Extends Neural Growth During Regenera
 year: "2012"
 doi: "10.1089/scd.2011.0605"
 source_format: "markdown"
-source_path: "levin_archive\papers\2012BeaneInhibitionOfPlanarCellPolarityExtendsNeuralGrowth.md"
+source_path: "levin_archive/papers/2012BeaneInhibitionOfPlanarCellPolarityExtendsNeuralGrowth.md"
 quality: "ok"
 quality_reasons: ""
 ---

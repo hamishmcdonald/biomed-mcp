@@ -1,16 +1,16 @@
 ---
-title: "Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity , arXiv"
+title: "Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity"
 year: "2026"
 doi: "10.48550/arXiv.2602.08079"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026PezzuloBootstrappingLifeInspiredMachineIntelligenceTheBiologicalRou.pdf"
+source_path: "levin_archive/papers/2026PezzuloBootstrappingLifeInspiredMachineIntelligenceTheBiologicalRou.pdf"
 pages: 38
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity , arXiv
+# Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity
 
 Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity
 

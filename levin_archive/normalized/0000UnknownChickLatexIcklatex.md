@@ -3,7 +3,7 @@ title: "chick"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownChickLatex"
+source_path: "levin_archive/papers/0000UnknownChickLatex"
 quality: "ok"
 quality_reasons: ""
 ---

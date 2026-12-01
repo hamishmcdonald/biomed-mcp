@@ -3,10 +3,11 @@ title: "Slime mould: the fundamental mechanisms of biological cognition"
 year: "2018"
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\2018VallverduSlimeMouldTheFundamentalMechanismsOfBiologicalCognitiLatex"
+source_path: "levin_archive/papers/2018VallverduSlimeMouldTheFundamentalMechanismsOfBiologicalCognitiLatex"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Slime mould: the fundamental mechanisms of biological cognition
 
 ## Abstract
@@ -15,11 +16,13 @@ The slime mould Physarum polycephalum has been used in developing unconventional
 
 consciousness, cognition, slime mould
 
+ 
+
 figs/
 
 ## Introduction
 
-Classic approaches to cognition were based on human beings, or sometimes, included some great apes or close mammals, leaving unattended a long list of living entities {{cite key="waal" text="waal"}}. This biased anthropomorphic perspective had a second problem: it blocked pathways to an evolutionary and naturalistic study of cognition {{cite key="gods" text="gods"}}. It is easy to find several studies on minimal examples of cognition among prokaryotes {{cite key="muller2001contributions" text="muller2001contributions"}}, being protists a perfect example of it. Of them, ameboides (Myxomycetes) are the best example of the power of such cognitive studies studies, because they show us the connection bridge between unicellular ( Physarum) to pluricellular ( Dictyostelium) living systems. Thus, Physarum polycephalum shows to be an extremly intelligent system which offers unique ways for the understading of the emergence of complex behaviours and cognitive strategies {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}} {{cite key="shirakawa2011associative" text="shirakawa2011associative"}} {{cite key="mori2013cognition" text="mori2013cognition"}}.
+Classic approaches to cognition were based on human beings, or sometimes, included some great apes or close mammals, leaving unattended a long list of living entities {{cite key="waal" text="waal"}}. This biased anthropomorphic perspective had a second problem: it blocked pathways to an evolutionary and naturalistic study of cognition {{cite key="gods" text="gods"}}. It is easy to find several studies on minimal examples of cognition among prokaryotes {{cite key="muller2001contributions" text="muller2001contributions"}}, being protists a perfect example of it. Of them, ameboides (Myxomycetes) are the best example of the power of such cognitive studies studies, because they show us the connection bridge between unicellular ( Physarum) to pluricellular ( Dictyostelium) living systems. Thus, Physarum polycephalum shows to be an extremly intelligent system which offers unique ways for the understading of the emergence of complex behaviours and cognitive strategies {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}} {{cite key="shirakawa2011associative" text="shirakawa2011associative"}} {{cite key="mori2013cognition" text="mori2013cognition"}}. 
 The mapping of such minimal cognitive elements in Slime mould makes also possible the analysis of two different but fundamental ideas: first, to identify the computational nature of basic cognitive processes, which in our case offer a good example of a reliable Kolmogorov-Uspensky biomachine; this biocomputational approach offers a naturalistic way to explain the intricacies of informational processing from scratch to the supervenience of proto-consciousness. This process can be explained without relying on any anthropomorhic bias thanks to implementation of the Morgan's Canon.As a consequence, slime mould offers a unique and special biological framework for the identification of the basic biocomputations that make possible cognition and pave the way for the emergence of consciousness (understood as meta-level of informational processing). In the next section we describe in more detail the value of such selection for the study of cognition.
 
 ## Minimal Cognition: the Bottom-up Approach to Cognition
@@ -32,36 +35,40 @@ As noted by {{cite key="slimebook" text="slimebook"}}, the slime mould shows out
 
 ## Defining the Nature of Slime Mould
 
+ 
+
 The slime moulds are a polyphyletic group of protistic organisms existing in three major categories: `true', acellular or plasmodial slime moulds of class Myxogastria, cellular or pseudoplasmodial slime moulds of class Dictyosteliida and the unicellular microscopic slime moulds of class Protosteliales {{cite key="Stephenson1994" text="Stephenson1994"}}. Of the former two varieties, the first is a multinucleate single cell and the second is a multicellular complex. Therefore, all slime moulds could be tested to minimal cognition for proto-consciousness.
 
 The basic regulatory functions (as metabolic ones) can explain the emergence of cognitive mechanisms {{cite key="bich" text="bich"}}, and therefore both homeostatic and homeodynamic perspectives can allow the existence of a minimal cognition. But in no case proto-consciousness can only be considered as the summatory of different minimal cognitions, instead of the result of the emergency of entrangled multi-taxis or multy-tropisms functioning in coherence or decoherence playing.
 
 Acellular slime mould *P. polycephalum* has a sophisticated life cycle {{cite key="stephenson1994myxomycetes" text="stephenson1994myxomycetes"}}, which includes fruit bodies, spores, single-cell myxamoebae and the plasmodium, a multinucleated syncytium {{cite key="Mayne2016biology" text="Mayne2016biology"}}. The plasmodium is a coenocyte: nuclear divisions occur without cytokinesis. The plasmodium is a large cell. It grows up to tens of centimetres when conditions are good.
-The plasmodium consumes microscopic particles, bacteria and flakes oats. During its foraging behaviour the plasmodium spans scattered sources of nutrients with a network of protoplasmic tubes. The plasmodium optimises it protoplasmic network to cover all sources of nutrients, stay away from repellents and minimise transportation of metabolites inside its body. The plasmodium's ability to optimise its shape {{cite key="nakagaki2001path" text="nakagaki2001path"}} attracted attention of biologists, then computer scientists {{cite key="adamatzky2010physarum" text="adamatzky2010physarum"}} and engineers. Thus the field of slime mould computing was born.
+The plasmodium consumes microscopic particles, bacteria and flakes oats. During its foraging behaviour the plasmodium spans scattered sources of nutrients with a network of protoplasmic tubes. The plasmodium optimises it protoplasmic network to cover all sources of nutrients, stay away from repellents and minimise transportation of metabolites inside its body. The plasmodium's ability to optimise its shape {{cite key="nakagaki2001path" text="nakagaki2001path"}} attracted attention of biologists, then computer scientists {{cite key="adamatzky2010physarum" text="adamatzky2010physarum"}} and engineers. Thus the field of slime mould computing was born. 
 
-So far, the plasmodium is the only stage of *P. polycephalum*'s life cycle useful for computation. Therefore further we will use word `Physarum' when referring to the plasmodium. Most computing and sensing devices made of the Physarum explore one or more key features of the Physarum's physiology and behaviour:
+So far, the plasmodium is the only stage of *P. polycephalum*'s life cycle useful for computation. Therefore further we will use word `Physarum' when referring to the plasmodium. Most computing and sensing devices made of the Physarum explore one or more key features of the Physarum's physiology and behaviour: 
 
- the slime mould senses gradients of chemo attractants and repellents {{cite key="durham1976control" text="durham1976control"}} {{cite key="ueda1976chemotaxis" text="ueda1976chemotaxis"}} {{cite key="rakoczy2015application" text="rakoczy2015application"}}; it responds to chemical or physical stimulation by changing patterns of electrical potential oscillations {{cite key="ridgway1976oscillations" text="ridgway1976oscillations"}} {{cite key="kishimoto1958rhythmicity" text="kishimoto1958rhythmicity"}} and protoplasmic tubes contractions {{cite key="wohlfarth1979oscillatory" text="wohlfarth1979oscillatory"}} {{cite key="teplov1991continuum" text="teplov1991continuum"}};
- it optimises its body to maximise its protoplasm streaming {{cite key="dietrich2015explaining" text="dietrich2015explaining"}}; and,
- it is made of hundreds, if not thousands, of biochemical oscillators {{cite key="kauffman1975mitotic" text="kauffman1975mitotic"}} {{cite key="Mayne2016oscillators" text="Mayne2016oscillators"}} with varied modes of coupling {{cite key="grebecki1978plasmodium" text="grebecki1978plasmodium"}}.
+ the slime mould senses gradients of chemo attractants and repellents {{cite key="durham1976control" text="durham1976control"}} {{cite key="ueda1976chemotaxis" text="ueda1976chemotaxis"}} {{cite key="rakoczy2015application" text="rakoczy2015application"}}; it responds to chemical or physical stimulation by changing patterns of electrical potential oscillations {{cite key="ridgway1976oscillations" text="ridgway1976oscillations"}} {{cite key="kishimoto1958rhythmicity" text="kishimoto1958rhythmicity"}} and protoplasmic tubes contractions {{cite key="wohlfarth1979oscillatory" text="wohlfarth1979oscillatory"}} {{cite key="teplov1991continuum" text="teplov1991continuum"}}; 
+ it optimises its body to maximise its protoplasm streaming {{cite key="dietrich2015explaining" text="dietrich2015explaining"}}; and, 
+ it is made of hundreds, if not thousands, of biochemical oscillators {{cite key="kauffman1975mitotic" text="kauffman1975mitotic"}} {{cite key="Mayne2016oscillators" text="Mayne2016oscillators"}} with varied modes of coupling {{cite key="grebecki1978plasmodium" text="grebecki1978plasmodium"}}. 
 
 Slime mould can be seen, if we think at a very simplified level, as a reaction-diffusion excitable system encapsulated in an elastic growing membrane {{cite key="adamatzky2007physarum" text="adamatzky2007physarum"}}. The behaviour of the Physarum is governed by an ensemble of thousands of biochemical oscillator, who set local clocks and control peristaltic activity and growth via propagation of actin polymerisation waves and calcium waves. A coupling between distant parts of Physarum via waves of electrical potential is manifested in oscillations of the electrical potential.
 
 ## What Does a Slime Mould Know?
 
+ 
+
 Living systems process information in order to react to the environment and to be able to survive or to transmit their own informational structure {{cite key="terzis2011information" text="terzis2011information"}}. We can define this process as ``knowledge'', because the living system does not produce automated responses,like a thermostat can do, but it imply certain evaluation.
 
-Physarum lives in the world of gradients,
+Physarum lives in the world of gradients, 
 
-concentrations of attractants and repellents, and consequently its behavioural responses are a direct consequence of their interaction with these gradients. For example: while propagating on a substrate the slime mould avoids domains with concentrations of repellents exceed a threshold,
+concentrations of attractants and repellents, and consequently its behavioural responses are a direct consequence of their interaction with these gradients. For example: while propagating on a substrate the slime mould avoids domains with concentrations of repellents exceed a threshold, 
 
 see e.g. {{cite key="adamatzky2010routing" text="adamatzky2010routing"}}.
 
 ## Modifiable stimulus-response pathways from an autopoietic perspective [base of all behaviours]
 
-We must admit that one of the key roles for the development of a living system is its operational autonomy according to the organism's own internal program {{cite key="rosen1991life" text="rosen1991life"}} {{cite key="rosen2013optimality" text="rosen2013optimality"}}.
+We must admit that one of the key roles for the development of a living system is its operational autonomy according to the organism's own internal program {{cite key="rosen1991life" text="rosen1991life"}} {{cite key="rosen2013optimality" text="rosen2013optimality"}}. 
 
-This determines the basic actions with which the system reacts to stimuli from the
+This determines the basic actions with which the system reacts to stimuli from the 
 environment--stimulus acting on the system through certain internal environment structurally coupled receptors. In fact, Maturana and Varela {{cite key="maturela" text="maturela"}} determined their autopoietic theory considering that the problem of autonomy had to be reduced to its minimal form, in the characterization of the basic living unit.
 
 An autonomous system that is self-maintained (as it is autopoietic) generates both development paths and coherent organization, allowing that we describe ii as an agent. But the relationship between the agency and cognition, within the framework of autonomy, is still precarious. With an autonomous system is self-maintained, offering a hemodynamic balance is not sufficient reason for the emergence of a discriminatory semiosis and therefore a minimum cognitive principle.
@@ -82,10 +89,10 @@ In this organizational architecture, the functional role of a regulator subsyste
 
 The crucial thing is that the organism endowed with regulatory systems reacts in a new way, do things according to what it recognizes and distinguishes in its interactions with ``Umwelt'' of the autopoietic regulator subsystem. In fact, the ``recognition'' in fact, is a complex process, since the specific characteristics of the interactions with the Umwelt are responsible for triggering the subsystem regulations cannot directly drive the system response, as in the case of responses basic network. In fact, a disruption active certain regulation subsystem, which in turn modulates the basic constituent network so as to meet the specific environmental characteristic that triggered the regulatory response.
 
-A couple of examples applicable to myxomycete P. polycephalum would be:
+A couple of examples applicable to myxomycete P. polycephalum would be: 
 
- that the organism is powered by a new source of food richer in nutrients that can win more energy, even if you decide to choose the path worst environmental condition which should go with a poor nutrient food source {{cite key="takagi" text="takagi"}}.
- that transforms their morphology --- plasmodium to sclerotium --- to preserve them in a hostile environment lacking food, minimizing your breathing {{cite key="seifriz" text="seifriz"}} maximizes its longevity {{cite key="seifriz2" text="seifriz2"}} {{cite key="gehenio" text="gehenio"}} {{cite key="jump" text="jump"}}.
+ that the organism is powered by a new source of food richer in nutrients that can win more energy, even if you decide to choose the path worst environmental condition which should go with a poor nutrient food source {{cite key="takagi" text="takagi"}}. 
+ that transforms their morphology --- plasmodium to sclerotium --- to preserve them in a hostile environment lacking food, minimizing your breathing {{cite key="seifriz" text="seifriz"}} maximizes its longevity {{cite key="seifriz2" text="seifriz2"}} {{cite key="gehenio" text="gehenio"}} {{cite key="jump" text="jump"}}. 
 
 In other words, the fact of recognition is a consequence of the specific nature of the disturbance and internal regulatory organization system.
 
@@ -93,7 +100,7 @@ In other words, the fact of recognition is a consequence of the specific nature 
 
 In such scenario an environmental disturbance becomes a specific and recognizable interaction due to the nature of the relationship with the subsystem controller. Regulator subsystem is responsive to the disturbance, in the sense that endogenously establishes the equivalence classes in their environment with respect to these specific changes, according to how variations activate the controller subsystem to trigger regulatory action. These equivalence classes not consist externally associations between the disturbances and the results of the changes brought about in the system as a whole, as in the previous case. Rather, they are the results of the evaluation (activation control subsystem further regulatory action on the constituent subsystems regulated) operated by their regulation subsystem that achieve endogenous and functional significance for the system.
 
-Therefore, beyond the debate about whether cognition is coextensive with life, it is clear that regulation becomes a necessary condition for the appearance of cognition, considering as an essential aspect of cognition that the knower should be capable of transforming an external influence on an adaptive integration or, in cognitive terms, in a meaningful interpretation {{cite key="moreno" text="moreno"}}. And this requirement is essential for cognition is carried out only by regulation rather than by self-production basic biological and self-maintenance (i.e. minimal autopoietic systems), as some of the defenders of the tautology of life and cognition have argued.
+Therefore, beyond the debate about whether cognition is coextensive with life, it is clear that regulation becomes a necessary condition for the appearance of cognition, considering as an essential aspect of cognition that the knower should be capable of transforming an external influence on an adaptive integration or, in cognitive terms, in a meaningful interpretation {{cite key="moreno" text="moreno"}}. And this requirement is essential for cognition is carried out only by regulation rather than by self-production basic biological and self-maintenance (i.e. minimal autopoietic systems), as some of the defenders of the tautology of life and cognition have argued. 
 
 ## Significant Regulation
 
@@ -103,7 +110,7 @@ Here the term ``meaning'' as a synonym for``functional for the system'' (see {{c
 
 ### Electrical activity
 
-Another example of normative regulatory system an be set in the regulation of
+Another example of normative regulatory system an be set in the regulation of 
 Ca for activation or inhibition of myosin allowing oscillations of current flow for displacement plasmodium. Here Ca acts as an inhibitor of the oscillations of the actin-myosin, but in the opposite direction of the existing inhibitory activity in the process of contraction of animal muscle cells. The absence of Ca in neuromuscular processes inhibits contracture activity while in plasmodia; inhibition increased by Ca {{cite key="nakamura" text="nakamura"}} arises.
 Ca but is a powerful oscillator in the presence of cAMP in the environment of plasmodium {{cite key="smith" text="smith"}}.
 
@@ -117,8 +124,8 @@ But in the case of taking the phenomenon of chemotaxis as a condition for cognit
 
 This chemotactic mechanism involves at least three molecular complexes:
 
- a receiver subsystem, which is activated by environmental effectors (chemoattractants and chemorepellents);
- a conductive tip in the case of pseudopod plasmodia and pseudoplasmodia, and
+ a receiver subsystem, which is activated by environmental effectors (chemoattractants and chemorepellents); 
+ a conductive tip in the case of pseudopod plasmodia and pseudoplasmodia, and 
  a group of molecules, and macromolecular filaments which act as a bridge between the two. Usually, the latter are activated molecules through non-covalent post-transducer modifications, such as phosphorylations cascades.
 
 The distinguishing feature of this complex case of chemotactic behaviour is that the system, thanks to the action of a subsystem control, is able to modulate their behaviour based on specific interactions with the environment, which acquires a specific operational meaning for the system, so that the latter is able to change their behaviour accordingly. This is made possible by the fact that the regulation subsystem is decoupled from the other. This means that the regulatory subsystem --- in the case of plasmodia P. polycephalum would be reaction-diffusion pattern ({{cite key="keller" text="keller"}} through the filaments and myosin microtubules. It is the stimulus that comes from attractants or repellants (external) requiring adapts the material to their spatial behaviour. The specific mechanism used is the diffusion of attractants or repellants in the environment. The presence of these stimuli in the periphery of the material provides the impetus for morphological adaptation {{cite key="mayne" text="mayne"}}.
@@ -131,8 +138,8 @@ So we conclude chemotaxis of myxomycetes --- such as bacterial --- represent a c
 
 From the Darwinian theory of species each organism is evolving from a common root. This is very important as the foundation of a common root of the minimal cognitive principles that underpin the higher emergent developments. For this reason, three additional elements are required in cognitive biology:
 
- the study of cognition in a species of organism is useful, through contrast and comparison, for the study of the cognitive capacities of another species {{cite key="spetch2006comparative" text="spetch2006comparative"}};
- to proceed with more complex cognitive systems, it is useful to start from the simplest organisms {{cite key="baluvska2009deep" text="baluvska2009deep"}}, and
+ the study of cognition in a species of organism is useful, through contrast and comparison, for the study of the cognitive capacities of another species {{cite key="spetch2006comparative" text="spetch2006comparative"}}; 
+ to proceed with more complex cognitive systems, it is useful to start from the simplest organisms {{cite key="baluvska2009deep" text="baluvska2009deep"}}, and 
  For a better understanding of the nature of cognition, the greater the number and variety of species studied in this sense {{cite key="lyon2015cognitive" text="lyon2015cognitive"}}.
 
 While cognitive science strives to explain human thought and the conscious mind, the work of cognitive biology focuses on the most fundamental process of cognition of any organism {{cite key="goodwin1978cognitive" text="goodwin1978cognitive"}}.
@@ -173,6 +180,7 @@ To find the minimum processes of cognition in cognitive biology we must take int
 firsthead
 tail
 
+|r| continued on next page lasttail
 head
 
 |r| continued from previous page lasttail
@@ -183,33 +191,47 @@ m2.1754599in|m1.9740598inm1.8163599in|
 m3.8691597in|** P. polycephalum** Behaviour
  |m2.1754599in|*Continuity &
 m3.8691597in|Tubulin isotypes relationship between P. polycephalum and different mammals, including humans {{cite key="clayton1980comparison" text="clayton1980comparison"}}
+ |m2.1754599in| & 
 m3.8691597in|Intracellular communication: reaction-diffusion model {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
+ |m2.1754599in| &
 m3.8691597in|Decision making and ``scatter'' or
 state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
  |m2.1754599in|*Control &
 m3.8691597in|Unit microtubules for migrating towards the conductive cores plasmodium area {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}
+ |m2.1754599in| &
 m3.8691597in|Decision making and ``scattor'' or
 state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
+ |m2.1754599in| &
 m3.8691597in|Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
+ |m2.1754599in| &
 m3.8691597in|Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}
+ |m2.1754599in| &
 m3.8691597in|Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
+ |m2.1754599in| &
 m3.8691597in|A stimulus triggers the release of a signaling molecule, generating a feedback loop {{cite key="alim2013random" text="alim2013random"}}.
  |m2.1754599in|*Interaction &
 m3.8691597in|Chemotaxis {{cite key="durham1976control" text="durham1976control"}}{{cite key="keller1970initiation" text="keller1970initiation"}}{{cite key="keller1971model" text="keller1971model"}}
+ |m2.1754599in| &
 m3.8691597in|Microtubule associated with chemotaxis {{cite key="ueda1994microtubules" text="ueda1994microtubules"}}{{cite key="ueda2005intelligent" text="ueda2005intelligent"}}
+ |m2.1754599in| &
 m3.8691597in|Irrationality making food choices {{cite key="latty2011irrational" text="latty2011irrational"}}
 
+ |m2.1754599in| &
 m3.8691597in|To leave chemicals in the environment, which are attractive to congeners to find food. Communication-based to cooperation and sociality {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}.
+ |m2.1754599in| &
 m3.8691597in|Fusion microplasmodia to form macroplasmodia in a percolation transition {{cite key="fessel2012physarum" text="fessel2012physarum"}}.
 
  |m2.1754599in|Normativity &
 m3.8691597in|Rules for biologically inspired design adaptive networks
 {{cite key="tero2010rules" text="tero2010rules"}}
+ |m2.1754599in| &
 m3.8691597in|Comparative evaluation standards for decision making food
 {{cite key="latty2011irrational" text="latty2011irrational"}}
+ |m2.1754599in| &
 m3.8691597in|Precise speed decision making {{cite key="latty2011structure" text="latty2011structure"}}
  |m2.1754599in|*Memory &
 m3.8691597in|Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
+ |m2.1754599in| &
 m3.8691597in|Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
  |l|Selectivity &
 m3.8691597in|Decision making and ``scatter'' or
@@ -254,12 +276,13 @@ Bernd S. M "uller and Franco di Primio both of Institute for Autonomous intellig
  Cooperation [both for the individual living in a
 population and the population as a whole]
  Reconfigurability of the body [Synthesizing a situation-dependent or self-destruct of effectors and sensors; to avoid hunger]
- Flexibility [tensegrity] This minimal cognition is amplified than M "uller et al contribuition. We aggregate the mechanosensory transduction by bioarchitecture {{cite key="ingber1997tensegrity" text="ingber1997tensegrity"}} of filaments like vertebral column and wiring scaffold biophysics {{cite key="ingber2014tensegrity" text="ingber2014tensegrity"}} for electrochemical connections.
+ Flexibility [tensegrity] This minimal cognition is amplified than M "uller et al contribuition. We aggregate the mechanosensory transduction by bioarchitecture {{cite key="ingber1997tensegrity" text="ingber1997tensegrity"}} of filaments like vertebral column and wiring scaffold biophysics {{cite key="ingber2014tensegrity" text="ingber2014tensegrity"}} for electrochemical connections. 
 
 firsthead
 
 tail
 
+|r| continued on next page lasttail
 head
 
 |r| continued from previous page m2.1587598in|m3.7761598in|
@@ -267,28 +290,38 @@ head
 |m6.0136595in| **Minimum Cognitive Principles** |m2.1587598in|**M "u**ller, di Primio and Lengeler (2001) &
 ** P. polycephalum** Behaviour |m2.1587598in|2.1587598inModifiable stimulus-response pathways [base of all behaviours] &
 Minimum travel toward food {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
+ |m2.1587598in| &
 Retroactivity negative {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
+ |m2.1587598in| &
 ATP at the tip of plasmodium supervenes locomotive capacity {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
+ |m2.1587598in| &
 Detection stimulus intensity differences through the Weber-Fechner Law {{cite key="mori2013cognition" text="mori2013cognition"}}
  |m2.1587598in|Selective search &
 Rules for Biologically Inspired Design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
  |m2.1587598in|*Selective search &
 Comparative evaluation standards for decision making food {{cite key="latty2011irrational" text="latty2011irrational"}}
+ |m2.1587598in| &
 Precise speed decision making {{cite key="latty2011speed" text="latty2011speed"}}
+ |m2.1587598in| &
 Decision making, taking into account the variables of the key strengths of different foods {{cite key="reid2013amoeboid" text="reid2013amoeboid"}}
+ |m2.1587598in| &
 Decision-making for solves the two-armed bandit {{cite key="reid2016decision" text="reid2016decision"}}
  |m2.1587598in|*Perception &
 Barriers of maze {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
+ |m2.1587598in| &
 Foraging sources {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
  |m2.1587598in|*Memory &
 Anticipation and memory periodic pulses {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
+ |m2.1587598in| &
 Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}}
 
  |m2.1587598in|Expectations formation reaction [on the sudden deprivation of food] &
 Reaction-diffusion model for streaming oscillation patterns {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
+ |m2.1587598in| &
 Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}
  |m2.1587598in|*Detecting the identity &
 Detection of changes in rates between separate paths to take parts {{cite key="reid2012slime" text="reid2012slime"}}
+ |m2.1587598in| &
 Minimum distance {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
  |m2.1587598in|*Scrutiny [in selective search] &
 Composition of a set of networks basic topologies {{cite key="nakagaki2004obtaining" text="nakagaki2004obtaining"}} |m2.1587598in| &
@@ -299,25 +332,33 @@ Decision making and ``scatter'' or state of indecision between different attract
 Morphodynamic changes that depend on the environment for motility {{cite key="takamatsu2009environment" text="takamatsu2009environment"}}
  |m2.1587598in|*Adaptation &
 Rules for Biologically Inspired Design Adaptive Networks {{cite key="tero2010rules" text="tero2010rules"}}
+ |m2.1587598in| &
 The stimulus comes from attractants or repellants (external) provides the impetus for
 morphological adaptation {{cite key="mayne2015role" text="mayne2015role"}}. Maximizing internal flows by adapting patterns of contraction to size {{cite key="alim2017mechanism" text="alim2017mechanism"}}.
  |m2.1587598in|*Habituation [creating habits] &
 Responsiveness decline and spontaneous recovery {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}
+ |m2.1587598in| &
 Habituation to be exposed to an innocuous repellent and transfer learning to another cell no exposed {{cite key="vogel2016direct" text="vogel2016direct"}}.
  |m2.1587598in|*Learning &
 The aversive response still occurred to another stimulus {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}
+ |m2.1587598in| &
 Associative learning to acquire a reversed thermotactic property, a new preference for the lower temperature {{cite key="shirakawa2011associative" text="shirakawa2011associative"}}.
  |m2.1587598in|*Cooperation &
 Production of fruiting bodies {{cite key="seifriz1931structure" text="seifriz1931structure"}}{{cite key="seifriz1936protoplasm" text="seifriz1936protoplasm"}}{{cite key="seifriz1938recent" text="seifriz1938recent"}}
+ |m2.1587598in| &
 Interdependent collective irrationality of cooperative behaviour and violation of the principle of collective decision regularly supply {{cite key="latty2011speed" text="latty2011speed"}}
+ |m2.1587598in| &
 To leave chemicals in the environment, which are attractive to congeners to find food. Communication-based to cooperation and sociality {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}
+ |m2.1587598in| &
 Fusion microplasmodia to form macroplasmodia in a percolation transition {{cite key="fessel2012physarum" text="fessel2012physarum"}}
  |m2.1587598in|*Flexibility [tensegrity] &
 Unit microtubules for migrating towards the conductive cores plasmodium area {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}
+ |m2.1587598in| &
 Ratio of electric current flow and polarization associated with the actin-myosin and microtubules that coordinate the flow (streaming) of the plasmodium and its oscillations to the ``mobiligence'' {{cite key="mayne2015toward" text="mayne2015toward"}}
  |m2.1587598in|2.1587598inBody reconfigurability [Synthesising a situation-dependent or self-destruction of effectors and sensors; to avoid hunger] &
 Plasmodium to sclerotia {{cite key="seifriz1939materialistic" text="seifriz1939materialistic"}}{{cite key="gehenio" text="gehenio"}}{{cite key="jump1954studies" text="jump1954studies"}}
 
+ |m2.1587598in| &
 Reaction-diffusion parameters under sol-gel conditions the plasmalemma {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
 
  m2.1754599in &
@@ -345,6 +386,7 @@ firsthead
 lasttail
 tail
 
+|r| continued on next page lasttail
 head
 
 |r| continued from previous page m2.11566in|m3.91776in|
@@ -352,6 +394,7 @@ head
 |m6.1121597in| **Mental/Cognitive processes** |m2.11566in|**Gregory Bateson (1979)** &
 ** P. polycephalum** Behaviour |m2.11566in|2.11566inA mind is an aggregate of interacting parts or components &
 Interdependent collective irrationality of cooperative behaviour for decision making {{cite key="latty2011irrational" text="latty2011irrational"}}
+ |m2.11566in| &
 Precise speeds and decision-making {{cite key="latty2011speed" text="latty2011speed"}} |m2.11566in| &
 Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}} |m2.11566in| &
 Using his trail for spatial memory {{cite key="reid2012slime" text="reid2012slime"}} |m2.11566in| &
@@ -364,11 +407,15 @@ Distribution of nutrients {{cite key="dussutour2010amoeboid" text="dussutour2010
 Reaction-diffusion model for streaming oscillation patterns {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
  |m2.11566in|2.11566inIn the mental process, the effects of the difference should be seen as transformations &
 Internal communication: Reaction-diffusion model {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
+ |m2.11566in| &
 Decision making and ``scattor'' or state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
+ |m2.11566in| &
 Rules for biologically inspired design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
  |m2.11566in|(i.e., coded versions) of events that have preceded &
 Comparative assessment standards for making food choices {{cite key="latty2011irrational" text="latty2011irrational"}}
+ |m2.11566in| &
 Precise speed and decision-making {{cite key="latty2011structure" text="latty2011structure"}}
+ |m2.11566in| &
 Decision-making for solves the two-armed bandit {{cite key="reid2016decision" text="reid2016decision"}}
  |m2.11566in|The description and classification of these transformation &
 Rules for biologically inspired design adaptive networks {{cite key="tero2010rules" text="tero2010rules"}}
@@ -388,6 +435,7 @@ While Bateson worked from the scientific intuition forged from the observational
 
 tail
 
+|r| continued on next page lasttail
 head
 
 |r| continued from previous page lasttail
@@ -412,9 +460,9 @@ The stimulus comes from attractants or repellants (emiulxternal) provides the im
 Anticipatory mechanisms underlying behaviour from the perspective of nonlinear dynamical systems {{cite key="nakagaki2004obtaining" text="nakagaki2004obtaining"}} |m2.07476in| &
 Reaction-diffusion model for streaming oscillation patterns {{cite key="yamada2007dispersion" text="yamada2007dispersion"}} |m2.07476in| &
 Decision making and ``scatter'' or state of indecision between different attractors for foraging {{cite key="takagi2007indecisive" text="takagi2007indecisive"}} |m2.07476in| &
-Arboreal behaviour patterns similar waves in Belousov-Zhabotinsky system {{cite key="adamatzky2009reaction" text="adamatzky2009reaction"}}{{cite key="adamatzky2009if" text="adamatzky2009if"}} m2.07476in
+Arboreal behaviour patterns similar waves in Belousov-Zhabotinsky system {{cite key="adamatzky2009reaction" text="adamatzky2009reaction"}}{{cite key="adamatzky2009if" text="adamatzky2009if"}} m2.07476in 
  &
-m3.9594598in
+m3.9594598in 
  ## Emerging Sources of Cellular Levels of Sentience and Consciousness
 
 Consciousness is emerging as a basic and inherent property of biological organisms which is relevant for their survival and evolution {{cite key="mashour2013evolution" text="mashour2013evolution"}} {{cite key="barron2016insects" text="barron2016insects"}} {{cite key="baluvska2016understanding" text="baluvska2016understanding"}} {{cite key="calvo2017plants" text="calvo2017plants"}}. Importantly in this respect, plants and several unicellular organisms generate endogenous anesthetics any time they are wounded or stressed {{cite key="baluvska2009deep" text="baluvska2009deep"}} {{cite key="tsuchiya2017anesthetic" text="tsuchiya2017anesthetic"}}.
@@ -439,24 +487,24 @@ At least in humans, consciousness can be defined as the experiential awareness o
 
 Following such a naturalistic approach to consciousness explained by {{cite key="vallverdu2017" text="vallverdu2017"}}, we will explore the validity and usefulness in this debate of {{cite key="tononi2016" text="tononi2016"}}, and {{cite key="thagard2014" text="thagard2014"}}. This is at the same time a process related to a naturalistic statistical approach to data processing, also called 'natural statistics' {{cite key="vallverdu2015bayesians" text="vallverdu2015bayesians"}} and that could provide a Bayesian approach to consciousness {{cite key="gunji2017" text="gunji2017"}} which fits perfectly with Kolmogorov algorithmic information theory {{cite key="kolmogorov1968logical" text="kolmogorov1968logical"}}, which provides a solid way to deal with the quantity of information in a system, and at the end, and in some fundamental way, living systems can be considered information processing entities for reproduction purposes. It is also interesting to note that Bayesian models fit well with slime mould information processing {{cite key="schon2014physarum" text="schon2014physarum"}} {{cite key="miyaji2008physarum" text="miyaji2008physarum"}}.
 
-At the same time, we strongly defend that the notion of proto-consciousness can provide us a naturalistic, evolutionary and bottom up mechanism of explaining consciousness. As Conwy Lloyd Morgan wrote in his ``An Introduction to Comparative Psychology'' in 1903 {{cite key="morgan1903introduction" text="morgan1903introduction"}}:
+At the same time, we strongly defend that the notion of proto-consciousness can provide us a naturalistic, evolutionary and bottom up mechanism of explaining consciousness. As Conwy Lloyd Morgan wrote in his ``An Introduction to Comparative Psychology'' in 1903 {{cite key="morgan1903introduction" text="morgan1903introduction"}}: 
 
 ``In no case is an animal activity to be interpreted in terms of higher psychological processes if it can be fairly interpreted in terms of processes which stand lower in the scale of psychological evolution and development.''
 
-For evident reasons, at this low biological level we cannot look for neural correlates, instead of biochemical correlates of (proto)consciousness.
+For evident reasons, at this low biological level we cannot look for neural correlates, instead of biochemical correlates of (proto)consciousness. 
 
 Our starting point is simple: slime mould computes information. And there are some basic mechanisms to compute it that allow us to talk about proto-consciousness in brainless living systems, easily identifiable in slime mould. We will see it into the next section.
 
 ## The Computing Slime Mould as Kolmogorov-Uspensky Biomachine
 
 Late 1940s Andrei Kolmogorov published his seminal paper ``On the concept of algorithm'' {{cite key="kolmogorov1953concept" text="kolmogorov1953concept"}} where he introduced a concept of an abstract machine -- later called Kolmogovor-Uspensky machine -- defined on a dynamically changing graph structure, a computational process on a finite indirected graph with distinctly labelled nodes. A computational process travels on the graph, activates nodes and removes and adds edges {{cite key="uspensky1992kolmogorov" text="uspensky1992kolmogorov"}}. Basic operations of the machine include: selecting of a node, specifying of node's neighbourhood, adding and/or removing nodes and edges. A program for the machine specifies how to replace the neighbourhood of an active node with a new neighbourhood,
-depending on the labels of edges connected to the active node and the labels of the nodes in proximity to the active node {{cite key="blass2003abstract" text="blass2003abstract"}}. Gurevich {{cite key="gurevich_1988" text="gurevich_1988"}} suggested that the edge of the `Kolmogorov complex' is not only informational but also a physical entity and reflects the physical proximity of the nodes (e.g. even in three-dimensional space the number of neighbors of each node is polynomially bounded). But most revolutionary feature of the Kolmogovor-Uspensky machine is its `physical nature'; as Andreas Blass and Yuri Gurevich {{cite key="blass2003abstract" text="blass2003abstract"}} stated:
+depending on the labels of edges connected to the active node and the labels of the nodes in proximity to the active node {{cite key="blass2003abstract" text="blass2003abstract"}}. Gurevich {{cite key="gurevich_1988" text="gurevich_1988"}} suggested that the edge of the `Kolmogorov complex' is not only informational but also a physical entity and reflects the physical proximity of the nodes (e.g. even in three-dimensional space the number of neighbors of each node is polynomially bounded). But most revolutionary feature of the Kolmogovor-Uspensky machine is its `physical nature'; as Andreas Blass and Yuri Gurevich {{cite key="blass2003abstract" text="blass2003abstract"}} stated: 
 
 ``Turing machines formalize computation as it is performed by a human. Kolmogorov machines formalize computation as it performed by a physical process.''
 
-In {{cite key="adamatzky2007physarum" text="adamatzky2007physarum"}} we demonstrated in experimental laboratory conditions that Physarum can be seen as living implementation of the Kolmogorov-Uspensky machine, where nodes are represented by sources of nutrients and branching points of the network of protoplasmic tubes, programmed by spatial gradients of attractants and repellents. Each part of Physarum `reads' and reactors to quanta of information written in its environment by acting depending on on the state of its neighbourhood.
+In {{cite key="adamatzky2007physarum" text="adamatzky2007physarum"}} we demonstrated in experimental laboratory conditions that Physarum can be seen as living implementation of the Kolmogorov-Uspensky machine, where nodes are represented by sources of nutrients and branching points of the network of protoplasmic tubes, programmed by spatial gradients of attractants and repellents. Each part of Physarum `reads' and reactors to quanta of information written in its environment by acting depending on on the state of its neighbourhood. 
 
-Like a Kolmogorov-Uspensky machine embodies data and program in topology of its graph the slime mould can compute several sets of data without the necessity of a high level integration, or as Andrei Kolmogorov wrote {{cite key="kolmogorov1958definition" text="kolmogorov1958definition"}}:
+Like a Kolmogorov-Uspensky machine embodies data and program in topology of its graph the slime mould can compute several sets of data without the necessity of a high level integration, or as Andrei Kolmogorov wrote {{cite key="kolmogorov1958definition" text="kolmogorov1958definition"}}: 
 
 ``... the schema for computing the value of a partially recursive function may not
 be directly given in the form of algorithm. If one develops this computation in the
@@ -467,9 +515,9 @@ The point here is to justify bio-mechanically how different data and different k
 
 ## Slime mould complexity and brainless information integration system
 
-It is beyond any doubt that slime mould do not have brain nor any nervous central system. Despite of this fact, it is also true that regardless of this fact, they are able to perform incredible cognitive tasks that go beyond automated chemical responses to the environment. For that reason, we defend the existence of a proto-consciousness mechanism in slime mould colonies. Without it we could not explain very complex responses and adaptations to the organism.
+It is beyond any doubt that slime mould do not have brain nor any nervous central system. Despite of this fact, it is also true that regardless of this fact, they are able to perform incredible cognitive tasks that go beyond automated chemical responses to the environment. For that reason, we defend the existence of a proto-consciousness mechanism in slime mould colonies. Without it we could not explain very complex responses and adaptations to the organism. 
 
-Following the formalization of the Integrated Information Theory of consciousness (henceforth, IIT) {{cite key="oizumi2014phenomenology" text="oizumi2014phenomenology"}}, information is a
+Following the formalization of the Integrated Information Theory of consciousness (henceforth, IIT) {{cite key="oizumi2014phenomenology" text="oizumi2014phenomenology"}}, information is a 
 
 ``$$ set of elements can be conscious only if its mechanisms specify a set of ``differences that make a difference'' to the set --– i.e. a conceptual structure. A conceptual structure is a constellation of points in concept space, where each axis is a possible past/future state of the set of elements, and each point is a concept specifying differences that make a difference within the set. The higher the number of different concepts and their max value, the higher the conceptual information CI that specifies a particular constellation and distinguishes it from other possible constellations.''
 
@@ -477,15 +525,15 @@ We have provided in previous sections several examples about how slime mould exe
 
 Slime mould is an ideal minimal organism to test for consciouness in particular using ideas from IIT given its many computational and informational properties and because IIT allows a continuous spectra of degrees rather than a binary answer to the question of consciousness.
 
-In {{cite key="maguire" text="maguire"}} and {{cite key="gauvritzenil" text="gauvritzenil"}} it is shown how IIT is deeply and, in a formal setting, fundamentally connected to the concept of algorithmic complexity and data compression and in {{cite key="zenilmarshall" text="zenilmarshall"}} how algorithmic probability---inversely related to algorithmic complexity by a formal theorem---may explain aspects of biological evolution. More recently, it has been shown that such foundations have the ability to explain a wide range of evolutionary phenomenology that would remain unexplained when making traditional assumptions related to the role of random mutation in natural selection and how organisms rather harness the highly structured nature of ecosystems {{cite key="algoevo" text="algoevo"}}.
+In {{cite key="maguire" text="maguire"}} and {{cite key="gauvritzenil" text="gauvritzenil"}} it is shown how IIT is deeply and, in a formal setting, fundamentally connected to the concept of algorithmic complexity and data compression and in {{cite key="zenilmarshall" text="zenilmarshall"}} how algorithmic probability---inversely related to algorithmic complexity by a formal theorem---may explain aspects of biological evolution. More recently, it has been shown that such foundations have the ability to explain a wide range of evolutionary phenomenology that would remain unexplained when making traditional assumptions related to the role of random mutation in natural selection and how organisms rather harness the highly structured nature of ecosystems {{cite key="algoevo" text="algoevo"}}. 
 
-In {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}} it is also shown how experimental behavioural observations can be explained by algorithmic complexity (as opposed to statistical tools) and help explain behavioural phenomenology in areas such as working memory {{cite key="Chekaf2015ChunkingIW" text="Chekaf2015ChunkingIW"}} {{cite key="chunking2" text="chunking2"}}, psycometrics {{cite key="gauvritprimer" text="gauvritprimer"}} {{cite key="gauvritfriendly" text="gauvritfriendly"}}, visual probabilistic reasoning {{cite key="gauvritcognition" text="gauvritcognition"}} and cognitive structures of cultural nature{{cite key="gauvritcognition" text="gauvritcognition"}} able to quantify a multiple range of cognitive processes that were more difficult, if not impossible (both for practical and fundamental reasons), to characterize using conventional (non-algorithmic) statistical tools. In {{cite key="zenilentropy" text="zenilentropy"}} it is shown how organisms can harness the algorithmic structure of the natural environment mirroring the non-random structure of the physical world and using the same tools it was shown how algorithmic complexity can be used to validate behavioural results of animals {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}}, including foraging communication by ants, flight patterns of fruit flies, and tactical deception and competition strategies in rodents.
+In {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}} it is also shown how experimental behavioural observations can be explained by algorithmic complexity (as opposed to statistical tools) and help explain behavioural phenomenology in areas such as working memory {{cite key="Chekaf2015ChunkingIW" text="Chekaf2015ChunkingIW"}} {{cite key="chunking2" text="chunking2"}}, psycometrics {{cite key="gauvritprimer" text="gauvritprimer"}} {{cite key="gauvritfriendly" text="gauvritfriendly"}}, visual probabilistic reasoning {{cite key="gauvritcognition" text="gauvritcognition"}} and cognitive structures of cultural nature{{cite key="gauvritcognition" text="gauvritcognition"}} able to quantify a multiple range of cognitive processes that were more difficult, if not impossible (both for practical and fundamental reasons), to characterize using conventional (non-algorithmic) statistical tools. In {{cite key="zenilentropy" text="zenilentropy"}} it is shown how organisms can harness the algorithmic structure of the natural environment mirroring the non-random structure of the physical world and using the same tools it was shown how algorithmic complexity can be used to validate behavioural results of animals {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}}, including foraging communication by ants, flight patterns of fruit flies, and tactical deception and competition strategies in rodents. 
 
 In fact, the only application of IIT to this date {{cite key="casali" text="casali"}} completely relied on the concept of algorithmic complexity as a foundation of their proposed numerical measure using lossless compression applied on spatiotemporal patterns of electrocortical responses of humans using Lempel-Ziv where it was found to reliably discriminate levels of consciousness during wakefulness, sleep, anaesthesia and minimally conscious states even though such approach is closer to a measure of entropy and entropy has been shown to be extremely limited as a computable measure {{cite key="zenilphysrev" text="zenilphysrev"}} {{cite key="maguire" text="maguire"}}. The nontrivial behaviour of slime mould and its intricated relationship of awareness and interaction with the environment suggests that one can device behavioural time series of slime mould behaviour and apply all these powerful tools and methods of algorithmic cognition {{cite key="zenil" text="zenil"}} to determine the complexity of its behavioural capabilities and shed light on measures of integrated information suggesting some degree of consciousness in an experimental/numerical setup as an obvious experiment.
 
 ## Concluding remarks
 
-So we conclude chemotaxis of myxomycetes represents a clear comparative example of how certain fundamental capabilities for the origin of cognition may arise in the minimum living systems, and how this is possible only through the action of regulatory mechanisms. It is only in the presence of regulation that specific disturbances acquire a meaning for the system. This becomes, thus, a biosemiotic foundation of the basics of cognitive minimum principles by which emerging regulatory system factors acquire those minimum principles offered in cognitive biology {{cite key="maturana" text="maturana"}} {{cite key="maturela" text="maturela"}} {{cite key="bateson" text="bateson"}} {{cite key="lyon" text="lyon"}} {{cite key="lyon2" text="lyon2"}} {{cite key="muller" text="muller"}}.
+So we conclude chemotaxis of myxomycetes represents a clear comparative example of how certain fundamental capabilities for the origin of cognition may arise in the minimum living systems, and how this is possible only through the action of regulatory mechanisms. It is only in the presence of regulation that specific disturbances acquire a meaning for the system. This becomes, thus, a biosemiotic foundation of the basics of cognitive minimum principles by which emerging regulatory system factors acquire those minimum principles offered in cognitive biology {{cite key="maturana" text="maturana"}} {{cite key="maturela" text="maturela"}} {{cite key="bateson" text="bateson"}} {{cite key="lyon" text="lyon"}} {{cite key="lyon2" text="lyon2"}} {{cite key="muller" text="muller"}}. 
 
 Also we have seen that experiments with anesthesia in plants are an outstanding framework to establish conditions of possibility to bridge sentience with a proto-consciousness {{cite key="yokawa2017" text="yokawa2017"}}. Is necessary to review this experimental task with slime molds -as Seifriz made on for streaming behaviour studies {{cite key="seifriz1941theory" text="seifriz1941theory"}}- and so to realize that ion channel and neurotransmitter hardware, which underlie the software of cognition in brains, are evolutionarily ancient and pre-date multicellularity.
 
@@ -499,8 +547,10 @@ Finally, we have introduced Morgan's canon as a necessary epistemological condit
 
 The part of this work is performed according to the Russian Government Program of Competitive Growth of Kazan Federal University and by the subsidy allocated to Kazan Federal University for the state assignment in the sphere of s scientific activities number 1.4539.2017/8.9.
 
+197
  natexlab#1#1
 [2]#2
+ 
 
 F. de Waal,
  Anthropomorphism and anthropodenial: Consistency in
@@ -523,6 +573,7 @@ A. Dussutour, T. Latty,
  M. Beekman, S. J. Simpson,
  Amoeboid organism solves complex nutritional
  challenges,
+ Proceedings of the National Academy of Sciences
  107 (2010) 4607--4611.
 
 T. Shirakawa, Y.-P. Gunji,
@@ -740,6 +791,7 @@ M. R. Dietrich,
 
 S. Kauffman, J. J. Wille,
  The mitotic oscillator in physarum polycephalum,
+ Journal of theoretical biology
  55 (1975) 47--93.
 
 R. Mayne, J. Jones,
@@ -758,6 +810,7 @@ A. Grebecki, M. Cie 'slawska,
  Cytobiologie 17
  (1978) 335--342.
 
+A. Adamatzky,
  Physarum machine: implementation of a
  kolmogorov-uspensky machine on a biological substrate,
  Parallel Processing Letters 17
@@ -767,6 +820,7 @@ G. Terzis, R. Arp,
  Information and living systems: Philosophical and scientific
  perspectives, MIT Press, 2011.
 
+A. Adamatzky,
  Routing physarum with repellents,
  The European Physical Journal E: Soft Matter and
  Biological Physics 31 (2010)
@@ -899,6 +953,7 @@ B. J. Liebeskind, D. M. Hillis,
  H. H. Zakon,
  Evolution of sodium channels predates the origin of
  nervous systems in animals,
+ Proceedings of the National Academy of Sciences
  108 (2011) 9154--9159.
 
 F. Baluka, M. Levin,
@@ -943,7 +998,9 @@ L. Song, S. M. Nadkarni,
  European journal of cell biology
  85 (2006) 981--989.
 
+E. F. Keller, L. A. Segel,
  Model for chemotaxis,
+ Journal of theoretical biology
  30 (1971) 225--234.
 
 D. J. Knowles, M. J. Carlile,
@@ -952,6 +1009,7 @@ D. J. Knowles, M. J. Carlile,
  Microbiology 108
  (1978) 17--25.
 
+E. F. Keller, L. A. Segel,
  Initiation of slime mold aggregation viewed as an
  instability,
  Journal of Theoretical Biology
@@ -961,6 +1019,7 @@ R. Mayne, A. Adamatzky,
  J. Jones,
  On the role of the plasmodial cytoskeleton in
  facilitating intelligent behavior in slime mold physarum polycephalum,
+ Communicative & integrative biology
  8 (2015) e1059007.
 
 H. R. Maturana, Biology of cognition,
@@ -995,6 +1054,7 @@ M. L. Spetch, A. Friedman,
 F. Baluka, S. Mancuso,
  Deep evolutionary origins of neurobiology: turning
  the essence of'neural'upside-down,
+ Communicative & integrative biology
  2 (2009) 60--65.
 
 P. Lyon,
@@ -1065,6 +1125,7 @@ C. R. Reid, T. Latty,
  A. Dussutour, M. Beekman,
  Slime mold uses an externalized spatial “memory”
  to navigate in complex environments,
+ Proceedings of the National Academy of Sciences
  109 (2012) 17490--17494.
 
 K. Alim, G. Amselem,
@@ -1072,14 +1133,18 @@ K. Alim, G. Amselem,
  A. Pringle,
  Random network peristalsis in physarum polycephalum
  organizes fluid flows across an individual,
+ Proceedings of the National Academy of Sciences
  110 (2013) 13306--13311.
 
+E. F. Keller, L. A. Segel,
  Initiation of slime mold aggregation viewed as an
  instability,
  Journal of Theoretical Biology
  26 (1970) 399--415.
 
+E. F. Keller, L. A. Segel,
  Model for chemotaxis,
+ Journal of theoretical biology
  30 (1971) 225--234.
 
 M. Ueda, S. Ogihara,
@@ -1142,6 +1207,7 @@ R. Mayne, A. Adamatzky,
  J. Jones,
  On the role of the plasmodial cytoskeleton in
  facilitating intelligent behavior in slime mold physarum polycephalum,
+ Communicative & integrative biology
  8 (2015) e1059007.
 
 T. Nakagaki, R. Kobayashi,
@@ -1207,12 +1273,14 @@ A. Takamatsu, E. Takaba,
  G. Takizawa,
  Environment-dependent morphology in plasmodium of
  true slime mold physarum polycephalum and a network growth model,
+ Journal of theoretical biology
  256 (2009) 29--44.
 
 K. Alim, N. Andrew,
  A. Pringle, M. P. Brenner,
  Mechanism of signal propagation in physarum
  polycephalum,
+ Proceedings of the National Academy of Sciences
  114 (2017) 5136--5141.
 
 R. P. Boisseau, D. Vogel,
@@ -1271,10 +1339,12 @@ S. Brier,
 J. Von Uexk "ull, Bedeutungslehre,
  Barth, 1940.
 
+A. Adamatzky,
  From reaction-diffusion to physarum computing,
  Natural Computing 8
  (2009) 431--447.
 
+A. Adamatzky,
  If bz medium did spanning trees these would be the
  same trees as physarum built,
  Physics Letters A 373
@@ -1283,17 +1353,20 @@ J. Von Uexk "ull, Bedeutungslehre,
 G. A. Mashour, M. T. Alkire,
  Evolution of consciousness: Phylogeny, ontogeny, and
  emergence from general anesthesia,
+ Proceedings of the National Academy of Sciences
  110 (2013) 10357--10364.
 
 A. B. Barron, C. Klein,
  What insects can tell us about the origins of
  consciousness,
+ Proceedings of the National Academy of Sciences
  113 (2016) 4900--4908.
 
 F. Baluka, K. Yokawa,
  S. Mancuso, K. Baverstock,
  Understanding of anesthesia--why consciousness is
  essential for life and not based on genes,
+ Communicative & integrative biology
  9 (2016) e1238118.
 
 P. Calvo, V. P. Sahi,
@@ -1327,12 +1400,14 @@ J. Gardiner,
 J. Gardiner,
  Subcellular neuronal quasicrystals: Implications for
  consciousness,
+ Communicative & integrative biology
  8 (2015) e983760.
 
 P. W. Barlow,
  The natural history of consciousness, and the
  question of whether plants are conscious, in relation to the hameroff-penrose
  quantum-physical ‘orch or’theory of universal consciousness,
+ Communicative & integrative biology
  8 (2015) e1041696.
 
 L. Margulis,
@@ -1699,201 +1774,201 @@ W. Seifriz,
 
 ## Bibliography
 
-- {{cite key="waal" text="waal"}}
-- {{cite key="gods" text="gods"}}
-- {{cite key="muller2001contributions" text="muller2001contributions"}}
-- {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}
-- {{cite key="shirakawa2011associative" text="shirakawa2011associative"}}
-- {{cite key="mori2013cognition" text="mori2013cognition"}}
-- {{cite key="minimal" text="minimal"}}
-- {{cite key="calvo" text="calvo"}}
-- {{cite key="chemical" text="chemical"}}
-- {{cite key="free" text="free"}}
-- {{cite key="koseska" text="koseska"}}
-- {{cite key="jacob" text="jacob"}}
-- {{cite key="shapiro" text="shapiro"}}
-- {{cite key="jacob2" text="jacob2"}}
-- {{cite key="barandiaran" text="barandiaran"}}
-- {{cite key="moreno" text="moreno"}}
-- {{cite key="cabanac" text="cabanac"}}
-- {{cite key="vallverdu2017" text="vallverdu2017"}}
-- {{cite key="slime1" text="slime1"}}
-- {{cite key="creativity" text="creativity"}}
-- {{cite key="bacterial" text="bacterial"}}
-- {{cite key="slimebook" text="slimebook"}}
-- {{cite key="kolmogorov1953concept" text="kolmogorov1953concept"}}
-- {{cite key="uspensky1992kolmogorov" text="uspensky1992kolmogorov"}}
-- {{cite key="gurevich_1988" text="gurevich_1988"}}
-- {{cite key="blass2003abstract" text="blass2003abstract"}}
-- {{cite key="Stephenson1994" text="Stephenson1994"}}
-- {{cite key="bich" text="bich"}}
-- {{cite key="stephenson1994myxomycetes" text="stephenson1994myxomycetes"}}
-- {{cite key="Mayne2016biology" text="Mayne2016biology"}}
-- {{cite key="nakagaki2001path" text="nakagaki2001path"}}
-- {{cite key="adamatzky2010physarum" text="adamatzky2010physarum"}}
-- {{cite key="durham1976control" text="durham1976control"}}
-- {{cite key="ueda1976chemotaxis" text="ueda1976chemotaxis"}}
-- {{cite key="rakoczy2015application" text="rakoczy2015application"}}
-- {{cite key="ridgway1976oscillations" text="ridgway1976oscillations"}}
-- {{cite key="kishimoto1958rhythmicity" text="kishimoto1958rhythmicity"}}
-- {{cite key="wohlfarth1979oscillatory" text="wohlfarth1979oscillatory"}}
-- {{cite key="teplov1991continuum" text="teplov1991continuum"}}
-- {{cite key="dietrich2015explaining" text="dietrich2015explaining"}}
-- {{cite key="kauffman1975mitotic" text="kauffman1975mitotic"}}
-- {{cite key="Mayne2016oscillators" text="Mayne2016oscillators"}}
-- {{cite key="grebecki1978plasmodium" text="grebecki1978plasmodium"}}
-- {{cite key="adamatzky2007physarum" text="adamatzky2007physarum"}}
-- {{cite key="terzis2011information" text="terzis2011information"}}
-- {{cite key="adamatzky2010routing" text="adamatzky2010routing"}}
-- {{cite key="rosen1991life" text="rosen1991life"}}
-- {{cite key="rosen2013optimality" text="rosen2013optimality"}}
-- {{cite key="maturela" text="maturela"}}
-- {{cite key="castrofilosofia" text="castrofilosofia"}}
-- {{cite key="piaget" text="piaget"}}
-- {{cite key="castro2009jakob" text="castro2009jakob"}}
-- {{cite key="stock2000two" text="stock2000two"}}
-- {{cite key="griesemer" text="griesemer"}}
-- {{cite key="takagi" text="takagi"}}
-- {{cite key="seifriz" text="seifriz"}}
-- {{cite key="seifriz2" text="seifriz2"}}
-- {{cite key="gehenio" text="gehenio"}}
-- {{cite key="jump" text="jump"}}
-- {{cite key="von" text="von"}}
-- {{cite key="castro2011principles" text="castro2011principles"}}
-- {{cite key="nakamura" text="nakamura"}}
-- {{cite key="smith" text="smith"}}
-- {{cite key="adamatzky2011electrical" text="adamatzky2011electrical"}}
-- {{cite key="halvorsrud1995patterns" text="halvorsrud1995patterns"}}
-- {{cite key="achenbach1981ionic" text="achenbach1981ionic"}}
-- {{cite key="levin2006minds" text="levin2006minds"}}
-- {{cite key="keijzer2013nervous" text="keijzer2013nervous"}}
-- {{cite key="moran2015evolution" text="moran2015evolution"}}
-- {{cite key="liebeskind2011evolution" text="liebeskind2011evolution"}}
-- {{cite key="baluvska2016having" text="baluvska2016having"}}
-- {{cite key="pezzulo2015re" text="pezzulo2015re"}}
-- {{cite key="mathews2017gap" text="mathews2017gap"}}
-- {{cite key="bonner" text="bonner"}}
-- {{cite key="mari" text="mari"}}
-- {{cite key="song" text="song"}}
-- {{cite key="keller2" text="keller2"}}
-- {{cite key="knowles" text="knowles"}}
-- {{cite key="keller" text="keller"}}
-- {{cite key="mayne" text="mayne"}}
-- {{cite key="maturana" text="maturana"}}
-- {{cite key="bateson" text="bateson"}}
-- {{cite key="muller" text="muller"}}
-- {{cite key="lyon" text="lyon"}}
-- {{cite key="lyon2" text="lyon2"}}
-- {{cite key="spetch2006comparative" text="spetch2006comparative"}}
-- {{cite key="baluvska2009deep" text="baluvska2009deep"}}
-- {{cite key="lyon2015cognitive" text="lyon2015cognitive"}}
-- {{cite key="goodwin1978cognitive" text="goodwin1978cognitive"}}
-- {{cite key="kovavc2000fundamental" text="kovavc2000fundamental"}}
-- {{cite key="kull2009theses" text="kull2009theses"}}
-- {{cite key="van2012biocognitive" text="van2012biocognitive"}}
-- {{cite key="clayton1980comparison" text="clayton1980comparison"}}
-- {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}
-- {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}
-- {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}
-- {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}
-- {{cite key="reid2012slime" text="reid2012slime"}}
-- {{cite key="alim2013random" text="alim2013random"}}
-- {{cite key="keller1970initiation" text="keller1970initiation"}}
-- {{cite key="keller1971model" text="keller1971model"}}
-- {{cite key="ueda1994microtubules" text="ueda1994microtubules"}}
-- {{cite key="ueda2005intelligent" text="ueda2005intelligent"}}
-- {{cite key="latty2011irrational" text="latty2011irrational"}}
-- {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}
-- {{cite key="fessel2012physarum" text="fessel2012physarum"}}
-- {{cite key="tero2010rules" text="tero2010rules"}}
-- {{cite key="latty2011structure" text="latty2011structure"}}
-- {{cite key="mayne2015role" text="mayne2015role"}}
-- {{cite key="nakagaki2004obtaining" text="nakagaki2004obtaining"}}
-- {{cite key="seifriz1939materialistic" text="seifriz1939materialistic"}}
-- {{cite key="jump1954studies" text="jump1954studies"}}
-- {{cite key="ingber1997tensegrity" text="ingber1997tensegrity"}}
-- {{cite key="ingber2014tensegrity" text="ingber2014tensegrity"}}
-- {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}
-- {{cite key="latty2011speed" text="latty2011speed"}}
-- {{cite key="reid2013amoeboid" text="reid2013amoeboid"}}
-- {{cite key="reid2016decision" text="reid2016decision"}}
-- {{cite key="takamatsu2009environment" text="takamatsu2009environment"}}
-- {{cite key="alim2017mechanism" text="alim2017mechanism"}}
-- {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}
-- {{cite key="vogel2016direct" text="vogel2016direct"}}
-- {{cite key="seifriz1931structure" text="seifriz1931structure"}}
-- {{cite key="seifriz1936protoplasm" text="seifriz1936protoplasm"}}
-- {{cite key="seifriz1938recent" text="seifriz1938recent"}}
-- {{cite key="mayne2015toward" text="mayne2015toward"}}
-- {{cite key="dell1985understanding" text="dell1985understanding"}}
-- {{cite key="brier2001cybersemiotics" text="brier2001cybersemiotics"}}
-- {{cite key="brier2008bateson" text="brier2008bateson"}}
-- {{cite key="von1940bedeutungslehre" text="von1940bedeutungslehre"}}
-- {{cite key="adamatzky2009reaction" text="adamatzky2009reaction"}}
-- {{cite key="adamatzky2009if" text="adamatzky2009if"}}
-- {{cite key="mashour2013evolution" text="mashour2013evolution"}}
-- {{cite key="barron2016insects" text="barron2016insects"}}
-- {{cite key="baluvska2016understanding" text="baluvska2016understanding"}}
-- {{cite key="calvo2017plants" text="calvo2017plants"}}
-- {{cite key="tsuchiya2017anesthetic" text="tsuchiya2017anesthetic"}}
-- {{cite key="griffin2004new" text="griffin2004new"}}
-- {{cite key="trewavas2011ubiquity" text="trewavas2011ubiquity"}}
-- {{cite key="gardiner2012insights" text="gardiner2012insights"}}
-- {{cite key="gardiner2015subcellular" text="gardiner2015subcellular"}}
-- {{cite key="barlow2015natural" text="barlow2015natural"}}
-- {{cite key="margulis2000microbial" text="margulis2000microbial"}}
-- {{cite key="margulis2001conscious" text="margulis2001conscious"}}
-- {{cite key="perouansky2012quest" text="perouansky2012quest"}}
-- {{cite key="gremiaux2014plant" text="gremiaux2014plant"}}
-- {{cite key="wayne1994excitability" text="wayne1994excitability"}}
-- {{cite key="johnson2002action" text="johnson2002action"}}
-- {{cite key="eckenhoff2008can" text="eckenhoff2008can"}}
-- {{cite key="la2012effects" text="la2012effects"}}
-- {{cite key="cook2014membrane" text="cook2014membrane"}}
-- {{cite key="brunet2016damage" text="brunet2016damage"}}
-- {{cite key="masi2015electrical" text="masi2015electrical"}}
-- {{cite key="prindle2015ion" text="prindle2015ion"}}
-- {{cite key="catterall2015deciphering" text="catterall2015deciphering"}}
-- {{cite key="yokawa2017" text="yokawa2017"}}
-- {{cite key="hameroff2002conduction" text="hameroff2002conduction"}}
-- {{cite key="ja2015anesthetics" text="ja2015anesthetics"}}
-- {{cite key="tonello2015possible" text="tonello2015possible"}}
-- {{cite key="craddock2017anesthetic" text="craddock2017anesthetic"}}
-- {{cite key="tuszynski2004ionic" text="tuszynski2004ionic"}}
-- {{cite key="iglesias2012biased" text="iglesias2012biased"}}
-- {{cite key="tang2014evolutionarily" text="tang2014evolutionarily"}}
-- {{cite key="van2017coupled" text="van2017coupled"}}
-- {{cite key="morrow2005flotillins" text="morrow2005flotillins"}}
-- {{cite key="tsuchiya2010local" text="tsuchiya2010local"}}
-- {{cite key="bandeiras2013anesthetics" text="bandeiras2013anesthetics"}}
-- {{cite key="weinrich2013xenon" text="weinrich2013xenon"}}
-- {{cite key="vallverdu" text="vallverdu"}}
-- {{cite key="llinas2001vortex" text="llinas2001vortex"}}
-- {{cite key="llinas1990intrinsic" text="llinas1990intrinsic"}}
-- {{cite key="llinas2014intrinsic" text="llinas2014intrinsic"}}
-- {{cite key="tononi2016" text="tononi2016"}}
-- {{cite key="thagard2014" text="thagard2014"}}
-- {{cite key="vallverdu2015bayesians" text="vallverdu2015bayesians"}}
-- {{cite key="gunji2017" text="gunji2017"}}
-- {{cite key="kolmogorov1968logical" text="kolmogorov1968logical"}}
-- {{cite key="schon2014physarum" text="schon2014physarum"}}
-- {{cite key="miyaji2008physarum" text="miyaji2008physarum"}}
-- {{cite key="morgan1903introduction" text="morgan1903introduction"}}
-- {{cite key="kolmogorov1958definition" text="kolmogorov1958definition"}}
-- {{cite key="oizumi2014phenomenology" text="oizumi2014phenomenology"}}
-- {{cite key="maguire" text="maguire"}}
-- {{cite key="gauvritzenil" text="gauvritzenil"}}
-- {{cite key="zenilmarshall" text="zenilmarshall"}}
-- {{cite key="algoevo" text="algoevo"}}
-- {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}}
-- {{cite key="Chekaf2015ChunkingIW" text="Chekaf2015ChunkingIW"}}
-- {{cite key="chunking2" text="chunking2"}}
-- {{cite key="gauvritprimer" text="gauvritprimer"}}
-- {{cite key="gauvritfriendly" text="gauvritfriendly"}}
-- {{cite key="gauvritcognition" text="gauvritcognition"}}
-- {{cite key="zenilentropy" text="zenilentropy"}}
-- {{cite key="casali" text="casali"}}
-- {{cite key="zenilphysrev" text="zenilphysrev"}}
-- {{cite key="zenil" text="zenil"}}
-- {{cite key="seifriz1941theory" text="seifriz1941theory"}}
-- {{cite key="key" text="key"}}
+- {{cite key="waal" text="waal"}}  ().
+- {{cite key="gods" text="gods"}}  ().
+- {{cite key="muller2001contributions" text="muller2001contributions"}}  ().
+- {{cite key="dussutour2010amoeboid" text="dussutour2010amoeboid"}}  ().
+- {{cite key="shirakawa2011associative" text="shirakawa2011associative"}}  ().
+- {{cite key="mori2013cognition" text="mori2013cognition"}}  ().
+- {{cite key="minimal" text="minimal"}}  ().
+- {{cite key="calvo" text="calvo"}}  ().
+- {{cite key="chemical" text="chemical"}}  ().
+- {{cite key="free" text="free"}}  ().
+- {{cite key="koseska" text="koseska"}}  ().
+- {{cite key="jacob" text="jacob"}}  ().
+- {{cite key="shapiro" text="shapiro"}}  ().
+- {{cite key="jacob2" text="jacob2"}}  ().
+- {{cite key="barandiaran" text="barandiaran"}}  ().
+- {{cite key="moreno" text="moreno"}}  ().
+- {{cite key="cabanac" text="cabanac"}}  ().
+- {{cite key="vallverdu2017" text="vallverdu2017"}}  ().
+- {{cite key="slime1" text="slime1"}}  ().
+- {{cite key="creativity" text="creativity"}}  ().
+- {{cite key="bacterial" text="bacterial"}}  ().
+- {{cite key="slimebook" text="slimebook"}}  ().
+- {{cite key="kolmogorov1953concept" text="kolmogorov1953concept"}}  ().
+- {{cite key="uspensky1992kolmogorov" text="uspensky1992kolmogorov"}}  ().
+- {{cite key="gurevich_1988" text="gurevich_1988"}}  ().
+- {{cite key="blass2003abstract" text="blass2003abstract"}}  ().
+- {{cite key="Stephenson1994" text="Stephenson1994"}}  ().
+- {{cite key="bich" text="bich"}}  ().
+- {{cite key="stephenson1994myxomycetes" text="stephenson1994myxomycetes"}}  ().
+- {{cite key="Mayne2016biology" text="Mayne2016biology"}}  ().
+- {{cite key="nakagaki2001path" text="nakagaki2001path"}}  ().
+- {{cite key="adamatzky2010physarum" text="adamatzky2010physarum"}}  ().
+- {{cite key="durham1976control" text="durham1976control"}}  ().
+- {{cite key="ueda1976chemotaxis" text="ueda1976chemotaxis"}}  ().
+- {{cite key="rakoczy2015application" text="rakoczy2015application"}}  ().
+- {{cite key="ridgway1976oscillations" text="ridgway1976oscillations"}}  ().
+- {{cite key="kishimoto1958rhythmicity" text="kishimoto1958rhythmicity"}}  ().
+- {{cite key="wohlfarth1979oscillatory" text="wohlfarth1979oscillatory"}}  ().
+- {{cite key="teplov1991continuum" text="teplov1991continuum"}}  ().
+- {{cite key="dietrich2015explaining" text="dietrich2015explaining"}}  ().
+- {{cite key="kauffman1975mitotic" text="kauffman1975mitotic"}}  ().
+- {{cite key="Mayne2016oscillators" text="Mayne2016oscillators"}}  ().
+- {{cite key="grebecki1978plasmodium" text="grebecki1978plasmodium"}}  ().
+- {{cite key="adamatzky2007physarum" text="adamatzky2007physarum"}}  ().
+- {{cite key="terzis2011information" text="terzis2011information"}}  ().
+- {{cite key="adamatzky2010routing" text="adamatzky2010routing"}}  ().
+- {{cite key="rosen1991life" text="rosen1991life"}}  ().
+- {{cite key="rosen2013optimality" text="rosen2013optimality"}}  ().
+- {{cite key="maturela" text="maturela"}}  ().
+- {{cite key="castrofilosofia" text="castrofilosofia"}}  ().
+- {{cite key="piaget" text="piaget"}}  ().
+- {{cite key="castro2009jakob" text="castro2009jakob"}}  ().
+- {{cite key="stock2000two" text="stock2000two"}}  ().
+- {{cite key="griesemer" text="griesemer"}}  ().
+- {{cite key="takagi" text="takagi"}}  ().
+- {{cite key="seifriz" text="seifriz"}}  ().
+- {{cite key="seifriz2" text="seifriz2"}}  ().
+- {{cite key="gehenio" text="gehenio"}}  ().
+- {{cite key="jump" text="jump"}}  ().
+- {{cite key="von" text="von"}}  ().
+- {{cite key="castro2011principles" text="castro2011principles"}}  ().
+- {{cite key="nakamura" text="nakamura"}}  ().
+- {{cite key="smith" text="smith"}}  ().
+- {{cite key="adamatzky2011electrical" text="adamatzky2011electrical"}}  ().
+- {{cite key="halvorsrud1995patterns" text="halvorsrud1995patterns"}}  ().
+- {{cite key="achenbach1981ionic" text="achenbach1981ionic"}}  ().
+- {{cite key="levin2006minds" text="levin2006minds"}}  ().
+- {{cite key="keijzer2013nervous" text="keijzer2013nervous"}}  ().
+- {{cite key="moran2015evolution" text="moran2015evolution"}}  ().
+- {{cite key="liebeskind2011evolution" text="liebeskind2011evolution"}}  ().
+- {{cite key="baluvska2016having" text="baluvska2016having"}}  ().
+- {{cite key="pezzulo2015re" text="pezzulo2015re"}}  ().
+- {{cite key="mathews2017gap" text="mathews2017gap"}}  ().
+- {{cite key="bonner" text="bonner"}}  ().
+- {{cite key="mari" text="mari"}}  ().
+- {{cite key="song" text="song"}}  ().
+- {{cite key="keller2" text="keller2"}}  ().
+- {{cite key="knowles" text="knowles"}}  ().
+- {{cite key="keller" text="keller"}}  ().
+- {{cite key="mayne" text="mayne"}}  ().
+- {{cite key="maturana" text="maturana"}}  ().
+- {{cite key="bateson" text="bateson"}}  ().
+- {{cite key="muller" text="muller"}}  ().
+- {{cite key="lyon" text="lyon"}}  ().
+- {{cite key="lyon2" text="lyon2"}}  ().
+- {{cite key="spetch2006comparative" text="spetch2006comparative"}}  ().
+- {{cite key="baluvska2009deep" text="baluvska2009deep"}}  ().
+- {{cite key="lyon2015cognitive" text="lyon2015cognitive"}}  ().
+- {{cite key="goodwin1978cognitive" text="goodwin1978cognitive"}}  ().
+- {{cite key="kovavc2000fundamental" text="kovavc2000fundamental"}}  ().
+- {{cite key="kull2009theses" text="kull2009theses"}}  ().
+- {{cite key="van2012biocognitive" text="van2012biocognitive"}}  ().
+- {{cite key="clayton1980comparison" text="clayton1980comparison"}}  ().
+- {{cite key="yamada2007dispersion" text="yamada2007dispersion"}}  ().
+- {{cite key="takagi2007indecisive" text="takagi2007indecisive"}}  ().
+- {{cite key="ueda2000microtubule" text="ueda2000microtubule"}}  ().
+- {{cite key="saigusa2008amoebae" text="saigusa2008amoebae"}}  ().
+- {{cite key="reid2012slime" text="reid2012slime"}}  ().
+- {{cite key="alim2013random" text="alim2013random"}}  ().
+- {{cite key="keller1970initiation" text="keller1970initiation"}}  ().
+- {{cite key="keller1971model" text="keller1971model"}}  ().
+- {{cite key="ueda1994microtubules" text="ueda1994microtubules"}}  ().
+- {{cite key="ueda2005intelligent" text="ueda2005intelligent"}}  ().
+- {{cite key="latty2011irrational" text="latty2011irrational"}}  ().
+- {{cite key="vogel2015phenotypic" text="vogel2015phenotypic"}}  ().
+- {{cite key="fessel2012physarum" text="fessel2012physarum"}}  ().
+- {{cite key="tero2010rules" text="tero2010rules"}}  ().
+- {{cite key="latty2011structure" text="latty2011structure"}}  ().
+- {{cite key="mayne2015role" text="mayne2015role"}}  ().
+- {{cite key="nakagaki2004obtaining" text="nakagaki2004obtaining"}}  ().
+- {{cite key="seifriz1939materialistic" text="seifriz1939materialistic"}}  ().
+- {{cite key="jump1954studies" text="jump1954studies"}}  ().
+- {{cite key="ingber1997tensegrity" text="ingber1997tensegrity"}}  ().
+- {{cite key="ingber2014tensegrity" text="ingber2014tensegrity"}}  ().
+- {{cite key="nakagaki2000intelligence" text="nakagaki2000intelligence"}}  ().
+- {{cite key="latty2011speed" text="latty2011speed"}}  ().
+- {{cite key="reid2013amoeboid" text="reid2013amoeboid"}}  ().
+- {{cite key="reid2016decision" text="reid2016decision"}}  ().
+- {{cite key="takamatsu2009environment" text="takamatsu2009environment"}}  ().
+- {{cite key="alim2017mechanism" text="alim2017mechanism"}}  ().
+- {{cite key="boisseau2016habituation" text="boisseau2016habituation"}}  ().
+- {{cite key="vogel2016direct" text="vogel2016direct"}}  ().
+- {{cite key="seifriz1931structure" text="seifriz1931structure"}}  ().
+- {{cite key="seifriz1936protoplasm" text="seifriz1936protoplasm"}}  ().
+- {{cite key="seifriz1938recent" text="seifriz1938recent"}}  ().
+- {{cite key="mayne2015toward" text="mayne2015toward"}}  ().
+- {{cite key="dell1985understanding" text="dell1985understanding"}}  ().
+- {{cite key="brier2001cybersemiotics" text="brier2001cybersemiotics"}}  ().
+- {{cite key="brier2008bateson" text="brier2008bateson"}}  ().
+- {{cite key="von1940bedeutungslehre" text="von1940bedeutungslehre"}}  ().
+- {{cite key="adamatzky2009reaction" text="adamatzky2009reaction"}}  ().
+- {{cite key="adamatzky2009if" text="adamatzky2009if"}}  ().
+- {{cite key="mashour2013evolution" text="mashour2013evolution"}}  ().
+- {{cite key="barron2016insects" text="barron2016insects"}}  ().
+- {{cite key="baluvska2016understanding" text="baluvska2016understanding"}}  ().
+- {{cite key="calvo2017plants" text="calvo2017plants"}}  ().
+- {{cite key="tsuchiya2017anesthetic" text="tsuchiya2017anesthetic"}}  ().
+- {{cite key="griffin2004new" text="griffin2004new"}}  ().
+- {{cite key="trewavas2011ubiquity" text="trewavas2011ubiquity"}}  ().
+- {{cite key="gardiner2012insights" text="gardiner2012insights"}}  ().
+- {{cite key="gardiner2015subcellular" text="gardiner2015subcellular"}}  ().
+- {{cite key="barlow2015natural" text="barlow2015natural"}}  ().
+- {{cite key="margulis2000microbial" text="margulis2000microbial"}}  ().
+- {{cite key="margulis2001conscious" text="margulis2001conscious"}}  ().
+- {{cite key="perouansky2012quest" text="perouansky2012quest"}}  ().
+- {{cite key="gremiaux2014plant" text="gremiaux2014plant"}}  ().
+- {{cite key="wayne1994excitability" text="wayne1994excitability"}}  ().
+- {{cite key="johnson2002action" text="johnson2002action"}}  ().
+- {{cite key="eckenhoff2008can" text="eckenhoff2008can"}}  ().
+- {{cite key="la2012effects" text="la2012effects"}}  ().
+- {{cite key="cook2014membrane" text="cook2014membrane"}}  ().
+- {{cite key="brunet2016damage" text="brunet2016damage"}}  ().
+- {{cite key="masi2015electrical" text="masi2015electrical"}}  ().
+- {{cite key="prindle2015ion" text="prindle2015ion"}}  ().
+- {{cite key="catterall2015deciphering" text="catterall2015deciphering"}}  ().
+- {{cite key="yokawa2017" text="yokawa2017"}}  ().
+- {{cite key="hameroff2002conduction" text="hameroff2002conduction"}}  ().
+- {{cite key="ja2015anesthetics" text="ja2015anesthetics"}}  ().
+- {{cite key="tonello2015possible" text="tonello2015possible"}}  ().
+- {{cite key="craddock2017anesthetic" text="craddock2017anesthetic"}}  ().
+- {{cite key="tuszynski2004ionic" text="tuszynski2004ionic"}}  ().
+- {{cite key="iglesias2012biased" text="iglesias2012biased"}}  ().
+- {{cite key="tang2014evolutionarily" text="tang2014evolutionarily"}}  ().
+- {{cite key="van2017coupled" text="van2017coupled"}}  ().
+- {{cite key="morrow2005flotillins" text="morrow2005flotillins"}}  ().
+- {{cite key="tsuchiya2010local" text="tsuchiya2010local"}}  ().
+- {{cite key="bandeiras2013anesthetics" text="bandeiras2013anesthetics"}}  ().
+- {{cite key="weinrich2013xenon" text="weinrich2013xenon"}}  ().
+- {{cite key="vallverdu" text="vallverdu"}}  ().
+- {{cite key="llinas2001vortex" text="llinas2001vortex"}}  ().
+- {{cite key="llinas1990intrinsic" text="llinas1990intrinsic"}}  ().
+- {{cite key="llinas2014intrinsic" text="llinas2014intrinsic"}}  ().
+- {{cite key="tononi2016" text="tononi2016"}}  ().
+- {{cite key="thagard2014" text="thagard2014"}}  ().
+- {{cite key="vallverdu2015bayesians" text="vallverdu2015bayesians"}}  ().
+- {{cite key="gunji2017" text="gunji2017"}}  ().
+- {{cite key="kolmogorov1968logical" text="kolmogorov1968logical"}}  ().
+- {{cite key="schon2014physarum" text="schon2014physarum"}}  ().
+- {{cite key="miyaji2008physarum" text="miyaji2008physarum"}}  ().
+- {{cite key="morgan1903introduction" text="morgan1903introduction"}}  ().
+- {{cite key="kolmogorov1958definition" text="kolmogorov1958definition"}}  ().
+- {{cite key="oizumi2014phenomenology" text="oizumi2014phenomenology"}}  ().
+- {{cite key="maguire" text="maguire"}}  ().
+- {{cite key="gauvritzenil" text="gauvritzenil"}}  ().
+- {{cite key="zenilmarshall" text="zenilmarshall"}}  ().
+- {{cite key="algoevo" text="algoevo"}}  ().
+- {{cite key="zenilmarshalltegner" text="zenilmarshalltegner"}}  ().
+- {{cite key="Chekaf2015ChunkingIW" text="Chekaf2015ChunkingIW"}}  ().
+- {{cite key="chunking2" text="chunking2"}}  ().
+- {{cite key="gauvritprimer" text="gauvritprimer"}}  ().
+- {{cite key="gauvritfriendly" text="gauvritfriendly"}}  ().
+- {{cite key="gauvritcognition" text="gauvritcognition"}}  ().
+- {{cite key="zenilentropy" text="zenilentropy"}}  ().
+- {{cite key="casali" text="casali"}}  ().
+- {{cite key="zenilphysrev" text="zenilphysrev"}}  ().
+- {{cite key="zenil" text="zenil"}}  ().
+- {{cite key="seifriz1941theory" text="seifriz1941theory"}}  ().
+- {{cite key="key" text="key"}}  ().

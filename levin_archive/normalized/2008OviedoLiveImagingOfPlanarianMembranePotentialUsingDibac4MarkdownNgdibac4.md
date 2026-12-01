@@ -3,7 +3,7 @@ title: "Live imaging of planarian membrane potential using DiBAC4(3) , Cold Spri
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008OviedoLiveImagingOfPlanarianMembranePotentialUsingDibac4.md"
+source_path: "levin_archive/papers/2008OviedoLiveImagingOfPlanarianMembranePotentialUsingDibac4.md"
 quality: "ok"
 quality_reasons: ""
 ---
@@ -102,6 +102,8 @@ The dye has no lasting effect on worm behavior or regeneration.
 
 This provides extra protection against fluid loss. Moreover, it minimizes changes in the DiBAC 4 (3) signal due to pressure on or contact with the worm. The concentration of DiBAC 4 (3) must stay constant.
 
+See Troubleshooting .
+
 #### FIGURE 1.
 
 Sequential steps for mounting planarians for imaging with DiBAC 4 (3). ( A ) A slide recommended for the procedure. ( B ) Positioning of the spacer after petroleum jelly has been added and attached to the slide. ( C ) Final step involving positioning of the worm in the DiBAC 4 (3) solution.
@@ -118,11 +120,15 @@ If the specimen is very small, the 10X lens can be used.
 
 DiBAC 4 (3) will bleach; thus, it is important to minimize the amount of exposure.
 
+See Troubleshooting .
+
 - 13. Take the picture. Because the DiBAC 4 (3) is constantly moving in and out of the cells, it can be useful to wait 20-30 sec between exposures to give the unbleached dye time to replace the dye that was bleached in the previous exposure. See Troubleshooting .
 
 13. Take the picture.
 
 Because the DiBAC 4 (3) is constantly moving in and out of the cells, it can be useful to wait 20-30 sec between exposures to give the unbleached dye time to replace the dye that was bleached in the previous exposure.
+
+See Troubleshooting .
 
 - 14. Perform the following controls: Image unstained animals. This confirms that autofluorescence is not contributing to the signal. Take one image, add a depolarizing agent, such as medium containing a high concentration of potassium gluconate (150 mM), and a potassium ionophore (e.g., 20 mM of salinomycin), and then take another image. This confirms that the depolarization of cells does cause an increase in emission intensity. The second image should be brighter than the first. The ionophore concentration must be titrated for each species. See Troubleshooting . If possible, include a high-magnification image that illustrates the distribution of dye within individual cells. This shows whether it is the voltage across the cell membrane or across the membranes of organelles that is reported. Repeat the imaging with a cationic-membrane-reporting dye such as one of the carbocyanine dyes (e.g., DiSC 3 [5]). The intensity distribution should be inverted. Care should be taken with interpretation of cationic dye data because, unlike anionic dyes, cationic dyes will enter mitochondria. In addition, different dyes will have different ranges of potential to which they are most sensitive. Thus, the signal may not be entirely due to cell membrane potential. See Troubleshooting .
 
@@ -165,6 +171,8 @@ The pixel intensity indicates the degree of relative depolarization; brighter (m
 19. Choose a measure of intensity that will describe your data.
 
 A histogram of pixel-intensity frequencies will work for any data and should be examined first. If the histogram shows that pixel intensities are normally distributed, the mean and standard deviation (or the mean and confidence intervals) are the best measures to report and the simplest to use for comparisons. If intensities are uneven across the region of interest (i.e., blotchy), you may need somewhat more sophisticated statistical tests if you wish to make an inference about the general population; the histogram itself is fine for presentation of data.
+
+See Troubleshooting .
 
 - 20. If the independent variable is nominal or ordinal (a category, such as treatment, with an arbitrary or unequal scale), compare the means using nonparametric statistics. To compare two means, use a Mann-Whitney test; for three or more means, use a Kruskal-Wallace test. If the independent variable is based on interval or ratio data, use a t -test or an ANOVA test.
 
@@ -244,12 +252,3 @@ We thank W. Beane for comments and suggestions on the manuscript. N.J.O. is a Na
 
 - Oviedo NJ, Nicolas CL, Adams DS, and Levin M
 2008c. Gene knockdown in planarians using RNA interference. Cold Spring Harb. Protoc (this issue). doi: 10.1101/pdb.prot5054. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-- {{cite key="McCaig_et_al__2005" text="McCaig et al., 2005"}}
-- {{cite key="Levin_2007" text="Levin, 2007"}}
-- {{cite key="Oviedo_et_al__2008a" text="Oviedo et al., 2008a"}}
-- {{cite key="Oviedo_et_al__2008b" text="Oviedo et al., 2008b"}}
-- {{cite key="Oviedo_et_al__2008c" text="Oviedo et al., 2008c"}}

@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>The Journal of Physical Chemistry Letters</journal-title><abbrev-journal-title>J Phys Chem Lett</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12670490</article-id><article-id pub-id-type="pmcaid">12670490</article-id><article-id pub-id-type="pmcaiid">12670490</article-id><article-id pub-id-type="pmid">41258780</article-id><article-id pub-id-type="doi">10.1021/acs.jpclett.5c03327</article-id><title-group><article-title>Multiple Negative
+Differential Resistances in Nanofluidic
+Conical Pores: A Phenomenological Model</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Cervera</surname><given-names initials="J">Javier</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Ramirez</surname><given-names initials="P">Patricio</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Portillo</surname><given-names initials="S">Sergio</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Nasir</surname><given-names initials="S">Saima</given-names></name><xref ref-type="aff" rid="aff3">§</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Ali</surname><given-names initials="M">Mubarak</given-names></name><xref ref-type="aff" rid="aff3">§</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Ensinger</surname><given-names initials="W">Wolfgang</given-names></name><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Mafe</surname><given-names initials="S">Salvador</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff5">⊥</xref></contrib></contrib-group><aff id="aff1">
+<label>†</label>
+Departamento
+de Física de la Terra i Termodinàmica, Universitat de València, 46100
+Burjassot, Spain
+</aff><aff id="aff2">
+<label>‡</label>
+Departamento
+de Física Aplicada, Universitat Politécnica
+de València, 46022
+València, Spain
+</aff><aff id="aff3">
+<label>§</label>
+Materials
+Research Department, GSI Helmholtzzentrum
+für Schwerionenforschung, D-64291
+Darmstadt, Germany
+</aff><aff id="aff4">
+<label>∥</label>
+Department
+of Material- and Geo-Sciences, Technische
+Universität Darmstadt, D-64287
+Darmstadt, Germany
+</aff><aff id="aff5">
+<label>⊥</label>
+Allen
+Discovery Center at Tufts University, Medford, Massachusetts
+02155, United States
+</aff><author-notes><fn id="cor1"><label>*</label><p>
+E-mail: <email>jcervera@uv.es</email>.</p></fn><fn id="cor2"><label>*</label><p>
+E-mail: <email>patraho@fis.upv.es</email>.</p></fn></author-notes><pub-date><day>19</day><month>11</month><year>2025</year></pub-date><volume>16</volume><issue>47</issue><fpage>12321</fpage><page-range>12321–12327</page-range><pub-history><event event-type="pmc-release"><date><day>3</day><month>12</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>This article is licensed under CC-BY 4.0</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jz5c03327.pdf" content-type="pmc-pdf"><?cloudpmc-path 01b9/12670490/d10c85343deb/jz5c03327.pdf?><?cloudpmc-bucket app?><?size 3362082?></self-uri><abstract id="abstract1"><title>Abstract</title><p>Ionic flow nonlinear effects are helpful for sensing
+and signal
+processing in nanofluidic systems. Here, we develop a simple phenomenological
+model based on a distribution of Boltzmann-like electrical conductances
+to describe different forms of voltage-controlled negative differential
+resistance observed in charged conical nanopores. Multiple negative
+differential resistance phenomena show abrupt drops in the ionic current
+when the applied voltage exceeds a series of threshold voltages. We
+use the phenomenological model to describe the multiple states resulting
+from externally controlled salt precipitation at the conical pore
+tips. We consider both single- and multipore membranes, together with
+parallel and antiparallel arrangements of two membranes, as a function
+of the applied voltage, salt type, ionic concentration, and temperature.</p></abstract><abstract id="abstract2" abstract-type="graphical"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="jz5c03327_0007.jpg"><?cloudpmc-path blobs/01b9/12670490/981af0b6cd3d/jz5c03327_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 558?><?original-width 999?><?scaled-height 372?><?scaled-width 666?></graphic></abstract><abstract id="abstract3" abstract-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="tgr1" xlink:href="jz5c03327_0006.jpg"><?cloudpmc-path blobs/01b9/12670490/981af0b6cd3d/jz5c03327_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 558?><?original-width 999?><?scaled-height 372?><?scaled-width 666?></graphic></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2025 Oct 23; Revised 2025 Nov 11; Accepted 2025 Nov 14; Collection date 2025 Nov 27.</p></sec></notes></front><body><p>The external modulation of highly
+nonlinear effects in nanofluidic devices allows abrupt transitions
+in the ionic flow that are useful for sensing and actuating applications<italic>
+−
+
+
+
+
+</italic> and neuromorphic computing.<italic>
+−
+
+
+
+
+
+
+
+
+
+</italic> Here, we develop a simple phenomenological model based on a distribution
+of Boltzmann-like electrical conductances, which is capable of describing
+different forms of voltage-controlled negative differential resistance
+(NDR) observed in ionic systems, including those with charged, conical
+nanopores. Multiple negative differential
+resistance phenomena show abrupt drops in the ionic current when the
+applied voltage exceeds a series of threshold voltages. We use the
+phenomenological model to describe the multiple states resulting from
+the externally controlled salt precipitation at the conical pore tips.
+NDR effects have been employed in electronic solid-state switches
+and memories and have also been reported
+in different ionic liquid-state nanostructures.<italic>
+−
+
+
+
+
+
+
+
+
+
+</italic> The external modulation of sequential multiple membrane conductance
+states should find immediate application in neuromorphic signal processing.<italic>
+−
+
+
+
+
+
+
+
+
+
+
+</italic> In particular, it has been demonstrated that logical functions based
+on voltages and currents as input and output signals can be implemented
+using conventional electrochemical cells.<italic>
+,,
+</italic> Furthermore, the integration of nanofluidic
+units with multiple states and memories is central to the design of
+fluidic ionic circuits.<italic>
+−
+,−
+
+,−
+
+
+
+</italic>
+</p><p>The above applications can be guided by fundamental
+theoretical
+descriptions of the observed phenomena.<italic>
+,,,−
+
+
+
+
+</italic> In this study, the focus is on the multiple NDR and threshold voltage
+phenomena caused by controlled salt precipitation in single- and multipore
+membranes, including parallel and antiparallel arrangements. Salt
+precipitation at the nanoscale tip pore and then the threshold voltages
+follow a complex heterogeneous reaction that depends on the salt type
+and concentration, the pore size, shape, and surface charge, and the
+temperature, as described in ref . In order to explain the experimental facts observed,
+we employ a phenomenological model, based on a distribution of Boltzmann-like
+pore conductances and threshold voltages, in order to describe the
+different conductance states and NDR regions recently observed. We show that this simple model constitutes a
+useful tool to resolve and characterize the multiple conductances
+and state memories that provide nanofluidic NDR phenomena.</p><p>The
+nanopore characteristics have been described previously and are summarized here for the sake of completeness.
+The membranes have an exposed area of 1 cm<sup>2</sup> and consist
+of conical pores obtained by irradiating a polyimide foil with single
+swift heavy ions.<italic>
+,
+</italic> The number of pores can be approximately
+controlled during the irradiation process for membranes with low pore
+density, and the pore orientation is determined by the electric current
+direction and the left and right solution characteristics in the asymmetric
+track-etching process.<italic>
+,,
+</italic> The resulting tracks are subsequently functionalized by techniques,
+resulting in negatively charged pores with tip and base radii in the
+order of 10 and 100 nm, respectively. The pore surface charge is attributed to the ionization of the carboxylic
+acid moieties in aqueous salt solutions at neutral pH. The current
+(<italic>I</italic>)–voltage (<italic>V</italic>) curves are
+measured in an electrochemical cell confined in a double-shielded
+Faraday cage and mounted on an anti-vibration table. More details
+concerning the setup characteristics, the salt precipitation that
+leads to the NDR phenomena, and the experimental <italic>I</italic>–<italic>V</italic> and <italic>I</italic>–<italic>t</italic> (time) curves are given in <xref rid="fig1" ref-type="fig">Figure 
+</xref>a–d.</p><fig id="fig1" position="float"><?disp-level 1?><label>1</label><caption><p>(a) Experimental setup. (b) Schematic
+representation of ionic transport
+through the conical nanopores. Ionic accumulation and pore blocking
+occur only at voltages of <italic>V</italic> &gt; 0 (forward polarization),
+leading to salt precipitation. In contrast, ionic depletion occurs
+at <italic>V</italic> &lt; 0 (reverse polarization) and gives a rectified
+current with no precipitation. (c) Experimental <italic>I</italic>–<italic>V</italic> curves for a single-pore membrane bathed
+by <italic>c</italic> = 1 and 50 mM CsCl (tip) and 50 mM NaClO<sub>4</sub> (base) aqueous solutions. The significant current rectification
+arises from the conical charge distribution. The NDR effect caused
+by the ionic accumulation and CsClO<sub>4</sub> precipitation at the
+pore tip occurs only for <italic>c</italic> = 50 mM. We considered
+up to 12 cycles under voltage sweeping, thus checking NDR reproducibility
+in longer term cycles. Typical deviations in the range of 10–15%
+were found. (d) Corresponding <italic>I</italic>–<italic>t</italic> traces for a driving triangular wave voltage with an amplitude of
+5 V and scan rate of 50 mV/s.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="jz5c03327_0001.jpg"><?cloudpmc-path blobs/01b9/12670490/5e3335992e67/jz5c03327_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1338?><?original-width 1709?><?scaled-height 535?><?scaled-width 683?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jz5c03327_0001.gif"><?cloudpmc-path blobs/01b9/12670490/46c1f45712e3/jz5c03327_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>
+<xref rid="fig1" ref-type="fig">Figure 
+</xref>c and d
+shows the precipitation-induced NDR phenomena, characterized by the
+sharp current peak and subsequent drop that occur at the threshold
+voltage <italic>V</italic>
+<sub>th</sub> &gt; 0. This is followed by
+a
+quasi-ohmic low conductance region at <italic>V</italic> &gt; <italic>V</italic>
+<sub>th</sub>. The fact that NDR phenomena are only observed
+at high enough salt concentrations suggests a solubility effect within
+the confined nanopore solution.<italic>
+,,
+</italic> Other possible NDR phenomena concerning electrode and interfacial
+membrane potentials could be discarded here because Nernst and Donnan
+potential drops are typically much lower than the threshold voltage: <italic>V</italic>
+<sub>th</sub> is around 2 V in <xref rid="fig1" ref-type="fig">Figure 
+</xref>c. Note also that, while nanobubble formation
+might also display some NDR features, these would result in rather
+erratic current readings, as opposed to the sharp response and reproducible
+behavior observed in <xref rid="fig1" ref-type="fig">Figure 
+</xref>c and d. In addition, the observed salt type, ionic concentration,
+solution pH, and temperature-dependent solubility effects are all consistent with precipitation phenomena.</p><p>It is remarkable that, under the above NDR conditions, three usually
+winning strategies to increase the current <italic>I</italic> can
+become losing strategies instead:<italic>
+,,,,,
+</italic> (i) Because the current increases
+steadily with the voltage <italic>V</italic> until <italic>V</italic> = <italic>V</italic>
+<sub>th</sub>, where it sharply decreases (NDR
+effect), the observed currents for <italic>V</italic> &gt; <italic>V</italic>
+<sub>th</sub> can be lower than those for <italic>V</italic> &lt; <italic>V</italic>
+<sub>th</sub>, despite the increase in the
+driving force
+(see <xref rid="fig1" ref-type="fig">Figure 
+</xref>c). (ii)
+Increasing the ionic concentration from <italic>c</italic>
+<sub>1</sub> to <italic>c</italic>
+<sub>2</sub> &gt; <italic>c</italic>
+<sub>1</sub> can give <italic>I</italic>
+<sub>2</sub> &lt; <italic>I</italic>
+<sub>1</sub>, despite the expected increase in the solution conductance
+due to the higher number of ionic carriers.<italic>
+,
+</italic> (iii)
+For the case of retrograde salt solubility, increasing the temperature
+at <italic>V</italic> &gt; <italic>V</italic>
+<sub>th</sub> can give
+a
+current decrease despite the expected increase in the solution conductance
+due to the thermal activation of ionic carriers.
+</p><p>Since no blocking and then no NDR effects are observed
+in the cases
+of negative voltages, where the small rectified current shows no significant
+salt precipitation, as well as in positive decreasing voltages, where
+the pore remains blocked until sufficiently small voltages are reached
+(<xref rid="fig1" ref-type="fig">Figure 
+</xref>c), we will
+focus on the increasing positive voltage and precipitation onset of
+the experimental cycle only. We consider a parallel arrangement of <italic>N</italic> different pores of individual conductances <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub> and currents <italic>I</italic>
+<sub>
+<italic>i</italic>
+</sub> = <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub>
+<italic>V</italic>, where <italic>i</italic> = 1, 2, ..., <italic>N</italic>. Because of the ionic accumulation at voltage <italic>V</italic> &gt; 0, salt precipitation occurs at the threshold voltage <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub> for the <italic>i</italic>th pore, thus causing the NDR effect shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>b and c. We tentatively describe this effect
+by introducing a voltage-gated pore probability <italic>P</italic>
+<sub>
+<italic>i</italic>
+</sub>(<italic>V</italic>) for the <italic>i</italic>th pore to be in the open state. At high enough voltages,
+significant salt precipitation will occur in all pores so that a small
+leakage conductance <italic>G</italic>
+<sub>leak</sub> should be observed.</p><p>A minimal phenomenological model can then be based on <italic>N</italic> Boltzmann-like electrical conductances and a leakage quasi-steady-state current as follows:</p><disp-formula id="eq1"><label>1</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="d1e644" display="block" indentalign="left" indentshift="1.0em" indentshiftfirst="0em" linebreak="auto"><mml:mi>I</mml:mi><mml:mo>=</mml:mo><mml:munderover><mml:mrow><mml:mo form="prefix">∑</mml:mo></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:mi>N</mml:mi></mml:mrow></mml:munderover><mml:mrow><mml:mrow><mml:mo stretchy="false">[</mml:mo><mml:msub><mml:mrow><mml:mi>G</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:msub><mml:mrow><mml:mi>Q</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mrow><mml:mi>V</mml:mi></mml:mrow><mml:mrow><mml:mi>th</mml:mi><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:msub><mml:mrow><mml:mi>P</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>V</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo>+</mml:mo><mml:msub><mml:mrow><mml:mi>G</mml:mi></mml:mrow><mml:mrow><mml:mi>leak</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">]</mml:mo></mml:mrow><mml:mi>V</mml:mi></mml:mrow><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>P</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>V</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mrow><mml:mo stretchy="false">{</mml:mo><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>B</mml:mi><mml:mo linebreak="nobreak" lspace="0em" rspace=".25em">⁡</mml:mo><mml:mi>exp</mml:mi><mml:mrow><mml:mo stretchy="false">[</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>V</mml:mi><mml:mo>−</mml:mo><mml:msub><mml:mrow><mml:mi>V</mml:mi></mml:mrow><mml:mrow><mml:mi>th</mml:mi><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo>/</mml:mo><mml:msub><mml:mrow><mml:mi>V</mml:mi></mml:mrow><mml:mrow><mml:mi>thermal</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">]</mml:mo></mml:mrow><mml:mo stretchy="false">}</mml:mo></mml:mrow><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>V</mml:mi></mml:mrow><mml:mrow><mml:mi>thermal</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mi>R</mml:mi><mml:mi>T</mml:mi><mml:mo>/</mml:mo><mml:mi>F</mml:mi></mml:math></disp-formula><p>In <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>, the different threshold voltages <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub> may be distributed according to the function <italic>Q</italic>
+<sub>
+<italic>i</italic>
+</sub>(<italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>), e.g., a Gaussian histogram<italic>
+,
+</italic> for the distinct threshold voltages <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub> that could be reached along different cycles (see <xref rid="fig1" ref-type="fig">Figure 
+</xref>c). However, for
+the sake of simplicity, we assume that <italic>Q</italic>
+<sub>
+<italic>i</italic>
+</sub>(<italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>) = 1 in order to emphasize the sharp threshold character of the
+pore blocking. This limiting case could correspond to well-defined
+thresholds with small statistical deviations from the average values
+for the different experimental cycles used to establish <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub> (<xref rid="fig1" ref-type="fig">Figure 
+</xref>c). In <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>, <italic>F</italic>, <italic>R</italic>, and <italic>T</italic> are the Faraday’s constant, the gas constant, and
+the temperature, respectively, so that <italic>V</italic>
+<sub>thermal</sub> = <italic>RT</italic>/<italic>F</italic> = 26 mV for <italic>T</italic> = 300 K in <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>.</p><p>The conductances <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub> and <italic>G</italic>
+<sub>leak</sub> in <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> can be defined in terms of reference conductance <italic>G</italic>
+<sub>ref</sub>. They should depend on the pore radii and
+surface charge, together with experimental
+conditions, such as the ionic concentration, temperature, and salt
+solubility. In <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>, <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub> values define the different slopes of the <italic>I</italic>–<italic>V</italic> curve, <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub> values define the onset of the distinct NDR regions,
+and parameter <italic>B</italic> modulates the experimental current
+drops at these threshold voltages. The model is not as sensitive to
+parameter <italic>B</italic> as to parameters <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub> and <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>. If we take <italic>B</italic> = 1 as a reference value, then <italic>B</italic> could be related to the ionic concentration, e.g., through
+Donnan interfacial potential <italic>V</italic>
+<sub>Donnan</sub>.
+In this case, <italic>B</italic> = exp­(−<italic>V</italic>
+<sub>Donnan</sub>/<italic>V</italic>
+<sub>thermal</sub>), and for a typical charged nanopore<italic>
+,,−
+
+
+</italic> with <italic>V</italic>
+<sub>Donnan</sub> = – 60 mV, <italic>B</italic> = 10 in <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>.</p><p>We now give a survey of the typical
+results of experimental interest
+that can be obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref>. Note that, while the parameter values can be determined
+by comparing the model <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> to the experimental <italic>I</italic>–<italic>V</italic> curves, no attempt is made here to calculate those particular values
+that quantitatively reproduce these experimental <italic>I</italic>–<italic>V</italic> curves. Instead, we show that the observed
+data can be qualitatively explained by this simple model, which can
+be extended further for quantitative studies. Future studies could
+introduce experimentally motivated distributions <italic>Q</italic>
+<sub>
+<italic>i</italic>
+</sub>(<italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>) on the basis of the track-etched nanopore radii and use more elaborated models to scale the
+single-pore blocking to the multipore membrane.
+</p><p>
+<xref rid="fig2" ref-type="fig">Figure 
+</xref>a shows
+the experimental <italic>I</italic>–<italic>V</italic> curve
+obtained for two single-pore membranes in a parallel arrangement with
+clear current peak resolutions. In this case, two NDR regions with
+different threshold potentials could be established by using distinct
+combinations of salts and concentrations.
+<xref rid="fig2" ref-type="fig">Figure 
+</xref>b corresponds
+to the theoretical <italic>I</italic>–<italic>V</italic> curve
+obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> parametrically
+in <italic>B</italic>. Clearly, the model <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> allows the characterization of the two current
+peaks from the initial conductance slopes and threshold voltages,
+with a minor dependence on parameter <italic>B</italic>. Note also
+that because of the linear dependence of the slow driving signal <italic>V</italic>(<italic>t</italic>) with time <italic>t</italic> and the
+quasi-steady-state response of the current <italic>I</italic>(<italic>t</italic>) (<xref rid="fig1" ref-type="fig">Figure 
+</xref>d), the theoretical <italic>I</italic>–<italic>V</italic> curve
+of <xref rid="fig2" ref-type="fig">Figure 
+</xref>b would
+closely correspond to the <italic>I</italic>–<italic>t</italic> curve along a given time period for the case of increasing positive
+voltages, and it is not shown here. <xref rid="fig2" ref-type="fig">Figure 
+</xref>a and b, together with <xref rid="fig1" ref-type="fig">Figure 
+</xref>c and d, suggests new opportunities for multiple
+voltage-to-spike conversions using nanofluidic pores when the applied
+voltages exceed a sequence of threshold values. Also, the reproducible
+NDR phenomena should allow the amplification of small changes around
+the approximately defined threshold voltages (<xref rid="fig1" ref-type="fig">Figure 
+</xref>c).</p><fig id="fig2" position="float"><?disp-level 1?><label>2</label><caption><p>(a) Experimental <italic>I</italic>–<italic>V</italic> curve
+for a parallel arrangement of two single-pore membranes at the salt
+solution concentrations shown (inset). The use of different concentrations allows further separation of
+the threshold potentials, thus improving the resolution of current
+peaks. The NDR is due to the CsClO<sub>4</sub> salt precipitation
+at the pore tips. The arrows indicate the directions of the applied
+voltage and the current hysteresis observed. (b) Theoretical <italic>I</italic>–<italic>V</italic> curve obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> and the model parameters
+shown (inset). Contrary to the cases of <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub> and <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>, the curves are not highly sensitive to parameter <italic>B</italic>. Note that the two current peaks can be characterized by the initial
+conductance slopes <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub>/<italic>G</italic>
+<sub>ref</sub> and the threshold voltage <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>, where <italic>i</italic> = 1 and 2. If we introduce the reference conductance <italic>G</italic>
+<sub>ref</sub> = 1 nS, the current is given in nanoamperes.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="jz5c03327_0002.jpg"><?cloudpmc-path blobs/01b9/12670490/b4cfd102cda1/jz5c03327_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 676?><?original-width 1950?><?scaled-height 270?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jz5c03327_0002.gif"><?cloudpmc-path blobs/01b9/12670490/b1bd3cb2dd95/jz5c03327_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>
+<xref rid="fig3" ref-type="fig">Figure 
+</xref>a shows
+the experimental <italic>I</italic>–<italic>V</italic> curve
+of a single membrane with a small number of conical pores instead
+of the parallel arrangement of two membranes shown in <xref rid="fig2" ref-type="fig">Figure 
+</xref>a. Multipore membranes can also exhibit multiple threshold voltages
+due to the different pores that are sequentially switched to low conductance
+states upon salt precipitation at the pore tips. The limited separation
+obtained between the successive NDR thresholds arises from multiple
+pores that are progressively blocked at increasing voltages. In this
+case, the intrinsically noisy precipitation effects, which are more
+pronounced in multipore membranes, provide identification of the conductance
+states. Remarkably, the theoretical <italic>I</italic>–<italic>V</italic> curve of <xref rid="fig3" ref-type="fig">Figure 
+</xref>b suggests that <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> is still able to resolve and characterize four current peaks
+in terms of the initial conductance slopes <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub>/<italic>G</italic>
+<sub>ref</sub> and threshold
+voltages <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>. However,
+threshold voltage sequences could not be accurately resolved when
+the membrane has a high number of pores, leading to mixed current
+peaks.
+</p><fig id="fig3" position="float"><?disp-level 1?><label>3</label><caption><p>(a) Experimental <italic>I</italic>–<italic>V</italic> curve
+for a multipore membrane with a small number of conical pores bathed
+by the salt solutions 50 mM CaCl<sub>2</sub> (pore tip) and 100 mM
+Na<sub>2</sub>SO<sub>4</sub> (pore base). The observed current peaks and drops arise from CaSO<sub>4</sub> salt precipitation at the pore tips. These peaks may give a rough
+estimation of the different pores that are sequentially blocked at
+distinct voltages. Note, however, that additional wider pores or those
+with a geometry making precipitation more difficult could also be
+present in the membrane. The different NDR thresholds correspond to
+the multiple pores that are sequentially blocked at distinct voltages.
+(b) Theoretical <italic>I</italic>–<italic>V</italic> curve
+obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> and
+the model parameters shown (inset). The four current peaks resolved
+can also be characterized by the initial conductance slopes <italic>G</italic>
+<sub>
+<italic>i</italic>
+</sub>/<italic>G</italic>
+<sub>ref</sub> and the threshold voltages <italic>V</italic>
+<sub>th<italic>i</italic>
+</sub>, where <italic>i</italic> = 1, 2, 3, and 4.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="jz5c03327_0003.jpg"><?cloudpmc-path blobs/01b9/12670490/7c41d676f5c4/jz5c03327_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 675?><?original-width 1951?><?scaled-height 270?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jz5c03327_0003.gif"><?cloudpmc-path blobs/01b9/12670490/06b2969c8d66/jz5c03327_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In addition to the case of the multiple pores,
+threshold voltages,
+and conductance states of <xref rid="fig2" ref-type="fig">Figures 
+</xref> and , <xref rid="fig4" ref-type="fig">Figure 
+</xref>a considers the effect of the temperature
+on the <italic>I</italic>–<italic>V</italic> curve of a single-pore
+membrane. Here, the NDR is caused by Ca­(OH)<sub>2</sub>, and as opposed to most pairs of salts, the retrograde solubility
+of this salt makes the precipitation increase with the temperature.
+The threshold potential shift in <xref rid="fig4" ref-type="fig">Figure 
+</xref>a clearly shows this effect. Initially, the
+conductance slope before blocking increases with temperature <italic>T</italic> due to the higher thermal activation of the ionic carriers
+in the pore solution. Eventually, however, this temperature effect
+is reversed because of the decreased solubility of the precipitated
+salt at a high temperature. Again, the model <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> can qualitatively reproduce this behavior
+in terms of the pore conductances and threshold potentials of <xref rid="fig4" ref-type="fig">Figure 
+</xref>b. Note that the
+usual case of non-retrograde solubility could also be accounted for
+theoretically by increasing the threshold voltages rather than decreasing
+them with the temperature. Taken together,
+these results suggest that, in addition to the salt type, ionic concentration,
+and applied voltage (<xref rid="fig1" ref-type="fig">Figures 
+</xref>–), the temperature constitutes an additional control parameter for
+the multiple threshold voltages and conductance states.</p><fig id="fig4" position="float"><?disp-level 1?><label>4</label><caption><p>(a) Experimental <italic>I</italic>–<italic>V</italic> curves
+obtained at different temperatures for a single-pore membrane bathed
+by the salt concentrations and solution pH values shown (inset). The NDR is caused here by Ca­(OH)<sub>2</sub> precipitation at the pore tip. Note that this particular salt exhibits
+retrograde solubility, which decreases with the temperature, as indicated
+by the observed threshold potential shift. (b) Theoretical <italic>I</italic>–<italic>V</italic> curves obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> show that the current
+peaks can also be characterized by the conductances and threshold
+voltages shown (inset).</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="jz5c03327_0004.jpg"><?cloudpmc-path blobs/01b9/12670490/455d3dada039/jz5c03327_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 676?><?original-width 1950?><?scaled-height 270?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jz5c03327_0004.gif"><?cloudpmc-path blobs/01b9/12670490/5be2552b92a5/jz5c03327_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In a different context of high potential applicability, <xref rid="fig5" ref-type="fig">Figure 
+</xref>a shows a digital-like
+response obtained with an antiparallel arrangement of two single-pore
+membranes. The sharply defined voltage
+thresholds and conductance states allow the establishment of a set
+of logical responses, including reversible logical functions, which
+should be of practical value for the implementation of multiple-state
+memories and multivalued input/output nanofluidic functionalities.<italic>
+,
+</italic> In addition, the comparison of <xref rid="fig2" ref-type="fig">Figure 
+</xref> with <xref rid="fig5" ref-type="fig">Figure 
+</xref> suggests that the correlation between threshold potentials
+and ionic concentrations can be used in sensing applications. In this case, the model results of <xref rid="fig5" ref-type="fig">Figure 
+</xref>b can also be helpful to characterize
+the slope conductances and threshold voltages theoretically.</p><fig id="fig5" position="float"><?disp-level 1?><label>5</label><caption><p>(a) Experimental <italic>I</italic>–<italic>V</italic> curve
+for the case of two single-pore membranes arranged in antiparallel
+configuration and the salt solutions shown (inset). In this case, the positive and negative threshold voltages
+give a digital-like response with a non-pinched behavior at zero voltage.
+The salt electrolytes used in the two pores are different to show
+the salt precipitation phenomena with different solutions and pores.
+(b) Theoretical <italic>I</italic>–<italic>V</italic> curves
+obtained with <xref rid="eq1" ref-type="disp-formula">eq 
+</xref> and
+the model parameters shown (inset).</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="jz5c03327_0005.jpg"><?cloudpmc-path blobs/01b9/12670490/586832b45984/jz5c03327_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 676?><?original-width 1950?><?scaled-height 270?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jz5c03327_0005.gif"><?cloudpmc-path blobs/01b9/12670490/8c330d307961/jz5c03327_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Threshold voltages can be externally controlled
+by the salt type
+and concentration, pore size, shape, and surface charge, and temperature. Although NDR threshold voltages show some stochastic
+behavior due to their nanoscale spatial scale, the experiments in <xref rid="fig1" ref-type="fig">Figures 
+</xref>c, a, and a demonstrate that reliable
+average values can still be defined. A minimal phenomenological model
+based on the distributions of Boltzmann-like electrical conductances
+permits the theoretical description of the multiple threshold voltages
+and membrane conductance states obtained from externally controlled
+salt precipitations at conical pore tips. Since sensing and actuating
+circuits can use NDR to detect/amplify small changes in an ionic solution
+as well as to mimic neuron-like spiking behavior, we believe that
+this coarse-graining model is a simple initial step, and more detailed
+theoretical approaches will be developed. Also, because of the additive
+characteristics of the pore currents,<italic>
+,
+</italic> the parallel
+and antiparallel arrangements of two membranes should be helpful in
+nanofluidic circuitry. In particular, heterogeneous threshold ensembles
+can be useful for the signal processing of weak signals<italic>
+,
+</italic> and the system design of decision trees. Taken together, the broad range of effects described concerns voltage,
+salt type, ionic concentration, temperature, and membrane configuration,
+thus suggesting new opportunities for sensing and actuating using
+conventional electrochemical cells.</p><sec id="ACK-d14e1234-autogenerated" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>J.C., P.R., and S.M. acknowledge the support from
+the Conselleria
+d’Educació, Universitats i Ocupació (Generalitat
+Valenciana), Project CIAICO2022-247.</p></sec><sec id="NOTES-d14e1230-autogenerated" disp-level="1"><p>Data will be made available
+under reasonable request.</p></sec><sec id="NOTES-d14e1232-autogenerated" disp-level="1"><p>J. Cervera, conceptualization
+(lead), data curation (equal), formal analysis (equal), funding acquisition
+(lead), investigation (equal), methodology (lead), resources (equal),
+visualization (equal), and writingreview and editing (equal);
+P. Ramirez, conceptualization (equal), data curation (lead), formal
+analysis (equal), investigation (equal), methodology (lead), resources
+(equal), visualization (equal), and writingreview and editing
+(equal); S. Portillo, conceptualization (equal), formal analysis (equal),
+investigation (equal), methodology (equal), visualization (equal),
+and writingreview and editing (equal); S. Nasir, formal analysis
+(equal), investigation (equal), and methodology (equal); M. Ali, formal
+analysis (equal), investigation (equal), methodology (equal), and
+writingreview and editing (equal); W. Ensinger, formal analysis
+(equal), investigation (equal), and methodology (equal); and S. Mafe,
+conceptualization (lead), formal analysis (equal), funding acquisition
+(equal), supervision (equal), and writingoriginal draft (lead).</p></sec><sec id="NOTES-d14e1236-autogenerated" disp-level="1"><p>The authors declare no
+competing financial interest.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Ahmed S. A., Liu Y., Xiong T., Zhao Y., Xie B., Pan C., Ma W., Yu P.. Iontronic Sensing Based on Confined Ion Transport. Anal. Chem. 2024;96:8056–8077. doi: 10.1021/acs.analchem.4c01354.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.4c01354"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38663001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Iontronic Sensing Based on Confined Ion Transport&amp;author=S. A. Ahmed&amp;author=Y. Liu&amp;author=T. Xiong&amp;author=Y. Zhao&amp;author=B. Xie&amp;volume=96&amp;publication_year=2024&amp;pages=8056-8077&amp;pmid=38663001&amp;doi=10.1021/acs.analchem.4c01354&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Shi Z., Liu P., Zhu G., Qu X., Cui Y., Wang W., Zhang Y., Dong X.. Ionic Diodes: Pioneering
+the Future
+of Ionotronics in Electronics and Beyond. ACS
+Appl. Mater. Interfaces. 2025;17:34892–34914. doi: 10.1021/acsami.5c04589.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.5c04589"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40462303"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Ionic Diodes: Pioneering the Future of Ionotronics in Electronics and Beyond&amp;author=Z. Shi&amp;author=P. Liu&amp;author=G. Zhu&amp;author=X. Qu&amp;author=Y. Cui&amp;volume=17&amp;publication_year=2025&amp;pages=34892-34914&amp;pmid=40462303&amp;doi=10.1021/acsami.5c04589&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Li Y., Ran M., Li B., Gu C., Lin Y.. In Vivo Electrochemical
+Biosensor: Recent Advances in Sensing Technologies for Nonelectrochemically
+Active Neurochemicals. Anal. Chem. 2025;97:19997. doi: 10.1021/acs.analchem.5c03285.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.5c03285"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40879773"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=In Vivo Electrochemical Biosensor: Recent Advances in Sensing Technologies for Nonelectrochemically Active Neurochemicals&amp;author=Y. Li&amp;author=M. Ran&amp;author=B. Li&amp;author=C. Gu&amp;author=Y. Lin&amp;volume=97&amp;publication_year=2025&amp;pages=19997&amp;pmid=40879773&amp;doi=10.1021/acs.analchem.5c03285&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Xue Z., Zhu C., Wang J., Xia X. H., Wang C.. Biomimetic Nanofluidic
+Devices: From Functionalization to Emerging Biomedical Applications. Anal. Chem. 2025;97:17891–17908. doi: 10.1021/acs.analchem.5c03276.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.5c03276"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40815078"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Biomimetic Nanofluidic Devices: From Functionalization to Emerging Biomedical Applications&amp;author=Z. Xue&amp;author=C. Zhu&amp;author=J. Wang&amp;author=X. H. Xia&amp;author=C. Wang&amp;volume=97&amp;publication_year=2025&amp;pages=17891-17908&amp;pmid=40815078&amp;doi=10.1021/acs.analchem.5c03276&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Cao E., Siwy Z. S.. Leaving Constraints of Single Nanopores and Designing
+Biomimetic Nanopore Arrays. Curr. Opin. Electrochem. 2025;51:101677.  doi: 10.1016/j.coelec.2025.101677.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.coelec.2025.101677"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Electrochem.&amp;title=Leaving Constraints of Single Nanopores and Designing Biomimetic Nanopore Arrays&amp;author=E. Cao&amp;author=Z. S. Siwy&amp;volume=51&amp;publication_year=2025&amp;pages=101677&amp;doi=10.1016/j.coelec.2025.101677&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Ramirez P., Portillo S., Mafe S., Siwy Z. S., Cervera J.. Characterization
+of Negative Differential Resistance in Asymmetric Nanopores Obtained
+from Two Soluble Electrolytes. J. Chem. Phys. 2025;162:194707.  doi: 10.1063/5.0255394.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0255394"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40377189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chem. Phys.&amp;title=Characterization of Negative Differential Resistance in Asymmetric Nanopores Obtained from Two Soluble Electrolytes&amp;author=P. Ramirez&amp;author=S. Portillo&amp;author=S. Mafe&amp;author=Z. S. Siwy&amp;author=J. Cervera&amp;volume=162&amp;publication_year=2025&amp;pages=194707&amp;pmid=40377189&amp;doi=10.1063/5.0255394&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Fan Q., Shang J., Yuan X., Zhang Z., Sha J.. Emerging Liquid-Based
+Memristive Devices for Neuromorphic Computation. Small Methods. 2025;9:2402218.  doi: 10.1002/smtd.202402218.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smtd.202402218"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40099617"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small Methods&amp;title=Emerging Liquid-Based Memristive Devices for Neuromorphic Computation&amp;author=Q. Fan&amp;author=J. Shang&amp;author=X. Yuan&amp;author=Z. Zhang&amp;author=J. Sha&amp;volume=9&amp;publication_year=2025&amp;pages=2402218&amp;pmid=40099617&amp;doi=10.1002/smtd.202402218&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Law C. S., Wang J., Nielsch K., Abell A. D., Bisquert J., Santos A.. Recent Advances
+in Fluidic Neuromorphic Computing. Appl. Phys.
+Rev. 2025;12:021309.  doi: 10.1063/5.0235267.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0235267"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Rev.&amp;title=Recent Advances in Fluidic Neuromorphic Computing&amp;author=C. S. Law&amp;author=J. Wang&amp;author=K. Nielsch&amp;author=A. D. Abell&amp;author=J. Bisquert&amp;volume=12&amp;publication_year=2025&amp;pages=021309&amp;doi=10.1063/5.0235267&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Yang K., Yang J. J., Huang R., Yang Y.. Nonlinearity in Memristors
+for Neuromorphic Dynamic Systems. Small Sci. 2022;2:2100049.  doi: 10.1002/smsc.202100049.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smsc.202100049"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11936018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40212323"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small Sci.&amp;title=Nonlinearity in Memristors for Neuromorphic Dynamic Systems&amp;author=K. Yang&amp;author=J. J. Yang&amp;author=R. Huang&amp;author=Y. Yang&amp;volume=2&amp;publication_year=2022&amp;pages=2100049&amp;pmid=40212323&amp;doi=10.1002/smsc.202100049&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Lv H., Liu R., Zhang Y.. Advancements
+in Fluidic Ionic Devices: Implications
+for Neuromorphic Integrated Circuit Design. ACS Sens. 2025;10:4804–4824. doi: 10.1021/acssensors.5c01063.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acssensors.5c01063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40586358"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Sens.&amp;title=Advancements in Fluidic Ionic Devices: Implications for Neuromorphic Integrated Circuit Design&amp;author=H. Lv&amp;author=R. Liu&amp;author=Y. Zhang&amp;volume=10&amp;publication_year=2025&amp;pages=4804-4824&amp;pmid=40586358&amp;doi=10.1021/acssensors.5c01063&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Liu Z., Zhang H., Liu D., Sui T., Qiu Y.. Modulation
+of Memristive Characteristics by Dynamic, Nanoprecipitation Inside
+Conical Nanopores. Small Methods. 2025;9:e01205.  doi: 10.1002/smtd.202501205.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smtd.202501205"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40808514"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small Methods&amp;title=Modulation of Memristive Characteristics by Dynamic, Nanoprecipitation Inside Conical Nanopores&amp;author=Z. Liu&amp;author=H. Zhang&amp;author=D. Liu&amp;author=T. Sui&amp;author=Y. Qiu&amp;volume=9&amp;publication_year=2025&amp;pages=e01205&amp;pmid=40808514&amp;doi=10.1002/smtd.202501205&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Ling Y., Yu L., Guo Z., Bian F., Wang Y., Wang X., Hou Y., Hou X.. Single-Pore Nanofluidic Logic Memristor with Reconfigurable
+Synaptic Functions and Designable Combinations. J. Am. Chem. Soc. 2024;146:14558–14565. doi: 10.1021/jacs.4c01218.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jacs.4c01218"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38755097"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Single-Pore Nanofluidic Logic Memristor with Reconfigurable Synaptic Functions and Designable Combinations&amp;author=Y. Ling&amp;author=L. Yu&amp;author=Z. Guo&amp;author=F. Bian&amp;author=Y. Wang&amp;volume=146&amp;publication_year=2024&amp;pages=14558-14565&amp;pmid=38755097&amp;doi=10.1021/jacs.4c01218&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Xu G., Zhang M., Mei T., Liu W., Wang L., Xiao K.. Nanofluidic Ionic Memristors. ACS Nano. 2024;18:19423–19442. doi: 10.1021/acsnano.4c06467.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.4c06467"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39022809"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Nanofluidic Ionic Memristors&amp;author=G. Xu&amp;author=M. Zhang&amp;author=T. Mei&amp;author=W. Liu&amp;author=L. Wang&amp;volume=18&amp;publication_year=2024&amp;pages=19423-19442&amp;pmid=39022809&amp;doi=10.1021/acsnano.4c06467&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Portillo S., Ramirez P., Mafe S., Cervera J.. Neuromorphic Reservoir
+Computing with Memristive Nanofluidic Diodes. Nano Lett. 2025;25:9928–9934. doi: 10.1021/acs.nanolett.5c00853.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.5c00853"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12203634"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40490439"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Neuromorphic Reservoir Computing with Memristive Nanofluidic Diodes&amp;author=S. Portillo&amp;author=P. Ramirez&amp;author=S. Mafe&amp;author=J. Cervera&amp;volume=25&amp;publication_year=2025&amp;pages=9928-9934&amp;pmid=40490439&amp;doi=10.1021/acs.nanolett.5c00853&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Liu K., Wang Y., Sun M., Lu J., Shi D., Xie Y.. Resistance-Restorable
+Nanofluidic Memristor and Neuromorphic Chip. Nano Lett. 2025;25:6530–6538. doi: 10.1021/acs.nanolett.5c00315.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.5c00315"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40219971"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Resistance-Restorable Nanofluidic Memristor and Neuromorphic Chip&amp;author=K. Liu&amp;author=Y. Wang&amp;author=M. Sun&amp;author=J. Lu&amp;author=D. Shi&amp;volume=25&amp;publication_year=2025&amp;pages=6530-6538&amp;pmid=40219971&amp;doi=10.1021/acs.nanolett.5c00315&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Niu Y., Ma Y., Xie Y.. Soft Memristor at a Microbubble Interface. Nano Lett. 2024;24:10475–10481. doi: 10.1021/acs.nanolett.4c02136.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.4c02136"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39116301"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Soft Memristor at a Microbubble Interface&amp;author=Y. Niu&amp;author=Y. Ma&amp;author=Y. Xie&amp;volume=24&amp;publication_year=2024&amp;pages=10475-10481&amp;pmid=39116301&amp;doi=10.1021/acs.nanolett.4c02136&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Wang W., Liang Y., Ma Y., Shi D., Xie Y.. Memristive
+Characteristics in an Asymmetrically Charged Nanochannel. J. Phys. Chem. Lett. 2024;15:6852–6858. doi: 10.1021/acs.jpclett.4c00488.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.4c00488"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38917304"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=Memristive Characteristics in an Asymmetrically Charged Nanochannel&amp;author=W. Wang&amp;author=Y. Liang&amp;author=Y. Ma&amp;author=D. Shi&amp;author=Y. Xie&amp;volume=15&amp;publication_year=2024&amp;pages=6852-6858&amp;pmid=38917304&amp;doi=10.1021/acs.jpclett.4c00488&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Portillo S., Ramirez P., Bisquert J., Mafe S., Cervera J.. Multiple Threshold
+Potentials in Nanofluidic Pores with Negative Differential Resistance. J. Colloid Interface Sci. 2026;701:138690.  doi: 10.1016/j.jcis.2025.138690.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jcis.2025.138690"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40812054"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Colloid Interface Sci.&amp;title=Multiple Threshold Potentials in Nanofluidic Pores with Negative Differential Resistance&amp;author=S. Portillo&amp;author=P. Ramirez&amp;author=J. Bisquert&amp;author=S. Mafe&amp;author=J. Cervera&amp;volume=701&amp;publication_year=2026&amp;pages=138690&amp;pmid=40812054&amp;doi=10.1016/j.jcis.2025.138690&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Kim K.-H., Park H.-Y., Shim J., Shin G., Andreev M., Koo J., Yoo G., Jung K., Heo K., Lee Y., Yu H.-Y., Kim K. R., Cho J. H., Lee S., Park J.-H.. A Multiple
+Negative Differential Resistance Heterojunction
+Device and its Circuit Application to Ternary Static Random Access
+Memory. Nanoscale Horiz. 2020;5:654–662. doi: 10.1039/C9NH00631A.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C9NH00631A"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32226980"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale Horiz.&amp;title=A Multiple Negative Differential Resistance Heterojunction Device and its Circuit Application to Ternary Static Random Access Memory&amp;author=K.-H. Kim&amp;author=H.-Y. Park&amp;author=J. Shim&amp;author=G. Shin&amp;author=M. Andreev&amp;volume=5&amp;publication_year=2020&amp;pages=654-662&amp;pmid=32226980&amp;doi=10.1039/C9NH00631A&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Siwy Z. S., Powell M. R., Kalman E., Astumian R. D., Eisenberg R. S.. Negative
+Incremental Resistance Induced by Calcium in Asymmetric Nanopores. Nano Lett. 2006;6:473–477. doi: 10.1021/nl0524290.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl0524290"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16522045"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Negative Incremental Resistance Induced by Calcium in Asymmetric Nanopores&amp;author=Z. S. Siwy&amp;author=M. R. Powell&amp;author=E. Kalman&amp;author=R. D. Astumian&amp;author=R. S. Eisenberg&amp;volume=6&amp;publication_year=2006&amp;pages=473-477&amp;pmid=16522045&amp;doi=10.1021/nl0524290&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Luo L., Holden D. A., Lan W., White H. S.. Tunable Negative
+Differential Electrolyte Resistance in a Conical Nanopore in Glass. ACS Nano. 2012;6:6507–6514. doi: 10.1021/nn3023409.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nn3023409"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22717214"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Tunable Negative Differential Electrolyte Resistance in a Conical Nanopore in Glass&amp;author=L. Luo&amp;author=D. A. Holden&amp;author=W. Lan&amp;author=H. S. White&amp;volume=6&amp;publication_year=2012&amp;pages=6507-6514&amp;pmid=22717214&amp;doi=10.1021/nn3023409&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Li Y., Du G., Mao G., Guo J., Zhao J., Wu R., Liu W.. Electrical Field Regulation of Ion Transport in Polyethylene Terephthalate
+Nanochannels. ACS Appl. Mater. Interfaces. 2019;11:38055–38060. doi: 10.1021/acsami.9b13088.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.9b13088"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31553570"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Electrical Field Regulation of Ion Transport in Polyethylene Terephthalate Nanochannels&amp;author=Y. Li&amp;author=G. Du&amp;author=G. Mao&amp;author=J. Guo&amp;author=J. Zhao&amp;volume=11&amp;publication_year=2019&amp;pages=38055-38060&amp;pmid=31553570&amp;doi=10.1021/acsami.9b13088&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Perez
+Sirkin Y. A., Szleifer I., Tagliazucchi M.. Voltage-Triggered
+Structural Switching of Polyelectrolyte-Modified Nanochannels. Macromolecules. 2020;53:2616–2626. doi: 10.1021/acs.macromol.0c00082.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.macromol.0c00082"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Macromolecules&amp;title=Voltage-Triggered Structural Switching of Polyelectrolyte-Modified Nanochannels&amp;author=Y. A. Perez Sirkin&amp;author=I. Szleifer&amp;author=M. Tagliazucchi&amp;volume=53&amp;publication_year=2020&amp;pages=2616-2626&amp;doi=10.1021/acs.macromol.0c00082&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Sheng Q., Xie Y., Li J., Wang X., Xue J.. Transporting an Ionic-Liquid/Water
+Mixture in a Conical Nanochannel: a Nanofluidic Memristor. Chem. Commun. 2017;53:6125–6127. doi: 10.1039/C7CC01047H.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C7CC01047H"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28530274"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Commun.&amp;title=Transporting an Ionic-Liquid/Water Mixture in a Conical Nanochannel: a Nanofluidic Memristor&amp;author=Q. Sheng&amp;author=Y. Xie&amp;author=J. Li&amp;author=X. Wang&amp;author=J. Xue&amp;volume=53&amp;publication_year=2017&amp;pages=6125-6127&amp;pmid=28530274&amp;doi=10.1039/C7CC01047H&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Lin C., Wong P., Wang P., Siwy Z. S., Yeh L.. Electrodiffusioosmosis-Induced
+Negative Differential Resistance in pH-Regulated Mesopores Containing
+Purely Monovalent Solutions. ACS Appl. Mater.
+Interfaces. 2020;12:3198–3204. doi: 10.1021/acsami.9b18524.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.9b18524"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31846283"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Electrodiffusioosmosis-Induced Negative Differential Resistance in pH-Regulated Mesopores Containing Purely Monovalent Solutions&amp;author=C. Lin&amp;author=P. Wong&amp;author=P. Wang&amp;author=Z. S. Siwy&amp;author=L. Yeh&amp;volume=12&amp;publication_year=2020&amp;pages=3198-3204&amp;pmid=31846283&amp;doi=10.1021/acsami.9b18524&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Ramirez P., Perez-Grau J., Cervera J., Nasir S., Ali M., Ensinger W., Mafe S.. Negative Differential Resistance
+and Threshold-Switching in Conical Nanopores with KF Solutions. Appl. Phys. Lett. 2021;118:181903.  doi: 10.1063/5.0051422.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0051422"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Negative Differential Resistance and Threshold-Switching in Conical Nanopores with KF Solutions&amp;author=P. Ramirez&amp;author=J. Perez-Grau&amp;author=J. Cervera&amp;author=S. Nasir&amp;author=M. Ali&amp;volume=118&amp;publication_year=2021&amp;pages=181903&amp;doi=10.1063/5.0051422&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Perez-Grau J. J., Ramirez P., Garcia-Morales V., Cervera J., Nasir S., Ali M., Ensinger W., Mafe S.. Fluoride-Induced Negative Differential
+Resistance in Nanopores: Experimental and Theoretical Characterization. ACS Appl. Mater. Interfaces. 2021;13:54447–54455. doi: 10.1021/acsami.1c18672.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.1c18672"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9131425"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34735108"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Fluoride-Induced Negative Differential Resistance in Nanopores: Experimental and Theoretical Characterization&amp;author=J. J. Perez-Grau&amp;author=P. Ramirez&amp;author=V. Garcia-Morales&amp;author=J. Cervera&amp;author=S. Nasir&amp;volume=13&amp;publication_year=2021&amp;pages=54447-54455&amp;pmid=34735108&amp;doi=10.1021/acsami.1c18672&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Laucirica G., Hernández Parra L. M., Huamani A. L., Wagner M. F., Albesa A. G., Toimil-Molares M. E., Marmisollé W., Azzaroni O.. Insight into the Transport of Ions
+from Salts of Moderated
+Solubility Through Nanochannels: Negative Incremental Resistance Assisted
+by Geometry. Nanoscale. 2024;16:12599–12610. doi: 10.1039/D3NR06212K.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D3NR06212K"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38869491"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale&amp;title=Insight into the Transport of Ions from Salts of Moderated Solubility Through Nanochannels: Negative Incremental Resistance Assisted by Geometry&amp;author=G. Laucirica&amp;author=L. M. Hernández Parra&amp;author=A. L. Huamani&amp;author=M. F. Wagner&amp;author=A. G. Albesa&amp;volume=16&amp;publication_year=2024&amp;pages=12599-12610&amp;pmid=38869491&amp;doi=10.1039/D3NR06212K&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Laucirica G., Toimil-Molares M. E., Marmisollé W., Azzaroni O.. Unlocking Nanoprecipitation:
+a Pathway to High Reversibility in Nanofluidic Memristors. ACS Appl. Mater. Interfaces. 2024;16:58818–58826. doi: 10.1021/acsami.4c11522.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.4c11522"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39423295"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Unlocking Nanoprecipitation: a Pathway to High Reversibility in Nanofluidic Memristors&amp;author=G. Laucirica&amp;author=M. E. Toimil-Molares&amp;author=W. Marmisollé&amp;author=O. Azzaroni&amp;volume=16&amp;publication_year=2024&amp;pages=58818-58826&amp;pmid=39423295&amp;doi=10.1021/acsami.4c11522&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Yang R., Balogun Y., Ake S., Baram D., Brown W., Wang G.. Negative Differential
+Resistance in Conical Nanopore Iontronic Memristors. J. Am. Chem. Soc. 2024;146:13183–13190. doi: 10.1021/jacs.4c00922.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jacs.4c00922"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11099999"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38695449"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Negative Differential Resistance in Conical Nanopore Iontronic Memristors&amp;author=R. Yang&amp;author=Y. Balogun&amp;author=S. Ake&amp;author=D. Baram&amp;author=W. Brown&amp;volume=146&amp;publication_year=2024&amp;pages=13183-13190&amp;pmid=38695449&amp;doi=10.1021/jacs.4c00922&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Portillo S., Manzanares J. A., Ramirez P., Bisquert J., Mafe S., Cervera J.. pH-Dependent Effects in Nanofluidic Memristors. J. Phys. Chem. Lett. 2024;15:7793–7798. doi: 10.1021/acs.jpclett.4c01610.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.4c01610"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11299186"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39049562"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=pH-Dependent Effects in Nanofluidic Memristors&amp;author=S. Portillo&amp;author=J. A. Manzanares&amp;author=P. Ramirez&amp;author=J. Bisquert&amp;author=S. Mafe&amp;volume=15&amp;publication_year=2024&amp;pages=7793-7798&amp;pmid=39049562&amp;doi=10.1021/acs.jpclett.4c01610&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Gomez V., Ramirez P., Cervera J., Ali M., Nasir S., Ensinger W., Mafe S.. Concatenated Logic
+Functions Using
+Nanofluidic Diodes with All-Electrical Inputs and Outputs. Electrochem. Commun. 2018;88:52–56. doi: 10.1016/j.elecom.2018.01.016.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.elecom.2018.01.016"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Electrochem. Commun.&amp;title=Concatenated Logic Functions Using Nanofluidic Diodes with All-Electrical Inputs and Outputs&amp;author=V. Gomez&amp;author=P. Ramirez&amp;author=J. Cervera&amp;author=M. Ali&amp;author=S. Nasir&amp;volume=88&amp;publication_year=2018&amp;pages=52-56&amp;doi=10.1016/j.elecom.2018.01.016&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Hou Y., Ling Y., Wang Y., Wang M., Chen Y., Li X., Hou X.. Learning from the Brain: Bioinspired Nanofluidics. J. Phys. Chem. Lett. 2023;14:2891–2900. doi: 10.1021/acs.jpclett.2c03930.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.2c03930"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36927003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=Learning from the Brain: Bioinspired Nanofluidics&amp;author=Y. Hou&amp;author=Y. Ling&amp;author=Y. Wang&amp;author=M. Wang&amp;author=Y. Chen&amp;volume=14&amp;publication_year=2023&amp;pages=2891-2900&amp;pmid=36927003&amp;doi=10.1021/acs.jpclett.2c03930&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Kamsma T. M., Boon W., ter Rele Q. T., Spitoni C., van Roij R.. Iontronic
+Neuromorphic Signaling with Conical Microfluidic Memristors. Phys. Rev. Lett. 2023;130:268421.  doi: 10.1103/PhysRevLett.130.268401.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevLett.130.268401"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37450821"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. Lett.&amp;title=Iontronic Neuromorphic Signaling with Conical Microfluidic Memristors&amp;author=T. M. Kamsma&amp;author=W. Boon&amp;author=Q. T. ter Rele&amp;author=C. Spitoni&amp;author=R. van Roij&amp;volume=130&amp;publication_year=2023&amp;pages=268421&amp;pmid=37450821&amp;doi=10.1103/PhysRevLett.130.268401&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Kamsma T. M., Rossing E. A., Spitoni C., van Roij R.. Advanced Iontronic
+Spiking Modes with Multiscale Diffusive Dynamics in a Fluidic Circuit. Neuromorph. Comput. Eng. 2024;4:024003.  doi: 10.1088/2634-4386/ad40ca.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/2634-4386/ad40ca"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuromorph. Comput. Eng.&amp;title=Advanced Iontronic Spiking Modes with Multiscale Diffusive Dynamics in a Fluidic Circuit&amp;author=T. M. Kamsma&amp;author=E. A. Rossing&amp;author=C. Spitoni&amp;author=R. van Roij&amp;volume=4&amp;publication_year=2024&amp;pages=024003&amp;doi=10.1088/2634-4386/ad40ca&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Ali M., Ramirez P., Nasir S., Cervera J., Mafe S., Ensinger W.. Ionic Circuitry with Nanofluidic Diodes. Soft Matter. 2019;15:9682–9689. doi: 10.1039/C9SM01654F.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C9SM01654F"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31720668"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Soft Matter&amp;title=Ionic Circuitry with Nanofluidic Diodes&amp;author=M. Ali&amp;author=P. Ramirez&amp;author=S. Nasir&amp;author=J. Cervera&amp;author=S. Mafe&amp;volume=15&amp;publication_year=2019&amp;pages=9682-9689&amp;pmid=31720668&amp;doi=10.1039/C9SM01654F&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Sabbagh B., Fraiman N., Fish A., Yossifon G.. Designing with Iontronic
+Logic Gates-From a Single Polyelectrolyte Diode to an Integrated Ionic
+Circuit. ACS Appl. Mater. Interfaces. 2023;15:23361–23370. doi: 10.1021/acsami.3c00062.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.3c00062"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10197067"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37068481"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Designing with Iontronic Logic Gates-From a Single Polyelectrolyte Diode to an Integrated Ionic Circuit&amp;author=B. Sabbagh&amp;author=N. Fraiman&amp;author=A. Fish&amp;author=G. Yossifon&amp;volume=15&amp;publication_year=2023&amp;pages=23361-23370&amp;pmid=37068481&amp;doi=10.1021/acsami.3c00062&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Bisquert J.. Hysteresis,
+Rectification, and Relaxation Times of Nanofluidic Pores for Neuromorphic
+Circuit Applications. Adv. Physics Res. 2024;3:2400029.  doi: 10.1002/apxr.202400029.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/apxr.202400029"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Physics Res.&amp;title=Hysteresis, Rectification, and Relaxation Times of Nanofluidic Pores for Neuromorphic Circuit Applications&amp;author=J. Bisquert&amp;volume=3&amp;publication_year=2024&amp;pages=2400029&amp;doi=10.1002/apxr.202400029&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Cervera J., Portillo S., Ramirez P., Mafe S.. Modeling of Memory
+Effects in Nanofluidic Diodes. Phys. Fluids. 2024;36:047129.  doi: 10.1063/5.0204219.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0204219"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Fluids&amp;title=Modeling of Memory Effects in Nanofluidic Diodes&amp;author=J. Cervera&amp;author=S. Portillo&amp;author=P. Ramirez&amp;author=S. Mafe&amp;volume=36&amp;publication_year=2024&amp;pages=047129&amp;doi=10.1063/5.0204219&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Tseng S., Lin S. C., Lin C. Y., Hsu J. P.. Influences of Cone
+Angle and Surface Charge Density on the Ion Current Rectification
+Behavior of a Conical Nanopore. J. Phys. Chem.
+C. 2016;120:25620. doi: 10.1021/acs.jpcc.6b08588.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcc.6b08588"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=Influences of Cone Angle and Surface Charge Density on the Ion Current Rectification Behavior of a Conical Nanopore&amp;author=S. Tseng&amp;author=S. C. Lin&amp;author=C. Y. Lin&amp;author=J. P. Hsu&amp;volume=120&amp;publication_year=2016&amp;pages=25620&amp;doi=10.1021/acs.jpcc.6b08588&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Paul A., Aluru N. R.. Nanoscale Electrohydrodynamic
+Ion Transport: Influences
+of Channel Geometry and Polarization-Induced Surface Charges. Phys. Rev. E. 2024;109:025105.  doi: 10.1103/PhysRevE.109.025105.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevE.109.025105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38491612"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. E&amp;title=Nanoscale Electrohydrodynamic Ion Transport: Influences of Channel Geometry and Polarization-Induced Surface Charges&amp;author=A. Paul&amp;author=N. R. Aluru&amp;volume=109&amp;publication_year=2024&amp;pages=025105&amp;pmid=38491612&amp;doi=10.1103/PhysRevE.109.025105&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Duleba D., Johnson R. P.. Sensing with Ion Current Rectifying
+Solid-State Nanopores. Curr. Opin. Electrochem. 2022;34:100989.  doi: 10.1016/j.coelec.2022.100989.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.coelec.2022.100989"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Electrochem.&amp;title=Sensing with Ion Current Rectifying Solid-State Nanopores&amp;author=D. Duleba&amp;author=R. P. Johnson&amp;volume=34&amp;publication_year=2022&amp;pages=100989&amp;doi=10.1016/j.coelec.2022.100989&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Lv H., Zhang Y.. Molecular Dynamics
+Simulation of a Nanofluidic Memristor Based on
+Deoxyribonucleic Acid Origami Deformation Emulates Synaptic Functions. Phys. Fluids. 2025;37:082064.  doi: 10.1063/5.0281901.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0281901"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Fluids&amp;title=Molecular Dynamics Simulation of a Nanofluidic Memristor Based on Deoxyribonucleic Acid Origami Deformation Emulates Synaptic Functions&amp;author=H. Lv&amp;author=Y. Zhang&amp;volume=37&amp;publication_year=2025&amp;pages=082064&amp;doi=10.1063/5.0281901&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Apel P. Y., Korchev Y. E., Siwy Z., Spohr R., Yoshida M.. Diode-like
+Single-Ion Track Membrane Prepared by Electro-Stopping. Nucl. Instrum. Methods Phys. Res. Sect. B. 2001;184:337–346. doi: 10.1016/S0168-583X(01)00722-4.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0168-583X(01)00722-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nucl. Instrum. Methods Phys. Res. Sect. B&amp;title=Diode-like Single-Ion Track Membrane Prepared by Electro-Stopping&amp;author=P. Y. Apel&amp;author=Y. E. Korchev&amp;author=Z. Siwy&amp;author=R. Spohr&amp;author=M. Yoshida&amp;volume=184&amp;publication_year=2001&amp;pages=337-346&amp;doi=10.1016/S0168-583X(01)00722-4&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Ramirez P., Garcia-Morales V., Gomez V., Ali M., Nasir S., Ensinger W., Mafe S.. Hybrid Circuits with Nanofluidic
+Diodes and Load Capacitors. Phys. Rev. Appl. 2017;7:064035.  doi: 10.1103/PhysRevApplied.7.064035.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevApplied.7.064035"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. Appl.&amp;title=Hybrid Circuits with Nanofluidic Diodes and Load Capacitors&amp;author=P. Ramirez&amp;author=V. Garcia-Morales&amp;author=V. Gomez&amp;author=M. Ali&amp;author=S. Nasir&amp;volume=7&amp;publication_year=2017&amp;pages=064035&amp;doi=10.1103/PhysRevApplied.7.064035&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Riza
+Putra B., Carta M., Malpass-Evans R., McKeown N. B., Marken F.. Potassium cation Induced Ionic Diode
+Blocking for a Polymer of Intrinsic Microporosity l Nafion “Heterojunction”
+on a Microhole Substrate. Electrochim. Acta. 2017;258:807–813. doi: 10.1016/j.electacta.2017.11.130.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.electacta.2017.11.130"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Electrochim. Acta&amp;title=Potassium cation Induced Ionic Diode Blocking for a Polymer of Intrinsic Microporosity l Nafion “Heterojunction” on a Microhole Substrate&amp;author=B. Riza Putra&amp;author=M. Carta&amp;author=R. Malpass-Evans&amp;author=N. B. McKeown&amp;author=F. Marken&amp;volume=258&amp;publication_year=2017&amp;pages=807-813&amp;doi=10.1016/j.electacta.2017.11.130&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Aguilella-Arzo M., Cervera J., Ramirez P., Mafe S.. Blocking of an Ion
+Channel by a Highly Charged Drug: Modeling the Effects of Applied
+Voltage, Electrolyte Concentration, and Drug Concentration. Phys. Rev. E. 2006;73:041914.  doi: 10.1103/PhysRevE.73.041914.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevE.73.041914"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16711843"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. E&amp;title=Blocking of an Ion Channel by a Highly Charged Drug: Modeling the Effects of Applied Voltage, Electrolyte Concentration, and Drug Concentration&amp;author=M. Aguilella-Arzo&amp;author=J. Cervera&amp;author=P. Ramirez&amp;author=S. Mafe&amp;volume=73&amp;publication_year=2006&amp;pages=041914&amp;pmid=16711843&amp;doi=10.1103/PhysRevE.73.041914&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Manzanares J. A., Cervera J., Mafé S.. Processing
+Weak Electrical Signals
+with Threshold-Potential Nanostructures Showing a High Variability. Appl. Phys. Lett. 2011;99:153703.  doi: 10.1063/1.3650712.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.3650712"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Processing Weak Electrical Signals with Threshold-Potential Nanostructures Showing a High Variability&amp;author=J. A. Manzanares&amp;author=J. Cervera&amp;author=S. Mafé&amp;volume=99&amp;publication_year=2011&amp;pages=153703&amp;doi=10.1063/1.3650712&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Cervera J., Claver J. M., Mafe S.. Individual Variability and Average
+Reliability in Parallel Networks of Heterogeneous Biological and Artificial
+Nanostructures. IEEE Trans. Nanotechnol. 2013;12:1198–1205. doi: 10.1109/TNANO.2013.2283871.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1109/TNANO.2013.2283871"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEEE Trans. Nanotechnol.&amp;title=Individual Variability and Average Reliability in Parallel Networks of Heterogeneous Biological and Artificial Nanostructures&amp;author=J. Cervera&amp;author=J. M. Claver&amp;author=S. Mafe&amp;volume=12&amp;publication_year=2013&amp;pages=1198-1205&amp;doi=10.1109/TNANO.2013.2283871&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Cervera J., Levin M., Mafe S.. Bioelectricity
+of Non-Excitable Cells
+and Multicellular Pattern Memories: Biophysical Modeling. Phys. Rep. 2023;1004:1–31. doi: 10.1016/j.physrep.2022.12.003.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.physrep.2022.12.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rep.&amp;title=Bioelectricity of Non-Excitable Cells and Multicellular Pattern Memories: Biophysical Modeling&amp;author=J. Cervera&amp;author=M. Levin&amp;author=S. Mafe&amp;volume=1004&amp;publication_year=2023&amp;pages=1-31&amp;doi=10.1016/j.physrep.2022.12.003&amp;"/></mixed-citation></ref><ref id="ref51"><mixed-citation id="cit51"><named-content content-type="citation-string">Ramirez P., Manzanares J. A., Cervera J., Gomez V., Ali M., Pause I., Ensinger W., Mafe S.. Nanopore Charge Inversion
+and Current-Voltage Curves in Mixtures of Asymmetric Electrolytes. J. Membr. Sci. 2018;563:633–642. doi: 10.1016/j.memsci.2018.06.032.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.memsci.2018.06.032"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Membr. Sci.&amp;title=Nanopore Charge Inversion and Current-Voltage Curves in Mixtures of Asymmetric Electrolytes&amp;author=P. Ramirez&amp;author=J. A. Manzanares&amp;author=J. Cervera&amp;author=V. Gomez&amp;author=M. Ali&amp;volume=563&amp;publication_year=2018&amp;pages=633-642&amp;doi=10.1016/j.memsci.2018.06.032&amp;"/></mixed-citation></ref><ref id="ref52"><mixed-citation id="cit52"><named-content content-type="citation-string">Liu Z., Ma L., Zhang H., Zhuang J., Man J., Siwy Z. S., Qiu Y.. Dynamic Response of Ionic Current
+in Conical Nanopores. ACS Appl. Mater. Interfaces. 2024;16:30496–30505. doi: 10.1021/acsami.4c02078.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.4c02078"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38830306"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Dynamic Response of Ionic Current in Conical Nanopores&amp;author=Z. Liu&amp;author=L. Ma&amp;author=H. Zhang&amp;author=J. Zhuang&amp;author=J. Man&amp;volume=16&amp;publication_year=2024&amp;pages=30496-30505&amp;pmid=38830306&amp;doi=10.1021/acsami.4c02078&amp;"/></mixed-citation></ref><ref id="ref53"><mixed-citation id="cit53"><named-content content-type="citation-string">Ramirez P., Cervera J., Gomez V., Ali M., Nasir S., Ensinger W., Mafe S.. Membrane Potential
+of Single Asymmetric
+Nanopores: Divalent Cations and Salt Mixtures. J. Membr. Sci. 2019;573:579–587. doi: 10.1016/j.memsci.2018.12.043.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.memsci.2018.12.043"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Membr. Sci.&amp;title=Membrane Potential of Single Asymmetric Nanopores: Divalent Cations and Salt Mixtures&amp;author=P. Ramirez&amp;author=J. Cervera&amp;author=V. Gomez&amp;author=M. Ali&amp;author=S. Nasir&amp;volume=573&amp;publication_year=2019&amp;pages=579-587&amp;doi=10.1016/j.memsci.2018.12.043&amp;"/></mixed-citation></ref><ref id="ref54"><mixed-citation id="cit54"><named-content content-type="citation-string">Ma T., Janot J.-M., Balme S.. Track-etched nanopore/membrane: from
+fundamental to applications. Small Methods. 2020;4:2000366.  doi: 10.1002/smtd.202000366.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smtd.202000366"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small Methods&amp;title=Track-etched nanopore/membrane: from fundamental to applications&amp;author=T. Ma&amp;author=J.-M. Janot&amp;author=S. Balme&amp;volume=4&amp;publication_year=2020&amp;pages=2000366&amp;doi=10.1002/smtd.202000366&amp;"/></mixed-citation></ref><ref id="ref55"><mixed-citation id="cit55"><named-content content-type="citation-string">Baldelli M., Di Muccio G., Viola F., Giacomello A., Cecconi F., Balme S., Chinappi M.. Performance of Single
+Nanopore and Multi-Pore Membranes for Blue Energy. ChemPhysChem. 2024;25:e202400395.  doi: 10.1002/cphc.202400395.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cphc.202400395"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39161129"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ChemPhysChem&amp;title=Performance of Single Nanopore and Multi-Pore Membranes for Blue Energy&amp;author=M. Baldelli&amp;author=G. Di Muccio&amp;author=F. Viola&amp;author=A. Giacomello&amp;author=F. Cecconi&amp;volume=25&amp;publication_year=2024&amp;pages=e202400395&amp;pmid=39161129&amp;doi=10.1002/cphc.202400395&amp;"/></mixed-citation></ref><ref id="ref56"><mixed-citation id="cit56"><named-content content-type="citation-string">
+
+Struharik, J. R.
+
+Implementing
+decision trees in hardware. Proceedings of
+the 2011 IEEE 9th International Symposium on Intelligent Systems and
+Informatics; Subotica, Serbia, Sept 8–10, 2011; pp 41–46.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proceedings of the 2011 IEEE 9th International Symposium on Intelligent Systems and Informatics&amp;title=Implementing decision trees in hardware&amp;publication_year=2011&amp;pages=41-46&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adda93_" xml:lang="en" sec-type="data-availability-statement" disp-level="2"><title>Data Availability Statement</title><p>Data will be made available
+under reasonable request.</p></sec></sec></body></article>

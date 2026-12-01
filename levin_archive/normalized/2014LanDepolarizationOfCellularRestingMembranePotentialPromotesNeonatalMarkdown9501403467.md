@@ -3,7 +3,7 @@ title: "Depolarization of Cellular Resting Membrane Potential Promotes Neonatal 
 year: "2014"
 doi: "10.1007/s12195-014-0346-7"
 source_format: "markdown"
-source_path: "levin_archive\papers\2014LanDepolarizationOfCellularRestingMembranePotentialPromot.md"
+source_path: "levin_archive/papers/2014LanDepolarizationOfCellularRestingMembranePotentialPromot.md"
 quality: "ok"
 quality_reasons: ""
 ---

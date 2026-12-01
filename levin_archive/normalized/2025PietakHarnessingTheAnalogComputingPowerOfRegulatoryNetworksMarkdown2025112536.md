@@ -3,7 +3,7 @@ title: "Harnessing the analog computing power of regulatory networks with the Re
 year: "2025"
 doi: "10.1016/j.isci.2025.112536"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025PietakHarnessingTheAnalogComputingPowerOfRegulatoryNetworks.md"
+source_path: "levin_archive/papers/2025PietakHarnessingTheAnalogComputingPowerOfRegulatoryNetworks.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Aging as a loss of morphostatic information: a developmental bioelectric
 year: "2024"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2024PioLopezAgingAsALossOfMorphostaticInformationA.pdf"
+source_path: "levin_archive/papers/2024PioLopezAgingAsALossOfMorphostaticInformationA.pdf"
 pages: 52
 content_suspect: false
 quality: "ok"

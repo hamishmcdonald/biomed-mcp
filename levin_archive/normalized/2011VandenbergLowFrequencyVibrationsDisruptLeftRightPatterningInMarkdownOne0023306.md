@@ -1,13 +1,14 @@
 ---
-title: "Low frequency vibrations disrupt left-right patterning in the Xenopus embryo , PLoS One , 6(8): e23306"
+title: "Low Frequency Vibrations Disrupt Left-Right Patterning in the Xenopus Embryo"
 year: "2011"
 doi: "10.1371/journal.pone.0023306"
 source_format: "markdown"
-source_path: "levin_archive\papers\2011VandenbergLowFrequencyVibrationsDisruptLeftRightPatterningIn.md"
+source_path: "levin_archive/papers/2011VandenbergLowFrequencyVibrationsDisruptLeftRightPatterningIn.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Low frequency vibrations disrupt left-right patterning in the Xenopus embryo , PLoS One , 6(8): e23306
+
+# Low Frequency Vibrations Disrupt Left-Right Patterning in the Xenopus Embryo
 
 ## Abstract
 
@@ -15,7 +16,7 @@ The development of consistent left-right (LR) asymmetry across phyla is a fascin
 
 Citation: Vandenberg LN, Pennarola BW, Levin M 2011 Low Frequency Vibrations Disrupt Left-Right Patterning in the Xenopus Embryo. PLoS ONE 6(8):
  e23306.
-
+ 
  {{cite key="10.1371/journal.pone.0023306" doi="10.1371/journal.pone.0023306" text="10.1371/journal.pone.0023306"}}
 
 Editor: Gert Jan C. Veenstra, Radboud University Nijmegen, The Netherlands
@@ -46,6 +47,10 @@ We hypothesized that physical perturbations via low frequency vibrations would d
 
 Previous studies have shown that pharmacological reagents that affect different components of the cytoskeleton can induce laterality defects in Xenopus embryos [34] , [37] , even when the cytoskeleton is targeted prior to the first cleavage [31] . In other systems, particularly in vitro culture of human cells, physical vibrations have been linked to alterations in the cytoskeleton [54] . To address whether vibration could affect LR asymmetry, we used a speaker driven by a digital signal generator to vibrate embryos (covering the range of 7 Hz to 200 Hz) from the 1 cell stage through neurulation (typically to stage 19, an overnight period) ( Figure 1A ). Scoring the position of the heart, stomach, and gall bladder at stage 45, we observed that several of these frequencies specifically induced heterotaxia (an independent assortment of individual organ inversions) in a significant proportion of exposed embryos ( Figure 1B–C ). Low frequencies were the most effective of the vibrations we tested. Inversion of the stomach was determined only by the direction of gut looping, but we also noted that other defects in gut coiling were present in some treated embryos (less than 5% after vibration at 7 Hz, see Figure 1B , far right panel); we did not characterize these defects. While we only scored asymmetry in embryos with otherwise normal development ( Figure 1B , see dorsal images), vibration at 15 Hz also induced neural tube defects and was significantly more toxic than the other frequencies examined (data not shown); thus, for the remainder of our analyses, we focused our efforts on 7 Hz vibration because it was effective at disrupting the LR axis but produced few other defects.
 
+- PNG larger image
+
+- TIFF original image
+
 A) A simple experimental device was produced from a Gwinstek GFG-8216A function generator (right) attached to a 4-inch Sony speaker (left). A petri dish, with the appropriate solution containing embryos, was placed on top of the speaker at various stages. B) Ventral views (V) showing organ position and dorsal views (D) showing normal dorsoanterior development in tadpoles with wildtype situs, heterotaxia, and situs inversus. In all panels of ventral views, the red arrowhead indicates the apex of the heart, yellow indicates the stomach, and green indicates the gall bladder. For wildtype organ situs, the apex of the heart loop is located on the animal's right side, the stomach coils to the animal's left, and the gall bladder is positioned on the animal's right. The heterotaxic tadpole shown here has an inverted heart, but normal position of the stomach and gall bladder. There are seven combinations of position of the three scored organs that are each examples of heterotaxia, including situs inversus , where all three organs are inverted. The right-most panel also shows an animal with heterotaxia, with an inverted stomach and gut, but normal position of the heart. Note that the coiling of the stomach is also abnormal, a phenotype observed in a minority of vibrated embryos (<5% at 7 Hz). C) Quantification of heterotaxia in embryos vibrated at different frequencies from 1 cell through st. 19 of development. 7 Hz and 15 Hz were the most effective at randomizing the LR axis, but 15 Hz vibration also produced other developmental abnormalities in a large subset of embryos (not shown); therefore, 7 Hz was selected for additional study. Numbers on bar graphs indicate sample sizes from a combination of two or more replicate studies. * p<0.01, but not biologically relevant because heterotaxia rates were below 10%, the minimal meaningful difference. ** p<0.001, χ 2 test.
 
 A) A simple experimental device was produced from a Gwinstek GFG-8216A function generator (right) attached to a 4-inch Sony speaker (left). A petri dish, with the appropriate solution containing embryos, was placed on top of the speaker at various stages. B) Ventral views (V) showing organ position and dorsal views (D) showing normal dorsoanterior development in tadpoles with wildtype situs, heterotaxia, and situs inversus. In all panels of ventral views, the red arrowhead indicates the apex of the heart, yellow indicates the stomach, and green indicates the gall bladder. For wildtype organ situs, the apex of the heart loop is located on the animal's right side, the stomach coils to the animal's left, and the gall bladder is positioned on the animal's right. The heterotaxic tadpole shown here has an inverted heart, but normal position of the stomach and gall bladder. There are seven combinations of position of the three scored organs that are each examples of heterotaxia, including situs inversus , where all three organs are inverted. The right-most panel also shows an animal with heterotaxia, with an inverted stomach and gut, but normal position of the heart. Note that the coiling of the stomach is also abnormal, a phenotype observed in a minority of vibrated embryos (<5% at 7 Hz). C) Quantification of heterotaxia in embryos vibrated at different frequencies from 1 cell through st. 19 of development. 7 Hz and 15 Hz were the most effective at randomizing the LR axis, but 15 Hz vibration also produced other developmental abnormalities in a large subset of embryos (not shown); therefore, 7 Hz was selected for additional study. Numbers on bar graphs indicate sample sizes from a combination of two or more replicate studies. * p<0.01, but not biologically relevant because heterotaxia rates were below 10%, the minimal meaningful difference. ** p<0.001, χ 2 test.
@@ -57,6 +62,10 @@ Because speakers produce electromagnetic fields (EMFs) in addition to physical v
 ### Stage-specific vibration exposure implicates two periods of sensitivity
 
 To identify specific stages at which developmental mechanisms might be sensitive to mechanical disruption of LR patterning, we vibrated embryos at 7 Hz for different periods of time, starting and ending at different developmental stages. We observed that vibration from 1 cell to st. 19 was most effective at disrupting the LR axis ( Figure 2 , black arrow). Strikingly, initiating vibration just 60 minutes later (at the 2-cell stage) reduced the incidence of heterotaxia by approximately 33% ( Figure 2 , blue arrow). This result suggests that the period encompassing the first cleavage is especially sensitive to vibration. Importantly, vibration from the 1 cell to 2 cell stage alone did not randomize LR patterning, suggesting that vibration during this period is necessary, but not sufficient, for maximum disruption of the LR axis.
+
+- PNG larger image
+
+- TIFF original image
 
 When embryos were vibrated at 7 Hz during different periods of development, striking differences in the rate of heterotaxia were observed. Most effective were vibrations that started at 1 cell and went through mid-gastrula (st. 10.5) or neurula stages (st. 19, see black arrow). Somewhat less effective were vibrations starting just a short time later, at the 2 cell stage (blue arrow). Finally, vibrations that included a second period of time, around st. 6, were able to disrupt left-right patterning, but to a lesser degree (see yellow arrow, for example). For all groups, a red line indicates significant differences from non-vibrated controls (χ 2 test, p<0.01) and heterotaxia rates above the minimal meaningful difference of 10%. A green line indicates that the treatment either was not significantly different from controls or was below the minimal meaningful difference of 10% heterotaxia. All lines are the summed data from two or more replicate studies.
 
@@ -70,6 +79,10 @@ Vibrations for various other durations revealed a second possible period that wa
 
 Our results clearly implicated an effect of vibration during the first cell cycle; groups of embryos vibrated from 1 cell through neurula stages were more affected than those vibrated from the 2 cell stage ( Figure 2 ). However, vibration from the 1 cell to 2 cell stage was not by itself sufficient to alter LR patterning. To determine if this early period of vibration would have additive effects on a second discrete period of vibration, we vibrated embryos from 1 cell to 2 cell, removed them from vibration, and then resumed vibration at later periods for various developmental windows. For many vibration periods, adding an early vibration during the first cell cleavage enhanced the effect of later vibrations ( Figure 3 ). The most striking example was observed in embryos vibrated from st. 6 through neurulation; embryos vibrated during this period alone had a rate of 11.5% heterotaxia. Adding in an early vibration from 1 cell to 2 cell increased the incidence of heterotaxia obtained from this treatment to 42%. From these results, we conclude that there are two main periods of sensitivity to low frequency vibrations, and that treatments including both periods of sensitivity have additive effects.
 
+- PNG larger image
+
+- TIFF original image
+
 One set of embryos was vibrated for a select period of time later in development (white bars). A second set was vibrated from 1 cell to 2 cell, allowed to rest in a vibration-free environment, and then re-vibrated for the same select period of time later in development (black bars). In all cases, adding vibrations from 1 cell to 2 cell increased the incidence of heterotaxia observed at st. 45. Vibrations from 1 cell to 2 cell without a later period of vibration were not significantly different from untreated controls (not shown here, see Figure 2 ). For statistical comparison, the actual numbers of embryos from two or more replicate studies with wildtype versus heterotaxic situs were compared for single late vibrations and the two paired vibrations (χ 2 test, *p<0.05, **p<0.001).
 
 One set of embryos was vibrated for a select period of time later in development (white bars). A second set was vibrated from 1 cell to 2 cell, allowed to rest in a vibration-free environment, and then re-vibrated for the same select period of time later in development (black bars). In all cases, adding vibrations from 1 cell to 2 cell increased the incidence of heterotaxia observed at st. 45. Vibrations from 1 cell to 2 cell without a later period of vibration were not significantly different from untreated controls (not shown here, see Figure 2 ). For statistical comparison, the actual numbers of embryos from two or more replicate studies with wildtype versus heterotaxic situs were compared for single late vibrations and the two paired vibrations (χ 2 test, *p<0.05, **p<0.001).
@@ -80,6 +93,10 @@ One set of embryos was vibrated for a select period of time later in development
 
 In Xenopus and other model species, there are well-characterized genes with asymmetric expression that are upstream of the asymmetric morphogenesis and position of the heart and visceral organs. We next asked whether vibrations disrupted the most widely conserved asymmetric gene, Nodal (Xnr-1). Xnr-1 is normally expressed only on the left side of the embryo at approximately stage 20 [64] . Vibrations starting at 1 cell, 2 cell, 4 cell or st. 6 and continuing through neurulation all significantly disrupted Xnr-1 localization ( Figure 4 ). Mislocalization of Xnr-1 was observed in 49–59% of the vibrated embryos, depending on the period of treatment. Vibration from st. 8 through neurulation did not significantly affect Xnr-1 localization ( Figure 4 ); consistently, this same treatment also did not significantly affect organ situs. From these results, we conclude that the LR orientation mechanisms disrupted by low frequency vibrations feed into the well-conserved transcriptional cascades regulating organ situs [65] , [66] , and function upstream of asymmetric Xnr-1 expression.
 
+- PNG larger image
+
+- TIFF original image
+
 A) Control and vibrated embryos were examined at approximately st. 22 for the localization of Xnr-1 mRNA. All embryos were classified as having correct, left-sided expression (i), or incorrect right-sided (ii), bilateral (iii) or absent (iv) expression. Green arrows indicate correct expression, red indicate incorrect expression, and white indicate absent expression. All embryos are positioned with the anterior upward and the left (L) and right (R) sides are indicated. B) Quantification of incorrect Xnr-1 localization in control and vibrated embryos. When vibrations started at 1 cell, 2 cell, 4 cell or st. 6, there was a significant increase in incorrect Xnr-1 expression compared to controls (χ 2 test, *p<<0.001). Vibrations starting at st. 8 were not statistically different from untreated controls.
 
 A) Control and vibrated embryos were examined at approximately st. 22 for the localization of Xnr-1 mRNA. All embryos were classified as having correct, left-sided expression (i), or incorrect right-sided (ii), bilateral (iii) or absent (iv) expression. Green arrows indicate correct expression, red indicate incorrect expression, and white indicate absent expression. All embryos are positioned with the anterior upward and the left (L) and right (R) sides are indicated. B) Quantification of incorrect Xnr-1 localization in control and vibrated embryos. When vibrations started at 1 cell, 2 cell, 4 cell or st. 6, there was a significant increase in incorrect Xnr-1 expression compared to controls (χ 2 test, *p<<0.001). Vibrations starting at st. 8 were not statistically different from untreated controls.
@@ -89,6 +106,10 @@ A) Control and vibrated embryos were examined at approximately st. 22 for the lo
 ### Different periods of vibration produce variable “signatures” of inverted organs
 
 We next analyzed the detailed distribution of different combinations of the three organ positions among each treatment (7 possible outcomes in all). We observed that embryos exposed to low frequency vibrations from 1 cell to st. 19 had a large proportion of the affected embryos developing situs inversus rather than discordant heterotaxia ( Figure 1B ). If each of the three organs independently assumes a right or left position in a truly random manner, each combination of the 7 possible organ distributions is expected to occur 14.3% of the time. To determine whether the timing of vibration exposure affected the distribution of heterotaxia phenotypes, we graphed the affected embryos on a ternary plot [67] , where one axis defined the % of affected embryos with single organ inversions (expected value for random placement = 14.3%×3 = 42.9%), the second axis defined the % of affected embryos with double organ inversions (expected value for random placement = 14.3%×3 = 42.9%), and the third axis defined the % of affected embryos with all organs inverted (situs inversus, expected value = 14.3%). Using this graph, we observed that distinct windows during which embryos were vibrated produced unique “signatures” on the ternary plots. Embryos vibrated from 1 cell to st. 19 had a higher percentage of affected embryos with situs inversus ( Figure 5A , blue), whereas embryos vibrated from 2 cell or 4 cell through neurulation had significantly less situs inversus and more single organ inversions ( Figure 5A , red). Contrasting further, embryos vibrated from st. 6 through st. 19 had even fewer affected embryos with situs inversus, and more with single organ inversions ( Figure 5A , violet). In all 4 vibration groups examined, there was relatively little change in the percentage of affected embryos with double organ inversions. From these results, we conclude that the timing of vibration significantly and specifically affects the signature of affected organs, with the greatest differences due to changes in the ratios of heterotaxic embryos with one versus three organ inversions.
+
+- PNG larger image
+
+- TIFF original image
 
 All heterotaxic embryos were compiled by treatment and graphed on a ternary plot where one axis represents the % of embryos with single organ inversions, the second axis represents the % of embryos with two (double) organ inversions, and the third axis represent the % of embryos with situs inversus (all three organs inverted.) Data is graphed so a single point represents each treatment, surrounded by an oval that illustrates the 95% confidence interval (CI); when the ovals do not overlap, the groups are significantly different from each other [67] . A) Unique signatures of embryos vibrated from 1 cell to st. 19 (blue), 2 cell to st. 19 (red), 4 cell to st. 19 (green) or st. 6 to st. 19 (violet) demonstrate that the period of vibration significantly affects the organ inversions observed. Most striking are the differences in the incidence of situs inversus, which is highest in embryos vibrated from 1 cell to st. 19 and lowest in embryos vibrated from st. 6 to st. 19. B) Signatures of affected organs are very similar in heterotaxic embryos from groups treated with chemicals and molecular constructs targeting H + pumps (yellow), K + channels (blue), gap junctional communication (GJC, green), the cytoskeleton (red), and the LR signaling molecule serotonin (5HT, purple). For a complete list of the reagents used, see Supplemental Table 2. C) The ion flux data shown in panel B was combined and statistically collapsed to produce a datapoint that represents all ion flux-related treatments (black dots, inside the violet circle). This was compared to the signatures obtained from the vibration protocols (panel A). The ion flux data thus overlaps with the signatures obtained from vibrations occurring from st. 6 through neurulation (violet).
 
@@ -103,6 +124,10 @@ The vibration periods that are most effective at randomizing the LR axis overlap
 From these data, we conclude that the “signature” of inverted organs obtained from vibration of embryos is unique to the developmental window when vibration occurred. Vibrations starting at 1 cell are clearly different from other treatments – including vibrations that started later in development and chemicals targeting the ion flux pathway – because they induce large amounts of situs inversus. Because individuals with situs inversus maintain LR asymmetry but orient their LR axes randomly compared to the other two axes, these results may suggest that early vibrations uncouple a mechanism that is needed to orient the LR axis with the other axes; in contrast, later vibrations disrupt the concordance of organs similar to reagents that affect the ion flux pathway.
 
 Previous studies have implicated the cytoskeleton in early asymmetries apparent in Xenopus embryos, and functional studies have shown that early alterations in either microtubules or the actin cytoskeleton can induce heterotaxia [31] , [33] , [34] . Because vibration has been shown to affect the cytoskeleton of cells [53] , [54] , we first performed epistasis experiments to determine whether vibration was affecting the same pathway as nocodazole, which interferes with microtubule polymerization. Embryos that were treated with both nocodazole and also vibrated from 1 cell to stage 12 had no overall increase in the incidence of heterotaxia (were not additive) ( Figure 6A ). From these results, we conclude that vibration is likely affecting the same LR pathway components as does the cytoskeletal drug nocodazole, consistent with the effect of vibration on cytoskeletal organization in vitro .
+
+- PNG larger image
+
+- TIFF original image
 
 For epistasis experiments, embryos were vibrated, treated with a drug, or given a combination of these two treatments from 1 cell to st. 12, and organ laterality was assessed at st. 45. If the combination produced an additive effect, we concluded that these treatments were likely affecting different aspects of the left-right (LR) pathway; if the combination was not additive, we concluded that the treatments were likely targeting the same aspects of the LR pathway. A) Embryos were vibrated, treated with the microtubule disruptor nocodazole, or a combination of the two. No additive effects on heterotaxia rates were observed, therefore it is likely that vibrations target nocodazole-sensitive LR pathways. B) In contrast, embryos treated with lindane, a gap junction blocker, and vibration showed additive effects over each treatment alone. These results show that additive effects can be obtained, and indicate that vibrations are not likely to be targeting gap junctions. C) 1 cell embryos were injected in the central area of the animal pole with a mixture of two dyes, then vibrated or left untreated and examined 10 minutes later. In both treatments, the low molecular weight dye (10 kDa) spread throughout most of the embryo with the strongest concentration in the vegetal hemisphere. In controls, the high molecular weight dye (70 kDa) typically spread throughout the top third of the embryo, whereas the same dye remained localized much more strongly to a single point in the upper quadrant of animal pole in the vibrated embryo. Orientation of the embryos is indicated in the merged panels with a (animal) and v (vegetal). D) Sections were obtained from 1 cell embryos after 10 or 20 minutes of vibration, and time-matched unvibrated controls. The percentage of A/V sections containing TMR dye were calculated, giving a quantitative measure of how far the dye had spead laterally through the embryo. The data indicate that over time, the high molecular weight dye spread out laterally in control embryos, but in vibrated embryos, the dye spread to a lesser degree.
 
@@ -119,6 +144,10 @@ In the early cleavage stage Xenopus embryo, the cytoskeleton is required for the
 ### Vibration disrupts integrity of the epithelium in st. 6 Xenopus embryos
 
 Our initial examination of the effects of vibration during different developmental periods implicated a second period of sensitivity to vibration around st. 6 ( Figure 2 ). Previous studies indicate that this is a period where tight junction integrity is essential for LR asymmetry [40] , [41] . To determine whether vibration disrupts integrity of the normally impermeable epithelial barrier, we performed a biotin permeability assay on vibrated and control embryos. In this assay, a biotin molecule that was modified to have long spacer arms and a charged sulfo-group to prevent it from passing through normal tight junctions was used. This molecule covalently bonds with primary amine groups on the external surfaces of the cell unless tight junctions between cells are compromised [40] . In control embryos at st. 6, we observed that biotin was, as expected from the known pattern of tight junctions [79] , typically localized only to the surface of the embryo, with penetration limited to less than half the depth of the outer cell layer ( Figure 7 ). In contrast, embryos vibrated from 1 cell to st. 6 often showed localization of biotin several cell layers deep at st. 6 ( Figure 7 ). These results are consistent with a disruptive effect of vibration on epithelial integrity.
+
+- PNG larger image
+
+- TIFF original image
 
 A) Using a biotin permeability assay, we determined that epithelial integrity was maintained in control embryos such that the biotin signal was normally observed at the outer edges of the embryo, less than 1 cell depth (arrowheads). B) In vibrated embryos, the biotin signal was observed much farther into the embryo, with signal several cell layers deep (arrows).
 
@@ -139,6 +168,10 @@ Vibrations can disrupt both the cytoskeletal network and the organization of MTO
 While the effects of vibration during the first cleavage stage were expected, we were surprised to identify a second period of sensitivity to vibration, a window that overlaps stages 4–7 in the developing Xenopus embryo ( Figure 2 ). These developmental stages correspond to those where the embryo first displays the characteristics of an epithelium including the expression of tight junctions, desmosomes and apical-basal domains [82] , although tight junctions are expressed as early as the 4-cell stage (st. 3) [79] . Normal expression of the tight junction protein claudin by the early cleavage stage embryo is an important step in proper LR development {{cite key="Brizuela_et_al__2001" text="Brizuela et al., 2001"}}. Furthermore, it has been suggested that altered tight junction integrity can prevent the establishment of the electrophysical gradients that are needed for biased localization of the LR signaling molecule serotonin, thereby causing laterality problems [40] . Results from our epithelial permeability assay show that epithelial integrity is disrupted in vibrated embryos ( Figure 7 ), suggesting that vibrations during this period may alter aspects of the ion flux pathway.
 
 In support of this hypothesis, we examined the signature of affected organs in thousands of embryos treated with chemicals and molecular constructs that target different aspects of the ion flux pathway; these reagents produced remarkably similar signatures of affected organs ( Figure 5B ). While early vibrations, covering the first sensitive period, were significantly different from the embryos where ion flux parameters were affected, vibrations starting at stage 6 were indistinguishable from ion flux ( Figure 5C ). We thus propose a model explaining how these two periods of sensitivity to vibration could affect different parts of the LR pathway, but both contribute overall to problems with laterality ( Figure 8 ). We observed that vibrations starting at the 1-cell stage disrupt the orientation of the LR axis with respect to the anterior-posterior and dorsal-ventral axes, but maintain high levels of organ concordance. Thus, we propose that by altering an aspect of the chiral cytoskeleton (i.e. the MTOC), early vibrations produce mostly situs inversus. Alternatively, vibrations during the second period of sensitivity altered tight junction integrity, which does not affect alignment of the three axes, but disrupts the amplification and restriction of LR information. This disturbs the concordance of the organs, allowing each organ to make an independent decision about placement, and thus producing heterotaxic embryos.
+
+- PNG larger image
+
+- TIFF original image
 
 Early events involved in the patterning of the LR axis have been split into three basic steps [1] , [42] , [94] : breaking of symmetry, orientation of the axes, and amplification/restriction of LR signals. Targeting each of these steps is expected to produce different phenotypes: altered symmetry breaking leads to mirror-image left and right halves, i.e. isomerisms, a LR defect rarely if ever seen in Xenopus but often observed in mutant mice; altered orientation of the axes will produce a mixed population of wildtype and mirror-image individuals (with situs inversus ) because the LR axis is randomly oriented with respect to the anterior-posterior and dorsal-ventral axes; altered amplification/restriction of LR signals will cause each organ to make independent decisions, thus producing a population of heterotaxic individuals. Here, we show that early vibrations produce large amounts of situs inversus, therefore we propose that the effects of early vibrations on the cytoskeleton are responsible for the second step, proper orientation of the three axes. The effects of vibrations during the second period of sensitivity largely produce heterotaxia, thus we propose that the effects of vibration on tight junction integrity, part of the ion flux pathway, alters the third step in the pathway, the amplification/restriction of LR signals.
 
@@ -206,179 +239,531 @@ Conceived and designed the experiments: ML LNV. Performed the experiments: LNV B
 
 - 1. Levin M 2005 Left-right asymmetry in embryonic development: a comprehensive review. Mech Dev 122: 3–25. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 2. Speder P, Petzoldt AG, Suzanne M, Noselli S 2007 Strategies to establish left/right asymmetry in vertebrates and invertebrates. Current Opinion in Genetics & Development 17: 351–358. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 3. Casey B 1998 Two rights make a wrong: human left-right malformations. Human Molecular Genetics 7: 1565–1571. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 4. Casey B, Hackett BP 2000 Left-right axis malformations in man and mouse. Current Opinion in Genetics & Development 10: 257–261. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 5. Kosaki K, Casey B 1998 Genetics of human left-right axis malformations. Seminars in Cell & Developmental Biology 9: 89–99. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 6. Nonaka S, Tanaka Y, Okada Y, Takeda S, Harada A, et al. 1998 Randomization of left-right asymmetry due to loss of nodal cilia generating leftward flow of extraembryonic fluid in mice lacking KIF3B motor protein. Cell 95: 829–837. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 7. Supp DM, Brueckner M, Kuehn MR, Witte DP, Lowe LA, et al. 1999 Targeted deletion of the ATP binding domain of left-right dynein confirms its role in specifying development of left-right asymmetries. Development - Supplement 126: 5495–5504. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 8. Supp DM, Witte DP, Potter SS, Brueckner M 1997 Mutation of an axonemal dynein affects left-right asymmetry in inversus viscerum mice. Nature 389: 963–966. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 9. McGrath J, Somlo S, Makova S, Tian X, Brueckner M 2003 Two populations of node monocilia initiate left-right asymmetry in the mouse. Cell 114: 61–73. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 10. Basu B, Brueckner M 2008 Cilia: multifunctional organelles at the center of vertebrate left-right asymmetry. Curr Top Dev Biol 85: 151–174. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 11. Brueckner M 2001 Cilia propel the embryo in the right direction. American Journal of Medical Genetics 101: 339–344. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 12. McGrath J, Brueckner M 2003 Cilia are at the heart of vertebrate left-right asymmetry. Curr Opin Genet Dev 13: 385–392. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 13. Tanaka Y, Okada Y, Hirokawa N 2005 FGF-induced vesicular release of Sonic hedgehog and retinoic acid in leftward nodal flow is critical for left-right determination. Nature 435: 172–177. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 14. Tabin CJ, Vogan KJ 2003 A two-cilia model for vertebrate left-right axis specification. Genes Dev 17: 1–6. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 15. Vandenberg LN, Levin M 2009 Perspectives and open problems in the early phases of left-right patterning. Seminars in Cell & Developmental Biology 20: 456–463. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 16. Aw S, Levin M 2009 Is left-right asymmetry a form of planar cell polarity? Development 136: 355–366. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 17. Vandenberg LN, Levin M 2010 Far from solved: a perspective on what we know about early mechanisms of left-right asymmetry. Dev Dyn 239: 3131–3146. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 18. Klar AJ 2008 Support for the selective chromatid segregation hypothesis advanced for the mechanism of left-right body axis development in mice. Breast Dis 29: 47–56. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 19. Armakolas A, Klar AJ 2007 Left-right dynein motor implicated in selective chromatid segregation in mouse cells. Science 315: 100–101. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 20. Shibazaki Y, Shimizu M, Kuroda R 2004 Body handedness is directed by genetically determined cytoskeletal dynamics in the early embryo. Curr Biol 14: 1462–1467. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 21. Meshcheryakov VN, Beloussov LV 1975 Asymmetrical rotations of blastomeres in early cleavage of gastropoda. Wilhelm Roux Archiv Fur Entwicklungsmechanik Der Organismen 177: 193–203. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 22. Kitazawa C, Amemiya S 2007 Micromere-derived signal regulates larval left-right polarity during sea urchin development. J Exp Zool Part A Ecol Genet Physiol 307: 249–262. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 23. Hozumi S, Maeda R, Taniguchi K, Kanai M, Shirakabe S, et al. 2006 An unconventional myosin in Drosophila reverses the default handedness in visceral organs. Nature 440: 798–802. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 24. Coutelis JB, Petzoldt AG, Speder P, Suzanne M, Noselli S 2008 Left-right asymmetry in Drosophila. Seminars in Cell & Developmental Biology 19: 252–262. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 25. Abe T, Thitamadee S, Hashimoto T 2004 Microtubule defects and cell morphogenesis in the lefty1lefty2 tubulin mutant of Arabidopsis thaliana . Plant Cell Physiol 45: 211–220. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 26. Hashimoto T 2002 Molecular genetic analysis of left-right handedness in plants. Philos Trans R Soc Lond B Biol Sci 357: 799–808. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 27. Thitamadee S, Tuchihara K, Hashimoto T 2002 Microtubule basis for left-handed helical growth in Arabidopsis . Nature 417: 193–196. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 28. Priess JR 1994 Establishment of initial asymmetry in early Caenorhabditis elegans embryos. Current Opinion in Genetics & Development 4: 563–568. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 29. Hutter H, Schnabel R 1995 Establishment of left-right asymmetry in the Caenorhabditis elegans embryo: a multistep process involving a series of inductive events. Development 121: 3417–3424. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 30. Gros J, Feistel K, Viebahn C, Blum M, Tabin CJ 2009 Cell movements at Hensen's node establish left/right asymmetric gene expression in the chick. Science 324: 941–944. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 31. Danilchik MV, Brown EE, Riegert K 2006 Intrinsic chiral properties of the Xenopus egg cortex: an early indicator of left-right asymmetry? Development 133: 4517–4526. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 32. Xu J, Van Keymeulen A, Wakida NM, Carlton P, Berns MW, et al. 2007 Polarity reveals intrinsic cell chirality. Proc Natl Acad Sci U S A 104: 9296–9300. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 33. Aw S, Adams DS, Qiu D, Levin M 2008 H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of left-right asymmetry. Mech Dev 125: 353–372. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 34. Qiu D, Cheng SM, Wozniak L, McSweeney M, Perrone E, et al. 2005 Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry. Dev Dyn 234: 176–189. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 35. Morokuma J, Blackiston D, Levin M 2008 KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos. Cell Biochem Biophys 21: 357–372. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 36. Levin M, Thorlin T, Robinson KR, Nogi T, Mercola M 2002 Asymmetries in H+/K+-ATPase and cell membrane potentials comprise a very early step in left-right patterning. Cell 111: 77–89. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 37. Adams DS, Robinson KR, Fukumoto T, Yuan S, Albertson RC, et al. 2006 Early, H+-V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates. Development 133: 1657–1671. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 38. Fukumoto T, Blakely R, Levin M 2005 Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev Neurosci 27: 349–363. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 39. Fukumoto T, Kema IP, Levin M 2005 Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr Biol 15: 794–803. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 40. Aw S, Koster JC, Pearson W, Nichols CG, Shi NQ, et al. 2010 The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos. Dev Biol 346: 39–53. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 41. Brizuela BJ, Wessely O, De Robertis EM 2001 Overexpression of the Xenopus tight-junction protein claudin causes randomization of the left-right body axis. Dev Biol 230: 217–229. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 42. Levin M 2006 Is the early left-right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry. Birth Defects Res C Embryo Today 78: 191–223. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 43. Pekker I, Alvarez JP, Eshed Y 2005 Auxin response factors mediate Arabidopsis organ asymmetry via modulation of KANADI activity. Plant Cell 17: 2899–2910. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 44. Shimeld SM, Levin M 2006 Evidence for the regulation of left-right asymmetry in Ciona intestinalis by ion flux. Dev Dyn 235: 1543–1553. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 45. Hibino T, Ishii Y, Levin M, Nishino A 2006 Ion flow regulates left-right asymmetry in sea urchin development. Dev Genes Evol 216: 265–276. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 46. Chuang CF, Vanhoven MK, Fetter RD, Verselis VK, Bargmann CI 2007 An innexin-dependent cell network establishes left-right neuronal asymmetry in C. elegans. Cell 129: 787–799. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 47. Muders K, Fischer A, Blum M 2006 Gap junctions mediate asymmetric gene expression in rabbit embryos. Developmental Biology 295: 450–451. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 48. Simard A, Di Pietro E, Young CR, Plaza S, Ryan AK 2006 Alterations in heart looping induced by overexpression of the tight junction protein Claudin-1 are dependent on its C-terminal cytoplasmic tail. Mech Dev 123: 210–227. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 49. Vanhoven MK, Bauer Huang SL, Albin SD, Bargmann CI 2006 The claudin superfamily protein nsy-4 biases lateral signaling to generate left-right asymmetry in C. elegans olfactory neurons. Neuron 51: 291–302. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 50. Kramer KL, Barnette JE, Yost HJ 2002 PKCgamma regulates syndecan-2 inside-out signaling during xenopus left-right development. Cell 111: 981–990. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 51. Wheeler GN, Brandli AW 2009 Simple vertebrate models for chemical genetics and drug discovery screens: Lessons from zebrafish and Xenopus. Dev Dyn 238: 1287–1308. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 52. Blum M, Beyer T, Weber T, Vick P, Andre P, et al. 2009 Xenopus, an ideal model system to study vertebrate left-right asymmetry. Dev Dyn 238: 1215–1225. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 53. Lewis ML, Cubano LA, Zhao B, Dinh H-K, Pabalan JG, et al. 2001 cDNA microarray reveals altered cytoskeletal gene expression in space-flown leukemic T lymphocytes (Jurkat). FASEB J 15: 1783–1785. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 54. Lewis ML 2002 The cytoskeleton, apoptosis, and gene expression in T lymphocytes and other mammalian cells exposed to altered gravity. Adv Space Biol Med 8: 77–128. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 55. Speder P, Adam G, Noselli S 2006 Type ID unconventional myosin controls left-right asymmetry in Drosophila. Nature 440: 803–807. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 56. Kuroda R, Endo B, Abe M, Shimizu M 2009 Chiral blastomere arrangement dictates zygotic left-right asymmetry pathway in snails. Nature 462: 790–794. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 57. Levin M, Ernst SG 1995 Applied AC and DC magnetic fields cause alterations in the mitotic cycle of early sea urchin embryos. Bioelectromagnetics 16: 231–240. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 58. Tofani S, Barone D, Cintorino M, de Santi MM, Ferrara A, et al. 2001 Static and ELF magnetic fields induce tumor growth inhibition and apoptosis. Bioelectromagnetics 22: 419–428. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 59. Huuskonen H, Saastamoinen V, Komulainen H, Laitinen J, Juutilainen J 2001 Effects of low-frequency magnetic fields on implantation in rats. Reproductive Toxicology 15: 49–59. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 60. Ubeda A, Trillo MA, Chacon L, Blanco MJ, Leal J 1994 Chick embryo development can be irreversibly altered by early exposure to weak extremely-low-frequency magnetic fields. Bioelectromagnetics 15: 385–398. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 61. Serluca FC, Xu B, Okabe N, Baker K, Lin SY, et al. 2009 Mutations in zebrafish leucine-rich repeat-containing six-like affect cilia motility and result in pronephric cysts, but have variable effects on left-right patterning. Development 136: 1621–1631. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 62. Bajoghli B, Aghaallaei N, Soroldoni D, Czerny T 2007 The roles of Groucho/Tle in left-right asymmetry and Kupffer's vesicle organogenesis. Dev Biol 303: 347–361. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 63. Ramsdell AF, Yost HJ 1999 Cardiac looping and the vertebrate left-right axis: antagonism of left-sided Vg1 activity by a right-sided ALK2-dependent BMP pathway. Development 126: 5195–5205. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 64. Sampath K, Cheng AM, Frisch A, Wright CV 1997 Functional differences among Xenopus nodal-related genes in left-right axis determination. Development 124: 3293–3302. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 65. Yost HJ 2001 Establishment of left-right asymmetry. International Review of Cytology 203: 357–381. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 66. Levin M, Mercola M 1998 The compulsion of chirality: toward an understanding of left- right asymmetry. Genes Dev 12: 763–769. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 67. Xu B, Feng X, Burdine RD 2010 Categorical data analysis in experimental biology. Dev Biol 348: 3–11. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 68. Levin M, Mercola M 1998 Gap junctions are involved in the early generation of left-right asymmetry. Dev Biol 203: 90–105. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 69. Bunney TD, De Boer AH, Levin M 2003 Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis. Development 130: 4847–4858. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 70. Morokuma J, Blackiston D, Levin M 2008 KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos. Cell Physiol Biochem 21: 357–372. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 71. Aw S, Koster J, Pearson W, Nichols C, Shi NQ, et al. 2010 The ATP-sensitive K(+)-channel (K(ATP)) controls early left-right patterning in Xenopus and chick embryos. Dev Biol 346: 39–53. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 72. Levin M 2003 Electric Embryos: Endogenous Ion Fluxes and Voltage Gradients in Left—Right Asymmetry. Developmental Biology 259: 482. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 73. Levin M, Buznikov GA, Lauder JM 2006 Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis. Dev Neurosci 28: 171–185. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 74. Levin M, Palmer AR 2007 Left-right patterning from the inside out: widespread evidence for intracellular control. Bioessays 29: 271–287. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 75. Levin M, Mercola M 1999 Gap junction-mediated transfer of left-right patterning signals in the early chick blastoderm is upstream of Shh asymmetry in the node. Development 126: 4703–4714. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 76. Levin M, Mercola M 1998 Gap junctions are involved in the early generation of left right asymmetry. Dev Biol 203: 90–105. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 77. Weaver C, Kimelman D 2004 Move it or lose it: axis specification in Xenopus. Development 131: 3491–3499. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 78. Ikeda K, Semenova I, Zhapparova O, Rodionov V 2010 Melanophores for microtubule dynamics and motility assays. Methods Cell Biol 97: 401–414. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 79. Merzdorf CS, Chen Y-H, Goodenough DA 1998 Formation of functional tight junctions in Xenopus embryos. Dev Biol 195: 187–203. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 80. Yost HJ 1991 Development of the left-right axis in amphibians. Ciba Foundation Symposium 162: 165–176. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 81. Vandenberg LN, Levin M 2010 Consistent left-right asymmetry cannot be established by late organizers in Xenopus unless the late organizer is a conjoined twin. Development 137: 1095–1105. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 82. Muller HA, Hausen P 1995 Epithelial cell polarity in early Xenopus development. Dev Dyn 202: 405–420. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 83. Frankel J 1991 Intracellular handedness in ciliates. CIBA Found Symp 162: 73–88. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 84. Wood WB, Kershaw D 1991 Handed asymmetry, handedness reversal and mechanisms of cell fate determination in nematode embryos. CIBA Found Symposium: Biological Asymmetry and Handedness 143–159; discussion 159–164. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 85. Palmer AR 2004 Symmetry breaking and the evolution of development. Science 306: 828–833. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 86. Blum M, Schweickert A, Beyer T, Weber T, Andre P, et al. 2006 A leftward fluid-flow precedes nodal induction in Xenopus. Developmental Biology 295: View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 87. Schweickert A, Weber T, Beyer T, Vick P, Bogusch S, et al. 2007 Cilia-driven leftward flow determines laterality in Xenopus. Curr Biol 17: 60–66. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 88. Vick P, Schweickert A, Weber T, Eberhardt M, Mencl S, et al. 2009 Flow on the right side of the gastrocoel roof plate is dispensable for symmetry breakage in the frog Xenopus laevis. Dev Biol 331: 281–291. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 89. Sive H, Grainger RM, Harland R 2000 Early development of Xenopus laevis. New York: Cold Spring Harbor Laboratory Press.
 
@@ -386,23 +771,20 @@ Conceived and designed the experiments: ML LNV. Performed the experiments: LNV B
 
 - 91. Danos MC, Yost HJ 1995 Linkage of cardiac left-right asymmetry and dorsal-anterior development in Xenopus. Development 121: 1467–1474. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 92. Harland RM 1991 In situ hybridization: an improved whole mount method for Xenopus embryos. In: Kay BK, Peng HB, editors. Xenopus laevis: Practical uses in Cell and Molecular Biology. San Diego: Academic Press. pp. 685–695.
 
 - 93. Blackiston D, Vandenberg LN, Levin M 2010 High-throughput Xenopus laevis immunohistochemistry using agarose sections. Cold Spring Harb Protoc pdb.prot5532: View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 94. Levin M 2004 The embryonic origins of left-right asymmetry. Crit Rev Oral Biol Med 15: 197–206. View Article Google Scholar
 
-## Bibliography
+- View Article
 
-- {{cite key="10.1371/journal.pone.0023306" doi="10.1371/journal.pone.0023306" text="10.1371/journal.pone.0023306"}}
-- {{cite key="10.1371/journal.pone.0023306.g001" doi="10.1371/journal.pone.0023306.g001" text="10.1371/journal.pone.0023306.g001"}}
-- {{cite key="10.1371/journal.pone.0023306.g002" doi="10.1371/journal.pone.0023306.g002" text="10.1371/journal.pone.0023306.g002"}}
-- {{cite key="10.1371/journal.pone.0023306.g003" doi="10.1371/journal.pone.0023306.g003" text="10.1371/journal.pone.0023306.g003"}}
-- {{cite key="10.1371/journal.pone.0023306.g004" doi="10.1371/journal.pone.0023306.g004" text="10.1371/journal.pone.0023306.g004"}}
-- {{cite key="10.1371/journal.pone.0023306.g005" doi="10.1371/journal.pone.0023306.g005" text="10.1371/journal.pone.0023306.g005"}}
-- {{cite key="10.1371/journal.pone.0023306.g006" doi="10.1371/journal.pone.0023306.g006" text="10.1371/journal.pone.0023306.g006"}}
-- {{cite key="10.1371/journal.pone.0023306.g007" doi="10.1371/journal.pone.0023306.g007" text="10.1371/journal.pone.0023306.g007"}}
-- {{cite key="Brizuela_et_al__2001" text="Brizuela et al., 2001"}}
-- {{cite key="10.1371/journal.pone.0023306.g008" doi="10.1371/journal.pone.0023306.g008" text="10.1371/journal.pone.0023306.g008"}}
-- {{cite key="10.1371/journal.pone.0023306.s001" doi="10.1371/journal.pone.0023306.s001" text="10.1371/journal.pone.0023306.s001"}}
-- {{cite key="10.1371/journal.pone.0023306.s002" doi="10.1371/journal.pone.0023306.s002" text="10.1371/journal.pone.0023306.s002"}}
+- Google Scholar

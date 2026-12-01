@@ -3,7 +3,7 @@ title: "data"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownDataLatex"
+source_path: "levin_archive/papers/0000UnknownDataLatex"
 quality: "ok"
 quality_reasons: ""
 ---

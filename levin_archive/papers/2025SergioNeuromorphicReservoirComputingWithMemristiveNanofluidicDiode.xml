@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>Nano Letters</journal-title><abbrev-journal-title>Nano Lett</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12203634</article-id><article-id pub-id-type="pmcaid">12203634</article-id><article-id pub-id-type="pmcaiid">12203634</article-id><article-id pub-id-type="pmid">40490439</article-id><article-id pub-id-type="doi">10.1021/acs.nanolett.5c00853</article-id><title-group><article-title>Neuromorphic Reservoir Computing with Memristive Nanofluidic
+Diodes</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Portillo</surname><given-names initials="S">Sergio</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Ramirez</surname><given-names initials="P">Patricio</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Mafe</surname><given-names initials="S">Salvador</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Cervera</surname><given-names initials="J">Javier</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1">
+<label>†</label>
+Departamento
+de Física de la Terra i Termodinàmica, Universitat de València, E-46100
+Burjassot, Spain
+</aff><aff id="aff2">
+<label>‡</label>
+Departamento
+de Física Aplicada, Universitat Politécnica
+de València, E-46022
+València, Spain
+</aff><aff id="aff3">
+<label>§</label>
+Allen
+Discovery Center, Tufts University, Medford, Massachusetts
+02155-4243, United
+States
+</aff><author-notes><fn id="cor1"><label>*</label><p>
+E-mail: <email>patraho@fis.upv.es</email>.</p></fn><fn id="cor2"><label>*</label><p>
+E-mail: <email>jcervera@uv.es</email>.</p></fn></author-notes><pub-date><day>9</day><month>6</month><year>2025</year></pub-date><volume>25</volume><issue>25</issue><fpage>9928</fpage><page-range>9928–9934</page-range><pub-history><event event-type="pmc-release"><date><day>28</day><month>6</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>This article is licensed under CC-BY 4.0</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl5c00853.pdf" content-type="pmc-pdf"><?cloudpmc-path b0ea/12203634/19ca8cbd831f/nl5c00853.pdf?><?cloudpmc-bucket app?><?size 4435519?></self-uri><abstract id="abstract1"><title>Abstract</title><p>Memristive systems
+show conductance states modulated by past electrical
+stimuli acting as artificial synapses. Most neuromorphic computing
+systems are based on solid-state memristive devices that use physical
+environments and electrical carriers different from the ionic solutions
+characteristic of biochemical and bioengineering applications. Here,
+we use membranes with multiple nanopores showing different conductance
+states in an aqueous electrolyte as a model for reservoir computing
+(RC). To this end, the different membrane conductances obtained with
+distinct sequences of voltage pulses in the millisecond range are
+used for the identification of 10-digit <italic>inputs</italic> in
+the case of both correct and corrupted <italic>inputs</italic>. Using
+the current rectification of the nanofluidic conical diodes, we explore
+two additional options: (i) the use of the current and its sign instead
+of the conductance in the digit identification and (ii) the use of
+an antiparallel arrangement of two membranes instead of the single-membrane
+unit.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> reservoir computing, neuromorphic, memristor, nanofluidics, nanopores</p></sec></abstract><abstract id="abstract2" abstract-type="graphical"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="nl5c00853_0007.jpg"><?cloudpmc-path blobs/b0ea/12203634/49efbcdbf239/nl5c00853_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 558?><?original-width 953?><?scaled-height 372?><?scaled-width 635?></graphic></abstract><abstract id="abstract3" abstract-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="tgr1" xlink:href="nl5c00853_0006.jpg"><?cloudpmc-path blobs/b0ea/12203634/49efbcdbf239/nl5c00853_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 558?><?original-width 953?><?scaled-height 372?><?scaled-width 635?></graphic></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2025 Feb 10; Accepted 2025 Jun 5; Revised 2025 May 29; Collection date 2025 Jun 25.</p></sec></notes></front><body><p>Memristor devices
+are characterized
+by conductance states that are modulated by past electrical stimuli
+such as voltage pulses, acting as artificial synapses potentially
+useful for neuromorphic computing.<italic>
+−
+
+
+
+</italic> In particular, short-term memory effects can be useful for processing
+temporal input signals in reservoir computing (RC) networks,<italic>
+−
+
+
+
+
+
+
+</italic> where learning is facilitated by the system training at the read-out
+stage. Although memristors can be fabricated on organic, inorganic,
+and hybrid materials, most implementations use solid-state devices
+based on metal oxide materials, transition-metal sulfides, ferroelectric
+materials, perovskites, etc.,<italic>
+−
+
+
+
+
+
+
+
+
+
+
+
+</italic> that involve mechanisms such as electronic conduction, thermionic
+emission, vacancy migration, etc.<italic>
+−
+
+
+
+
+</italic> Although organic polymer and biopolymer materials, including memristive biomolecular membranes that emulate
+key synaptic functions in RC,<italic>
+−
+
+</italic> have also been used, most artificial
+synapses rely on physical environments and electrical carriers that
+differ from those of ionic aqueous solutions.<italic>
+−
+
+
+
+
+
+
+
+
+
+
+
+</italic> This fact can be a shortcoming in biochemical and bioengineering
+applications characterized by different conduction mechanisms and
+comparatively slow time scales.<italic>
+−
+
+
+
+
+
+
+
+
+
+
+
+
+</italic>
+</p><p>Recently, micro- and nanofluidic iontronic systems that operate
+in aqueous electrolytes have been presented. For instance, the insertion
+of alamethicin peptides into a lipid bilayer allows conductive pathways
+that allow synapse-like dynamics and
+voltage-controlled memcapacitors where
+the bilayer can mimic the functionality of biomembranes. Also, conducting
+networks of fluidic nanochannels with remarkable RC properties have
+been demonstrated. In general, ionic
+systems show useful features such as mechanical and electrochemically
+regulated plasticity, spiking phenomena, and logic functionality.<italic>
+−
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</italic> Here, we attempt to go a step further by considering a set of different
+nanopores under distinct voltages, current signs, and arrangements.
+The basic requirements for the nanofluidic conical pores used are
+rather general and can be readily met with current technology.<italic>
+,−
+
+
+
+
+</italic> Also, a broad range of steady-state and time-dependent electrical
+responses can be elicited by the available geometries and functionalizations
+of the pore surface.<italic>
+,,,−
+
+</italic>
+</p><p>As a test, we
+consider the case of four-pulse train <italic>inputs</italic> (2 ms)
+that generate 2<sup>4</sup> = 16 states. By using general
+RC procedures,<italic>
+,,,,,
+</italic> these states allow one to identify a set of 10 digits
+characterized by 5 × 4 binary pixel images. In this arrangement
+implemented through a physical reservoir, only a one-layer neural
+network (the read-out layer) needs to be trained for a classification
+task. Thus, the training software is rather simple, and only a moderate
+number of training epochs are needed to achieve classification accuracies
+close to 100%. Corrupted noisy images can be recognized without further
+training. Also, we consider the effects of membrane variability on
+the RC performance.</p><p>Due to the current rectification of the
+nanofluidic conical diodes,
+we can explore also the reservoir performance when (i) the current
+and its sign is used instead of the conductance and (ii) the single
+membrane is replaced by an antiparallel arrangement of two membranes.
+Because the surface of the nanofluidic conical diodes can be functionalized
+with specific ligands that control the pore conductance,<italic>
+,,,
+</italic> potential applications in signal diagnosis by parallel nanopore
+arrays should also be possible.</p><p>The multipore membranes with
+conical nanopores were fabricated
+by irradiation of a 12.5-μm-thick polyimide foil with single
+swift heavy ions.<italic>
+,
+</italic> Subsequently, asymmetric track-etching
+techniques allowed to functionalize the pores with carboxylic moieties,
+which provided negative surface charges at neutral pH. Typical tip
+and base radii of the conical pores were on the order of 10 and 100
+nm, respectively. The current (<italic>I</italic>)–voltage (<italic>V</italic>) curves of the membrane
+were measured with a couple of Ag|AgCl electrodes connected to a potentiostat
+(BioLogic SP-200). In order to eliminate electrical and mechanical
+perturbations, the electrochemical cell was confined to a double-shielded
+Faraday cage (Amuneal Manufacturing, Philadelphia, PA) and placed
+on an antivibration table (Technical Manufacturing Corporation, Peabody,
+MA). For the sake of reproducibility and operation, different multipore
+membrane samples with 1 cm<sup>2</sup> exposed area were used. Also,
+single membrane and two antiparallel membrane arrangements were considered.</p><p>The ionic accumulation (voltage <italic>V</italic>
+<sub>p</sub> &gt;
+0) and depletion (voltage <italic>V</italic>
+<sub>n</sub> &lt; 0) at
+the tip of the nanofluidic conical pores allow one to modulate the
+membrane conductance (<xref rid="fig1" ref-type="fig">Figure 
+</xref>). The short-term plasticity
+of the conductance permits mapping of the different temporal <italic>input</italic> patterns into distinct reservoir states that can then
+be processed through a standard read-out function, as shown in <xref rid="fig1" ref-type="fig">Figure 
+</xref>. Here, we use a
+typical RC arrangement,<italic>
+,,,,,
+</italic> where the membranes are initially assumed to be identical.
+The final conductance states are then used to associate the different <italic>inputs</italic> to the distinct digit <italic>outputs</italic> by
+a read-out function that is trained by using the gradient descent
+method.</p><fig id="fig1" position="float"><?disp-level 1?><label>1</label><caption><p>Mapping of the positive and negative voltage pulses (<italic>input</italic>) into the distinct reservoir states (<italic>read-out</italic>)
+permits to identify the patterns of 10 digits (<italic>output</italic>). The ionic accumulation (voltage <italic>V</italic>
+<sub>p</sub> &gt; 0, high membrane conductance) and depletion (voltage <italic>V</italic>
+<sub>n</sub> &lt; 0, low membrane conductance) in the nanofluidic
+conical pores provide the short-term plasticity of the membrane conductance
+needed for RC. The final conductance states corresponding to the digits <italic>i</italic> = 0, 1, ..., 9 and the assumed identical membranes <italic>j</italic> = 1, 2, ..., 5 are grouped in the conductance matrix <italic>G</italic>
+<sub>
+<italic>ij</italic>
+</sub>. These reservoir states
+are then processed by the read-out layer, which associates the different
+pulse <italic>inputs</italic> patterns to the distinct digit <italic>outputs</italic>, allowing an optimum separation between them.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="nl5c00853_0001.jpg"><?cloudpmc-path blobs/b0ea/12203634/ee59bcd5d848/nl5c00853_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1048?><?original-width 1391?><?scaled-height 524?><?scaled-width 695?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl5c00853_0001.gif"><?cloudpmc-path blobs/b0ea/12203634/b1b4d4e126e4/nl5c00853_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The density of pores in the membrane is an important
+experimental
+parameter (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.5c00853/suppl_file/nl5c00853_si_001.pdf" ext-link-type="uri">Figure S1</ext-link>). Here, we have used
+samples with ca. 300 pores/cm<sup>2</sup> and an exposed membrane
+area of 1 cm<sup>2</sup>. These samples show <italic>I</italic>–<italic>V</italic> curves with compensated capacitive (voltage <italic>V</italic> &lt; 0) and inductive (<italic>V</italic> &gt; 0) loops (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.5c00853/suppl_file/nl5c00853_si_001.pdf" ext-link-type="uri">Figure S2</ext-link>). When the number of pores decreases
+at a constant membrane area, the capacitive effects increase and tend
+to obscure the inductive effects. In this case, the conductance potentiation
+becomes too low to permit the implementation of RC with the nanopore
+network.</p><p>A set of different voltage pulses can change the final
+conductance
+state of the pores because the ions are pumped into or extracted from
+the pore solution following each pulse (<xref rid="fig1" ref-type="fig">Figure 
+</xref>). The resulting ion accumulation or depletion
+depends on the sign of the voltage pulse. Also, the time needed for
+the pore solution to relax to the original state can be modulated
+by the amplitude and duration of the pulses in the sequence (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.5c00853/suppl_file/nl5c00853_si_001.pdf" ext-link-type="uri">Figure S3</ext-link>).<italic>
+,
+</italic>
+</p><p>To achieve
+the required accuracy in prescribed time periods, the
+RC system needs appropriate <italic>output</italic> separations for
+the <italic>input</italic> series, together with an efficient read-out
+function. <xref rid="fig2" ref-type="fig">Figure 
+</xref> displays
+the different final conductances of each individual membrane in every
+row sequence of pulses of 10-digit identification. The membrane is
+located in a 100 mM KCl solution, and the sequence of voltages includes
+2 ms pulses of amplitudes <italic>V</italic>
+<sub>p</sub> = 4 V and <italic>V</italic>
+<sub>n</sub> = −2 V. <xref rid="fig2" ref-type="fig">Figure 
+</xref> also shows the RC read-out layer training
+procedure using the <italic>G</italic>
+<sub>
+<italic>ij</italic>
+</sub> values as reservoir states. The confusion matrices for three different
+training epochs, together with the classification accuracy per epoch,
+are shown.</p><fig id="fig2" position="float"><?disp-level 1?><label>2</label><caption><p>(a) Membrane final conductance values for the 2<sup>4</sup> = 16
+voltage pulse sequences. (b) Signature <italic>G</italic>
+<sub>
+<italic>ij</italic>
+</sub> patterns for the binary 5 × 4 images of the
+digits from “0” to “9”. (c) Classification
+accuracy per training epoch and confusion matrices after 10, 30, and
+41 training epochs. The predicted label for each digit is represented
+by a dark-blue square. The training of the read-out layer is based
+on the gradient descent method for the digit classification task.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="nl5c00853_0002.jpg"><?cloudpmc-path blobs/b0ea/12203634/82c5a1589701/nl5c00853_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1758?><?original-width 1650?><?scaled-height 703?><?scaled-width 660?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl5c00853_0002.gif"><?cloudpmc-path blobs/b0ea/12203634/04f3ca2ba101/nl5c00853_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>
+<xref rid="fig3" ref-type="fig">Figure 
+</xref> considers
+the case of <italic>input corrupted</italic> digits and the corresponding
+confusion matrices. The conductance signatures for these corrupted
+patterns are simulated using a previously discussed phenomenological
+model. Here, the noisy images and the
+conductance patterns for two digits, whose images have one and two
+mismatched bits, respectively, are shown. These digits are not classified
+correctly in the confusion matrix. In <xref rid="fig3" ref-type="fig">Figure 
+</xref>a, the noisy digit “5” is misclassified
+as “6”. In <xref rid="fig3" ref-type="fig">Figure 
+</xref>b, the noisy digit “9” is misclassified
+as “5”. Parts c and d of <xref rid="fig3" ref-type="fig">Figure 
+</xref> show the average confusion matrix obtained
+with 1000 sets of noisy images. For one mismatched bit (<xref rid="fig3" ref-type="fig">Figure 
+</xref>c), an average accuracy of
+0.76 is achieved. For two mismatched bits, the identification worsens,
+giving an average accuracy of 0.59 (<xref rid="fig3" ref-type="fig">Figure 
+</xref>d). However, the confusion matrix still preserves
+a clear diagonal character. Note that the classification has been
+completed with the same read-out layer obtained from the training
+procedure of <xref rid="fig2" ref-type="fig">Figure 
+</xref> with no further training.</p><fig id="fig3" position="float"><?disp-level 1?><label>3</label><caption><p>(a) Two patterns of a particular set of 1-bit
+corrupted digits
+and the confusion matrix. (b) Case of a particular set of 2-bit corrupted
+digits. (c) Average confusion matrix obtained over 1000 sets for the
+1-bit corrupted case. (d) Case of 2-bit corrupted digits. While the
+digit identification worsens when the number of corrupted bits increases,
+the confusion matrix still shows significant average accuracies.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="nl5c00853_0003.jpg"><?cloudpmc-path blobs/b0ea/12203634/312f6145f0a1/nl5c00853_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 850?><?original-width 1390?><?scaled-height 425?><?scaled-width 695?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl5c00853_0003.gif"><?cloudpmc-path blobs/b0ea/12203634/8910db0acb37/nl5c00853_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>
+<xref rid="fig4" ref-type="fig">Figure 
+</xref> considers
+the effect of membrane variability on the RC performance. At the nanoscale,
+nominally identical nanopores showing exactly the same memristive
+properties are difficult to obtain. In addition, the nonlinear transformation
+of the physical response could not probably explore a large region
+of the RC state space in the case of almost identical pores. Thus,
+the data set should be extended by adding variability while keeping
+limited the number of laboratory realizations. In principle, we may
+use a large set of different memristors during long time runs, thus
+exploiting the inherently random variability of memristor responses.
+However, this procedure would demand extensive material and time-consuming
+procedures. As an alternative, we can use a virtual system that uses
+the experimental conductances obtained with the voltage pulses and
+the relaxation times as inputs (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.5c00853/suppl_file/nl5c00853_si_001.pdf" ext-link-type="uri">Figures S4 and S5</ext-link>). Here, the membrane variability
+is simulated by introducing random fluctuations in the experimental
+conductance values within a fixed range of variability σ<sub>max</sub>. In this way, we can simulate the implementation of five
+individually different membranes in the RC network. Finally, the effect
+of membrane variability on the RC performance is shown in <xref rid="fig4" ref-type="fig">Figure 
+</xref>. Taken together,
+the results of <xref rid="fig2" ref-type="fig">Figures 
+</xref>– clearly suggest that the hybrid
+procedure combining experimental and theoretical layers gives approximately
+valid results.</p><fig id="fig4" position="float"><?disp-level 1?><label>4</label><caption><p>(a) Number of training epochs needed for a 100% classification
+accuracy over 10000 different realizations assuming a 10% maximum
+variability in the membrane conductance. (b) 20% maximum variability.
+(c) 25% maximum variability. (d) 35% maximum variability. The mean
+value of the needed epochs, ⟨<italic>N</italic>
+<sub>epochs</sub>⟩, for each distribution is shown.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="nl5c00853_0004.jpg"><?cloudpmc-path blobs/b0ea/12203634/e0ed88a55e27/nl5c00853_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1073?><?original-width 1292?><?scaled-height 537?><?scaled-width 646?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl5c00853_0004.gif"><?cloudpmc-path blobs/b0ea/12203634/6a1d90aabd57/nl5c00853_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>We follow the gradient descent training procedure of <xref rid="fig2" ref-type="fig">Figure 
+</xref> to obtain the number of epochs
+needed to achieve a 100% classification accuracy for membrane variability
+in the range 10–35% (<xref rid="fig4" ref-type="fig">Figure 
+</xref>). Here, 10000 different realizations, characterized
+by distinct values of the membrane conductances in <xref rid="fig2" ref-type="fig">Figure 
+</xref>, are considered for σ<sub>max</sub> values of 10% (<xref rid="fig4" ref-type="fig">Figure 
+</xref>a), 20% (<xref rid="fig4" ref-type="fig">Figure 
+</xref>b), 25% (<xref rid="fig4" ref-type="fig">Figure 
+</xref>c), and 35% (<xref rid="fig4" ref-type="fig">Figure 
+</xref>d). The mean value ⟨<italic>N</italic>
+<sub>epochs</sub>⟩
+of the number of epochs needed for maximum accuracy is shown. Clearly,
+the RC performance does not need significantly higher training epochs
+than in the above cases, in agreement with previous simulations with
+different nanostructures.<italic>
+,
+</italic> A moderate membrane
+variability in the range of 10–15% can even improve the system performance without compromising
+the training procedure (<xref rid="fig4" ref-type="fig">Figure 
+</xref>).</p><p>
+<xref rid="fig5" ref-type="fig">Figure 
+</xref> shows a
+significant reduction in the number of training epochs when (i) the
+current and its sign is used, instead of the conductance, to define
+the reservoir states (<xref rid="fig5" ref-type="fig">Figure 
+</xref>a–c) and (ii) the single membrane used for each of
+the five rows in the digit identification of <xref rid="fig1" ref-type="fig">Figure 
+</xref> is replaced by an antiparallel arrangement
+of two identical membranes (<xref rid="fig5" ref-type="fig">Figure 
+</xref>d–f). In the case of a single membrane, the
+improvement obtained is limited by the small currents of negative
+voltages. However, this improvement is further increased by using
+the antiparallel configuration as the physical reservoir.</p><fig id="fig5" position="float"><?disp-level 1?><label>5</label><caption><p>(a) Scheme
+of an individual conical pore in the membrane, the electrodes,
+and the experimental memristive (<italic>I</italic>)–voltage
+(<italic>V</italic>) curve obtained with a sinusoidal voltage wave
+of frequency 20 Hz. (b) Patterns of final currents obtained for each
+digit identification. A multipore membrane is considered for each
+of the five rows in the digit identification of <xref rid="fig1" ref-type="fig">Figure 
+</xref>. (c) Accuracy vs training epoch using the
+current instead of the membrane conductance. (d) Case of an antiparallel
+arrangement of two identical membranes instead of only one membrane
+for each of the five rows forming each digit. The scheme of two individual
+conical pores, one in each membrane, the electrodes, and the experimental
+steady-state <italic>I</italic>–<italic>V</italic> memristive
+curve are shown. (e) Final currents obtained for each digit identification.
+(f) Accuracy vs training epoch using the current instead of the membrane
+conductance.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="nl5c00853_0005.jpg"><?cloudpmc-path blobs/b0ea/12203634/154ce193922c/nl5c00853_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1164?><?original-width 2000?><?scaled-height 466?><?scaled-width 800?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl5c00853_0005.gif"><?cloudpmc-path blobs/b0ea/12203634/d13962dfc17a/nl5c00853_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In a different but related field,
+artificial nanopores can mimic
+some of the ionic selectivity and current rectification functionalities
+of the ion channel proteins in biological membranes. Remarkably, the concerted action of two generic families
+of outward- and inward-rectifying voltage-gated channels also allows
+control of the dynamic balance between the respective outward and
+inward currents (<xref rid="fig5" ref-type="fig">Figure 
+</xref>d,e), which regulates the cell response to electrical <italic>inputs</italic>.
+</p><p>Note finally that the nanopore
+system used here is characterized
+by well-established operation modes, excellent stability and robustness,
+and a convenient interconnectivity of the individual components that
+allow one to implement a broad set of logical functions on the basis
+of the memristive conductance potentiation. The membrane response can be modulated not only by the frequency
+and amplitude of the driving signal but also by the external solutions
+(ionic concentration and pH values),<italic>
+,
+</italic> which is reminiscent
+of physiological processes in cell membranes. These facts should facilitate signal conversion and information
+processing in bioengineering applications.</p><p>In summary, membranes
+with multiple nanopores in an aqueous electrolyte
+have been employed for neuromorphic RC. The different membrane conductances
+obtained with distinct sequences of voltage pulses are used for the
+identification of 10-digit <italic>inputs</italic>. The effects of
+corrupted <italic>inputs</italic> and membrane variability on the
+RC performance are also studied. Because of the current rectification
+of the nanofluidic conical diodes, significant improvement is obtained
+when (i) the current and its sign are used instead of the conductance
+and (ii) the single membrane in the digit identification is replaced
+by an antiparallel arrangement of two identical membranes. The use
+of conventional electrochemical cells with typical chemical and electrical
+signals, together with the fact that the surface of the nanofluidic
+conical diodes can be functionalized with specific ligands that regulate
+the pore conductance, suggests also potential applications in signal
+diagnosis by parallel nanopore arrays.</p><sec id="sec1" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl5c00853_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path b0ea/12203634/f0422506ac2c/nl5c00853_si_001.pdf?><?cloudpmc-bucket app?><?size 445275?></media></supplementary-material></sec><sec id="ACK-d14e703-autogenerated" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>S.P., P.R., S.M., and J.C. acknowledge
+support from the Ministerio
+de Ciencia e Innovación (Spain) and the European Regional Development
+Funds (FEDER), under Project PID2022-139953NB-I00. We thank Dr. Saima
+Nasir and Dr. Mubarak Ali for preparing the membrane samples and Prof.
+Wolfgang Ensinger for his assistance.</p></sec><sec id="notes-4" disp-level="1"><p>Data will be
+made available on reasonable request.</p></sec><sec id="notes-1" disp-level="1"><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acs.nanolett.5c00853?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acs.nanolett.5c00853</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>Additional experiments
+concerning the effect of the
+number of pores, the memristive inductive and capacitative membrane
+responses, and the retention times, together with model theoretical
+results (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.5c00853/suppl_file/nl5c00853_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes-2" disp-level="1"><p>S.P.: conceptualization
+(lead), data curation (lead), formal analysis (lead), investigation
+(lead), methodology (lead), visualization (lead), and writingoriginal
+draft (lead). P.R.: conceptualization (equal), data curation (equal),
+formal analysis (equal), investigation (equal), methodology (equal),
+resources (equal), supervision (lead), visualization (equal), and
+writingreview and editing (equal). S.M.: conceptualization
+(equal), formal analysis (equal), funding acquisition (equal), supervision
+(equal), and writingreview and editing (equal). J.C.: conceptualization
+(equal), formal analysis (equal), funding acquisition (lead), investigation
+(equal), methodology (equal), project administration (lead), supervision
+(lead), visualization (lead), and writingreview and editing
+(equal).</p></sec><sec id="notes-3" disp-level="1"><p>The
+authors
+declare no competing financial interest.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Chua L.. Memristor,
+Hodgkin–Huxley, and edge of chaos. Nanotechnology. 2013;24:383001.  doi: 10.1088/0957-4484/24/38/383001.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/0957-4484/24/38/383001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23999613"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanotechnology&amp;title=Memristor, Hodgkin–Huxley, and edge of chaos&amp;author=L. Chua&amp;volume=24&amp;publication_year=2013&amp;pages=383001&amp;pmid=23999613&amp;doi=10.1088/0957-4484/24/38/383001&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Zhu J., Zhang T., Yang Y., Huang R.. A comprehensive review
+on emerging artificial neuromorphic devices. Appl. Phys. Rev. 2020;7:011312.  doi: 10.1063/1.5118217.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.5118217"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Rev.&amp;title=A comprehensive review on emerging artificial neuromorphic devices&amp;author=J. Zhu&amp;author=T. Zhang&amp;author=Y. Yang&amp;author=R. Huang&amp;volume=7&amp;publication_year=2020&amp;pages=011312&amp;doi=10.1063/1.5118217&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Bisquert J.. Inductive
+and capacitive hysteresis of current-voltage curves: Unified structural
+dynamics in solar energy devices, memristors, ionic transistors, and
+bioelectronics. PRX Energy. 2024;3:011001.  doi: 10.1103/PRXEnergy.3.011001.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PRXEnergy.3.011001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PRX Energy&amp;title=Inductive and capacitive hysteresis of current-voltage curves: Unified structural dynamics in solar energy devices, memristors, ionic transistors, and bioelectronics&amp;author=J. Bisquert&amp;volume=3&amp;publication_year=2024&amp;pages=011001&amp;doi=10.1103/PRXEnergy.3.011001&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Cao Z., Sun B., Zhou G., Mao S., Zhu S., Zhang J., Ke C., Zhao Y., Shao J.. Memristor-based neural networks:
+a bridge from device to artificial intelligence. Nanoscale Horiz. 2023;8:716–745. doi: 10.1039/D2NH00536K.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D2NH00536K"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36946082"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale Horiz.&amp;title=Memristor-based neural networks: a bridge from device to artificial intelligence&amp;author=Z. Cao&amp;author=B. Sun&amp;author=G. Zhou&amp;author=S. Mao&amp;author=S. Zhu&amp;volume=8&amp;publication_year=2023&amp;pages=716-745&amp;pmid=36946082&amp;doi=10.1039/D2NH00536K&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Prezioso M., Merrikh-Bayat F., Hoskins B. D., Adam G. C., Likharev K. K., Strukov D. B.. Training and operation of an integrated neuromorphic
+network based on metal-oxide memristors. Nature. 2015;521:61–64. doi: 10.1038/nature14441.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature14441"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25951284"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Training and operation of an integrated neuromorphic network based on metal-oxide memristors&amp;author=M. Prezioso&amp;author=F. Merrikh-Bayat&amp;author=B. D. Hoskins&amp;author=G. C. Adam&amp;author=K. K. Likharev&amp;volume=521&amp;publication_year=2015&amp;pages=61-64&amp;pmid=25951284&amp;doi=10.1038/nature14441&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Kim D., Shin J., Kim S.. Implementation
+of reservoir computing
+using volatile WO -based memristor. Appl. Surf.
+Sci. 2022;599:153876.  doi: 10.1016/j.apsusc.2022.153876.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.apsusc.2022.153876"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Surf. Sci.&amp;title=Implementation of reservoir computing using volatile WO -based memristor&amp;author=D. Kim&amp;author=J. Shin&amp;author=S. Kim&amp;volume=599&amp;publication_year=2022&amp;pages=153876&amp;doi=10.1016/j.apsusc.2022.153876&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Lee S., Park Y., Jung S., Kim S.. IGZO/SnOx-based dynamic
+memristor with fading memory effect for reservoir computing. J. Chem. Phys. 2023;159:234701.  doi: 10.1063/5.0185677.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0185677"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38099552"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chem. Phys.&amp;title=IGZO/SnOx-based dynamic memristor with fading memory effect for reservoir computing&amp;author=S. Lee&amp;author=Y. Park&amp;author=S. Jung&amp;author=S. Kim&amp;volume=159&amp;publication_year=2023&amp;pages=234701&amp;pmid=38099552&amp;doi=10.1063/5.0185677&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Cao X., Xiao Y., Ma Z., Chen W., Diao S., Zheng Z., Liu Z., Pan S., Ge J.. Reservoir
+computing using interfacial memristors with native SiOx nanostructures
+modified by room-temperature plasma oxidation. ACS Appl. Nano Mater. 2024;7:5030–5039. doi: 10.1021/acsanm.3c05797.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsanm.3c05797"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Nano Mater.&amp;title=Reservoir computing using interfacial memristors with native SiOx nanostructures modified by room-temperature plasma oxidation&amp;author=X. Cao&amp;author=Y. Xiao&amp;author=Z. Ma&amp;author=W. Chen&amp;author=S. Diao&amp;volume=7&amp;publication_year=2024&amp;pages=5030-5039&amp;doi=10.1021/acsanm.3c05797&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Jaafar A. H., Shao L., Dai P., Zhang T., Han Y., Beanland R., Kemp N. T., Bartlett P. N., Hector A. L., Huang R.. 3D-structured mesoporous silica memristors for neuromorphic switching
+and reservoir computing. Nanoscale. 2022;14:17170–17181. doi: 10.1039/D2NR05012A.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D2NR05012A"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36380717"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale&amp;title=3D-structured mesoporous silica memristors for neuromorphic switching and reservoir computing&amp;author=A. H. Jaafar&amp;author=L. Shao&amp;author=P. Dai&amp;author=T. Zhang&amp;author=Y. Han&amp;volume=14&amp;publication_year=2022&amp;pages=17170-17181&amp;pmid=36380717&amp;doi=10.1039/D2NR05012A&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Park S. O., Jeong H., Park J., Bae J., Choi S.. Experimental
+demonstration of highly reliable dynamic memristor for artificial
+neuron and neuromorphic computing. Nat. Commun. 2022;13:2888. doi: 10.1038/s41467-022-30539-6.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-022-30539-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9166790"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35660724"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Experimental demonstration of highly reliable dynamic memristor for artificial neuron and neuromorphic computing&amp;author=S. O. Park&amp;author=H. Jeong&amp;author=J. Park&amp;author=J. Bae&amp;author=S. Choi&amp;volume=13&amp;publication_year=2022&amp;pages=2888&amp;pmid=35660724&amp;doi=10.1038/s41467-022-30539-6&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Du C., Cai F., Zidan M. A., Ma W., Lee S. H., Lu W. D.. Reservoir
+computing using dynamic memristors for temporal information processing. Nat. Commun. 2017;8:2204. doi: 10.1038/s41467-017-02337-y.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-017-02337-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5736649"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29259188"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Reservoir computing using dynamic memristors for temporal information processing&amp;author=C. Du&amp;author=F. Cai&amp;author=M. A. Zidan&amp;author=W. Ma&amp;author=S. H. Lee&amp;volume=8&amp;publication_year=2017&amp;pages=2204&amp;pmid=29259188&amp;doi=10.1038/s41467-017-02337-y&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Farronato M., Mannocci P., Melegari M., Ricci S., Compagnoni C. M., Ielmini D.. Reservoir computing
+with charge-trap memory based on
+a MoS2 channel for neuromorphic engineering. Adv. Mater. 2023;35:2205381.  doi: 10.1002/adma.202205381.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adma.202205381"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36222391"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Mater.&amp;title=Reservoir computing with charge-trap memory based on a MoS2 channel for neuromorphic engineering&amp;author=M. Farronato&amp;author=P. Mannocci&amp;author=M. Melegari&amp;author=S. Ricci&amp;author=C. M. Compagnoni&amp;volume=35&amp;publication_year=2023&amp;pages=2205381&amp;pmid=36222391&amp;doi=10.1002/adma.202205381&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Guo D., Kapur O., Dai P., Han Y., Beanland R., Jiang L., de Groot C. H., Huang R.. Reservoir computing
+using back-end-of-line SiC-based memristors. Mater. Adv. 2023;4:5305–5313. doi: 10.1039/D3MA00141E.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D3MA00141E"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mater. Adv.&amp;title=Reservoir computing using back-end-of-line SiC-based memristors&amp;author=D. Guo&amp;author=O. Kapur&amp;author=P. Dai&amp;author=Y. Han&amp;author=R. Beanland&amp;volume=4&amp;publication_year=2023&amp;pages=5305-5313&amp;doi=10.1039/D3MA00141E&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Mao S., Sun B., Zhou G., Guo T., Wang J., Zhao Y.. Applications
+of biomemristors in next generation wearable electronics Check for
+updates. Nanoscale Horiz. 2022;7:822–848. doi: 10.1039/D2NH00163B.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D2NH00163B"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35697026"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale Horiz.&amp;title=Applications of biomemristors in next generation wearable electronics Check for updates&amp;author=S. Mao&amp;author=B. Sun&amp;author=G. Zhou&amp;author=T. Guo&amp;author=J. Wang&amp;volume=7&amp;publication_year=2022&amp;pages=822-848&amp;pmid=35697026&amp;doi=10.1039/D2NH00163B&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Najem J. S., Taylor G. J., Weiss R. J., Hasan M. S., Rose G., Schuman C. D., Belianinov A., Collier C. P., Sarles S. A.. Memristive.
+Ion Channel-Doped Biomembranes as Synaptic Mimics. ACS Nano. 2018;12:4702–4711. doi: 10.1021/acsnano.8b01282.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.8b01282"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29578693"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Memristive. Ion Channel-Doped Biomembranes as Synaptic Mimics&amp;author=J. S. Najem&amp;author=G. J. Taylor&amp;author=R. J. Weiss&amp;author=M. S. Hasan&amp;author=G. Rose&amp;volume=12&amp;publication_year=2018&amp;pages=4702-4711&amp;pmid=29578693&amp;doi=10.1021/acsnano.8b01282&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Armendarez N. X., Mohamed A. S., Dhungel A., Hossain M. R., Hasan M. S., Najem J. S.. Brain-Inspired Reservoir Computing Using Memristors
+with Tunable Dynamics and Short-Term Plasticity. ACS Appl. Mater. Interface. 2024;16:6176–6188. doi: 10.1021/acsami.3c16003.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.3c16003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38271202"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interface&amp;title=Brain-Inspired Reservoir Computing Using Memristors with Tunable Dynamics and Short-Term Plasticity&amp;author=N. X. Armendarez&amp;author=A. S. Mohamed&amp;author=A. Dhungel&amp;author=M. R. Hossain&amp;author=M. S. Hasan&amp;volume=16&amp;publication_year=2024&amp;pages=6176-6188&amp;pmid=38271202&amp;doi=10.1021/acsami.3c16003&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17a"><named-content content-type="citation-string">Najem J. S., Hasan M. S., Williams R. S., Weiss R. J., Rose G. S., Taylor G. J., Sarles S. A., Collier C. P.. Dynamical
+nonlinear memory capacitance in biomimetic membranes. Nat. Commun. 2019;10:3239. doi: 10.1038/s41467-019-11223-8.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-019-11223-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6642212"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31324794"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Dynamical nonlinear memory capacitance in biomimetic membranes&amp;author=J. S. Najem&amp;author=M. S. Hasan&amp;author=R. S. Williams&amp;author=R. J. Weiss&amp;author=G. S. Rose&amp;volume=10&amp;publication_year=2019&amp;pages=3239&amp;pmid=31324794&amp;doi=10.1038/s41467-019-11223-8&amp;"/></mixed-citation><mixed-citation id="note1"><named-content content-type="citation-string">Erratum in:</named-content></mixed-citation><mixed-citation id="cit17a1"><named-content content-type="citation-string">Najem J. S., Hasan M. S., Williams R. S., Weiss R. J., Rose G. S., Taylor G. J., Sarles S. A., Collier C. P.. Dynamical nonlinear memory capacitance in biomimetic
+membranes. Nat. Commun. 2019;10:3852. doi: 10.1038/s41467-019-11223-8.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-019-11223-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6642212"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31324794"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Dynamical nonlinear memory capacitance in biomimetic membranes&amp;author=J. S. Najem&amp;author=M. S. Hasan&amp;author=R. S. Williams&amp;author=R. J. Weiss&amp;author=G. S. Rose&amp;volume=10&amp;publication_year=2019&amp;pages=3852&amp;pmid=31324794&amp;doi=10.1038/s41467-019-11223-8&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Hou Y., Ling Y., Wang Y., Wang M., Chen Y., Li X., Hou X.. Learning from the brain: Bioinspired nanofluidics. J. Phys. Chem. Lett. 2023;14:2891–2900. doi: 10.1021/acs.jpclett.2c03930.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.2c03930"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36927003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=Learning from the brain: Bioinspired nanofluidics&amp;author=Y. Hou&amp;author=Y. Ling&amp;author=Y. Wang&amp;author=M. Wang&amp;author=Y. Chen&amp;volume=14&amp;publication_year=2023&amp;pages=2891-2900&amp;pmid=36927003&amp;doi=10.1021/acs.jpclett.2c03930&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Xiong T., Li C., He X., Xie B., Zong J., Jiang Y., Ma W., Wu F., Fei J., Yu P., Mao L.. Neuromorphic
+functions with a polyelectrolyte-confined fluidic memristor. Science. 2023;379:156–161. doi: 10.1126/science.adc9150.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.adc9150"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36634194"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Neuromorphic functions with a polyelectrolyte-confined fluidic memristor&amp;author=T. Xiong&amp;author=C. Li&amp;author=X. He&amp;author=B. Xie&amp;author=J. Zong&amp;volume=379&amp;publication_year=2023&amp;pages=156-161&amp;pmid=36634194&amp;doi=10.1126/science.adc9150&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Noy A., Li Z., Darling S. B.. Fluid learning: Mimicking brain computing with neuromorphic
+nanofluidic devices. Nano Today. 2023;53:102043.  doi: 10.1016/j.nantod.2023.102043.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.nantod.2023.102043"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Today&amp;title=Fluid learning: Mimicking brain computing with neuromorphic nanofluidic devices&amp;author=A. Noy&amp;author=Z. Li&amp;author=S. B. Darling&amp;volume=53&amp;publication_year=2023&amp;pages=102043&amp;doi=10.1016/j.nantod.2023.102043&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Robin P., Emmerich T., Ismail A., Niguès A., You Y., Nam G.-H., Keerthi A., Siria A., Geim A. K., Radha B., Bocquet L.. Long-term
+memory and synapse-like
+dynamics in two-dimensional nanofluidic channels. Science. 2023;379:161–167. doi: 10.1126/science.adc9931.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.adc9931"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36634187"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Long-term memory and synapse-like dynamics in two-dimensional nanofluidic channels&amp;author=P. Robin&amp;author=T. Emmerich&amp;author=A. Ismail&amp;author=A. Niguès&amp;author=Y. You&amp;volume=379&amp;publication_year=2023&amp;pages=161-167&amp;pmid=36634187&amp;doi=10.1126/science.adc9931&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Kamsma T. M., Kim J., Kim K., Boon W. Q., Spitoni C., Park J., van Roij R.. Brain-inspired computing with fluidic iontronic nanochannels. Proc. Natl. Acad. Sci. U.S.A. 2024;121:e2320242121.  doi: 10.1073/pnas.2320242121.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.2320242121"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11067030"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38657046"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U.S.A.&amp;title=Brain-inspired computing with fluidic iontronic nanochannels&amp;author=T. M. Kamsma&amp;author=J. Kim&amp;author=K. Kim&amp;author=W. Q. Boon&amp;author=C. Spitoni&amp;volume=121&amp;publication_year=2024&amp;pages=e2320242121&amp;pmid=38657046&amp;doi=10.1073/pnas.2320242121&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Barnaveli A., Kamsma T. M., Boon W. Q., van Roij R.. Pressure-gated microfluidic
+memristor for pulsatile information processing. Phys. Rev. Applied. 2024;22:054057.  doi: 10.1103/PhysRevApplied.22.054057.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevApplied.22.054057"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. Applied&amp;title=Pressure-gated microfluidic memristor for pulsatile information processing&amp;author=A. Barnaveli&amp;author=T. M. Kamsma&amp;author=W. Q. Boon&amp;author=R. van Roij&amp;volume=22&amp;publication_year=2024&amp;pages=054057&amp;doi=10.1103/PhysRevApplied.22.054057&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Ramirez P., Gómez V., Cervera J., Mafe S., Bisquert J.. Synaptical
+tunability of multipore nanofluidic memristors. J. Phys. Chem. Lett. 2023;14:10930. doi: 10.1021/acs.jpclett.3c02796.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.3c02796"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38033300"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=Synaptical tunability of multipore nanofluidic memristors&amp;author=P. Ramirez&amp;author=V. Gómez&amp;author=J. Cervera&amp;author=S. Mafe&amp;author=J. Bisquert&amp;volume=14&amp;publication_year=2023&amp;pages=10930&amp;pmid=38033300&amp;doi=10.1021/acs.jpclett.3c02796&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Han S. H., Kim S. I., Oh M.-A., Chung T. D.. Iontronic analog
+of synaptic plasticity: Hydrogel-based ionic diode with chemical precipitation
+and dissolution. Proc. Natl. Acad. Sci. U.S.A. 2023;120:e2211442120.  doi: 10.1073/pnas.2211442120.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.2211442120"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9910479"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36574693"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U.S.A.&amp;title=Iontronic analog of synaptic plasticity: Hydrogel-based ionic diode with chemical precipitation and dissolution&amp;author=S. H. Han&amp;author=S. I. Kim&amp;author=M.-A. Oh&amp;author=T. D. Chung&amp;volume=120&amp;publication_year=2023&amp;pages=e2211442120&amp;pmid=36574693&amp;doi=10.1073/pnas.2211442120&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Kamsma T., Rossing E., Spitoni C., van Roij R.. Advanced iontronic
+spiking modes with multiscale diffusive dynamics in a fluidic circuit. Neuromorphic Comput. Eng. 2024;4:024003.  doi: 10.1088/2634-4386/ad40ca.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/2634-4386/ad40ca"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuromorphic Comput. Eng.&amp;title=Advanced iontronic spiking modes with multiscale diffusive dynamics in a fluidic circuit&amp;author=T. Kamsma&amp;author=E. Rossing&amp;author=C. Spitoni&amp;author=R. van Roij&amp;volume=4&amp;publication_year=2024&amp;pages=024003&amp;doi=10.1088/2634-4386/ad40ca&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Emmerich T., Teng Y., Ronceray N., Lopriore E., Chiesa R., Chernev A., Artemov V., Di Ventra M., Kis A., Radenovic A.. Nanofluidic logic with mechano–ionic memristive
+switches. Nat. Electron. 2024;7:271–278. doi: 10.1038/s41928-024-01137-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41928-024-01137-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11045460"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38681725"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Electron.&amp;title=Nanofluidic logic with mechano–ionic memristive switches&amp;author=T. Emmerich&amp;author=Y. Teng&amp;author=N. Ronceray&amp;author=E. Lopriore&amp;author=R. Chiesa&amp;volume=7&amp;publication_year=2024&amp;pages=271-278&amp;pmid=38681725&amp;doi=10.1038/s41928-024-01137-9&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Sabbagh B., Fraiman N. E., Fish A., Yossifon G.. Designing with iontronic
+logic gatesFrom a single polyelectrolyte diode to an integrated
+ionic circuit. ACS Appl. Mater. Interfaces. 2023;15:23361. doi: 10.1021/acsami.3c00062.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.3c00062"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10197067"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37068481"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Designing with iontronic logic gatesFrom a single polyelectrolyte diode to an integrated ionic circuit&amp;author=B. Sabbagh&amp;author=N. E. Fraiman&amp;author=A. Fish&amp;author=G. Yossifon&amp;volume=15&amp;publication_year=2023&amp;pages=23361&amp;pmid=37068481&amp;doi=10.1021/acsami.3c00062&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Cervera J., Portillo S., Ramirez P., Mafe S.. Modeling of memory
+effects in nanofluidic diodes. Phys. Fluids. 2024;36:047129.  doi: 10.1063/5.0204219.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0204219"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Fluids&amp;title=Modeling of memory effects in nanofluidic diodes&amp;author=J. Cervera&amp;author=S. Portillo&amp;author=P. Ramirez&amp;author=S. Mafe&amp;volume=36&amp;publication_year=2024&amp;pages=047129&amp;doi=10.1063/5.0204219&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Portillo S., Manzanares J. A., Ramirez P., Bisquert J., Mafe S., Cervera J.. pH-dependent
+effects in nanofluidic memristors. J. Phys.
+Chem. Lett. 2024;15:7793–7798. doi: 10.1021/acs.jpclett.4c01610.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpclett.4c01610"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11299186"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39049562"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. Lett.&amp;title=pH-dependent effects in nanofluidic memristors&amp;author=S. Portillo&amp;author=J. A. Manzanares&amp;author=P. Ramirez&amp;author=J. Bisquert&amp;author=S. Mafe&amp;volume=15&amp;publication_year=2024&amp;pages=7793-7798&amp;pmid=39049562&amp;doi=10.1021/acs.jpclett.4c01610&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Portillo S., Cervera J., Mafe S., Ramirez P.. Reversible logic with
+a nanofluidic memristor. Phys. Rev. E. 2024;110:065101.  doi: 10.1103/PhysRevE.110.065101.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevE.110.065101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="39916200"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. E&amp;title=Reversible logic with a nanofluidic memristor&amp;author=S. Portillo&amp;author=J. Cervera&amp;author=S. Mafe&amp;author=P. Ramirez&amp;volume=110&amp;publication_year=2024&amp;pages=065101&amp;pmid=39916200&amp;doi=10.1103/PhysRevE.110.065101&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Apel P. Y., Korchev Y. E., Siwy Z., Spohr R., Yoshida M.. Diode-like
+single-ion track membrane prepared by electro-stopping. Nucl. Instrum. Methods Phys. Res., Sect. B. 2001;184:337–346. doi: 10.1016/S0168-583X(01)00722-4.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0168-583X(01)00722-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nucl. Instrum. Methods Phys. Res., Sect. B&amp;title=Diode-like single-ion track membrane prepared by electro-stopping&amp;author=P. Y. Apel&amp;author=Y. E. Korchev&amp;author=Z. Siwy&amp;author=R. Spohr&amp;author=M. Yoshida&amp;volume=184&amp;publication_year=2001&amp;pages=337-346&amp;doi=10.1016/S0168-583X(01)00722-4&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Ramirez P., Garcia-Morales V., Gomez V., Ali M., Nasir S., Ensinger W., Mafe S.. Hybrid circuits with nanofluidic
+diodes and load capacitors. Phys. Rev. Appl. 2017;7:064035.  doi: 10.1103/PhysRevApplied.7.064035.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevApplied.7.064035"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. Appl.&amp;title=Hybrid circuits with nanofluidic diodes and load capacitors&amp;author=P. Ramirez&amp;author=V. Garcia-Morales&amp;author=V. Gomez&amp;author=M. Ali&amp;author=S. Nasir&amp;volume=7&amp;publication_year=2017&amp;pages=064035&amp;doi=10.1103/PhysRevApplied.7.064035&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Ramirez P., Cervera J., Ali M., Ensinger W., Mafe S.. Logic functions
+with stimuli-responsive single nanopores. ChemElectroChem. 2014;1:698–705. doi: 10.1002/celc.201300255.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/celc.201300255"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ChemElectroChem.&amp;title=Logic functions with stimuli-responsive single nanopores&amp;author=P. Ramirez&amp;author=J. Cervera&amp;author=M. Ali&amp;author=W. Ensinger&amp;author=S. Mafe&amp;volume=1&amp;publication_year=2014&amp;pages=698-705&amp;doi=10.1002/celc.201300255&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Ma T., Janot J. M., Balme S.. Track-etched
+nanopore/membrane: From
+fundamental to applications. Small Methods. 2020;4:2000366.  doi: 10.1002/smtd.202000366.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smtd.202000366"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small Methods&amp;title=Track-etched nanopore/membrane: From fundamental to applications&amp;author=T. Ma&amp;author=J. M. Janot&amp;author=S. Balme&amp;volume=4&amp;publication_year=2020&amp;pages=2000366&amp;doi=10.1002/smtd.202000366&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Siwy Z. S., Bruening M. L., Howorka S.. Nanopores:
+synergy from DNA sequencing
+to industrial filtration – small holes with big impact. Chem. Soc. Rev. 2023;52:1983–1994. doi: 10.1039/D2CS00894G.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D2CS00894G"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36794856"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=Nanopores: synergy from DNA sequencing to industrial filtration – small holes with big impact&amp;author=Z. S. Siwy&amp;author=M. L. Bruening&amp;author=S. Howorka&amp;volume=52&amp;publication_year=2023&amp;pages=1983-1994&amp;pmid=36794856&amp;doi=10.1039/D2CS00894G&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Duleba D., Johnson R. P.. Sensing with ion current rectifying solid-state nanopores. Curr. Opin. Electrochem. 2022;34:100989.  doi: 10.1016/j.coelec.2022.100989.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.coelec.2022.100989"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Electrochem.&amp;title=Sensing with ion current rectifying solid-state nanopores&amp;author=D. Duleba&amp;author=R. P. Johnson&amp;volume=34&amp;publication_year=2022&amp;pages=100989&amp;doi=10.1016/j.coelec.2022.100989&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Lin C., Wong P., Wang P., Siwy Z. S., Yeh L.. Electrodiffusioosmosis-induced
+negative differential resistance in pH-regulated mesopores containing
+purely monovalent solutions. ACS Appl. Mater.
+Interfaces. 2020;12:3198–3204. doi: 10.1021/acsami.9b18524.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.9b18524"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31846283"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Electrodiffusioosmosis-induced negative differential resistance in pH-regulated mesopores containing purely monovalent solutions&amp;author=C. Lin&amp;author=P. Wong&amp;author=P. Wang&amp;author=Z. S. Siwy&amp;author=L. Yeh&amp;volume=12&amp;publication_year=2020&amp;pages=3198-3204&amp;pmid=31846283&amp;doi=10.1021/acsami.9b18524&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Paul A., Aluru N. R.. Nanoscale electrohydrodynamic ion transport: influences
+of channel geometry and polarization-induced surface charges. Phys. Rev. E. 2024;109:025105.  doi: 10.1103/PhysRevE.109.025105.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevE.109.025105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38491612"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. E&amp;title=Nanoscale electrohydrodynamic ion transport: influences of channel geometry and polarization-induced surface charges&amp;author=A. Paul&amp;author=N. R. Aluru&amp;volume=109&amp;publication_year=2024&amp;pages=025105&amp;pmid=38491612&amp;doi=10.1103/PhysRevE.109.025105&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Queralt-Martín M., López M. L., Aguilella-Arzo M., Aguilella V. M., Alcaraz A.. Scaling behavior of
+ionic transport in membrane nanochannels. Nano
+Lett. 2018;18:6604–6610. doi: 10.1021/acs.nanolett.8b03235.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.8b03235"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6242701"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30178677"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Scaling behavior of ionic transport in membrane nanochannels&amp;author=M. Queralt-Martín&amp;author=M. L. López&amp;author=M. Aguilella-Arzo&amp;author=V. M. Aguilella&amp;author=A. Alcaraz&amp;volume=18&amp;publication_year=2018&amp;pages=6604-6610&amp;pmid=30178677&amp;doi=10.1021/acs.nanolett.8b03235&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Cervera J., Schiedt B., Neumann R., Mafe S., Ramirez P.. Ionic conduction,
+rectification, and selectivity in single conical nanopores. J. Chem. Phys. 2006;124:104706.  doi: 10.1063/1.2179797.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.2179797"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16542096"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chem. Phys.&amp;title=Ionic conduction, rectification, and selectivity in single conical nanopores&amp;author=J. Cervera&amp;author=B. Schiedt&amp;author=R. Neumann&amp;author=S. Mafe&amp;author=P. Ramirez&amp;volume=124&amp;publication_year=2006&amp;pages=104706&amp;pmid=16542096&amp;doi=10.1063/1.2179797&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Manzanares J. A., Cervera J., Mafe S.. Processing weak electrical signals
+with threshold-potential nanostructures showing a high variability. Appl. Phys. Lett. 2011;99:153703.  doi: 10.1063/1.3650712.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.3650712"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Processing weak electrical signals with threshold-potential nanostructures showing a high variability&amp;author=J. A. Manzanares&amp;author=J. Cervera&amp;author=S. Mafe&amp;volume=99&amp;publication_year=2011&amp;pages=153703&amp;doi=10.1063/1.3650712&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Cervera J., Claver J. M., Mafe S.. Individual variability and average
+reliability in parallel networks of heterogeneous biological and artificial
+nanostructures. IEEE Trans. Nanotechnol. 2013;12:1198–1205. doi: 10.1109/TNANO.2013.2283871.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1109/TNANO.2013.2283871"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEEE Trans. Nanotechnol.&amp;title=Individual variability and average reliability in parallel networks of heterogeneous biological and artificial nanostructures&amp;author=J. Cervera&amp;author=J. M. Claver&amp;author=S. Mafe&amp;volume=12&amp;publication_year=2013&amp;pages=1198-1205&amp;doi=10.1109/TNANO.2013.2283871&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Cervera J., Levin M., Mafe S.. Bioelectricity
+of non-excitable cells
+and multicellular pattern memories: Biophysical modeling. Phys. Rep. 2023;1004:1–31. doi: 10.1016/j.physrep.2022.12.003.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.physrep.2022.12.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rep.&amp;title=Bioelectricity of non-excitable cells and multicellular pattern memories: Biophysical modeling&amp;author=J. Cervera&amp;author=M. Levin&amp;author=S. Mafe&amp;volume=1004&amp;publication_year=2023&amp;pages=1-31&amp;doi=10.1016/j.physrep.2022.12.003&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl5c00853_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path b0ea/12203634/f0422506ac2c/nl5c00853_si_001.pdf?><?cloudpmc-bucket app?><?size 445275?></media></supplementary-material></sec><sec id="_adda93_" xml:lang="en" sec-type="data-availability-statement" disp-level="2"><title>Data Availability Statement</title><p>Data will be
+made available on reasonable request.</p></sec></sec></body></article>

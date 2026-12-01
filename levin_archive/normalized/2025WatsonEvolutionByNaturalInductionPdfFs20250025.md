@@ -3,7 +3,7 @@ title: "Evolution by natural induction"
 year: "2025"
 doi: "10.1098/rsfs.2025.0025"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025WatsonEvolutionByNaturalInduction.pdf"
+source_path: "levin_archive/papers/2025WatsonEvolutionByNaturalInduction.pdf"
 pages: 25
 content_suspect: false
 quality: "ok"

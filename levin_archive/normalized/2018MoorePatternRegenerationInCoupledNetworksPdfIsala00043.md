@@ -3,7 +3,7 @@ title: "Pattern Regeneration in Coupled Networks"
 year: "2018"
 doi: "10.1162/isal_a_00043"
 source_format: "pdf"
-source_path: "levin_archive\papers\2018MoorePatternRegenerationInCoupledNetworksInT.pdf"
+source_path: "levin_archive/papers/2018MoorePatternRegenerationInCoupledNetworksInT.pdf"
 pages: 2
 content_suspect: false
 quality: "ok"

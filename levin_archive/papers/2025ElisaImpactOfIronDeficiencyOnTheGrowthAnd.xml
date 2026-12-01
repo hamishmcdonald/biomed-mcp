@@ -1,0 +1,811 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="mbo370015" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Microbiologyopen</journal-id><journal-id journal-id-type="iso-abbrev">Microbiologyopen</journal-id><journal-id journal-id-type="pmc-domain-id">1887</journal-id><journal-id journal-id-type="pmc-domain">micropen</journal-id><journal-id journal-id-type="nlm-id">101588314</journal-id><journal-id journal-id-type="publisher-id">MBO3</journal-id><journal-title-group><journal-title>MicrobiologyOpen</journal-title></journal-title-group><issn pub-type="epub">2045-8827</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12127773</article-id><article-id pub-id-type="pmcid-ver">PMC12127773.1</article-id><article-id pub-id-type="pmcaid">12127773</article-id><article-id pub-id-type="pmcaiid">12127773</article-id><article-id pub-id-type="pmid">40452591</article-id><article-id pub-id-type="doi">10.1002/mbo3.70015</article-id><article-id pub-id-type="publisher-id">MBO370015</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Impact of Iron Deficiency on the Growth and Bioelectrical Profile of Different Gut Bacteria</article-title></title-group><contrib-group><contrib id="mbo370015-cr-0001" contrib-type="author"><name name-style="western"><surname>Quarta</surname><given-names initials="E">Elisa</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mbo370015-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mbo370015-cr-0002" contrib-type="author"><name name-style="western"><surname>Bourqqia‐Ramzi</surname><given-names initials="M">Marwane</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0003" contrib-type="author"><name name-style="western"><surname>Muñoz‐Rodriguez</surname><given-names initials="D">David</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0004" contrib-type="author"><name name-style="western"><surname>García‐Esteban</surname><given-names initials="MT">María Teresa</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-9041-6736</contrib-id><xref rid="mbo370015-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mbo370015-cr-0005" contrib-type="author"><name name-style="western"><surname>Murciano‐Cespedosa</surname><given-names initials="A">Antonio</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0006" contrib-type="author"><name name-style="western"><surname>Mateos González</surname><given-names initials="Á">Álvaro</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0007" contrib-type="author"><name name-style="western"><surname>Conejero‐Meca</surname><given-names initials="FJ">Francisco José</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0008" contrib-type="author"><name name-style="western"><surname>Lombardo‐Hernandez</surname><given-names initials="J">Juan</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mbo370015-cr-0009" contrib-type="author"><name name-style="western"><surname>Mansilla‐Guardiola</surname><given-names initials="J">Jesús</given-names></name><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mbo370015-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mbo370015-cr-0010" contrib-type="author"><name name-style="western"><surname>Baroni</surname><given-names initials="S">Simona</given-names></name><xref rid="mbo370015-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mbo370015-cr-0011" contrib-type="author"><name name-style="western"><surname>Geninatti Crich</surname><given-names initials="S">Simonetta</given-names></name><xref rid="mbo370015-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mbo370015-cr-0012" contrib-type="author"><name name-style="western"><surname>Geuna</surname><given-names initials="S">Stefano</given-names></name><xref rid="mbo370015-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="mbo370015-cr-0013" contrib-type="author"><name name-style="western"><surname>Munaron</surname><given-names initials="L">Luca</given-names></name><xref rid="mbo370015-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="mbo370015-cr-0014" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chiabrando</surname><given-names initials="D">Deborah</given-names></name><xref rid="mbo370015-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>deborah.chiabrando@unito.it</email></address></contrib><contrib id="mbo370015-cr-0015" contrib-type="author" corresp="yes"><name name-style="western"><surname>Herrera‐Rincon</surname><given-names initials="C">Celia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-0748-8718</contrib-id><xref rid="mbo370015-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>ceherrer@ucm.es</email></address></contrib></contrib-group><aff id="mbo370015-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biodiversity, Ecology &amp; Evolution, and Modeling, Data Analysis &amp; Computational Tools for Biology Research Group, Biomathematics Unit, Faculty of Biological Sciences</named-content>
+<institution>Complutense University of Madrid</institution>
+<city>Madrid</city>
+<country country="ES">Spain</country>
+</aff><aff id="mbo370015-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center “Guido Tarone”</named-content>
+<institution>University of Torino</institution>
+<city>Turin</city>
+<country country="IT">Italy</country>
+</aff><aff id="mbo370015-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Genetic, Physiology and Microbiology, Unit of Microbiology, Faculty of Biological Sciences</named-content>
+<institution>Complutense University of Madrid</institution>
+<city>Madrid</city>
+<country country="ES">Spain</country>
+</aff><aff id="mbo370015-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical and Biological Sciences</named-content>
+<institution>University of Torino</institution>
+<city>Turin</city>
+<country country="IT">Italy</country>
+</aff><aff id="mbo370015-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Life Science and Systems Biology (DBIOS)</named-content>
+<institution>University of Torino</institution>
+<city>Turin</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Deborah Chiabrando (<email>deborah.chiabrando@unito.it</email>)<break/>
+Celia Herrera‐Rincon (<email>ceherrer@ucm.es</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>6</month><year>2025</year></pub-date><volume>14</volume><issue seq="20">3</issue><issue-id pub-id-type="pmc-issue-id">489139</issue-id><issue-id pub-id-type="doi">10.1002/mbo3.v14.3</issue-id><elocation-id>e70015</elocation-id><history>
+<date date-type="rev-recd"><day>10</day><month>11</month><year>2024</year></date>
+<date date-type="received"><day>25</day><month>6</month><year>2024</year></date>
+<date date-type="accepted"><day>16</day><month>12</month><year>2024</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>02</day><month>06</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>02</day><month>06</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-06-03 10:25:14.500"><day>03</day><month>06</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">MicrobiologyOpen</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MBO3-14-e70015.pdf"><?pdf-name MBO3-14-e70015.pdf?><?pdf-size 2191188?><?pdf-md5 6078d30fdfe286b0f179568ec41837a2?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:d149/12127773/6078d30fdfe2/MBO3-14-e70015.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MBO3-14-e70015.pdf"/><abstract><title>ABSTRACT</title><p>Scope: Iron deficiency (ID) is the most common nutritional deficiency worldwide, impacting gut bacteria's metabolism and cellular biochemistry, but its effects on the microbiota‐gut‐brain axis (MGB) are poorly understood. Early‐life ID‐related dysbiosis is linked to neurodevelopmental impairments like autism and attention deficit hyperactivity disorder. Studying ID's impact on bacterial signaling can guide interventions to target MGB in iron‐deficient populations. This study examined the responses of <italic toggle="yes">Escherichia coli</italic> (<italic toggle="yes">E. coli</italic>) and <italic toggle="yes">Limosilactobacillus reuteri</italic> (<italic toggle="yes">L. reuteri</italic>) to in‐vitro ID conditions using the iron chelator 2,2’‐Bipyridyl (BP). Methods and Results: We assessed and modeled their growth and cultivability and explored their bioelectric profiles using the voltage‐sensitive dye DiBAC4(3). Results showed differential responses: <italic toggle="yes">L. reuteri</italic>'s growth and cultivability were unaffected by BP, while <italic toggle="yes">E. coli</italic>'s growth rate and cultivability decreased under ID. Additionally, we created a deterministic mathematical model that demonstrated a decrease in the population's average reproduction rate in <italic toggle="yes">E. coli</italic> under ID. Only <italic toggle="yes">E. coli</italic> exhibited an altered bioelectric profile, marked by increased cell depolarization in ID conditions, which was largely rescued upon the addition of a saturating concentration of iron. Conclusion: These findings highlight specific bioelectrical responses in gut bacteria to ID. Understanding this variability is crucial for deciphering the microbiota's role in health and disease, particularly concerning nutritional iron imbalance and bacterial signaling in the MGB.</p></abstract><abstract abstract-type="graphical"><p>This study explores how iron deficiency (ID) affects <italic toggle="yes">Escherichia coli</italic> (<italic toggle="yes">E. coli</italic>) and <italic toggle="yes">Limosilactobacillus reuteri</italic> (<italic toggle="yes">L. reuteri</italic>) under laboratory conditions induced by the iron chelator 2,2'‐Bipyridyl (BP). <italic toggle="yes">L. reuteri</italic> showed no significant changes, whereas <italic toggle="yes">E. coli</italic> experienced reduced growth and altered bioelectric properties with increased cell depolarization. A mathematical model confirmed lower reproduction rates in <italic toggle="yes">E. coli</italic> due to ID. These findings underscore the diverse responses of gut bacteria to ID, offer insights into potential links with microbiota‐gut‐brain disorders, and emphasize the need for targeted interventions in iron‐deficient populations.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MBO3-14-e70015-g002.jpg"><?image-name MBO3-14-e70015-g002.jpg?><?image-size 91428?><?image-md5 417bf5135d7c592b36361ecd74380fe9?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 740?><?image-original-width 1054?><?image-scaled-height 493?><?image-scaled-width 702?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/417bf5135d7c/MBO3-14-e70015-g002.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group><kwd id="mbo370015-kwd-0001">bioelectricity</kwd><kwd id="mbo370015-kwd-0002">membrane potential</kwd><kwd id="mbo370015-kwd-0003">microbiota‐gut‐brain axis</kwd><kwd id="mbo370015-kwd-0004">nutritional deficiency</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>This research was funded by the Ramon y Cajal program through the Spanish Ministry of Science, State Agency for Research (RYC2020‐029499‐I) and by the Complutense University of Madrid (Research Project PR3/23‐30827) to C.H.‐R. We also gratefully acknowledge support from the University of Turin (Grant for Internationalization) to D.C., and the New York University Shanghai.</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="16"/><word-count count="10615"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.6 mode:remove_FC converted:02.06.2025</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations"><title>Abbreviations</title><def-item><term>BP</term><def><p>2,2'‐bipyridyl</p></def></def-item><def-item><term>CFU</term><def><p>colony‐forming units</p></def></def-item><def-item><term>CTRL</term><def><p>control group</p></def></def-item><def-item><term>DiBAC</term><def><p>bis‐(1,3‐dibutylbarbituric acid) trimethine oxonol</p></def></def-item><def-item><term>FAC</term><def><p>ferric ammonium citrate</p></def></def-item><def-item><term>ICP‐MS</term><def><p>inductively coupled plasma mass spectrometry</p></def></def-item><def-item><term>ID</term><def><p>iron deficiency</p></def></def-item><def-item><term>K<sup>+</sup>
+</term><def><p>potassium ion</p></def></def-item><def-item><term>MGB</term><def><p>microbiota‐gut‐brain axis</p></def></def-item><def-item><term>MRS</term><def><p>Man Rogosa Sharpe</p></def></def-item><def-item><term>RT</term><def><p>room temperature</p></def></def-item><def-item><term>TSA</term><def><p>tripticasein soy agar</p></def></def-item><def-item><term>TSB</term><def><p>trypticasein soy broth</p></def></def-item><def-item><term>VBNC</term><def><p>viable but nonculturable</p></def></def-item><def-item><term>Vmem</term><def><p>membrane potential</p></def></def-item></def-list><sec id="mbo370015-sec-0020"><label>1</label><title>Introduction</title><p>Iron deficiency (ID) is the most common nutritional deficiency worldwide, predominantly affecting individuals in low‐ and middle‐income countries, with approximately 1.4 billion people impacted worldwide (Zimmermann and Hurrell <xref rid="mbo370015-bib-0043" ref-type="bibr">2007</xref>). In situations where iron intake fails to meet the body's demands, iron stores become depleted. Absolute ID arises when iron reserves are insufficient to fulfill individual needs, often resulting in anemia. Anemia stemming from low iron levels is especially prevalent among young children (under 5 years old) and premenopausal women, particularly during pregnancy, and is associated with various pathological conditions. The crucial role of iron in systemic cellular biochemistry is widely acknowledged, as it participates in DNA and protein synthesis, acts as a cofactor for numerous enzymes, and contributes to structural proteins and physiological responses (Youdim <xref rid="mbo370015-bib-0042" ref-type="bibr">2000</xref>). Beyond its systemic effects, insufficient iron levels are associated with cognitive and neurobehavioral disorders (Lozoff et al. <xref rid="mbo370015-bib-0029" ref-type="bibr">2006</xref>). Inadequate maternal iron intake during gestation has been linked to autism, schizophrenia, and atypical brain structure in children (Georgieff <xref rid="mbo370015-bib-0017" ref-type="bibr">2020</xref>). Infants with ID exhibit compromised recognition memory, slower processing speed, and poorer bonding, persisting even after postnatal iron repletion (Youdim <xref rid="mbo370015-bib-0042" ref-type="bibr">2000</xref>). Early‐life ID has been shown to induce persistent changes in nociceptive processing (maintained in adulthood). Iron dependence on processes involved in oligodendroglia differentiation and myelination, as well as in dopamine function and related behaviors is extensively reported (Lozoff <xref rid="mbo370015-bib-0028" ref-type="bibr">2011</xref>). Since numerous enzymes in the Central Nervous System (CNS) are iron‐dependent, traditionally, attention has been paid to brain iron metabolism as the major role for the effects of ID on nervous system. Surprisingly, effects of ID on brain function are not fully reversed by iron supplementation therapies, (Felt et al. <xref rid="mbo370015-bib-0014" ref-type="bibr">2006</xref>) highlighting significant knowledge gaps and opportunities to explore the intricate interplay between nutritional ID and brain function.</p><p>The question of whether the impact of iron intake on neural tissue is solely direct or if intermediary systems related to diet, such as the gastrointestinal system, influence neural outcomes, remains unresolved. It is evident that dietary iron initially interacts with gut bacteria upon entering the body. While iron is primarily absorbed in the duodenum, any unabsorbed iron can enter the colonic lumen, where numerous microorganisms constituting the gut microbiota (mainly bacteria) reside. Iron is vital for these bacteria, and its availability consequently influences this microbial ecosystem (Seyoum et al. <xref rid="mbo370015-bib-0035" ref-type="bibr">2021</xref>). Iron is generally found in one of the two redox states: oxidized (ferric form) or reduced (ferrous form). Bacterial iron homeostasis is highly regulated, (Andrews et al. <xref rid="mbo370015-bib-0003" ref-type="bibr">2003</xref>) and bacteria use three major strategies to acquire iron: by producing ferric‐specific chelators called siderophores, by absorbing ferrous iron after reducing ferric iron, and by using host iron compounds such as heme and transferrin (Andrews et al. <xref rid="mbo370015-bib-0002" ref-type="bibr">2013</xref>). Prior work has focused largely on the effects of iron fortification (via oral supplementation) on gut ecosystem (Kontoghiorghes et al. <xref rid="mbo370015-bib-0023" ref-type="bibr">2005</xref>) and the serious side effects of iron over accumulation, including an increase in the growth and virulence of gut bacterial pathogens responsible for diarrhea and inflammation (Seyoum et al. <xref rid="mbo370015-bib-0035" ref-type="bibr">2021</xref>; Pasricha et al. <xref rid="mbo370015-bib-0033" ref-type="bibr">2021</xref>). An study by Kostenko et al. recently showed that both iron overload and deficiency significantly alter the fecal metabolome, and that these alterations persist even after a 7‐week washout period where mice returned to a standard diet, highlighting that early‐life dietary iron levels could have prolonged metabolic consequences (Kostenko et al. <xref rid="mbo370015-bib-0024" ref-type="bibr">2024</xref>).</p><p>Changes in the gut microbiota induced by nutritional deficiencies have been linked to alterations in the CNS through the microbiota‐gut‐brain (MGB) axis. However, the effects of iron insufficiency on the MGB axis, specifically on the signaling between gut bacteria and neural pathways, are largely unknown. A multitude of studies suggests that the MGB axis may play a pivotal role in the development and progression of certain neurological and neuropsychiatric conditions, including Alzheimer's disease, autism spectrum disorder, depression, and anxiety (as extensively reviewed in Murciano‐Brea et al. (<xref rid="mbo370015-bib-0032" ref-type="bibr">2021</xref>)). The association between ID during pregnancy and subsequent microbiome changes in childhood (Dostal et al. <xref rid="mbo370015-bib-0013" ref-type="bibr">2013</xref>) raises an intriguing question: <italic toggle="yes">could ID be influencing gut bacteria, thereby impacting the CNS through the MGB axis?</italic> In exploring a potential interplay between ID and the MGB axis, our initial focus was to investigate the effects of iron‐deficient conditions on two bacterial strains with known differential iron dependencies and that are commonly found in the human microbiota: <italic toggle="yes">Limosilactobacillus reuteri</italic> (<italic toggle="yes">L. reuteri</italic>) and <italic toggle="yes">Escherichia coli</italic> (<italic toggle="yes">E. coli</italic>). <italic toggle="yes">L. reuteri</italic>, along with other species within the Lactobacillus genus, has been shown to be iron‐independent, (Archibald <xref rid="mbo370015-bib-0005" ref-type="bibr">1983</xref>) even improving in some cases the iron adsorption, (Axling et al. <xref rid="mbo370015-bib-0006" ref-type="bibr">2020</xref>) whereas <italic toggle="yes">E. coli</italic> growth is clearly dependent on iron bioavailability. Since we are particularly interested in bacterial signaling to neural pathways, our main objective was to assess whether ID‐induced changes in bacterial growth dynamics might influence potential candidates for signaling to the neural component of the MGB. Specifically, we focused on investigating the effects of ID on a possible mediator of bacterial‐neuronal communication—the bacterial membrane potential (Vmem).</p><p>Bacterial cells are able to communicate each other within a population, and with other distant populations, using a sum of signals of different nature (Jones and Larkin <xref rid="mbo370015-bib-0021" ref-type="bibr">2021</xref>). Bacterial membrane displays the ability to establish and maintain gradients of electrical and electrochemical potentials. Previously, it was commonly thought that these Vmem patterns primarily contributed to maintaining bacterial equilibrium, with a primarily homeostatic function (Benarroch and Asally <xref rid="mbo370015-bib-0007" ref-type="bibr">2020</xref>). However, recent research has reshaped this perspective, unveiling the dynamic nature of bacterial Vmem and its involvement in relevant cellular functions and population behavior. Bacterial Vmem changes and subsequent ion fluxes are implied in cell‐to‐cell communication, (Prindle et al. <xref rid="mbo370015-bib-0034" ref-type="bibr">2015</xref>) antibiotic resistance, (Liu et al. <xref rid="mbo370015-bib-0027" ref-type="bibr">2015</xref>) proliferative capability, (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>) or environmental sensing (Bruni et al. <xref rid="mbo370015-bib-0009" ref-type="bibr">2017</xref>). Since Vmem is dynamic, and it is used by bacterial cells to interchange biological information, we emphasize the importance of further exploring the dynamics of bacterial Vmem and the bioelectrical changes in response to external stimuli, such as relevant ion deficiencies. Notably, the interaction between bacteria and sensory neurons using ions and ion‐channel mediated signaling, (Chiu et al. <xref rid="mbo370015-bib-0012" ref-type="bibr">2013</xref>) the inter‐bacterial communication via bioelectrical signals within and between biofilms, (Prindle et al. <xref rid="mbo370015-bib-0034" ref-type="bibr">2015</xref>; Humphries et al. <xref rid="mbo370015-bib-0019" ref-type="bibr">2017</xref>) and the bioelectricity‐driven localization of different bacterial species along the gut epithelium (Sun et al. <xref rid="mbo370015-bib-0038" ref-type="bibr">2024</xref>) suggest potential implications for long‐distance bioelectrical signaling within the MGB axis. To address these knowledge gaps and investigate the potential impact of ID on bacterial Vmem as a mediator of bacterial‐neural signaling, we selected two bacterial species with known differences in iron dependency. This choice ensured that any observed effects on Vmem would likely result from ID itself rather than from strain‐specific characteristics. Additionally, Vmem and growth are functionally linked, (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>; Bourqqia‐Ramzi et al. <xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>) suggesting that ID might induce notable alterations with important implications. To mimic conditions of ID in the bacterial environment, we used the chelator bipyridyl (BP), which has not previously been applied in a model like ours. Therefore, it was essential to confirm that the BP model effectively induced ID in the bacterial strains we studied.</p><p>Our research findings indicate that we successfully developed an iron‐deficiency model for bacteria using bipyridyl as a chelator, and <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> responded differently to ID in their culture surroundings. While <italic toggle="yes">L. reuteri</italic> displayed no changes in growth patterns or ability to grow when exposed to ID, <italic toggle="yes">E. coli</italic> experienced noticeable decreases in growth rate and ability to grow under the same conditions. Intriguingly, only <italic toggle="yes">E. coli</italic> exhibited changes in their bioelectric profile under conditions of ID, characterized by increased cell depolarization. The impact of ID on the Vmem in the <italic toggle="yes">E. coli</italic> population was reversed by approximately 90% when the chelator was applied alongside supplemental iron, indicating the clear effects of iron depletion on Vmem patterns. These observations highlight the diverse ways bacterial bioelectrical states react to ID. Given the prominent role of bioelectricity as a potential signaling mediator between neurons and bacteria, understanding these variations is essential for unraveling the microbiota's role in maintaining healthy gut‐brain signaling, particularly in conditions associated with imbalances in iron nutrition that affect the onset and/or progression of neurological disorders.</p></sec><sec id="mbo370015-sec-0030"><label>2</label><title>Experimental Section</title><sec id="mbo370015-sec-0040"><label>2.1</label><title>Bacterial Strains and Growth Conditions</title><p>The strains used in this study were <italic toggle="yes">Escherichia coli</italic> NCTC 9001 (<italic toggle="yes">E. coli</italic>) and <italic toggle="yes">Limosilactobacillus reuteri</italic> F275 ATCC 23272 (<italic toggle="yes">L. reuteri</italic>). Both strains were stored at −80°C in cryopreservation medium until use. The stock was then used to prepare cultures in liquid media: Trypticasein Soy Broth (TSB, Condalab; Madrid, Spain) for <italic toggle="yes">E. coli</italic> and Man Rogosa Sharpe (MRS, Condalab; Madrid, Spain) for <italic toggle="yes">L. reuteri</italic>. In all experiments, <italic toggle="yes">E. coli</italic> was grown at 37°C with O<sub>2</sub>. <italic toggle="yes">L. reuteri</italic> was grown at 37°C in microaerophilic environment. Microaerophilic conditions were achieved by setting a 1:5 air:culture ratio in the tubes.</p></sec><sec id="mbo370015-sec-0050"><label>2.2</label><title>Iron Deficiency (ID) Model: 2,2’‐Bipyridyl Iron Chelation</title><p>ID conditions were pharmacologically created, using the 2,2’‐Bipyridyl (BP) iron chelator (Sigma‐Aldrich, CAS‐No: 366‐18‐7). BP was prepared in an appropriate volume of ultrapure sterile water to generate a stock solution concentrated 10 mM. Bacterial cells were cultured in their respective culture medium in presence of BP at 250 µM and 500 µM for 8 h. Untreated cells were established as control group (BP 0 or CTR group).</p></sec><sec id="mbo370015-sec-0060"><label>2.3</label><title>Inductively Coupled Plasma Mass Spectrometry (ICP‐MS)</title><p>Intracellular metal quantification (iron, copper, zinc, and manganese) in the two bacteria strains was carried out by ICP‐MS analysis (Element‐2; Thermo‐Finnigan, Rodano (MI), Italy). First, cultures were prepared for cell precipitation. Bacteria were grown as described above. Once the mid‐late exponential phase of growth was reached, the optical density at 600 nm (OD) was measured and adjusted to ~0.01 in fresh TSB and MRS media (for <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic>, respectively). The bacteria were cultured for 8 h (h) at 250 µM and 500 µM of BP iron chelator (groups BP 250 and BP 500, respectively), as well as in absence of BP (CTR group). After this, bacteria were centrifuged (4000 g, 20 min, room temperature, RT), washed once in Phosphate Buffered Saline solution (PBS 1X), and centrifuged again (3500 g, 20 min, RT). An aliquot of 0.5 and 2 ml of HNO<sub>3</sub> (70%) was used to pre‐digest the resulting <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> bacterial pellets, respectively. The final volumes of the pre‐digested samples were measured, and 0.5 ml of each sample was introduced into a microwave digestion system (ETHOS UP Milestone, Bergamo, Italy) with the following heating protocol: ramp up to 150°C in 8 min, followed by 6 min at 150°C. After mineralization, the samples were collected and diluted with an appropriate volume of ultrapure water or HNO<sub>3</sub> (1%). Calibration curves were obtained using standard metal solutions (Sigma‐Aldrich) in the range 0.2–0.005 μg/mL.</p></sec><sec id="mbo370015-sec-0070"><label>2.4</label><title>Growth Dynamics Characterization: Optical Density and Cultivability</title><p>To evaluate bacterial growth in ID conditions, <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> were grown overnight according to their culture conditions, and sub‐cultured in fresh medium for 12–16 h until OD at 600 nm reached ~0.8, which corresponds to the late exponential phase of growth. At this point, cells were diluted to adjust the sample to an OD ~ 0.01. These cells were growth for 8 h in presence of 250 and 500 µM BP iron chelator or in absence of it (CTR group). A sample of each condition was taken every 2 h (<italic toggle="yes">t</italic> = 0, 2, 4, 6 and 8 h) to measure OD. The growth curve was constructed taking together the OD measurements from three biological replicates (three technical replicates each). To evaluate whether cultivability can be affected by the ID conditions (BP 0, BP 250 µM, BP 500 µM), at each time point (<italic toggle="yes">t</italic> = 0, 2, 4, 6, and 8 h), a sample was taken to dilute from 10<sup>−</sup>
+<sup>4</sup> to 10<sup>−</sup>
+<sup>7</sup> in PBS 1X and seeded by drop plate method in Petri dishes with Tripticasein Soy Agar (TSA, Condalab, Madrid, Spain) for <italic toggle="yes">E. coli</italic> and MRS for <italic toggle="yes">L. reuteri</italic>. After overnight incubation at 37°C, colony‐forming units (CFU) at appropriate dilution were counted. The growth curve was then constructed taking together the data from three biological replicates with, at least, ten technical replicates for each dilution and each condition. In <italic toggle="yes">E. coli</italic>, the same experiment was conducted to assess a possible rescue of bacterial growth following the administration of the chelator with supplemental iron, in the form of Ferric Ammonium Citrate (FAC; Sigma‐Aldrich, F5879). The experimental conditions included: CTR, BP 500 µM, BP 500 µM + FAC 1 mM, and BP 500 µM + FAC 2.5 mM.</p></sec><sec id="mbo370015-sec-0080"><label>2.5</label><title>Viability Assay: LIVE/DEAD Baclight Bacterial Viability Kit</title><p>Bacterial viability under ID was evaluated by growing <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> in the respective ID conditions (BP 0, BP 250 µM, BP 500 µM) for 8 h. A sample of each condition was taken every 2 h (<italic toggle="yes">t </italic>= 0, 2, 4, 6 and 8 h) to be treated with LIVE/DEAD BacLight bacterial viability kit (Invitrogen by ThermoFisher, L7007) solution. Images were taken with an excitation wavelength of 480‐490 nm and looking at the emission at 500 nm (colored in green, alive cells) and 635 nm (colored in red, dead cells). A Leica DMi8 (Leica microsystems; Milano, Italy) inverted microscope was used. A FITC LP filter was used for an excitation wavelength of 490 nm to detect alive cells (visible in green), while a N2.1 filter was used for an excitation wavelength of 515–560 nm to detect dead cells (visible in red), with an exposure time of 30 ms for each. Paired images of at least ten random fields were taken in each sample, both under FITC LP and N2.1 filters. Percentage of alive cells for each group at each time point was estimated to plot as 100 − ratio red/green.</p></sec><sec id="mbo370015-sec-0090"><label>2.6</label><title>Bioelectrical Response: DiBAC4(3) Imaging</title><p>Patterns of membrane potential (Vmem) in bacteria under the different ID conditions were evaluated using the voltage‐sensitive fluorescent dye bis‐(1,3‐dibutylbarbituric acid) trimethine oxonol or DiBAC4(3) (a Nernstian dye that accumulated in the cell in a potential‐dependent manner; DiBAC; Fisher Scientific ref. B438; Madrid, Spain). Once the mid‐late exponential phase of growth of <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> was reached, the OD was measured and adjusted to 0.01 in fresh TSB and MRS media, respectively. Bacteria grew in the respective ID conditions (BP 0, BP 250 µM, BP 500 µM) until the OD reached ~0.8, which corresponds to the late exponential phase of growth. At this point, cells were centrifuged (2000 g, 10 min, RT) and resuspended in PBS 1X, diluting the sample to an OD ~ 0.3. Due to the outer membrane of <italic toggle="yes">E. coli</italic>, we pretreated the cells with the chelator ethylenediaminetetraacetic acid (EDTA) for loading the fluorescent indicator, as previously described in Kralj et al. (<xref rid="mbo370015-bib-0025" ref-type="bibr">2011</xref>) and tested in Bourqqia‐Ramzi et al. (<xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>) Staining conditions (concentration and incubation time) were selected after an optimization process wherein different DiBAC concentrations and incubation times and temperatures were evaluated for each strain. Cells were incubated with DiBAC 50 µM (for <italic toggle="yes">E. coli</italic>) and DiBAC 100 µM (for <italic toggle="yes">L. reuteri</italic>) for 10 min and 20 min, respectively, at RT in the dark. In <italic toggle="yes">E. coli</italic>, the same experiment was conducted to assess a possible rescue of bacterial bioelectrical response following the administration of the chelator with supplemental iron. The experimental conditions included: CTR, BP 500 µM, and BP 500 µM + FAC 1 mM. A FITC LP filter (Leica DMi8) was used for an excitation wavelength of 450/490 nm with an exposure time of 30 ms. Paired images of at least four random fields were taken in each sample, both in brightfield (BF) and under FITC filters.</p></sec><sec id="mbo370015-sec-0100"><label>2.7</label><title>DiBAC4(3) Image Analysis</title><p>A custom‐written FIJI macro (ImageJ; National Institutes of Health, Bethesda, MD, USA) was used to identify bacterial cells on phase‐contrast images to create a mask for application on the FITC channel, as previously described (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>). Noncellular particulates and background noise were eliminated through size filtering and fluorescence intensity for each individual cell was measured. Using the DiBAC average fluorescence intensity from control bacteria (BP 0 or never exposed to iron chelator BP), we set the depolarization threshold at the mean value. Per each replicate and condition, we calculated the percentage of cells above the depolarization threshold from DiBAC images related to BF images. Per each condition, we used three independent biological replicates with three technical replicates and, at least, four images per sample. Histograms were generated by combining data from different replicates of the same condition.</p></sec><sec id="mbo370015-sec-0110"><label>2.8</label><title>Statistical Analysis</title><p>Data obtained from metal quantification, optical density measurements and cultivability assay, were analyzed by one‐way ANOVA (or non‐parametric test Kruskal‐Wallis; factor: metal and time point, respectively), followed by Tukey analysis for multiple comparisons. First, normality and homoscedasticity of the experimental groups (for each metal or for each time point, respectively) were checked by Kolmogorov‐Smirnov test and Barlett test. Bioelectrical response of bacteria (i.e., depolarization) to ID conditions was analyzed using logistic regression models. To do this, the experimental variations in the proportion of depolarized cells among the different experimental groups (increasing concentrations of BP, as a quantitative factor) were evaluated. The statistical analyses used, <italic toggle="yes">p</italic>‐values, and the number of replicate measurements (N) are stated in the Results section, in figure legends and Supplementary Tables. For all cases, a minimum of three biological replicates (including three technical replicates each) were used. Unless otherwise indicated, data are represented as mean ± standard error of the mean (SEM). The significance level was set to 0.05 in all cases. Statistical analysis and graphs were performed using STATA 2017 (Stata Statistical Software: Release 15, College Station, TX, USA) and GraphPad Prism v. 8.0.2. (GraphPad Software Inc., Boston, MA, USA).</p></sec><sec id="mbo370015-sec-0120"><label>2.9</label><title>Mathematical Model</title><p>A birth and death logistic model was used to represent the number of live and dead bacterial cells in <italic toggle="yes">E. coli</italic> population by the time‐dependent density functions n and m respectively. The parameters of the model are <italic toggle="yes">a</italic> birth rate <italic toggle="yes">b</italic>, measured in <italic toggle="yes">h</italic>
+<sup>−</sup>
+<sup>1</sup>, <italic toggle="yes">a</italic> death rate <italic toggle="yes">d</italic>, measured in <italic toggle="yes">h</italic>
+<sup>−</sup>
+<sup>1</sup>, and carrying capacity <italic toggle="yes">K</italic>: the maximal number of bacteria that the system can support. Initial conditions for <italic toggle="yes">n(t</italic> = <italic toggle="yes">0)</italic> = <italic toggle="yes">n</italic>
+<sub>
+<italic toggle="yes">0</italic>
+</sub> and <italic toggle="yes">m (t</italic> = <italic toggle="yes">0)</italic> = <italic toggle="yes">m</italic>
+<sub>
+<italic toggle="yes">0</italic>
+</sub> complete the set of model parameters.</p><p>Each of the experimental settings considered—CTR group or BP 0, BP 250 μM, and BP 500 μM—is described by a different set of parameters. For a given experimental setting, the system of ordinary differential equations describing <italic toggle="yes">n</italic> and <italic toggle="yes">m</italic> is.
+<disp-formula id="mbo370015-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mrow><mml:mfenced close="" open="{"><mml:mtable columnalign="left"><mml:mtr><mml:mtd><mml:mi>n</mml:mi><mml:mi mathvariant="normal">'</mml:mi><mml:mo>(</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo><mml:mo>=</mml:mo><mml:mo>(</mml:mo><mml:mi>b</mml:mi><mml:mo>−</mml:mo><mml:mi>d</mml:mi><mml:mo>)</mml:mo><mml:mspace width="0.25em"/><mml:mi>n</mml:mi><mml:mspace width="0.25em"/><mml:mo>(</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo><mml:mspace width="0.25em"/><mml:mfenced><mml:mrow><mml:mn>1</mml:mn><mml:mo>−</mml:mo><mml:mfrac><mml:mrow><mml:mi>n</mml:mi><mml:mspace width="0.25em"/><mml:mo>(</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mi>K</mml:mi></mml:mfrac></mml:mrow></mml:mfenced></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mi>m</mml:mi><mml:mo accent="false">′</mml:mo><mml:mspace width="0.25em"/><mml:mo>(</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo><mml:mo>=</mml:mo><mml:mi mathvariant="italic">dn</mml:mi><mml:mo>(</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo></mml:mtd></mml:mtr><mml:mtr><mml:mtd><mml:mi>n</mml:mi><mml:mo>(</mml:mo><mml:mn>0</mml:mn><mml:mo>)</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>n</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>,</mml:mo><mml:mspace width="0.25em"/><mml:mi>m</mml:mi><mml:mo>(</mml:mo><mml:mn>0</mml:mn><mml:mo>)</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>m</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:mtd></mml:mtr></mml:mtable></mml:mfenced><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p><p>The model is described in detail and justified in the Supporting Information. For each experimental setting, the model was fitted to the experimental data via a gradient descent‐type method on least‐square distance as described in the Supporting Information. At each experimental time, data for live and dead bacteria were taken from observations using the LIVE/DEAD BacLight bacterial viability kit.</p></sec></sec><sec sec-type="results" id="mbo370015-sec-0130"><label>3</label><title>Results</title><sec id="mbo370015-sec-0140"><label>3.1</label><title>ICP‐MS Confirms That 2,2’‐Bipyridyl (BP)‐Treatment Induces Iron Deficiency in <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. Reuteri</italic>
+</title><p>To induce ID conditions in <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic>, we utilized the widely used chelator 2,2’‐Bipyridyl (BP). BP functions as an iron chelator, capable of binding labile iron molecules present in aqueous solutions and sequestering them, thereby creating an iron‐deficient environment (Smith et al. <xref rid="mbo370015-bib-0036" ref-type="bibr">2021</xref>). Consequently, we employed this compound to establish an ID environment in the culture medium for bacterial growth (refer to Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1A</xref> for a conceptual schematic). To quantify the iron content, we measured the levels of iron in control media without bacteria, Tryptic Soy Broth (TSB) for <italic toggle="yes">E. coli</italic>, and De Man, Rogosa, and Sharpe (MRS) for <italic toggle="yes">L. reuteri</italic>, resulting in concentrations of 7.53 and 4.80 µM, respectively. To confirm the induction of iron deficiency in the bacteria, we utilized Inductively Coupled Plasma Mass Spectrometry (ICP‐MS) to quantify iron and the related metals copper, zinc and manganese (Cu, Zn, and Mn, respectively) in bacterial cells grown under two different concentrations of BP (250 and 500 µM) compared to bacterial cells grown under basal conditions.</p><fig position="float" fig-type="Figure" id="mbo370015-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Iron deficient media generation and validation. A. Conceptual schematic showing how 2,2’‐Bipyridyl (BP) is able to create an iron deficient environment in the culture medium which, in turn, causes the decrement of the iron content inside the bacteria. Controlled increasing concentrations of BP are added to the culture medium, in particular concentrations of BP such as 250 and 500 µM have been used. The dimension and steric hindrance of BP doesn't allow it to enter the bacterial cells. Created with BioRender. com. B–E. Histograms showing, respectively, the intracellular amounts of iron, copper (Cu), zinc (Zn) and manganese (Mn) in <italic toggle="yes">E. coli</italic>, comparing Control versus BP 250 µM versus BP 500 µM. F–I. Histograms showing, respectively, the intracellular amounts of iron, copper (Cu), zinc (Zn) and manganese (Mn) in <italic toggle="yes">L. reuteri</italic>, comparing Control versus BP 250 µM versus BP 500 µM. Significance indicated as follows: *<italic toggle="yes">p</italic>‐value &lt; 0.05, **<italic toggle="yes">p</italic>‐value &lt; 0.005, ***<italic toggle="yes">p</italic>‐value &lt; 0.0005.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MBO3-14-e70015-g004.jpg"><?image-name MBO3-14-e70015-g004.jpg?><?image-size 145255?><?image-md5 5a7a81b0444563e2980396876e82897c?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1547?><?image-original-width 1054?><?image-scaled-height 1030?><?image-scaled-width 702?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/5a7a81b04445/MBO3-14-e70015-g004.jpg?><?thumb-name MBO3-14-e70015-g004.gif?><?thumb-size 5820?><?thumb-md5 b6662dea645ff79f6e589d520315235f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 147?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/d149/12127773/b6662dea645f/MBO3-14-e70015-g004.gif?></graphic></fig><p>In <italic toggle="yes">E. coli</italic>, our results for intracellular iron quantification demonstrated clear differences among bacteria grown in the different ID conditions (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1B</xref>). Whereas bacteria grown in control condition contained 6.829 ± 0.447 µg of iron, after BP treatment, this value significantly decreased to 4.789 ± 0.129 and 3.096 ± 0.041 µg for bacteria grown in BP 250 and BP 500 µM, respectively. The decrease in intracellular iron amount induced by BP treatment was proportional to the chelator concentration, but no significant differences were detected between BP 250 and BP 500 µM groups. Conversely, for Cu and Zn quantifications (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1C</xref> and Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1D</xref>, respectively), no differences were found for bacteria grown in absence or in presence of BP, for both two crescent concentrations. For Mn quantification, results demonstrated significant differences among the experimental groups (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1E</xref>). CTR bacteria expressed 0.608 ± 0.249 µg of Mn, whereas these values increased up to 1.040 ± 0.271 µg in BP 250 µM and 1.566 ± 0.361 µg in BP 500 µM, with no significant difference in the intracellular Mn between the two BP concentrations (see Supporting Information S1: Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S1</xref> for statistical details).</p><p>In <italic toggle="yes">L. reuteri</italic>, our results for intracellular iron quantification demonstrated significant decreases in iron concentration among bacteria grown in the different ID conditions (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1F</xref>). CTR bacteria expressed 1.257 ± 0.309 µg of iron, while BP 250 µM‐treated bacteria expressed 0.867 ± 0.063 µg, and BP 500 µM‐treated bacteria expressed 0.459 ± 0.029 µg of intracellular iron. Quantifications of the other metals (Cu, Zn, and Mn) revealed that nonsignificant differences could be detected among bacteria grown in absence or presence of BP (for the two crescent concentrations (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1G–I</xref>)).</p><p>In summary, our findings confirm the efficacy of BP treatment in inducing discernible and significant reductions in intracellular iron concentration for both <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic>. Only Mn demonstrated an increase in <italic toggle="yes">E. coli</italic>, while no significant alterations in other metals were observed in either strain following BP treatment.</p></sec><sec id="mbo370015-sec-0150"><label>3.2</label><title>Iron Deficiency Impacts Differently on Bacterial Growth: <italic toggle="yes">E. coli Versus L. Reuteri</italic>
+</title><p>Once we confirmed that BP treatment induced deficiencies in intracellular iron in in <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> cells, next we decided to assay the impact of ID on relevant physiological events in both bacteria. To this, we cultivated these bacterial strains during 8 h in the three BP conditions and progressively evaluated the growth dynamics and the cultivability. OD (which is an indicator of the total number of particles that are present inside our sample), cultivability (which measures the number of colony‐forming units, CFU) and viability (ratio of live/dead bacteria) were checked every 2 h (<italic toggle="yes">t</italic> = 0, 2, 4, 6, and 8 h) to timely characterize and graph growth dynamics for each bacterial strain (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="Figure" id="mbo370015-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Effects of 2,2’‐Bipyridyl(BP)‐induced iron deficiency on the growth dynamics of different bacterial strains. A<italic toggle="yes">.</italic> Conceptual schematic showing the experimental workflow: bacteria populations were treated with BP for 8 h, taking samples for evaluation each 2 h. Optical Density at 600 nm (OD) measurements, cultivability assays (evaluation of unities able to form colonies when put in solid agar culture medium (colony forming units, CFU/mL)), and microscopic evaluation were evaluated at each time point. B, C. Graphs representing dynamics for <italic toggle="yes">E. coli</italic>. D, E. Graphs representing dynamics for <italic toggle="yes">L. reuteri</italic>. B–D. Data are indicated using a logarithmic scale (log10) on a line plot depicting the average values between three replicates over time (in hours). Control condition (bacterial growing in normal culture medium) is compared to iron deficiency conditions BP 250 µM and BP 500 µM. Different concentrations of BP are indicated as follows: BP 250 µM colored in blue, BP 500 µM in red, no BP treatment (control, CTR) in black. Error bars indicate the standard error of measurement (SEM). Each dot represents the mean value from, at least, three biological replicates with three technical replicates. Significance indicated as follows: *<italic toggle="yes">p</italic>‐value &lt; 0.05, **<italic toggle="yes">p</italic>‐value &lt; 0.005, ***<italic toggle="yes">p</italic>‐value &lt; 0.0005.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="MBO3-14-e70015-g003.jpg"><?image-name MBO3-14-e70015-g003.jpg?><?image-size 114936?><?image-md5 606e228d9954f5f3b716ce21212ce98c?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1525?><?image-original-width 1054?><?image-scaled-height 1016?><?image-scaled-width 702?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/606e228d9954/MBO3-14-e70015-g003.jpg?><?thumb-name MBO3-14-e70015-g003.gif?><?thumb-size 4749?><?thumb-md5 11b1a2c0cd03e7d88ef573da963d19c5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 145?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/d149/12127773/11b1a2c0cd03/MBO3-14-e70015-g003.gif?></graphic></fig><p>OD measurements in <italic toggle="yes">E. coli</italic> displayed significant differences among the three ID conditions at all time points over the curve (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2B</xref>). For each time point, we detected significant differences between CTR group and BP‐treated groups (with a proportional decrease in OD with increasing BP concentrations), but also between the two concentrations of BP treatment, that were becoming significantly different as time passes. Likewise, cultivability in <italic toggle="yes">E. coli</italic> showed a similar pattern (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2C</xref>), with increased differences among groups as time progresses. Strikingly, the number of CFU for each condition and every timepoint showed a clear decline when bacteria were grown in ID conditions (respect to CTR group), but also the more BP, and, thus, the more intense ID is, the less cultivability was detected (see Supporting Information S1: Tables <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S2</xref> and <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S3</xref> for statistical details). To demonstrate that the effect that we saw in bacterial growth was due to iron deficiency itself and not caused by a toxic effect of BP, we evaluated the percentage of alive cells (using the LIVE/DEAD BacLight Bacterial Viability Kit) comparing pictures taken from the three different BP concentrations (0, 250 µM, 500 µM) at the different timepoints <italic toggle="yes">t</italic> = 0, 2, 4, 6 and 8 h. Interestingly, we detected a similar pattern in the % of alive cells among the three conditions for every time point and, overall, the percentage of alive <italic toggle="yes">E. coli</italic> cells on the total was almost equal to 90% at each timepoint (Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S1A‐G</xref>).</p><p>Conversely, OD measurements for <italic toggle="yes">L. reuteri</italic> showed no significant differences among the three BP conditions at all timepoints over the curve (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2D</xref>). Multiple comparisons detected no changes between CTR group and BP‐treated groups, neither between the two BP treatments. Cultivability for <italic toggle="yes">L. reuteri</italic> resembled OD pattern (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2E</xref>) and no differences in the number of CFU for each condition at every timepoint were detected. To check whether BP was causing any toxic effect on <italic toggle="yes">L. reuteri</italic>, we applied the LIVE/DEAD BacLight Bacterial Viability Kit. Similarly to detected for <italic toggle="yes">E. coli</italic>, the % of alive cells remained unchanged for all cases. Overall, the percentage of living <italic toggle="yes">L. reuteri</italic> cells on the total at different timepoints (time = 0, 2, 4, 6, 8 h) in the three different conditions was higher than 80%–90% (Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S2A‐G</xref>).</p><p>Furthermore, to assess the potential rescue effect of Fe supplementation on growth dynamics, we investigated the growth of <italic toggle="yes">E. coli</italic> following the addition of Ferric Ammonium Citrate (FAC) to the iron‐deficient medium (Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S3A</xref>). We solely conducted this type of assessment in <italic toggle="yes">E. coli</italic>, as <italic toggle="yes">L. reuteri</italic> exhibited no growth dynamics changes in response to iron deficiency. We compared untread cells (CTR) and iron deficiency induced by 500 µM BP, against two different concentrations of FAC added to the ID medium (1 and 2.5 mM). Although some differences in growth were detected between CTRL and BP + FAC‐treated cultures, FAC addition to ID conditions resulted in significant increases in OD measurements at all‐time points over the curve (one‐way ANOVA <italic toggle="yes">p</italic> &lt; 0.001 at 2, 4, 6 h, and <italic toggle="yes">p</italic> &lt; 0.05 at 8 h; Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">3B</xref>, green lines vs red line), therefore leading to a rescue of <italic toggle="yes">E. coli</italic> growth.</p><p>Taken together, these results demonstrated that <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> behave differentially in response to iron deficiency in their culture environment: whereas <italic toggle="yes">L. reuteri</italic> showed no alterations in growth dynamics neither cultivability, <italic toggle="yes">E. coli</italic> showed a significant decrease in the growth rate and cultivability upon BP treatment.</p></sec><sec id="mbo370015-sec-0160"><label>3.3</label><title>Iron Deficiency Affects the Bioelectrical Profile in <italic toggle="yes">E. coli</italic> but Not in <italic toggle="yes">L. Reuteri</italic>
+</title><p>To start exploring the effects of ID on bacterial signaling, next, we decided to study and quantify the bioelectrical characteristics of both <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> under the different BP experimental conditions. To this, we used the fluorescent voltage‐sensitive dye DiBAC as a reliable reporter of Vmem changes in bacterial cells (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>; Bourqqia‐Ramzi et al. <xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>; Te Winkel et al. <xref rid="mbo370015-bib-0039" ref-type="bibr">2016</xref>) treated with the different BP conditions (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3A</xref>). DiBAC is an anionic lipophilic fluorescent probe that enter in the cell when the inner leaflet becomes more positive than the resting Vmem (approx. −90 mV). As cells are more depolarized, more DiBAC enters, and the DiBAC fluorescent signal becomes more intense due to the binding to positively charged intracellular proteins or to the hydrophobic regions (Adams and Levin <xref rid="mbo370015-bib-0001" ref-type="bibr">2012</xref>).</p><fig position="float" fig-type="Figure" id="mbo370015-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>Iron deficiency induces changes in <italic toggle="yes">E. coli</italic> V<sub>mem</sub> potential. A<italic toggle="yes">.</italic> Conceptual schematic describing the experimental design for the assessment of the depolarization profile in an <italic toggle="yes">E. coli</italic> population. A pure culture of <italic toggle="yes">E. coli</italic> is inoculated in fresh medium and incubated up to &gt; 8 h. At <italic toggle="yes">t</italic> = 8 h bacterial cells are sampled and stained with DiBAC depolarization reporter for the membrane potential (V<sub>mem</sub>) analysis by epifluorescence microscopy. B. Our results revealed a significant increase in the percentage of depolarized cells proportional with BP‐induced iron deficiency. Values from three biological replicates (dots) with three technical replicates, for each condition are represented per time. <italic toggle="yes">p</italic>‐values after applying logistic regression model for percentage of depolarized cells in function of BP concentration are indicated as *** <italic toggle="yes">p</italic>‐value &lt; 0.0005. C, E, G. Epifluorescence microscope images showing DiBAC‐expressing <italic toggle="yes">E. coli</italic> (in green) after 8 h of BP treatment under a 40× objective for CTR (top), BP 250 µM (middle) and BP 500 µM (bottom). The images showed a gradual increasing fluorescent intensity with increasing iron deficiency. D, F, H. Frequency distribution histograms of DiBAC‐expressing <italic toggle="yes">E. coli</italic> cells according to their fluorescence intensity for CTR (top), BP 250 µM (middle) and BP 500 µM (bottom). Data are plotted as the total number of cells, normalized to the number of those exhibiting the most frequent intensity value at each time. Depolarization threshold set at 1922 a.u (dashed line) is calculated as the average DiBAC intensity value of bacterial cells in control condition.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="MBO3-14-e70015-g001.jpg"><?image-name MBO3-14-e70015-g001.jpg?><?image-size 133902?><?image-md5 1128806c6db83dd88e94a5bc3ab639a9?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1728?><?image-original-width 1000?><?image-scaled-height 1151?><?image-scaled-width 666?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/1128806c6db8/MBO3-14-e70015-g001.jpg?><?thumb-name MBO3-14-e70015-g001.gif?><?thumb-size 5552?><?thumb-md5 bda5aed43f2c6474281e613297c44db2?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 173?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/d149/12127773/bda5aed43f2c/MBO3-14-e70015-g001.gif?></graphic></fig><p>For <italic toggle="yes">E. coli</italic>, our results depicted an increment in the percentage of depolarized cells when bacteria grew in conditions of ID (logistic regression, <italic toggle="yes">p</italic> &lt; 0.0001; Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3B</xref>). Control cells showed a 5.94 ± 0.88% of depolarized cells (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3C,D</xref>), cells treated with BP 250 µM showed a 32.94% ± 10.56% of depolarized cells (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3E,F</xref>), and cells treated with BP 500 µM showed a 48.22% ± 10.44% (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3G,H</xref>; Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S4</xref>). Statistical analysis revealed significant differences among the three experimental groups (see Supplementary Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S4</xref> for statistical details). Additionally, to get insight into the variability in the bioelectrical profile within the culture, we analyzed the frequency distribution of DiBAC fluorescence intensities per iron condition (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3D,F,H</xref>), indicating the depolarization threshold at 1922 a.u. (dashed line) and representing the data normalized to the number of cells whose intensity value was the most frequent at each condition. Our results revealed a clear shift of the curve as iron decreased in the medium, indicating a higher number of bacterial cells with a fluorescence intensity above the depolarization threshold for BP‐treated populations. Moreover, the depolarized fraction at BP 250 and BP 500 µM showed a similar shape, with a greater number of bacteria showing high fluorescence intensity values.</p><p>Conversely, for <italic toggle="yes">L. reuteri</italic>, our results showed similar percentages of depolarization among the three iron conditions (logistic regression, <italic toggle="yes">p</italic> &gt; 0.05; Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4A</xref>). Control cells displayed a 47.38 % ± 10.04% of depolarized cells (Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4B,C</xref>), cells treated with BP 250 µM exhibited a 44.78% ± 5.99% of depolarized cells (Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4D,E</xref>), and cells treated with BP 500 µM presented a 50.71% ± 4.86% (Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4F,G</xref>; Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S5</xref>). Likewise, the distribution of depolarized cells per intensities (Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4C,E,G</xref>) displayed similar patterns among groups, with a symmetric bell around the threshold (set at 1393 a.u.) for depolarization.</p><fig position="float" fig-type="Figure" id="mbo370015-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>Iron deficiency doesn't induce changes in <italic toggle="yes">L. reuteri</italic> V<sub>mem</sub> potential. A. Our results revealed no significant change in the percentage of depolarized <italic toggle="yes">L. reuteri</italic> cells proportional with BP‐induced iron deficiency. Values from three biological replicates (dots) with three technical replicates, for each condition are represented per time. p‐values after applying logistic regression model for percentage of depolarized cells in function of BP concentration are indicated as <sup>ns</sup>
+<italic toggle="yes">p</italic> &gt; 0.05. B, D, F. Epifluorescence microscope images showing DiBAC‐expressing <italic toggle="yes">L. reuteri</italic> (in green) after 8 h of BP treatment under a 40X objective for CTR (top), BP 250 µM (middle) and BP 500 µM (bottom). The images showed no significant changes fluorescent intensity with increasing iron deficiency. C, E, G. Frequency distribution histograms of DiBAC‐expressing <italic toggle="yes">L. reuteri</italic> cells according to their fluorescence intensity for CTR (top), BP 250 µM (middle) and BP 500 µM (bottom). Data are plotted as the total number of cells, normalized to the number of those exhibiting the most frequent intensity value at each time. Depolarization threshold set at 1393 a.u (dashed line) is calculated as the average DiBAC intensity value of bacterial cells in control condition.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="MBO3-14-e70015-g006.jpg"><?image-name MBO3-14-e70015-g006.jpg?><?image-size 128186?><?image-md5 a76843135e0c2a8cafec98b0b624de43?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1633?><?image-original-width 958?><?image-scaled-height 1088?><?image-scaled-width 638?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/a76843135e0c/MBO3-14-e70015-g006.jpg?><?thumb-name MBO3-14-e70015-g006.gif?><?thumb-size 5552?><?thumb-md5 a112a1ffdb22c586e4495cf5b012038a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 170?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/d149/12127773/a112a1ffdb22/MBO3-14-e70015-g006.gif?></graphic></fig><p>Given the significant alteration in <italic toggle="yes">E. coli</italic> Vmem patterns under ID conditions, we sought to confirm that these changes were indeed due to iron deficiency and not other effects of the chelator. To test this, we assessed whether adding supplemental iron alongside the chelator would “rescue” the phenotype. Specifically, we analyzed DiBAC fluorescence in <italic toggle="yes">E. coli</italic> following the addition of Ferric Ammonium Citrate (FAC) to the iron‐deficient medium (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5</xref>, Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S6</xref>). We compared untreated cells (CTR) and iron‐deficient cells induced by 500 µM BP with those treated with BP 500 µM + 1 mM FAC. Our results showed a significant increase in the percentage of depolarized cells under ID conditions, which decreased in the BP 500 µM + FAC 1 mM condition (logistic regression, <italic toggle="yes">p</italic> &lt; 0.0001; Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5B</xref>). Control cells displayed 4.49% ± 1.20% depolarized cells (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5C,D</xref>), cells treated with BP 500 µM showed 65.56% ± 9.07% depolarized cells (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5E,F</xref>), and cells treated with BP 500 µM + FAC 1 mM showed 10.48% ± 0.69% (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5G,H</xref>). Statistical analysis revealed significant differences among the three experimental groups (see Supporting Information S1: Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S5</xref> for detailed statistics). To further examine variability in the bioelectrical profile within the culture, we analyzed the frequency distribution of DiBAC fluorescence intensities across iron conditions (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5D,F,H</xref>). The depolarization threshold was set at 62.14 a.u. (dashed line), and data were normalized to the most frequent intensity value per condition, providing additional insights into the range of depolarization within the culture.</p><fig position="float" fig-type="Figure" id="mbo370015-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Iron supplementation rescues <italic toggle="yes">V</italic>
+<sub>mem</sub> changes in <italic toggle="yes">E. coli</italic> under iron deficiency conditions. <italic toggle="yes">A.</italic> Conceptual schematic describing the experimental design for the assessment of the depolarization profile in an <italic toggle="yes">E. coli</italic> population. A pure culture of <italic toggle="yes">E. coli</italic> is inoculated in fresh medium and incubated up to &gt; 8 h. At <italic toggle="yes">t</italic> = 8 h bacterial cells are sampled and stained with DiBAC depolarization reporter for the membrane potential (Vmem) analysis by epifluorescence microscopy. <italic toggle="yes">B.</italic> Our results revealed a significant increase in the percentage of depolarized cells under BP‐induced iron deficiency, with a notable decrease in depolarization upon iron supplementation (addition of FAC 1 mM). Values from three biological replicates (dots), each with three technical replicates per condition, are presented per time point. <italic toggle="yes">p</italic>‐values after applying logistic regression model assessing the percentage of depolarized cells as a function of BP concentration are indicated as ***<italic toggle="yes">p</italic>‐value &lt; 0.0005. C, E, G. Epifluorescence microscope images showing DiBAC‐expressing <italic toggle="yes">E. coli</italic> (in green) after 8 h of BP treatment under a 40X objective for CTR (top), BP 500 µM (middle) and BP 500 µM + FAC 1 mM (bottom). The images showed an increasing fluorescent intensity with increasing iron deficiency and a decreasing fluorescent with FAC addition to the iron‐deficient bacteria. D, F, H. Frequency distribution histograms of DiBAC‐expressing <italic toggle="yes">E. coli</italic> cells according to their fluorescence intensity for CTR (top), BP 500 µM (middle) and BP 500 µM + FAC 1 mM (bottom). Data are plotted as the total number of cells, normalized to the number of those exhibiting the most frequent intensity value at each time. Depolarization threshold set at 62.14 a.u (dashed line) is calculated as the average DiBAC intensity value of bacterial cells in control condition.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="MBO3-14-e70015-g005.jpg"><?image-name MBO3-14-e70015-g005.jpg?><?image-size 166634?><?image-md5 a6f9e224a3c63963fdf922b4af673e22?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1784?><?image-original-width 1000?><?image-scaled-height 1188?><?image-scaled-width 666?><?image-cloudpmc-urn urn:cdn:blobs/d149/12127773/a6f9e224a3c6/MBO3-14-e70015-g005.jpg?><?thumb-name MBO3-14-e70015-g005.gif?><?thumb-size 5694?><?thumb-md5 1975f469788c4bcc790f40ddcb1cffdf?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 178?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/d149/12127773/1975f469788c/MBO3-14-e70015-g005.gif?></graphic></fig><p>Overall, these data reveal distinct variations in the bioelectrical profiles of bacteria in response to iron deficiency between the two strains. While the population of <italic toggle="yes">L. reuteri</italic> exhibited no noteworthy changes in the absence of iron, the <italic toggle="yes">E. coli</italic> population displayed a significant reaction to BP treatment. Specifically, there was an observable increase in depolarization as the iron levels decreased in the medium. These ID‐induced changes in Vmem patterns in <italic toggle="yes">E. coli</italic> were reversed by approximately 90% when the chelator was applied alongside supplemental iron.</p></sec><sec id="mbo370015-sec-0170"><label>3.4</label><title>Predicting Iron Deficiency Effects on Different Bacterial Strains: A Mathematical Model</title><p>Considering the significant effects of iron deficiency on <italic toggle="yes">E. coli</italic> population, we asked whether we could mathematically model the iron‐dependent growth in <italic toggle="yes">E. coli</italic> using our experimental data. To this, we performed a least‐squares fit of the logistic model to the averaged experimental data (for a description of the fit procedure and the predicted population growth curves, see Supporting Information). We optimized the fit in each of the experimental conditions—control group, BP 250 μM, and BP 500 μM. We recovered the birth rate <italic toggle="yes">b</italic>, death rate <italic toggle="yes">d</italic>, and carrying capacity of the medium or the number of individuals of a population that can be sustained indefinitely by a given area, <italic toggle="yes">K</italic> (Supporting Information S1: Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S6</xref>). The duplication time of the population (in minutes), τ, can be computed from the fitted parameters as
+<disp-formula id="mbo370015-disp-0002">
+<label>(2)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block"><mml:mrow><mml:mrow><mml:mi>τ</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mrow><mml:mi>b</mml:mi><mml:mo>−</mml:mo><mml:mi>d</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="1em"/><mml:mi>ln</mml:mi><mml:mspace width="1em"/><mml:mfenced><mml:mfrac><mml:mrow><mml:mn>2</mml:mn><mml:mrow><mml:mo>[</mml:mo><mml:mi>K</mml:mi><mml:mo>−</mml:mo><mml:msub><mml:mi>n</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>]</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mi>K</mml:mi><mml:mo>−</mml:mo><mml:msub><mml:mrow><mml:mn>2</mml:mn><mml:mi>n</mml:mi></mml:mrow><mml:mn>0</mml:mn></mml:msub></mml:mrow></mml:mfrac></mml:mfenced><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p><p>The recovered parameters indicated that the presence of the BP iron chelator, and the resulting iron deficiency, reduced the population average reproduction rate of <italic toggle="yes">E. coli</italic>. This reduction stemmed from a decrease in the population average birth rate associated with an increase in the population average duration of division time. Moreover, the carrying capacity of the medium appeared to decrease by approximately half upon the addition of a concentration of 250 μM of BP: from the CTR group to the BP 250 μM group, and similarly from the BP 250 μM to the BP 500 μM group. While a concentration of 250 μM of BP appeared to have a negligible effect on the cellular death rate, a higher concentration of 500 μM of BP seemed to amplify the death rate by roughly 2.33 times compared to both the CTR and BP 250 μM groups (Supporting Information S1: Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S7</xref>).</p><p>In summary, we developed a mathematical model aimed at predicting <italic toggle="yes">E. coli'</italic>s growth patterns under iron deficiency conditions and elucidating the effects of this deficiency on particular parameters of bacterial growth. Our model revealed that reduced population average reproduction rates in iron deficiency conditions are consequence of both a decreased population average birth rate and an increased population average duration of division time.</p></sec></sec><sec sec-type="discussion" id="mbo370015-sec-0180"><label>4</label><title>Discussion</title><p>In this study, we developed an ID model for bacterial culture using the chelator bipyridyl (BP) and demonstrated the effects of BP‐induced ID on different bacterial parameters: growth and bioelectrical state or membrane potential (Vmem) patterns. We chose two bacterial species which exhibit known differential iron dependencies, and that are representative of the human gut microbiota: <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic>, Additionally, we introduce a mathematical model that elucidates the behavior of <italic toggle="yes">E. coli</italic> population under iron‐deficient conditions, providing unique parameter estimates for each ID condition. Each bacterial strain responds differentially to ID in terms of growth dynamics: while <italic toggle="yes">L. reuteri</italic> shows no significant changes in growth or cultivability under ID, <italic toggle="yes">E. coli</italic> exhibits decreased growth rate and cultivability. Moreover, only <italic toggle="yes">E. coli</italic> displays an altered bioelectric profile under ID, characterized by increased depolarization of the cell population. Our findings emphasize the dynamic nature of bacterial reactions to ID, highlighting the opportunity for in‐depth study of the resulting changes in bacterial signaling, which can alter the communication within the MGB axis.</p><p>Our primary objective was not to examine the effects of ID on bacterial growth itself, but to assess its potential influence on bacterial Vmem. By selecting two strains with differing responses to ID, we aimed to attribute any observed changes in Vmem to ID itself rather than to unique characteristics of each strain. Notably, the functional link between growth and bioelectrical state in bacteria (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>; Bourqqia‐Ramzi et al. <xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>) supports a detailed analysis of Vmem patterns in bacteria with diverse iron needs. To induce iron deficiency, we exploited a widely recognized iron chelator, 2,2’‐Bipyridyl (BP), which had not been tested in a model like the one presented here, making it crucial to confirm that the BP model successfully induced ID in the bacterial strains under investigation. BP, renowned for its high‐affinity and lipid‐soluble properties, effectively sequesters ferrous iron, thereby replicating conditions akin to those found in the natural environment. The therapeutical efficacy of BP has been demonstrated in various rodent models of cerebral ischemia, where it mitigates brain injury by reducing the concentration of free ferrous iron (Wu et al. <xref rid="mbo370015-bib-0041" ref-type="bibr">2012</xref>). Moreover, compared to other iron chelators like deferoxamine, BP induces a more pronounced iron limitation in a relatively brief timeframe (Cheng and He <xref rid="mbo370015-bib-0011" ref-type="bibr">2014</xref>). Notably, supplementing the bacterial fermentation medium with the iron chelator BP results in exceedingly low iron conditions, prompting a comprehensive reorganization of the gut microbiota (Dostal et al. <xref rid="mbo370015-bib-0013" ref-type="bibr">2013</xref>). Our ICP‐MS results underscore the significant impact of BP in decreasing intracellular iron content in both bacterial strains (Figure <xref rid="mbo370015-fig-0001" ref-type="fig">1A,B,F</xref>), thus validating the method for mimicking iron deficiency conditions. Bacteria's attraction to iron is derived from its essential role in bacterial growth, comparable to other crucial elements such as carbon, nitrogen, and phosphorus. Iron is involved in various biological processes such as the tricarboxylic acid cycle (TCA cycle), electron transfer chain, biofilm formation, oxidative phosphorylation, nitrogen fixation, and biosynthesis of aromatic compounds. Additionally, iron plays a role in generating metabolic products including porphyrins, toxins, antibiotics, cytochrome, and pigments (Gonciarz and Renslo <xref rid="mbo370015-bib-0018" ref-type="bibr">2021</xref>). Our findings demonstrate that ID differentially affects the growth and cultivability of two different bacterial species (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2</xref>). Specifically, the growth of <italic toggle="yes">E. coli</italic> seems to diminish significantly in the presence of BP, leading to a notable reduction in the number of colony‐forming units (CFUs) compared to the control group (Figure <xref rid="mbo370015-fig-0002" ref-type="fig">2C</xref>). However, despite the presence of iron deficiency, the proportion of viable bacteria relative to the total population remains relatively constant. Throughout all conditions and time points, <italic toggle="yes">E. coli</italic> maintains nearly identical percentages of viable cells, indicating a consistent response to iron deficiency across the experimental conditions (Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S1</xref>). The parameters derived from our mathematical model suggest that ID conditions are acting on the growth by reducing the population average reproduction rate of <italic toggle="yes">E. coli</italic> (see Supporting Information S1: Table <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S6</xref>, Supporting Information S1: Figure <xref rid="mbo370015-suppl-0001" ref-type="supplementary-material">S7</xref>). According to our model, we observe an increase in the average duration of the cell cycle, which could indicate a slowdown in cellular division. This may occur either uniformly across the entire bacterial population or in a more heterogeneous manner. In the former scenario, there would be a homogeneous decrease in the division rate across all cells. Conversely, in the latter scenario, some bacteria might maintain their metabolic activity while others cease dividing altogether, potentially entering a state known as viable but nonculturable (VBNC). This VBNC population has been the subject of extensive debate in recent literature and has been linked to infectious pathologies (Song et al. <xref rid="mbo370015-bib-0037" ref-type="bibr">2021</xref>). We hypothesize that iron deficiency might trigger a transition between physiological states in the microbiota bacteria, potentially resulting in an increase in the VBNC population. However, our study suggests that this phenomenon is only observed in <italic toggle="yes">E. coli</italic> and not in <italic toggle="yes">L. reuteri</italic>, which remains unaffected by BP administration. Further investigation is warranted to explore this differential behavior and to gain insight into the biological parameters that could be affected the most by the iron limitation, especially those present in our mathematical model (proliferation and death rates, cell cycle duration, and carrying capacity).</p><p>The contrasting behaviors observed between these two microbiota species may be attributed to their different reliance on iron internalization from the extracellular environment. <italic toggle="yes">E. coli</italic> appears to strictly depend on this mechanism, rendering it particularly vulnerable to conditions of restricted iron availability. In contrast, <italic toggle="yes">L. reuteri</italic> exhibits greater resilience in the absence of iron, potentially compensating for its scarcity by adapting its metabolism to utilize alternative nutrients. Although iron is crucial for the nutrition of nearly all organisms studied, some notable exceptions have been reported, including <italic toggle="yes">Lactobacillus plantarum</italic> (<italic toggle="yes">L. plantarum</italic>) (Archibald <xref rid="mbo370015-bib-0005" ref-type="bibr">1983</xref>) and <italic toggle="yes">Borrelia burgdorferi</italic> (Troxell et al. <xref rid="mbo370015-bib-0040" ref-type="bibr">2012</xref>). Like our results, ID had no significant effect on <italic toggle="yes">L. plantarum</italic>'s growth rate or extent, indicating either extraordinarily efficient iron acquisition or a very low iron requirement (Archibald <xref rid="mbo370015-bib-0005" ref-type="bibr">1983</xref>). Importantly, <italic toggle="yes">E. coli</italic> demonstrates an adaptive response to limited iron availability by releasing siderophores into the environment. Siderophores are small molecules with a high affinity for iron, secreted by bacteria to chelate and facilitate the internalization of iron (Garénaux et al. <xref rid="mbo370015-bib-0016" ref-type="bibr">2011</xref>). This strategy enables <italic toggle="yes">E. coli</italic> to scavenge iron from its surroundings, (Garénaux et al. <xref rid="mbo370015-bib-0016" ref-type="bibr">2011</xref>; Caza et al. <xref rid="mbo370015-bib-0010" ref-type="bibr">2011</xref>) a capability not observed in <italic toggle="yes">L. reuteri</italic>. The acquisition of iron through siderophores is a crucial aspect of the virulence of pathogenic <italic toggle="yes">E. coli</italic> strains. Indeed, certain pathogenic strains of <italic toggle="yes">E. coli</italic> are known to produce multiple types of siderophores, including enterobactin, salmochelins, yersiniabactin, and aerobactin. Each siderophore exhibits distinct properties and may be regulated differently, providing <italic toggle="yes">E. coli</italic> with the ability to adapt to various environmental conditions. The preference of <italic toggle="yes">E. coli</italic> for extracellular iron has been further supported by research conducted by Appenzeller et al. (Appenzeller et al. <xref rid="mbo370015-bib-0004" ref-type="bibr">2005</xref>) who demonstrated an increase in cultivable <italic toggle="yes">E. coli</italic> cells upon the addition of ferrous sulfate to water with initially low iron concentrations. This finding aligns with our experimental data, as we observe a reduction in <italic toggle="yes">E. coli</italic>'s ability to form colonies under low iron conditions achieved by the administration of BP in the culture medium. Thus, BP could be acting as a siderophore, but it cannot be secreted or internalized by bacterial cells.</p><p>
+<italic toggle="yes">E. coli</italic> is a commensal bacterium which colonizes the gastrointestinal tract of humans, in particular in the mucous layer of the colon, and rarely causes disease except in immunocompromised hosts or where the normal gastrointestinal barriers are breached, allowing this bacterium to colonize a different niche (Kaper et al. <xref rid="mbo370015-bib-0022" ref-type="bibr">2004</xref>). <italic toggle="yes">L. reuteri</italic> is a well‐studied probiotic bacterium which colonizes the gastrointestinal tract, and is able to strengthen the intestinal barrier (Mu et al. <xref rid="mbo370015-bib-0030" ref-type="bibr">2018</xref>). A notable distinction between the two bacterial species under consideration is their Gram staining classification, with <italic toggle="yes">E. coli</italic> being Gram‐negative and <italic toggle="yes">L. reuteri</italic> being Gram‐positive. Previous research has highlighted differences in how Gram‐positive and Gram‐negative bacteria reduce iron (Jing et al. <xref rid="mbo370015-bib-0020" ref-type="bibr">2021</xref>). Specifically, Gram‐positive microbes exhibit ferric reduction when cultured in nitrogen‐rich medium. Interestingly, <italic toggle="yes">L. reuteri</italic> lacks the ability to release siderophores like <italic toggle="yes">E. coli</italic>, but Gram‐positive bacteria possess siderophore‐binding proteins on their membrane. These proteins enable them to internalize iron that is already bound to siderophores without the need for iron reduction (Fukushima et al. <xref rid="mbo370015-bib-0015" ref-type="bibr">2014</xref>). Building on this observation, we hypothesize that the differential growth patterns observed between <italic toggle="yes">E. coli</italic> and <italic toggle="yes">L. reuteri</italic> in iron‐deficient medium may be attributed to morpho‐functional differences in their cell membranes. This discrepancy in membrane composition and structure could influence their ability to acquire and utilize iron, ultimately impacting their growth dynamics under iron‐deficient conditions.</p><p>The dynamic changes triggered by iron deficiency in certain physiological aspects of gut bacteria could lead to modifications in how these bacteria communicate with each other and with other cell types. Our findings reveal that iron deficiency‐induced shifts in growth patterns are correlated with alterations in the bioelectrical profiles of <italic toggle="yes">E. coli</italic> (Figure <xref rid="mbo370015-fig-0003" ref-type="fig">3</xref>). Additionally, <italic toggle="yes">L. reuteri</italic>, whose growth remains unaffected under conditions of iron limitation, exhibits no variations in Vmem patterns (Figure <xref rid="mbo370015-fig-0004" ref-type="fig">4</xref>), confirming previous findings on the functional coupling between relevant stimuli and changes in bioelectrical properties (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>; Bourqqia‐Ramzi et al. <xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>). Our data reveal that under ID conditions, <italic toggle="yes">E. coli</italic> population increases the overall depolarization. Of this increase, around 90% was reversed when the rescue treatment with supplemental iron (FAC) was added to the medium (Figure <xref rid="mbo370015-fig-0005" ref-type="fig">5</xref>), confirming that the primary effect of the chelator is mitigated when iron is supplemented. Bioelectrical profile in bacteria is mainly due to potassium ions (K<sup>+</sup>). The initial onset of iron deficiency may trigger the release of K<sup>+</sup> ions into the surrounding medium, which subsequently induces cell depolarization. Similar response to nutritional deficit has been detected in a <italic toggle="yes">B. subtilis</italic> biofilm (Prindle et al. <xref rid="mbo370015-bib-0034" ref-type="bibr">2015</xref>). Contrary to being solely a result of changes in the intracellular environment, authors demonstrated that bacteria utilize K+ ion waves, or bioelectrical signaling, to communicate the state of starvation among distant cells throughout the biofilm (Liu et al. <xref rid="mbo370015-bib-0027" ref-type="bibr">2015</xref>; Humphries et al. <xref rid="mbo370015-bib-0019" ref-type="bibr">2017</xref>; Lee et al. <xref rid="mbo370015-bib-0026" ref-type="bibr">2019</xref>). <italic toggle="yes">B. subtilis</italic> and <italic toggle="yes">L. reuteri</italic> populations change their bioelectrical profiles in response to external neural‐type stimuli, such as neurotransmitter drugs (Muñoz‐Rodríguez et al. <xref rid="mbo370015-bib-0031" ref-type="bibr">2023</xref>; Bourqqia‐Ramzi et al. <xref rid="mbo370015-bib-0008" ref-type="bibr">2024</xref>). Specifically, exposure to the neurotransmitters glutamate and GABA induced decreases in the overall culture depolarization, the opposite effect to the increased depolarization detected in <italic toggle="yes">E. coli</italic> under iron limitation. GABA and glutamate could be acting directly on ion channels or receptors in bacterial membrane, while ID could be considered as a trigger signal. Indeed, these dynamic responses in Vmem under different relevant events deserve further investigation to relate with intercellular signaling, as detected in other bacteria (Jones and Larkin <xref rid="mbo370015-bib-0021" ref-type="bibr">2021</xref>). Whether the structural and functional alterations induced by iron deficiency in <italic toggle="yes">E. coli</italic> subsequently translate into changes in how these cells communicate with other cells remains unexplored. Considering the clear evidence relating ID with neurological outcomes, efforts should be put in analyzing potential communication pathways between bacteria and neurons that are affected by iron deprivation. Bioelectrical signals emerge as powerful mediators for bacterial communication. Our results are a proof‐of‐principle and a baseline that demonstrate physiological changes in bacterial bioelectrical profile induced by nutritional deficits in bacterial cells, opening future approaches to prevent and/or revert the consequences of nutritional deficiencies on gut bacteria.</p></sec><sec id="mbo370015-sec-0190"><title>Author Contributions</title><p>
+<bold>Elisa Quarta:</bold> conceptualization (supporting), data curation (supporting), formal analysis (supporting), investigation (supporting), methodology (lead), validation (lead), writing – original draft (equal). <bold>Marwane Bourqqia‐Ramzi:</bold> formal analysis (supporting), methodology (supporting). <bold>David Muñoz‐Rodriguez:</bold> methodology (supporting). <bold>María Teresa García‐Esteban:</bold> conceptualization (supporting), investigation (equal), methodology (equal), supervision (supporting). <bold>Antonio Murciano‐Cespedosa:</bold> data curation (lead), formal analysis (equal), software (supporting), supervision (supporting), writing – review and editing (supporting). <bold>Álvaro Mateos González:</bold> data curation (equal), formal analysis (lead), supervision (equal), writing – original draft (supporting). <bold>Francisco José Conejero‐Meca:</bold> data curation (supporting), formal analysis (equal). <bold>Juan Lombardo‐Hernandez:</bold> methodology (supporting). <bold>Jesús Mansilla‐Guardiola:</bold> methodology (supporting). <bold>Simona Baroni:</bold> investigation (supporting), methodology (supporting), writing – review and editing (supporting). <bold>Simonetta Geninatti Crich:</bold> investigation (supporting), methodology (supporting), writing – review and editing (supporting). <bold>Stefano Geuna:</bold> conceptualization (supporting), funding acquisition (supporting), supervision (supporting), writing – original draft (supporting). <bold>Luca Munaron:</bold> conceptualization (supporting), investigation (supporting), supervision (supporting), writing – review and editing (supporting). <bold>Deborah Chiabrando:</bold> conceptualization (equal), funding acquisition (supporting), writing – original draft (supporting). <bold>Celia Herrera‐Rincon:</bold> conceptualization (lead), funding acquisition (lead), investigation (equal), project administration (lead), supervision (lead), writing – original draft (lead).</p></sec><sec id="mbo370015-sec-0210"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="mbo370015-sec-0220"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="mbo370015-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting information.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MBO3-14-e70015-s001.docx" position="float" orientation="portrait"><?suppdata-name MBO3-14-e70015-s001.docx?><?suppdata-size 1029996?><?suppdata-md5 3a73265799ce4d8ff89dd60033db8a0f?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:d149/12127773/3a73265799ce/MBO3-14-e70015-s001.docx?></media></supplementary-material></sec></body><back><ack id="mbo370015-sec-0200"><title>Acknowledgments</title><p>We gratefully acknowledge Diana Zapico Palacio, Pablo García‐Perez and Carla Goyanes García for general laboratory assistance. This research was funded by the Ramon y Cajal program through the Spanish Ministry of Science, State Agency for Research (RYC2020‐029499‐I) and by the Complutense University of Madrid (Research Project PR3/23‐30827) to C. H‐R. We also gratefully acknowledge support from the University of Turin (Grant for Internationalization) to D.C., and the New York University Shanghai.</p></ack><sec sec-type="data-availability" id="mbo370015-sec-0240"><title>Data Availability Statement</title><p>Further information and requests for reagents may be directed to, and will be fulfilled by, the Lead Contact Celia Herrera‐Rincon (<email>ceherrer@ucm.es</email>).</p></sec><ref-list content-type="cited-references" id="mbo370015-bibl-0001"><title>References</title><ref id="mbo370015-bib-0001"><mixed-citation publication-type="journal" id="mbo370015-cit-0001">
+<string-name name-style="western">
+<surname>Adams</surname>, <given-names>D. S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Levin</surname>
+</string-name>. <year>2012</year>. “<article-title>Measuring Resting Membrane Potential Using the Fluorescent Voltage Reporters DiBAC4(3) and Cc2‐Dmpe</article-title>.” <source>Cold Spring Harbor Protocols</source>
+<volume>2012</volume>: <fpage>459</fpage>–<lpage>464</lpage>.<pub-id pub-id-type="pmid">22474652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/pdb.prot067702</pub-id><pub-id pub-id-type="pmcid">PMC4001116</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0002"><mixed-citation publication-type="journal" id="mbo370015-cit-0002">a) <string-name name-style="western">
+<surname>Andrews</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Norton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Salunkhe</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Control of Iron Metabolism in Bacteria</article-title>.” <source>Metal Ions in Life Sciences</source>
+<volume>12</volume>: <fpage>203</fpage>–<lpage>239</lpage>. <pub-id pub-id-type="doi">10.1007/978-94-007-5561-1_7</pub-id>.<pub-id pub-id-type="pmid">23595674</pub-id>
+</mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0003">b) <string-name name-style="western">
+<surname>Andrews</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Robinson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Rodríguez‐Quiñones</surname>
+</string-name>. <year>2003</year>. “<article-title>Bacterial Iron Homeostasis</article-title>.” <source>FEMS Microbiology Reviews</source>
+<volume>27</volume>: <fpage>215</fpage>–<lpage>237</lpage>.<pub-id pub-id-type="pmid">12829269</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0168-6445(03)00055-X</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0003"><mixed-citation publication-type="journal" id="mbo370015-cit-0004">
+<string-name name-style="western">
+<surname>Andrews</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Robinson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Rodríguez‐Quiñones</surname>
+</string-name>. <year>2003</year>. “<article-title>Bacterial Iron Homeostasis</article-title>.” <source>FEMS Microbiology Reviews</source>
+<volume>27</volume>: <fpage>215</fpage>–<lpage>237</lpage>.<pub-id pub-id-type="pmid">12829269</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0168-6445(03)00055-X</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0004"><mixed-citation publication-type="journal" id="mbo370015-cit-0005">
+<string-name name-style="western">
+<surname>Appenzeller</surname>, <given-names>B. M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yañez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Jorand</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Block</surname>
+</string-name>. <year>2005</year>. “<article-title>Advantage Provided by Iron For <italic toggle="yes">Escherichia Coli</italic> Growth and Cultivability in Drinking Water</article-title>.” <source>Applied and Environmental Microbiology</source>
+<volume>71</volume>: <fpage>5621</fpage>–<lpage>5623</lpage>.<pub-id pub-id-type="pmid">16151163</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AEM.71.9.5621-5623.2005</pub-id><pub-id pub-id-type="pmcid">PMC1214678</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0005"><mixed-citation publication-type="journal" id="mbo370015-cit-0006">
+<string-name name-style="western">
+<surname>Archibald</surname>, <given-names>F.</given-names>
+</string-name>
+<year>1983</year>. “<article-title>Lactobacillus Plantarum, an Organism Not Requiring Iron</article-title>.” <source>FEMS Microbiology Letters</source>
+<volume>19</volume>: <fpage>29</fpage>–<lpage>32</lpage>.</mixed-citation></ref><ref id="mbo370015-bib-0006"><mixed-citation publication-type="journal" id="mbo370015-cit-0007">a) <string-name name-style="western">
+<surname>Axling</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Önning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Combs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bogale</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Högström</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Svensson</surname>
+</string-name>. <year>2020</year>. “<article-title>The Effect of Lactobacillus Plantarum 299v on Iron Status and Physical Performance in Female Iron‐Deficient Athletes: A Randomized Controlled Trial</article-title>.” <source>Nutrients</source>
+<volume>12</volume>: <fpage>1279</fpage>.<pub-id pub-id-type="pmid">32365981</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu12051279</pub-id><pub-id pub-id-type="pmcid">PMC7282001</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0008">b) <string-name name-style="western">
+<surname>Manoppo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tasiringan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wahani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Umboh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mantik</surname>
+</string-name>. <year>2019</year>. “<article-title>The Role of Lactobacillus Reuteri DSM 17938 for the Absorption of Iron Preparations in Children With Iron Deficiency Anemia</article-title>.” <source>Korean Journal of Pediatrics</source>
+<volume>62</volume>: <fpage>173</fpage>–<lpage>178</lpage>.<pub-id pub-id-type="pmid">31104454</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3345/kjp.2018.07024</pub-id><pub-id pub-id-type="pmcid">PMC6528058</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0007"><mixed-citation publication-type="journal" id="mbo370015-cit-0009">
+<string-name name-style="western">
+<surname>Benarroch</surname>, <given-names>J. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Asally</surname>
+</string-name>. <year>2020</year>. “<article-title>The Microbiologist's Guide to Membrane Potential Dynamics</article-title>.” <source>Trends in Microbiology</source>
+<volume>28</volume>: <fpage>304</fpage>–<lpage>314</lpage>.<pub-id pub-id-type="pmid">31952908</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tim.2019.12.008</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0008"><mixed-citation publication-type="journal" id="mbo370015-cit-0010">
+<string-name name-style="western">
+<surname>Bourqqia‐Ramzi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mansilla‐Guardiola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Muñoz‐Rodriguez</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>From the Microbiome to the Electrome: Implications for the Microbiota–Gut–Brain Axis</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>25</volume>: <fpage>6233</fpage>.<pub-id pub-id-type="pmid">38892419</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms25116233</pub-id><pub-id pub-id-type="pmcid">PMC11172653</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0009"><mixed-citation publication-type="journal" id="mbo370015-cit-0011">
+<string-name name-style="western">
+<surname>Bruni</surname>, <given-names>G. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Weekley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. J. T.</given-names>
+<surname>Dodd</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kralj</surname>
+</string-name>. <year>2017</year>. “<article-title>Voltage‐Gated Calcium Flux Mediatesescherichia Colimechanosensation</article-title>.” <source>Proceedings of the National Academy of Sciences</source>
+<volume>114</volume>: <fpage>9445</fpage>–<lpage>9450</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1703084114</pub-id><pub-id pub-id-type="pmcid">PMC5584419</pub-id><pub-id pub-id-type="pmid">28808010</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0010"><mixed-citation publication-type="journal" id="mbo370015-cit-0012">
+<string-name name-style="western">
+<surname>Caza</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lépine</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Dozois</surname>
+</string-name>. <year>2011</year>. “<article-title>Secretion, But Not Overall Synthesis, of Catecholate Siderophores Contributes to Virulence of Extraintestinal Pathogenicescherichia Coli</article-title>.” <source>Molecular Microbiology</source>
+<volume>80</volume>: <fpage>266</fpage>–<lpage>282</lpage>.<pub-id pub-id-type="pmid">21306443</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2958.2011.07570.x</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0011"><mixed-citation publication-type="journal" id="mbo370015-cit-0013">
+<string-name name-style="western">
+<surname>Cheng</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>He</surname>
+</string-name>. <year>2014</year>. “<article-title>PFSR Is a Key Regulator of Iron Homeostasis in Synechocystis Pcc 6803</article-title>.” <source>PLoS One</source>
+<volume>9</volume>: <elocation-id>e101743</elocation-id>.<pub-id pub-id-type="pmid">25010795</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0101743</pub-id><pub-id pub-id-type="pmcid">PMC4092027</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0012"><mixed-citation publication-type="journal" id="mbo370015-cit-0014">a) <string-name name-style="western">
+<surname>Chiu</surname>, <given-names>I. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Heesters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ghasemlou</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Bacteria Activate Sensory Neurons That Modulate Pain and Inflammation</article-title>.” <source>Nature</source>
+<volume>501</volume>: <fpage>52</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="pmid">23965627</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature12479</pub-id><pub-id pub-id-type="pmcid">PMC3773968</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0015">b) <string-name name-style="western">
+<surname>Lagomarsino</surname>, <given-names>V. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Kostic</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Chiu</surname>
+</string-name>. <year>2020</year>. “<article-title>Mechanisms of Microbial‐Neuronal Interactions in Pain and Nociception</article-title>.” <source>Neurobiol Pain</source>
+<volume>9</volume>: <elocation-id>100056</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.ynpai.2020.100056</pub-id>.<pub-id pub-id-type="pmid">33392418</pub-id>
+<pub-id pub-id-type="pmcid">PMC7772816</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0016">c) <string-name name-style="western">
+<surname>Lomasney</surname>, <given-names>K. W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Houston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Shanahan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. G.</given-names>
+<surname>Dinan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Cryan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. P.</given-names>
+<surname>Hyland</surname>
+</string-name>. <year>2014</year>. “<article-title>Selective Influence of Host Microbiota on Camp‐Mediated Ion Transport in Mouse Colon</article-title>.” <source>Neurogastroenterology &amp; Motility</source>
+<volume>26</volume>: <fpage>887</fpage>–<lpage>890</lpage>.<pub-id pub-id-type="pmid">24612168</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nmo.12328</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0017">d) <string-name name-style="western">
+<surname>Ma</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. K.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Huizinga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bienenstock</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Kunze</surname>
+</string-name>. <year>2009</year>. “<article-title>Lactobacillus Reuteriingestion Prevents Hyperexcitability of Colonic Drg Neurons Induced by Noxious Stimuli</article-title>.” <source>American Journal of Physiology‐Gastrointestinal and Liver Physiology</source>
+<volume>296</volume>: <fpage>G868</fpage>–<lpage>G875</lpage>.<pub-id pub-id-type="pmid">19179624</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpgi.90511.2008</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0018">e) <string-name name-style="western">
+<surname>Wang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Mao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Diorio</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Lactobacillus Reuteri ingestion and Ikcachannel Blockade Have Similar Effects on Rat Colon Motility and Myenteric Neurones</article-title>.” <source>Neurogastroenterology &amp; Motility</source>
+<volume>22</volume>: <fpage>98</fpage>–<lpage>107 e133</lpage>.<pub-id pub-id-type="pmid">19788711</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2982.2009.01384.x</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0013"><mixed-citation publication-type="journal" id="mbo370015-cit-0019">
+<string-name name-style="western">
+<surname>Dostal</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fehlbaum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chassard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Zimmermann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lacroix</surname>
+</string-name>. <year>2013</year>. “<article-title>Low Iron Availability in Continuousin Vitrocolonic Fermentations Induces Strong Dysbiosis of the Child Gut Microbial Consortium and a Decrease in Main Metabolites</article-title>.” <source>FEMS Microbiology Ecology</source>
+<volume>83</volume>: <fpage>161</fpage>–<lpage>175</lpage>.<pub-id pub-id-type="pmid">22845175</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1574-6941.2012.01461.x</pub-id><pub-id pub-id-type="pmcid">PMC3511601</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0014"><mixed-citation publication-type="journal" id="mbo370015-cit-0020">
+<string-name name-style="western">
+<surname>Felt</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Schallert</surname>
+</string-name>, et al. <year>2006</year>. “<article-title>Persistent Neurochemical and Behavioral Abnormalities in Adulthood Despite Early Iron Supplementation for Perinatal Iron Deficiency Anemia in Rats☆</article-title>.” <source>Behavioural Brain Research</source>
+<volume>171</volume>: <fpage>261</fpage>–<lpage>270</lpage>.<pub-id pub-id-type="pmid">16713640</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbr.2006.04.001</pub-id><pub-id pub-id-type="pmcid">PMC1851886</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0015"><mixed-citation publication-type="journal" id="mbo370015-cit-0021">
+<string-name name-style="western">
+<surname>Fukushima</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. E.</given-names>
+<surname>Allred</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Raymond</surname>
+</string-name>. <year>2014</year>. “<article-title>Direct Evidence of Iron Uptake by the Gram‐Positive Siderophore‐Shuttle Mechanism Without Iron Reduction</article-title>.” <source>ACS Chemical Biology</source>
+<volume>9</volume>: <fpage>2092</fpage>–<lpage>2100</lpage>.<pub-id pub-id-type="pmid">25007174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/cb500319n</pub-id><pub-id pub-id-type="pmcid">PMC4168784</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0016"><mixed-citation publication-type="journal" id="mbo370015-cit-0022">
+<string-name name-style="western">
+<surname>Garénaux</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Caza</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Dozois</surname>
+</string-name>. <year>2011</year>. “<article-title>The Ins and Outs of Siderophore Mediated Iron Uptake by Extra‐Intestinal Pathogenic <italic toggle="yes">Escherichia coli</italic>
+</article-title>.” <source>Veterinary Microbiology</source>
+<volume>153</volume>, no. <issue>1–2</issue>: <fpage>89</fpage>–<lpage>98</lpage>. <pub-id pub-id-type="doi">10.1016/j.vetmic.2011.05.023</pub-id>.<pub-id pub-id-type="pmid">21680117</pub-id>
+</mixed-citation></ref><ref id="mbo370015-bib-0017"><mixed-citation publication-type="journal" id="mbo370015-cit-0023">
+<string-name name-style="western">
+<surname>Georgieff</surname>, <given-names>M. K.</given-names>
+</string-name>
+<year>2020</year>. “<article-title>Iron Deficiency in Pregnancy</article-title>.” <source>American Journal of Obstetrics and Gynecology</source>
+<volume>223</volume>, no. <issue>4</issue>: <fpage>516</fpage>–<lpage>524</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajog.2020.03.006</pub-id>.<pub-id pub-id-type="pmid">32184147</pub-id>
+<pub-id pub-id-type="pmcid">PMC7492370</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0018"><mixed-citation publication-type="journal" id="mbo370015-cit-0024">
+<string-name name-style="western">
+<surname>Gonciarz</surname>, <given-names>R. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Renslo</surname>
+</string-name>. <year>2021</year>. “<article-title>Emerging Role of Ferrous Iron in Bacterial Growth and Host–Pathogen Interaction: New Tools for Chemical (Micro)Biology and Antibacterial Therapy</article-title>.” <source>Current Opinion in Chemical Biology</source>
+<volume>61</volume>: <fpage>170</fpage>–<lpage>178</lpage>.<pub-id pub-id-type="pmid">33714882</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cbpa.2021.01.015</pub-id><pub-id pub-id-type="pmcid">PMC8106656</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0019"><mixed-citation publication-type="journal" id="mbo370015-cit-0025">
+<string-name name-style="western">
+<surname>Humphries</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xiong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Species‐Independent Attraction to Biofilms Through Electrical Signaling</article-title>.” <source>Cell</source>
+<volume>168</volume>: <fpage>200</fpage>–<lpage>209.e12</lpage>.<pub-id pub-id-type="pmid">28086091</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2016.12.014</pub-id><pub-id pub-id-type="pmcid">PMC5497501</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0020"><mixed-citation publication-type="journal" id="mbo370015-cit-0026">
+<string-name name-style="western">
+<surname>Jing</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Kuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chieng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Ho</surname>
+</string-name>. <year>2021</year>. “<article-title>Elucidation of Gram‐Positive Bacterial Iron(III) Reduction for Kaolinite Clay Refinement</article-title>.” <source>Molecules</source>
+<volume>26</volume>, no. <issue>11</issue>: <elocation-id>3084</elocation-id>. <pub-id pub-id-type="doi">10.3390/molecules26113084</pub-id>.<pub-id pub-id-type="pmid">34064160</pub-id>
+<pub-id pub-id-type="pmcid">PMC8196777</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0021"><mixed-citation publication-type="journal" id="mbo370015-cit-0027">
+<string-name name-style="western">
+<surname>Jones</surname>, <given-names>J. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Larkin</surname>
+</string-name>. <year>2021</year>. “<article-title>Toward Bacterial Bioelectric Signal Transduction</article-title>.” <source>Bioelectricity</source>
+<volume>3</volume>: <fpage>116</fpage>–<lpage>119</lpage>.<pub-id pub-id-type="pmid">34476386</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/bioe.2021.0013</pub-id><pub-id pub-id-type="pmcid">PMC8380937</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0022"><mixed-citation publication-type="journal" id="mbo370015-cit-0028">
+<string-name name-style="western">
+<surname>Kaper</surname>, <given-names>J. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Nataro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. L. T.</given-names>
+<surname>Mobley</surname>
+</string-name>. <year>2004</year>. “<article-title>Pathogenic <italic toggle="yes">Escherichia coli</italic>
+</article-title>.” <source>Nature Reviews Microbiology</source>
+<volume>2</volume>: <fpage>123</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">15040260</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrmicro818</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0023"><mixed-citation publication-type="journal" id="mbo370015-cit-0029">
+<string-name name-style="western">
+<surname>Kontoghiorghes</surname>, <given-names>G. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Eracleous</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Economides</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kolnagou</surname>
+</string-name>. <year>2005</year>. “<article-title>Advances in Iron Overload Therapies. Prospects for Effective Use of Deferiprone (L1), Deferoxamine, the New Experimental Chelators ICL670, GT56‐252, L1NAll and Their Combinations</article-title>.” <source>Current Medicinal Chemistry</source>
+<volume>12</volume>: <fpage>2663</fpage>.<pub-id pub-id-type="pmid">16305464</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2174/092986705774463003</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0024"><mixed-citation publication-type="journal" id="mbo370015-cit-0030">
+<string-name name-style="western">
+<surname>Kostenko</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zuffa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhi</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Dietary Iron Intake Has Long‐Term Effects on the Fecal Metabolome and Microbiome</article-title>.” <source>Metallomics</source>
+<volume>16</volume>, no. <issue>7</issue>: <elocation-id>mfae033</elocation-id>. <pub-id pub-id-type="doi">10.1093/mtomcs/mfae033</pub-id>.<pub-id pub-id-type="pmid">38992131</pub-id>
+<pub-id pub-id-type="pmcid">PMC11272056</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0025"><mixed-citation publication-type="journal" id="mbo370015-cit-0031">
+<string-name name-style="western">
+<surname>Kralj</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Hochbaum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Douglass</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. E.</given-names>
+<surname>Cohen</surname>
+</string-name>. <year>2011</year>. “<article-title>Electrical Spiking Inescherichia Coliprobed with a Fluorescent Voltage‐Indicating Protein</article-title>.” <source>Science</source>
+<volume>333</volume>: <fpage>345</fpage>–<lpage>348</lpage>.<pub-id pub-id-type="pmid">21764748</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1204763</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0026"><mixed-citation publication-type="journal" id="mbo370015-cit-0032">a) <string-name name-style="western">
+<surname>Lee</surname>, <given-names>D. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Galera‐Laporta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bialecka‐Fornal</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Magnesium Flux Modulates Ribosomes to Increase Bacterial Survival</article-title>.” <source>Cell</source>
+<volume>177</volume>: <fpage>352</fpage>–<lpage>360.e13</lpage>.<pub-id pub-id-type="pmid">30853217</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2019.01.042</pub-id><pub-id pub-id-type="pmcid">PMC6814349</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0033">b) <string-name name-style="western">
+<surname>Liu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Martinez‐Corral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Prindle</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Coupling Between Distant Biofilms and Emergence of Nutrient Time‐Sharing</article-title>.” <source>Science</source>
+<volume>356</volume>: <fpage>638</fpage>–<lpage>642</lpage>.<pub-id pub-id-type="pmid">28386026</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aah4204</pub-id><pub-id pub-id-type="pmcid">PMC5645014</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0027"><mixed-citation publication-type="journal" id="mbo370015-cit-0034">a) <string-name name-style="western">
+<surname>Liu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Prindle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Humphries</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Metabolic Co‐Dependence Gives Rise to Collective Oscillations Within Biofilms</article-title>.” <source>Nature</source>
+<volume>523</volume>: <fpage>550</fpage>–<lpage>554</lpage>.<pub-id pub-id-type="pmid">26200335</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature14660</pub-id><pub-id pub-id-type="pmcid">PMC4862617</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0035">b) <string-name name-style="western">
+<surname>Jin</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Ding</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Sensitive Bacterial V(m) Sensors Revealed the Excitability of Bacterial V(m) and Its Role in Antibiotic Tolerance</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>120</volume>: <elocation-id>e2208348120</elocation-id>.<pub-id pub-id-type="pmid">36623202</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2208348120</pub-id><pub-id pub-id-type="pmcid">PMC9934018</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0028"><mixed-citation publication-type="journal" id="mbo370015-cit-0036">
+<string-name name-style="western">
+<surname>Lozoff</surname>, <given-names>B.</given-names>
+</string-name>
+<year>2011</year>. “<article-title>Early Iron Deficiecny Has Brain and Behavior Effects Consistent With Dopaminergic Dysfunction</article-title>.” <source>Journal of Nutrition</source>
+<volume>141</volume>, no. <issue>4</issue>: <fpage>740s</fpage>–<lpage>746s</lpage>. <pub-id pub-id-type="doi">10.3945/jn.110.131169</pub-id>.<pub-id pub-id-type="pmid">21346104</pub-id>
+<pub-id pub-id-type="pmcid">PMC3056585</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0029"><mixed-citation publication-type="journal" id="mbo370015-cit-0037">a) <string-name name-style="western">
+<surname>Lozoff</surname>, <given-names>B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Georgieff</surname>
+</string-name>. <year>2006</year>. “<article-title>Iron Deficiency and Brain Development</article-title>.” <source>Seminars in Pediatric Neurology</source>
+<volume>13</volume>: <fpage>158</fpage>–<lpage>165</lpage>.<pub-id pub-id-type="pmid">17101454</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.spen.2006.08.004</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0038">b) <string-name name-style="western">
+<surname>Georgieff</surname>, <given-names>M. K.</given-names>
+</string-name>
+<year>2008</year>. “<article-title>The Role of Iron in Neurodevelopment: Fetal Iron Deficiency and the Developing Hippocampus</article-title>.” <source>Biochemical Society Transactions</source>
+<volume>36</volume>: <fpage>1267</fpage>–<lpage>1271</lpage>.<pub-id pub-id-type="pmid">19021538</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1042/BST0361267</pub-id><pub-id pub-id-type="pmcid">PMC2711433</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0039">c) <string-name name-style="western">
+<surname>Radlowski</surname>, <given-names>E. C.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Johnson</surname>
+</string-name>. <year>2013</year>. “<article-title>Perinatal Iron Deficiency and Neurocognitive Development</article-title>.” <source>Frontiers in Human Neuroscience</source>: <fpage>585</fpage>.<pub-id pub-id-type="pmid">24065908</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnhum.2013.00585</pub-id><pub-id pub-id-type="pmcid">PMC3779843</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0040">d) <string-name name-style="western">
+<surname>Pivina</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Semenova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Doşa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dauletyarova</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bjørklund</surname>
+</string-name>. <year>2019</year>. “<article-title>Iron Deficiency, Cognitive Functions, and Neurobehavioral Disorders in Children</article-title>.” <source>Journal of Molecular Neuroscience: MN</source>
+<volume>68</volume>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12031-019-01276-1</pub-id><pub-id pub-id-type="pmid">30778834</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0041">e) <string-name name-style="western">
+<surname>Wiegersma</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dalman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. K.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Karlsson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Gardner</surname>
+</string-name>. <year>2019</year>. “<article-title>Association of Prenatal Maternal Anemia With Neurodevelopmental Disorders</article-title>.” <source>JAMA Psychiatry</source>
+<volume>76</volume>: <fpage>1294</fpage>.<pub-id pub-id-type="pmid">31532497</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamapsychiatry.2019.2309</pub-id><pub-id pub-id-type="pmcid">PMC6751782</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0030"><mixed-citation publication-type="journal" id="mbo370015-cit-0042">
+<string-name name-style="western">
+<surname>Mu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V. J.</given-names>
+<surname>Tavella</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X. M.</given-names>
+<surname>Luo</surname>
+</string-name>. <year>2018</year>. “<article-title>Role of <italic toggle="yes">Lactobacillus reuteri</italic> in Human Health and Diseases</article-title>.” <source>Frontiers in Microbiology</source>
+<volume>9</volume>: <elocation-id>757</elocation-id>. <pub-id pub-id-type="doi">10.3389/fmicb.2018.00757</pub-id>.<pub-id pub-id-type="pmid">29725324</pub-id>
+<pub-id pub-id-type="pmcid">PMC5917019</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0031"><mixed-citation publication-type="journal" id="mbo370015-cit-0043">
+<string-name name-style="western">
+<surname>Muñoz‐Rodríguez</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bourqqia‐Ramzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Garcia‐Esteban</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Bioelectrical State of Bacteria Is Linked to Growth Dynamics and Response to Neurotransmitters: Perspectives for the Investigation of the Microbiota‐Brain Axis</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>24</volume>, no. <issue>17</issue>: <elocation-id>13394</elocation-id>. <pub-id pub-id-type="doi">10.3390/ijms241713394</pub-id>.<pub-id pub-id-type="pmid">37686197</pub-id>
+<pub-id pub-id-type="pmcid">PMC10488255</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0032"><mixed-citation publication-type="journal" id="mbo370015-cit-0044">
+<string-name name-style="western">
+<surname>Murciano‐Brea</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Garcia‐Montes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Geuna</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Herrera‐Rincon</surname>
+</string-name>. <year>2021</year>. “<article-title>Gut Microbiota and Neuroplasticity</article-title>.” <source>Cells</source>
+<volume>10</volume>: <fpage>2084</fpage>.<pub-id pub-id-type="pmid">34440854</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells10082084</pub-id><pub-id pub-id-type="pmcid">PMC8392499</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0033"><mixed-citation publication-type="journal" id="mbo370015-cit-0045">
+<string-name name-style="western">
+<surname>Pasricha</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tye‐Din</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. U.</given-names>
+<surname>Muckenthaler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Swinkels</surname>
+</string-name>. <year>2021</year>. “<article-title>Iron Deficiency</article-title>.” <source>Lancet Publishing Group</source>
+<volume>397</volume>, no. <issue>10270</issue>: <fpage>233</fpage>–<lpage>248</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(20)32594-0</pub-id>.<pub-id pub-id-type="pmid">33285139</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0034"><mixed-citation publication-type="journal" id="mbo370015-cit-0046">
+<string-name name-style="western">
+<surname>Prindle</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Asally</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Garcia‐Ojalvo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Suel</surname>
+</string-name>. <year>2015</year>. “<article-title>Ion Channels Enable Electrical Communication in Bacterial Communities</article-title>.” <source>Nature</source>
+<volume>527</volume>, no. <issue>7576</issue>: <fpage>59</fpage>–<lpage>63</lpage>. <pub-id pub-id-type="doi">10.1038/nature15709</pub-id>.<pub-id pub-id-type="pmid">26503040</pub-id>
+<pub-id pub-id-type="pmcid">PMC4890463</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0035"><mixed-citation publication-type="journal" id="mbo370015-cit-0047">
+<string-name name-style="western">
+<surname>Seyoum</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Baye</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Humblot</surname>
+</string-name>. <year>2021</year>. “<article-title>Iron Homeostasis in Host and Gut Bacteria–a Complex Interrelationship</article-title>.” <source>Bellwether Publishing, Ltd</source>
+<volume>13</volume>: <fpage>1</fpage>–<lpage>19</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/19490976.2021.1874855</pub-id><pub-id pub-id-type="pmcid">PMC7872071</pub-id><pub-id pub-id-type="pmid">33541211</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0036"><mixed-citation publication-type="journal" id="mbo370015-cit-0048">
+<string-name name-style="western">
+<surname>Smith</surname>, <given-names>G. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Reutovich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Srivastava</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Complexation of Ferrous Ions by Ferrozine, 2,2′‐bipyridine and 1,10‐phenanthroline: Implication for the Quantification of Iron in Biological Systems</article-title>.” <source>Journal of Inorganic Biochemistry</source>
+<volume>220</volume>: <elocation-id>111460</elocation-id>.<pub-id pub-id-type="pmid">33866045</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jinorgbio.2021.111460</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0037"><mixed-citation publication-type="journal" id="mbo370015-cit-0049">a) <string-name name-style="western">
+<surname>Song</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Wood</surname>
+</string-name>. <year>2021</year>. “<article-title>Waiting for Godot: Response to ‘How Dead Is Dead? Viable But Non‐Culturable Versus Persister Cells</article-title>.” <source>Environmental Microbiology Reports</source>
+<volume>13</volume>: <fpage>246</fpage>–<lpage>247</lpage>.<pub-id pub-id-type="pmid">33884772</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1758-2229.12951</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0050">b) <string-name name-style="western">
+<surname>Song</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Wood</surname>
+</string-name>. <year>2021</year>. “<article-title>Viable Butnon‐Culturablecells’ Are Dead</article-title>.” <source>Environmental Microbiology</source>
+<volume>23</volume>: <fpage>2335</fpage>–<lpage>2338</lpage>.<pub-id pub-id-type="pmid">33723898</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1462-2920.15463</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0051">c) <string-name name-style="western">
+<surname>Kirschner</surname>, <given-names>A. K. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vierheilig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Flemming</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wingender</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Farnleitner</surname>
+</string-name>. <year>2021</year>. “<article-title>How Dead Is Dead? Viable but Non‐Culturable Versus Persister Cells</article-title>.” <source>Environmental Microbiology Reports</source>
+<volume>13</volume>: <fpage>243</fpage>–<lpage>245</lpage>.<pub-id pub-id-type="pmid">33904249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1758-2229.12949</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0052">d) <string-name name-style="western">
+<surname>Li</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Mendis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Trigui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Oliver</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Faucher</surname>
+</string-name>. <year>2014</year>. “<article-title>The Importance of the Viable but Non‐Culturable State in Human Bacterial Pathogens</article-title>.” <source>Frontiers in Microbiology</source>
+<volume>5</volume>: <fpage>258</fpage>.<pub-id pub-id-type="pmid">24917854</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2014.00258</pub-id><pub-id pub-id-type="pmcid">PMC4040921</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0038"><mixed-citation publication-type="journal" id="mbo370015-cit-0053">
+<string-name name-style="western">
+<surname>Sun</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Reid</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Gut Epithelial Electrical Cues Drive Differential Localization of Enterobacteria</article-title>.” <source>Nature Microbiology</source>
+<volume>9</volume>: <fpage>2653</fpage>–<lpage>2665</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41564-024-01778-8</pub-id><pub-id pub-id-type="pmcid">PMC11445056</pub-id><pub-id pub-id-type="pmid">39164392</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0039"><mixed-citation publication-type="journal" id="mbo370015-cit-0054">
+<string-name name-style="western">
+<surname>Te Winkel</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Gray</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. H.</given-names>
+<surname>Seistrup</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Hamoen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Strahl</surname>
+</string-name>. <year>2016</year>. “<article-title>Analysis of Antimicrobial‐Triggered Membrane Depolarization Using Voltage Sensitive Dyes</article-title>.” <source>Frontiers in Cell and Developmental Biology</source>
+<volume>4</volume>: <fpage>29</fpage>.<pub-id pub-id-type="pmid">27148531</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fcell.2016.00029</pub-id><pub-id pub-id-type="pmcid">PMC4829611</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0040"><mixed-citation publication-type="journal" id="mbo370015-cit-0055">a) <string-name name-style="western">
+<surname>Troxell</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Yang</surname>
+</string-name>. <year>2012</year>. “<article-title>Borrelia Burgdorferi, a Pathogen That Lacks Iron, Encodes Manganese‐Dependent Superoxide Dismutase Essential for Resistance to Streptonigrin</article-title>.” <source>Journal of Biological Chemistry</source>
+<volume>287</volume>: <fpage>19284</fpage>–<lpage>19293</lpage>.<pub-id pub-id-type="pmid">22500025</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M112.344903</pub-id><pub-id pub-id-type="pmcid">PMC3365960</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0056">b) <string-name name-style="western">
+<surname>Miller</surname>, <given-names>H. K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Auerbuch</surname>
+</string-name>. <year>2015</year>. “<article-title>Bacterial Iron–Sulfur Cluster Sensors in Mammalian Pathogens</article-title>.” <source>Metallomics</source>
+<volume>7</volume>: <fpage>943</fpage>–<lpage>956</lpage>.<pub-id pub-id-type="pmid">25738802</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c5mt00012b</pub-id><pub-id pub-id-type="pmcid">PMC4465050</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0057">c) <string-name name-style="western">
+<surname>Archibald</surname>, <given-names>F. S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Duong</surname>
+</string-name>. <year>1984</year>. “<article-title>Manganese Acquisition by Lactobacillus Plantarum</article-title>.” <source>Journal of Bacteriology</source>
+<volume>158</volume>: <fpage>1</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">6715278</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/jb.158.1.1-8.1984</pub-id><pub-id pub-id-type="pmcid">PMC215370</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0058">d) <string-name name-style="western">
+<surname>Posey</surname>, <given-names>J. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F. C.</given-names>
+<surname>Gherardini</surname>
+</string-name>. <year>2000</year>. “<article-title>Lack of a Role for Iron in the Lyme Disease Pathogen</article-title>.” <source>Science</source>
+<volume>288</volume>: <fpage>1651</fpage>–<lpage>1653</lpage>.<pub-id pub-id-type="pmid">10834845</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.288.5471.1651</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0041"><mixed-citation publication-type="journal" id="mbo370015-cit-0059">a) <string-name name-style="western">
+<surname>Wu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2012</year>. “<article-title>Efficacy of the Lipid‐Soluble Iron Chelator 2,2′‐Dipyridyl Against Hemorrhagic Brain Injury</article-title>.” <source>Neurobiology of Disease</source>
+<volume>45</volume>: <fpage>388</fpage>–<lpage>394</lpage>.<pub-id pub-id-type="pmid">21930208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nbd.2011.08.028</pub-id><pub-id pub-id-type="pmcid">PMC3225648</pub-id></mixed-citation><mixed-citation publication-type="journal" id="mbo370015-cit-0060">b) <string-name name-style="western">
+<surname>Li</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Crooks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Leon</surname>
+</string-name>. <year>2004</year>. “<article-title>Toxicity of Dipyridyl Compounds and Related Compounds</article-title>.” <source>Critical Reviews in Toxicology</source>
+<volume>34</volume>: <fpage>447</fpage>–<lpage>460</lpage>.<pub-id pub-id-type="pmid">15560568</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408440490503143</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0042"><mixed-citation publication-type="journal" id="mbo370015-cit-0061">
+<string-name name-style="western">
+<surname>Youdim</surname>, <given-names>M. B. H.</given-names>
+</string-name>
+<year>2000</year>. “<article-title>Nutrient Deprivation and Brain Function: Iron</article-title>.” <source>Nutrition</source>
+<volume>16</volume>: <fpage>504</fpage>–<lpage>508</lpage>.<pub-id pub-id-type="pmid">10906537</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0899-9007(00)00251-3</pub-id></mixed-citation></ref><ref id="mbo370015-bib-0043"><mixed-citation publication-type="journal" id="mbo370015-cit-0062">
+<string-name name-style="western">
+<surname>Zimmermann</surname>, <given-names>M. B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. F.</given-names>
+<surname>Hurrell</surname>
+</string-name>. <year>2007</year>. “<article-title>Nutritional Iron Deficiency</article-title>.” <source>Lancet</source>
+<volume>370</volume>: <fpage>511</fpage>–<lpage>520</lpage>.<pub-id pub-id-type="pmid">17693180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(07)61235-5</pub-id></mixed-citation></ref></ref-list></back></article>

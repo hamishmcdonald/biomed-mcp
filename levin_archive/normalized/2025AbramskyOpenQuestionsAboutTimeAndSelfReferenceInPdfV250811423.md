@@ -1,16 +1,16 @@
 ---
-title: "Open Questions about Time and Self-reference in Living Systems , arXiv"
+title: "Open questions about time and self-reference in living systems"
 year: "2025"
 doi: "10.48550/arXiv.2508.11423"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025AbramskyOpenQuestionsAboutTimeAndSelfReferenceIn.pdf"
+source_path: "levin_archive/papers/2025AbramskyOpenQuestionsAboutTimeAndSelfReferenceIn.pdf"
 pages: 30
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Open Questions about Time and Self-reference in Living Systems , arXiv
+# Open questions about time and self-reference in living systems
 
 Open Questions about Time and Self-reference in Living Systems Samson Abramsky1, Wolfgang Banzhaf2,3, Leo S. D. Caves4, Michael Levin5, Penousal Machado6, Charles Ofria2,3, Susan Stepney7, Roger White8 1 Department of Computer Science, University College London, WC1E 6BT, UK 2 Department of Computer Science and Engineering, Michigan State University, East Lansing, MI 48864, USA 3BEACON Center for the Study of Evolution in Action and Ecology, Evolution and Behavior Program, Michigan State University, East Lansing, MI 48864, USA 4 Independent Researcher, Porto, Portugal 5 Allen Discovery Center, and Department of Biology, Tufts University, Medford, MA, USA 6 CISUC/LASI, DEI, University of Coimbra, Coimbra, Portugal 7 Department of Computer Science, University of York, YO10 5DD, UK 8 Department of Geography, Memorial University of Newfoundland, St. John’s, NL, Canada
 ## Abstract

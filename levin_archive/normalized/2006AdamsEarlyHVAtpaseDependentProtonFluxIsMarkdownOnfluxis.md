@@ -3,7 +3,7 @@ title: "Early, H + -V-ATPase-dependent proton flux is necessary for consistent l
 year: "2006"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2006AdamsEarlyHVAtpaseDependentProtonFluxIs.md"
+source_path: "levin_archive/papers/2006AdamsEarlyHVAtpaseDependentProtonFluxIs.md"
 quality: "ok"
 quality_reasons: ""
 ---

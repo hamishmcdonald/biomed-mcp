@@ -1,16 +1,16 @@
 ---
-title: "Classical Sorting Algorithms as a Model of Morphogenesis: self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence , OSF Preprints"
+title: "Classical Sorting Algorithms as a Model of Morphogenesis: self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence"
 year: "2023"
 doi: "10.31219/osf.io/e5d4u"
 source_format: "pdf"
-source_path: "levin_archive\papers\2023ZhangClassicalSortingAlgorithmsAsAModelOfMorphogenesis.pdf"
+source_path: "levin_archive/papers/2023ZhangClassicalSortingAlgorithmsAsAModelOfMorphogenesis.pdf"
 pages: 43
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Classical Sorting Algorithms as a Model of Morphogenesis: self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence , OSF Preprints
+# Classical Sorting Algorithms as a Model of Morphogenesis: self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence
 
 Classical Sorting Algorithms as a Model of Morphogenesis: self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence
 

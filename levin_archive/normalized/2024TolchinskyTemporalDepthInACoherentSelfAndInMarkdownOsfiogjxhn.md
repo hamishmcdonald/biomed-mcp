@@ -3,7 +3,7 @@ title: "Temporal depth in a coherent self and in depersonalization: theoretical 
 year: "2024"
 doi: "10.31219/osf.io/gjxhn"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024TolchinskyTemporalDepthInACoherentSelfAndIn.md"
+source_path: "levin_archive/papers/2024TolchinskyTemporalDepthInACoherentSelfAndIn.md"
 quality: "ok"
 quality_reasons: ""
 ---

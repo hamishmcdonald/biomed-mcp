@@ -3,7 +3,7 @@ title: "Histone deacetylase activity is necessary for left-right patterning duri
 year: "2011"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2011CarneiroHistoneDeacetylaseActivityIsNecessaryForLeftRight.xml"
+source_path: "levin_archive/papers/2011CarneiroHistoneDeacetylaseActivityIsNecessaryForLeftRight.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2025PioLopezAtavisticGeneticExpressionDissoci
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐Level Phylogenetic Dissociation
 
 Correspondence: Michael Levin ( michael.levin@tufts.edu )

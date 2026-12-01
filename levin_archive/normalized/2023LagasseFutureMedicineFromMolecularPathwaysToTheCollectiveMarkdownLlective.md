@@ -3,7 +3,7 @@ title: "Future Medicine: from molecular pathways to the collective intelligence 
 year: "2023"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2023LagasseFutureMedicineFromMolecularPathwaysToTheCollective.md"
+source_path: "levin_archive/papers/2023LagasseFutureMedicineFromMolecularPathwaysToTheCollective.md"
 quality: "ok"
 quality_reasons: ""
 ---

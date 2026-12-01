@@ -3,7 +3,7 @@ title: "A free energy principle for generic quantum systems , Progress in Biophy
 year: "2022"
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\2022FieldsAFreeEnergyPrincipleForGenericQuantumSystemsLatex"
+source_path: "levin_archive/papers/2022FieldsAFreeEnergyPrincipleForGenericQuantumSystemsLatex"
 quality: "ok"
 quality_reasons: ""
 ---

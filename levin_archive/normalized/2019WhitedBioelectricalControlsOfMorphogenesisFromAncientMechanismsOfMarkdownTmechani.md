@@ -3,7 +3,7 @@ title: "Bioelectrical controls of morphogenesis: from ancient mechanisms of cell
 year: "2019"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2019WhitedBioelectricalControlsOfMorphogenesisFromAncientMechani.md"
+source_path: "levin_archive/papers/2019WhitedBioelectricalControlsOfMorphogenesisFromAncientMechani.md"
 quality: "ok"
 quality_reasons: ""
 ---

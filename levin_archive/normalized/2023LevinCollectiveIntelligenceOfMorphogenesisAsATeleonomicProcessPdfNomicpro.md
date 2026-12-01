@@ -3,7 +3,7 @@ title: "Collective Intelligence of Morphogenesis as a Teleonomic Process"
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023LevinCollectiveIntelligenceOfMorphogenesisAsATeleonomicPro.pdf"
+source_path: "levin_archive/papers/2023LevinCollectiveIntelligenceOfMorphogenesisAsATeleonomicPro.pdf"
 pages: 30
 content_suspect: false
 quality: "ok"

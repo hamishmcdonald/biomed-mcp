@@ -3,7 +3,7 @@ title: "A bioinformatics expert system linking functional data to anatomical out
 year: "2014"
 doi: "10.1002/reg2.13/full"
 source_format: "xml"
-source_path: "levin_archive\papers\2014LoboABioinformaticsExpertSystemLinkingFunctionalDataTo.xml"
+source_path: "levin_archive/papers/2014LoboABioinformaticsExpertSystemLinkingFunctionalDataTo.xml"
 quality: "ok"
 quality_reasons: ""
 ---

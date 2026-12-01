@@ -1,16 +1,16 @@
 ---
-title: "Closing the Loop on Morphogenesis: A Mathematical Model of Morphogenesis by Closed-Loop Reaction-Diffusion , arXiv"
+title: "Closing the loop on morphogenesis: a mathematical model of morphogenesis by closed-loop reaction-diffusion"
 year: "2022"
 doi: "10.48550/arXiv.2211.01313"
 source_format: "pdf"
-source_path: "levin_archive\papers\2022GrodsteinClosingTheLoopOnMorphogenesisAMathematicalModel.pdf"
+source_path: "levin_archive/papers/2022GrodsteinClosingTheLoopOnMorphogenesisAMathematicalModel.pdf"
 pages: 20
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Closing the Loop on Morphogenesis: A Mathematical Model of Morphogenesis by Closed-Loop Reaction-Diffusion , arXiv
+# Closing the loop on morphogenesis: a mathematical model of morphogenesis by closed-loop reaction-diffusion
 
 Closing the Loop on Morphogenesis: A Mathematical Model of Morphogenesis by Closed-Loop Reaction-Diffusion
 

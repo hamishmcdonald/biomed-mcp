@@ -3,10 +3,11 @@ title: "Disgust as a primary emotional system and its clinical relevance"
 year: "2024"
 doi: "10.3389/fpsyg.2024.1454774"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024TolchinskyDisgustAsAPrimaryEmotionalSystemAndIts.md"
+source_path: "levin_archive/papers/2024TolchinskyDisgustAsAPrimaryEmotionalSystemAndIts.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Disgust as a primary emotional system and its clinical relevance
 
 - A T Alexey Tolchinsky 1 † *
@@ -305,679 +306,1265 @@ The opinions expressed in this publication are those of the author(s) and do not
 
 Adolphs R. 2017. How should neuroscience study emotions? By distinguishing emotion states, concepts, and experiences . Soc. Cogn. Affect. Neurosci. 12 , 24 – 31 . doi: 10.1093/scan/nsw153
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 2 Ainley V. Apps M. A. Fotopoulou A. Tsakiris M. 2016. ‘Bodily precision’: a predictive coding account of individual differences in interoceptive accuracy . Philos. Trans. Royal Soc. B Biol. Sci. 371 : 20160003 . doi: 10.1098/rstb.2016.0003 Pubmed Abstract CrossRef Google Scholar
 
 Ainley V. Apps M. A. Fotopoulou A. Tsakiris M. 2016. ‘Bodily precision’: a predictive coding account of individual differences in interoceptive accuracy . Philos. Trans. Royal Soc. B Biol. Sci. 371 : 20160003 . doi: 10.1098/rstb.2016.0003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 3 Alcaro A. Panksepp J. 2011. The SEEKING mind: primal neuro-affective substrates for appetitive incentive states and their pathological dynamics in addictions and depression . Neurosci. Biobehav. Rev. 35 , 1805 – 1820 . doi: 10.1016/j.neubiorev.2011.03.002 Pubmed Abstract CrossRef Google Scholar
 
 Alcaro A. Panksepp J. 2011. The SEEKING mind: primal neuro-affective substrates for appetitive incentive states and their pathological dynamics in addictions and depression . Neurosci. Biobehav. Rev. 35 , 1805 – 1820 . doi: 10.1016/j.neubiorev.2011.03.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 4 Athey A. J. Elias J. A. Crosby J. M. Jenike M. A. Pope H. G. Jr. Hudson J. I. et al . 2015. Reduced disgust propensity is associated with improvement in contamination/washing symptoms in obsessive–compulsive disorder . J. Obs. Comp. Related Disorders 4 , 20 – 24 . doi: 10.1016/j.jocrd.2014.11.001 Pubmed Abstract CrossRef Google Scholar
 
 Athey A. J. Elias J. A. Crosby J. M. Jenike M. A. Pope H. G. Jr. Hudson J. I. et al . 2015. Reduced disgust propensity is associated with improvement in contamination/washing symptoms in obsessive–compulsive disorder . J. Obs. Comp. Related Disorders 4 , 20 – 24 . doi: 10.1016/j.jocrd.2014.11.001
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 5 Bhat A. Parr T. Ramstead M. Friston K. 2021. Immunoceptive inference: why are psychiatric disorders and immune responses intertwined? Biol. Philos. 36 : 27 . doi: 10.1007/s10539-021-09801-6 Pubmed Abstract CrossRef Google Scholar
 
 Bhat A. Parr T. Ramstead M. Friston K. 2021. Immunoceptive inference: why are psychiatric disorders and immune responses intertwined? Biol. Philos. 36 : 27 . doi: 10.1007/s10539-021-09801-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 6 Bloch M. Pittenger C. 2010. The genetics of obsessive-compulsive disorder . Curr. Psychiatr. Rev. 6 , 91 – 103 . doi: 10.2174/157340010791196439 Pubmed Abstract CrossRef Google Scholar
 
 Bloch M. Pittenger C. 2010. The genetics of obsessive-compulsive disorder . Curr. Psychiatr. Rev. 6 , 91 – 103 . doi: 10.2174/157340010791196439
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 7 Bongard J. Zykov V. Lipson H. 2006. Resilient machines through continuous self-modeling . Science 314 , 1118 – 1121 . doi: 10.1126/science.1133687 Pubmed Abstract CrossRef Google Scholar
 
 Bongard J. Zykov V. Lipson H. 2006. Resilient machines through continuous self-modeling . Science 314 , 1118 – 1121 . doi: 10.1126/science.1133687
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 8 Brake C. A. Tipsword J. M. Badour C. L. 2021. Mental contamination, disgust, and other negative emotions among survivors of sexual trauma: results from a daily monitoring study . J. Anxiety Disord. 84 : 102477 . doi: 10.1016/j.janxdis.2021.102477 Pubmed Abstract CrossRef Google Scholar
 
 Brake C. A. Tipsword J. M. Badour C. L. 2021. Mental contamination, disgust, and other negative emotions among survivors of sexual trauma: results from a daily monitoring study . J. Anxiety Disord. 84 : 102477 . doi: 10.1016/j.janxdis.2021.102477
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 9 Calder A. J. Keane J. Manes F. Antoun N. Young A. W. 2000. Impaired recognition and experience of disgust following brain injury . Nat. Neurosci. 3 , 1077 – 1078 . doi: 10.1038/80586 Pubmed Abstract CrossRef Google Scholar
 
 Calder A. J. Keane J. Manes F. Antoun N. Young A. W. 2000. Impaired recognition and experience of disgust following brain injury . Nat. Neurosci. 3 , 1077 – 1078 . doi: 10.1038/80586
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 10 Cervin M. Perrin S. 2021. Incompleteness and disgust predict treatment outcome in pediatric obsessive-compulsive disorder . Behavior Therapy , 52 , 53 – 63 . doi: 10.1016/j.beth.2020.01.007 Pubmed Abstract CrossRef Google Scholar
 
+10
+
 Cervin M. Perrin S. 2021. Incompleteness and disgust predict treatment outcome in pediatric obsessive-compulsive disorder . Behavior Therapy , 52 , 53 – 63 . doi: 10.1016/j.beth.2020.01.007
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 11 Chapman H. A. Anderson A. K. 2012. Understanding disgust . Ann. N. Y. Acad. Sci. 1251 , 62 – 76 . doi: 10.1111/j.1749-6632.2011.06369.x CrossRef Google Scholar
+
+11
 
 Chapman H. A. Anderson A. K. 2012. Understanding disgust . Ann. N. Y. Acad. Sci. 1251 , 62 – 76 . doi: 10.1111/j.1749-6632.2011.06369.x
 
 - CrossRef
 
+- Google Scholar
+
 - 12 Chapman H. A. Anderson A. K. 2013. Things rank and gross in nature: a review and synthesis of moral disgust . Psychol. Bull. 139 , 300 – 327 . doi: 10.1037/a0030964 Pubmed Abstract CrossRef Google Scholar
+
+12
 
 Chapman H. A. Anderson A. K. 2013. Things rank and gross in nature: a review and synthesis of moral disgust . Psychol. Bull. 139 , 300 – 327 . doi: 10.1037/a0030964
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 13 Chen W. G. Schloesser D. Arensdorf A. M. Simmons J. M. Cui C. Valentino R. et al . 2021. The emerging science of interoception: sensing, integrating, interpreting, and regulating signals within the self . Trends Neurosci. 44 , 3 – 16 . doi: 10.1016/j.tins.2020.10.007 Pubmed Abstract CrossRef Google Scholar
 
+13
+
 Chen W. G. Schloesser D. Arensdorf A. M. Simmons J. M. Cui C. Valentino R. et al . 2021. The emerging science of interoception: sensing, integrating, interpreting, and regulating signals within the self . Trends Neurosci. 44 , 3 – 16 . doi: 10.1016/j.tins.2020.10.007
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 14 Ciaunica A. Levin M. Rosas F. Friston K. 2023b. Nested selves: self-organisation and shared Markov blankets in prenatal development in humans . Topics Sci , 1 – 23 . doi: 10.1111/tops.12717 CrossRef Google Scholar
+
+14
 
 Ciaunica A. Levin M. Rosas F. Friston K. 2023b. Nested selves: self-organisation and shared Markov blankets in prenatal development in humans . Topics Sci , 1 – 23 . doi: 10.1111/tops.12717
 
 - CrossRef
 
+- Google Scholar
+
 - 15 Ciaunica A. Shmeleva E. V. Levin M. 2023a. The brain is not mental! Coupling neuronal and immune cellular processing in human organisms . Front. Integr. Neurosci. 17 : 1057622 . doi: 10.3389/fnint.2023.1057622 Pubmed Abstract CrossRef Google Scholar
+
+15
 
 Ciaunica A. Shmeleva E. V. Levin M. 2023a. The brain is not mental! Coupling neuronal and immune cellular processing in human organisms . Front. Integr. Neurosci. 17 : 1057622 . doi: 10.3389/fnint.2023.1057622
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 16 Craig A. D. 2002. How do you feel? Interoception: the sense of the physiological condition of the body . Nat. Rev. Neurosci. 3 , 655 – 666 . doi: 10.1038/nrn894 CrossRef Google Scholar
+
+16
 
 Craig A. D. 2002. How do you feel? Interoception: the sense of the physiological condition of the body . Nat. Rev. Neurosci. 3 , 655 – 666 . doi: 10.1038/nrn894
 
 - CrossRef
 
+- Google Scholar
+
 - 17 Curtis V. Aunger R. Rabie T. 2004. Evidence that disgust evolved to protect from risk of disease . Proc. R. Soc. Lond. Ser. B Biol. Sci. 271 , S131 – S133 . doi: 10.1098/rsbl.2003.0144 Pubmed Abstract CrossRef Google Scholar
+
+17
 
 Curtis V. Aunger R. Rabie T. 2004. Evidence that disgust evolved to protect from risk of disease . Proc. R. Soc. Lond. Ser. B Biol. Sci. 271 , S131 – S133 . doi: 10.1098/rsbl.2003.0144
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 18 Davey G. C. Bond N. 2006. Using controlled comparisons in disgust psychopathology research: the case of disgust, hypochondriasis and health anxiety . J. Behav. Ther. Exp. Psychiatr. 37 , 4 – 15 . doi: 10.1016/j.jbtep.2005.09.001 CrossRef Google Scholar
+
+18
 
 Davey G. C. Bond N. 2006. Using controlled comparisons in disgust psychopathology research: the case of disgust, hypochondriasis and health anxiety . J. Behav. Ther. Exp. Psychiatr. 37 , 4 – 15 . doi: 10.1016/j.jbtep.2005.09.001
 
 - CrossRef
 
+- Google Scholar
+
 - 19 de Silva P. Marks M. 1999. The role of traumatic experiences in the genesis of obsessive–compulsive disorder . Behav. Res. Ther. 37 , 941 – 951 . doi: 10.1016/S0005-7967(98)00185-5 Pubmed Abstract CrossRef Google Scholar
+
+19
 
 de Silva P. Marks M. 1999. The role of traumatic experiences in the genesis of obsessive–compulsive disorder . Behav. Res. Ther. 37 , 941 – 951 . doi: 10.1016/S0005-7967(98)00185-5
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 20 Dlouhá D. Roberts S. C. Hlaváčová J. Nouzová K. Kaňková Š. 2023. Longitudinal changes in disgust sensitivity during pregnancy and the early postpartum period, and the role of recent health problems . Sci. Rep. 13 : 4752 . doi: 10.1038/s41598-023-31060-6 Pubmed Abstract CrossRef Google Scholar
 
+20
+
 Dlouhá D. Roberts S. C. Hlaváčová J. Nouzová K. Kaňková Š. 2023. Longitudinal changes in disgust sensitivity during pregnancy and the early postpartum period, and the role of recent health problems . Sci. Rep. 13 : 4752 . doi: 10.1038/s41598-023-31060-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 21 Dykshoorn K. L. 2014. Trauma-related obsessive–compulsive disorder: a review . Health Psychol. Behav. Med. Open Access J. 2 , 517 – 528 . doi: 10.1080/21642850.2014.905207 Pubmed Abstract CrossRef Google Scholar
 
+21
+
 Dykshoorn K. L. 2014. Trauma-related obsessive–compulsive disorder: a review . Health Psychol. Behav. Med. Open Access J. 2 , 517 – 528 . doi: 10.1080/21642850.2014.905207
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 22 Ekman P. Friesen W. V. 1986. A new pan-cultural facial expression of emotion . Motiv. Emot. 10 , 159 – 168 . doi: 10.1007/BF00992253 CrossRef Google Scholar
+
+22
 
 Ekman P. Friesen W. V. 1986. A new pan-cultural facial expression of emotion . Motiv. Emot. 10 , 159 – 168 . doi: 10.1007/BF00992253
 
 - CrossRef
 
+- Google Scholar
+
 - 23 Endres D. Pollak T. A. Bechter K. Denzel D. Pitsch K. Nickel K. et al . 2022. Immunological causes of obsessive-compulsive disorder: is it time for the concept of an “autoimmune OCD” subtype? Transl. Psychiatry 12 : 5 . doi: 10.1038/s41398-021-01700-4 Pubmed Abstract CrossRef Google Scholar
+
+23
 
 Endres D. Pollak T. A. Bechter K. Denzel D. Pitsch K. Nickel K. et al . 2022. Immunological causes of obsessive-compulsive disorder: is it time for the concept of an “autoimmune OCD” subtype? Transl. Psychiatry 12 : 5 . doi: 10.1038/s41398-021-01700-4
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 24 Evrard H. C. 2019. The organization of the primate insular cortex . Front. Neuroanat. 13 : 43 . doi: 10.3389/fnana.2019.00043 Pubmed Abstract CrossRef Google Scholar
 
+24
+
 Evrard H. C. 2019. The organization of the primate insular cortex . Front. Neuroanat. 13 : 43 . doi: 10.3389/fnana.2019.00043
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 25 Fejzo M. Rocha N. Cimino I. Lockhart S. M. Petry C. J. Kay R. G. et al . 2023. GDF15 linked to maternal risk of nausea and vomiting during pregnancy . Nature 625 , 760 – 767 . doi: 10.1038/s41586-023-06921-9 Pubmed Abstract CrossRef Google Scholar
 
+25
+
 Fejzo M. Rocha N. Cimino I. Lockhart S. M. Petry C. J. Kay R. G. et al . 2023. GDF15 linked to maternal risk of nausea and vomiting during pregnancy . Nature 625 , 760 – 767 . doi: 10.1038/s41586-023-06921-9
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 26 Fessler D. Eng S. Navarrete C. 2005. Elevated disgust sensitivity in the first trimester of pregnancy – evidence supporting prophylaxis the compensatory hypothesis . Evol. Hum. Behav. 26 , 344 – 351 . doi: 10.1016/j.evolhumbehav.2004.12.001 CrossRef Google Scholar
+
+26
 
 Fessler D. Eng S. Navarrete C. 2005. Elevated disgust sensitivity in the first trimester of pregnancy – evidence supporting prophylaxis the compensatory hypothesis . Evol. Hum. Behav. 26 , 344 – 351 . doi: 10.1016/j.evolhumbehav.2004.12.001
 
 - CrossRef
 
+- Google Scholar
+
 - 27 Fessler D. Navarrete C. 2003. Domain-specific variation in disgust sensitivity across the menstrual cycle . Evol. Hum. Behav. 24 , 406 – 417 . doi: 10.1016/S1090-5138(03)00054-0 CrossRef Google Scholar
+
+27
 
 Fessler D. Navarrete C. 2003. Domain-specific variation in disgust sensitivity across the menstrual cycle . Evol. Hum. Behav. 24 , 406 – 417 . doi: 10.1016/S1090-5138(03)00054-0
 
 - CrossRef
 
+- Google Scholar
+
 - 28 Fields C. Bischof J. Levin M. 2020. Morphological coordination: a common ancestral function unifying neural and non-neural signaling . Physiology 35 , 16 – 30 . doi: 10.1152/physiol.00027.2019 Pubmed Abstract CrossRef Google Scholar
+
+28
 
 Fields C. Bischof J. Levin M. 2020. Morphological coordination: a common ancestral function unifying neural and non-neural signaling . Physiology 35 , 16 – 30 . doi: 10.1152/physiol.00027.2019
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 29 Fields C. Levin M. 2020. Scale-free biology: integrating evolutionary and developmental thinking . Bio Essays 42 : e1900228 . doi: 10.1002/bies.201900228 Pubmed Abstract CrossRef Google Scholar
 
+29
+
 Fields C. Levin M. 2020. Scale-free biology: integrating evolutionary and developmental thinking . Bio Essays 42 : e1900228 . doi: 10.1002/bies.201900228
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 30 Fields C. Levin M. 2022. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments . Entropy 24 : 819 . doi: 10.3390/e24060819 CrossRef Google Scholar
+
+30
 
 Fields C. Levin M. 2022. Competency in navigating arbitrary spaces as an invariant for analyzing cognition in diverse embodiments . Entropy 24 : 819 . doi: 10.3390/e24060819
 
 - CrossRef
 
+- Google Scholar
+
 - 31 Fields C. Levin M. 2023. Regulative development as a model for origin of life and artificial life studies . Biosystems 229 : 104927 . doi: 10.1016/j.biosystems.2023.104927 Pubmed Abstract CrossRef Google Scholar
+
+31
 
 Fields C. Levin M. 2023. Regulative development as a model for origin of life and artificial life studies . Biosystems 229 : 104927 . doi: 10.1016/j.biosystems.2023.104927
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 32 Fleischman D. S. Fessler D. M. 2011. Progesterone's effects on the psychology of disease avoidance: support for the compensatory behavioral prophylaxis hypothesis . Horm. Behav. 59 , 271 – 275 . doi: 10.1016/j.yhbeh.2010.11.014 Pubmed Abstract CrossRef Google Scholar
 
+32
+
 Fleischman D. S. Fessler D. M. 2011. Progesterone's effects on the psychology of disease avoidance: support for the compensatory behavioral prophylaxis hypothesis . Horm. Behav. 59 , 271 – 275 . doi: 10.1016/j.yhbeh.2010.11.014
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 33 Fleischman D. S. Fessler D. M. T. 2018. Response to “hormonal correlates of pathogen disgust: testing the compensatory prophylaxis hypothesis” . Evol. Hum. Behav. 39 , 468 – 469 . doi: 10.1016/j.evolhumbehav.2018.03.006 CrossRef Google Scholar
+
+33
 
 Fleischman D. S. Fessler D. M. T. 2018. Response to “hormonal correlates of pathogen disgust: testing the compensatory prophylaxis hypothesis” . Evol. Hum. Behav. 39 , 468 – 469 . doi: 10.1016/j.evolhumbehav.2018.03.006
 
 - CrossRef
 
+- Google Scholar
+
 - 34 Fotopoulou A. Tsakiris M. 2017. Mentalizing homeostasis: the social origins of interoceptive inference . Neuropsychoanalysis 19 , 3 – 28 . doi: 10.1080/15294145.2017.1294031 CrossRef Google Scholar
+
+34
 
 Fotopoulou A. Tsakiris M. 2017. Mentalizing homeostasis: the social origins of interoceptive inference . Neuropsychoanalysis 19 , 3 – 28 . doi: 10.1080/15294145.2017.1294031
 
 - CrossRef
 
+- Google Scholar
+
 - 35 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475 Pubmed Abstract CrossRef Google Scholar
+
+35
 
 Friston K. 2013. Life as we know it . J. R. Soc. Interface 10 : 20130475 . doi: 10.1098/rsif.2013.0475
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 36 Friston K. Levin M. Sengupta B. Pezzulo G. 2015. Knowing one's place: a free-energy approach to pattern regulation . J. R. Soc. Interface 12 : 20141383 . doi: 10.1098/rsif.2014.1383 Pubmed Abstract CrossRef Google Scholar
 
+36
+
 Friston K. Levin M. Sengupta B. Pezzulo G. 2015. Knowing one's place: a free-energy approach to pattern regulation . J. R. Soc. Interface 12 : 20141383 . doi: 10.1098/rsif.2014.1383
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 37 Friston K. J. Wiese W. Hobson J. A. 2020. Sentience and the origins of consciousness: from Cartesian duality to Markovian monism . Entropy 22 : 516 . doi: 10.3390/e22050516 Pubmed Abstract CrossRef Google Scholar
 
+37
+
 Friston K. J. Wiese W. Hobson J. A. 2020. Sentience and the origins of consciousness: from Cartesian duality to Markovian monism . Entropy 22 : 516 . doi: 10.3390/e22050516
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 38 Gan X. Zhou X. Li J. Jiao G. Jiang X. Biswal B. et al . 2022. Common and distinct neurofunctional representations of core and social disgust in the brain: coordinate-based and network meta-analyses . Neurosci. Biobehav. Rev. 135 : 104553 . doi: 10.1016/j.neubiorev.2022.104553 Pubmed Abstract CrossRef Google Scholar
 
+38
+
 Gan X. Zhou X. Li J. Jiao G. Jiang X. Biswal B. et al . 2022. Common and distinct neurofunctional representations of core and social disgust in the brain: coordinate-based and network meta-analyses . Neurosci. Biobehav. Rev. 135 : 104553 . doi: 10.1016/j.neubiorev.2022.104553
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 39 Geenen V. 2021. The thymus and the science of self . Seminars Immunopathol. 43 , 5 – 14 . doi: 10.1007/s00281-020-00831-y CrossRef Google Scholar
+
+39
 
 Geenen V. 2021. The thymus and the science of self . Seminars Immunopathol. 43 , 5 – 14 . doi: 10.1007/s00281-020-00831-y
 
 - CrossRef
 
+- Google Scholar
+
 - 40 Gelberg H. 2018. Pathophysiological mechanisms of gastrointestinal toxicity . Compr. Toxicol. 21 , 139 – 178 . doi: 10.1016/b978-0-12-801238-3.10923-7 CrossRef Google Scholar
+
+40
 
 Gelberg H. 2018. Pathophysiological mechanisms of gastrointestinal toxicity . Compr. Toxicol. 21 , 139 – 178 . doi: 10.1016/b978-0-12-801238-3.10923-7
 
 - CrossRef
 
+- Google Scholar
+
 - 41 Green B. 2013. Post-traumatic stress disorder: new directions in pharmacotherapy . Adv. Psychiatr. Treat. 19 , 181 – 190 . doi: 10.1192/apt.bp.111.010041 CrossRef Google Scholar
+
+41
 
 Green B. 2013. Post-traumatic stress disorder: new directions in pharmacotherapy . Adv. Psychiatr. Treat. 19 , 181 – 190 . doi: 10.1192/apt.bp.111.010041
 
 - CrossRef
 
+- Google Scholar
+
 - 42 Haidt J. McCauley C. Rozin P. 1994. Individual differences in sensitivity to disgust: a scale sampling seven domains of disgust elicitors . Personal. Individ. Differ. 16 , 701 – 713 . doi: 10.1016/0191-8869(94)90212-7 CrossRef Google Scholar
+
+42
 
 Haidt J. McCauley C. Rozin P. 1994. Individual differences in sensitivity to disgust: a scale sampling seven domains of disgust elicitors . Personal. Individ. Differ. 16 , 701 – 713 . doi: 10.1016/0191-8869(94)90212-7
 
 - CrossRef
 
+- Google Scholar
+
 - 43 Halley F. M. 1991. Self-regulation of the immune system through biobehavioral strategies . Biofeedback Self Regul. 16 , 55 – 74 . doi: 10.1007/BF01000446 Pubmed Abstract CrossRef Google Scholar
+
+43
 
 Halley F. M. 1991. Self-regulation of the immune system through biobehavioral strategies . Biofeedback Self Regul. 16 , 55 – 74 . doi: 10.1007/BF01000446
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 44 Hoehl S. Hellmer K. Johansson M. Gredebäck G. 2017. Itsy bitsy spider…: infants react with increased arousal to spiders and snakes . Front. Psychol. 8 : 1710 . doi: 10.3389/fpsyg.2017.01710 Pubmed Abstract CrossRef Google Scholar
 
+44
+
 Hoehl S. Hellmer K. Johansson M. Gredebäck G. 2017. Itsy bitsy spider…: infants react with increased arousal to spiders and snakes . Front. Psychol. 8 : 1710 . doi: 10.3389/fpsyg.2017.01710
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 45 Holtmann O. Bruchmann M. Mönig C. Schwindt W. Melzer N. Miltner W. H. R. et al . 2020. Lateralized deficits of disgust processing after insula-basal ganglia damage . Front. Psychol. 11 : 1429 . doi: 10.3389/fpsyg.2020.01429 Pubmed Abstract CrossRef Google Scholar
 
+45
+
 Holtmann O. Bruchmann M. Mönig C. Schwindt W. Melzer N. Miltner W. H. R. et al . 2020. Lateralized deficits of disgust processing after insula-basal ganglia damage . Front. Psychol. 11 : 1429 . doi: 10.3389/fpsyg.2020.01429
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 46 Inui T. Sugishita T. Inui-Yamamoto C. Yasoshima Y. Shimura T. 2019. The basolateral nucleus of the amygdala executes the parallel processes of avoidance and palatability in the retrieval of conditioned taste aversion in male rats . Eneuro 6 : ENEURO.0004 . doi: 10.1523/eneuro.0004-19.2019 CrossRef Google Scholar
+
+46
 
 Inui T. Sugishita T. Inui-Yamamoto C. Yasoshima Y. Shimura T. 2019. The basolateral nucleus of the amygdala executes the parallel processes of avoidance and palatability in the retrieval of conditioned taste aversion in male rats . Eneuro 6 : ENEURO.0004 . doi: 10.1523/eneuro.0004-19.2019
 
 - CrossRef
 
+- Google Scholar
+
 - 47 Jabbi M. Bastiaansen J. Keysers C. 2008. A common anterior insula representation of disgust observation, experience and imagination shows divergent functional connectivity pathways . PLoS One 3 : e2939 . doi: 10.1371/journal.pone.0002939 Pubmed Abstract CrossRef Google Scholar
+
+47
 
 Jabbi M. Bastiaansen J. Keysers C. 2008. A common anterior insula representation of disgust observation, experience and imagination shows divergent functional connectivity pathways . PLoS One 3 : e2939 . doi: 10.1371/journal.pone.0002939
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 48 Jackson M. Solms M. 2013. Separation distress in obsessive-compulsive disorder . Neuropsychoanalysis 15 , 117 – 125 . doi: 10.1080/15294145.2013.10799825 CrossRef Google Scholar
+
+48
 
 Jackson M. Solms M. 2013. Separation distress in obsessive-compulsive disorder . Neuropsychoanalysis 15 , 117 – 125 . doi: 10.1080/15294145.2013.10799825
 
 - CrossRef
 
+- Google Scholar
+
 - 49 Jones B. C. Hahn A. C. Fisher C. I. Wang H. Kandrik M. Lee A. J. et al . 2018. Hormonal correlates of pathogen disgust: testing the compensatory prophylaxis hypothesis . Evol. Hum. Behav. 39 , 166 – 169 . doi: 10.1016/j.evolhumbehav.2017.12.004 CrossRef Google Scholar
+
+49
 
 Jones B. C. Hahn A. C. Fisher C. I. Wang H. Kandrik M. Lee A. J. et al . 2018. Hormonal correlates of pathogen disgust: testing the compensatory prophylaxis hypothesis . Evol. Hum. Behav. 39 , 166 – 169 . doi: 10.1016/j.evolhumbehav.2017.12.004
 
 - CrossRef
 
+- Google Scholar
+
 - 50 Joyce M. K. P. Marshall L. G. Banik S. L. Wang J. Xiao D. Bunce J. G. et al . 2021. Pathways for memory, cognition and emotional context: hippocampal, Subgenual area 25, and Amygdalar axons show unique interactions in the primate thalamic Reuniens nucleus . J. Neurosci. 42 , 1068 – 1089 . doi: 10.1523/jneurosci.1724-21.2021 Pubmed Abstract CrossRef Google Scholar
+
+50
 
 Joyce M. K. P. Marshall L. G. Banik S. L. Wang J. Xiao D. Bunce J. G. et al . 2021. Pathways for memory, cognition and emotional context: hippocampal, Subgenual area 25, and Amygdalar axons show unique interactions in the primate thalamic Reuniens nucleus . J. Neurosci. 42 , 1068 – 1089 . doi: 10.1523/jneurosci.1724-21.2021
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 51 Kaňková Š. Hlaváčová J. Roberts K. Benešová J. Havlíček J. Calda P. et al . 2023a. Associations between nausea and vomiting in pregnancy, disgust sensitivity, and first-trimester maternal serum free β-hCG and PAPP-A . Horm. Behav. 152 : 105360 . doi: 10.1016/j.yhbeh.2023.105360 Pubmed Abstract CrossRef Google Scholar
 
+51
+
 Kaňková Š. Hlaváčová J. Roberts K. Benešová J. Havlíček J. Calda P. et al . 2023a. Associations between nausea and vomiting in pregnancy, disgust sensitivity, and first-trimester maternal serum free β-hCG and PAPP-A . Horm. Behav. 152 : 105360 . doi: 10.1016/j.yhbeh.2023.105360
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 52 Kaňková Š. Takács L. Hlaváčová J. Calda P. Monk C. Havlíček J. 2023b. Disgust sensitivity in early pregnancy as a response to high pathogen risk . Front. Psychol. 14 : 1015927 . doi: 10.3389/fpsyg.2023.1015927 CrossRef Google Scholar
+
+52
 
 Kaňková Š. Takács L. Hlaváčová J. Calda P. Monk C. Havlíček J. 2023b. Disgust sensitivity in early pregnancy as a response to high pathogen risk . Front. Psychol. 14 : 1015927 . doi: 10.3389/fpsyg.2023.1015927
 
 - CrossRef
 
+- Google Scholar
+
 - 53 Kaňková Š. Takács L. Krulová M. Hlaváčová J. Nouzová K. Hill M. et al . 2022. Disgust sensitivity is negatively associated with immune system activity in early pregnancy: direct support for the compensatory prophylaxis hypothesis . Evol. Hum. Behav. 43 , 234 – 241 . doi: 10.1016/j.evolhumbehav.2022.02.001 CrossRef Google Scholar
+
+53
 
 Kaňková Š. Takács L. Krulová M. Hlaváčová J. Nouzová K. Hill M. et al . 2022. Disgust sensitivity is negatively associated with immune system activity in early pregnancy: direct support for the compensatory prophylaxis hypothesis . Evol. Hum. Behav. 43 , 234 – 241 . doi: 10.1016/j.evolhumbehav.2022.02.001
 
 - CrossRef
 
+- Google Scholar
+
 - 54 Kayyal H. Yiannakas A. Chandran S. K. Khamaisy M. Sharma V. Rosenblum K. 2019. Activity of insula to basolateral amygdala projecting neurons is necessary and sufficient for taste valence representation . J. Neurosci. 39 , 9369 – 9382 . doi: 10.1523/jneurosci.0752-19.2019 Pubmed Abstract CrossRef Google Scholar
+
+54
 
 Kayyal H. Yiannakas A. Chandran S. K. Khamaisy M. Sharma V. Rosenblum K. 2019. Activity of insula to basolateral amygdala projecting neurons is necessary and sufficient for taste valence representation . J. Neurosci. 39 , 9369 – 9382 . doi: 10.1523/jneurosci.0752-19.2019
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 55 Kiefer S. W. Orr M. R. 1992. Taste avoidance, but not aversion, learning in rats lacking gustatory cortex . Behav. Neurosci. 106 , 140 – 146 . doi: 10.1037//0735-7044.106.1.140 CrossRef Google Scholar
+
+55
 
 Kiefer S. W. Orr M. R. 1992. Taste avoidance, but not aversion, learning in rats lacking gustatory cortex . Behav. Neurosci. 106 , 140 – 146 . doi: 10.1037//0735-7044.106.1.140
 
 - CrossRef
 
+- Google Scholar
+
 - 56 Knowles K. A. Jessup S. C. Olatunji B. O. 2018. Disgust in anxiety and obsessive-compulsive disorders: recent findings and future directions . Curr. Psychiatry Rep. 20 , 68 – 10 . doi: 10.1007/s11920-018-0936-5 Pubmed Abstract CrossRef Google Scholar
+
+56
 
 Knowles K. A. Jessup S. C. Olatunji B. O. 2018. Disgust in anxiety and obsessive-compulsive disorders: recent findings and future directions . Curr. Psychiatry Rep. 20 , 68 – 10 . doi: 10.1007/s11920-018-0936-5
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 57 Knowles K. A. Viar-Paxton M. A. Riemann B. C. Jacobi D. M. Olatunji B. O. 2016. Is disgust proneness sensitive to treatment for OCD among youth?: examination of diagnostic specificity and symptom correlates . J. Anxiety Disord. 44 , 47 – 54 . doi: 10.1016/j.janxdis.2016.09.011 Pubmed Abstract CrossRef Google Scholar
 
+57
+
 Knowles K. A. Viar-Paxton M. A. Riemann B. C. Jacobi D. M. Olatunji B. O. 2016. Is disgust proneness sensitive to treatment for OCD among youth?: examination of diagnostic specificity and symptom correlates . J. Anxiety Disord. 44 , 47 – 54 . doi: 10.1016/j.janxdis.2016.09.011
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 58 Koren T. Amer M. Krot M. Boshnak N. Ben-Shaanan T. L. Azulay-Debby H. et al . 2021. Insular cortex neurons encode and retrieve specific immune responses . Cell 184 , 5902 – 5915 . doi: 10.1016/j.cell.2021.10.013 Pubmed Abstract CrossRef Google Scholar
 
+58
+
 Koren T. Amer M. Krot M. Boshnak N. Ben-Shaanan T. L. Azulay-Debby H. et al . 2021. Insular cortex neurons encode and retrieve specific immune responses . Cell 184 , 5902 – 5915 . doi: 10.1016/j.cell.2021.10.013
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 59 Lavi K. Jacobson G. A. Rosenblum K. Lüthi A. 2018. Encoding of conditioned taste aversion in Cortico-amygdala circuits . Cell Rep. 24 , 278 – 283 . doi: 10.1016/j.celrep.2018.06.053 Pubmed Abstract CrossRef Google Scholar
 
+59
+
 Lavi K. Jacobson G. A. Rosenblum K. Lüthi A. 2018. Encoding of conditioned taste aversion in Cortico-amygdala circuits . Cell Rep. 24 , 278 – 283 . doi: 10.1016/j.celrep.2018.06.053
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 60 Lee K. An S. Y. Park J. Lee S. Kim H. F. 2023. Anatomical and functional comparison of the caudate tail in primates and the tail of the striatum in rodents: Implications for sensory information processing and habitual behavior . Molecules and Cells , 46 , 461 – 469 . doi: 10.14348/molcells.2023.0051 Pubmed Abstract CrossRef Google Scholar
 
+60
+
 Lee K. An S. Y. Park J. Lee S. Kim H. F. 2023. Anatomical and functional comparison of the caudate tail in primates and the tail of the striatum in rodents: Implications for sensory information processing and habitual behavior . Molecules and Cells , 46 , 461 – 469 . doi: 10.14348/molcells.2023.0051
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 61 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . doi: 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
 
+61
+
 Levin M. 2019. The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition . Front. Psychol. 10 : 2688 . doi: 10.3389/fpsyg.2019.02688
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 62 Levin M. 2022. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . doi: 10.3389/fnsys.2022.768201 Pubmed Abstract CrossRef Google Scholar
 
+62
+
 Levin M. 2022. Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds . Front. Syst. Neurosci. 16 : 768201 . doi: 10.3389/fnsys.2022.768201
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 63 Levin M. 2023. “ Collective intelligence of morphogenesis as a teleonomic process ” in Evolution “on purpose”: teleonomy in living systems . eds. Corning P. A. Kauffman S. A. Noble D. Shapiro J. A. Vane-Wright R. I. Pross A. ( Cambridge : MIT Press ), 175 – 198 . Google Scholar
 
+63
+
 Levin M. 2023. “ Collective intelligence of morphogenesis as a teleonomic process ” in Evolution “on purpose”: teleonomy in living systems . eds. Corning P. A. Kauffman S. A. Noble D. Shapiro J. A. Vane-Wright R. I. Pross A. ( Cambridge : MIT Press ), 175 – 198 .
+
+- Google Scholar
 
 - 64 Lutz H. 1949. Sur la production experimentale de la polyembryonie et de la monstruosite double chez les oiseaux . Archs Anat. Microsc. Morph. Exp. 38 , 79 – 144 . Google Scholar
 
+64
+
 Lutz H. 1949. Sur la production experimentale de la polyembryonie et de la monstruosite double chez les oiseaux . Archs Anat. Microsc. Morph. Exp. 38 , 79 – 144 .
+
+- Google Scholar
 
 - 65 Markose S. M. 2022. Complexification of eukaryote phenotype: adaptive immuno-cognitive systems as unique Gödelian blockchain distributed ledger . Biosystems 220 : 104718 . doi: 10.1016/j.biosystems.2022.104718 Pubmed Abstract CrossRef Google Scholar
 
+65
+
 Markose S. M. 2022. Complexification of eukaryote phenotype: adaptive immuno-cognitive systems as unique Gödelian blockchain distributed ledger . Biosystems 220 : 104718 . doi: 10.1016/j.biosystems.2022.104718
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 66 Maturana H. R. Varela F. J. 1980. Autopoiesis and cognition: The realization of the living . Dordrecht : Dreidel Pub. Co. Google Scholar
+
+66
 
 Maturana H. R. Varela F. J. 1980. Autopoiesis and cognition: The realization of the living . Dordrecht : Dreidel Pub. Co.
 
+- Google Scholar
+
 - 67 McEwen B. S. 1998. Stress, adaptation, and disease. Allostasis and allostatic load . Ann. N. Y. Acad. Sci. 840 , 33 – 44 . doi: 10.1111/j.1749-6632.1998.tb09546.x CrossRef Google Scholar
+
+67
 
 McEwen B. S. 1998. Stress, adaptation, and disease. Allostasis and allostatic load . Ann. N. Y. Acad. Sci. 840 , 33 – 44 . doi: 10.1111/j.1749-6632.1998.tb09546.x
 
 - CrossRef
 
+- Google Scholar
+
 - 68 Mesulam M. M. Mufson E. J. 1982. Insula of the old world monkey. III: efferent cortical output and comments on function . J. Comp. Neurol. 212 , 38 – 52 . doi: 10.1002/cne.902120104 Pubmed Abstract CrossRef Google Scholar
+
+68
 
 Mesulam M. M. Mufson E. J. 1982. Insula of the old world monkey. III: efferent cortical output and comments on function . J. Comp. Neurol. 212 , 38 – 52 . doi: 10.1002/cne.902120104
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 69 Milkowska K. Galbarczyk A. Jasienska G. 2019. Disgust sensitivity in relation to menstrual cycle phase in women with and without an infection . Am. J. Hum. Biol. 31 : e23233 . doi: 10.1002/ajhb.23233 Pubmed Abstract CrossRef Google Scholar
 
+69
+
 Milkowska K. Galbarczyk A. Jasienska G. 2019. Disgust sensitivity in relation to menstrual cycle phase in women with and without an infection . Am. J. Hum. Biol. 31 : e23233 . doi: 10.1002/ajhb.23233
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 70 Miłkowska K. Galbarczyk A. Klimek M. Zabłocka-Słowińska K. Jasienska G. 2021. Pathogen disgust, but not moral disgust, changes across the menstrual cycle . Evol. Hum. Behav. 42 , 402 – 408 . doi: 10.1016/j.evolhumbehav.2021.03.002 CrossRef Google Scholar
+
+70
 
 Miłkowska K. Galbarczyk A. Klimek M. Zabłocka-Słowińska K. Jasienska G. 2021. Pathogen disgust, but not moral disgust, changes across the menstrual cycle . Evol. Hum. Behav. 42 , 402 – 408 . doi: 10.1016/j.evolhumbehav.2021.03.002
 
 - CrossRef
 
+- Google Scholar
+
 - 71 Miller W. I. 1997. The anatomy of disgust . Cambridge, MA : Harvard University Press . Google Scholar
+
+71
 
 Miller W. I. 1997. The anatomy of disgust . Cambridge, MA : Harvard University Press .
 
+- Google Scholar
+
 - 72 Miyaura H. Iwata M. 2002. Direct and indirect inhibition of Th1 development by progesterone and glucocorticoids . J. Immunol. 168 , 1087 – 1094 . doi: 10.4049/jimmunol.168.3.1087 CrossRef Google Scholar
+
+72
 
 Miyaura H. Iwata M. 2002. Direct and indirect inhibition of Th1 development by progesterone and glucocorticoids . J. Immunol. 168 , 1087 – 1094 . doi: 10.4049/jimmunol.168.3.1087
 
 - CrossRef
 
+- Google Scholar
+
 - 73 Moll J. de Oliveira-Souza R. Moll F. T. Ignácio F. A. Bramati I. E. Caparelli-Dáquer E. M. et al . 2005. The moral affiliations of disgust: a functional MRI study . Cogn. Behav. Neurol. 18 , 68 – 78 . doi: 10.1097/01.wnn.0000152236.46475.a7 Pubmed Abstract CrossRef Google Scholar
+
+73
 
 Moll J. de Oliveira-Souza R. Moll F. T. Ignácio F. A. Bramati I. E. Caparelli-Dáquer E. M. et al . 2005. The moral affiliations of disgust: a functional MRI study . Cogn. Behav. Neurol. 18 , 68 – 78 . doi: 10.1097/01.wnn.0000152236.46475.a7
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 74 Morgan J. T. Amaral D. G. 2013. Comparative analysis of the dendritic organization of principal neurons in the lateral and central nuclei of the rhesus macaque and rat amygdala . Journal of Comparative Neurology , 522 , 689 – 176 . doi: 10.1002/cne.23467 Pubmed Abstract CrossRef Google Scholar
 
+74
+
 Morgan J. T. Amaral D. G. 2013. Comparative analysis of the dendritic organization of principal neurons in the lateral and central nuclei of the rhesus macaque and rat amygdala . Journal of Comparative Neurology , 522 , 689 – 176 . doi: 10.1002/cne.23467
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 75 Olatunji B. O. Armstrong T. Elwood L. 2017. Is disgust proneness associated with anxiety and related disorders? A qualitative review and meta-analysis of group comparison and correlational studies . Perspect. Psychol. Sci. 12 , 613 – 648 . doi: 10.1177/1745691616688879 Pubmed Abstract CrossRef Google Scholar
 
+75
+
 Olatunji B. O. Armstrong T. Elwood L. 2017. Is disgust proneness associated with anxiety and related disorders? A qualitative review and meta-analysis of group comparison and correlational studies . Perspect. Psychol. Sci. 12 , 613 – 648 . doi: 10.1177/1745691616688879
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 76 Olatunji B. O. Cox R. C. Li I. 2020. Disgust regulation between menstrual cycle phases: differential effects of emotional suppression and reappraisal . J. Behav. Ther. Exp. Psychiatry 68 : 101543 . doi: 10.1016/j.jbtep.2019.101543 Pubmed Abstract CrossRef Google Scholar
 
+76
+
 Olatunji B. O. Cox R. C. Li I. 2020. Disgust regulation between menstrual cycle phases: differential effects of emotional suppression and reappraisal . J. Behav. Ther. Exp. Psychiatry 68 : 101543 . doi: 10.1016/j.jbtep.2019.101543
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 77 Panksepp J. 1982. Toward a general psychobiological theory of emotions . Behavioral and Brain Sciences , 5 , 407 – 422 . doi: 10.1017/s0140525x00012759 CrossRef Google Scholar
+
+77
 
 Panksepp J. 1982. Toward a general psychobiological theory of emotions . Behavioral and Brain Sciences , 5 , 407 – 422 . doi: 10.1017/s0140525x00012759
 
 - CrossRef
 
+- Google Scholar
+
 - 78 Panksepp J. 1998. Affective neuroscience: The foundations of human and animal emotions . Oxford : Oxford University Press . Google Scholar
+
+78
 
 Panksepp J. 1998. Affective neuroscience: The foundations of human and animal emotions . Oxford : Oxford University Press .
 
+- Google Scholar
+
 - 79 Panksepp J. 2007. Criteria for basic emotions: is DISGUST a primary “emotion”? Cognit. Emot. 21 , 1819 – 1828 . doi: 10.1080/02699930701334302 CrossRef Google Scholar
+
+79
 
 Panksepp J. 2007. Criteria for basic emotions: is DISGUST a primary “emotion”? Cognit. Emot. 21 , 1819 – 1828 . doi: 10.1080/02699930701334302
 
 - CrossRef
 
+- Google Scholar
+
 - 80 Panksepp J. Biven L. 2012. The archaeology of mind: neural origins of human emotion . New York, NY : WW Norton and Company . Google Scholar
+
+80
 
 Panksepp J. Biven L. 2012. The archaeology of mind: neural origins of human emotion . New York, NY : WW Norton and Company .
 
+- Google Scholar
+
 - 81 Parr T. Pezzulo G. Friston K. J. 2022. Active inference: the free energy principle in mind, brain, and behavior . London : MIT Press . Google Scholar
+
+81
 
 Parr T. Pezzulo G. Friston K. J. 2022. Active inference: the free energy principle in mind, brain, and behavior . London : MIT Press .
 
+- Google Scholar
+
 - 82 Phillips M. L. Senior C. Fahy T. David A. S. 1998. Disgust–the forgotten emotion of psychiatry . Br. J. Psychiatry 172 , 373 – 375 . doi: 10.1192/bjp.172.5.373 Pubmed Abstract CrossRef Google Scholar
+
+82
 
 Phillips M. L. Senior C. Fahy T. David A. S. 1998. Disgust–the forgotten emotion of psychiatry . Br. J. Psychiatry 172 , 373 – 375 . doi: 10.1192/bjp.172.5.373
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 83 Polák J. Rádlová S. Janovcová M. Flegr J. Landová E. Frynta D. 2020. Scary and nasty beasts: self-reported fear and disgust of common phobic animals . Br. J. Psychol. 111 , 297 – 321 . doi: 10.1111/bjop.12409 Pubmed Abstract CrossRef Google Scholar
 
+83
+
 Polák J. Rádlová S. Janovcová M. Flegr J. Landová E. Frynta D. 2020. Scary and nasty beasts: self-reported fear and disgust of common phobic animals . Br. J. Psychol. 111 , 297 – 321 . doi: 10.1111/bjop.12409
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 84 Pujol J. Blanco-Hinojo L. Coronas R. Esteba-Castillo S. Rigla M. Martínez-Vilavella G. et al . 2018. Mapping the sequence of brain events in response to disgusting food . Hum. Brain Mapp. 39 , 369 – 380 . doi: 10.1002/hbm.23848 Pubmed Abstract CrossRef Google Scholar
 
+84
+
 Pujol J. Blanco-Hinojo L. Coronas R. Esteba-Castillo S. Rigla M. Martínez-Vilavella G. et al . 2018. Mapping the sequence of brain events in response to disgusting food . Hum. Brain Mapp. 39 , 369 – 380 . doi: 10.1002/hbm.23848
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 85 Rolls E. T. 1989. Information processing in the taste system of primates . J. Exp. Biol. 146 , 141 – 164 . doi: 10.1242/jeb.146.1.141 CrossRef Google Scholar
+
+85
 
 Rolls E. T. 1989. Information processing in the taste system of primates . J. Exp. Biol. 146 , 141 – 164 . doi: 10.1242/jeb.146.1.141
 
 - CrossRef
 
+- Google Scholar
+
 - 86 Rozin P. Fallon A. E. 1987. A perspective on disgust . Psychol. Rev. 94 , 23 – 41 . doi: 10.1037/0033-295X.94.1.23 CrossRef Google Scholar
+
+86
 
 Rozin P. Fallon A. E. 1987. A perspective on disgust . Psychol. Rev. 94 , 23 – 41 . doi: 10.1037/0033-295X.94.1.23
 
 - CrossRef
 
+- Google Scholar
+
 - 87 Sarolidou G. Axelsson J. Kimball B. A. Sundelin T. Regenbogen C. Lundström J. N. et al . 2020. People expressing olfactory and visual cues of disease are less liked . Philos. Trans. Royal Soc. B Biol. Sci. 375 : 20190272 . doi: 10.1098/rstb.2019.0272 Pubmed Abstract CrossRef Google Scholar
+
+87
 
 Sarolidou G. Axelsson J. Kimball B. A. Sundelin T. Regenbogen C. Lundström J. N. et al . 2020. People expressing olfactory and visual cues of disease are less liked . Philos. Trans. Royal Soc. B Biol. Sci. 375 : 20190272 . doi: 10.1098/rstb.2019.0272
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 88 Sasson Y. Dekel S. Nacasch N. Chopra M. Zinger Y. Amital D. et al . 2005. Posttraumatic obsessive–compulsive disorder: a case series . Psychiatry Res. 135 , 145 – 152 . doi: 10.1016/j.psychres.2004.05.026 Pubmed Abstract CrossRef Google Scholar
 
+88
+
 Sasson Y. Dekel S. Nacasch N. Chopra M. Zinger Y. Amital D. et al . 2005. Posttraumatic obsessive–compulsive disorder: a case series . Psychiatry Res. 135 , 145 – 152 . doi: 10.1016/j.psychres.2004.05.026
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 89 Schaller M. Duncan L. A. 2007. “ The behavioral immune system: its evolution and social psychological implications ” in Evolution and the social mind: Evolutionary psychology and social cognitions . eds. Forgas J. P. Haselton M. G. Von Hippel W. ( London : Routledge ), 293 – 307 . Google Scholar
 
+89
+
 Schaller M. Duncan L. A. 2007. “ The behavioral immune system: its evolution and social psychological implications ” in Evolution and the social mind: Evolutionary psychology and social cognitions . eds. Forgas J. P. Haselton M. G. Von Hippel W. ( London : Routledge ), 293 – 307 .
+
+- Google Scholar
 
 - 90 Schulkin J. Sterling P. 2019. Allostasis: a brain-centered, predictive mode of physiological regulation . Trends Neurosci. 42 , 740 – 752 . doi: 10.1016/j.tins.2019.07.010 Pubmed Abstract CrossRef Google Scholar
 
+90
+
 Schulkin J. Sterling P. 2019. Allostasis: a brain-centered, predictive mode of physiological regulation . Trends Neurosci. 42 , 740 – 752 . doi: 10.1016/j.tins.2019.07.010
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 91 Schumacher A. Heinze K. Witte J. Poloski E. Linzke N. Woidacki K. et al . 2013. Human chorionic gonadotropin as a central regulator of pregnancy immune tolerance . J. Immunol. 190 , 2650 – 2658 . doi: 10.4049/jimmunol.1202698 CrossRef Google Scholar
+
+91
 
 Schumacher A. Heinze K. Witte J. Poloski E. Linzke N. Woidacki K. et al . 2013. Human chorionic gonadotropin as a central regulator of pregnancy immune tolerance . J. Immunol. 190 , 2650 – 2658 . doi: 10.4049/jimmunol.1202698
 
 - CrossRef
 
+- Google Scholar
+
 - 92 Siviy S. M. Panksepp J. 1985. Dorsomedial diencephalic involvement in the juvenile play of rats . Behav. Neurosci. 99 , 1103 – 1113 . doi: 10.1037//0735-7044.99.6.1103 Pubmed Abstract CrossRef Google Scholar
+
+92
 
 Siviy S. M. Panksepp J. 1985. Dorsomedial diencephalic involvement in the juvenile play of rats . Behav. Neurosci. 99 , 1103 – 1113 . doi: 10.1037//0735-7044.99.6.1103
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 93 Solms M. 2018a. The scientific standing of psychoanalysis . BJPsych Int. 15 , 5 – 8 . doi: 10.1192/bji.2017.4 Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Solms M. 2018a. The scientific standing of psychoanalysis . BJPsych Int. 15 , 5 – 8 . doi: 10.1192/bji.2017.4
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 94 Solms M. 2018b. The neurobiological underpinnings of psychoanalytic theory and therapy . Front. Behav. Neurosci. 12 : 294 . doi: 10.3389/fnbeh.2018.00294 Pubmed Abstract CrossRef Google Scholar
 
+94
+
 Solms M. 2018b. The neurobiological underpinnings of psychoanalytic theory and therapy . Front. Behav. Neurosci. 12 : 294 . doi: 10.3389/fnbeh.2018.00294
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 95 Solms M. 2021. Revision of drive theory . J. Am. Psychoanal. Assoc. 69 , 1033 – 1091 . doi: 10.1177/00030651211057041 CrossRef Google Scholar
+
+95
 
 Solms M. 2021. Revision of drive theory . J. Am. Psychoanal. Assoc. 69 , 1033 – 1091 . doi: 10.1177/00030651211057041
 
 - CrossRef
 
+- Google Scholar
+
 - 96 Solms M. Turnbull O. 2018. The brain and the inner world: an introduction to the neuroscience of subjective experience . London : Routledge . Google Scholar
+
+96
 
 Solms M. Turnbull O. 2018. The brain and the inner world: an introduction to the neuroscience of subjective experience . London : Routledge .
 
+- Google Scholar
+
 - 97 Sprengelmeyer R. Young A. W. Calder A. J. Karnat A. Lange H. Hömberg V. et al . 1996. Loss of disgust . Brain 119 , 1647 – 1665 . doi: 10.1093/brain/119.5.1647 CrossRef Google Scholar
+
+97
 
 Sprengelmeyer R. Young A. W. Calder A. J. Karnat A. Lange H. Hömberg V. et al . 1996. Loss of disgust . Brain 119 , 1647 – 1665 . doi: 10.1093/brain/119.5.1647
 
 - CrossRef
 
+- Google Scholar
+
 - 98 Sprengelmeyer R. Young A. W. Mahn K. Schroeder U. Woitalla D. Büttner T. et al . 2003. Facial expression recognition in people with medicated and unmedicated Parkinson’s disease . Neuropsychologia 41 , 1047 – 1057 . doi: 10.1016/s0028-3932(02)00295-6 Pubmed Abstract CrossRef Google Scholar
+
+98
 
 Sprengelmeyer R. Young A. W. Mahn K. Schroeder U. Woitalla D. Büttner T. et al . 2003. Facial expression recognition in people with medicated and unmedicated Parkinson’s disease . Neuropsychologia 41 , 1047 – 1057 . doi: 10.1016/s0028-3932(02)00295-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 99 Sprengelmeyer R. Young A. W. Pundt I. Sprengelmeyer A. Calder A. J. Berrios G. et al . 1997. Disgust implicated in obsessive–compulsive disorder . Proc. Royal Soc. Series B: Biol. Sci. 264 , 1767 – 1773 . doi: 10.1098/rspb.1997.0245 Pubmed Abstract CrossRef Google Scholar
 
+99
+
 Sprengelmeyer R. Young A. W. Pundt I. Sprengelmeyer A. Calder A. J. Berrios G. et al . 1997. Disgust implicated in obsessive–compulsive disorder . Proc. Royal Soc. Series B: Biol. Sci. 264 , 1767 – 1773 . doi: 10.1098/rspb.1997.0245
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 100 Steiner J. E. Glaser D. Hawilo M. E. Berridge K. C. 2001. Comparative expression of hedonic impact: affective reactions to taste by human infants and other primates. Neuroscience and amp . Biobehav. Rev. 25 , 53 – 74 . doi: 10.1016/s0149-7634(00)00051-8 Pubmed Abstract CrossRef Google Scholar
 
+100
+
 Steiner J. E. Glaser D. Hawilo M. E. Berridge K. C. 2001. Comparative expression of hedonic impact: affective reactions to taste by human infants and other primates. Neuroscience and amp . Biobehav. Rev. 25 , 53 – 74 . doi: 10.1016/s0149-7634(00)00051-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 101 Stern J. Shiramizu V. 2022. Hormones, ovulatory cycle phase and pathogen disgust: a longitudinal investigation of the compensatory prophylaxis hypothesis . Horm. Behav. 138 : 105103 . doi: 10.1016/j.yhbeh.2021.105103 Pubmed Abstract CrossRef Google Scholar
 
+101
+
 Stern J. Shiramizu V. 2022. Hormones, ovulatory cycle phase and pathogen disgust: a longitudinal investigation of the compensatory prophylaxis hypothesis . Horm. Behav. 138 : 105103 . doi: 10.1016/j.yhbeh.2021.105103
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 102 Stevenson R. J. Case T. I. Oaten M. J. 2009. Frequency and recency of infection and their relationship with disgust and contamination sensitivity . Evol. Hum. Behav. 30 , 363 – 368 . doi: 10.1016/j.evolhumbehav.2009.02.005 CrossRef Google Scholar
+
+102
 
 Stevenson R. J. Case T. I. Oaten M. J. 2009. Frequency and recency of infection and their relationship with disgust and contamination sensitivity . Evol. Hum. Behav. 30 , 363 – 368 . doi: 10.1016/j.evolhumbehav.2009.02.005
 
 - CrossRef
 
+- Google Scholar
+
 - 103 Straube T. Weisbrod A. Schmidt S. Raschdorf C. Preul C. Mentzel H.-J. et al . 2010. No impairment of recognition and experience of disgust in a patient with a right-hemispheric lesion of the insula and basal ganglia . Neuropsychologia 48 , 1735 – 1741 . doi: 10.1016/j.neuropsychologia.2010.02.022 Pubmed Abstract CrossRef Google Scholar
+
+103
 
 Straube T. Weisbrod A. Schmidt S. Raschdorf C. Preul C. Mentzel H.-J. et al . 2010. No impairment of recognition and experience of disgust in a patient with a right-hemispheric lesion of the insula and basal ganglia . Neuropsychologia 48 , 1735 – 1741 . doi: 10.1016/j.neuropsychologia.2010.02.022
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 104 Thorpe S. J. Patel S. P. Simonds L. M. 2003. The relationship between disgust sensitivity, anxiety and obsessions . Behav. Res. Ther. 41 , 1397 – 1409 . doi: 10.1016/S0005-7967(03)00058-5 CrossRef Google Scholar
+
+104
 
 Thorpe S. J. Patel S. P. Simonds L. M. 2003. The relationship between disgust sensitivity, anxiety and obsessions . Behav. Res. Ther. 41 , 1397 – 1409 . doi: 10.1016/S0005-7967(03)00058-5
 
 - CrossRef
 
+- Google Scholar
+
 - 105 Timmers A. D. Bossio J. A. Chivers M. L. 2018. Disgust, sexual cues, and the prophylaxis hypothesis . Evol. Psychol. Sci. 4 : 179 , – 190 . doi: 10.1007/s40806-017-0127-3 CrossRef Google Scholar
+
+105
 
 Timmers A. D. Bossio J. A. Chivers M. L. 2018. Disgust, sexual cues, and the prophylaxis hypothesis . Evol. Psychol. Sci. 4 : 179 , – 190 . doi: 10.1007/s40806-017-0127-3
 
 - CrossRef
 
+- Google Scholar
+
 - 106 Toronchuk J. A. Ellis G. F. 2007a. Disgust: sensory affect or primary emotional system? Cognit. Emot. 21 , 1799 – 1818 . doi: 10.1080/02699930701298515 CrossRef Google Scholar
+
+106
 
 Toronchuk J. A. Ellis G. F. 2007a. Disgust: sensory affect or primary emotional system? Cognit. Emot. 21 , 1799 – 1818 . doi: 10.1080/02699930701298515
 
 - CrossRef
 
+- Google Scholar
+
 - 107 Toronchuk J. A. Ellis G. F. 2007b. Criteria for basic emotions: seeking DISGUST? Cognit. Emot. 21 , 1829 – 1832 . doi: 10.1080/02699930701334419 CrossRef Google Scholar
+
+107
 
 Toronchuk J. A. Ellis G. F. 2007b. Criteria for basic emotions: seeking DISGUST? Cognit. Emot. 21 , 1829 – 1832 . doi: 10.1080/02699930701334419
 
 - CrossRef
 
+- Google Scholar
+
 - 108 Tuerke K. J. Limebeer C. L. Fletcher P. J. Parker L. A. 2012. Double dissociation between regulation of conditioned disgust and taste avoidance by serotonin availability at the 5-HT3Receptor in the posterior and anterior insular cortex . J. Neurosci. 32 , 13709 – 13717 . doi: 10.1523/jneurosci.2042-12.2012 Pubmed Abstract CrossRef Google Scholar
+
+108
 
 Tuerke K. J. Limebeer C. L. Fletcher P. J. Parker L. A. 2012. Double dissociation between regulation of conditioned disgust and taste avoidance by serotonin availability at the 5-HT3Receptor in the posterior and anterior insular cortex . J. Neurosci. 32 , 13709 – 13717 . doi: 10.1523/jneurosci.2042-12.2012
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 109 Tybur J. M. Lieberman D. Griskevicius V. 2009. Microbes, mating, and morality: individual differences in three functional domains of disgust . J. Pers. Soc. Psychol. 97 , 103 – 122 . Scopus . doi: 10.1037/a0015474 CrossRef Google Scholar
+
+109
 
 Tybur J. M. Lieberman D. Griskevicius V. 2009. Microbes, mating, and morality: individual differences in three functional domains of disgust . J. Pers. Soc. Psychol. 97 , 103 – 122 . Scopus . doi: 10.1037/a0015474
 
 - CrossRef
 
+- Google Scholar
+
 - 110 Valderrama J. Hansen S. K. Pato C. Phillips K. Knowles J. Pato M. T. 2020. Greater history of traumatic event exposure and PTSD associated with comorbid body dysmorphic disorder in a large OCD cohort . Psychiatry Res. 289 : 112962 . doi: 10.1016/j.psychres.2020.112962 Pubmed Abstract CrossRef Google Scholar
+
+110
 
 Valderrama J. Hansen S. K. Pato C. Phillips K. Knowles J. Pato M. T. 2020. Greater history of traumatic event exposure and PTSD associated with comorbid body dysmorphic disorder in a large OCD cohort . Psychiatry Res. 289 : 112962 . doi: 10.1016/j.psychres.2020.112962
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 111 Van Overveld M. de Jong P. J. Peters M. L. van Hout W. J. Bouman T. K. 2008. An internet-based study on the relation between disgust sensitivity and emetophobia . J. Anxiety Disord. 22 , 524 – 531 . doi: 10.1016/j.janxdis.2007.04.001 Pubmed Abstract CrossRef Google Scholar
 
+111
+
 Van Overveld M. de Jong P. J. Peters M. L. van Hout W. J. Bouman T. K. 2008. An internet-based study on the relation between disgust sensitivity and emetophobia . J. Anxiety Disord. 22 , 524 – 531 . doi: 10.1016/j.janxdis.2007.04.001
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 112 Varela F. G. Maturana H. R. Uribe R. 1974. Autopoiesis: the organization of living systems, its characterization and a model . Curr. Mod. Biol. 5 , 187 – 196 . doi: 10.1016/0303-2647(74)90031-8 CrossRef Google Scholar
+
+112
 
 Varela F. G. Maturana H. R. Uribe R. 1974. Autopoiesis: the organization of living systems, its characterization and a model . Curr. Mod. Biol. 5 , 187 – 196 . doi: 10.1016/0303-2647(74)90031-8
 
 - CrossRef
 
+- Google Scholar
+
 - 113 Xie Z. Zhang X. Zhao M. Huo L. Huang M. Li D. et al . 2022. The gut-to-brain axis for toxin-induced defensive responses . Cell 185 , 4298 – 4316 . doi: 10.1016/j.cell.2022.10.001 Pubmed Abstract CrossRef Google Scholar
+
+113
 
 Xie Z. Zhang X. Zhao M. Huo L. Huang M. Li D. et al . 2022. The gut-to-brain axis for toxin-induced defensive responses . Cell 185 , 4298 – 4316 . doi: 10.1016/j.cell.2022.10.001
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 114 Želaźniewicz A. Borkowska B. Nowak J. Pawłowski B. 2016. The progesterone level, leukocyte count and disgust sensitivity across the menstrual cycle . Physiol. Behav. 161 , 60 – 65 . doi: 10.1016/j.physbeh.2016.04.002 Pubmed Abstract CrossRef Google Scholar
 
+114
+
 Želaźniewicz A. Borkowska B. Nowak J. Pawłowski B. 2016. The progesterone level, leukocyte count and disgust sensitivity across the menstrual cycle . Physiol. Behav. 161 , 60 – 65 . doi: 10.1016/j.physbeh.2016.04.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 115 Żelaźniewicz A. Pawłowski B. 2015. Disgust in pregnancy and fetus sex—longitudinal study . Physiol. Behav. 139 , 177 – 181 . doi: 10.1016/j.physbeh.2014.11.032 Pubmed Abstract CrossRef Google Scholar
 
+115
+
 Żelaźniewicz A. Pawłowski B. 2015. Disgust in pregnancy and fetus sex—longitudinal study . Physiol. Behav. 139 , 177 – 181 . doi: 10.1016/j.physbeh.2014.11.032
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 116 Zhong W. Shahbaz O. Teskey G. Beever A. Kachour N. Venketaraman V. et al . 2021. Mechanisms of nausea and vomiting: current knowledge and recent advances in intracellular emetic signaling systems . Int. J. Mol. Sci. 22 : 5797 . doi: 10.3390/ijms22115797 Pubmed Abstract CrossRef Google Scholar
 
+116
+
 Zhong W. Shahbaz O. Teskey G. Beever A. Kachour N. Venketaraman V. et al . 2021. Mechanisms of nausea and vomiting: current knowledge and recent advances in intracellular emetic signaling systems . Int. J. Mol. Sci. 22 : 5797 . doi: 10.3390/ijms22115797
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 ## Summary
 
@@ -1066,82 +1653,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Dykshoorn_2014" text="Dykshoorn, 2014"}}
-- {{cite key="Valderrama_et_al__2020" text="Valderrama et al., 2020"}}
-- {{cite key="Bloch_and_Pittenger_2010" text="Bloch and Pittenger, 2010"}}
-- {{cite key="Green_2013" text="Green, 2013"}}
-- {{cite key="Gelberg_2018" text="Gelberg, 2018"}}
-- {{cite key="Toronchuk_and_Ellis_2007a" text="Toronchuk and Ellis, 2007a"}}
-- {{cite key="Ekman_and_Friesen_1986" text="Ekman and Friesen, 1986"}}
-- {{cite key="Zhong_et_al__2021" text="Zhong et al., 2021"}}
-- {{cite key="Fessler_et_al__2005" text="Fessler et al., 2005"}}
-- {{cite key="Fejzo_et_al__2023" text="Fejzo et al., 2023"}}
-- {{cite key="Solms_2018b" text="Solms, 2018b"}}
-- {{cite key="Solms_2018a" text="Solms, 2018a"}}
-- {{cite key="Panksepp_and_Biven_2012" text="Panksepp and Biven, 2012"}}
-- {{cite key="Xie_et_al__2022" text="Xie et al., 2022"}}
-- {{cite key="Panksepp_1982" text="Panksepp, 1982"}}
-- {{cite key="Levin_2019" text="Levin, 2019"}}
-- {{cite key="Levin_2022" text="Levin, 2022"}}
-- {{cite key="Maturana_and_Varela_1980" text="Maturana and Varela, 1980"}}
-- {{cite key="Varela_et_al__1974" text="Varela et al., 1974"}}
-- {{cite key="Lutz_1949" text="Lutz, 1949"}}
-- {{cite key="Fields_and_Levin_2020" text="Fields and Levin, 2020"}}
-- {{cite key="Friston_2013" text="Friston, 2013"}}
-- {{cite key="Friston_et_al__2015" text="Friston et al., 2015"}}
-- {{cite key="Friston_et_al__2020" text="Friston et al., 2020"}}
-- {{cite key="McEwen_1998" text="McEwen, 1998"}}
-- {{cite key="Schulkin_and_Sterling_2019" text="Schulkin and Sterling, 2019"}}
-- {{cite key="Bongard_et_al__2006" text="Bongard et al., 2006"}}
-- {{cite key="Fields_and_Levin_2022" text="Fields and Levin, 2022"}}
-- {{cite key="Levin_2023" text="Levin, 2023"}}
-- {{cite key="Fields_et_al__2020" text="Fields et al., 2020"}}
-- {{cite key="Geenen_2021" text="Geenen, 2021"}}
-- {{cite key="Markose_2022" text="Markose, 2022"}}
-- {{cite key="Curtis_et_al__2004" text="Curtis et al., 2004"}}
-- {{cite key="Tybur_et_al__2009" text="Tybur et al., 2009"}}
-- {{cite key="Rozin_and_Fallon_1987" text="Rozin and Fallon, 1987"}}
-- {{cite key="Brake_et_al__2021" text="Brake et al., 2021"}}
-- {{cite key="Jabbi_et_al__2008" text="Jabbi et al., 2008"}}
-- {{cite key="Pujol_et_al__2018" text="Pujol et al., 2018"}}
-- {{cite key="Gan_et_al__2022" text="Gan et al., 2022"}}
-- {{cite key="Tuerke_et_al__2012" text="Tuerke et al., 2012"}}
-- {{cite key="Kayyal_et_al__2019" text="Kayyal et al., 2019"}}
-- {{cite key="Lavi_et_al__2018" text="Lavi et al., 2018"}}
-- {{cite key="Inui_et_al__2019" text="Inui et al., 2019"}}
-- {{cite key="Calder_et_al__2000" text="Calder et al., 2000"}}
-- {{cite key="Straube_et_al__2010" text="Straube et al., 2010"}}
-- {{cite key="Mesulam_and_Mufson_1982" text="Mesulam and Mufson, 1982"}}
-- {{cite key="Evrard_2019" text="Evrard, 2019"}}
-- {{cite key="Chen_et_al__2021" text="Chen et al., 2021"}}
-- {{cite key="Rolls_1989" text="Rolls, 1989"}}
-- {{cite key="Craig_2002" text="Craig, 2002"}}
-- {{cite key="Alcaro_and_Panksepp_2011" text="Alcaro and Panksepp, 2011"}}
-- {{cite key="Siviy_and_Panksepp_1985" text="Siviy and Panksepp, 1985"}}
-- {{cite key="Steiner_et_al__2001" text="Steiner et al., 2001"}}
-- {{cite key="Solms_and_Turnbull_2018" text="Solms and Turnbull, 2018"}}
-- {{cite key="Schaller_and_Duncan_2007" text="Schaller and Duncan, 2007"}}
-- {{cite key="Fessler_and_Navarrete_2003" text="Fessler and Navarrete, 2003"}}
-- {{cite key="Miyaura_and_Iwata_2002" text="Miyaura and Iwata, 2002"}}
-- {{cite key="Fleischman_and_Fessler_2011" text="Fleischman and Fessler, 2011"}}
-- {{cite key="Milkowska_et_al__2019" text="Milkowska et al., 2019"}}
-- {{cite key="Olatunji_et_al__2020" text="Olatunji et al., 2020"}}
-- {{cite key="Stern_and_Shiramizu_2022" text="Stern and Shiramizu, 2022"}}
-- {{cite key="Jones_et_al__2018" text="Jones et al., 2018"}}
-- {{cite key="Timmers_et_al__2018" text="Timmers et al., 2018"}}
-- {{cite key="Haidt_et_al__1994" text="Haidt et al., 1994"}}
-- {{cite key="Schumacher_et_al__2013" text="Schumacher et al., 2013"}}
-- {{cite key="Hoehl_et_al__2017" text="Hoehl et al., 2017"}}
-- {{cite key="Olatunji_et_al__2017" text="Olatunji et al., 2017"}}
-- {{cite key="Parr_et_al__2022" text="Parr et al., 2022"}}
-- {{cite key="Solms_2021" text="Solms, 2021"}}
-- {{cite key="Moll_et_al__2005" text="Moll et al., 2005"}}
-- {{cite key="Ciaunica_et_al__2023a" text="Ciaunica et al., 2023a"}}
-- {{cite key="Halley_1991" text="Halley, 1991"}}
-- {{cite key="Bhat_et_al__2021" text="Bhat et al., 2021"}}
-- {{cite key="Endres_et_al__2022" text="Endres et al., 2022"}}
-- {{cite key="Ainley_et_al__2016" text="Ainley et al., 2016"}}
-- {{cite key="Fotopoulou_and_Tsakiris_2017" text="Fotopoulou and Tsakiris, 2017"}}

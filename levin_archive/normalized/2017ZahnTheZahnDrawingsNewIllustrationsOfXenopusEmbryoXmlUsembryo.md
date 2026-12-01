@@ -3,7 +3,7 @@ title: "The Zahn drawings: new illustrations of Xenopus embryo and tadpole stage
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017ZahnTheZahnDrawingsNewIllustrationsOfXenopusEmbryo.xml"
+source_path: "levin_archive/papers/2017ZahnTheZahnDrawingsNewIllustrationsOfXenopusEmbryo.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -1,0 +1,4 @@
+levin_archive/rag/chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+levin_archive/rag/embeddings.npy filter=lfs diff=lfs merge=lfs -text
+levin_archive/rag/bm25.pkl filter=lfs diff=lfs merge=lfs -text
+levin_archive/papers/*.pdf filter=lfs diff=lfs merge=lfs -text

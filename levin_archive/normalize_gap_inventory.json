@@ -1,528 +1,35 @@
 {
-  "manifest_entries": 1039,
+  "manifest_entries": 21346,
   "status_counts": {
-    "markdown": 349,
+    "markdown": 360,
     "latex": 44,
-    "pdf": 174,
-    "paywalled": 132,
-    "xml": 138,
+    "pdf": 191,
+    "paywalled": 100,
+    "xml": 142,
     "failed": 7,
     "needs_transcript": 177,
-    "unavailable_commercial": 18
+    "unavailable_commercial": 18,
+    "pending": 20307
   },
-  "normalized_count": 885,
-  "obtained_on_disk": 704,
-  "missing_normalized": 12,
+  "normalized_count": 924,
+  "obtained_on_disk": 53,
+  "missing_normalized": 1,
   "missing": [
-    {
-      "doi": "",
-      "title": ", Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, cancer and aging , Drug Discovery Today",
-      "year": "2023",
-      "status": "pdf",
-      "format": "pdf",
-      "local_path": "levin_archive\\papers\\2023PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetin.pdf",
-      "id": "hash:cce01919b35c3280"
-    },
-    {
-      "doi": "",
-      "title": ", A Comprehensive Conceptual and Computational Dynamics Framework for Autonomous Regeneration Systems , Artificial Life , 27(2): 80-104",
-      "year": "2021",
-      "status": "markdown",
-      "format": "markdown",
-      "local_path": "levin_archive\\papers\\2021MinhThaiAComprehensiveConceptualAndComputationalDynamicsFramew.md",
-      "id": "hash:ad4b4fbac905cb4b"
-    },
-    {
-      "doi": "",
-      "title": ", Regenerative Adaptation To Electrochemical Perturbation In Planaria: A Molecular Analysis Of Physiological Plasticity , iScience , 22: 147-165",
-      "year": "2019",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInP.xml",
-      "id": "hash:cd70b562a39b8640"
-    },
     {
       "doi": "",
       "title": ", Modeling regenerative processes with Membrane Computing , Information Sciences , 381: 229-249",
       "year": "2017",
       "status": "pdf",
       "format": "pdf",
-      "local_path": "levin_archive\\papers\\2017GarciaQuismondoModelingRegenerativeProcessesWithMembraneComputingInfo.pdf",
+      "local_path": "levin_archive/papers/2017GarciaQuismondoModelingRegenerativeProcessesWithMembraneComputingInfo.pdf",
       "id": "hash:8b4c6145a42be6e1"
-    },
-    {
-      "doi": "",
-      "title": ", Bioelectric modulation of macrophage polarization , Scientific Reports , 6: 21044",
-      "year": "2016",
-      "status": "markdown",
-      "format": "markdown",
-      "local_path": "levin_archive\\papers\\2016LiBioelectricModulationOfMacrophagePolarizationScientific.md",
-      "id": "hash:67981b459b6457e5"
-    },
-    {
-      "doi": "",
-      "title": "",
-      "year": "",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml",
-      "id": "hash:50cce8be1443be50"
-    },
-    {
-      "doi": "",
-      "title": ", Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms , Internati",
-      "year": "2015",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml",
-      "id": "hash:03297cff1ebd9f6f"
-    },
-    {
-      "doi": "",
-      "title": ", \"Regenerative Adaptation To Electrochemical Perturbation In Planaria: A Molecular Analysis Of Physiological Plasticity,\" iScience , 22: 147-165",
-      "year": "2019",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInP.xml",
-      "id": "hash:7b17af51a0411405"
-    },
-    {
-      "doi": "",
-      "title": ", \"Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms,\" Internat",
-      "year": "2015",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml",
-      "id": "hash:34990aadd01076e4"
-    },
-    {
-      "doi": "",
-      "title": ", \"Regenerative Adaptation To Electrochemical Perturbation In Planaria: A Molecular Analysis Of Physiological Plasticity\", iScience , 22: 147-165",
-      "year": "2019",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInP.xml",
-      "id": "hash:7f7474af0e5ef6ab"
-    },
-    {
-      "doi": "",
-      "title": ", \"Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms\", Internat",
-      "year": "2015",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml",
-      "id": "hash:0d894a91cffffa40"
-    },
-    {
-      "doi": "",
-      "title": "suppression of tumorigenesis",
-      "year": "",
-      "status": "xml",
-      "format": "xml",
-      "local_path": "levin_archive\\papers\\2014ChernetTransmembraneVoltagePotentialOfSomaticCellsControlsOn.xml",
-      "id": "hash:41efe5f6b815cd7d"
     }
   ],
   "quality_fail_frontmatter": [
     {
-      "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
-      "title": "A Conversation with Michael Levin",
-      "bytes": 264
-    },
-    {
-      "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
-      "title": "Additional Affiliations",
-      "bytes": 1920
-    },
-    {
-      "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
-      "title": "A Manual of Psychological Experimentation on Planaria",
-      "bytes": 352
-    },
-    {
-      "file": "0000UnknownBetaGalStainingOfXenopusPdfFxenopus.md",
-      "title": "Beta-Gal Staining of Xenopus",
-      "bytes": 1640
-    },
-    {
-      "file": "0000UnknownCollectingFrogEmbryoStagesPdfYostages.md",
-      "title": "Collecting frog embryo stages",
-      "bytes": 3001
-    },
-    {
-      "file": "0000UnknownConcentratingChickVirusPdfIckvirus.md",
-      "title": "Concentrating chick virus",
-      "bytes": 1724
-    },
-    {
-      "file": "0000UnknownConferencesAndSymposiaMarkdownSymposia.md",
-      "title": "Conferences and Symposia",
-      "bytes": 1215
-    },
-    {
-      "file": "0000UnknownContrastPdfContrast.md",
-      "title": "contrast",
-      "bytes": 33136
-    },
-    {
-      "file": "0000UnknownConversationsAndGuestsMarkdownNdguests.md",
-      "title": "Conversations and Guests",
-      "bytes": 2939
-    },
-    {
-      "file": "0000UnknownDializingNaAzideFromAntibodyPdfAntibody.md",
-      "title": "Dializing Na-azide from antibody",
-      "bytes": 866
-    },
-    {
-      "file": "0000UnknownEditorialsMarkdownItorials.md",
-      "title": "Editorials",
-      "bytes": 3069
-    },
-    {
-      "file": "0000UnknownEducationalMaterialsMarkdownAterials.md",
-      "title": "Educational Materials",
-      "bytes": 3230
-    },
-    {
-      "file": "0000UnknownGettingXenopusEggsToInjectPdfToinject.md",
-      "title": "Getting Xenopus eggs to inject",
-      "bytes": 2404
-    },
-    {
-      "file": "0000UnknownHowXenobotsReshapeOurUnderstandingOfGeneticsMarkdownGenetics.md",
-      "title": "How Xenobots reshape our understanding of genetics",
-      "bytes": 313
-    },
-    {
-      "file": "0000UnknownIsDnaHardwareOrSoftwareMarkdownSoftware.md",
-      "title": "Is DNA Hardware or Software?",
-      "bytes": 248
-    },
-    {
-      "file": "0000UnknownLabMembersLatexErslatex.md",
-      "title": "Lab Members",
-      "bytes": 2467
-    },
-    {
-      "file": "0000UnknownLabSNewDirectionsMarkdownRections.md",
-      "title": "New Directions in Levin Lab Research",
-      "bytes": 2564
-    },
-    {
-      "file": "0000UnknownMakingErRetentionBasedDominantNegativePdfNegative.md",
-      "title": "Making ER-retention-based dominant negative",
-      "bytes": 1093
-    },
-    {
-      "file": "0000UnknownParalyticAgentsOtherThanIonChannelBlockersPdfBlockers.md",
-      "title": "Paralytic agents other than ion channel blockers",
-      "bytes": 1159
-    },
-    {
-      "file": "0000UnknownParalyzingEmbryosWithCurarePdfThcurare.md",
-      "title": "Paralyzing embryos with curare",
-      "bytes": 556
-    },
-    {
-      "file": "0000UnknownPlanarianCarePdfRiancare.md",
-      "title": "Planarian care",
-      "bytes": 2213
-    },
-    {
-      "file": "0000UnknownPrintInterviewsMarkdownTerviews.md",
-      "title": "Print Interviews",
-      "bytes": 1923
-    },
-    {
-      "file": "0000UnknownScientistUsesElectricalMessagesToInduceCreationOfMarkdownEationof.md",
-      "title": "Scientist uses 'electrical messages' to induce creation of multi-headed planarian [Portuguese]",
-      "bytes": 406
-    },
-    {
-      "file": "0000UnknownSlimeTrailVisualizationPdfLization.md",
-      "title": "Slime trail visualization",
-      "bytes": 1053
-    },
-    {
-      "file": "0000UnknownStandardNeuralStainPdfRalstain.md",
-      "title": "Standard neural stain",
-      "bytes": 6237
-    },
-    {
-      "file": "0000UnknownTheNervousMechanismOfPlantsPdfOfplants.md",
-      "title": "The Nervous Mechanism of Plants",
-      "bytes": 288
-    },
-    {
-      "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
-      "title": "Tools and Software",
-      "bytes": 1173
-    },
-    {
-      "file": "0000UnknownToSeeLateralLineInXenopusPdfNxenopus.md",
-      "title": "To see lateral line in Xenopus",
-      "bytes": 1050
-    },
-    {
-      "file": "0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDyePdfScentdye.md",
-      "title": "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye",
-      "bytes": 2948
-    },
-    {
-      "file": "0000UnknownXenopusImmunohistochemistryPdfHemistry.md",
-      "title": "Xenopus Immunohistochemistry",
-      "bytes": 6097
-    },
-    {
-      "file": "0000UnknownXenopusMicroinjectionPdfNjection.md",
-      "title": "Xenopus microinjection",
-      "bytes": 4186
-    },
-    {
       "file": "1985LevinCreatingGraphicsWithMathematicalFunctionsPdfEcprofes.md",
       "title": "Creating graphics with mathematical functions",
       "bytes": 342
-    },
-    {
-      "file": "1994LevinDiscontinuousAndAlternateQSystemFractalsPdfUtersand.md",
-      "title": "Discontinuous and alternate q-system fractals",
-      "bytes": 342
-    },
-    {
-      "file": "1995LevinAMolecularPathwayDeterminingLeftRightAsymmetryInPdfMmetryin.md",
-      "title": "A molecular pathway determining left-right asymmetry in chick embryogenesis",
-      "bytes": 398
-    },
-    {
-      "file": "1995LevinAppliedAcAndDcMagneticFieldsCauseAlterationsPdfErations.md",
-      "title": "Applied AC and DC Magnetic Fields Cause Alterations in the Mitotic Cycle of Early Sea Urchin Embryos",
-      "bytes": 444
-    },
-    {
-      "file": "2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwinPdfAndTwin.md",
-      "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
-      "bytes": 34695
-    },
-    {
-      "file": "2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwinPdfLandtwin.md",
-      "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
-      "bytes": 34695
-    },
-    {
-      "file": "2005NogiEyeRegenerationAssayRevealsAnInvariantFunctionalLeftPdfOnalleft.md",
-      "title": "Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica",
-      "bytes": 33540
-    },
-    {
-      "file": "2008AwHKAtpaseProteinLocalizationAndKir41MarkdownAndkir41.md",
-      "title": "\\\\\\\"H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of l",
-      "bytes": 3648
-    },
-    {
-      "file": "2013LevinBioelectricalSignalingHasRichHistoryMarkdown063pt32100.md",
-      "title": "Bioelectrical signaling has rich history",
-      "bytes": 2564
-    },
-    {
-      "file": "2016FerreiraDynamicStructureDiscoveryAndRepairFor3dCellPdf3dCell.md",
-      "title": "Dynamic structure discovery and repair for 3D cell assemblages",
-      "bytes": 33735
-    },
-    {
-      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownIvityTh.md",
-      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
-      "bytes": 438
-    },
-    {
-      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownTivityth.md",
-      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
-      "bytes": 438
-    },
-    {
-      "file": "2017FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdown1101186650.md",
-      "title": "Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria",
-      "bytes": 2627
-    },
-    {
-      "file": "2018SullivanCellularMigrationMayExhibitIntrinsicLeftRightAsymmetriesMarkdown1101052191.md",
-      "title": "Cellular Migration May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis",
-      "bytes": 3106
-    },
-    {
-      "file": "2019BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdown1101815688.md",
-      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
-      "bytes": 2674
-    },
-    {
-      "file": "2019FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdownI201800237.md",
-      "title": "Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs",
-      "bytes": 2763
-    },
-    {
-      "file": "2019FinkelsteinInterdisciplinaryApproachNeededToCrackMorphogenesisMarkdownHescient.md",
-      "title": "Interdisciplinary Approach Needed to Crack Morphogenesis",
-      "bytes": 349
-    },
-    {
-      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexObLatex.md",
-      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
-      "bytes": 365
-    },
-    {
-      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexRoblatex.md",
-      "title": "Automated shapeshifting for function recovery in damaged robots",
-      "bytes": 365
-    },
-    {
-      "file": "2020BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdownYadaptto.md",
-      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
-      "bytes": 2660
-    },
-    {
-      "file": "2020DjamgozEditorialInauguralIssueBioelectricity211MarkdownOe20200005.md",
-      "title": "Editorial: Inaugural Issue , Bioelectricity , 2(1): 1",
-      "bytes": 2862
-    },
-    {
-      "file": "2020FieldsDoesEvolutionHaveATargetMorphologyMarkdownRganisms.md",
-      "title": "Does Evolution Have a Target Morphology?",
-      "bytes": 2700
-    },
-    {
-      "file": "2020HoelEvolutionLeadsToEmergenceAnAnalysisOfProteinMarkdown0503074419.md",
-      "title": "Evolution leads to emergence: An analysis of protein interactomes across the tree of life",
-      "bytes": 3270
-    },
-    {
-      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexBotlatex.md",
-      "title": "Scalable sim-to-real transfer of soft robot designs",
-      "bytes": 324
-    },
-    {
-      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexOtLatex.md",
-      "title": "Scalable sim-to-real transfer of soft robot designs",
-      "bytes": 324
-    },
-    {
-      "file": "2020LeighVonWillebrandFactorDAndEgfDomainsIsMarkdown11ede12332.md",
-      "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
-      "bytes": 3176
-    },
-    {
-      "file": "2020LevinCognitionAllTheWayDownMarkdownAnismsas.md",
-      "title": "Cognition all the way down",
-      "bytes": 264
-    },
-    {
-      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownDOrgans.md",
-      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
-      "bytes": 327
-    },
-    {
-      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownLdorgans.md",
-      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
-      "bytes": 327
-    },
-    {
-      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownAnismsas.md",
-      "title": "How to understand cells, tissues and organisms as agents with agendas",
-      "bytes": 350
-    },
-    {
-      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownNismsAs.md",
-      "title": "How to understand cells, tissues and organisms as agents with agendas",
-      "bytes": 350
-    },
-    {
-      "file": "2020PentagnaEpigeneticImmuneModulationByHistoneDeacetylaseActivityHdacMarkdown0205936294.md",
-      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopsu laevis",
-      "bytes": 3214
-    },
-    {
-      "file": "2020RandazzoSelfClassifyingMnistDigitsAchievingDistributedCoordinationWithMarkdownLl00027002.md",
-      "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
-      "bytes": 442
-    },
-    {
-      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown0115426822.md",
-      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
-      "bytes": 3010
-    },
-    {
-      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown15426822v1.md",
-      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
-      "bytes": 3012
-    },
-    {
-      "file": "2021DjamgozEditorialBioelectricity312MarkdownOe20210004.md",
-      "title": "Editorial , Bioelectricity , 3(1): 2",
-      "bytes": 2635
-    },
-    {
-      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsLatex021xvii059.md",
-      "title": "Scale invariant robot behavior with fractals",
-      "bytes": 495
-    },
-    {
-      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsScienceLatex021xvii059.md",
-      "title": "Scale invariant robot behavior with fractals",
-      "bytes": 495
-    },
-    {
-      "file": "2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecisionMarkdown1017464734.md",
-      "title": "Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries",
-      "bytes": 2957
-    },
-    {
-      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfMarkdownLl00027003.md",
-      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
-      "bytes": 406
-    },
-    {
-      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfPdfLl00027003.md",
-      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
-      "bytes": 59354
-    },
-    {
-      "file": "2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasisInMarkdown0406438714.md",
-      "title": "Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer",
-      "bytes": 2943
-    },
-    {
-      "file": "2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistoneMarkdownYhistone.md",
-      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis",
-      "bytes": 3282
-    },
-    {
-      "file": "2021RandazzoAdversarialReprogrammingOfNeuralCellularAutomataARobustnessMarkdownLl00027004.md",
-      "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
-      "bytes": 415
-    },
-    {
-      "file": "2021SperryEnhancersOfHostImmuneToleranceToBacterialInfectionMarkdown0930462576.md",
-      "title": "Enhancers of host immune tolerance to bacterial infection discovered using linked computational and experimental approac",
-      "bytes": 3395
-    },
-    {
-      "file": "2022DaviesSyntheticMorphologyViaActiveAndAgentialMatterOsfMarkdownOsfioxrv8h.md",
-      "title": "Synthetic Morphology via Active and Agential Matter , OSF Preprints",
-      "bytes": 2989
-    },
-    {
-      "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
-      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
-      "bytes": 3081
-    },
-    {
-      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownInesnatu.md",
-      "title": "Biological underpinnings for lifelong learning machines",
-      "bytes": 1393
-    },
-    {
-      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownNesNatu.md",
-      "title": "Biological underpinnings for lifelong learning machines",
-      "bytes": 1393
     },
     {
       "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesNatureMachineMarkdownNesNatu.md",
@@ -530,9 +37,9 @@
       "bytes": 1393
     },
     {
-      "file": "2022LevinModularCognitionAeonEssaysCoverMarkdownYsCover.md",
-      "title": "Modular cognition",
-      "bytes": 236
+      "file": "2008AwHKAtpaseProteinLocalizationAndKir41MarkdownAndkir41.md",
+      "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determi",
+      "bytes": 3682
     },
     {
       "file": "2022LevinModularCognitionMarkdownAyscover.md",
@@ -540,9 +47,39 @@
       "bytes": 236
     },
     {
-      "file": "2022LevinModularCognitionMarkdownYsCover.md",
-      "title": "Modular cognition",
-      "bytes": 236
+      "file": "0000UnknownConversationsAndGuestsMarkdownNdguests.md",
+      "title": "Conversations and Guests",
+      "bytes": 2939
+    },
+    {
+      "file": "0000UnknownTheNervousMechanismOfPlantsPdfOfplants.md",
+      "title": "The Nervous Mechanism of Plants",
+      "bytes": 288
+    },
+    {
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownInesnatu.md",
+      "title": "Biological underpinnings for lifelong learning machines",
+      "bytes": 1393
+    },
+    {
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown0115426822.md",
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "bytes": 3010
+    },
+    {
+      "file": "2020BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdownYadaptto.md",
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "bytes": 2660
+    },
+    {
+      "file": "2021SperryEnhancersOfHostImmuneToleranceToBacterialInfectionMarkdown0930462576.md",
+      "title": "Enhancers of host immune tolerance to bacterial infection discovered using linked computational and experimental approac",
+      "bytes": 3395
+    },
+    {
+      "file": "0000UnknownPrintInterviewsMarkdownTerviews.md",
+      "title": "Print Interviews",
+      "bytes": 1923
     },
     {
       "file": "2022ManickaTheNonlinearityOfRegulationInBiologicalNetworksBiorxivMarkdown1222473903.md",
@@ -550,9 +87,14 @@
       "bytes": 3180
     },
     {
-      "file": "2022SperryStudyingProtistaWbrAndRepairUsingPhysarumPolycephalumPdf1071621721.md",
-      "title": "Studying Protista WBR and Repair Using Physarum polycephalum",
-      "bytes": 1595434
+      "file": "2026CadinuBioelectricalInterfacesBeyondExcitableCellsCancerAgingAndMarkdownI202500999.md",
+      "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
+      "bytes": 436
+    },
+    {
+      "file": "2022LevinModularCognitionMarkdownYsCover.md",
+      "title": "Modular cognition",
+      "bytes": 236
     },
     {
       "file": "2023CiaunicaNestedSelvesSelfOrganizationAndSharedMarkovBlanketsMarkdown1tops12717.md",
@@ -560,54 +102,99 @@
       "bytes": 489
     },
     {
-      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownEreviews.md",
-      "title": "Synthetic morphology with agential materials",
-      "bytes": 2927
+      "file": "2026GrodsteinMembraneVoltageAndConnexinExpressionWorkTogetherToMarkdown0902748840.md",
+      "title": "Membrane voltage and connexin expression work together to enhance tumor growth and metastasis in cancer",
+      "bytes": 3529
     },
     {
-      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownReviews.md",
-      "title": "Synthetic morphology with agential materials",
-      "bytes": 2927
+      "file": "0000UnknownContrastPdfContrast.md",
+      "title": "contrast",
+      "bytes": 33136
     },
     {
-      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsNatureReviewsBioengineeringMarkdownReviews.md",
-      "title": "Synthetic morphology with agential materials",
-      "bytes": 2927
+      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownDOrgans.md",
+      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
+      "bytes": 327
     },
     {
-      "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
-      "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
-      "bytes": 468
+      "file": "0000UnknownLabSNewDirectionsMarkdownRections.md",
+      "title": "New Directions in Levin Lab Research",
+      "bytes": 2564
     },
     {
-      "file": "2025ChisCiureCognitionAllTheWayDown20NeuroscienceMarkdown9025053196.md",
-      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
-      "bytes": 419
+      "file": "2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsInMarkdown0902748853.md",
+      "title": "Living multicellular systems induce decodable spatial patterns in bacterial collectives",
+      "bytes": 3337
     },
     {
-      "file": "2025FotowatSelfOrganizingNeuralNetworksInNovelMovingBodiesMarkdown0414648732.md",
-      "title": "Self-Organizing Neural Networks in Novel Moving Bodies: Anatomical, Behavioral, and Transcriptional Characterization of ",
-      "bytes": 3627
+      "file": "2022SperryStudyingProtistaWbrAndRepairUsingPhysarumPolycephalumPdf1071621721.md",
+      "title": "Studying Protista WBR and Repair Using Physarum polycephalum",
+      "bytes": 1595434
     },
     {
-      "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
-      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
-      "bytes": 477
+      "file": "2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwinPdfAndTwin.md",
+      "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
+      "bytes": 34695
     },
     {
-      "file": "2025LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdownFiost4vkv1.md",
-      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
-      "bytes": 855
+      "file": "2020LeighVonWillebrandFactorDAndEgfDomainsIsMarkdown11ede12332.md",
+      "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
+      "bytes": 3176
     },
     {
-      "file": "2026BenderWhatLivesAMetaAnalysisOfDiverseOpinionsMarkdown2026005449.md",
-      "title": "What Lives? A meta-analysis of diverse opinions on the definition of life",
-      "bytes": 383
+      "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
+      "title": "A Manual of Psychological Experimentation on Planaria",
+      "bytes": 352
     },
     {
-      "file": "2026CadinuBioelectricalInterfacesBeyondExcitableCellsCancerAgingAndMarkdownI202500999.md",
-      "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
-      "bytes": 436
+      "file": "2023MathewsCancerSUniqueBioelectricPropertiesFromCellsToMarkdownV202209003.md",
+      "title": "Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distinguishing electrical pro",
+      "bytes": 757
+    },
+    {
+      "file": "2020RandazzoSelfClassifyingMnistDigitsAchievingDistributedCoordinationWithMarkdownLl00027002.md",
+      "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
+      "bytes": 442
+    },
+    {
+      "file": "0000UnknownConferencesAndSymposiaMarkdownSymposia.md",
+      "title": "Conferences and Symposia",
+      "bytes": 1215
+    },
+    {
+      "file": "2018SullivanCellularMigrationMayExhibitIntrinsicLeftRightAsymmetriesMarkdown1101052191.md",
+      "title": "Cellular Migration May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis",
+      "bytes": 3106
+    },
+    {
+      "file": "0000UnknownStandardNeuralStainPdfRalstain.md",
+      "title": "Standard neural stain",
+      "bytes": 6237
+    },
+    {
+      "file": "2020LevinCognitionAllTheWayDownMarkdownAnismsas.md",
+      "title": "Cognition all the way down",
+      "bytes": 264
+    },
+    {
+      "file": "2019FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdownI201800237.md",
+      "title": "Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs",
+      "bytes": 2763
+    },
+    {
+      "file": "0000UnknownDializingNaAzideFromAntibodyPdfAntibody.md",
+      "title": "Dializing Na-azide from antibody",
+      "bytes": 866
+    },
+    {
+      "file": "0000UnknownSlimeTrailVisualizationPdfLization.md",
+      "title": "Slime trail visualization",
+      "bytes": 1053
+    },
+    {
+      "file": "0000UnknownToSeeLateralLineInXenopusPdfNxenopus.md",
+      "title": "To see lateral line in Xenopus",
+      "bytes": 1050
     },
     {
       "file": "2026CrachilovaIngressingPatternsOfLifeOrbitalStudiesMay6MarkdownDiesmay6.md",
@@ -615,29 +202,14 @@
       "bytes": 362
     },
     {
-      "file": "2026DeHomeostaticFeedbackModelOfEnergyMetabolismWithAdaptiveMarkdown0507721661.md",
-      "title": "Homeostatic feedback model of energy metabolism with adaptive enzyme levels exhibits problem solving behavior",
-      "bytes": 3261
+      "file": "0000UnknownScientistUsesElectricalMessagesToInduceCreationOfMarkdownEationof.md",
+      "title": "Scientist uses 'electrical messages' to induce creation of multi-headed planarian [Portuguese]",
+      "bytes": 406
     },
     {
-      "file": "2026GrodsteinMembraneVoltageAndConnexinExpressionWorkTogetherToMarkdown0902748840.md",
-      "title": "Membrane voltage and connexin expression work together to enhance tumor growth and metastasis in cancer",
-      "bytes": 3529
-    },
-    {
-      "file": "2026LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdown5x25103828.md",
-      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
-      "bytes": 856
-    },
-    {
-      "file": "2026LevinIngressingMindsCausalNonPhysicalPatternsInFormMarkdownEs11050161.md",
-      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
-      "bytes": 441
-    },
-    {
-      "file": "2026PaiBehavioralPhysiologicalAndTranscriptionalMechanismsOfMemoryInMarkdown0317712168.md",
-      "title": "Behavioral, Physiological, and Transcriptional Mechanisms of Memory in a Synthetic Living Construct",
-      "bytes": 3346
+      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexObLatex.md",
+      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
+      "bytes": 365
     },
     {
       "file": "2026PortilloReservoirComputingForPatternRecognitionAndTimeSeriesMarkdownInt4602147.md",
@@ -645,52 +217,368 @@
       "bytes": 493
     },
     {
-      "file": "2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsInMarkdown0902748853.md",
-      "title": "Living multicellular systems induce decodable spatial patterns in bacterial collectives",
-      "bytes": 3337
-    }
-  ],
-  "short_stubs": [
-    {
       "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
       "title": "A Conversation with Michael Levin",
-      "bytes": 264,
-      "quality": "fail"
+      "bytes": 264
+    },
+    {
+      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfMarkdownLl00027003.md",
+      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
+      "bytes": 406
+    },
+    {
+      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexRoblatex.md",
+      "title": "Automated shapeshifting for function recovery in damaged robots",
+      "bytes": 365
+    },
+    {
+      "file": "2025LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdownFiost4vkv1.md",
+      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
+      "bytes": 855
+    },
+    {
+      "file": "0000UnknownParalyzingEmbryosWithCurarePdfThcurare.md",
+      "title": "Paralyzing embryos with curare",
+      "bytes": 556
     },
     {
       "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
       "title": "Additional Affiliations",
-      "bytes": 1920,
-      "quality": "fail"
+      "bytes": 1920
     },
     {
-      "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
-      "title": "A Manual of Psychological Experimentation on Planaria",
-      "bytes": 352,
-      "quality": "fail"
+      "file": "2025FotowatSelfOrganizingNeuralNetworksInNovelMovingBodiesMarkdown0414648732.md",
+      "title": "Self-Organizing Neural Networks in Novel Moving Bodies: Anatomical, Behavioral, and Transcriptional Characterization of ",
+      "bytes": 3627
     },
     {
-      "file": "0000UnknownBetaGalStainingOfXenopusPdfFxenopus.md",
-      "title": "Beta-Gal Staining of Xenopus",
-      "bytes": 1640,
-      "quality": "fail"
+      "file": "0000UnknownEditorialsMarkdownItorials.md",
+      "title": "Editorials",
+      "bytes": 3069
     },
     {
       "file": "0000UnknownCollectingFrogEmbryoStagesPdfYostages.md",
       "title": "Collecting frog embryo stages",
-      "bytes": 3001,
-      "quality": "fail"
+      "bytes": 3001
+    },
+    {
+      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsScienceLatex021xvii059.md",
+      "title": "Scale invariant robot behavior with fractals",
+      "bytes": 495
+    },
+    {
+      "file": "2020FieldsDoesEvolutionHaveATargetMorphologyMarkdownRganisms.md",
+      "title": "Does Evolution Have a Target Morphology?",
+      "bytes": 2700
+    },
+    {
+      "file": "2026LevinIngressingMindsCausalNonPhysicalPatternsInFormMarkdownEs11050161.md",
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "bytes": 441
+    },
+    {
+      "file": "2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwinPdfLandtwin.md",
+      "title": "Asymmetry of Body and Brain: Embryological and Twin Studies",
+      "bytes": 34695
+    },
+    {
+      "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
+      "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
+      "bytes": 468
+    },
+    {
+      "file": "2022LevinModularCognitionAeonEssaysCoverMarkdownYsCover.md",
+      "title": "Modular cognition",
+      "bytes": 236
+    },
+    {
+      "file": "0000UnknownIsDnaHardwareOrSoftwareMarkdownSoftware.md",
+      "title": "Is DNA Hardware or Software?",
+      "bytes": 248
+    },
+    {
+      "file": "0000UnknownFromLogicalNeuronsToPoeticEmbodimentsOfMindMarkdown9701000266.md",
+      "title": "From Logical Neurons to Poetic Embodiments of Mind: Warren S. McCulloch’s Project in Neuroscience",
+      "bytes": 3051
+    },
+    {
+      "file": "0000UnknownGettingXenopusEggsToInjectPdfToinject.md",
+      "title": "Getting Xenopus eggs to inject",
+      "bytes": 2404
+    },
+    {
+      "file": "2019BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdown1101815688.md",
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "bytes": 2674
+    },
+    {
+      "file": "2005NogiEyeRegenerationAssayRevealsAnInvariantFunctionalLeftPdfOnalleft.md",
+      "title": "Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica",
+      "bytes": 33540
+    },
+    {
+      "file": "0000UnknownXenopusImmunohistochemistryPdfHemistry.md",
+      "title": "Xenopus Immunohistochemistry",
+      "bytes": 6097
+    },
+    {
+      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownIvityTh.md",
+      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
+      "bytes": 438
+    },
+    {
+      "file": "2025ChisCiureCognitionAllTheWayDown20NeuroscienceMarkdown9025053196.md",
+      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
+      "bytes": 419
+    },
+    {
+      "file": "2022DaviesSyntheticMorphologyViaActiveAndAgentialMatterOsfMarkdownOsfioxrv8h.md",
+      "title": "Synthetic Morphology via Active and Agential Matter , OSF Preprints",
+      "bytes": 2989
+    },
+    {
+      "file": "2019FinkelsteinInterdisciplinaryApproachNeededToCrackMorphogenesisMarkdownHescient.md",
+      "title": "Interdisciplinary Approach Needed to Crack Morphogenesis",
+      "bytes": 349
+    },
+    {
+      "file": "2020HoelEvolutionLeadsToEmergenceAnAnalysisOfProteinMarkdown0503074419.md",
+      "title": "Evolution leads to emergence: An analysis of protein interactomes across the tree of life",
+      "bytes": 3270
+    },
+    {
+      "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
+      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
+      "bytes": 3081
+    },
+    {
+      "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
+      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
+      "bytes": 477
+    },
+    {
+      "file": "1995LevinAppliedAcAndDcMagneticFieldsCauseAlterationsPdfErations.md",
+      "title": "Applied AC and DC Magnetic Fields Cause Alterations in the Mitotic Cycle of Early Sea Urchin Embryos",
+      "bytes": 444
+    },
+    {
+      "file": "2013LevinBioelectricalSignalingHasRichHistoryMarkdown063pt32100.md",
+      "title": "Bioelectrical signaling has rich history",
+      "bytes": 2564
+    },
+    {
+      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownReviews.md",
+      "title": "Synthetic morphology with agential materials",
+      "bytes": 2927
+    },
+    {
+      "file": "0000UnknownBetaGalStainingOfXenopusPdfFxenopus.md",
+      "title": "Beta-Gal Staining of Xenopus",
+      "bytes": 1640
+    },
+    {
+      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownEreviews.md",
+      "title": "Synthetic morphology with agential materials",
+      "bytes": 2927
+    },
+    {
+      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownNismsAs.md",
+      "title": "How to understand cells, tissues and organisms as agents with agendas",
+      "bytes": 350
+    },
+    {
+      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsNatureReviewsBioengineeringMarkdownReviews.md",
+      "title": "Synthetic morphology with agential materials",
+      "bytes": 2927
+    },
+    {
+      "file": "0000UnknownXenopusMicroinjectionPdfNjection.md",
+      "title": "Xenopus microinjection",
+      "bytes": 4186
+    },
+    {
+      "file": "2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasisInMarkdown0406438714.md",
+      "title": "Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer",
+      "bytes": 2943
+    },
+    {
+      "file": "0000UnknownMakingErRetentionBasedDominantNegativePdfNegative.md",
+      "title": "Making ER-retention-based dominant negative",
+      "bytes": 1093
+    },
+    {
+      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfPdfLl00027003.md",
+      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
+      "bytes": 59354
+    },
+    {
+      "file": "0000UnknownParalyticAgentsOtherThanIonChannelBlockersPdfBlockers.md",
+      "title": "Paralytic agents other than ion channel blockers",
+      "bytes": 1159
+    },
+    {
+      "file": "2021RandazzoAdversarialReprogrammingOfNeuralCellularAutomataARobustnessMarkdownLl00027004.md",
+      "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
+      "bytes": 415
+    },
+    {
+      "file": "0000UnknownPlanarianCarePdfRiancare.md",
+      "title": "Planarian care",
+      "bytes": 2213
+    },
+    {
+      "file": "2026BenderWhatLivesAMetaAnalysisOfDiverseOpinionsMarkdown2026005449.md",
+      "title": "What Lives? A meta-analysis of diverse opinions on the definition of life",
+      "bytes": 383
+    },
+    {
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownNesNatu.md",
+      "title": "Biological underpinnings for lifelong learning machines",
+      "bytes": 1393
+    },
+    {
+      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownAnismsas.md",
+      "title": "How to understand cells, tissues and organisms as agents with agendas",
+      "bytes": 350
+    },
+    {
+      "file": "2026LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdown5x25103828.md",
+      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
+      "bytes": 856
+    },
+    {
+      "file": "2020DjamgozEditorialInauguralIssueBioelectricity211MarkdownOe20200005.md",
+      "title": "Editorial: Inaugural Issue , Bioelectricity , 2(1): 1",
+      "bytes": 2862
+    },
+    {
+      "file": "0000UnknownHowXenobotsReshapeOurUnderstandingOfGeneticsMarkdownGenetics.md",
+      "title": "How Xenobots reshape our understanding of genetics",
+      "bytes": 313
+    },
+    {
+      "file": "0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDyePdfScentdye.md",
+      "title": "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye",
+      "bytes": 2948
+    },
+    {
+      "file": "2026PaiBehavioralPhysiologicalAndTranscriptionalMechanismsOfMemoryInMarkdown0317712168.md",
+      "title": "Behavioral, Physiological, and Transcriptional Mechanisms of Memory in a Synthetic Living Construct",
+      "bytes": 3346
+    },
+    {
+      "file": "1994LevinDiscontinuousAndAlternateQSystemFractalsPdfUtersand.md",
+      "title": "Discontinuous and alternate q-system fractals",
+      "bytes": 342
+    },
+    {
+      "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
+      "title": "Tools and Software",
+      "bytes": 1173
+    },
+    {
+      "file": "2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecisionMarkdown1017464734.md",
+      "title": "Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries",
+      "bytes": 2957
+    },
+    {
+      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsLatex021xvii059.md",
+      "title": "Scale invariant robot behavior with fractals",
+      "bytes": 495
+    },
+    {
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexBotlatex.md",
+      "title": "Scalable sim-to-real transfer of soft robot designs",
+      "bytes": 324
+    },
+    {
+      "file": "0000UnknownLabMembersLatexErslatex.md",
+      "title": "Lab Members",
+      "bytes": 2467
+    },
+    {
+      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownLdorgans.md",
+      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
+      "bytes": 327
+    },
+    {
+      "file": "0000UnknownEducationalMaterialsMarkdownAterials.md",
+      "title": "Educational Materials",
+      "bytes": 3230
+    },
+    {
+      "file": "2020PentagnaEpigeneticImmuneModulationByHistoneDeacetylaseActivityHdacMarkdown0205936294.md",
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopsu laevis",
+      "bytes": 3214
+    },
+    {
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexOtLatex.md",
+      "title": "Scalable sim-to-real transfer of soft robot designs",
+      "bytes": 324
+    },
+    {
+      "file": "2021DjamgozEditorialBioelectricity312MarkdownOe20210004.md",
+      "title": "Editorial , Bioelectricity , 3(1): 2",
+      "bytes": 2635
+    },
+    {
+      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownTivityth.md",
+      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
+      "bytes": 438
     },
     {
       "file": "0000UnknownConcentratingChickVirusPdfIckvirus.md",
       "title": "Concentrating chick virus",
-      "bytes": 1724,
+      "bytes": 1724
+    },
+    {
+      "file": "2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistoneMarkdownYhistone.md",
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis",
+      "bytes": 3282
+    },
+    {
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown15426822v1.md",
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "bytes": 3012
+    },
+    {
+      "file": "1995LevinAMolecularPathwayDeterminingLeftRightAsymmetryInPdfMmetryin.md",
+      "title": "A molecular pathway determining left-right asymmetry in chick embryogenesis",
+      "bytes": 398
+    },
+    {
+      "file": "2016FerreiraDynamicStructureDiscoveryAndRepairFor3dCellPdf3dCell.md",
+      "title": "Dynamic structure discovery and repair for 3D cell assemblages",
+      "bytes": 33735
+    },
+    {
+      "file": "2017FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdown1101186650.md",
+      "title": "Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria",
+      "bytes": 2627
+    },
+    {
+      "file": "2026DeHomeostaticFeedbackModelOfEnergyMetabolismWithAdaptiveMarkdown0507721661.md",
+      "title": "Homeostatic feedback model of energy metabolism with adaptive enzyme levels exhibits problem solving behavior",
+      "bytes": 3261
+    }
+  ],
+  "short_stubs": [
+    {
+      "file": "1985LevinCreatingGraphicsWithMathematicalFunctionsPdfEcprofes.md",
+      "title": "Creating graphics with mathematical functions",
+      "bytes": 342,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownConferencesAndSymposiaMarkdownSymposia.md",
-      "title": "Conferences and Symposia",
-      "bytes": 1215,
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesNatureMachineMarkdownNesNatu.md",
+      "title": "Biological underpinnings for lifelong learning machines",
+      "bytes": 1393,
+      "quality": "fail"
+    },
+    {
+      "file": "2022LevinModularCognitionMarkdownAyscover.md",
+      "title": "Modular cognition",
+      "bytes": 236,
       "quality": "fail"
     },
     {
@@ -700,75 +588,33 @@
       "quality": "fail"
     },
     {
-      "file": "0000UnknownDializingNaAzideFromAntibodyPdfAntibody.md",
-      "title": "Dializing Na-azide from antibody",
-      "bytes": 866,
+      "file": "0000UnknownTheNervousMechanismOfPlantsPdfOfplants.md",
+      "title": "The Nervous Mechanism of Plants",
+      "bytes": 288,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownEditorialsMarkdownItorials.md",
-      "title": "Editorials",
-      "bytes": 3069,
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownInesnatu.md",
+      "title": "Biological underpinnings for lifelong learning machines",
+      "bytes": 1393,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownEducationalMaterialsMarkdownAterials.md",
-      "title": "Educational Materials",
-      "bytes": 3230,
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown0115426822.md",
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "bytes": 3010,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownGettingXenopusEggsToInjectPdfToinject.md",
-      "title": "Getting Xenopus eggs to inject",
-      "bytes": 2404,
+      "file": "2020BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdownYadaptto.md",
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "bytes": 2660,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownHowXenobotsReshapeOurUnderstandingOfGeneticsMarkdownGenetics.md",
-      "title": "How Xenobots reshape our understanding of genetics",
-      "bytes": 313,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownIsDnaHardwareOrSoftwareMarkdownSoftware.md",
-      "title": "Is DNA Hardware or Software?",
-      "bytes": 248,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownLabMembersLatexErslatex.md",
-      "title": "Lab Members",
-      "bytes": 2467,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownLabSNewDirectionsMarkdownRections.md",
-      "title": "New Directions in Levin Lab Research",
-      "bytes": 2564,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownMakingErRetentionBasedDominantNegativePdfNegative.md",
-      "title": "Making ER-retention-based dominant negative",
-      "bytes": 1093,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownParalyticAgentsOtherThanIonChannelBlockersPdfBlockers.md",
-      "title": "Paralytic agents other than ion channel blockers",
-      "bytes": 1159,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownParalyzingEmbryosWithCurarePdfThcurare.md",
-      "title": "Paralyzing embryos with curare",
-      "bytes": 556,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownPlanarianCarePdfRiancare.md",
-      "title": "Planarian care",
-      "bytes": 2213,
+      "file": "2021SperryEnhancersOfHostImmuneToleranceToBacterialInfectionMarkdown0930462576.md",
+      "title": "Enhancers of host immune tolerance to bacterial infection discovered using linked computational and experimental approac",
+      "bytes": 3395,
       "quality": "fail"
     },
     {
@@ -778,9 +624,99 @@
       "quality": "fail"
     },
     {
-      "file": "0000UnknownScientistUsesElectricalMessagesToInduceCreationOfMarkdownEationof.md",
-      "title": "Scientist uses 'electrical messages' to induce creation of multi-headed planarian [Portuguese]",
-      "bytes": 406,
+      "file": "2022ManickaTheNonlinearityOfRegulationInBiologicalNetworksBiorxivMarkdown1222473903.md",
+      "title": "The nonlinearity of regulation in biological networks",
+      "bytes": 3180,
+      "quality": "fail"
+    },
+    {
+      "file": "2026CadinuBioelectricalInterfacesBeyondExcitableCellsCancerAgingAndMarkdownI202500999.md",
+      "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
+      "bytes": 436,
+      "quality": "fail"
+    },
+    {
+      "file": "2022LevinModularCognitionMarkdownYsCover.md",
+      "title": "Modular cognition",
+      "bytes": 236,
+      "quality": "fail"
+    },
+    {
+      "file": "2023CiaunicaNestedSelvesSelfOrganizationAndSharedMarkovBlanketsMarkdown1tops12717.md",
+      "title": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Scie",
+      "bytes": 489,
+      "quality": "fail"
+    },
+    {
+      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownDOrgans.md",
+      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
+      "bytes": 327,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownLabSNewDirectionsMarkdownRections.md",
+      "title": "New Directions in Levin Lab Research",
+      "bytes": 2564,
+      "quality": "fail"
+    },
+    {
+      "file": "2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsInMarkdown0902748853.md",
+      "title": "Living multicellular systems induce decodable spatial patterns in bacterial collectives",
+      "bytes": 3337,
+      "quality": "fail"
+    },
+    {
+      "file": "2020LeighVonWillebrandFactorDAndEgfDomainsIsMarkdown11ede12332.md",
+      "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
+      "bytes": 3176,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
+      "title": "A Manual of Psychological Experimentation on Planaria",
+      "bytes": 352,
+      "quality": "fail"
+    },
+    {
+      "file": "2023MathewsCancerSUniqueBioelectricPropertiesFromCellsToMarkdownV202209003.md",
+      "title": "Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distinguishing electrical pro",
+      "bytes": 757,
+      "quality": "fail"
+    },
+    {
+      "file": "2020RandazzoSelfClassifyingMnistDigitsAchievingDistributedCoordinationWithMarkdownLl00027002.md",
+      "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
+      "bytes": 442,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownConferencesAndSymposiaMarkdownSymposia.md",
+      "title": "Conferences and Symposia",
+      "bytes": 1215,
+      "quality": "fail"
+    },
+    {
+      "file": "2018SullivanCellularMigrationMayExhibitIntrinsicLeftRightAsymmetriesMarkdown1101052191.md",
+      "title": "Cellular Migration May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis",
+      "bytes": 3106,
+      "quality": "fail"
+    },
+    {
+      "file": "2020LevinCognitionAllTheWayDownMarkdownAnismsas.md",
+      "title": "Cognition all the way down",
+      "bytes": 264,
+      "quality": "fail"
+    },
+    {
+      "file": "2019FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdownI201800237.md",
+      "title": "Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs",
+      "bytes": 2763,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownDializingNaAzideFromAntibodyPdfAntibody.md",
+      "title": "Dializing Na-azide from antibody",
+      "bytes": 866,
       "quality": "fail"
     },
     {
@@ -790,45 +726,183 @@
       "quality": "fail"
     },
     {
-      "file": "0000UnknownTheNervousMechanismOfPlantsPdfOfplants.md",
-      "title": "The Nervous Mechanism of Plants",
-      "bytes": 288,
-      "quality": "fail"
-    },
-    {
-      "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
-      "title": "Tools and Software",
-      "bytes": 1173,
-      "quality": "fail"
-    },
-    {
       "file": "0000UnknownToSeeLateralLineInXenopusPdfNxenopus.md",
       "title": "To see lateral line in Xenopus",
       "bytes": 1050,
       "quality": "fail"
     },
     {
-      "file": "0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDyePdfScentdye.md",
-      "title": "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye",
-      "bytes": 2948,
+      "file": "2026CrachilovaIngressingPatternsOfLifeOrbitalStudiesMay6MarkdownDiesmay6.md",
+      "title": "Ingressing Patterns of Life , Orbital Studies , May 6 URL | Alexander, V",
+      "bytes": 362,
       "quality": "fail"
     },
     {
-      "file": "1985LevinCreatingGraphicsWithMathematicalFunctionsPdfEcprofes.md",
-      "title": "Creating graphics with mathematical functions",
-      "bytes": 342,
+      "file": "0000UnknownScientistUsesElectricalMessagesToInduceCreationOfMarkdownEationof.md",
+      "title": "Scientist uses 'electrical messages' to induce creation of multi-headed planarian [Portuguese]",
+      "bytes": 406,
       "quality": "fail"
     },
     {
-      "file": "1994LevinDiscontinuousAndAlternateQSystemFractalsPdfUtersand.md",
-      "title": "Discontinuous and alternate q-system fractals",
-      "bytes": 342,
+      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexObLatex.md",
+      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
+      "bytes": 365,
       "quality": "fail"
     },
     {
-      "file": "1995LevinAMolecularPathwayDeterminingLeftRightAsymmetryInPdfMmetryin.md",
-      "title": "A molecular pathway determining left-right asymmetry in chick embryogenesis",
-      "bytes": 398,
+      "file": "2026PortilloReservoirComputingForPatternRecognitionAndTimeSeriesMarkdownInt4602147.md",
+      "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resist",
+      "bytes": 493,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
+      "title": "A Conversation with Michael Levin",
+      "bytes": 264,
+      "quality": "fail"
+    },
+    {
+      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfMarkdownLl00027003.md",
+      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
+      "bytes": 406,
+      "quality": "fail"
+    },
+    {
+      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexRoblatex.md",
+      "title": "Automated shapeshifting for function recovery in damaged robots",
+      "bytes": 365,
+      "quality": "fail"
+    },
+    {
+      "file": "2025LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdownFiost4vkv1.md",
+      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
+      "bytes": 855,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownParalyzingEmbryosWithCurarePdfThcurare.md",
+      "title": "Paralyzing embryos with curare",
+      "bytes": 556,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
+      "title": "Additional Affiliations",
+      "bytes": 1920,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownEditorialsMarkdownItorials.md",
+      "title": "Editorials",
+      "bytes": 3069,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownCollectingFrogEmbryoStagesPdfYostages.md",
+      "title": "Collecting frog embryo stages",
+      "bytes": 3001,
+      "quality": "fail"
+    },
+    {
+      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsScienceLatex021xvii059.md",
+      "title": "Scale invariant robot behavior with fractals",
+      "bytes": 495,
+      "quality": "fail"
+    },
+    {
+      "file": "2020FieldsDoesEvolutionHaveATargetMorphologyMarkdownRganisms.md",
+      "title": "Does Evolution Have a Target Morphology?",
+      "bytes": 2700,
+      "quality": "fail"
+    },
+    {
+      "file": "2026LevinIngressingMindsCausalNonPhysicalPatternsInFormMarkdownEs11050161.md",
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "bytes": 441,
+      "quality": "fail"
+    },
+    {
+      "file": "2020ReinmetsSAdenosylhomocysteineHydrolaseRegulatesAnteriorPatterningInDugesiaMarkdown0122916072.md",
+      "title": "S-adenosylhomocysteine hydrolase regulates anterior patterning in Dugesia japonica",
+      "bytes": 3480,
+      "quality": "ok"
+    },
+    {
+      "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
+      "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
+      "bytes": 468,
+      "quality": "fail"
+    },
+    {
+      "file": "2022LevinModularCognitionAeonEssaysCoverMarkdownYsCover.md",
+      "title": "Modular cognition",
+      "bytes": 236,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownIsDnaHardwareOrSoftwareMarkdownSoftware.md",
+      "title": "Is DNA Hardware or Software?",
+      "bytes": 248,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownFromLogicalNeuronsToPoeticEmbodimentsOfMindMarkdown9701000266.md",
+      "title": "From Logical Neurons to Poetic Embodiments of Mind: Warren S. McCulloch’s Project in Neuroscience",
+      "bytes": 3051,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownGettingXenopusEggsToInjectPdfToinject.md",
+      "title": "Getting Xenopus eggs to inject",
+      "bytes": 2404,
+      "quality": "fail"
+    },
+    {
+      "file": "2019BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdown1101815688.md",
+      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
+      "bytes": 2674,
+      "quality": "fail"
+    },
+    {
+      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownIvityTh.md",
+      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
+      "bytes": 438,
+      "quality": "fail"
+    },
+    {
+      "file": "2025ChisCiureCognitionAllTheWayDown20NeuroscienceMarkdown9025053196.md",
+      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
+      "bytes": 419,
+      "quality": "fail"
+    },
+    {
+      "file": "2022DaviesSyntheticMorphologyViaActiveAndAgentialMatterOsfMarkdownOsfioxrv8h.md",
+      "title": "Synthetic Morphology via Active and Agential Matter , OSF Preprints",
+      "bytes": 2989,
+      "quality": "fail"
+    },
+    {
+      "file": "2019FinkelsteinInterdisciplinaryApproachNeededToCrackMorphogenesisMarkdownHescient.md",
+      "title": "Interdisciplinary Approach Needed to Crack Morphogenesis",
+      "bytes": 349,
+      "quality": "fail"
+    },
+    {
+      "file": "2020HoelEvolutionLeadsToEmergenceAnAnalysisOfProteinMarkdown0503074419.md",
+      "title": "Evolution leads to emergence: An analysis of protein interactomes across the tree of life",
+      "bytes": 3270,
+      "quality": "fail"
+    },
+    {
+      "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
+      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
+      "bytes": 3081,
+      "quality": "fail"
+    },
+    {
+      "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
+      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
+      "bytes": 477,
       "quality": "fail"
     },
     {
@@ -844,273 +918,15 @@
       "quality": "fail"
     },
     {
-      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownIvityTh.md",
-      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
-      "bytes": 438,
+      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownReviews.md",
+      "title": "Synthetic morphology with agential materials",
+      "bytes": 2927,
       "quality": "fail"
     },
     {
-      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownTivityth.md",
-      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
-      "bytes": 438,
-      "quality": "fail"
-    },
-    {
-      "file": "2017FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdown1101186650.md",
-      "title": "Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria",
-      "bytes": 2627,
-      "quality": "fail"
-    },
-    {
-      "file": "2018SullivanCellularMigrationMayExhibitIntrinsicLeftRightAsymmetriesMarkdown1101052191.md",
-      "title": "Cellular Migration May Exhibit Intrinsic Left-Right Asymmetries: A meta-analysis",
-      "bytes": 3106,
-      "quality": "fail"
-    },
-    {
-      "file": "2019BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdown1101815688.md",
-      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
-      "bytes": 2674,
-      "quality": "fail"
-    },
-    {
-      "file": "2019FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdownI201800237.md",
-      "title": "Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs",
-      "bytes": 2763,
-      "quality": "fail"
-    },
-    {
-      "file": "2019FinkelsteinInterdisciplinaryApproachNeededToCrackMorphogenesisMarkdownHescient.md",
-      "title": "Interdisciplinary Approach Needed to Crack Morphogenesis",
-      "bytes": 349,
-      "quality": "fail"
-    },
-    {
-      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexObLatex.md",
-      "title": "Automated Shapeshifting for Function Recovery in Damaged Robots",
-      "bytes": 365,
-      "quality": "fail"
-    },
-    {
-      "file": "2019KriegmanAutomatedShapeshiftingForFunctionRecoveryInDamagedRobotsLatexRoblatex.md",
-      "title": "Automated shapeshifting for function recovery in damaged robots",
-      "bytes": 365,
-      "quality": "fail"
-    },
-    {
-      "file": "2020BischofNervousSystemAndTissuePolarityDynamicallyAdaptToMarkdownYadaptto.md",
-      "title": "Nervous System and Tissue Polarity Dynamically Adapt to New Morphologies in Planaria",
-      "bytes": 2660,
-      "quality": "fail"
-    },
-    {
-      "file": "2020DjamgozEditorialInauguralIssueBioelectricity211MarkdownOe20200005.md",
-      "title": "Editorial: Inaugural Issue , Bioelectricity , 2(1): 1",
-      "bytes": 2862,
-      "quality": "fail"
-    },
-    {
-      "file": "2020FieldsDoesEvolutionHaveATargetMorphologyMarkdownRganisms.md",
-      "title": "Does Evolution Have a Target Morphology?",
-      "bytes": 2700,
-      "quality": "fail"
-    },
-    {
-      "file": "2020HoelEvolutionLeadsToEmergenceAnAnalysisOfProteinMarkdown0503074419.md",
-      "title": "Evolution leads to emergence: An analysis of protein interactomes across the tree of life",
-      "bytes": 3270,
-      "quality": "fail"
-    },
-    {
-      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexBotlatex.md",
-      "title": "Scalable sim-to-real transfer of soft robot designs",
-      "bytes": 324,
-      "quality": "fail"
-    },
-    {
-      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexOtLatex.md",
-      "title": "Scalable sim-to-real transfer of soft robot designs",
-      "bytes": 324,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LeighVonWillebrandFactorDAndEgfDomainsIsMarkdown11ede12332.md",
-      "title": "von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of mult",
-      "bytes": 3176,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LevinCognitionAllTheWayDownMarkdownAnismsas.md",
-      "title": "Cognition all the way down",
-      "bytes": 264,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownDOrgans.md",
-      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
-      "bytes": 327,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownLdorgans.md",
-      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
-      "bytes": 327,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownAnismsas.md",
-      "title": "How to understand cells, tissues and organisms as agents with agendas",
-      "bytes": 350,
-      "quality": "fail"
-    },
-    {
-      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownNismsAs.md",
-      "title": "How to understand cells, tissues and organisms as agents with agendas",
-      "bytes": 350,
-      "quality": "fail"
-    },
-    {
-      "file": "2020PentagnaEpigeneticImmuneModulationByHistoneDeacetylaseActivityHdacMarkdown0205936294.md",
-      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopsu laevis",
-      "bytes": 3214,
-      "quality": "fail"
-    },
-    {
-      "file": "2020RandazzoSelfClassifyingMnistDigitsAchievingDistributedCoordinationWithMarkdownLl00027002.md",
-      "title": "Self-classifying MNIST Digits Achieving Distributed Coordination with Neural Cellular Automata",
-      "bytes": 442,
-      "quality": "fail"
-    },
-    {
-      "file": "2020ReinmetsSAdenosylhomocysteineHydrolaseRegulatesAnteriorPatterningInDugesiaMarkdown0122916072.md",
-      "title": "S-adenosylhomocysteine hydrolase regulates anterior patterning in Dugesia japonica",
-      "bytes": 3480,
-      "quality": "ok"
-    },
-    {
-      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown0115426822.md",
-      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
-      "bytes": 3010,
-      "quality": "fail"
-    },
-    {
-      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown15426822v1.md",
-      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
-      "bytes": 3012,
-      "quality": "fail"
-    },
-    {
-      "file": "2021DjamgozEditorialBioelectricity312MarkdownOe20210004.md",
-      "title": "Editorial , Bioelectricity , 3(1): 2",
-      "bytes": 2635,
-      "quality": "fail"
-    },
-    {
-      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsLatex021xvii059.md",
-      "title": "Scale invariant robot behavior with fractals",
-      "bytes": 495,
-      "quality": "fail"
-    },
-    {
-      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsScienceLatex021xvii059.md",
-      "title": "Scale invariant robot behavior with fractals",
-      "bytes": 495,
-      "quality": "fail"
-    },
-    {
-      "file": "2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecisionMarkdown1017464734.md",
-      "title": "Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries",
-      "bytes": 2957,
-      "quality": "fail"
-    },
-    {
-      "file": "2021NiklassonSelfOrganisingTexturesNeuralCellularAutomataModelOfMarkdownLl00027003.md",
-      "title": "Self-organising Textures: Neural Cellular Automata Model of Pattern Formation",
-      "bytes": 406,
-      "quality": "fail"
-    },
-    {
-      "file": "2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasisInMarkdown0406438714.md",
-      "title": "Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer",
-      "bytes": 2943,
-      "quality": "fail"
-    },
-    {
-      "file": "2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistoneMarkdownYhistone.md",
-      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis",
-      "bytes": 3282,
-      "quality": "fail"
-    },
-    {
-      "file": "2021RandazzoAdversarialReprogrammingOfNeuralCellularAutomataARobustnessMarkdownLl00027004.md",
-      "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
-      "bytes": 415,
-      "quality": "fail"
-    },
-    {
-      "file": "2021SperryEnhancersOfHostImmuneToleranceToBacterialInfectionMarkdown0930462576.md",
-      "title": "Enhancers of host immune tolerance to bacterial infection discovered using linked computational and experimental approac",
-      "bytes": 3395,
-      "quality": "fail"
-    },
-    {
-      "file": "2022DaviesSyntheticMorphologyViaActiveAndAgentialMatterOsfMarkdownOsfioxrv8h.md",
-      "title": "Synthetic Morphology via Active and Agential Matter , OSF Preprints",
-      "bytes": 2989,
-      "quality": "fail"
-    },
-    {
-      "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
-      "title": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells",
-      "bytes": 3081,
-      "quality": "fail"
-    },
-    {
-      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownInesnatu.md",
-      "title": "Biological underpinnings for lifelong learning machines",
-      "bytes": 1393,
-      "quality": "fail"
-    },
-    {
-      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownNesNatu.md",
-      "title": "Biological underpinnings for lifelong learning machines",
-      "bytes": 1393,
-      "quality": "fail"
-    },
-    {
-      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesNatureMachineMarkdownNesNatu.md",
-      "title": "Biological underpinnings for lifelong learning machines",
-      "bytes": 1393,
-      "quality": "fail"
-    },
-    {
-      "file": "2022LevinModularCognitionAeonEssaysCoverMarkdownYsCover.md",
-      "title": "Modular cognition",
-      "bytes": 236,
-      "quality": "fail"
-    },
-    {
-      "file": "2022LevinModularCognitionMarkdownAyscover.md",
-      "title": "Modular cognition",
-      "bytes": 236,
-      "quality": "fail"
-    },
-    {
-      "file": "2022LevinModularCognitionMarkdownYsCover.md",
-      "title": "Modular cognition",
-      "bytes": 236,
-      "quality": "fail"
-    },
-    {
-      "file": "2022ManickaTheNonlinearityOfRegulationInBiologicalNetworksBiorxivMarkdown1222473903.md",
-      "title": "The nonlinearity of regulation in biological networks",
-      "bytes": 3180,
-      "quality": "fail"
-    },
-    {
-      "file": "2023CiaunicaNestedSelvesSelfOrganizationAndSharedMarkovBlanketsMarkdown1tops12717.md",
-      "title": "Nested Selves: Self-Organization and Shared Markov Blankets in Prenatal Development in Humans , Topics in Cognitive Scie",
-      "bytes": 489,
+      "file": "0000UnknownBetaGalStainingOfXenopusPdfFxenopus.md",
+      "title": "Beta-Gal Staining of Xenopus",
+      "bytes": 1640,
       "quality": "fail"
     },
     {
@@ -1120,9 +936,9 @@
       "quality": "fail"
     },
     {
-      "file": "2023DaviesSyntheticMorphologyWithAgentialMaterialsMarkdownReviews.md",
-      "title": "Synthetic morphology with agential materials",
-      "bytes": 2927,
+      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownNismsAs.md",
+      "title": "How to understand cells, tissues and organisms as agents with agendas",
+      "bytes": 350,
       "quality": "fail"
     },
     {
@@ -1132,27 +948,33 @@
       "quality": "fail"
     },
     {
-      "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
-      "title": "A pro-reparative bioelectronic device for controlled delivery of ions and biomolecules , Wound Rep Reg , 1-11",
-      "bytes": 468,
+      "file": "2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasisInMarkdown0406438714.md",
+      "title": "Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer",
+      "bytes": 2943,
       "quality": "fail"
     },
     {
-      "file": "2025ChisCiureCognitionAllTheWayDown20NeuroscienceMarkdown9025053196.md",
-      "title": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era",
-      "bytes": 419,
+      "file": "0000UnknownMakingErRetentionBasedDominantNegativePdfNegative.md",
+      "title": "Making ER-retention-based dominant negative",
+      "bytes": 1093,
       "quality": "fail"
     },
     {
-      "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
-      "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future , Advanced Intelligent Systems",
-      "bytes": 477,
+      "file": "0000UnknownParalyticAgentsOtherThanIonChannelBlockersPdfBlockers.md",
+      "title": "Paralytic agents other than ion channel blockers",
+      "bytes": 1159,
       "quality": "fail"
     },
     {
-      "file": "2025LevinDiverseIntelligenceAnEssentialFieldForQuestionsOfMarkdownFiost4vkv1.md",
-      "title": "Diverse intelligence: An essential field for questions of AI and consciousness",
-      "bytes": 855,
+      "file": "2021RandazzoAdversarialReprogrammingOfNeuralCellularAutomataARobustnessMarkdownLl00027004.md",
+      "title": "Adversarial Reprogramming of Neural Cellular Automata: a robustness investigation",
+      "bytes": 415,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownPlanarianCarePdfRiancare.md",
+      "title": "Planarian care",
+      "bytes": 2213,
       "quality": "fail"
     },
     {
@@ -1162,21 +984,15 @@
       "quality": "fail"
     },
     {
-      "file": "2026CadinuBioelectricalInterfacesBeyondExcitableCellsCancerAgingAndMarkdownI202500999.md",
-      "title": "Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Expression Modulation",
-      "bytes": 436,
+      "file": "2022KudithipudiBiologicalUnderpinningsForLifelongLearningMachinesMarkdownNesNatu.md",
+      "title": "Biological underpinnings for lifelong learning machines",
+      "bytes": 1393,
       "quality": "fail"
     },
     {
-      "file": "2026CrachilovaIngressingPatternsOfLifeOrbitalStudiesMay6MarkdownDiesmay6.md",
-      "title": "Ingressing Patterns of Life , Orbital Studies , May 6 URL | Alexander, V",
-      "bytes": 362,
-      "quality": "fail"
-    },
-    {
-      "file": "2026DeHomeostaticFeedbackModelOfEnergyMetabolismWithAdaptiveMarkdown0507721661.md",
-      "title": "Homeostatic feedback model of energy metabolism with adaptive enzyme levels exhibits problem solving behavior",
-      "bytes": 3261,
+      "file": "2020LevinHowToUnderstandCellsTissuesAndOrganismsAsMarkdownAnismsas.md",
+      "title": "How to understand cells, tissues and organisms as agents with agendas",
+      "bytes": 350,
       "quality": "fail"
     },
     {
@@ -1186,9 +1002,21 @@
       "quality": "fail"
     },
     {
-      "file": "2026LevinIngressingMindsCausalNonPhysicalPatternsInFormMarkdownEs11050161.md",
-      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
-      "bytes": 441,
+      "file": "2020DjamgozEditorialInauguralIssueBioelectricity211MarkdownOe20200005.md",
+      "title": "Editorial: Inaugural Issue , Bioelectricity , 2(1): 1",
+      "bytes": 2862,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownHowXenobotsReshapeOurUnderstandingOfGeneticsMarkdownGenetics.md",
+      "title": "How Xenobots reshape our understanding of genetics",
+      "bytes": 313,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDyePdfScentdye.md",
+      "title": "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye",
+      "bytes": 2948,
       "quality": "fail"
     },
     {
@@ -1198,36 +1026,132 @@
       "quality": "fail"
     },
     {
-      "file": "2026PortilloReservoirComputingForPatternRecognitionAndTimeSeriesMarkdownInt4602147.md",
-      "title": "Reservoir Computing for Pattern Recognition and Time-Series Prediction Based on Nanofluidic Negative Differential Resist",
-      "bytes": 493,
+      "file": "1994LevinDiscontinuousAndAlternateQSystemFractalsPdfUtersand.md",
+      "title": "Discontinuous and alternate q-system fractals",
+      "bytes": 342,
       "quality": "fail"
     },
     {
-      "file": "2026SergeevaLivingMulticellularSystemsInduceDecodableSpatialPatternsInMarkdown0902748853.md",
-      "title": "Living multicellular systems induce decodable spatial patterns in bacterial collectives",
-      "bytes": 3337,
+      "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
+      "title": "Tools and Software",
+      "bytes": 1173,
+      "quality": "fail"
+    },
+    {
+      "file": "2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecisionMarkdown1017464734.md",
+      "title": "Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries",
+      "bytes": 2957,
+      "quality": "fail"
+    },
+    {
+      "file": "2021KriegmanScaleInvariantRobotBehaviorWithFractalsLatex021xvii059.md",
+      "title": "Scale invariant robot behavior with fractals",
+      "bytes": 495,
+      "quality": "fail"
+    },
+    {
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexBotlatex.md",
+      "title": "Scalable sim-to-real transfer of soft robot designs",
+      "bytes": 324,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownLabMembersLatexErslatex.md",
+      "title": "Lab Members",
+      "bytes": 2467,
+      "quality": "fail"
+    },
+    {
+      "file": "2020LevinHowGroupsOfCellsCooperateToBuildOrgansMarkdownLdorgans.md",
+      "title": "How Groups of Cells Cooperate to Build Organs and Organisms",
+      "bytes": 327,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownEducationalMaterialsMarkdownAterials.md",
+      "title": "Educational Materials",
+      "bytes": 3230,
+      "quality": "fail"
+    },
+    {
+      "file": "2020PentagnaEpigeneticImmuneModulationByHistoneDeacetylaseActivityHdacMarkdown0205936294.md",
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopsu laevis",
+      "bytes": 3214,
+      "quality": "fail"
+    },
+    {
+      "file": "2020KriegmanScalableSimToRealTransferOfSoftRobotLatexOtLatex.md",
+      "title": "Scalable sim-to-real transfer of soft robot designs",
+      "bytes": 324,
+      "quality": "fail"
+    },
+    {
+      "file": "2021DjamgozEditorialBioelectricity312MarkdownOe20210004.md",
+      "title": "Editorial , Bioelectricity , 3(1): 2",
+      "bytes": 2635,
+      "quality": "fail"
+    },
+    {
+      "file": "2017DunganMicrofluidicPlatformToStudyIntercellularConnectivityThroughOnMarkdownTivityth.md",
+      "title": "Microfluidic Platform to Study Intercellular Connectivity Through on-Chip Electrical Impedance Measurement",
+      "bytes": 438,
+      "quality": "fail"
+    },
+    {
+      "file": "0000UnknownConcentratingChickVirusPdfIckvirus.md",
+      "title": "Concentrating chick virus",
+      "bytes": 1724,
+      "quality": "fail"
+    },
+    {
+      "file": "2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistoneMarkdownYhistone.md",
+      "title": "Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis",
+      "bytes": 3282,
+      "quality": "fail"
+    },
+    {
+      "file": "2021BischofFormationAndSpontaneousLongTermRepatterningOfHeadlessMarkdown15426822v1.md",
+      "title": "Formation and Spontaneous Long-Term Repatterning of Headless Planarian Flatworms",
+      "bytes": 3012,
+      "quality": "fail"
+    },
+    {
+      "file": "1995LevinAMolecularPathwayDeterminingLeftRightAsymmetryInPdfMmetryin.md",
+      "title": "A molecular pathway determining left-right asymmetry in chick embryogenesis",
+      "bytes": 398,
+      "quality": "fail"
+    },
+    {
+      "file": "2017FerencEffectsOfIvermectinExposureOnRegenerationOfDMarkdown1101186650.md",
+      "title": "Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria",
+      "bytes": 2627,
+      "quality": "fail"
+    },
+    {
+      "file": "2026DeHomeostaticFeedbackModelOfEnergyMetabolismWithAdaptiveMarkdown0507721661.md",
+      "title": "Homeostatic feedback model of energy metabolism with adaptive enzyme levels exhibits problem solving behavior",
+      "bytes": 3261,
       "quality": "fail"
     }
   ],
   "review_summary": {
-    "count": 885,
+    "count": 924,
     "by_grade": {
-      "ok": 769,
-      "warn": 103,
+      "ok": 800,
+      "warn": 111,
       "fail": 13
     },
     "by_format": {
-      "pdf": 228,
-      "xml": 179,
-      "markdown": 423,
+      "pdf": 246,
+      "xml": 185,
+      "markdown": 438,
       "latex": 52,
       "": 3
     },
     "issue_counts": {
-      "very_short_output": 93,
+      "few_headings": 12,
+      "very_short_output": 95,
       "content_suspect": 13,
-      "few_headings": 6,
       "short_for_format": 1,
       "no_cites_unexpected": 1,
       "glued_section_nums:19": 1,
@@ -1427,6 +1351,20 @@
     ],
     "warn": [
       {
+        "file": "0000Unknown2022doctorbiologybuddhismandaicareasthedriverMarkdownHedriver.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "2022DoctorBiologyBuddhismAndAiCareAsTheDriver",
+        "bytes": 109244,
+        "cites": 0,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
+        ]
+      },
+      {
         "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
         "format": "markdown",
         "year": "",
@@ -1441,12 +1379,12 @@
         ]
       },
       {
-        "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
-        "format": "markdown",
+        "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
+        "format": "pdf",
         "year": "",
         "doi": "",
-        "title": "Additional Affiliations",
-        "bytes": 1920,
+        "title": "A Manual of Psychological Experimentation on Planaria",
+        "bytes": 352,
         "cites": 0,
         "headings": 1,
         "grade": "warn",
@@ -1455,12 +1393,12 @@
         ]
       },
       {
-        "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
-        "format": "pdf",
+        "file": "0000UnknownAdditionalAffiliationsMarkdownLiations.md",
+        "format": "markdown",
         "year": "",
         "doi": "",
-        "title": "A Manual of Psychological Experimentation on Planaria",
-        "bytes": 352,
+        "title": "Additional Affiliations",
+        "bytes": 1920,
         "cites": 0,
         "headings": 1,
         "grade": "warn",
@@ -1575,6 +1513,20 @@
         "bytes": 3230,
         "cites": 0,
         "headings": 5,
+        "grade": "warn",
+        "issues": [
+          "very_short_output"
+        ]
+      },
+      {
+        "file": "0000UnknownFromLogicalNeuronsToPoeticEmbodimentsOfMindMarkdown9701000266.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "10.1017/s0269889701000266",
+        "title": "From Logical Neurons to Poetic Embodiments of Mind: Warren S. McCulloch’s Project in Neuroscience",
+        "bytes": 3051,
+        "cites": 0,
+        "headings": 2,
         "grade": "warn",
         "issues": [
           "very_short_output"
@@ -1726,7 +1678,7 @@
         "year": "",
         "doi": "",
         "title": "pursuing",
-        "bytes": 300818,
+        "bytes": 300561,
         "cites": 0,
         "headings": 7,
         "grade": "warn",
@@ -1777,20 +1729,6 @@
         ]
       },
       {
-        "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
-        "format": "markdown",
-        "year": "",
-        "doi": "",
-        "title": "Tools and Software",
-        "bytes": 1173,
-        "cites": 0,
-        "headings": 2,
-        "grade": "warn",
-        "issues": [
-          "very_short_output"
-        ]
-      },
-      {
         "file": "0000UnknownToSeeLateralLineInXenopusPdfNxenopus.md",
         "format": "pdf",
         "year": "",
@@ -1799,6 +1737,20 @@
         "bytes": 1050,
         "cites": 0,
         "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "very_short_output"
+        ]
+      },
+      {
+        "file": "0000UnknownToolsAndSoftwareMarkdownSoftware.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "Tools and Software",
+        "bytes": 1173,
+        "cites": 0,
+        "headings": 2,
         "grade": "warn",
         "issues": [
           "very_short_output"
@@ -1880,7 +1832,7 @@
         "year": "2002",
         "doi": "",
         "title": "Isolation and community: A review of the role of gap-junctional communication in embryonic patterning",
-        "bytes": 87043,
+        "bytes": 86473,
         "cites": 0,
         "headings": 1,
         "grade": "warn",
@@ -1903,12 +1855,12 @@
         ]
       },
       {
-        "file": "2016SullivanNeurotransmitterSignalingPathwaysRequiredForNormalDevelopmentInXml67abstract.md",
-        "format": "",
-        "year": "",
-        "doi": "",
-        "title": "",
-        "bytes": 106334,
+        "file": "2013LiebauStemCellsAndIonChannelsStemCellsInternationalXml2013238635.md",
+        "format": "xml",
+        "year": "2013",
+        "doi": "10.1155/2013/238635",
+        "title": "Stem cells and ion channels , Stem Cells International , 2013: 238635",
+        "bytes": 11651,
         "cites": 0,
         "headings": 1,
         "grade": "warn",
@@ -1964,8 +1916,8 @@
         "year": "2017",
         "doi": "10.1002/reg2.79/full",
         "title": "Planarian regeneration in space: Persistent anatomical, behavioral, and bacteriological changes induced by space travel",
-        "bytes": 88693,
-        "cites": 330,
+        "bytes": 107553,
+        "cites": 300,
         "headings": 27,
         "grade": "warn",
         "issues": [
@@ -2272,7 +2224,7 @@
         "year": "2020",
         "doi": "",
         "title": "Extra-genomic instructive influences in morphogenesis: A review of external signals that regulate growth and form",
-        "bytes": 143369,
+        "bytes": 143272,
         "cites": 286,
         "headings": 27,
         "grade": "warn",
@@ -2286,7 +2238,7 @@
         "year": "2020",
         "doi": "",
         "title": "Extra-genomic instructive influences in morphogenesis: A review of external signals that regulate growth and form",
-        "bytes": 143369,
+        "bytes": 143272,
         "cites": 286,
         "headings": 27,
         "grade": "warn",
@@ -2463,6 +2415,20 @@
         ]
       },
       {
+        "file": "2022DoctorBiologyBuddhismAndAiCareAsTheDriverMarkdownOsfiowemr6.md",
+        "format": "markdown",
+        "year": "2022",
+        "doi": "10.31231/osf.io/wemr6",
+        "title": "Biology, Buddhism, and AI: Care as the Driver of Intelligence , MindRxiv , 10 Mar. 2022 URL",
+        "bytes": 109361,
+        "cites": 0,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
+        ]
+      },
+      {
         "file": "2022GumuskayaMotileLivingBiobotsSelfConstructFromAdultHumanMarkdown0804502707.md",
         "format": "markdown",
         "year": "2022",
@@ -2575,6 +2541,20 @@
         ]
       },
       {
+        "file": "2022PiolopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnatomicalMarkdownOsfio7hxnp.md",
+        "format": "markdown",
+        "year": "2022",
+        "doi": "10.31219/osf.io/7hxnp",
+        "title": "Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, c",
+        "bytes": 62593,
+        "cites": 0,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
+        ]
+      },
+      {
         "file": "2022SperryEnhancersOfHostImmuneToleranceToBacterialInfectionXmlS202200222.md",
         "format": "xml",
         "year": "2022",
@@ -2645,6 +2625,20 @@
         ]
       },
       {
+        "file": "2023MathewsCancerSUniqueBioelectricPropertiesFromCellsToMarkdownV202209003.md",
+        "format": "markdown",
+        "year": "2023",
+        "doi": "10.1016/j.plrev.2022.09.003",
+        "title": "Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distinguishing electrical pro",
+        "bytes": 757,
+        "cites": 0,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "very_short_output"
+        ]
+      },
+      {
         "file": "2024AsefifeyzabadiAProReparativeBioelectronicDeviceForControlledDeliveryMarkdown11wrr13191.md",
         "format": "markdown",
         "year": "2024",
@@ -2656,6 +2650,20 @@
         "grade": "warn",
         "issues": [
           "very_short_output"
+        ]
+      },
+      {
+        "file": "2024KofmanCasesOfUnconventionalInformationFlowAcrossTheMindMarkdownOsfiofqm7r.md",
+        "format": "markdown",
+        "year": "2024",
+        "doi": "10.31219/osf.io/fqm7r",
+        "title": "Cases of Unconventional Information Flow Across the Mind-Body Interface",
+        "bytes": 188575,
+        "cites": 247,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
         ]
       },
       {
@@ -2678,7 +2686,7 @@
         "year": "2024",
         "doi": "10.5281/zenodo.8416764",
         "title": "Requirements for self organization",
-        "bytes": 64637,
+        "bytes": 64465,
         "cites": 0,
         "headings": 1,
         "grade": "warn",
@@ -2716,6 +2724,20 @@
         ]
       },
       {
+        "file": "2025DoctorSelvesAsPerspectivesFromBiologicalLifeToSuperintelligenceMarkdownFios56zuv1.md",
+        "format": "markdown",
+        "year": "2025",
+        "doi": "10.31234/osf.io/s56zu_v1",
+        "title": "Selves as Perspectives: From Biological Life to Superintelligence and a Bodhisattva Project",
+        "bytes": 93391,
+        "cites": 94,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
+        ]
+      },
+      {
         "file": "2025LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndMarkdownY202401034.md",
         "format": "markdown",
         "year": "2025",
@@ -2741,6 +2763,20 @@
         "grade": "warn",
         "issues": [
           "very_short_output"
+        ]
+      },
+      {
+        "file": "2025MorrinArtificialIntelligenceAssociatedDelusionsAndLargeLanguageModelsMarkdownFiocmy7nv6.md",
+        "format": "markdown",
+        "year": "2025",
+        "doi": "10.31234/osf.io/cmy7n_v6",
+        "title": "Artificial intelligence-associated delusions and large language models: risks, mechanisms of delusion co-creation, and s",
+        "bytes": 84617,
+        "cites": 2,
+        "headings": 1,
+        "grade": "warn",
+        "issues": [
+          "few_headings"
         ]
       },
       {
@@ -2884,6 +2920,18 @@
         "issues": []
       },
       {
+        "file": "0000Unknown2009levinerrorsofgeometryregenerationinabroaderperspectiveXmlSpective.md",
+        "format": "xml",
+        "year": "",
+        "doi": "",
+        "title": "2009LevinErrorsOfGeometryRegenerationInABroaderPerspective",
+        "bytes": 18182,
+        "cites": 62,
+        "headings": 5,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "0000Unknown2012levinpmc3430077101002bies201100136XmlS201100136.md",
         "format": "xml",
         "year": "",
@@ -2908,12 +2956,60 @@
         "issues": []
       },
       {
+        "file": "0000Unknown2022piolopezmorphoceuticalsperspectivesfordiscoveryofdrugstargetinganatoMarkdownInganato.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "2022PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnato",
+        "bytes": 61294,
+        "cites": 0,
+        "headings": 4,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000Unknown2024kofmancasesofunconventionalinformationflowacrossthemindMarkdownSthemind.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "2024KofmanCasesOfUnconventionalInformationFlowAcrossTheMind",
+        "bytes": 214480,
+        "cites": 493,
+        "headings": 6,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000Unknown2025doctorselvesasperspectivesfrombiologicallifetosuperintelligenceMarkdownLligence.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "2025DoctorSelvesAsPerspectivesFromBiologicalLifeToSuperintelligence",
+        "bytes": 83157,
+        "cites": 154,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000Unknown2025morrinartificialintelligenceassociateddelusionsandlargelanguagemodMarkdownGuagemod.md",
+        "format": "markdown",
+        "year": "",
+        "doi": "",
+        "title": "2025MorrinArtificialIntelligenceAssociatedDelusionsAndLargeLanguageMod",
+        "bytes": 84577,
+        "cites": 4,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "0000UnknownAttemptingLatexInglatex.md",
         "format": "latex",
         "year": "",
         "doi": "",
         "title": "attempting",
-        "bytes": 39967,
+        "bytes": 39360,
         "cites": 6,
         "headings": 5,
         "grade": "ok",
@@ -3069,7 +3165,7 @@
         "year": "",
         "doi": "",
         "title": "frog",
-        "bytes": 115534,
+        "bytes": 115459,
         "cites": 90,
         "headings": 23,
         "grade": "ok",
@@ -3093,7 +3189,7 @@
         "year": "",
         "doi": "",
         "title": "identified",
-        "bytes": 70742,
+        "bytes": 70642,
         "cites": 49,
         "headings": 29,
         "grade": "ok",
@@ -3120,6 +3216,30 @@
         "bytes": 18615,
         "cites": 83,
         "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000UnknownLinkingAnEarlyBiophysicalProcessToTranscriptionalRegulationXml0128702387.md",
+        "format": "xml",
+        "year": "",
+        "doi": "10.64898/2026.01.28.702387",
+        "title": "Hierarchical Chromatin Rewiring Orchestrates Early Transcriptional Regulation in Mouse Cerebral Cortex Following Focal I",
+        "bytes": 52608,
+        "cites": 96,
+        "headings": 19,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000UnknownMasterRegulatorsOfLargeScaleShapXmlR202110001.md",
+        "format": "xml",
+        "year": "",
+        "doi": "10.1016/j.jdsr.2021.10.001",
+        "title": "Genome-scale actions of master regulators directing skeletal development",
+        "bytes": 92408,
+        "cites": 231,
+        "headings": 14,
         "grade": "ok",
         "issues": []
       },
@@ -3285,7 +3405,7 @@
         "year": "",
         "doi": "",
         "title": "techniques",
-        "bytes": 39247,
+        "bytes": 38814,
         "cites": 112,
         "headings": 12,
         "grade": "ok",
@@ -3316,18 +3436,6 @@
         "issues": []
       },
       {
-        "file": "0000UnknownTheoreticalBiologyPdfLbiology.md",
-        "format": "pdf",
-        "year": "",
-        "doi": "",
-        "title": "Theoretical Biology",
-        "bytes": 682241,
-        "cites": 0,
-        "headings": 19,
-        "grade": "ok",
-        "issues": []
-      },
-      {
         "file": "0000UnknownThePrinciplesOfPsychologyLatexOgylatex.md",
         "format": "latex",
         "year": "",
@@ -3345,9 +3453,21 @@
         "year": "",
         "doi": "",
         "title": "The Problem of Individuality",
-        "bytes": 43692,
+        "bytes": 43436,
         "cites": 48,
         "headings": 9,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "0000UnknownTheoreticalBiologyPdfLbiology.md",
+        "format": "pdf",
+        "year": "",
+        "doi": "",
+        "title": "Theoretical Biology",
+        "bytes": 682241,
+        "cites": 0,
+        "headings": 19,
         "grade": "ok",
         "issues": []
       },
@@ -3477,7 +3597,7 @@
         "year": "1997",
         "doi": "",
         "title": "Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea ",
-        "bytes": 42023,
+        "bytes": 39571,
         "cites": 38,
         "headings": 9,
         "grade": "ok",
@@ -3489,7 +3609,7 @@
         "year": "1997",
         "doi": "",
         "title": "Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea ",
-        "bytes": 42023,
+        "bytes": 39571,
         "cites": 38,
         "headings": 9,
         "grade": "ok",
@@ -3501,7 +3621,7 @@
         "year": "1997",
         "doi": "",
         "title": "Left-right asymmetry in vertebrate embryogenesis",
-        "bytes": 59532,
+        "bytes": 59581,
         "cites": 0,
         "headings": 7,
         "grade": "ok",
@@ -4077,7 +4197,7 @@
         "year": "2005",
         "doi": "",
         "title": "Serotonin transporter function is an early step in left-right patterning in chick and frog embryos",
-        "bytes": 65323,
+        "bytes": 65167,
         "cites": 2,
         "headings": 9,
         "grade": "ok",
@@ -4089,7 +4209,7 @@
         "year": "2005",
         "doi": "",
         "title": "Serotonin transporter function is an early step in left-right patterning in chick and frog embryos",
-        "bytes": 65323,
+        "bytes": 65167,
         "cites": 2,
         "headings": 9,
         "grade": "ok",
@@ -4125,7 +4245,7 @@
         "year": "2005",
         "doi": "10.1016/j.mod.2004.08.006",
         "title": "Left-right asymmetry in embryonic development: a comprehensive review , Mechanisms of Development , 122(1): 3-25",
-        "bytes": 5018331,
+        "bytes": 4981471,
         "cites": 106,
         "headings": 1835,
         "grade": "ok",
@@ -4137,7 +4257,7 @@
         "year": "2005",
         "doi": "",
         "title": "Left-right asymmetry in embryonic development: a comprehensive review , Mechanisms of Development , 122(1): 3-25",
-        "bytes": 5018306,
+        "bytes": 4981446,
         "cites": 106,
         "headings": 1835,
         "grade": "ok",
@@ -4168,6 +4288,18 @@
         "issues": []
       },
       {
+        "file": "2005QiuLocalizationAndLossOfFunctionImplicatesCiliaryProteinsPdf2dvdy20509.md",
+        "format": "pdf",
+        "year": "2005",
+        "doi": "10.1002/dvdy.20509",
+        "title": "Localization and loss‐of‐function implicates ciliary proteins in early, cytoplasmic roles in left‐right asymmetry",
+        "bytes": 76776,
+        "cites": 83,
+        "headings": 7,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2005QiuLocalizationAndLossOfFunctionImplicatesCiliaryProteinsPdfProtein.md",
         "format": "pdf",
         "year": "2005",
@@ -4185,7 +4317,7 @@
         "year": "2005",
         "doi": "",
         "title": "Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry",
-        "bytes": 76749,
+        "bytes": 76745,
         "cites": 83,
         "headings": 7,
         "grade": "ok",
@@ -4304,8 +4436,8 @@
         "format": "pdf",
         "year": "2006",
         "doi": "",
-        "title": "\\\\\\\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\\\\",
-        "bytes": 63997,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of l",
+        "bytes": 64027,
         "cites": 20,
         "headings": 7,
         "grade": "ok",
@@ -4377,9 +4509,9 @@
         "year": "2007",
         "doi": "",
         "title": "What lies at the interface of regenerative medicine and developmental biology? Development",
-        "bytes": 42035,
-        "cites": 48,
-        "headings": 11,
+        "bytes": 44893,
+        "cites": 92,
+        "headings": 12,
         "grade": "ok",
         "issues": []
       },
@@ -4389,9 +4521,9 @@
         "year": "2007",
         "doi": "",
         "title": "Gap junctional communication in morphogenesis , Progress in Biophysics and Molecular Biology , 94(1-2): 186-206",
-        "bytes": 128458,
-        "cites": 150,
-        "headings": 10,
+        "bytes": 137340,
+        "cites": 288,
+        "headings": 11,
         "grade": "ok",
         "issues": []
       },
@@ -4472,8 +4604,8 @@
         "format": "markdown",
         "year": "2008",
         "doi": "",
-        "title": "\\\\\\\"H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determination of l",
-        "bytes": 3648,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"H,K-ATPase protein localization and Kir4.1 function reveal concordance of three axes during early determi",
+        "bytes": 3682,
         "cites": 0,
         "headings": 8,
         "grade": "ok",
@@ -4593,7 +4725,7 @@
         "year": "2008",
         "doi": "10.1101/pdb.prot5055",
         "title": "Live Imaging of Planarian Membrane Potential Using DiBAC 4 (3)",
-        "bytes": 21377,
+        "bytes": 21285,
         "cites": 14,
         "headings": 9,
         "grade": "ok",
@@ -4617,7 +4749,7 @@
         "year": "2008",
         "doi": "",
         "title": "Live imaging of planarian membrane potential using DiBAC4(3) , Cold Spring Harbor Protocols , 3(10): pdb.prot5055",
-        "bytes": 21459,
+        "bytes": 21367,
         "cites": 14,
         "headings": 9,
         "grade": "ok",
@@ -4720,6 +4852,18 @@
         "issues": []
       },
       {
+        "file": "2009AwMolecularMechanismsEstablishingConsistentLeftRightAsymmetryDuringPdf1576744002.md",
+        "format": "pdf",
+        "year": "2009",
+        "doi": "10.1017/cbo9780511576744.002",
+        "title": "Molecular mechanisms establishing consistent left-right asymmetry during vertebrate embryogenesis",
+        "bytes": 59766,
+        "cites": 0,
+        "headings": 7,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2009BlackistonBioelectricControlsOfCellProliferationIonChannelsMembraneMarkdown1cc8219888.md",
         "format": "markdown",
         "year": "2009",
@@ -4740,6 +4884,18 @@
         "bytes": 111501,
         "cites": 0,
         "headings": 20,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2009LevinErrorsOfGeometryRegenerationInABroaderPerspectiveXmlB200905006.md",
+        "format": "xml",
+        "year": "2009",
+        "doi": "10.1016/j.semcdb.2009.05.006",
+        "title": "Errors of Geometry: regeneration in a broader perspective",
+        "bytes": 18212,
+        "cites": 62,
+        "headings": 5,
         "grade": "ok",
         "issues": []
       },
@@ -4821,7 +4977,7 @@
         "year": "2010",
         "doi": "10.1371/journal.pone.0014370",
         "title": "A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model orga",
-        "bytes": 134934,
+        "bytes": 128436,
         "cites": 30,
         "headings": 12,
         "grade": "ok",
@@ -5049,7 +5205,7 @@
         "year": "2011",
         "doi": "10.2217/rme.11.69",
         "title": "The wisdom of the body: future techniques and approaches to morphogenetic fields in regenerative medicine",
-        "bytes": 23722,
+        "bytes": 23716,
         "cites": 2,
         "headings": 4,
         "grade": "ok",
@@ -5109,7 +5265,7 @@
         "year": "2011",
         "doi": "10.1371/journal.pone.0023306",
         "title": "Low frequency vibrations disrupt left-right patterning in the Xenopus embryo , PLoS One , 6(8): e23306",
-        "bytes": 91420,
+        "bytes": 87982,
         "cites": 24,
         "headings": 17,
         "grade": "ok",
@@ -5180,8 +5336,8 @@
         "format": "markdown",
         "year": "2012",
         "doi": "",
-        "title": "\\\\\\\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\\\\\\", Cold Spring Harbor Protocols , 2012(4):",
-        "bytes": 16613,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\\\\\\\\\\\\\\\\\\\\\\\\\\", Cold Spring Harbor ",
+        "bytes": 16643,
         "cites": 25,
         "headings": 12,
         "grade": "ok",
@@ -5205,9 +5361,9 @@
         "year": "2012",
         "doi": "",
         "title": "Photoconversion for Tracking the Dynamics of Cell Movement in Xenopus laevis Embryos",
-        "bytes": 20718,
-        "cites": 9,
-        "headings": 9,
+        "bytes": 21130,
+        "cites": 15,
+        "headings": 10,
         "grade": "ok",
         "issues": []
       },
@@ -5289,7 +5445,7 @@
         "year": "2012",
         "doi": "10.1371/journal.pcbi.1002481",
         "title": "Modeling planarian regeneration: a primer for reverse-engineering the worm , PLoS Computational Biology , 8(4): e1002481",
-        "bytes": 86184,
+        "bytes": 81524,
         "cites": 12,
         "headings": 11,
         "grade": "ok",
@@ -5324,8 +5480,8 @@
         "format": "markdown",
         "year": "2012",
         "doi": "",
-        "title": "\\\\\\\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\\\\\\", Development , 139(2): 313-",
-        "bytes": 83233,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\\\\\\\\\\\\\\\\\\\\\\\\\\", Develo",
+        "bytes": 83293,
         "cites": 175,
         "headings": 20,
         "grade": "ok",
@@ -5361,7 +5517,7 @@
         "year": "2012",
         "doi": "10.1371/journal.pone.0051473",
         "title": "Low frequency vibrations induce malformations in two aquatic species in a frequency-, waveform-, and direction-specific ",
-        "bytes": 59970,
+        "bytes": 58395,
         "cites": 16,
         "headings": 15,
         "grade": "ok",
@@ -5685,7 +5841,7 @@
         "year": "2013",
         "doi": "",
         "title": "Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells",
-        "bytes": 87752,
+        "bytes": 87488,
         "cites": 0,
         "headings": 15,
         "grade": "ok",
@@ -5697,7 +5853,7 @@
         "year": "2013",
         "doi": "",
         "title": "Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells",
-        "bytes": 87752,
+        "bytes": 87488,
         "cites": 0,
         "headings": 15,
         "grade": "ok",
@@ -5709,7 +5865,7 @@
         "year": "2013",
         "doi": "10.4161/cib.22595",
         "title": "Cracking the bioelectric code: probing endogenous ionic controls of pattern formation , Communicative & Integrative Biol",
-        "bytes": 40801,
+        "bytes": 40573,
         "cites": 116,
         "headings": 15,
         "grade": "ok",
@@ -6045,7 +6201,7 @@
         "year": "2015",
         "doi": "10.1371/journal.pone.0118091",
         "title": "On a model of pattern recognition based on cell memory , PLoS One , 10(2): e0118091",
-        "bytes": 52557,
+        "bytes": 50470,
         "cites": 44,
         "headings": 9,
         "grade": "ok",
@@ -6105,14 +6261,14 @@
         "year": "2015",
         "doi": "10.3389/fphys.2014.00519/abstract",
         "title": "Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos",
-        "bytes": 139197,
+        "bytes": 133426,
         "cites": 267,
         "headings": 22,
         "grade": "ok",
         "issues": []
       },
       {
-        "file": "2015EmmonsbellGapJunctionalBlockadeStochasticallyInducesDifferentSpeciesSpecificXmlErentspe.md",
+        "file": "2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpeciesSpecificXmlRentSpe.md",
         "format": "xml",
         "year": "2015",
         "doi": "",
@@ -6124,7 +6280,19 @@
         "issues": []
       },
       {
-        "file": "2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpeciesSpecificXmlRentSpe.md",
+        "file": "2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpeciesXmlDup.md",
+        "format": "xml",
+        "year": "",
+        "doi": "",
+        "title": "Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girard",
+        "bytes": 150780,
+        "cites": 441,
+        "headings": 38,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2015EmmonsbellGapJunctionalBlockadeStochasticallyInducesDifferentSpeciesSpecificXmlErentspe.md",
         "format": "xml",
         "year": "2015",
         "doi": "",
@@ -6165,7 +6333,7 @@
         "year": "2015",
         "doi": "10.1186/s12976-015-0019-9",
         "title": "Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells",
-        "bytes": 63023,
+        "bytes": 60173,
         "cites": 209,
         "headings": 26,
         "grade": "ok",
@@ -6177,7 +6345,7 @@
         "year": "2015",
         "doi": "",
         "title": "Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells",
-        "bytes": 62998,
+        "bytes": 60148,
         "cites": 209,
         "headings": 26,
         "grade": "ok",
@@ -6213,7 +6381,7 @@
         "year": "2015",
         "doi": "10.1371/journal.pcbi.1004295",
         "title": "Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers plana",
-        "bytes": 106007,
+        "bytes": 100352,
         "cites": 48,
         "headings": 18,
         "grade": "ok",
@@ -6309,7 +6477,7 @@
         "year": "2015",
         "doi": "",
         "title": "Comparison of the depolarization response of human mesenchymal stem cells from different donors , Scientific Reports , 5",
-        "bytes": 75664,
+        "bytes": 73769,
         "cites": 4,
         "headings": 18,
         "grade": "ok",
@@ -6441,8 +6609,8 @@
         "year": "2016",
         "doi": "10.1002/reg2.54/abstract",
         "title": "Physiological controls of large‐scale patterning in planarian regeneration: a molecular and computational perspective on",
-        "bytes": 221401,
-        "cites": 659,
+        "bytes": 165959,
+        "cites": 660,
         "headings": 22,
         "grade": "ok",
         "issues": []
@@ -6465,7 +6633,7 @@
         "year": "2016",
         "doi": "",
         "title": "A Tunable Silk Hydrogel Device for Studying Limb Regeneration in Adult Xenopus laevis , PLoS One , 11(6): e0155618",
-        "bytes": 87260,
+        "bytes": 84660,
         "cites": 28,
         "headings": 14,
         "grade": "ok",
@@ -6477,7 +6645,7 @@
         "year": "2016",
         "doi": "",
         "title": "A Tunable Silk Hydrogel Device for Studying Limb Regeneration in Adult Xenopus laevis , PLoS One , 11(6): e0155618",
-        "bytes": 87260,
+        "bytes": 84660,
         "cites": 28,
         "headings": 14,
         "grade": "ok",
@@ -6501,7 +6669,7 @@
         "year": "2016",
         "doi": "",
         "title": "Bioelectric modulation of macrophage polarization , Scientific Reports , 6: 21044",
-        "bytes": 61862,
+        "bytes": 60096,
         "cites": 4,
         "headings": 23,
         "grade": "ok",
@@ -6584,8 +6752,8 @@
         "format": "markdown",
         "year": "2016",
         "doi": "",
-        "title": "From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left–right patterning",
-        "bytes": 114290,
+        "title": "From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning , Philoso",
+        "bytes": 114434,
         "cites": 8,
         "headings": 24,
         "grade": "ok",
@@ -6712,6 +6880,18 @@
         "issues": []
       },
       {
+        "file": "2016SullivanNeurotransmitterSignalingPathwaysRequiredForNormalDevelopmentInXml67abstract.md",
+        "format": "",
+        "year": "",
+        "doi": "",
+        "title": "",
+        "bytes": 105388,
+        "cites": 0,
+        "headings": 9,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2016SullivanPhysiologicalInputsRegulateSpeciesSpecificAnatomyDuringEmbryogenesisMarkdown0161192733.md",
         "format": "markdown",
         "year": "2016",
@@ -6729,7 +6909,7 @@
         "year": "2016",
         "doi": "",
         "title": "Towards a physarum learning chip , Scientific Reports , 6: 19948",
-        "bytes": 67813,
+        "bytes": 66568,
         "cites": 13,
         "headings": 16,
         "grade": "ok",
@@ -6741,7 +6921,7 @@
         "year": "2016",
         "doi": "",
         "title": "Towards a physarum learning chip , Scientific Reports , 6: 19948",
-        "bytes": 67813,
+        "bytes": 66568,
         "cites": 13,
         "headings": 16,
         "grade": "ok",
@@ -6753,7 +6933,7 @@
         "year": "2017",
         "doi": "",
         "title": "Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate mode",
-        "bytes": 68794,
+        "bytes": 67653,
         "cites": 16,
         "headings": 21,
         "grade": "ok",
@@ -6764,8 +6944,8 @@
         "format": "markdown",
         "year": "2017",
         "doi": "",
-        "title": "\\\\\\\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate ",
-        "bytes": 68804,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a v",
+        "bytes": 68834,
         "cites": 16,
         "headings": 21,
         "grade": "ok",
@@ -6792,6 +6972,18 @@
         "bytes": 57080,
         "cites": 0,
         "headings": 15,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2017DeAComputationalModelOfPlanarianRegenerationMarkdown0161185521.md",
+        "format": "markdown",
+        "year": "2017",
+        "doi": "10.1080/17445760.2016.1185521",
+        "title": "Planarian Regeneration as a Model of Anatomical Homeostasis: Recent Progress in Biophysical and Computational Approaches",
+        "bytes": 140883,
+        "cites": 0,
+        "headings": 22,
         "grade": "ok",
         "issues": []
       },
@@ -6909,7 +7101,7 @@
         "year": "2017",
         "doi": "",
         "title": "Discovering novel phenotypes with automatically inferred dynamic models: partial melanocyte conversion in Xenopus , Scie",
-        "bytes": 53144,
+        "bytes": 52280,
         "cites": 13,
         "headings": 19,
         "grade": "ok",
@@ -6921,7 +7113,7 @@
         "year": "2017",
         "doi": "",
         "title": "Discovering novel phenotypes with automatically inferred dynamic models: partial melanocyte conversion in Xenopus , Scie",
-        "bytes": 53144,
+        "bytes": 52280,
         "cites": 13,
         "headings": 19,
         "grade": "ok",
@@ -6969,7 +7161,7 @@
         "year": "2017",
         "doi": "10.1088/2057-1739/aa8548",
         "title": "Cancer as a Disorder of Patterning Information: computational and biophysical perspectives on the cancer problem , Conve",
-        "bytes": 94264,
+        "bytes": 94156,
         "cites": 0,
         "headings": 25,
         "grade": "ok",
@@ -7005,7 +7197,7 @@
         "year": "2017",
         "doi": "",
         "title": "Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis , npj Regenerative Med",
-        "bytes": 109016,
+        "bytes": 105889,
         "cites": 13,
         "headings": 28,
         "grade": "ok",
@@ -7017,7 +7209,7 @@
         "year": "2017",
         "doi": "",
         "title": "Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis , npj Regenerative Med",
-        "bytes": 109016,
+        "bytes": 105889,
         "cites": 13,
         "headings": 28,
         "grade": "ok",
@@ -7125,7 +7317,7 @@
         "year": "2018",
         "doi": "10.1162/isal_a_00066",
         "title": "From Physics to Pattern: Uncovering Pattern Formation in Tissue Electrophysiology",
-        "bytes": 42569,
+        "bytes": 41943,
         "cites": 2,
         "headings": 9,
         "grade": "ok",
@@ -7137,9 +7329,9 @@
         "year": "2018",
         "doi": "",
         "title": "Cross-limb Communication During Xenopus Hind-limb Regenerative Response: Non-Local Bioelectric Injury Signals",
-        "bytes": 61455,
-        "cites": 137,
-        "headings": 13,
+        "bytes": 67645,
+        "cites": 235,
+        "headings": 14,
         "grade": "ok",
         "issues": []
       },
@@ -7148,8 +7340,8 @@
         "format": "xml",
         "year": "2018",
         "doi": "10.1021/acsomega.8b01451",
-        "title": "\\\\\\\\\\\\\\\"Ivermectin Promotes Peripheral Nerve Regeneration",
-        "bytes": 52793,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"Ivermectin Promotes Peripheral Nerve Regeneration",
+        "bytes": 52808,
         "cites": 91,
         "headings": 32,
         "grade": "ok",
@@ -7160,8 +7352,8 @@
         "format": "xml",
         "year": "2018",
         "doi": "",
-        "title": "\\\\\"Ivermectin Promotes Peripheral Nerve Regeneration",
-        "bytes": 52762,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\"Ivermectin Promotes Peripheral Nerve Regeneration",
+        "bytes": 52777,
         "cites": 91,
         "headings": 32,
         "grade": "ok",
@@ -7245,7 +7437,7 @@
         "year": "2018",
         "doi": "10.1371/journal.pgen.1007642",
         "title": "Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations , PLoS Genetics , 14(9): 1007642",
-        "bytes": 122268,
+        "bytes": 118364,
         "cites": 62,
         "headings": 37,
         "grade": "ok",
@@ -7293,7 +7485,7 @@
         "year": "2018",
         "doi": "10.1063/1.5038337",
         "title": "Perspective: The promise of multi-cellular engineered living systems",
-        "bytes": 103323,
+        "bytes": 103254,
         "cites": 10,
         "headings": 16,
         "grade": "ok",
@@ -7377,7 +7569,19 @@
         "year": "2018",
         "doi": "",
         "title": "Avian models and the study of invariant asymmetry: how the chicken and the egg taught us to tell right from left",
-        "bytes": 100060,
+        "bytes": 98320,
+        "cites": 93,
+        "headings": 6,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2018MonsoroburqAvianModelsAndTheStudyOfInvariantAsymmetryPdfSymmetry.md",
+        "format": "pdf",
+        "year": "2018",
+        "doi": "",
+        "title": "Avian models and the study of invariant asymmetry: how the chicken and the egg taught us to tell right from left",
+        "bytes": 98331,
         "cites": 93,
         "headings": 6,
         "grade": "ok",
@@ -7389,7 +7593,7 @@
         "year": "2018",
         "doi": "10.3389/frobt.2018.00060/abstract",
         "title": "Inform: Efficient Information-Theoretic Analysis of Collective Behaviors",
-        "bytes": 96990,
+        "bytes": 94505,
         "cites": 126,
         "headings": 26,
         "grade": "ok",
@@ -7424,8 +7628,8 @@
         "format": "markdown",
         "year": "2018",
         "doi": "",
-        "title": "\\\\\\\"HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns,\\\\\\\" Nature Communications , 9(1): 998",
-        "bytes": 106088,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns,\\\\\\\\\\\\\\\\\\\\\\\\\\\" Nature Communicatio",
+        "bytes": 103331,
         "cites": 22,
         "headings": 18,
         "grade": "ok",
@@ -7437,7 +7641,7 @@
         "year": "2018",
         "doi": "",
         "title": "HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns",
-        "bytes": 106006,
+        "bytes": 103219,
         "cites": 22,
         "headings": 18,
         "grade": "ok",
@@ -7461,7 +7665,7 @@
         "year": "2018",
         "doi": "",
         "title": "Slime mould: the fundamental mechanisms of biological cognition",
-        "bytes": 126566,
+        "bytes": 124909,
         "cites": 525,
         "headings": 21,
         "grade": "ok",
@@ -7473,7 +7677,7 @@
         "year": "2018",
         "doi": "",
         "title": "Slime mould: the fundamental mechanisms of biological cognition",
-        "bytes": 126566,
+        "bytes": 124909,
         "cites": 525,
         "headings": 21,
         "grade": "ok",
@@ -7641,7 +7845,7 @@
         "year": "",
         "doi": "",
         "title": "",
-        "bytes": 88445,
+        "bytes": 88140,
         "cites": 0,
         "headings": 10,
         "grade": "ok",
@@ -7653,14 +7857,14 @@
         "year": "",
         "doi": "",
         "title": "",
-        "bytes": 88444,
+        "bytes": 88139,
         "cites": 0,
         "headings": 10,
         "grade": "ok",
         "issues": []
       },
       {
-        "file": "2019EmmonsbellRegenerativeAdaptationToElectrochemicalPerturbationInPlanariaAXmlAtioninp.md",
+        "file": "2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInPlanariaAXmlIonInP.md",
         "format": "xml",
         "year": "2019",
         "doi": "",
@@ -7672,7 +7876,7 @@
         "issues": []
       },
       {
-        "file": "2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInPlanariaAXmlIonInP.md",
+        "file": "2019EmmonsbellRegenerativeAdaptationToElectrochemicalPerturbationInPlanariaAXmlAtioninp.md",
         "format": "xml",
         "year": "2019",
         "doi": "",
@@ -7736,8 +7940,8 @@
         "format": "pdf",
         "year": "2019",
         "doi": "",
-        "title": "\\\\\\\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological S",
-        "bytes": 83498,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\\\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Bi",
+        "bytes": 83528,
         "cites": 0,
         "headings": 3,
         "grade": "ok",
@@ -7749,7 +7953,7 @@
         "year": "2019",
         "doi": "10.1101/842948",
         "title": "von Willebrand factor D and EGF domains is an evolutionarily conserved and required feature of blastemas capable of mult",
-        "bytes": 68039,
+        "bytes": 67895,
         "cites": 125,
         "headings": 26,
         "grade": "ok",
@@ -7833,7 +8037,7 @@
         "year": "2019",
         "doi": "10.3389/fpsyg.2019.02688/abstract",
         "title": "The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition",
-        "bytes": 277423,
+        "bytes": 268307,
         "cites": 290,
         "headings": 21,
         "grade": "ok",
@@ -7845,7 +8049,7 @@
         "year": "2019",
         "doi": "",
         "title": "Modeling somatic computation with non-neural bioelectric networks , Scientific Reports , 9: 18612",
-        "bytes": 140078,
+        "bytes": 136812,
         "cites": 257,
         "headings": 25,
         "grade": "ok",
@@ -7857,7 +8061,7 @@
         "year": "2019",
         "doi": "",
         "title": "Modeling somatic computation with non-neural bioelectric networks , Scientific Reports , 9: 18612",
-        "bytes": 140078,
+        "bytes": 136812,
         "cites": 257,
         "headings": 25,
         "grade": "ok",
@@ -7912,12 +8116,24 @@
         "issues": []
       },
       {
+        "file": "2019PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomesInMarkdownTb20190765.md",
+        "format": "markdown",
+        "year": "2019",
+        "doi": "10.1098/rstb.2019.0765",
+        "title": "Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration",
+        "bytes": 82488,
+        "cites": 2,
+        "headings": 19,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2019PietakNeuralControlOfBodyPlanAxisInRegeneratingMarkdownCbi1006904.md",
         "format": "markdown",
         "year": "2019",
         "doi": "10.1371/journal.pcbi.1006904",
         "title": "Neural control of body-plan axis in regenerating planaria , PLOS Computational Biology , 15(4): e1006904",
-        "bytes": 140549,
+        "bytes": 134707,
         "cites": 58,
         "headings": 33,
         "grade": "ok",
@@ -7929,7 +8145,7 @@
         "year": "2019",
         "doi": "",
         "title": "A flow through device for simultaneous dielectrophoretic cell trapping and AC electroporation , Scientific Reports , 9: ",
-        "bytes": 62186,
+        "bytes": 60917,
         "cites": 25,
         "headings": 18,
         "grade": "ok",
@@ -7941,7 +8157,7 @@
         "year": "2019",
         "doi": "",
         "title": "A flow through device for simultaneous dielectrophoretic cell trapping and AC electroporation , Scientific Reports , 9: ",
-        "bytes": 62186,
+        "bytes": 60917,
         "cites": 25,
         "headings": 18,
         "grade": "ok",
@@ -8001,7 +8217,7 @@
         "year": "2020",
         "doi": "10.1371/journal.pone.0227230",
         "title": "Optogenetically induced cellular habituation in non-neuronal cells , PLOS One , 15(1): e0227230",
-        "bytes": 52170,
+        "bytes": 51213,
         "cites": 28,
         "headings": 14,
         "grade": "ok",
@@ -8013,7 +8229,7 @@
         "year": "2020",
         "doi": "10.1101/336461",
         "title": "Turing-like patterns can arise from purely bioelectric mechanisms",
-        "bytes": 38836,
+        "bytes": 38532,
         "cites": 40,
         "headings": 8,
         "grade": "ok",
@@ -8049,7 +8265,7 @@
         "year": "2020",
         "doi": "10.1103/PhysRevE.102.052412",
         "title": "Community effects allow bioelectrical reprogramming of cell membrane potentials in multicellular aggregates: Model simul",
-        "bytes": 4120,
+        "bytes": 3895,
         "cites": 2,
         "headings": 9,
         "grade": "ok",
@@ -8176,6 +8392,18 @@
         "issues": []
       },
       {
+        "file": "2020HazanBindsnetAFrameworkForSpikingNeuronalSimulationMediumPdfOsfioh5c32.md",
+        "format": "pdf",
+        "year": "2020",
+        "doi": "10.31219/osf.io/h5c32",
+        "title": "BindsNET – A Framework for Spiking Neuronal Simulation , Medium URL",
+        "bytes": 8308,
+        "cites": 0,
+        "headings": 2,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2020HealyPostSsriSexualDysfunctionABioelectricMechanismBioelectricityMarkdownOe20190010.md",
         "format": "markdown",
         "year": "2020",
@@ -8193,9 +8421,9 @@
         "year": "2020",
         "doi": "",
         "title": "An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity , npj Regenerative Medic",
-        "bytes": 127411,
-        "cites": 13,
-        "headings": 19,
+        "bytes": 124872,
+        "cites": 19,
+        "headings": 20,
         "grade": "ok",
         "issues": []
       },
@@ -8205,7 +8433,7 @@
         "year": "2020",
         "doi": "10.1080/19420889.2020.1802914",
         "title": "Emergence of informative higher scales in biological systems: a computational toolkit for optimal prediction and control",
-        "bytes": 75319,
+        "bytes": 62849,
         "cites": 169,
         "headings": 13,
         "grade": "ok",
@@ -8217,7 +8445,7 @@
         "year": "2020",
         "doi": "",
         "title": "Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants , Scientific R",
-        "bytes": 94809,
+        "bytes": 92697,
         "cites": 169,
         "headings": 27,
         "grade": "ok",
@@ -8228,8 +8456,8 @@
         "format": "markdown",
         "year": "2020",
         "doi": "",
-        "title": "\\\\\\\"Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants,\\\\\\\" Scien",
-        "bytes": 94819,
+        "title": "\\\\\\\\\\\\\\\\\\\\\\\\\"Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants,\\",
+        "bytes": 92735,
         "cites": 169,
         "headings": 27,
         "grade": "ok",
@@ -8241,7 +8469,7 @@
         "year": "2020",
         "doi": "10.1063/5.0013867",
         "title": "Bioelectronic control of chloride ions and concentration with Ag/AgCl contacts",
-        "bytes": 27510,
+        "bytes": 27294,
         "cites": 0,
         "headings": 9,
         "grade": "ok",
@@ -8325,7 +8553,7 @@
         "year": "2020",
         "doi": "10.1111/ede.12332",
         "title": "von Willebrand factor D and EGF domains is an evolutionarily conserved and required feature of blastemas capable of mult",
-        "bytes": 66765,
+        "bytes": 66393,
         "cites": 129,
         "headings": 26,
         "grade": "ok",
@@ -8397,8 +8625,8 @@
         "year": "2020",
         "doi": "10.1007/s13752-020-00341-y",
         "title": "Revisiting Burr and Northrop's 'The Electro-Dynamic Theory of Life' , Biological Theory , 15: rr83-90",
-        "bytes": 56532,
-        "cites": 122,
+        "bytes": 55124,
+        "cites": 121,
         "headings": 4,
         "grade": "ok",
         "issues": []
@@ -8445,9 +8673,9 @@
         "year": "2020",
         "doi": "10.3389/fncel.2020.00136/full",
         "title": "HCN2 Channel-Induced Rescue of Brain Teratogenesis via Local and Long-Range Bioelectric Repair",
-        "bytes": 131818,
-        "cites": 150,
-        "headings": 22,
+        "bytes": 132520,
+        "cites": 238,
+        "headings": 23,
         "grade": "ok",
         "issues": []
       },
@@ -8481,7 +8709,7 @@
         "year": "2020",
         "doi": "10.1002/aisy.202000140",
         "title": "Machine Learning-Driven Bioelectronics for Closed-Loop Control of Cells , Advanced Intelligent Systems , 2(12): 2000140",
-        "bytes": 101419,
+        "bytes": 101297,
         "cites": 240,
         "headings": 36,
         "grade": "ok",
@@ -8493,7 +8721,7 @@
         "year": "2020",
         "doi": "",
         "title": "Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration",
-        "bytes": 112249,
+        "bytes": 112117,
         "cites": 197,
         "headings": 50,
         "grade": "ok",
@@ -8505,7 +8733,7 @@
         "year": "2020",
         "doi": "",
         "title": "Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration",
-        "bytes": 112249,
+        "bytes": 112117,
         "cites": 197,
         "headings": 50,
         "grade": "ok",
@@ -8577,7 +8805,7 @@
         "year": "2021",
         "doi": "",
         "title": "Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptio",
-        "bytes": 89164,
+        "bytes": 89171,
         "cites": 253,
         "headings": 26,
         "grade": "ok",
@@ -8601,7 +8829,7 @@
         "year": "2021",
         "doi": "10.3389/fevo.2021.650726/full",
         "title": "Living Things Are Not (20th Century) Machines: Updating Mechanism Metaphors in Light of the Modern Science of Machine Be",
-        "bytes": 152778,
+        "bytes": 147222,
         "cites": 284,
         "headings": 21,
         "grade": "ok",
@@ -8805,7 +9033,7 @@
         "year": "2021",
         "doi": "",
         "title": "Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer",
-        "bytes": 166295,
+        "bytes": 157606,
         "cites": 256,
         "headings": 13,
         "grade": "ok",
@@ -8829,7 +9057,7 @@
         "year": "2021",
         "doi": "10.31234/osf.io/t6e8p",
         "title": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Min",
-        "bytes": 390737,
+        "bytes": 372229,
         "cites": 287,
         "headings": 23,
         "grade": "ok",
@@ -8865,14 +9093,14 @@
         "year": "2021",
         "doi": "10.3389/fcell.2021.739024/",
         "title": "Beyond Neurons: Long Distance Communication in Development and Cancer , Frontiers in Cell and Developmental Biology , 9:",
-        "bytes": 124364,
-        "cites": 150,
-        "headings": 17,
+        "bytes": 124723,
+        "cites": 246,
+        "headings": 18,
         "grade": "ok",
         "issues": []
       },
       {
-        "file": "2021MinhthaiAComprehensiveConceptualAndComputationalDynamicsFrameworkForMarkdownCsframew.md",
+        "file": "2021MinhThaiAComprehensiveConceptualAndComputationalDynamicsFrameworkForMarkdownSFramew.md",
         "format": "markdown",
         "year": "2021",
         "doi": "",
@@ -8884,7 +9112,7 @@
         "issues": []
       },
       {
-        "file": "2021MinhThaiAComprehensiveConceptualAndComputationalDynamicsFrameworkForMarkdownSFramew.md",
+        "file": "2021MinhthaiAComprehensiveConceptualAndComputationalDynamicsFrameworkForMarkdownCsframew.md",
         "format": "markdown",
         "year": "2021",
         "doi": "",
@@ -8912,10 +9140,10 @@
         "format": "markdown",
         "year": "2021",
         "doi": "10.1098/rstb.2019.0765",
-        "title": "Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Philosoph",
-        "bytes": 82604,
-        "cites": 4,
-        "headings": 20,
+        "title": "Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration",
+        "bytes": 82486,
+        "cites": 2,
+        "headings": 19,
         "grade": "ok",
         "issues": []
       },
@@ -8996,8 +9224,8 @@
         "format": "markdown",
         "year": "2021",
         "doi": "",
-        "title": "New Clues about the Origins of Biological Intelligence , Scientific American , December 2021",
-        "bytes": 30358,
+        "title": "New Clues about the Origins of Biological Intelligence , Scientific American , December 2021 URL Levin, M. , and Dennett",
+        "bytes": 30420,
         "cites": 0,
         "headings": 6,
         "grade": "ok",
@@ -9064,12 +9292,24 @@
         "issues": []
       },
       {
+        "file": "2022CiaunicaTheBrainIsNotMentalCouplingNeuronalAndPdfOsfiofgcy5.md",
+        "format": "pdf",
+        "year": "2022",
+        "doi": "10.31234/osf.io/fgcy5",
+        "title": "The Brain is not Mental! Coupling Neuronal and Immune Cellular Processing in Human Organisms",
+        "bytes": 67387,
+        "cites": 102,
+        "headings": 5,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2022DechirajuOnChipOnDemandDeliveryOfKForMarkdown6350129134.md",
         "format": "markdown",
         "year": "2022",
         "doi": "10.1063/5.0129134",
         "title": "On-chip on-demand delivery of K + for in vitro bioelectronics Open Access",
-        "bytes": 32857,
+        "bytes": 32725,
         "cites": 0,
         "headings": 7,
         "grade": "ok",
@@ -9129,7 +9369,7 @@
         "year": "2022",
         "doi": "",
         "title": "Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments",
-        "bytes": 182534,
+        "bytes": 182466,
         "cites": 536,
         "headings": 31,
         "grade": "ok",
@@ -9141,7 +9381,7 @@
         "year": "2022",
         "doi": "10.31234/osf.io/87nzu",
         "title": "Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments",
-        "bytes": 163752,
+        "bytes": 163684,
         "cites": 2,
         "headings": 30,
         "grade": "ok",
@@ -9184,12 +9424,24 @@
         "issues": []
       },
       {
+        "file": "2022FieldsRegulativeDevelopmentAsAModelForOriginOfPdfOsfiordt7f.md",
+        "format": "pdf",
+        "year": "2022",
+        "doi": "10.31234/osf.io/rdt7f",
+        "title": "Regulative development as a model for origin of life and artificial life studies",
+        "bytes": 93299,
+        "cites": 105,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2022FieldsTheFreeEnergyPrincipleInducesNeuromorphicDevelopmentNeuromorphicLatex4386aca7de.md",
         "format": "latex",
         "year": "2022",
         "doi": "10.1088/2634-4386/aca7de",
         "title": "The Free Energy Principle induces neuromorphic development , Neuromorphic Computing and Engineering , 2: 042002",
-        "bytes": 117661,
+        "bytes": 116687,
         "cites": 449,
         "headings": 18,
         "grade": "ok",
@@ -9201,7 +9453,7 @@
         "year": "2022",
         "doi": "10.1089/bioe.2021.0036",
         "title": "A Computational Approach to Explaining Bioelectrically Induced Persistent, Stochastic Changes of Axial Polarity in Plana",
-        "bytes": 76607,
+        "bytes": 76574,
         "cites": 0,
         "headings": 13,
         "grade": "ok",
@@ -9261,7 +9513,7 @@
         "year": "2022",
         "doi": "",
         "title": "Metacognition as a Consequence of Competing Evolutionary Time Scales",
-        "bytes": 135249,
+        "bytes": 135181,
         "cites": 382,
         "headings": 28,
         "grade": "ok",
@@ -9273,7 +9525,7 @@
         "year": "2022",
         "doi": "",
         "title": "Metacognition as a Consequence of Competing Evolutionary Time Scales",
-        "bytes": 135249,
+        "bytes": 135181,
         "cites": 382,
         "headings": 28,
         "grade": "ok",
@@ -9288,6 +9540,18 @@
         "bytes": 7979,
         "cites": 0,
         "headings": 2,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2022LevinCollectiveIntelligenceOfMorphogenesisAsATeleonomicProcessPdfOsfiohqc9b.md",
+        "format": "pdf",
+        "year": "2022",
+        "doi": "10.31234/osf.io/hqc9b",
+        "title": "Collective Intelligence of Morphogenesis as a Teleonomic Process",
+        "bytes": 91025,
+        "cites": 154,
+        "headings": 6,
         "grade": "ok",
         "issues": []
       },
@@ -9309,7 +9573,7 @@
         "year": "2022",
         "doi": "",
         "title": "Generalizing frameworks for sentience beyond natural species , Animal Sentience , 7(32): 15",
-        "bytes": 17532,
+        "bytes": 17248,
         "cites": 8,
         "headings": 3,
         "grade": "ok",
@@ -9321,7 +9585,7 @@
         "year": "2022",
         "doi": "10.3389/fnsys.2022.768201/full",
         "title": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Min",
-        "bytes": 380842,
+        "bytes": 367554,
         "cites": 287,
         "headings": 23,
         "grade": "ok",
@@ -9429,8 +9693,8 @@
         "year": "2022",
         "doi": "10.1126/sciadv.abj2164",
         "title": "Acute multidrug delivery via a wearable bioreactor facilitates long-term limb regeneration and functional recovery in ad",
-        "bytes": 114118,
-        "cites": 157,
+        "bytes": 98419,
+        "cites": 156,
         "headings": 39,
         "grade": "ok",
         "issues": []
@@ -9501,7 +9765,7 @@
         "year": "2022",
         "doi": "10.3389/fncom.2022.988977/full",
         "title": "Active Inference, Morphogenesis, and Computational Psychiatry , Frontiers in Computational Neuroscience , 16: 988977",
-        "bytes": 122583,
+        "bytes": 119188,
         "cites": 187,
         "headings": 28,
         "grade": "ok",
@@ -9549,7 +9813,7 @@
         "year": "2022",
         "doi": "10.3389/fevo.2022.823588/full",
         "title": "Design for an Individual: Connectionist Approaches to the Evolutionary Transitions in Individuality",
-        "bytes": 197092,
+        "bytes": 193587,
         "cites": 223,
         "headings": 23,
         "grade": "ok",
@@ -9633,7 +9897,7 @@
         "year": "2023",
         "doi": "10.3389/fnint.2023.1057622/full",
         "title": "The brain is not mental! coupling neuronal and immune cellular processing in human organisms",
-        "bytes": 147264,
+        "bytes": 141425,
         "cites": 270,
         "headings": 17,
         "grade": "ok",
@@ -9693,7 +9957,7 @@
         "year": "2023",
         "doi": "10.31219/osf.io/s6thq",
         "title": "AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks",
-        "bytes": 185030,
+        "bytes": 184934,
         "cites": 250,
         "headings": 24,
         "grade": "ok",
@@ -9724,36 +9988,12 @@
         "issues": []
       },
       {
-        "file": "2023FieldsControlFlowInActiveInferenceSystemsPartIiLatex0233272158.md",
-        "format": "latex",
-        "year": "2023",
-        "doi": "10.1109/TMBMC.2023.3272158",
-        "title": "Control flow in active inference systems Part II: Tensor networks as general models of control flow",
-        "bytes": 130897,
-        "cites": 472,
-        "headings": 18,
-        "grade": "ok",
-        "issues": []
-      },
-      {
-        "file": "2023FieldsControlFlowInActiveInferenceSystemsPartIiPdf0233272158.md",
-        "format": "pdf",
-        "year": "2023",
-        "doi": "10.1109/TMBMC.2023.3272158",
-        "title": "Control flow in active inference systems Part II: Tensor networks as general models of control flow",
-        "bytes": 107278,
-        "cites": 10,
-        "headings": 5,
-        "grade": "ok",
-        "issues": []
-      },
-      {
         "file": "2023FieldsControlFlowInActiveInferenceSystemsPartILatex0233272150.md",
         "format": "latex",
         "year": "2023",
         "doi": "10.1109/TMBMC.2023.3272150",
         "title": "Control flow in active inference systems Part I: Classical and quantum formulations of active inference",
-        "bytes": 130904,
+        "bytes": 130732,
         "cites": 472,
         "headings": 18,
         "grade": "ok",
@@ -9766,6 +10006,30 @@
         "doi": "10.1109/TMBMC.2023.3272150",
         "title": "Control flow in active inference systems Part I: Classical and quantum formulations of active inference",
         "bytes": 107285,
+        "cites": 10,
+        "headings": 5,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2023FieldsControlFlowInActiveInferenceSystemsPartIiLatex0233272158.md",
+        "format": "latex",
+        "year": "2023",
+        "doi": "10.1109/TMBMC.2023.3272158",
+        "title": "Control flow in active inference systems Part II: Tensor networks as general models of control flow",
+        "bytes": 130725,
+        "cites": 472,
+        "headings": 18,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2023FieldsControlFlowInActiveInferenceSystemsPartIiPdf0233272158.md",
+        "format": "pdf",
+        "year": "2023",
+        "doi": "10.1109/TMBMC.2023.3272158",
+        "title": "Control flow in active inference systems Part II: Tensor networks as general models of control flow",
+        "bytes": 107278,
         "cites": 10,
         "headings": 5,
         "grade": "ok",
@@ -9801,7 +10065,7 @@
         "year": "2023",
         "doi": "10.3389/fcell.2023.1087650/full?&field=&journalName=Frontiers_in_Cell_and_Developmental_Biology&id=1087650",
         "title": "Closing the loop on morphogenesis: a mathematical model of morphogenesis by closed-loop reaction-diffusion",
-        "bytes": 130207,
+        "bytes": 126987,
         "cites": 255,
         "headings": 28,
         "grade": "ok",
@@ -9849,7 +10113,7 @@
         "year": "2023",
         "doi": "10.1007/s10071-023-01780-3",
         "title": "Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind",
-        "bytes": 135356,
+        "bytes": 135288,
         "cites": 270,
         "headings": 20,
         "grade": "ok",
@@ -9909,7 +10173,7 @@
         "year": "2023",
         "doi": "10.1101/2023.10.10.561754",
         "title": "Programmable delivery of fluoxetine via wearable bioelectronics for wound healing in vivo",
-        "bytes": 4542,
+        "bytes": 3715,
         "cites": 0,
         "headings": 5,
         "grade": "ok",
@@ -9957,7 +10221,7 @@
         "year": "2023",
         "doi": "",
         "title": "The nonlinearity of regulation in biological networks , npj Systems Biology and Applications , 9(1): 10",
-        "bytes": 62107,
+        "bytes": 60867,
         "cites": 28,
         "headings": 23,
         "grade": "ok",
@@ -9969,7 +10233,7 @@
         "year": "2023",
         "doi": "",
         "title": "The nonlinearity of regulation in biological networks , npj Systems Biology and Applications , 9(1): 10",
-        "bytes": 62107,
+        "bytes": 60867,
         "cites": 28,
         "headings": 23,
         "grade": "ok",
@@ -10060,36 +10324,12 @@
         "issues": []
       },
       {
-        "file": "2023PiolopezAgingAsAMorphostasisDefectADevelopmentalBioelectricityPdfOsfiowkhx4.md",
-        "format": "pdf",
-        "year": "2023",
-        "doi": "10.31219/osf.io/wkhx4",
-        "title": "Aging as a morphostasis defect: a developmental bioelectricity perspective , OSF Preprints",
-        "bytes": 155117,
-        "cites": 0,
-        "headings": 5,
-        "grade": "ok",
-        "issues": []
-      },
-      {
         "file": "2023PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnatomicalPdf2023103585.md",
         "format": "pdf",
         "year": "2023",
         "doi": "10.1016/j.drudis.2023.103585",
         "title": "Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, c",
         "bytes": 61574,
-        "cites": 0,
-        "headings": 4,
-        "grade": "ok",
-        "issues": []
-      },
-      {
-        "file": "2023PiolopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnatomicalPdfTargetin.md",
-        "format": "pdf",
-        "year": "2023",
-        "doi": "",
-        "title": "Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, c",
-        "bytes": 61546,
         "cites": 0,
         "headings": 4,
         "grade": "ok",
@@ -10104,6 +10344,30 @@
         "bytes": 80623,
         "cites": 297,
         "headings": 17,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2023PiolopezAgingAsAMorphostasisDefectADevelopmentalBioelectricityPdfOsfiowkhx4.md",
+        "format": "pdf",
+        "year": "2023",
+        "doi": "10.31219/osf.io/wkhx4",
+        "title": "Aging as a morphostasis defect: a developmental bioelectricity perspective , OSF Preprints",
+        "bytes": 155117,
+        "cites": 0,
+        "headings": 5,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2023PiolopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnatomicalPdfTargetin.md",
+        "format": "pdf",
+        "year": "2023",
+        "doi": "",
+        "title": "Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, c",
+        "bytes": 61546,
+        "cites": 0,
+        "headings": 4,
         "grade": "ok",
         "issues": []
       },
@@ -10305,7 +10569,7 @@
         "year": "2024",
         "doi": "10.1002/adtp.202300344",
         "title": "Charging Ahead: Examining the Future Therapeutic Potential of Electroceuticals",
-        "bytes": 81261,
+        "bytes": 76109,
         "cites": 0,
         "headings": 14,
         "grade": "ok",
@@ -10329,7 +10593,7 @@
         "year": "2024",
         "doi": "10.1016/j.tips.2024.03.001",
         "title": "Electroceuticals: emerging applications beyond the nervous system and excitable tissues",
-        "bytes": 30732,
+        "bytes": 29511,
         "cites": 0,
         "headings": 9,
         "grade": "ok",
@@ -10377,7 +10641,7 @@
         "year": "2024",
         "doi": "10.1016/j.compbiomed.2024.108964",
         "title": "Oscillatory phenomena in electrophysiological networks: The coupling between cell bioelectricity and transcription , Com",
-        "bytes": 80762,
+        "bytes": 80718,
         "cites": 9,
         "headings": 5,
         "grade": "ok",
@@ -10437,7 +10701,7 @@
         "year": "2024",
         "doi": "",
         "title": "Principled Limitations on Self-Representation for Generic Physical Systems , Entropy , 26(3): 194",
-        "bytes": 54800,
+        "bytes": 53008,
         "cites": 0,
         "headings": 21,
         "grade": "ok",
@@ -10449,7 +10713,7 @@
         "year": "2024",
         "doi": "",
         "title": "Principled Limitations on Self-Representation for Generic Physical Systems , Entropy , 26(3): 194",
-        "bytes": 54800,
+        "bytes": 53008,
         "cites": 0,
         "headings": 21,
         "grade": "ok",
@@ -10600,6 +10864,30 @@
         "issues": []
       },
       {
+        "file": "2024LevinArtificialIntelligencesABridgeTowardDiverseIntelligenceAndPdfOsfioez263.md",
+        "format": "pdf",
+        "year": "2024",
+        "doi": "10.31234/osf.io/ez263",
+        "title": "Artificial Intelligences: A Bridge Toward Diverse Intelligence and Humanity's Future",
+        "bytes": 60399,
+        "cites": 0,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2024LevinPatternsAreAliveAndWeAreLivingPatternsMarkdownMind032224.md",
+        "format": "markdown",
+        "year": "2024",
+        "doi": "10.1038/scientificamericanmind0322-24",
+        "title": "Patterns are alive, and we are living patterns , IAI News , August 15 URL Levin, M. (2024), The Space Of Possible Minds ",
+        "bytes": 12604,
+        "cites": 0,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2024LevinSelfImprovisingMemoriesAPerspectiveOnMemoriesAsMarkdownOsfio4b2wj.md",
         "format": "markdown",
         "year": "2024",
@@ -10617,9 +10905,9 @@
         "year": "2024",
         "doi": "10.3390/e26060481",
         "title": "Self-Improvising Memory: A Perspective on Memories as Agential, Dynamically Reinterpreting Cognitive Glue",
-        "bytes": 142115,
-        "cites": 2,
-        "headings": 15,
+        "bytes": 142222,
+        "cites": 4,
+        "headings": 16,
         "grade": "ok",
         "issues": []
       },
@@ -10665,7 +10953,7 @@
         "year": "2024",
         "doi": "10.1002/admt.202301115",
         "title": "Programmable delivery of fluoxetine via wearable bioelectronics for wound healing in vivo",
-        "bytes": 4533,
+        "bytes": 3706,
         "cites": 0,
         "headings": 5,
         "grade": "ok",
@@ -10785,7 +11073,7 @@
         "year": "2024",
         "doi": "10.31219/osf.io/n2jre",
         "title": "Xenobot Transcriptomics: Gene Expression Changes in wild-type cells forming a synthetic biobot , OSF Preprints",
-        "bytes": 167808,
+        "bytes": 161503,
         "cites": 106,
         "headings": 29,
         "grade": "ok",
@@ -10864,6 +11152,18 @@
         "issues": []
       },
       {
+        "file": "2024SediqiBioelectricCharacterizationOfSenescingHumanKeratinocytesPdfFiopy86ev2.md",
+        "format": "pdf",
+        "year": "2024",
+        "doi": "10.31219/osf.io/py86e_v2",
+        "title": "Bioelectric Characterization of Senescing Human Keratinocytes",
+        "bytes": 83995,
+        "cites": 0,
+        "headings": 8,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2024SeifertFromReinforcementLearningToAgencyFrameworksForUnderstandingPdf2023105107.md",
         "format": "pdf",
         "year": "2024",
@@ -10900,26 +11200,26 @@
         "issues": []
       },
       {
-        "file": "2024SoleOpenProblemsInSyntheticMulticellularityPreprintsMarkdown24071896v1.md",
-        "format": "markdown",
-        "year": "2024",
-        "doi": "10.20944/preprints202407.1896.v1",
-        "title": "Open Problems in Synthetic Multicellularity , Preprints",
-        "bytes": 122028,
-        "cites": 64,
-        "headings": 18,
-        "grade": "ok",
-        "issues": []
-      },
-      {
         "file": "2024SolOpenProblemsInSyntheticMulticellularityNpjSystemsBiologyXml0024004778.md",
         "format": "xml",
         "year": "2024",
         "doi": "10.1038/s41540-024-00477-8",
         "title": "Open problems in synthetic multicellularity , npj Systems Biology and Applications 10, 151",
-        "bytes": 90406,
+        "bytes": 87936,
         "cites": 403,
         "headings": 19,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2024SoleOpenProblemsInSyntheticMulticellularityPreprintsMarkdown24071896v1.md",
+        "format": "markdown",
+        "year": "2024",
+        "doi": "10.20944/preprints202407.1896.v1",
+        "title": "Open Problems in Synthetic Multicellularity , Preprints",
+        "bytes": 116916,
+        "cites": 64,
+        "headings": 18,
         "grade": "ok",
         "issues": []
       },
@@ -10941,7 +11241,7 @@
         "year": "2024",
         "doi": "10.3389/fpsyg.2024.1454774",
         "title": "Disgust as a primary emotional system and its clinical relevance",
-        "bytes": 133241,
+        "bytes": 129823,
         "cites": 167,
         "headings": 21,
         "grade": "ok",
@@ -11084,8 +11384,8 @@
         "format": "pdf",
         "year": "2025",
         "doi": "10.1007/978-1-0716-4240-5_20",
-        "title": "Reversals of bodies, brains, and behavior: quantitative analysis of laterality and its disturbance in model species",
-        "bytes": 106890,
+        "title": "Reversals of Bodies, Brains, and Behavior: Quantitative Analysis of Laterality and Its Disturbance in Model Species",
+        "bytes": 106886,
         "cites": 10,
         "headings": 7,
         "grade": "ok",
@@ -11121,7 +11421,7 @@
         "year": "2025",
         "doi": "10.1109/ICDL63968.2025.11204411",
         "title": "Free Lunch? Low-Cost Intelligence Through Pattern-Guided Exploration . 2025 IEEE International Conference on Development",
-        "bytes": 40632,
+        "bytes": 40219,
         "cites": 8,
         "headings": 3,
         "grade": "ok",
@@ -11133,8 +11433,8 @@
         "year": "2025",
         "doi": "10.1080/19420889.2025.2466017",
         "title": "Life, its origin, and its distribution: a perspective from the Conway-Kochen Theorem and the Free Energy Principle, Comm",
-        "bytes": 71458,
-        "cites": 200,
+        "bytes": 63868,
+        "cites": 227,
         "headings": 10,
         "grade": "ok",
         "issues": []
@@ -11308,18 +11608,6 @@
         "issues": []
       },
       {
-        "file": "2025LevinLivingThingsAreNotMachinesAlsoTheyTotallyMarkdownYtotally.md",
-        "format": "markdown",
-        "year": "2025",
-        "doi": "",
-        "title": "Living Things Are Not Machines (Also, They Totally Are) , Noēma , March 18 URL Levin, M. (2024), Why We Fear Diverse Int",
-        "bytes": 27731,
-        "cites": 0,
-        "headings": 3,
-        "grade": "ok",
-        "issues": []
-      },
-      {
         "file": "2025LeZapgptFreeFormLanguagePromptingForSimulatedCellularPdfV250910660.md",
         "format": "pdf",
         "year": "2025",
@@ -11332,12 +11620,60 @@
         "issues": []
       },
       {
+        "file": "2025LevinIngressingMindsCausalPatternsBeyondGeneticsAndEnvironmentPdfFio5g2xjv4.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31234/osf.io/5g2xj_v4",
+        "title": "Ingressing Minds: Causal Patterns Beyond Genetics and Environment in Natural, Synthetic, and Hybrid Embodiments",
+        "bytes": 231735,
+        "cites": 397,
+        "headings": 4,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025LevinLivingThingsAreNotMachinesAlsoTheyTotallyMarkdownYtotally.md",
+        "format": "markdown",
+        "year": "2025",
+        "doi": "",
+        "title": "Living Things Are Not Machines (Also, They Totally Are) , Noēma , March 18 URL Levin, M. (2024), Why We Fear Diverse Int",
+        "bytes": 27731,
+        "cites": 0,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025LevinMachinesAllTheWayUpAndCognitionAllPdfFiojwhr7v2.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/jwhr7_v2",
+        "title": "Machines All the Way Up and Cognition All the Way Down: Updating the machine metaphor in biology",
+        "bytes": 133534,
+        "cites": 0,
+        "headings": 3,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025LevinTechnologicalApproachToMindEverywhereAFrameworkForPdfFiogdvn8v4.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/gdvn8_v4",
+        "title": "Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domain",
+        "bytes": 158045,
+        "cites": 2,
+        "headings": 4,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2025LombardoHernandezNewInsightsInTheGutBrainAxisThePdf2025101353.md",
         "format": "pdf",
         "year": "2025",
         "doi": "10.1016/j.cofs.2025.101353",
         "title": "New insights in the gut–brain axis: the role of bioelectrical microbiome",
-        "bytes": 44181,
+        "bytes": 44177,
         "cites": 4,
         "headings": 4,
         "grade": "ok",
@@ -11364,6 +11700,30 @@
         "bytes": 90750,
         "cites": 4,
         "headings": 9,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025MathewsTargetingIonChannelDysregulationInColorectalCancerIdentificationPdfFiow5dq7v1.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/w5dq7_v1",
+        "title": "Targeting Ion Channel Dysregulation in Colorectal Cancer: Identification of Clofilium as a Potent Inhibitor of Tumor Gro",
+        "bytes": 205092,
+        "cites": 0,
+        "headings": 4,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025McmillenTheNeuralCrestAsABioelectricRosettaStonePdfFioncx84v1.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/ncx84_v1",
+        "title": "The neural crest as a bioelectric Rosetta Stone: translating the analog and digital bioelectric code with Fluorescent Li",
+        "bytes": 93614,
+        "cites": 0,
+        "headings": 7,
         "grade": "ok",
         "issues": []
       },
@@ -11457,7 +11817,7 @@
         "year": "2025",
         "doi": "10.1002/advs.202509872",
         "title": "Aging as a Loss of Goal‐Directedness: An Evolutionary Simulation and Analysis Unifying Regeneration with Anatomical Reju",
-        "bytes": 154242,
+        "bytes": 141873,
         "cites": 374,
         "headings": 33,
         "grade": "ok",
@@ -11469,19 +11829,7 @@
         "year": "2025",
         "doi": "10.1111/acel.70305",
         "title": "Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐L",
-        "bytes": 62766,
-        "cites": 109,
-        "headings": 19,
-        "grade": "ok",
-        "issues": []
-      },
-      {
-        "file": "2025PiolopezAtavisticGeneticExpressionDissociationAgedDuringAgingMetaMarkdownFiosmzc4v1.md",
-        "format": "markdown",
-        "year": "2025",
-        "doi": "10.31219/osf.io/smzc4_v1",
-        "title": "Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐L",
-        "bytes": 67155,
+        "bytes": 67081,
         "cites": 179,
         "headings": 20,
         "grade": "ok",
@@ -11496,6 +11844,42 @@
         "bytes": 78093,
         "cites": 251,
         "headings": 34,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025PiolopezAtavisticGeneticExpressionDissociationAgedDuringAgingMetaMarkdownFiosmzc4v1.md",
+        "format": "markdown",
+        "year": "2025",
+        "doi": "10.31219/osf.io/smzc4_v1",
+        "title": "Atavistic Genetic Expression Dissociation (AGED) During Aging: Meta‐Phylostratigraphic Evidence of Cellular and Tissue‐L",
+        "bytes": 67091,
+        "cites": 179,
+        "headings": 20,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025PiolopezScaleFreeNicheConstructionExpandingAgentMicroenvironmentCoPdfFioytg35v1.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/ytg35_v1",
+        "title": "Scale-free Niche Construction: expanding agent-microenvironment co-development to unconventional substrates",
+        "bytes": 124484,
+        "cites": 303,
+        "headings": 8,
+        "grade": "ok",
+        "issues": []
+      },
+      {
+        "file": "2025PollakHaveYouTriedSwitchingItOffAndOnPdfFio9krz8v1.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31234/osf.io/9krz8_v1",
+        "title": "Have you tried switching it off and on again? Mechanisms and therapeutic prospects of resetting homeostatic set points i",
+        "bytes": 121936,
+        "cites": 18,
+        "headings": 4,
         "grade": "ok",
         "issues": []
       },
@@ -11536,6 +11920,18 @@
         "issues": []
       },
       {
+        "file": "2025ShmelevaTheHijackerSGuideToBiologicalSystemsManipulationPdfFiobehxtv2.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/behxt_v2",
+        "title": "The Hijacker's Guide to biological systems: Manipulation by self‐defecting or foreign agents",
+        "bytes": 154902,
+        "cites": 80,
+        "headings": 6,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2025ShreeshaExtendingIteratedSpatializedPrisonerSDilemmaToUnderstandPdf0253562358.md",
         "format": "pdf",
         "year": "2025",
@@ -11548,12 +11944,24 @@
         "issues": []
       },
       {
+        "file": "2025ShreeshaExtendingIteratedSpatializedPrisonersDilemmaToUnderstandMulticellularityPdfFiokpzjuv2.md",
+        "format": "pdf",
+        "year": "2025",
+        "doi": "10.31219/osf.io/kpzju_v2",
+        "title": "Extending Iterated, Spatialized Prisoners’ Dilemma to Understand Multicellularity: game theory with self-scaling players",
+        "bytes": 93490,
+        "cites": 4,
+        "headings": 9,
+        "grade": "ok",
+        "issues": []
+      },
+      {
         "file": "2025TolchinskyTemporalDepthInACoherentSelfAndInMarkdown0251585315.md",
         "format": "markdown",
         "year": "2025",
         "doi": "10.3389/fpsyg.2025.1585315",
         "title": "Temporal depth in a coherent self and in depersonalization: theoretical model",
-        "bytes": 134462,
+        "bytes": 132312,
         "cites": 152,
         "headings": 21,
         "grade": "ok",
@@ -11697,7 +12105,7 @@
         "year": "2026",
         "doi": "10.1038/s41598-025-31696-6",
         "title": "Top-down perspectives on cell membrane potential and protein transcription",
-        "bytes": 72959,
+        "bytes": 58899,
         "cites": 232,
         "headings": 9,
         "grade": "ok",
@@ -11805,7 +12213,7 @@
         "year": "2026",
         "doi": "10.1016/j.plrev.2026.06.009",
         "title": "Remapping and navigation of an embedding space via error minimization: a fundamental organizational principle of cogniti",
-        "bytes": 140756,
+        "bytes": 100405,
         "cites": 519,
         "headings": 15,
         "grade": "ok",
@@ -11877,7 +12285,7 @@
         "year": "2026",
         "doi": "10.7551/mitpress/15999.001.0001",
         "title": "Embodied Intelligence: Multidisciplinary Perspectives on Natural, Artificial, and Hybrid Systems",
-        "bytes": 1027116,
+        "bytes": 1027115,
         "cites": 386,
         "headings": 63,
         "grade": "ok",

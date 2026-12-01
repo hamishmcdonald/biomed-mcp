@@ -3,7 +3,7 @@ title: "Gap junctions are involved in the early generation of left right asymmet
 year: "1998"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1998LevinGapJunctionsAreInvolvedInTheEarlyGeneration.pdf"
+source_path: "levin_archive/papers/1998LevinGapJunctionsAreInvolvedInTheEarlyGeneration.pdf"
 pages: 16
 content_suspect: false
 quality: "ok"

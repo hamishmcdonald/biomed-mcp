@@ -3,7 +3,7 @@ title: "Design of a flexible component gathering algorithm for converting cell-b
 year: "2014"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2014BudnikovaDesignOfAFlexibleComponentGatheringAlgorithmForconver.xml"
+source_path: "levin_archive/papers/2014BudnikovaDesignOfAFlexibleComponentGatheringAlgorithmForconver.xml"
 quality: "ok"
 quality_reasons: ""
 ---

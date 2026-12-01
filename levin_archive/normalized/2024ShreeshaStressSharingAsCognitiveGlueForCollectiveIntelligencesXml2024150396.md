@@ -3,7 +3,7 @@ title: "Stress sharing as cognitive glue for collective intelligences: A computa
 year: "2024"
 doi: "10.1016/j.bbrc.2024.150396"
 source_format: "xml"
-source_path: "levin_archive\papers\2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligence.xml"
+source_path: "levin_archive/papers/2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligence.xml"
 quality: "ok"
 quality_reasons: ""
 ---

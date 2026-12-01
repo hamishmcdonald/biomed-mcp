@@ -9,6 +9,7 @@ content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Serotonin transporter function is an early step in left-right patterning in chick and frog embryos
 
 Fax +41 61 306 12 34 E-Mail karger@karger.ch www.karger.com Original Paper Dev Neurosci 2005;27:349–363 DOI: {{cite key="10.1159/000088451" doi="10.1159/000088451" text="10.1159/000088451"}} Serotonin Transporter Function Is an Early Step in Left-Right Patterning in Chick and Frog Embryos Takahiro Fukumoto a, b Randy Blakely c Michael Levin a, b a Cytokine Biology Department, The Forsyth Institute, and b Department of Oral and Developmental Biology, Harvard Medical School, Boston, Mass. , and c Department of Pharmacology, Vanderbilt Medical Center, Nashville, Tenn. , USA in chick and are asymmetrically expressed in Hensen’s node. Taken together our data characterize two new right-sided markers in chick gastrulation, identify a novel, early component of the left-right pathway in two vertebrate species, and reveal a new biological role for serotonin transport. Copyright © 2005 S. Karger AG, Basel

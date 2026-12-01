@@ -1,16 +1,16 @@
 ---
-title: "A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need , arXiv"
+title: "A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need"
 year: "2026"
 doi: "10.48550/arXiv.2604.08749"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026HazanALittleRankGoesALongWayRandom.pdf"
+source_path: "levin_archive/papers/2026HazanALittleRankGoesALongWayRandom.pdf"
 pages: 52
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need , arXiv
+# A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need
 
 A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need Hananel Hazan1,∗ Yanbo Zhang1 Benedikt Hartl1,2 Michael Levin1,3 1Allen Discovery Center at Tufts University, Medford, Massachusetts, USA 2Institute for Theoretical Physics, TU Wien, Wien, Austria 3Wyss Institute for Biologically Inspired Engineering, Harvard University, Boston, Massachusetts, USA
 ## Abstract

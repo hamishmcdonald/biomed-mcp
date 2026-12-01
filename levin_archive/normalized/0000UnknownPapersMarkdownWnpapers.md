@@ -3,7 +3,7 @@ title: "Papers"
 year: ""
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\0000UnknownPapers.md"
+source_path: "levin_archive/papers/0000UnknownPapers.md"
 quality: "ok"
 quality_reasons: ""
 ---

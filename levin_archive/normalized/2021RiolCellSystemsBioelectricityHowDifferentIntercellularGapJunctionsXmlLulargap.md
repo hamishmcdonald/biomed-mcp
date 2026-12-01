@@ -3,7 +3,7 @@ title: "Cell Systems Bioelectricity: How Different Intercellular Gap Junctions C
 year: "2021"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2021RiolCellSystemsBioelectricityHowDifferentIntercellularGap.xml"
+source_path: "levin_archive/papers/2021RiolCellSystemsBioelectricityHowDifferentIntercellularGap.xml"
 quality: "ok"
 quality_reasons: ""
 ---

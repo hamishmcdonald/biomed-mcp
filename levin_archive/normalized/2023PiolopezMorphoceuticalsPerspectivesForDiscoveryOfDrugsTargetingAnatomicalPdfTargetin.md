@@ -3,7 +3,7 @@ title: "Morphoceuticals: Perspectives for discovery of drugs targeting anatomica
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetin.pdf"
+source_path: "levin_archive/papers/2023PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetin.pdf"
 pages: 22
 content_suspect: false
 quality: "ok"

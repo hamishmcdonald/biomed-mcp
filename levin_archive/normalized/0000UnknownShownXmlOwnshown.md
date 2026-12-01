@@ -3,7 +3,7 @@ title: "shown"
 year: ""
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\0000UnknownShown.xml"
+source_path: "levin_archive/papers/0000UnknownShown.xml"
 quality: "ok"
 quality_reasons: ""
 ---

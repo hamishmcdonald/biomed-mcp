@@ -3,10 +3,11 @@ title: "Discovering novel phenotypes with automatically inferred dynamic models:
 year: "2017"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2017LoboDiscoveringNovelPhenotypesWithAutomaticallyInferredDyn.md"
+source_path: "levin_archive/papers/2017LoboDiscoveringNovelPhenotypesWithAutomaticallyInferredDyn.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Discovering novel phenotypes with automatically inferred dynamic models: partial melanocyte conversion in Xenopus , Scientific Reports , 7: 41339
 
 ## Abstract
@@ -107,9 +108,13 @@ Article ADS CAS PubMed Google Scholar
 
 Soldatova, L. N., Clare, A., Sparkes, A. & King, R. D. An ontology for a Robot Scientist. Bioinformatics 22 , e464–471, doi: 10.1093/bioinformatics/btl207 2006.
 
+Article CAS Google Scholar
+
 - Reinitz, J., Mjolsness, E. & Sharp, D. H. Model for Cooperative Control of Positional Information in Drosophila by Bicoid and Maternal Hunchback. Journal of Experimental Zoology 271 , 47–56, doi: 10.1002/jez.1402710106 1995. Article CAS PubMed Google Scholar
 
 Reinitz, J., Mjolsness, E. & Sharp, D. H. Model for Cooperative Control of Positional Information in Drosophila by Bicoid and Maternal Hunchback. Journal of Experimental Zoology 271 , 47–56, doi: 10.1002/jez.1402710106 1995.
+
+Article CAS PubMed Google Scholar
 
 - Reinitz, J., Kosman, D., Vanario-Alonso, C. E. & Sharp, D. H. Stripe forming architecture of the gap gene system. Dev Genet 23 , 11–27, doi: 10.1002/(Sici)1520-6408199823:1&lt;11::Aid-Dvg2&gt;3.0.Co;2-9 1998.
 
@@ -125,6 +130,8 @@ Article ADS CAS PubMed Google Scholar
 
 Perkins, T. J., Jaeger, J., Reinitz, J. & Glass, L. Reverse engineering the gap gene network of Drosophila melanogaster. PLoS Computational Biology 2 , 417–428, doi: 10.1371/journal.pcbi.0020051 2006.
 
+Article CAS Google Scholar
+
 - Manu et al. Canalization of gene expression and domain shifts in the Drosophila blastoderm by dynamical attractors. PLoS Computational Biology 5 , e1000303, doi: 10.1371/journal.pcbi.1000303 2009. Article MathSciNet CAS PubMed PubMed Central Google Scholar
 
 Manu et al. Canalization of gene expression and domain shifts in the Drosophila blastoderm by dynamical attractors. PLoS Computational Biology 5 , e1000303, doi: 10.1371/journal.pcbi.1000303 2009.
@@ -134,6 +141,8 @@ Article MathSciNet CAS PubMed PubMed Central Google Scholar
 - Crombach, A., Wotton, K. R., Cicin-Sain, D., Ashyraliyev, M. & Jaeger, J. Efficient reverse-engineering of a developmental gene regulatory network. PLoS Computational Biology 8 , e1002589, doi: 10.1371/journal.pcbi.1002589 2012. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Crombach, A., Wotton, K. R., Cicin-Sain, D., Ashyraliyev, M. & Jaeger, J. Efficient reverse-engineering of a developmental gene regulatory network. PLoS Computational Biology 8 , e1002589, doi: 10.1371/journal.pcbi.1002589 2012.
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Becker, K. et al. Reverse-Engineering Post-Transcriptional Regulation of Gap Genes in Drosophila melanogaster. PLoS Computational Biology 9 , e1003281, doi: 10.1371/journal.pcbi.1003281 2013. Article PubMed PubMed Central Google Scholar
 
@@ -145,9 +154,13 @@ Article PubMed PubMed Central Google Scholar
 
 Lobo, D. & Levin, M. Inferring Regulatory Networks from Experimental Morphological Phenotypes: A Computational Method Reverse-Engineers Planarian Regeneration. PLoS computational biology 11 , e1004295, doi: 10.1371/journal.pcbi.1004295 2015.
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Lobo, D., Morokuma, J. & Levin, M. Computational discovery and in vivo validation of hnf4 as a regulatory gene in planarian regeneration. Bioinformatics 32 , 2681–2685, doi: 10.1093/bioinformatics/btw299 2016. Article CAS PubMed Google Scholar
 
 Lobo, D., Morokuma, J. & Levin, M. Computational discovery and in vivo validation of hnf4 as a regulatory gene in planarian regeneration. Bioinformatics 32 , 2681–2685, doi: 10.1093/bioinformatics/btw299 2016.
+
+Article CAS PubMed Google Scholar
 
 - Levin, M. Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities. Wiley Interdisciplinary Reviews: Systems Biology and Medicine 5 , 657–676, doi: 10.1002/wsbm.1236 2013. Article ADS CAS PubMed Google Scholar
 
@@ -159,17 +172,25 @@ Article ADS CAS PubMed Google Scholar
 
 Levin, M. Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration. The Journal of Physiology 592 , 2295–2305, doi: 10.1113/jphysiol.2014.271940 2014.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25 , 3835–3850, doi: 10.1091/mbc.E13-12-0708 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol Biol Cell 25 , 3835–3850, doi: 10.1091/mbc.E13-12-0708 2014.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays 34 , 205–217, doi: 10.1002/bies.201100136 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients. BioEssays 34 , 205–217, doi: 10.1002/bies.201100136 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Bates, E. Ion Channels in Development and Cancer. Annu Rev Cell Dev Biol 31 , 231–247, doi: 10.1146/annurev-cellbio-100814-125338 2015. Article CAS PubMed Google Scholar
 
 Bates, E. Ion Channels in Development and Cancer. Annu Rev Cell Dev Biol 31 , 231–247, doi: 10.1146/annurev-cellbio-100814-125338 2015.
+
+Article CAS PubMed Google Scholar
 
 - Lang, F. & Stournaras, C. Ion channels in cancer: future perspectives and clinical potential. Philosophical transactions of the Royal Society of London. Series B, Biological sciences 369 , 20130108, doi: 10.1098/rstb.2013.0108 2014. Article PubMed PubMed Central Google Scholar
 
@@ -181,33 +202,49 @@ Article PubMed PubMed Central Google Scholar
 
 Yang, M. & Brackenbury, W. J. Membrane potential and cancer progression. Front Physiol 4 , 185, doi: 10.3389/fphys.2013.00185 2013.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Arcangeli, A. et al. Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Current medicinal chemistry 16 , 66–93 2009. Article CAS Google Scholar
 
 Arcangeli, A. et al. Targeting ion channels in cancer: a novel frontier in antineoplastic therapy. Current medicinal chemistry 16 , 66–93 2009.
+
+Article CAS Google Scholar
 
 - Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Disease models & mechanisms 4 , 67–85, doi: 10.1242/dmm.005561 2011. Article CAS Google Scholar
 
 Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Disease models & mechanisms 4 , 67–85, doi: 10.1242/dmm.005561 2011.
 
+Article CAS Google Scholar
+
 - Lobikin, M. et al. Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci Signal 8 , ra99, doi: 10.1126/scisignal.aac6609 2015. Article CAS PubMed Google Scholar
 
 Lobikin, M. et al. Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci Signal 8 , ra99, doi: 10.1126/scisignal.aac6609 2015.
+
+Article CAS PubMed Google Scholar
 
 - Roubos, E. W. Background adaptation by Xenopus laevis: a model for studying neuronal information processing in the pituitary pars intermedia. Comp. Biochem. Physiol. A. Physiol . 118 , 533–550 1997. Article CAS Google Scholar
 
 Roubos, E. W. Background adaptation by Xenopus laevis: a model for studying neuronal information processing in the pituitary pars intermedia. Comp. Biochem. Physiol. A. Physiol . 118 , 533–550 1997.
 
+Article CAS Google Scholar
+
 - Daniolos, A., Lerner, A. B. & Lerner, M. R. Action of light on frog pigment cells in culture. Pigment Cell Res 3 , 38–43 1990. Article CAS Google Scholar
 
 Daniolos, A., Lerner, A. B. & Lerner, M. R. Action of light on frog pigment cells in culture. Pigment Cell Res 3 , 38–43 1990.
+
+Article CAS Google Scholar
 
 - Dulcis, D. & Spitzer, N. C. Illumination controls differentiation of dopamine neurons regulating behaviour. Nature 456 , 195–201, doi: 10.1038/nature07569 2008. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Dulcis, D. & Spitzer, N. C. Illumination controls differentiation of dopamine neurons regulating behaviour. Nature 456 , 195–201, doi: 10.1038/nature07569 2008.
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Lobikin, M., Chernet, B., Lobo, D. & Levin, M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Physical biology 9 , 065002, doi: 10.1088/1478-3975/9/6/065002 2012. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Lobikin, M., Chernet, B., Lobo, D. & Levin, M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Physical biology 9 , 065002, doi: 10.1088/1478-3975/9/6/065002 2012.
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Chernet, B. & Levin, M. Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer. J Clin Exp Oncol Suppl 1, doi: 10.4172/2324-9110.S1-002 2013.
 
@@ -216,6 +253,8 @@ Chernet, B. & Levin, M. Endogenous Voltage Potentials and the Microenvironment: 
 - Blackiston, D. J., Anderson, G. M., Rahman, N., Bieck, C. & Levin, M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics 12 , 170–184, doi: 10.1007/s13311-014-0317-7 2015. Article CAS PubMed Google Scholar
 
 Blackiston, D. J., Anderson, G. M., Rahman, N., Bieck, C. & Levin, M. A novel method for inducing nerve growth via modulation of host resting potential: gap junction-mediated and serotonergic signaling mechanisms. Neurotherapeutics 12 , 170–184, doi: 10.1007/s13311-014-0317-7 2015.
+
+Article CAS PubMed Google Scholar
 
 - Liu, Z. P. Reverse Engineering of Genome-wide Gene Regulatory Networks from Gene Expression Data. Curr Genomics 16 , 3–22 2015. Article Google Scholar
 
@@ -239,6 +278,8 @@ Lobo, D. & Levin, M. Computing a worm: reverse-engineering planarian regeneratio
 
 Marguet, S. L. et al. Treatment during a vulnerable developmental period rescues a genetic epilepsy. Nat Med 21 , 1436–1444, doi: 10.1038/nm.3987 2015.
 
+Article CAS PubMed Google Scholar
+
 - Smolen, P., Baxter, D. A. & Byrne, J. H. Simulations suggest pharmacological methods for rescuing long-term potentiation. J Theor Biol 360 , 243–250, doi: 10.1016/j.jtbi.2014.07.006 2014. Article CAS PubMed PubMed Central MATH Google Scholar
 
 Smolen, P., Baxter, D. A. & Byrne, J. H. Simulations suggest pharmacological methods for rescuing long-term potentiation. J Theor Biol 360 , 243–250, doi: 10.1016/j.jtbi.2014.07.006 2014.
@@ -257,6 +298,8 @@ Nieuwkoop, P. & Faber, J. Normal table of Xenopus laevis (Daudin): a systematic 
 
 Barco, A., Alarcon, J. M. & Kandel, E. R. Expression of constitutively active CREB protein facilitates the late phase of long-term potentiation by enhancing synaptic capture. Cell 108 , 689–703, doi: 10.1016/S0092-8674(02)00657-8 2002.
 
+Article CAS PubMed Google Scholar
+
 - Chernet, B. T., Adams, D. S., Lobikin, M. & Levin, M. Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget , doi: 10.18632/oncotarget.8036 2016.
 
 Chernet, B. T., Adams, D. S., Lobikin, M. & Levin, M. Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget , doi: 10.18632/oncotarget.8036 2016.
@@ -274,6 +317,8 @@ Article ADS CAS Google Scholar
 - Hendrix, M. J., Seftor, E. A., Hess, A. R. & Seftor, R. E. Vasculogenic mimicry and tumour-cell plasticity: lessons from melanoma. Nature reviews. Cancer 3 , 411–421, doi: 10.1038/nrc1092 2003. Article CAS PubMed Google Scholar
 
 Hendrix, M. J., Seftor, E. A., Hess, A. R. & Seftor, R. E. Vasculogenic mimicry and tumour-cell plasticity: lessons from melanoma. Nature reviews. Cancer 3 , 411–421, doi: 10.1038/nrc1092 2003.
+
+Article CAS PubMed Google Scholar
 
 Download references
 
@@ -348,10 +393,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="Publishing_2016" text="Publishing, 2016"}}
-- {{cite key="Press_2000" text="Press, 2000"}}
-- {{cite key="North_Holland_1967" text="North-Holland, 1967"}}
-- {{cite key="10.1038/srep41339" doi="10.1038/srep41339" text="10.1038/srep41339"}}

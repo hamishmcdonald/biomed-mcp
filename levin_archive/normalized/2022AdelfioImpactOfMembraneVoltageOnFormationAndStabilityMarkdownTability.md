@@ -3,7 +3,7 @@ title: "Impact of membrane voltage on formation and stability of human renal pro
 year: "2022"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2022AdelfioImpactOfMembraneVoltageOnFormationAndStability.md"
+source_path: "levin_archive/papers/2022AdelfioImpactOfMembraneVoltageOnFormationAndStability.md"
 quality: "ok"
 quality_reasons: ""
 ---

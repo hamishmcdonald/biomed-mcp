@@ -3,7 +3,7 @@ title: "BMP-3 is a novel inhibitor of both activin and BMP-4 signaling in Xenopu
 year: "2005"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2005GamerBmp3IsANovelInhibitorOfBoth.md"
+source_path: "levin_archive/papers/2005GamerBmp3IsANovelInhibitorOfBoth.md"
 quality: "ok"
 quality_reasons: ""
 ---

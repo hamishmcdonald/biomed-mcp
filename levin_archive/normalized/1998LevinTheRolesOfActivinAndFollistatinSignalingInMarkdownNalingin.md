@@ -3,7 +3,7 @@ title: "The roles of activin and follistatin signaling in chick gastrulation"
 year: "1998"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\1998LevinTheRolesOfActivinAndFollistatinSignalingIn.md"
+source_path: "levin_archive/papers/1998LevinTheRolesOfActivinAndFollistatinSignalingIn.md"
 quality: "ok"
 quality_reasons: ""
 ---

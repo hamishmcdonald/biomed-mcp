@@ -1,16 +1,16 @@
 ---
-title: "Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling , Physiology , 35: 16-30"
+title: "Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling"
 year: "2020"
 doi: "10.1152/physiol.00027.2019"
 source_format: "pdf"
-source_path: "levin_archive\papers\2020FieldsMorphologicalCoordinationACommonAncestralFunctionUnify.pdf"
+source_path: "levin_archive/papers/2020FieldsMorphologicalCoordinationACommonAncestralFunctionUnify.pdf"
 pages: 56
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling , Physiology , 35: 16-30
+# Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling
 
 Morphological coordination: A common ancestral function unifying neural and non-neural signaling Chris Fields,1 Johanna Bischof2 and Michael Levin3,* 123 Rue des Lavandières, 11160 Caunes Minervois, France, fieldsres@gmail.com (ORCID: 0000-0002-4812-0744) 2Allen Discovery Center at Tufts University, Medford, MA 02155 USA, johanna.bischof@tufts.edu (ORCID: 0000-0002-5668-841X) 3Allen Discovery Center at Tufts University, Medford, MA 02155 USA, michael.levin@tufts.edu (ORCID: 0000-0001-7292-8084) *Author for correspondence: michael.levin@tufts.edu
 

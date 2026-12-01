@@ -49,3 +49,7 @@ quality_reasons: "stub_or_too_short"
 - American Institute of Physics, Oral History Interview (American Institute of Physics (AIP) | Jun. 20, 2020)
 
 - Michael Levin's work explores how individual cells coordinate into multicellular shapes The Biologist , 67:2 | {{cite key="April_May_2020" text="April-May, 2020"}}
+
+## Bibliography
+
+- {{cite key="April_May_2020" text="April-May, 2020"}}

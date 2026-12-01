@@ -3,7 +3,7 @@ title: "Information Theory as an Experimental Tool for Integrating Disparate Bio
 year: "2022"
 doi: "10.20944/preprints202207.0376.v1"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022McmillenInformationTheoryAsAnExperimentalToolForIntegrating.md"
+source_path: "levin_archive/papers/2022McmillenInformationTheoryAsAnExperimentalToolForIntegrating.md"
 quality: "ok"
 quality_reasons: ""
 ---

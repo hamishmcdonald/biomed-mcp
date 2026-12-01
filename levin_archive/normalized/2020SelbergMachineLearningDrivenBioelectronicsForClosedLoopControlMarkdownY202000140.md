@@ -1,16 +1,17 @@
 ---
-title: "Machine Learning-Driven Bioelectronics for Closed-Loop Control of Cells , Advanced Intelligent Systems , 2(12): 2000140"
+title: "Machine Learning‐Driven Bioelectronics for Closed‐Loop Control of Cells"
 year: "2020"
 doi: "10.1002/aisy.202000140"
 source_format: "markdown"
-source_path: "levin_archive\papers\2020SelbergMachineLearningDrivenBioelectronicsForClosedLoopContr.md"
+source_path: "levin_archive/papers/2020SelbergMachineLearningDrivenBioelectronicsForClosedLoopContr.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Machine Learning-Driven Bioelectronics for Closed-Loop Control of Cells , Advanced Intelligent Systems , 2(12): 2000140
 
-Correspondence ,
-Stefan Wiens, Psykologiska institutionen, Stockholms universitet, Frescati Hagväg 9A, 106 91 Stockholm, Sweden.
+# Machine Learning‐Driven Bioelectronics for Closed‐Loop Control of Cells
+
+Correspondence , 
+Stefan Wiens, Psykologiska institutionen, Stockholms universitet, Frescati Hagväg 9A, 106 91 Stockholm, Sweden. 
 Email: sws@psychology.su.se
 
 Received 2020 Apr 2; Revised 2020 Jul 26; Accepted 2020 Aug 17; Issue date 2020 Dec.
@@ -319,40 +320,40 @@ Szychowska M, Wiens S. Visual load does not decrease the auditory steady‐state
 ## REFERENCES
 
 - Azzena, G. B.
-,
+, 
 Conti, G.
-,
+, 
 Santarelli, R.
-,
+, 
 Ottaviani, F.
-,
+, 
 Paludetti, G.
-, &
+, & 
 Maurizi, M.
  1995. Generation of human auditory steady state responses (SSRs). I: Stimulus rate effects. Hearing Research, 83(1), 1–8. 10.1016/0378-5955(94)00184-R [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Bohórquez, J.
-, &
+, & 
 Özdamar, Ö.
  2008. Generation of the 40‐Hz auditory steady‐state response (ASSR) explained using convolution. Clinical Neurophysiology, 119(11), 2598–2607. 10.1016/j.clinph.2008.08.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Borg, E.
-, &
+, & 
 Borg, G.
  2002. A comparison of AME and CR100 for scaling perceived exertion. Acta Psychologica, 109(2), 157–175. 10.1016/s0001-6918(01)00055-5 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Brugge, J. F.
-,
+, 
 Nourski, K. V.
-,
+, 
 Oya, H.
-,
+, 
 Reale, R. A.
-,
+, 
 Kawasaki, H.
-,
+, 
 Steinschneider, M.
-, &
+, & 
 Howard, M. A.
  2009. Coding of repetitive transients by auditory cortex on Heschl's gyrus. Journal of Neurophysiology, 102(4), 2358–2374. 10.1152/jn.91346.2008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -360,202 +361,207 @@ Howard, M. A.
  1995. Human steady‐state visual and auditory evoked potential components during a selective discrimination task. Journal of Neurotherapy, 1(3), 1–9. 10.1300/J184v01n03_01 [ DOI ] [ Google Scholar ]
 
 - Conway, A. R. A.
-,
+, 
 Kane, M. J.
-,
+, 
 Bunting, M. F.
-,
+, 
 Hambrick, D. Z.
-,
+, 
 Wilhelm, O.
-, &
+, & 
 Engle, R. W.
  2005. Working memory span tasks: A methodological review and user’s guide. Psychonomic Bulletin & Review, 12(5), 769–786. 10.3758/bf03196772 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Corbetta, M.
-,
+, 
 Patel, G.
-, &
+, & 
 Shulman, G. L.
  2008. The reorienting system of the human brain: From environment to theory of mind. Neuron, 58(3), 306–324. 10.1016/j.neuron.2008.04.017 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - de Jong, R.
-,
+, 
 Toffanin, P.
-, &
+, & 
 Harbers, M.
  2010. Dynamic crossmodal links revealed by steady‐state responses in auditory–visual divided attention. International Journal of Psychophysiology, 75(1), 3–15. 10.1016/j.ijpsycho.2009.09.013 [ DOI ] [ PubMed ] [ Google Scholar ]
 
- 2008. Understanding psychology as a science: An introduction to scientific and statistical inference. London, UK:
+- Dienes, Z.
+ 2008. Understanding psychology as a science: An introduction to scientific and statistical inference. London, UK: 
 Macmillan International Higher Education. [ Google Scholar ]
 
+- Dienes, Z.
  2014. Using Bayes to get the most out of non‐significant results. Frontiers in Psychology, 5, 781
 10.3389/fpsyg.2014.00781 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
+- Dienes, Z.
  2016. How Bayes factors change scientific practice. Journal of Mathematical Psychology, 72, 78–89. 10.1016/j.jmp.2015.10.003 [ DOI ] [ Google Scholar ]
 
-, &
+- Dienes, Z.
+, & 
 Mclatchie, N.
  2018. Four reasons to prefer Bayesian analyses over significance testing. Psychonomic Bulletin & Review, 25(1), 207–218. 10.3758/s13423-017-1266-z [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Dimitrijevic, A.
-,
+, 
 John, S. M.
-,
+, 
 Van Roon, P.
-,
+, 
 Purcell, D. W.
-,
+, 
 Adamonis, J.
-,
+, 
 Ostroff, J.
-, …
+, … 
+Picton, T. W.
  2002. Estimating the audiogram using multiple auditory steady‐state responses. Journal of the American Academy of Audiology, 13(4), 205–224. 10.1055/s-0040-1715964 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Driver, J.
-, &
+, & 
 Noesselt, T.
  2008. Multisensory interplay reveals crossmodal influences on ‘sensory‐specific’ brain regions, neural responses, and judgments. Neuron, 57(1), 11–23. 10.1016/j.neuron.2007.12.013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Engelien, A.
-,
+, 
 Schulz, M.
-,
+, 
 Ross, B.
-,
+, 
 Arolt, V.
-, &
+, & 
 Pantev, C.
  2000. A combined functional in vivo measure for primary and secondary auditory cortices. Hearing Research, 148(1), 153–160. 10.1016/S0378-5955(00)00148-9 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Galambos, R.
-,
+, 
 Makeig, S.
-, &
+, & 
 Talmachoff, P. J.
  1981. A 40‐Hz auditory potential recorded from the human scalp. Proceedings of the National Academy of Sciences of the United States of America, 78(4), 2643–2647. 10.1073/pnas.78.4.2643 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Giard, M. H.
-,
+, 
 Fort, A.
-,
+, 
 Mouchetant‐Rostaing, Y.
-, &
+, & 
 Pernier, J.
  2000. Neurophysiological mechanisms of auditory selective attention in humans. Frontiers in Bioscience: A Journal and Virtual Library, 5, D84–D94. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Giraud, A.‐L.
-,
+, 
 Lorenzi, C.
-,
+, 
 Ashburner, J.
-,
+, 
 Wable, J.
-,
+, 
 Johnsrude, I.
-,
+, 
 Frackowiak, R.
-, &
+, & 
 Kleinschmidt, A.
  2000. Representation of the temporal envelope of sounds in the human brain. Journal of Neurophysiology, 84(3), 1588–1598. 10.1152/jn.2000.84.3.1588 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Godey, B.
-,
+, 
 Schwartz, D.
-,
+, 
 de Graaf, J. B.
-,
+, 
 Chauvel, P.
-, &
+, & 
 Liégeois‐Chauvel, C.
  2001. Neuromagnetic source localization of auditory evoked fields and intracerebral evoked potentials: A comparison of data in the same patients. Clinical Neurophysiology, 112(10), 1850–1859. 10.1016/S1388-2457(01)00636-8 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Gomarus, H. K.
-,
+, 
 Althaus, M.
-,
+, 
 Wijers, A. A.
-, &
+, & 
 Minderaa, R. B.
  2006. The effects of memory load and stimulus relevance on the EEG during a visual selective memory search task: An ERP and ERD/ERS study. Clinical Neurophysiology, 117(4), 871–884. 10.1016/j.clinph.2005.12.008 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Gramfort, A.
-,
+, 
 Luessi, M.
-,
+, 
 Larson, E.
-,
+, 
 Engemann, D. A.
-,
+, 
 Strohmeier, D.
-,
+, 
 Brodbeck, C.
-, …
+, … 
 Hämäläinen, M.
  2013. MEG and EEG data analysis with MNE‐Python. Frontiers in Neuroscience, 7, 267
 10.3389/fnins.2013.00267 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Griskova‐Bulanova, I.
-,
+, 
 Ruksenas, O.
-,
+, 
 Dapsys, K.
-,
+, 
 Maciulis, V.
-, &
+, & 
 Arnfred, S. M. H.
  2011. Distraction task rather than focal attention modulates gamma activity associated with auditory steady‐state responses (ASSRs). Clinical Neurophysiology, 122(8), 1541–1548. 10.1016/j.clinph.2011.02.005 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Gutschalk, A.
-,
+, 
 Mase, R.
-,
+, 
 Roth, R.
-,
+, 
 Ille, N.
-,
+, 
 Rupp, A.
-,
+, 
 Hähnel, S.
-, …
+, … 
 Scherg, M.
  1999. Deconvolution of 40 Hz steady‐state fields reveals two overlapping source activities of the human auditory cortex. Clinical Neurophysiology, 110(5), 856–868. 10.1016/S1388-2457(99)00019-X [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hagen, G. F.
-,
+, 
 Gatherwright, J. R.
-,
+, 
 Lopez, B. A.
-, &
+, & 
 Polich, J.
  2006. P3a from visual stimuli: Task difficulty effects. International Journal of Psychophysiology, 59(1), 8–14. 10.1016/j.ijpsycho.2005.08.003 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Halin, N.
-,
+, 
 Marsh, J. E.
-, &
+, & 
 Sörqvist, P.
  2015. Central load reduces peripheral processing: Evidence from incidental memory of background speech. Scandinavian Journal of Psychology, 56(6), 607–612. 10.1111/sjop.12246 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hall, J. W.
- 2007. New handbook of auditory evoked responses. London, UK:
+ 2007. New handbook of auditory evoked responses. London, UK: 
 Pearson. [ Google Scholar ]
 
 - Hari, R.
-,
+, 
 Hämäläinen, M.
-, &
+, & 
 Joutsiniemi, S.
  1989. Neuromagnetic steady‐state responses to auditory stimuli. The Journal of the Acoustical Society of America, 86(3), 1033–1039. 10.1121/1.398093 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hart, S. G.
-, &
+, & 
 Staveland, L. E.
- 1988. Development of NASA‐TLX (Task Load Index): Results of empirical and theoretical research In Hancock P. A. & Meshkati N. (Eds.), Advances in psychology (Vol. 52, 139–183). Amsterdam, Netherlands: North‐Holland;
+ 1988. Development of NASA‐TLX (Task Load Index): Results of empirical and theoretical research In Hancock P. A. & Meshkati N. (Eds.), Advances in psychology (Vol. 52, 139–183). Amsterdam, Netherlands: North‐Holland; 
 10.1016/S0166-4115(08)62386-9 [ DOI ] [ Google Scholar ]
 
 - Hellige, J. B.
-, &
+, & 
 Webster, R.
  1981. Case effects in letter‐name matching: A qualitative visual field difference. Bulletin of the Psychonomic Society, 17(4), 179–182. 10.3758/BF03333705 [ DOI ] [ Google Scholar ]
 
@@ -563,19 +569,20 @@ Webster, R.
  1952. Vision and audition as sensory channels for communication. Quarterly Journal of Speech, 38(2), 161–166. 10.1080/00335635209381758 [ DOI ] [ Google Scholar ]
 
 - Herdman, A. T.
-,
+, 
 Lins, O.
-,
+, 
 Roon, P. V.
-,
+, 
 Stapells, D. R.
-,
+, 
 Scherg, M.
-, &
+, & 
+Picton, T. W.
  2002. Intracerebral sources of human auditory steady‐state responses. Brain Topography, 15(2), 69–86. 10.1023/A:1021470822922 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Hunt, A. R.
-, &
+, & 
 Kingstone, A.
  2004. Multisensory executive functioning. Brain and Cognition, 55(2), 325–327. 10.1016/j.bandc.2004.02.072 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -583,46 +590,46 @@ Kingstone, A.
 . 2020. Comparative examples of noise levels. Retrieved from IAC Acoustics Blog website: https://www.iacacoustics.com/blog‐full/comparative‐examples‐of‐noise‐levels.html [ Google Scholar ]
 
 - Jacoby, O.
-,
+, 
 Hall, S. E.
-, &
+, & 
 Mattingley, J. B.
  2012. A crossmodal crossover: Opposite effects of visual and auditory perceptual load on steady‐state evoked potentials to irrelevant visual stimuli. NeuroImage, 61(4), 1050–1058. 10.1016/j.neuroimage.2012.03.040 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - John, L. K.
-,
+, 
 Loewenstein, G.
-, &
+, & 
 Prelec, D.
  2012. Measuring the prevalence of questionable research practices with incentives for truth telling. Psychological Science, 23(5), 524–532. 10.1177/0956797611430953 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Kamke, M. R.
-,
+, 
 Hall, M. G.
-,
+, 
 Lye, H. F.
-,
+, 
 Sale, M. V.
-,
+, 
 Fenlon, L. R.
-,
+, 
 Carroll, T. J.
-, …
+, … 
 Mattingley, J. B.
  2012. Visual attentional load influences plasticity in the human motor cortex. Journal of Neuroscience, 32(20), 7001–7008. 10.1523/JNEUROSCI.1028-12.2012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Keil, A.
-,
+, 
 Debener, S.
-,
+, 
 Gratton, G.
-,
+, 
 Junghöfer, M.
-,
+, 
 Kappenman, E. S.
-,
+, 
 Luck, S. J.
-, …
+, … 
 Yee, C. M.
  2014. Committee report: Publication guidelines and recommendations for studies using electroencephalography and magnetoencephalography. Psychophysiology, 51(1), 1–21. 10.1111/psyp.12147 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -630,49 +637,49 @@ Yee, C. M.
  2001. On the utility of P3 amplitude as a measure of processing capacity. Psychophysiology, 38(3), 557–577. 10.1017/s0048577201990559 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Korczak, P.
-,
+, 
 Smart, J.
-,
+, 
 Delgado, R.
-,
+, 
 M. Strobel, T.
-, &
+, & 
 Bradford, C.
 2012. Auditory steady‐state responses. Journal of the American Academy of Audiology, 23(3), 146–170. 10.3766/jaaa.23.3.3 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Körner, U.
-,
+, 
 Röer, J. P.
-,
+, 
 Buchner, A.
-, &
+, & 
 Bell, R.
  2017. Working memory capacity is equally unrelated to auditory distraction by changing‐state and deviant sounds. Journal of Memory and Language, 96, 122–137. 10.1016/j.jml.2017.05.005 [ DOI ] [ Google Scholar ]
 
 - Kuriki, S.
-,
+, 
 Nogai, T.
-, &
+, & 
 Hirata, Y.
  1995. Cortical sources of middle latency responses of auditory evoked magnetic field. Hearing Research, 92(1), 47–51. 10.1016/0378-5955(95)00195-6 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Kuwada, S.
-,
+, 
 Anderson, J. S.
-,
+, 
 Batra, R.
-,
+, 
 Fitzpatrick, D. C.
-,
+, 
 Teissier, N.
-, &
+, & 
 D’Angelo, W. R.
  2002. Sources of the scalp‐recorded amplitude‐modulation following response. Journal of the American Academy of Audiology, 13(4), 188–204. 10.1055/s-0040-1715963 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Kuwada, S.
-,
+, 
 Batra, R.
-, &
+, & 
 Maher, V. L.
  1986. Scalp potentials of normal and hearing‐impaired subjects in response to sinusoidally amplitude‐modulated tones. Hearing Research, 21(2), 179–192. 10.1016/0378-5955(86)90038-9 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -680,142 +687,144 @@ Maher, V. L.
  2005. Distracted and confused?: Selective attention under load. Trends in Cognitive Sciences, 9(2), 75–82. 10.1016/j.tics.2004.12.004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Lins, O. G.
-,
-,
+, 
+Picton, T. W.
+, 
 Boucher, B. L.
-,
+, 
 Durieux‐Smith, A.
-,
+, 
 Champagne, S. C.
-,
+, 
 Moran, L. M.
-, …
+, … 
 Savio, G.
  1996. Frequency‐specific audiometry using steady‐state responses. Ear and Hearing, 17(2), 81–96. 10.1097/00003446-199604000-00001 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Liveson, J. A.
-, &
+, & 
 Ma, D. M.
- 1999. Auditory evoked responses In Laboratory reference for clinical neurophysiology. New York: Oxford University Press;
+ 1999. Auditory evoked responses In Laboratory reference for clinical neurophysiology. New York: Oxford University Press; 
 10.1093/acprof:oso/9780195129243.003.0013 [ DOI ] [ Google Scholar ]
 
 - Luck, S. J.
-, &
+, & 
 Gaspelin, N.
  2017. How to get statistically significant effects in any ERP experiment (and why you shouldn't). Psychophysiology, 54(1), 146–157. 10.1111/psyp.12639 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Luke, R.
-,
+, 
 De Vos, A.
-, &
+, & 
 Wouters, J.
  2017. Source analysis of auditory steady‐state responses in acoustic and electric hearing. NeuroImage, 147, 568–576. 10.1016/j.neuroimage.2016.11.023 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Macaluso, E.
-, &
+, & 
 Driver, J.
  2005. Multisensory spatial interactions: A window onto functional integration in the human brain. Trends in Neurosciences, 28(5), 264–271. 10.1016/j.tins.2005.03.008 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Marsh, J. E.
-, &
+, & 
 Campbell, T. A.
  2016. Processing complex sounds passing through the rostral brainstem: The new early filter model. Frontiers in Neuroscience, 10, 136
 10.3389/fnins.2016.00136 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - McDermott, A. F.
-,
+, 
 Bavelier, D.
-, &
+, & 
 Green, C. S.
  2014. Memory abilities in action video game players. Computers in Human Behavior, 34, 69–78. 10.1016/j.chb.2014.01.018 [ DOI ] [ Google Scholar ]
 
 - Møller, A. R.
-, &
+, & 
 Jannetta, P. J.
  1983. Interpretation of brainstem auditory evoked potentials: Results from intracranial recordings in humans. Scandinavian Audiology, 12(2), 125–133. 10.3109/01050398309076235 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Molloy, K.
-,
+, 
 Lavie, N.
-, &
+, & 
 Chait, M.
  2019. Auditory figure‐ground segregation is impaired by high visual load. Journal of Neuroscience, 39(9), 1699–1708. 10.1523/JNEUROSCI.2518-18.2018 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Mossbridge, J. A.
-,
+, 
 Grabowecky, M.
-, &
+, & 
 Suzuki, S.
  2013. Seeing the song: Left auditory structures may track auditory‐visual dynamic alignment. PLoS One, 8(10), e77201
 10.1371/journal.pone.0077201 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Murray, M. M.
-,
+, 
 Santis, L. D.
-,
+, 
 Thut, G.
-, &
+, & 
 Wylie, G. R.
  2009. The costs of crossing paths and switching tasks between audition and vision. Brain and Cognition, 69(1), 47–55. 10.1016/j.bandc.2008.05.004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Nosek, B. A.
-,
+, 
 Ebersole, C. R.
-,
+, 
 DeHaven, A. C.
-, &
+, & 
 Mellor, D. T.
  2018. The preregistration revolution. Proceedings of the National Academy of Sciences of the United States of America, 115(11), 2600–2606. 10.1073/pnas.1708274114 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Pantev, C.
-,
+, 
 Roberts, L. E.
-,
+, 
 Elbert, T.
-,
+, 
 Roβ, B.
-, &
+, & 
 Wienbruch, C.
  1996. Tonotopic organization of the sources of human auditory steady‐state responses. Hearing Research, 101(1–2), 62–74. 10.1016/S0378-5955(96)00133-5 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Parks, N. A.
-,
+, 
 Hilimire, M. R.
-, &
+, & 
 Corballis, P. M.
  2011. Steady‐state signatures of visual perceptual load, multimodal distractor filtering, and neural competition. Journal of Cognitive Neuroscience, 23(5), 1113–1124. 10.1162/jocn.2010.21460 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Picton, T. W.
-,
+, 
 John, M. S.
-,
+, 
 Dimitrijevic, A.
-, &
+, & 
 Purcell, D.
  2003. Human auditory steady‐state responses: Respuestas auditivas de estado estable en humanos. International Journal of Audiology, 42(4), 177–219. 10.3109/14992020309101316 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Picton, T. W.
-,
+, 
 Skinner, C. R.
-,
+, 
 Champagne, S. C.
-,
+, 
 Kellett, A. J. C.
-, &
+, & 
 Maiste, A. C.
  1987. Potentials evoked by the sinusoidal modulation of the amplitude or frequency of a tone. The Journal of the Acoustical Society of America, 82(1), 165–178. 10.1121/1.395560 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Plourde, G.
-,
+, 
 Stapells, D. R.
-, &
+, & 
+Picton, T. W.
  1991. The human auditory steady‐state evoked potentials. Acta Oto‐Laryngologica, 111(suppl. 491), 153–160. 10.3109/00016489109136793 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Polich, J.
  2007. Updating P300: An integrative theory of P3a and P3b. Clinical Neurophysiology, 118(10), 2128–2148. 10.1016/j.clinph.2007.04.019 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Posner, M. I.
-, &
+, & 
 Mitchell, R. F.
  1967. Chronometric analysis of classification. Psychological Review, 74(5), 392–409. 10.1037/h0024913 [ DOI ] [ PubMed ] [ Google Scholar ]
 
@@ -823,50 +832,51 @@ Mitchell, R. F.
 . 2020. R: A Language and environment for statistical computing. Retrieved from https://www.R‐project.org/ [ Google Scholar ]
 
 - Roß, B.
-,
+, 
 Borgmann, C.
-,
+, 
 Draganova, R.
-,
+, 
 Roberts, L. E.
-, &
+, & 
 Pantev, C.
  2000. A high‐precision magnetoencephalographic study of human auditory steady‐state responses to amplitude‐modulated tones. The Journal of the Acoustical Society of America, 108(2), 679–691. 10.1121/1.429600 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Ross, B.
-,
+, 
 Herdman, A. T.
-, &
+, & 
 Pantev, C.
  2005. Stimulus induced desynchronization of human auditory 40‐Hz steady‐state responses. Journal of Neurophysiology, 94(6), 4082–4093. 10.1152/jn.00469.2005 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Ross, B.
-,
+, 
 Miyazaki, T.
-,
+, 
 Fujioka, T.
  2012. Interference in dichotic listening: the effect of contralateral noise on oscillatory brain networks. European Journal of Neuroscience, 35(1), 106–118. 10.1111/j.1460-9568.2011.07935.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Ross, B.
-,
-,
+, 
+Picton, T. W.
+, 
 Herdman, A. T.
-, &
+, & 
 Pantev, C.
  2004. The effect of attention on the auditory steady‐state response. Neurology & Clinical Neurophysiology, 2004, 22. [ PubMed ] [ Google Scholar ]
 
 - Roth, C.
-,
+, 
 Gupta, C. N.
-,
+, 
 Plis, S. M.
-,
+, 
 Damaraju, E.
-,
+, 
 Khullar, S.
-,
+, 
 Calhoun, V. D.
-, &
+, & 
 Bridwell, D. A.
  2013. The influence of visuospatial attention on unattended auditory 40 Hz responses. Frontiers in Human Neuroscience, 7, 370
 10.3389/fnhum.2013.00370 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
@@ -875,247 +885,144 @@ Bridwell, D. A.
 . 2019. RStudio: Integrated development for R. (Version 1.2.5033). Retrieved from http://www.rstudio.com/ [ Google Scholar ]
 
 - Sarter, M.
-,
+, 
 Gehring, W. J.
-, &
+, & 
 Kozak, R.
  2006. More attention must be paid: The neurobiology of attentional effort. Brain Research Reviews, 51(2), 145–160. 10.1016/j.brainresrev.2005.11.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Saupe, K.
-,
+, 
 Widmann, A.
-,
+, 
 Bendixen, A.
-,
+, 
 Müller, M. M.
-, &
+, & 
 Schröger, E.
  2009. Effects of intermodal attention on the auditory steady‐state response and the event‐related potential. Psychophysiology, 46(2), 321–327. 10.1111/j.1469-8986.2008.00765.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Schwartz, S.
-,
+, 
 Vuilleumier, P.
-,
+, 
 Hutton, C.
-,
+, 
 Maravita, A.
-,
+, 
 Dolan, R. J.
-, &
+, & 
 Driver, J.
  2005. Attentional load and sensory competition in human vision: Modulation of fMRI responses by load at fixation during task‐irrelevant stimulation in the peripheral visual field. Cerebral Cortex, 15(6), 770–786. 10.1093/cercor/bhh178 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Simmons, J. P.
-,
+, 
 Nelson, L. D.
-, &
+, & 
 Simonsohn, U.
  2011. False‐positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359–1366. 10.1177/0956797611417632 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Sörqvist, P.
-,
+, 
 Stenfelt, S.
-, &
+, & 
 Rönnberg, J.
  2012. Working memory capacity and visual–verbal cognitive load modulate auditory–sensory gating in the brainstem: Toward a unified view of attention. Journal of Cognitive Neuroscience, 24(11), 2147–2154. 10.1162/jocn_a_00275 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Tsuruhara, A.
-,
+, 
 Arake, M.
-,
+, 
 Ogawa, T.
-,
+, 
 Aiba, Y.
-, &
+, & 
 Tomitsuka, Y.
  2015. A study on pilot mental workload under a flight task in a simulator—Assessment by ASSR. The Japanese Journal of Ergonomics, 51(Supplement), S342–S343. 10.5100/jje.51.S342 [ DOI ] [ Google Scholar ]
 
 - Van Rossum, G.
-, &
+, & 
 Drake, F. L.
- 2009. Python 3 reference manual. Scotts Valley, CA:
+ 2009. Python 3 reference manual. Scotts Valley, CA: 
 CreateSpace. [ Google Scholar ]
 
 - von der Malsburg, T.
  2015. Py‐Span‐task—A software for testing working memory span. Zenodo. 10.5281/zenodo.18238 [ DOI ]
 
 - Wagenmakers, E.‐J.
-,
+, 
 Love, J.
-,
+, 
 Marsman, M.
-,
+, 
 Jamil, T.
-,
+, 
 Ly, A.
-,
+, 
 Verhagen, J.
-, …
+, … 
 Morey, R. D.
  2018. Bayesian inference for psychology. Part II: Example applications with JASP. Psychonomic Bulletin & Review, 25(1), 58–76. 10.3758/s13423-017-1323-7 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Wagenmakers, E.‐J.
-,
+, 
 Marsman, M.
-,
+, 
 Jamil, T.
-,
+, 
 Ly, A.
-,
+, 
 Verhagen, J.
-,
+, 
 Love, J.
-, …
+, … 
 Morey, R. D.
  2018. Bayesian inference for psychology. Part I: Theoretical advantages and practical ramifications. Psychonomic Bulletin & Review, 25(1), 35–57. 10.3758/s13423-017-1343-3 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Watter, S.
-,
+, 
 Geffen, G. M.
-, &
+, & 
 Geffen, L. B.
  2001. The n‐back as a dual‐task: P300 morphology under divided attention. Psychophysiology, 38(6), 998–1003. 10.1111/1469-8986.3860998 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Wiens, S.
- 2017, June 5. Aladins Bayes factor in R (version 3). Stockholm University;
+ 2017, June 5. Aladins Bayes factor in R (version 3). Stockholm University; 
 10.17045/sthlmuni.4981154.v3 [ DOI ] [ Google Scholar ]
 
 - Wiens, S.
-, &
+, & 
 Nilsson, M. E.
  2017. Performing contrast analysis in factorial designs: From NHST to confidence intervals and beyond. Educational and Psychological Measurement, 77(4), 690–715. 10.1177/0013164416668950 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Wiens, S.
-, &
+, & 
 Szychowska, M.
- 2020. Open data: Visual load does not decrease the auditory steady‐state response (ASSR) to 40‐Hz amplitude‐modulated tones. Stockholm, Sweden:
-Stockholm University;
+ 2020. Open data: Visual load does not decrease the auditory steady‐state response (ASSR) to 40‐Hz amplitude‐modulated tones. Stockholm, Sweden: 
+Stockholm University; 
 10.17045/sthlmuni.7324898 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Yokota, Y.
-, &
+, & 
 Naruse, Y.
  2015. Phase coherence of auditory steady‐state response reflects the amount of cognitive workload in a modified N‐back task. Neuroscience Research, 100(suppl. C), 39–45. 10.1016/j.neures.2015.06.010 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Yokota, Y.
-,
+, 
 Tanaka, S.
-,
+, 
 Miyamoto, A.
-, &
+, & 
 Naruse, Y.
  2017. Estimation of human workload from the auditory steady‐state response recorded via a wearable electroencephalography system during walking. Frontiers in Human Neuroscience, 11, 314
 10.3389/fnhum.2017.00314 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - Zhang, L.
-,
+, 
 Peng, W.
-,
+, 
 Zhang, Z.
-, &
+, & 
 Hu, L.
  2013. Distinct features of auditory steady‐state responses as compared to transient event‐related potentials. PLoS One, 8(7), e69164
 10.1371/journal.pone.0069164 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Henneman_1952" text="Henneman, 1952"}}
-- {{cite key="Shulman_2008" text="Shulman, 2008"}}
-- {{cite key="Marsh_Campbell_2016" text="Marsh & Campbell, 2016"}}
-- {{cite key="Kozak_2006" text="Kozak, 2006"}}
-- {{cite key="Driver_Noesselt_2008" text="Driver & Noesselt, 2008"}}
-- {{cite key="Macaluso_Driver_2005" text="Macaluso & Driver, 2005"}}
-- {{cite key="Pernier_2000" text="Pernier, 2000"}}
-- {{cite key="Talmachoff_1981" text="Talmachoff, 1981"}}
-- {{cite key="Maiste_1987" text="Maiste, 1987"}}
-- {{cite key="Purcell_2003" text="Purcell, 2003"}}
-- {{cite key="Dimitrijevic_et_al__2002" text="Dimitrijevic et al., 2002"}}
-- {{cite key="Maher_1986" text="Maher, 1986"}}
-- {{cite key="Lins_et_al__1996" text="Lins et al., 1996"}}
-- {{cite key="Picton_et_al__2003" text="Picton et al., 2003"}}
-- {{cite key="Galambos_et_al__1981" text="Galambos et al., 1981"}}
-- {{cite key="Collura_1995" text="Collura, 1995"}}
-- {{cite key="Gutschalk_et_al__1999" text="Gutschalk et al., 1999"}}
-- {{cite key="Herdman_et_al__2002" text="Herdman et al., 2002"}}
-- {{cite key="Joutsiniemi_1989" text="Joutsiniemi, 1989"}}
-- {{cite key="Picton_et_al__1987" text="Picton et al., 1987"}}
-- {{cite key="Pantev_2000" text="Pantev, 2000"}}
-- {{cite key="Hall_2007" text="Hall, 2007"}}
-- {{cite key="Liveson_Ma_1999" text="Liveson & Ma, 1999"}}
-- {{cite key="Jannetta_1983" text="Jannetta, 1983"}}
-- {{cite key="Chauvel_2001" text="Chauvel, 2001"}}
-- {{cite key="Hirata_1995" text="Hirata, 1995"}}
-- {{cite key="Bradford_2012" text="Bradford, 2012"}}
-- {{cite key="Wouters_2017" text="Wouters, 2017"}}
-- {{cite key="Picton_1991" text="Picton, 1991"}}
-- {{cite key="Azzena_et_al__1995" text="Azzena et al., 1995"}}
-- {{cite key="Pantev_2005" text="Pantev, 2005"}}
-- {{cite key="Hu_2013" text="Hu, 2013"}}
-- {{cite key="Wienbruch_1996" text="Wienbruch, 1996"}}
-- {{cite key="Ross_et_al__2005" text="Ross et al., 2005"}}
-- {{cite key="Zhang_et_al__2013" text="Zhang et al., 2013"}}
-- {{cite key="Pantev_2004" text="Pantev, 2004"}}
-- {{cite key="Hunt_Kingstone_2004" text="Hunt & Kingstone, 2004"}}
-- {{cite key="Wylie_2009" text="Wylie, 2009"}}
-- {{cite key="Corballis_2011" text="Corballis, 2011"}}
-- {{cite key="Harbers_2010" text="Harbers, 2010"}}
-- {{cite key="Arnfred_2011" text="Arnfred, 2011"}}
-- {{cite key="Roth_et_al__2013" text="Roth et al., 2013"}}
-- {{cite key="Tomitsuka_2015" text="Tomitsuka, 2015"}}
-- {{cite key="Yokota_Naruse_2015" text="Yokota & Naruse, 2015"}}
-- {{cite key="Naruse_2017" text="Naruse, 2017"}}
-- {{cite key="Tsuruhara_et_al__2015" text="Tsuruhara et al., 2015"}}
-- {{cite key="Yokota_et_al__2017" text="Yokota et al., 2017"}}
-- {{cite key="Bulanova_et_al__2011" text="Bulanova et al., 2011"}}
-- {{cite key="Parks_et_al__2011" text="Parks et al., 2011"}}
-- {{cite key="Suzuki_2013" text="Suzuki, 2013"}}
-- {{cite key="Jong_et_al__2010" text="Jong et al., 2010"}}
-- {{cite key="Prelec_2012" text="Prelec, 2012"}}
-- {{cite key="Luck_Gaspelin_2017" text="Luck & Gaspelin, 2017"}}
-- {{cite key="Simonsohn_2011" text="Simonsohn, 2011"}}
-- {{cite key="Dienes_2008" text="Dienes, 2008"}}
-- {{cite key="Wiens_Nilsson_2017" text="Wiens & Nilsson, 2017"}}
-- {{cite key="Dienes_McLatchie_2018" text="Dienes & McLatchie, 2018"}}
-- {{cite key="Lavie_2005" text="Lavie, 2005"}}
-- {{cite key="Mellor_2018" text="Mellor, 2018"}}
-- {{cite key="Dienes_2016" text="Dienes, 2016"}}
-- {{cite key="Polich_2007" text="Polich, 2007"}}
-- {{cite key="Minderaa_2006" text="Minderaa, 2006"}}
-- {{cite key="Polich_2006" text="Polich, 2006"}}
-- {{cite key="Kok_2001" text="Kok, 2001"}}
-- {{cite key="Geffen_2001" text="Geffen, 2001"}}
-- {{cite key="Hart_Staveland_1988" text="Hart & Staveland, 1988"}}
-- {{cite key="Halin_et_al__2015" text="Halin et al., 2015"}}
-- {{cite key="Wiens_Szychowska_2020" text="Wiens & Szychowska, 2020"}}
-- {{cite key="10.17605/OSF.IO/UYJVA" doi="10.17605/OSF.IO/UYJVA" text="10.17605/OSF.IO/UYJVA"}}
-- {{cite key="Gramfort_et_al__2013" text="Gramfort et al., 2013"}}
-- {{cite key="Rossum_Drake_2009" text="Rossum & Drake, 2009"}}
-- {{cite key="Team_2020" text="Team, 2020"}}
-- {{cite key="Team_2019" text="Team, 2019"}}
-- {{cite key="Conway_et_al__2005" text="Conway et al., 2005"}}
-- {{cite key="Malsburg_2015" text="Malsburg, 2015"}}
-- {{cite key="Keil_et_al__2014" text="Keil et al., 2014"}}
-- {{cite key="Dienes_2014" text="Dienes, 2014"}}
-- {{cite key="Wiens_2017" text="Wiens, 2017"}}
-- {{cite key="10.17605/OSF.IO/JVMFD" doi="10.17605/OSF.IO/JVMFD" text="10.17605/OSF.IO/JVMFD"}}
-- {{cite key="Borg_Borg_2002" text="Borg & Borg, 2002"}}
-- {{cite key="Hellige_Webster_1981" text="Hellige & Webster, 1981"}}
-- {{cite key="Green_2014" text="Green, 2014"}}
-- {{cite key="Posner_Mitchell_1967" text="Posner & Mitchell, 1967"}}
-- {{cite key="Mattingley_2012" text="Mattingley, 2012"}}
-- {{cite key="Kamke_et_al__2012" text="Kamke et al., 2012"}}
-- {{cite key="Schwartz_et_al__2005" text="Schwartz et al., 2005"}}
-- {{cite key="Acoustics_2020" text="Acoustics, 2020"}}
-- {{cite key="Giard_et_al__2000" text="Giard et al., 2000"}}
-- {{cite key="Brugge_et_al__2009" text="Brugge et al., 2009"}}
-- {{cite key="Engelien_2000" text="Engelien, 2000"}}
-- {{cite key="Gutschalk_1999" text="Gutschalk, 1999"}}
-- {{cite key="Herdman_2002" text="Herdman, 2002"}}
-- {{cite key="Pantev_1996" text="Pantev, 1996"}}
-- {{cite key="Fujioka_2012" text="Fujioka, 2012"}}
-- {{cite key="Chait_2019" text="Chait, 2019"}}
-- {{cite key="Giraud_et_al__2000" text="Giraud et al., 2000"}}
-- {{cite key="Kuwada_et_al__2002" text="Kuwada et al., 2002"}}
-- {{cite key="Luke_et_al__2017" text="Luke et al., 2017"}}
-- {{cite key="Plourde_et_al__1991" text="Plourde et al., 1991"}}
-- {{cite key="Bell_2017" text="Bell, 2017"}}

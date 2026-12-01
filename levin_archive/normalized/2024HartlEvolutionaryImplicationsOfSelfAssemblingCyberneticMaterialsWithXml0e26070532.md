@@ -3,7 +3,7 @@ title: "Evolutionary Implications of Self-Assembling Cybernetic Materials with C
 year: "2024"
 doi: "10.3390/e26070532"
 source_format: "xml"
-source_path: "levin_archive\papers\2024HartlEvolutionaryImplicationsOfSelfAssemblingCyberneticMate.xml"
+source_path: "levin_archive/papers/2024HartlEvolutionaryImplicationsOfSelfAssemblingCyberneticMate.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -1,13 +1,14 @@
 ---
-title: "\\\\"Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants,\\\\" Scientific Reports , 10: 4512"
+title: "Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants , Scientific Reports , 10: 4512"
 year: "2020"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2020JajooSertralineInducesDnaDamageAndCellularToxicityIn.md"
+source_path: "levin_archive/papers/2020JajooSertralineInducesDnaDamageAndCellularToxicityIn.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# \\"Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants,\\" Scientific Reports , 10: 4512
+
+# Sertraline induces DNA damage and cellular toxicity in Drosophila that can be ameliorated by antioxidants , Scientific Reports , 10: 4512
 
 ## Abstract
 
@@ -149,17 +150,25 @@ The datasets generated during and/or analyzed during the current study are avail
 
 Sghendo, L. & Mifsud, J. Understanding the molecular pharmacology of the serotonergic system: using fluoxetine as a model. J. Pharm. Pharmacology 64 , 317–325, {{cite key="10.1111/j.2042-7158.2011.01384.x" doi="10.1111/j.2042-7158.2011.01384.x" text="10.1111/j.2042-7158.2011.01384.x"}} 2012.
 
+Article CAS Google Scholar
+
 - Levin, M., Buznikov, G. A. & Lauder, J. M. Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis. Developmental Neurosci. 28 , 171–185, {{cite key="10.1159/000091915" doi="10.1159/000091915" text="10.1159/000091915"}} 2006. Article CAS Google Scholar
 
 Levin, M., Buznikov, G. A. & Lauder, J. M. Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis. Developmental Neurosci. 28 , 171–185, {{cite key="10.1159/000091915" doi="10.1159/000091915" text="10.1159/000091915"}} 2006.
+
+Article CAS Google Scholar
 
 - Vitalis, T. & Parnavelas, J. G. The role of serotonin in early cortical development. Dev. Neurosci. 25 , 245–256, {{cite key="10.1159/000072272" doi="10.1159/000072272" text="10.1159/000072272"}} 2003. Article CAS PubMed Google Scholar
 
 Vitalis, T. & Parnavelas, J. G. The role of serotonin in early cortical development. Dev. Neurosci. 25 , 245–256, {{cite key="10.1159/000072272" doi="10.1159/000072272" text="10.1159/000072272"}} 2003.
 
+Article CAS PubMed Google Scholar
+
 - Gaspar, P., Cases, O. & Maroteaux, L. The developmental role of serotonin: news from mouse molecular genetics. Nat. Rev. Neurosci. 4 , 1002–1012 2003. Article CAS Google Scholar
 
 Gaspar, P., Cases, O. & Maroteaux, L. The developmental role of serotonin: news from mouse molecular genetics. Nat. Rev. Neurosci. 4 , 1002–1012 2003.
+
+Article CAS Google Scholar
 
 - Schroeter, S. & Blakely, R. D. Drug targets in the embryo. Studies on the cocaine- and antidepressant-sensitive serotonin transporter. Ann. NY. Acad. Sci. 801 , 239–255 1996. Article ADS CAS Google Scholar
 
@@ -171,9 +180,13 @@ Article ADS CAS Google Scholar
 
 Shuey, D. L., Yavarone, M., Sadler, T. W. & Lauder, J. M. Serotonin and morphogenesis in the cultured mouse embryo. Adv. Exp. Med. Biol. 265 , 205–215 1990.
 
+Article CAS Google Scholar
+
 - Lobikin, M. et al . Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8 , ra99, {{cite key="10.1126/scisignal.aac6609" doi="10.1126/scisignal.aac6609" text="10.1126/scisignal.aac6609"}} 2015. Article CAS PubMed Google Scholar
 
 Lobikin, M. et al . Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation. Sci. Signal. 8 , ra99, {{cite key="10.1126/scisignal.aac6609" doi="10.1126/scisignal.aac6609" text="10.1126/scisignal.aac6609"}} 2015.
+
+Article CAS PubMed Google Scholar
 
 - Lobikin, M., Chernet, B., Lobo, D. & Levin, M. Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo . Phys. Biol. 9 , 065002, {{cite key="10.1088/1478-3975/9/6/065002" doi="10.1088/1478-3975/9/6/065002" text="10.1088/1478-3975/9/6/065002"}} 2012. Article ADS CAS PubMed PubMed Central Google Scholar
 
@@ -185,57 +198,85 @@ Article ADS CAS PubMed PubMed Central Google Scholar
 
 Blackiston, D., Adams, D. S., Lemire, J. M., Lobikin, M. & Levin, M. Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Model. mechanisms 4 , 67–85, {{cite key="10.1242/dmm.005561" doi="10.1242/dmm.005561" text="10.1242/dmm.005561"}} 2011.
 
+Article CAS Google Scholar
+
 - Trevino, L. A., Ruble, M. W., Trevino, K., Weinstein, L. M. & Gresky, D. P. Antidepressant Medication Prescribing Practices for Treatment of Major Depressive Disorder. Psychiatr. Serv. 68 , 199–202, {{cite key="10.1176/appi.ps.201600087" doi="10.1176/appi.ps.201600087" text="10.1176/appi.ps.201600087"}} 2017. Article PubMed Google Scholar
 
 Trevino, L. A., Ruble, M. W., Trevino, K., Weinstein, L. M. & Gresky, D. P. Antidepressant Medication Prescribing Practices for Treatment of Major Depressive Disorder. Psychiatr. Serv. 68 , 199–202, {{cite key="10.1176/appi.ps.201600087" doi="10.1176/appi.ps.201600087" text="10.1176/appi.ps.201600087"}} 2017.
+
+Article PubMed Google Scholar
 
 - Davies, T. S. & Kluwe, W. M. Preclinical toxicological evaluation of sertraline hydrochloride. Drug. Chem. Toxicol. 21 , 521–537, {{cite key="10.3109/01480549809002220" doi="10.3109/01480549809002220" text="10.3109/01480549809002220"}} 1998. Article CAS PubMed Google Scholar
 
 Davies, T. S. & Kluwe, W. M. Preclinical toxicological evaluation of sertraline hydrochloride. Drug. Chem. Toxicol. 21 , 521–537, {{cite key="10.3109/01480549809002220" doi="10.3109/01480549809002220" text="10.3109/01480549809002220"}} 1998.
 
+Article CAS PubMed Google Scholar
+
 - Bozkurt, G. et al . Clastogenicity of selective serotonin-reuptake inhibitors. Mutat. Res. 558 , 137–144, {{cite key="10.1016/j.mrgentox.2003.11.005" doi="10.1016/j.mrgentox.2003.11.005" text="10.1016/j.mrgentox.2003.11.005"}} 2004. Article CAS PubMed Google Scholar
 
 Bozkurt, G. et al . Clastogenicity of selective serotonin-reuptake inhibitors. Mutat. Res. 558 , 137–144, {{cite key="10.1016/j.mrgentox.2003.11.005" doi="10.1016/j.mrgentox.2003.11.005" text="10.1016/j.mrgentox.2003.11.005"}} 2004.
+
+Article CAS PubMed Google Scholar
 
 - Scheffel, U., Kim, S., Cline, E. J. & Kuhar, M. J. Occupancy of the serotonin transporter by fluoxetine, paroxetine, and sertraline: in vivo studies with [125I]RTI-55. Synap. 16 , 263–268 1994. Article CAS Google Scholar
 
 Scheffel, U., Kim, S., Cline, E. J. & Kuhar, M. J. Occupancy of the serotonin transporter by fluoxetine, paroxetine, and sertraline: in vivo studies with [125I]RTI-55. Synap. 16 , 263–268 1994.
 
+Article CAS Google Scholar
+
 - Yavarone, M. S., Shuey, D. L., Tamir, H., Sadler, T. W. & Lauder, J. M. Serotonin and cardiac morphogenesis in the mouse embryo. Teratology 47 , 573–584, {{cite key="10.1002/tera.1420470609" doi="10.1002/tera.1420470609" text="10.1002/tera.1420470609"}} 1993. Article CAS PubMed Google Scholar
 
 Yavarone, M. S., Shuey, D. L., Tamir, H., Sadler, T. W. & Lauder, J. M. Serotonin and cardiac morphogenesis in the mouse embryo. Teratology 47 , 573–584, {{cite key="10.1002/tera.1420470609" doi="10.1002/tera.1420470609" text="10.1002/tera.1420470609"}} 1993.
+
+Article CAS PubMed Google Scholar
 
 - Shuey, D. L., Sadler, T. W. & Lauder, J. M. Serotonin as a regulator of craniofacial morphogenesis: site specific malformations following exposure to serotonin uptake inhibitors. Teratology 46 , 367–378 1992. Article CAS Google Scholar
 
 Shuey, D. L., Sadler, T. W. & Lauder, J. M. Serotonin as a regulator of craniofacial morphogenesis: site specific malformations following exposure to serotonin uptake inhibitors. Teratology 46 , 367–378 1992.
 
+Article CAS Google Scholar
+
 - Kalyoncu, N. I., Ozyavuz, R. & Karaoglu, S. Sertraline inhibits the contractile responses to noradrenaline, KCl and electrical field stimulation of rat isolated vas deferens. J. Auton. Pharmacol. 19 , 365–369 1999. Article CAS Google Scholar
 
 Kalyoncu, N. I., Ozyavuz, R. & Karaoglu, S. Sertraline inhibits the contractile responses to noradrenaline, KCl and electrical field stimulation of rat isolated vas deferens. J. Auton. Pharmacol. 19 , 365–369 1999.
+
+Article CAS Google Scholar
 
 - Ohno, Y., Hibino, H., Lossin, C., Inanobe, A. & Kurachi, Y. Inhibition of astroglial Kir4.1 channels by selective serotonin reuptake inhibitors. Brain Res. 1178 , 44–51, {{cite key="10.1016/j.brainres.2007.08.018" doi="10.1016/j.brainres.2007.08.018" text="10.1016/j.brainres.2007.08.018"}} 2007. Article CAS PubMed Google Scholar
 
 Ohno, Y., Hibino, H., Lossin, C., Inanobe, A. & Kurachi, Y. Inhibition of astroglial Kir4.1 channels by selective serotonin reuptake inhibitors. Brain Res. 1178 , 44–51, {{cite key="10.1016/j.brainres.2007.08.018" doi="10.1016/j.brainres.2007.08.018" text="10.1016/j.brainres.2007.08.018"}} 2007.
 
+Article CAS PubMed Google Scholar
+
 - Reddy, K. K. et al . The antidepressant sertraline downregulates Akt and has activity against melanoma cells. Pigment. Cell melanoma Res. 21 , 451–456, {{cite key="10.1111/j.1755-148X.2008.00481.x" doi="10.1111/j.1755-148X.2008.00481.x" text="10.1111/j.1755-148X.2008.00481.x"}} 2008. Article CAS PubMed Google Scholar
 
 Reddy, K. K. et al . The antidepressant sertraline downregulates Akt and has activity against melanoma cells. Pigment. Cell melanoma Res. 21 , 451–456, {{cite key="10.1111/j.1755-148X.2008.00481.x" doi="10.1111/j.1755-148X.2008.00481.x" text="10.1111/j.1755-148X.2008.00481.x"}} 2008.
+
+Article CAS PubMed Google Scholar
 
 - Wang, G. K., Mitchell, J. & Wang, S. Y. Block of persistent late Na+ currents by antidepressant sertraline and paroxetine. J. Membr. Biol. 222 , 79–90, {{cite key="10.1007/s00232-008-9103-y" doi="10.1007/s00232-008-9103-y" text="10.1007/s00232-008-9103-y"}} 2008. Article CAS PubMed Google Scholar
 
 Wang, G. K., Mitchell, J. & Wang, S. Y. Block of persistent late Na+ currents by antidepressant sertraline and paroxetine. J. Membr. Biol. 222 , 79–90, {{cite key="10.1007/s00232-008-9103-y" doi="10.1007/s00232-008-9103-y" text="10.1007/s00232-008-9103-y"}} 2008.
 
+Article CAS PubMed Google Scholar
+
 - Amit, B. H. et al . Proapoptotic and chemosensitizing effects of selective serotonin reuptake inhibitors on T cell lymphoma/leukemia (Jurkat) in vitro . Eur. neuropsychopharmacology: J. Eur. Coll. Neuropsychopharmacology 19 , 726–734, {{cite key="10.1016/j.euroneuro.2009.06.003" doi="10.1016/j.euroneuro.2009.06.003" text="10.1016/j.euroneuro.2009.06.003"}} 2009. Article CAS Google Scholar
 
 Amit, B. H. et al . Proapoptotic and chemosensitizing effects of selective serotonin reuptake inhibitors on T cell lymphoma/leukemia (Jurkat) in vitro . Eur. neuropsychopharmacology: J. Eur. Coll. Neuropsychopharmacology 19 , 726–734, {{cite key="10.1016/j.euroneuro.2009.06.003" doi="10.1016/j.euroneuro.2009.06.003" text="10.1016/j.euroneuro.2009.06.003"}} 2009.
+
+Article CAS Google Scholar
 
 - Huang, C. J. et al . Effect of the antidepressant sertraline on Ca2+ fluxes in Madin-Darby canine renal tubular cells. J. Recept. Signal. Transduct. Res. 29 , 342–348, {{cite key="10.3109/10799890903295135" doi="10.3109/10799890903295135" text="10.3109/10799890903295135"}} 2009. Article CAS PubMed Google Scholar
 
 Huang, C. J. et al . Effect of the antidepressant sertraline on Ca2+ fluxes in Madin-Darby canine renal tubular cells. J. Recept. Signal. Transduct. Res. 29 , 342–348, {{cite key="10.3109/10799890903295135" doi="10.3109/10799890903295135" text="10.3109/10799890903295135"}} 2009.
 
+Article CAS PubMed Google Scholar
+
 - Wichman, C. et al . Recent trends in selective serotonin reuptake inhibitor use in pregnancy. J. Clin. Psychopharmacol. 28 , 714–716 2008. Article Google Scholar
 
 Wichman, C. et al . Recent trends in selective serotonin reuptake inhibitor use in pregnancy. J. Clin. Psychopharmacol. 28 , 714–716 2008.
+
+Article Google Scholar
 
 - Reefhuis, J. et al . Specific SSRIs and birth defects: Bayesian analysis to interpret new data in the context of previous reports. BMJ 351 , h3190, {{cite key="10.1136/bmj.h3190" doi="10.1136/bmj.h3190" text="10.1136/bmj.h3190"}} 2015. Article PubMed PubMed Central Google Scholar
 
@@ -247,6 +288,8 @@ Article PubMed PubMed Central Google Scholar
 
 Shen, Z. Q. et al . Sertraline use in the first trimester and risk of congenital anomalies: a systemic review and meta-analysis of cohort studies. Br. J. Clin. Pharmacol. 83 , 909–922, {{cite key="10.1111/bcp.13161" doi="10.1111/bcp.13161" text="10.1111/bcp.13161"}} 2017.
 
+Article CAS PubMed Google Scholar
+
 - Pedersen, L. H., Henriksen, T. B., Vestergaard, M., Olsen, J. & Bech, B. H. Selective serotonin reuptake inhibitors in pregnancy and congenital malformations: population based cohort study. BMJ 339 , b3569, {{cite key="10.1136/bmj.b3569" doi="10.1136/bmj.b3569" text="10.1136/bmj.b3569"}} 2009. Article PubMed PubMed Central Google Scholar
 
 Pedersen, L. H., Henriksen, T. B., Vestergaard, M., Olsen, J. & Bech, B. H. Selective serotonin reuptake inhibitors in pregnancy and congenital malformations: population based cohort study. BMJ 339 , b3569, {{cite key="10.1136/bmj.b3569" doi="10.1136/bmj.b3569" text="10.1136/bmj.b3569"}} 2009.
@@ -257,65 +300,97 @@ Article PubMed PubMed Central Google Scholar
 
 Bérard, A., Zhao, J.-P. & Sheehy, O. Sertraline use during pregnancy and the risk of major malformations. Am. J. Obstet. Gynecol. 212 , 795.e791–795.e712, {{cite key="10.1016/j.ajog.2015.01.034" doi="10.1016/j.ajog.2015.01.034" text="10.1016/j.ajog.2015.01.034"}} 2015.
 
+Article CAS Google Scholar
+
 - Louik, C., Lin, A. E., Werler, M. M., Hernández-Díaz, S. & Mitchell, A. A. First-Trimester Use of Selective Serotonin-Reuptake Inhibitors and the Risk of Birth Defects. N. Engl. J. Med. 356 , 2675–2683, {{cite key="10.1056/NEJMoa067407" doi="10.1056/NEJMoa067407" text="10.1056/NEJMoa067407"}} 2007. Article CAS PubMed Google Scholar
 
 Louik, C., Lin, A. E., Werler, M. M., Hernández-Díaz, S. & Mitchell, A. A. First-Trimester Use of Selective Serotonin-Reuptake Inhibitors and the Risk of Birth Defects. N. Engl. J. Med. 356 , 2675–2683, {{cite key="10.1056/NEJMoa067407" doi="10.1056/NEJMoa067407" text="10.1056/NEJMoa067407"}} 2007.
+
+Article CAS PubMed Google Scholar
 
 - Harrington, R. A., Lee, L.-C., Crum, R. M., Zimmerman, A. W. & Hertz-Picciotto, I. Prenatal SSRI Use and Offspring With Autism Spectrum Disorder or Developmental Delay. Pediatrics , peds. 2013-3406, {{cite key="10.1542/peds.2013-3406" doi="10.1542/peds.2013-3406" text="10.1542/peds.2013-3406"}} 2014. Article Google Scholar
 
 Harrington, R. A., Lee, L.-C., Crum, R. M., Zimmerman, A. W. & Hertz-Picciotto, I. Prenatal SSRI Use and Offspring With Autism Spectrum Disorder or Developmental Delay. Pediatrics , peds. 2013-3406, {{cite key="10.1542/peds.2013-3406" doi="10.1542/peds.2013-3406" text="10.1542/peds.2013-3406"}} 2014.
 
+Article Google Scholar
+
 - Yazdy, M. M., Mitchell, A. A., Louik, C. & Werler, M. M. Use of Selective Serotonin-Reuptake Inhibitors during Pregnancy and the Risk of Clubfoot. Epidemiol. 25 , 859–865, {{cite key="10.1097/EDE.0000000000000157" doi="10.1097/EDE.0000000000000157" text="10.1097/EDE.0000000000000157"}} 2014. Article Google Scholar
 
 Yazdy, M. M., Mitchell, A. A., Louik, C. & Werler, M. M. Use of Selective Serotonin-Reuptake Inhibitors during Pregnancy and the Risk of Clubfoot. Epidemiol. 25 , 859–865, {{cite key="10.1097/EDE.0000000000000157" doi="10.1097/EDE.0000000000000157" text="10.1097/EDE.0000000000000157"}} 2014.
+
+Article Google Scholar
 
 - Chambers, C. D. et al . Selective Serotonin-Reuptake Inhibitors and Risk of Persistent Pulmonary Hypertension of the Newborn. N. Engl. J. Med. 354 , 579–587, {{cite key="10.1056/NEJMoa052744" doi="10.1056/NEJMoa052744" text="10.1056/NEJMoa052744"}} 2006. Article CAS PubMed Google Scholar
 
 Chambers, C. D. et al . Selective Serotonin-Reuptake Inhibitors and Risk of Persistent Pulmonary Hypertension of the Newborn. N. Engl. J. Med. 354 , 579–587, {{cite key="10.1056/NEJMoa052744" doi="10.1056/NEJMoa052744" text="10.1056/NEJMoa052744"}} 2006.
 
+Article CAS PubMed Google Scholar
+
 - Oberlander, T. F., Warburton, W., Misri, S., Aghajanian, J. & Hertzman, C. Neonatal Outcomes After Prenatal Exposure to Selective Serotonin Reuptake Inhibitor Antidepressants and Maternal Depression Using Population-Based Linked Health Data. Arch. Gen. Psychiatry 63 , 898–906, {{cite key="10.1001/archpsyc.63.8.898" doi="10.1001/archpsyc.63.8.898" text="10.1001/archpsyc.63.8.898"}} 2006. Article PubMed Google Scholar
 
 Oberlander, T. F., Warburton, W., Misri, S., Aghajanian, J. & Hertzman, C. Neonatal Outcomes After Prenatal Exposure to Selective Serotonin Reuptake Inhibitor Antidepressants and Maternal Depression Using Population-Based Linked Health Data. Arch. Gen. Psychiatry 63 , 898–906, {{cite key="10.1001/archpsyc.63.8.898" doi="10.1001/archpsyc.63.8.898" text="10.1001/archpsyc.63.8.898"}} 2006.
+
+Article PubMed Google Scholar
 
 - Suri, R. et al . Effects of Antenatal Depression and Antidepressant Treatment on Gestational Age at Birth and Risk of Preterm Birth. Am. J. Psychiatry 164 , 1206–1213, {{cite key="10.1176/appi.ajp.2007.06071172" doi="10.1176/appi.ajp.2007.06071172" text="10.1176/appi.ajp.2007.06071172"}} 2007. Article PubMed Google Scholar
 
 Suri, R. et al . Effects of Antenatal Depression and Antidepressant Treatment on Gestational Age at Birth and Risk of Preterm Birth. Am. J. Psychiatry 164 , 1206–1213, {{cite key="10.1176/appi.ajp.2007.06071172" doi="10.1176/appi.ajp.2007.06071172" text="10.1176/appi.ajp.2007.06071172"}} 2007.
 
+Article PubMed Google Scholar
+
 - Gentile, S. The safety of newer antidepressants in pregnancy and breastfeeding. Drug. safety: an. Int. J. Med. Toxicol. drug. experience 28 , 137–152 2005. Article CAS Google Scholar
 
 Gentile, S. The safety of newer antidepressants in pregnancy and breastfeeding. Drug. safety: an. Int. J. Med. Toxicol. drug. experience 28 , 137–152 2005.
+
+Article CAS Google Scholar
 
 - Andalib, S. et al . Maternal SSRI exposure increases the risk of autistic offspring: A meta-analysis and systematic review. Eur. Psychiatry 45 , 161–166, {{cite key="10.1016/j.eurpsy.2017.06.001" doi="10.1016/j.eurpsy.2017.06.001" text="10.1016/j.eurpsy.2017.06.001"}} 2017. Article CAS PubMed Google Scholar
 
 Andalib, S. et al . Maternal SSRI exposure increases the risk of autistic offspring: A meta-analysis and systematic review. Eur. Psychiatry 45 , 161–166, {{cite key="10.1016/j.eurpsy.2017.06.001" doi="10.1016/j.eurpsy.2017.06.001" text="10.1016/j.eurpsy.2017.06.001"}} 2017.
 
+Article CAS PubMed Google Scholar
+
 - Levinson-Castiel, R., Merlob, P., Linder, N., Sirota, L. & Klinger, G. Neonatal abstinence syndrome after in utero exposure to selective serotonin reuptake inhibitors in term infants. Arch. pediatrics Adolesc. Med. 160 , 173–176, {{cite key="10.1001/archpedi.160.2.173" doi="10.1001/archpedi.160.2.173" text="10.1001/archpedi.160.2.173"}} 2006. Article Google Scholar
 
 Levinson-Castiel, R., Merlob, P., Linder, N., Sirota, L. & Klinger, G. Neonatal abstinence syndrome after in utero exposure to selective serotonin reuptake inhibitors in term infants. Arch. pediatrics Adolesc. Med. 160 , 173–176, {{cite key="10.1001/archpedi.160.2.173" doi="10.1001/archpedi.160.2.173" text="10.1001/archpedi.160.2.173"}} 2006.
+
+Article Google Scholar
 
 - McDowell, G., Rajadurai, S. & Levin, M. From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning. Philos. Trans. R. Soc. Lond. B Biol. Sci. 371 , 20150409 2016. Article Google Scholar
 
 McDowell, G., Rajadurai, S. & Levin, M. From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning. Philos. Trans. R. Soc. Lond. B Biol. Sci. 371 , 20150409 2016.
 
+Article Google Scholar
+
 - Hernandez-Diaz, S. & Levin, M. Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants. Reprod. Toxicol. 47 , 111–114, {{cite key="10.1016/j.reprotox.2014.04.008" doi="10.1016/j.reprotox.2014.04.008" text="10.1016/j.reprotox.2014.04.008"}} 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Hernandez-Diaz, S. & Levin, M. Alteration of bioelectrically-controlled processes in the embryo: a teratogenic mechanism for anticonvulsants. Reprod. Toxicol. 47 , 111–114, {{cite key="10.1016/j.reprotox.2014.04.008" doi="10.1016/j.reprotox.2014.04.008" text="10.1016/j.reprotox.2014.04.008"}} 2014.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Fukumoto, T., Kema, I. P. & Levin, M. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 , 794–803 2005. Article CAS Google Scholar
 
 Fukumoto, T., Kema, I. P. & Levin, M. Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol. 15 , 794–803 2005.
 
+Article CAS Google Scholar
+
 - Fukumoto, T., Blakely, R. & Levin, M. Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci. 27 , 349–363 2005. Article CAS Google Scholar
 
 Fukumoto, T., Blakely, R. & Levin, M. Serotonin transporter function is an early step in left-right patterning in chick and frog embryos. Dev. Neurosci. 27 , 349–363 2005.
+
+Article CAS Google Scholar
 
 - Conners, D. E., Rogers, E. D., Armbrust, K. L., Kwon, J. W. & Black, M. C. Growth and development of tadpoles (Xenopus laevis) exposed to selective serotonin reuptake inhibitors, fluoxetine and sertraline, throughout metamorphosis. Environ. Toxicol. Chem. / SETAC 28 , 2671–2676 2009. Article CAS Google Scholar
 
 Conners, D. E., Rogers, E. D., Armbrust, K. L., Kwon, J. W. & Black, M. C. Growth and development of tadpoles (Xenopus laevis) exposed to selective serotonin reuptake inhibitors, fluoxetine and sertraline, throughout metamorphosis. Environ. Toxicol. Chem. / SETAC 28 , 2671–2676 2009.
 
+Article CAS Google Scholar
+
 - Sen, A. & Cox, R. T. Fly Models of Human Diseases: Drosophila as a Model for Understanding Human Mitochondrial Mutations and Disease. Curr. Top. Dev. Biol. 121 , 1–27, {{cite key="10.1016/bs.ctdb.2016.07.001" doi="10.1016/bs.ctdb.2016.07.001" text="10.1016/bs.ctdb.2016.07.001"}} 2017. Article CAS PubMed Google Scholar
 
 Sen, A. & Cox, R. T. Fly Models of Human Diseases: Drosophila as a Model for Understanding Human Mitochondrial Mutations and Disease. Curr. Top. Dev. Biol. 121 , 1–27, {{cite key="10.1016/bs.ctdb.2016.07.001" doi="10.1016/bs.ctdb.2016.07.001" text="10.1016/bs.ctdb.2016.07.001"}} 2017.
+
+Article CAS PubMed Google Scholar
 
 - Coutelis, J. B., Petzoldt, A. G., Speder, P., Suzanne, M. & Noselli, S. Left-right asymmetry in Drosophila. Semin Cell Dev Biol 2008.
 
@@ -325,25 +400,37 @@ Coutelis, J. B., Petzoldt, A. G., Speder, P., Suzanne, M. & Noselli, S. Left-rig
 
 Cheng, L., Baonza, A. & Grifoni, D. Drosophila Models of Human Disease. Biomed. Res. Int. 2018 , 7214974, {{cite key="10.1155/2018/7214974" doi="10.1155/2018/7214974" text="10.1155/2018/7214974"}} 2018.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Pandey, U. B. & Nichols, C. D. Human disease models in Drosophila melanogaster and the role of the fly in therapeutic drug discovery. Pharmacol. Rev. 63 , 411–436, {{cite key="10.1124/pr.110.003293" doi="10.1124/pr.110.003293" text="10.1124/pr.110.003293"}} 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Pandey, U. B. & Nichols, C. D. Human disease models in Drosophila melanogaster and the role of the fly in therapeutic drug discovery. Pharmacol. Rev. 63 , 411–436, {{cite key="10.1124/pr.110.003293" doi="10.1124/pr.110.003293" text="10.1124/pr.110.003293"}} 2011.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Colas, J. F., Launay, J. M. & Maroteaux, L. Maternal and zygotic control of serotonin biosynthesis are both necessary for Drosophila germband extension. Mech. Dev. 87 , 67–76 1999. Article CAS Google Scholar
 
 Colas, J. F., Launay, J. M. & Maroteaux, L. Maternal and zygotic control of serotonin biosynthesis are both necessary for Drosophila germband extension. Mech. Dev. 87 , 67–76 1999.
 
+Article CAS Google Scholar
+
 - Colas, J. F., Launay, J. M., Vonesch, J. L., Hickel, P. & Maroteaux, L. Serotonin synchronises convergent extension of ectoderm with morphogenetic gastrulation movements in Drosophila. Mech. Dev. 87 , 77–91 1999. Article CAS Google Scholar
 
 Colas, J. F., Launay, J. M., Vonesch, J. L., Hickel, P. & Maroteaux, L. Serotonin synchronises convergent extension of ectoderm with morphogenetic gastrulation movements in Drosophila. Mech. Dev. 87 , 77–91 1999.
+
+Article CAS Google Scholar
 
 - Thurmond, J. et al . FlyBase 2.0: the next generation. Nucleic Acids Res. 47 , D759–D765, {{cite key="10.1093/nar/gky1003" doi="10.1093/nar/gky1003" text="10.1093/nar/gky1003"}} 2019. Article CAS PubMed Google Scholar
 
 Thurmond, J. et al . FlyBase 2.0: the next generation. Nucleic Acids Res. 47 , D759–D765, {{cite key="10.1093/nar/gky1003" doi="10.1093/nar/gky1003" text="10.1093/nar/gky1003"}} 2019.
 
+Article CAS PubMed Google Scholar
+
 - Gurbuzel, M., Oral, E., Kizilet, H., Halici, Z. & Gulec, M. Genotoxic evaluation of selective serotonin-reuptake inhibitors by use of the somatic mutation and recombination test in Drosophila melanogaster. Mutat. Res. 748 , 17–20, {{cite key="10.1016/j.mrgentox.2012.06.004" doi="10.1016/j.mrgentox.2012.06.004" text="10.1016/j.mrgentox.2012.06.004"}} 2012. Article CAS PubMed Google Scholar
 
 Gurbuzel, M., Oral, E., Kizilet, H., Halici, Z. & Gulec, M. Genotoxic evaluation of selective serotonin-reuptake inhibitors by use of the somatic mutation and recombination test in Drosophila melanogaster. Mutat. Res. 748 , 17–20, {{cite key="10.1016/j.mrgentox.2012.06.004" doi="10.1016/j.mrgentox.2012.06.004" text="10.1016/j.mrgentox.2012.06.004"}} 2012.
+
+Article CAS PubMed Google Scholar
 
 - Ja, W. W. et al . Prandiology of Drosophila and the CAFE assay. Proc. Natl Acad. Sci. USA 104 , 8253–8256, {{cite key="10.1073/pnas.0702726104" doi="10.1073/pnas.0702726104" text="10.1073/pnas.0702726104"}} 2007. Article ADS CAS PubMed Google Scholar
 
@@ -355,13 +442,19 @@ Article ADS CAS PubMed Google Scholar
 
 Poodry, C. A. & Woods, D. F. Control of the developmental timer forDrosophila pupariation. Roux Arch. Dev. Biol. 199 , 219–227, {{cite key="10.1007/BF01682081" doi="10.1007/BF01682081" text="10.1007/BF01682081"}} 1990.
 
+Article PubMed Google Scholar
+
 - Stieper, B. C., Kupershtok, M., Driscoll, M. V. & Shingleton, A. W. Imaginal discs regulate developmental timing in Drosophila melanogaster. Dev. Biol. 321 , 18–26, {{cite key="10.1016/j.ydbio.2008.05.556" doi="10.1016/j.ydbio.2008.05.556" text="10.1016/j.ydbio.2008.05.556"}} 2008. Article CAS PubMed Google Scholar
 
 Stieper, B. C., Kupershtok, M., Driscoll, M. V. & Shingleton, A. W. Imaginal discs regulate developmental timing in Drosophila melanogaster. Dev. Biol. 321 , 18–26, {{cite key="10.1016/j.ydbio.2008.05.556" doi="10.1016/j.ydbio.2008.05.556" text="10.1016/j.ydbio.2008.05.556"}} 2008.
 
+Article CAS PubMed Google Scholar
+
 - Wells, B. S. & Johnston, L. A. Maintenance of imaginal disc plasticity and regenerative potential in Drosophila by p53. Developmental Biol. 361 , 263–276, {{cite key="10.1016/j.ydbio.2011.10.012" doi="10.1016/j.ydbio.2011.10.012" text="10.1016/j.ydbio.2011.10.012"}} 2012. Article CAS Google Scholar
 
 Wells, B. S. & Johnston, L. A. Maintenance of imaginal disc plasticity and regenerative potential in Drosophila by p53. Developmental Biol. 361 , 263–276, {{cite key="10.1016/j.ydbio.2011.10.012" doi="10.1016/j.ydbio.2011.10.012" text="10.1016/j.ydbio.2011.10.012"}} 2012.
+
+Article CAS Google Scholar
 
 - Khodaverdian, V. Y. & McVey, M. in Fast Detection of DNA Damage Methods in Molecular Biology 203-211 Humana Press, New York, {{cite key="NY_2017" text="NY, 2017"}}.
 
@@ -371,21 +464,31 @@ Khodaverdian, V. Y. & McVey, M. in Fast Detection of DNA Damage Methods in Molec
 
 Madigan, J. P., Chotkowski, H. L. & Glaser, R. L. DNA double-strand break-induced phosphorylation of Drosophila histone variant H2Av helps prevent radiation-induced apoptosis. Nucleic Acids Res. 30 , 3698–3705 2002.
 
+Article CAS Google Scholar
+
 - Rogakou, E. P., Boon, C., Redon, C. & Bonner, W. M. Megabase chromatin domains involved in DNA double-strand breaks in vivo . J. Cell Biol. 146 , 905–916, {{cite key="10.1083/jcb.146.5.905" doi="10.1083/jcb.146.5.905" text="10.1083/jcb.146.5.905"}} 1999. Article CAS PubMed PubMed Central Google Scholar
 
 Rogakou, E. P., Boon, C., Redon, C. & Bonner, W. M. Megabase chromatin domains involved in DNA double-strand breaks in vivo . J. Cell Biol. 146 , 905–916, {{cite key="10.1083/jcb.146.5.905" doi="10.1083/jcb.146.5.905" text="10.1083/jcb.146.5.905"}} 1999.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Sarkissian, T., Timmons, A., Arya, R., Abdelwahid, E. & White, K. Detecting apoptosis in Drosophila tissues and cells. Methods 68 , 89–96, {{cite key="10.1016/j.ymeth.2014.02.033" doi="10.1016/j.ymeth.2014.02.033" text="10.1016/j.ymeth.2014.02.033"}} 2014. Article CAS PubMed PubMed Central Google Scholar
 
 Sarkissian, T., Timmons, A., Arya, R., Abdelwahid, E. & White, K. Detecting apoptosis in Drosophila tissues and cells. Methods 68 , 89–96, {{cite key="10.1016/j.ymeth.2014.02.033" doi="10.1016/j.ymeth.2014.02.033" text="10.1016/j.ymeth.2014.02.033"}} 2014.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Song, Z., McCall, K. & Steller, H. DCP-1, a Drosophila cell death protease essential for development. Sci. 275 , 536–540 1997. Article CAS Google Scholar
 
 Song, Z., McCall, K. & Steller, H. DCP-1, a Drosophila cell death protease essential for development. Sci. 275 , 536–540 1997.
 
+Article CAS Google Scholar
+
 - Verghese, S. & Su, T. T. Drosophila Wnt and STAT Define Apoptosis-Resistant Epithelial Cells for Tissue Regeneration after Irradiation. PLoS Biol 14 , {{cite key="10.1371/journal.pbio.1002536" doi="10.1371/journal.pbio.1002536" text="10.1371/journal.pbio.1002536"}} 2016. Article Google Scholar
 
 Verghese, S. & Su, T. T. Drosophila Wnt and STAT Define Apoptosis-Resistant Epithelial Cells for Tissue Regeneration after Irradiation. PLoS Biol 14 , {{cite key="10.1371/journal.pbio.1002536" doi="10.1371/journal.pbio.1002536" text="10.1371/journal.pbio.1002536"}} 2016.
+
+Article Google Scholar
 
 - Chen, J., Korostyshevsky, D., Lee, S. & Perlstein, E. O. Accumulation of an Antidepressant in Vesiculogenic Membranes of Yeast Cells Triggers Autophagy. PLoS ONE 7 , {{cite key="10.1371/journal.pone.0034024" doi="10.1371/journal.pone.0034024" text="10.1371/journal.pone.0034024"}} 2012. Article ADS CAS Google Scholar
 
@@ -397,6 +500,8 @@ Article ADS CAS Google Scholar
 
 Dorraji, P. S. & Jalali, F. Investigation of the interaction of sertraline with calf thymus DNA by spectroscopic methods. J. Braz. Chem. Soc. 24 , 939–945, {{cite key="10.5935/0103-5053.20130123" doi="10.5935/0103-5053.20130123" text="10.5935/0103-5053.20130123"}} 2013.
 
+Article CAS Google Scholar
+
 - Rehmani, N., Farhan, M. & Hadi, S. M. 4. DNA Binding and its Degradation by the Neurotransmitter Serotonin and its Structural Analogues Melatonin and Tryptophan: Putative Neurotoxic Mechanism. Journal of Molecular and Genetic Medicine 10 2016.
 
 Rehmani, N., Farhan, M. & Hadi, S. M. 4. DNA Binding and its Degradation by the Neurotransmitter Serotonin and its Structural Analogues Melatonin and Tryptophan: Putative Neurotoxic Mechanism. Journal of Molecular and Genetic Medicine 10 2016.
@@ -404,6 +509,8 @@ Rehmani, N., Farhan, M. & Hadi, S. M. 4. DNA Binding and its Degradation by the 
 - Hadi, N., Malik, A., Azam, S., Khan, N. U. & Iqbal, J. Serotonin–Cu(II)-mediated DNA cleavage: mechanism of copper binding by serotonin. Toxicol. Vitro 16 , 669–674, {{cite key="10.1016/S0887-2333(02" doi="10.1016/S0887-2333(02" text="10.1016/S0887-2333(02"}})00083-8 2002. Article CAS Google Scholar
 
 Hadi, N., Malik, A., Azam, S., Khan, N. U. & Iqbal, J. Serotonin–Cu(II)-mediated DNA cleavage: mechanism of copper binding by serotonin. Toxicol. Vitro 16 , 669–674, {{cite key="10.1016/S0887-2333(02" doi="10.1016/S0887-2333(02" text="10.1016/S0887-2333(02"}})00083-8 2002.
+
+Article CAS Google Scholar
 
 - Owusu-Ansah, E. & Banerjee, U. Reactive oxygen species prime Drosophila haematopoietic progenitors for differentiation. Nat. 461 , 537–541, {{cite key="10.1038/nature08313" doi="10.1038/nature08313" text="10.1038/nature08313"}} 2009. Article ADS CAS Google Scholar
 
@@ -415,6 +522,8 @@ Article ADS CAS Google Scholar
 
 DeVane, C. L., Liston, H. L. & Markowitz, J. S. Clinical pharmacokinetics of sertraline. Clin. Pharmacokinet. 41 , 1247–1266, {{cite key="10.2165/00003088-200241150-00002" doi="10.2165/00003088-200241150-00002" text="10.2165/00003088-200241150-00002"}} 2002.
 
+Article CAS PubMed Google Scholar
+
 - Durant, F. et al . Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophys. J. 112 , 2231–2243, {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}} 2017. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Durant, F. et al . Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophys. J. 112 , 2231–2243, {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}} 2017.
@@ -425,17 +534,25 @@ Article ADS CAS PubMed PubMed Central Google Scholar
 
 Brock, A., Chang, H. & Huang, S. Non-genetic heterogeneity–a mutation-independent driving force for the somatic evolution of tumours. Nat. Rev. Genet. 10 , 336–342, {{cite key="10.1038/nrg2556" doi="10.1038/nrg2556" text="10.1038/nrg2556"}} 2009.
 
+Article CAS PubMed Google Scholar
+
 - Cloonan, S. M., Drozgowska, A., Fayne, D. & Williams, D. C. The antidepressants maprotiline and fluoxetine have potent selective antiproliferative effects against Burkitt lymphoma independently of the norepinephrine and serotonin transporters. Leukemia Lymphoma 51 , 523–539, {{cite key="10.3109/10428190903552112" doi="10.3109/10428190903552112" text="10.3109/10428190903552112"}} 2010. Article CAS PubMed Google Scholar
 
 Cloonan, S. M., Drozgowska, A., Fayne, D. & Williams, D. C. The antidepressants maprotiline and fluoxetine have potent selective antiproliferative effects against Burkitt lymphoma independently of the norepinephrine and serotonin transporters. Leukemia Lymphoma 51 , 523–539, {{cite key="10.3109/10428190903552112" doi="10.3109/10428190903552112" text="10.3109/10428190903552112"}} 2010.
+
+Article CAS PubMed Google Scholar
 
 - Gil-Ad, I. et al . Evaluation of the potential anti-cancer activity of the antidepressant sertraline in human colon cancer cell lines and in colorectal cancer-xenografted mice. Int. J. Oncol. 33 , 277–286, {{cite key="10.3892/ijo_00000007" doi="10.3892/ijo_00000007" text="10.3892/ijo_00000007"}} 2008. Article CAS PubMed Google Scholar
 
 Gil-Ad, I. et al . Evaluation of the potential anti-cancer activity of the antidepressant sertraline in human colon cancer cell lines and in colorectal cancer-xenografted mice. Int. J. Oncol. 33 , 277–286, {{cite key="10.3892/ijo_00000007" doi="10.3892/ijo_00000007" text="10.3892/ijo_00000007"}} 2008.
 
+Article CAS PubMed Google Scholar
+
 - Lin, C.-J., Robert, F., Sukarieh, R., Michnick, S. & Pelletier, J. The Antidepressant Sertraline Inhibits Translation Initiation by Curtailing Mammalian Target of Rapamycin Signaling. Cancer Res. 70 , 3199–3208, {{cite key="10.1158/0008-5472.CAN-09-4072" doi="10.1158/0008-5472.CAN-09-4072" text="10.1158/0008-5472.CAN-09-4072"}} 2010. Article CAS PubMed Google Scholar
 
 Lin, C.-J., Robert, F., Sukarieh, R., Michnick, S. & Pelletier, J. The Antidepressant Sertraline Inhibits Translation Initiation by Curtailing Mammalian Target of Rapamycin Signaling. Cancer Res. 70 , 3199–3208, {{cite key="10.1158/0008-5472.CAN-09-4072" doi="10.1158/0008-5472.CAN-09-4072" text="10.1158/0008-5472.CAN-09-4072"}} 2010.
+
+Article CAS PubMed Google Scholar
 
 - Nagarkar-Jaiswal, S. et al . A library of MiMICs allows tagging of genes and reversible, spatial and temporal knockdown of proteins in Drosophila. elife 4 , e05338, {{cite key="10.7554/eLife.05338" doi="10.7554/eLife.05338" text="10.7554/eLife.05338"}} 2015. Article CAS PubMed Central Google Scholar
 
@@ -446,6 +563,8 @@ Article CAS PubMed Central Google Scholar
 - Phalle Bde, S. Immunostaining of whole-mount imaginal discs. Methods Mol. Biol. 247 , 373–387, {{cite key="10.1385/1-59259-665-7:373" doi="10.1385/1-59259-665-7:373" text="10.1385/1-59259-665-7:373"}} 2004. Article PubMed Google Scholar
 
 Phalle Bde, S. Immunostaining of whole-mount imaginal discs. Methods Mol. Biol. 247 , 373–387, {{cite key="10.1385/1-59259-665-7:373" doi="10.1385/1-59259-665-7:373" text="10.1385/1-59259-665-7:373"}} 2004.
+
+Article PubMed Google Scholar
 
 - Spratford, C. M. & Kumar, J. P. Dissection and immunostaining of imaginal discs from Drosophila melanogaster. J Vis Exp , 51792, {{cite key="10.3791/51792" doi="10.3791/51792" text="10.3791/51792"}} 2014.
 
@@ -481,13 +600,23 @@ Allen Discovery Center at Tufts University, Medford, MA, USA
 
 - Arpita Jajoo View author publications Search author on: PubMed Google Scholar
 
+Search author on: PubMed Google Scholar
+
 - Catherine Donlon View author publications Search author on: PubMed Google Scholar
+
+Search author on: PubMed Google Scholar
 
 - Sarah Shnayder View author publications Search author on: PubMed Google Scholar
 
+Search author on: PubMed Google Scholar
+
 - Michael Levin View author publications Search author on: PubMed Google Scholar
 
+Search author on: PubMed Google Scholar
+
 - Mitch McVey View author publications Search author on: PubMed Google Scholar
+
+Search author on: PubMed Google Scholar
 
 Conceptualization, M.M. and M.L; Methodology, C.D., A.J. and S.S; Formal Analysis, C.D., A.J. and M.M.; Investigation, C.D., A.J. and S.S; Writing –Original Draft, A.J. and M.M.; Writing –Review & Editing, C.D., A.J., M.L. and M.M.; Funding Acquisition, M.L. and M.M.; Supervision, M.L. and M.M.
 
@@ -538,62 +667,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="10.1111/j.2042-7158.2011.01384.x" doi="10.1111/j.2042-7158.2011.01384.x" text="10.1111/j.2042-7158.2011.01384.x"}}
-- {{cite key="10.1159/000091915" doi="10.1159/000091915" text="10.1159/000091915"}}
-- {{cite key="10.1159/000072272" doi="10.1159/000072272" text="10.1159/000072272"}}
-- {{cite key="10.1126/scisignal.aac6609" doi="10.1126/scisignal.aac6609" text="10.1126/scisignal.aac6609"}}
-- {{cite key="10.1088/1478-3975/9/6/065002" doi="10.1088/1478-3975/9/6/065002" text="10.1088/1478-3975/9/6/065002"}}
-- {{cite key="10.1242/dmm.005561" doi="10.1242/dmm.005561" text="10.1242/dmm.005561"}}
-- {{cite key="10.1176/appi.ps.201600087" doi="10.1176/appi.ps.201600087" text="10.1176/appi.ps.201600087"}}
-- {{cite key="10.3109/01480549809002220" doi="10.3109/01480549809002220" text="10.3109/01480549809002220"}}
-- {{cite key="10.1016/j.mrgentox.2003.11.005" doi="10.1016/j.mrgentox.2003.11.005" text="10.1016/j.mrgentox.2003.11.005"}}
-- {{cite key="10.1002/tera.1420470609" doi="10.1002/tera.1420470609" text="10.1002/tera.1420470609"}}
-- {{cite key="10.1016/j.brainres.2007.08.018" doi="10.1016/j.brainres.2007.08.018" text="10.1016/j.brainres.2007.08.018"}}
-- {{cite key="10.1111/j.1755-148X.2008.00481.x" doi="10.1111/j.1755-148X.2008.00481.x" text="10.1111/j.1755-148X.2008.00481.x"}}
-- {{cite key="10.1007/s00232-008-9103-y" doi="10.1007/s00232-008-9103-y" text="10.1007/s00232-008-9103-y"}}
-- {{cite key="10.1016/j.euroneuro.2009.06.003" doi="10.1016/j.euroneuro.2009.06.003" text="10.1016/j.euroneuro.2009.06.003"}}
-- {{cite key="10.3109/10799890903295135" doi="10.3109/10799890903295135" text="10.3109/10799890903295135"}}
-- {{cite key="10.1136/bmj.h3190" doi="10.1136/bmj.h3190" text="10.1136/bmj.h3190"}}
-- {{cite key="10.1111/bcp.13161" doi="10.1111/bcp.13161" text="10.1111/bcp.13161"}}
-- {{cite key="10.1136/bmj.b3569" doi="10.1136/bmj.b3569" text="10.1136/bmj.b3569"}}
-- {{cite key="10.1016/j.ajog.2015.01.034" doi="10.1016/j.ajog.2015.01.034" text="10.1016/j.ajog.2015.01.034"}}
-- {{cite key="10.1056/NEJMoa067407" doi="10.1056/NEJMoa067407" text="10.1056/NEJMoa067407"}}
-- {{cite key="10.1542/peds.2013-3406" doi="10.1542/peds.2013-3406" text="10.1542/peds.2013-3406"}}
-- {{cite key="10.1097/EDE.0000000000000157" doi="10.1097/EDE.0000000000000157" text="10.1097/EDE.0000000000000157"}}
-- {{cite key="10.1056/NEJMoa052744" doi="10.1056/NEJMoa052744" text="10.1056/NEJMoa052744"}}
-- {{cite key="10.1001/archpsyc.63.8.898" doi="10.1001/archpsyc.63.8.898" text="10.1001/archpsyc.63.8.898"}}
-- {{cite key="10.1176/appi.ajp.2007.06071172" doi="10.1176/appi.ajp.2007.06071172" text="10.1176/appi.ajp.2007.06071172"}}
-- {{cite key="10.1016/j.eurpsy.2017.06.001" doi="10.1016/j.eurpsy.2017.06.001" text="10.1016/j.eurpsy.2017.06.001"}}
-- {{cite key="10.1001/archpedi.160.2.173" doi="10.1001/archpedi.160.2.173" text="10.1001/archpedi.160.2.173"}}
-- {{cite key="10.1016/j.reprotox.2014.04.008" doi="10.1016/j.reprotox.2014.04.008" text="10.1016/j.reprotox.2014.04.008"}}
-- {{cite key="10.1016/bs.ctdb.2016.07.001" doi="10.1016/bs.ctdb.2016.07.001" text="10.1016/bs.ctdb.2016.07.001"}}
-- {{cite key="10.1155/2018/7214974" doi="10.1155/2018/7214974" text="10.1155/2018/7214974"}}
-- {{cite key="10.1124/pr.110.003293" doi="10.1124/pr.110.003293" text="10.1124/pr.110.003293"}}
-- {{cite key="10.1093/nar/gky1003" doi="10.1093/nar/gky1003" text="10.1093/nar/gky1003"}}
-- {{cite key="10.1016/j.mrgentox.2012.06.004" doi="10.1016/j.mrgentox.2012.06.004" text="10.1016/j.mrgentox.2012.06.004"}}
-- {{cite key="10.1073/pnas.0702726104" doi="10.1073/pnas.0702726104" text="10.1073/pnas.0702726104"}}
-- {{cite key="10.1007/BF01682081" doi="10.1007/BF01682081" text="10.1007/BF01682081"}}
-- {{cite key="10.1016/j.ydbio.2008.05.556" doi="10.1016/j.ydbio.2008.05.556" text="10.1016/j.ydbio.2008.05.556"}}
-- {{cite key="10.1016/j.ydbio.2011.10.012" doi="10.1016/j.ydbio.2011.10.012" text="10.1016/j.ydbio.2011.10.012"}}
-- {{cite key="NY_2017" text="NY, 2017"}}
-- {{cite key="10.1083/jcb.146.5.905" doi="10.1083/jcb.146.5.905" text="10.1083/jcb.146.5.905"}}
-- {{cite key="10.1016/j.ymeth.2014.02.033" doi="10.1016/j.ymeth.2014.02.033" text="10.1016/j.ymeth.2014.02.033"}}
-- {{cite key="10.1371/journal.pbio.1002536" doi="10.1371/journal.pbio.1002536" text="10.1371/journal.pbio.1002536"}}
-- {{cite key="10.1371/journal.pone.0034024" doi="10.1371/journal.pone.0034024" text="10.1371/journal.pone.0034024"}}
-- {{cite key="10.5935/0103-5053.20130123" doi="10.5935/0103-5053.20130123" text="10.5935/0103-5053.20130123"}}
-- {{cite key="10.1016/S0887-2333(02" doi="10.1016/S0887-2333(02" text="10.1016/S0887-2333(02"}}
-- {{cite key="10.1038/nature08313" doi="10.1038/nature08313" text="10.1038/nature08313"}}
-- {{cite key="10.2165/00003088-200241150-00002" doi="10.2165/00003088-200241150-00002" text="10.2165/00003088-200241150-00002"}}
-- {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}}
-- {{cite key="10.1038/nrg2556" doi="10.1038/nrg2556" text="10.1038/nrg2556"}}
-- {{cite key="10.3109/10428190903552112" doi="10.3109/10428190903552112" text="10.3109/10428190903552112"}}
-- {{cite key="10.3892/ijo_00000007" doi="10.3892/ijo_00000007" text="10.3892/ijo_00000007"}}
-- {{cite key="10.1158/0008-5472.CAN-09-4072" doi="10.1158/0008-5472.CAN-09-4072" text="10.1158/0008-5472.CAN-09-4072"}}
-- {{cite key="10.7554/eLife.05338" doi="10.7554/eLife.05338" text="10.7554/eLife.05338"}}
-- {{cite key="10.1385/1-59259-665-7:373" doi="10.1385/1-59259-665-7:373" text="10.1385/1-59259-665-7:373"}}
-- {{cite key="10.3791/51792" doi="10.3791/51792" text="10.3791/51792"}}
-- {{cite key="10.1111/j.1749-6632.1965.tb11715.x" doi="10.1111/j.1749-6632.1965.tb11715.x" text="10.1111/j.1749-6632.1965.tb11715.x"}}
-- {{cite key="10.1038/s41598-020-61362-y" doi="10.1038/s41598-020-61362-y" text="10.1038/s41598-020-61362-y"}}

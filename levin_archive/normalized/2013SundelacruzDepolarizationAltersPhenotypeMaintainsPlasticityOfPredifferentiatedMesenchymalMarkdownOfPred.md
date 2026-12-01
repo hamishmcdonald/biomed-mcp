@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2013SundelacruzDepolarizationAltersPhenotypeM
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells
 
 Address correspondence to: David L. Kaplan, PhD, Department of Biomedical Engineering, Tufts University, 4 Colby Street, Medford, MA 02155. E-mail: david.kaplan@tufts.edu

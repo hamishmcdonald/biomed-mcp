@@ -35,10 +35,21 @@ def md_escape(text: str) -> str:
     return t[:180]
 
 
-def load_embedded_stems() -> set[str]:
-    stems: set[str] = set()
+def _slash(path_str: str) -> str:
+    return (path_str or "").replace("\\", "/").lstrip("./")
+
+
+def load_embedded_keys() -> dict[str, set[str]]:
+    """Keys that identify indexed papers in rag/chunks.jsonl.
+
+    Chunks store paper_id as ``file:<normalized-stem[:80]>`` or ``doi:<slug>``,
+    and source_path as the original papers/ path (often Windows-separated).
+    """
+    paper_ids: set[str] = set()
+    source_stems: set[str] = set()
+    source_alnum: set[str] = set()
     if not CHUNKS.exists():
-        return stems
+        return {"paper_ids": paper_ids, "source_stems": source_stems, "source_alnum": source_alnum}
     with CHUNKS.open(encoding="utf-8") as f:
         for line in f:
             line = line.strip()
@@ -48,23 +59,61 @@ def load_embedded_stems() -> set[str]:
                 row = json.loads(line)
             except Exception:
                 continue
-            # chunk meta may use paper_id / path / file
-            for key in ("path", "file", "paper_id", "source"):
-                v = row.get(key) or ""
+            pid = (row.get("paper_id") or "").strip()
+            if pid:
+                paper_ids.add(pid)
+            for key in ("source_path", "path", "file", "source"):
+                v = _slash(str(row.get(key) or ""))
                 if not v:
                     continue
-                name = Path(str(v)).name
-                if name.endswith(".md"):
-                    stems.add(Path(name).stem)
-                else:
-                    stems.add(name)
-            meta = row.get("meta") or {}
-            if isinstance(meta, dict):
-                for key in ("path", "file", "paper_id"):
-                    v = meta.get(key) or ""
-                    if v:
-                        stems.add(Path(str(v)).stem)
-    return stems
+                stem = Path(v).stem
+                if stem:
+                    source_stems.add(stem.lower())
+                    source_alnum.add(_alnum_lower(stem))
+            # also accept bare normalized md names if ever stored
+            for key in ("path", "file"):
+                v = _slash(str(row.get(key) or ""))
+                if v.endswith(".md"):
+                    source_stems.add(Path(v).stem.lower())
+    return {"paper_ids": paper_ids, "source_stems": source_stems, "source_alnum": source_alnum}
+
+
+def is_embedded(norm_path: Path, embedded: dict[str, set[str]]) -> bool:
+    """True if this normalized file contributed chunks to the RAG index."""
+    stem = norm_path.stem
+    paper_ids = embedded.get("paper_ids") or set()
+    # build_rag paper_id_from_meta: file:<stem[:80]> or doi:<slug>
+    if f"file:{stem}" in paper_ids or f"file:{stem[:80]}" in paper_ids:
+        return True
+    doi = doi_from_md(norm_path)
+    if doi:
+        slug = "doi:" + re.sub(r"[^a-z0-9.]+", "_", doi.lower())
+        if slug in paper_ids:
+            return True
+    # Front-matter source_path → chunk source_path
+    try:
+        head = norm_path.read_text(encoding="utf-8", errors="replace")[:800]
+    except Exception:
+        head = ""
+    m = re.search(r'(?im)^source_path:\s*"?([^"\n]+)"?', head)
+    if m:
+        src = _slash(m.group(1).strip())
+        src_stem = Path(src).stem.lower()
+        if src_stem and src_stem in (embedded.get("source_stems") or set()):
+            return True
+        key = _alnum_lower(Path(src).stem)
+        if len(key) >= 12 and key in (embedded.get("source_alnum") or set()):
+            return True
+        # prefix: normalized stem often appends Format+id to source stem
+        if src_stem and stem.lower().startswith(src_stem[: min(len(src_stem), 24)]):
+            # only if some indexed source stem shares that prefix
+            if any(s.startswith(src_stem[:16]) or src_stem.startswith(s[:16]) for s in (embedded.get("source_stems") or set()) if len(s) >= 12):
+                return True
+    # Truncated file: paper_id — unique prefix hit among paper_ids
+    pref = f"file:{stem[:80]}"
+    if any(pid == pref or pid.startswith(pref) for pid in paper_ids):
+        return True
+    return False
 
 
 def load_approved_stems() -> set[str]:
@@ -166,7 +215,8 @@ def match_normalized(entry: dict, by_stem: dict[str, Path], by_doi: dict[str, Pa
         if len(hits) == 1:
             return hits[0]
     # local_path stem match (exact / prefix / alnum containment)
-    lp = entry.get("local_path") or ""
+    # Manifest paths are often Windows-style; normalize before Path.stem.
+    lp = _slash(entry.get("local_path") or "")
     if lp:
         stem = Path(lp).stem
         parts = re.findall(r"[A-Za-z0-9]+", stem)
@@ -224,15 +274,25 @@ def unavailable_label(entry: dict) -> str:
     return f"unavailable ({st or 'unknown'})"
 
 
+def resolve_local(rel: str) -> Path:
+    return ROOT / _slash(rel)
+
+
 def pipeline_status(
     entry: dict,
     norm_path: Path | None,
     review_grades: dict[str, str],
     approved: set[str],
-    embedded: set[str],
+    embedded: dict[str, set[str]],
 ) -> str:
     st = (entry.get("status") or "").lower()
-    obtained = st in {"latex", "xml", "markdown", "pdf"} and bool(entry.get("local_path"))
+    lp = entry.get("local_path") or ""
+    obtained = st in {"latex", "xml", "markdown", "pdf"} and bool(lp)
+    # Prefer on-disk check with slash-normalized paths (Windows manifests).
+    if obtained and lp and not resolve_local(lp).exists():
+        # Path missing after slash fix — still treat as obtained if status says so,
+        # but matching relies on DOI/title rather than local_path stem.
+        pass
     if not obtained:
         return unavailable_label(entry)
 
@@ -240,7 +300,7 @@ def pipeline_status(
         return "scraped"
 
     stem = norm_path.stem
-    if stem in embedded or stem.lower() in {s.lower() for s in embedded}:
+    if is_embedded(norm_path, embedded):
         return "embedded"
 
     grade = review_grades.get(stem) or review_grades.get(stem.lower()) or ""
@@ -282,7 +342,7 @@ def build_table() -> str:
             by_doi[d] = p
     review_grades = load_review_grades()
     approved = load_approved_stems()
-    embedded = load_embedded_stems()
+    embedded = load_embedded_keys()
 
     counts: dict[str, int] = {}
     rows: list[tuple[str, str, str, str, str]] = []

@@ -3,7 +3,7 @@ title: "Role of Membrane Potential in the Regulation of Cell Proliferation and D
 year: "2009"
 doi: "10.1007/s12015-009-9080-2"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009SundelacruzRoleOfMembranePotentialInTheRegulationOf.md"
+source_path: "levin_archive/papers/2009SundelacruzRoleOfMembranePotentialInTheRegulationOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

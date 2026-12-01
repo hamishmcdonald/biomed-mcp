@@ -3,7 +3,7 @@ title: "Left/Right Patterning Signals and the Independent Regulation of Differen
 year: "1997"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1997LevinLeftRightPatterningSignalsAndTheIndependentRegulation.pdf"
+source_path: "levin_archive/papers/1997LevinLeftRightPatterningSignalsAndTheIndependentRegulation.pdf"
 pages: 11
 content_suspect: false
 quality: "ok"

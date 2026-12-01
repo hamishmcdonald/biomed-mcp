@@ -1,14 +1,14 @@
 ---
-title: "Exploring the role of large language models in the scientific method: from hypothesis to discovery , npj Artificial Intelligence , 1(14), doi: 1"
+title: "Exploring the role of large language models in the scientific method: from hypothesis to discovery"
 year: "2025"
 doi: "10.1038/s44387-025-00019-5"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025ZhangExploringTheRoleOfLargeLanguageModelsIn.md"
+source_path: "levin_archive/papers/2025ZhangExploringTheRoleOfLargeLanguageModelsIn.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Exploring the role of large language models in the scientific method: from hypothesis to discovery , npj Artificial Intelligence , 1(14), doi: 1
+# Exploring the role of large language models in the scientific method: from hypothesis to discovery
 
 ## Abstract
 

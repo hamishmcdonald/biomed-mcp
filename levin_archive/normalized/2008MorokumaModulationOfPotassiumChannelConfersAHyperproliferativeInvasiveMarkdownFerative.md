@@ -3,7 +3,7 @@ title: "Modulation of potassium channel function confers a hyperproliferative in
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008MorokumaModulationOfPotassiumChannelConfersAHyperproliferative.md"
+source_path: "levin_archive/papers/2008MorokumaModulationOfPotassiumChannelConfersAHyperproliferative.md"
 quality: "ok"
 quality_reasons: ""
 ---

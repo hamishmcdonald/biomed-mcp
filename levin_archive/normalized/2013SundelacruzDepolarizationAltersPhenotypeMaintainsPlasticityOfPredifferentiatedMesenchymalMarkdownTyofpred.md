@@ -3,10 +3,11 @@ title: "Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiat
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013SundelacruzDepolarizationAltersPhenotypeMaintainsPlasticityOfPred.md"
+source_path: "levin_archive/papers/2013SundelacruzDepolarizationAltersPhenotypeMaintainsPlasticityOfPred.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Depolarization Alters Phenotype, Maintains Plasticity of Predifferentiated Mesenchymal Stem Cells
 
 Address correspondence to: David L. Kaplan, PhD, Department of Biomedical Engineering, Tufts University, 4 Colby Street, Medford, MA 02155. E-mail: david.kaplan@tufts.edu
@@ -149,6 +150,8 @@ Genes related to cell structure, adhesion, migration, and remodeling.
 
 Genes related to muscle cells and muscle functions.
 
+OB, ouabain-treated (10 nM); HK, high-K + -treated (40 mM K + ).
+
 To identify pathways, rather than individual genes, enriched by depolarization, we performed GSEA on OB and HK groups versus OS group ( Table 4 ). Of the top HK-enriched pathways, most are involved in cell cycle regulation; protein degradation and proteasome function; mRNA processing; and metabolism. Many of the pathways enriched in the HK group are also enriched in the OB group. The OB group also is enriched for insulin-related pathways. The Wnt pathway, identified by differential-expression analysis as a potential pathway of interest, is enriched in both groups. Comparing the HK and OB groups with one another yielded enriched pathways that are associated with muscle function; semaphorin and Rho signaling; and extracellular matrix and integrin interactions ( Table 5 ). We also identified the leading edge genes that are most responsible for the enrichment results. Most leading edge genes in the OB versus OS and HK versus OS comparisons are related to proteasome, splicing, and ribosome functions ( Table 6 ). The leading edge genes in the OB versus HK comparison are largely related to cell structure and adhesion ( Table 7 ).
 
 #### Table 4.
@@ -165,17 +168,23 @@ Top 10 Pathways Identified by GSEA Analysis as Enriched in HK Versus OB
 
 Pathway enrichment was analyzed using the curated canonical pathways (CP) gene sets from Molecular Signatures Database. The source of each pathway is indicated. Size indicates the number of genes comprising the pathway. Pathways are ranked according to Normalized Enrichment Score (NES) within each category.
 
+OB, ouabain-treated (10 nM); HK, high-K + -treated (40 mM K + ).
+
 #### Table 6.
 
 Leading Edge Genes for GSEA Enrichment Results: Top 50 Genes for HK Versus OS and Top 50 Genes for OB Versus OS
 
 Leading edge genes from top HK- and OB-enriched pathways ( Table 4 ) are ranked according to their frequency of appearance in the enriched pathways. Leading edge genes are those that contribute most to a pathway's enrichment score.
 
+OB, ouabain-treated (10 nM); HK, high-K + -treated (40 mM K + ).
+
 #### Table 7.
 
 Leading Edge Genes for GSEA Enrichment Results: Top 20 Genes for HK Versus OB
 
 Leading edge genes from top enriched pathways in HK versus OB ( Table 5 ) are ranked according to their frequency of appearance in the enriched pathways. Leading edge genes are those that contribute most to a pathway's enrichment score.
+
+OB, ouabain-treated (10 nM); HK, high-K + -treated (40 mM K + ).
 
 ## Discussion
 

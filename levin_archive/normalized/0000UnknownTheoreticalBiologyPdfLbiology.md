@@ -3,7 +3,7 @@ title: "Theoretical Biology"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownTheoreticalBiology.pdf"
+source_path: "levin_archive/papers/0000UnknownTheoreticalBiology.pdf"
 pages: 388
 content_suspect: false
 quality: "ok"

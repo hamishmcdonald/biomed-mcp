@@ -1,14 +1,14 @@
 ---
-title: "New Clues about the Origins of Biological Intelligence , Scientific American , December 2021 URL Levin, M. , and Dennett, D"
+title: "New Clues about the Origins of Biological Intelligence , Scientific American , December 2021"
 year: "2021"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2021YusteNewCluesAboutTheOriginsOfBiologicalIntelligence.md"
+source_path: "levin_archive/papers/2021YusteNewCluesAboutTheOriginsOfBiologicalIntelligence.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# New Clues about the Origins of Biological Intelligence , Scientific American , December 2021 URL Levin, M. , and Dennett, D
+# New Clues about the Origins of Biological Intelligence , Scientific American , December 2021
 
 Today’s debates about artificial intelligence fail to grapple with deeper questions about who we are and what kind of future we want to build.
 

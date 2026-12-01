@@ -1,14 +1,14 @@
 ---
-title: "Chess as a Model of Collective Intelligence: Analyzing a Distributed Form of Chess with Piece-wise Agency"
+title: "Chess as a Model of Collective Intelligence: analyzing a distributed form of chess with piece-wise agency"
 year: "2025"
 doi: "10.13133/2532-5876/18904"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025KofmanChessAsAModelOfCollectiveIntelligenceAnalyzing.md"
+source_path: "levin_archive/papers/2025KofmanChessAsAModelOfCollectiveIntelligenceAnalyzing.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Chess as a Model of Collective Intelligence: Analyzing a Distributed Form of Chess with Piece-wise Agency
+# Chess as a Model of Collective Intelligence: analyzing a distributed form of chess with piece-wise agency
 
 ## Analyzing a Distributed Form of Chess with Piece-wise Agency
 

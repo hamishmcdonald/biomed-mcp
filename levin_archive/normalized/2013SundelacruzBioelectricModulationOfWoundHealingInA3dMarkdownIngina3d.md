@@ -3,7 +3,7 @@ title: "Bioelectric modulation of wound healing in a 3D in vitro model of tissue
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013SundelacruzBioelectricModulationOfWoundHealingInA3d.md"
+source_path: "levin_archive/papers/2013SundelacruzBioelectricModulationOfWoundHealingInA3d.md"
 quality: "ok"
 quality_reasons: ""
 ---

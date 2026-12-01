@@ -3,7 +3,7 @@ title: "Basal Xenobot transcriptomics reveals changes and novel control modality
 year: "2025"
 doi: "10.1038/s42003-025-08086-9"
 source_format: "xml"
-source_path: "levin_archive\papers\2025PaiBasalXenobotTranscriptomicsRevealsChangesAndNovelCont.xml"
+source_path: "levin_archive/papers/2025PaiBasalXenobotTranscriptomicsRevealsChangesAndNovelCont.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Target morphology and cell memory: a model of regenerative pattern forma
 year: "2015"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2015BessonovTargetMorphologyAndCellMemoryAModelOf.xml"
+source_path: "levin_archive/papers/2015BessonovTargetMorphologyAndCellMemoryAModelOf.xml"
 quality: "ok"
 quality_reasons: ""
 ---

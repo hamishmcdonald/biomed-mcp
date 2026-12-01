@@ -1,0 +1,97 @@
+{
+  "attempted": 10,
+  "recovered": 4,
+  "failed": 6,
+  "results": [
+    {
+      "year": "2026",
+      "title": "Theories of Aging: From Damage and Programmed Theories to Goal-Directedness",
+      "doi": "10.20944/preprints202608.1219.v1",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "Cognitive Offloading Is a Cognitive Universal",
+      "doi": "10.20944/preprints202607.0507.v1",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "Alignment Is to a Virtual Governor: A Theory of Coordination in Diverse Intelligence",
+      "doi": "10.20944/preprints202607.0220.v1",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "From Cancer to AI Alignment: Tackling Externalities Through Homeostatic Principles",
+      "doi": "10.20944/preprints202604.0056.v1",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "Multi-Scale Longevity: Defeating Aging from Cells to Embodied Human Minds, and the Future of the Species",
+      "doi": "10.20944/preprints202602.1770.v1",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2025",
+      "title": "Selves as Perspectives: From Biological Life to Superintelligence and a Bodhisattva Project",
+      "doi": "10.31234/osf.io/s56zu_v1",
+      "recovered": true,
+      "url": "https://osf.io/s56zu/download",
+      "path": "levin_archive/papers/2025DoctorSelvesAsPerspectivesFromBiologicalLifeToSuperintelligence.md",
+      "status": "markdown"
+    },
+    {
+      "year": "2025",
+      "title": "Artificial intelligence-associated delusions and large language models: risks, mechanisms of delusion co-creation, and safeguarding strategies",
+      "doi": "10.31234/osf.io/cmy7n_v6",
+      "recovered": true,
+      "url": "https://osf.io/cmy7n/download",
+      "path": "levin_archive/papers/2025MorrinArtificialIntelligenceAssociatedDelusionsAndLargeLanguageMod.md",
+      "status": "markdown"
+    },
+    {
+      "year": "2024",
+      "title": "Aging as a Loss of Goal-Directedness: An Evolutionary Simulation and Analysis Unifying Regeneration with Anatomical Rejuvenation",
+      "doi": "10.20944/preprints202412.2354.v3",
+      "recovered": false,
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2024",
+      "title": "Cases of Unconventional Information Flow Across the Mind-Body Interface",
+      "doi": "10.31219/osf.io/fqm7r",
+      "recovered": true,
+      "url": "https://osf.io/fqm7r/download",
+      "path": "levin_archive/papers/2024KofmanCasesOfUnconventionalInformationFlowAcrossTheMind.md",
+      "status": "markdown"
+    },
+    {
+      "year": "2022",
+      "title": "Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, cancer and aging",
+      "doi": "10.31219/osf.io/7hxnp",
+      "recovered": true,
+      "url": "https://osf.io/7hxnp/download",
+      "path": "levin_archive/papers/2022PioLopezMorphoceuticalsPerspectivesForDiscoveryOfDrugsTargetingAnato.md",
+      "status": "markdown"
+    }
+  ]
+}

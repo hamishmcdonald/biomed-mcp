@@ -3,7 +3,7 @@ title: "A linear-encoding model explains the variability of the target morpholog
 year: "2014"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2014LoboALinearEncodingModelExplainsTheVariabilityOf.md"
+source_path: "levin_archive/papers/2014LoboALinearEncodingModelExplainsTheVariabilityOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

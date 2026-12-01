@@ -3,7 +3,7 @@ title: "Automatic neuron segmentation and neural network analysis method for pha
 year: "2015"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2015PangAutomaticNeuronSegmentationAndNeuralNetworkAnalysisMe.md"
+source_path: "levin_archive/papers/2015PangAutomaticNeuronSegmentationAndNeuralNetworkAnalysisMe.md"
 quality: "ok"
 quality_reasons: ""
 ---

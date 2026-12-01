@@ -1,13 +1,14 @@
 ---
-title: "Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations , PLoS Genetics , 14(9): 1007642"
+title: "Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations"
 year: "2018"
 doi: "10.1371/journal.pgen.1007642"
 source_format: "markdown"
-source_path: "levin_archive\papers\2018HartActivatingPaxGeneFamilyParalogsToComplementPax5.md"
+source_path: "levin_archive/papers/2018HartActivatingPaxGeneFamilyParalogsToComplementPax5.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations , PLoS Genetics , 14(9): 1007642
+
+# Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations
 
 ## Abstract
 
@@ -19,7 +20,7 @@ Mutations inactivating PAX5 disrupt B cell differentiation and occur frequently 
 
 Citation: Hart MR, Anderson DJ, Porter CC, Neff T, Levin M, Horwitz MS 2018 Activating PAX gene family paralogs to complement PAX5 leukemia driver mutations. PLoS Genet 14(9):
  e1007642.
-
+ 
  {{cite key="10.1371/journal.pgen.1007642" doi="10.1371/journal.pgen.1007642" text="10.1371/journal.pgen.1007642"}}
 
 Editor: Timothy Graubert, Massachusetts General Hospital Cancer Center, UNITED STATES
@@ -46,6 +47,10 @@ Nevertheless, modulating PAX5 activity is likely to prove challenging. Transcrip
 
 The mammalian PAX gene family consists of nine paralogs [ 24 ]. Divergence among its four subfamilies is largely non-coding, within cis regulatory regions, allowing for tissue specific expression among family members [ 25 ]. In particular, members of the PAX2 / 5 / 8 subfamily ( Fig 1 , S1 Fig ) contain largely identical functional domains, share DNA binding specificity, and exhibit functional redundancy [ 26 , 27 ]. For example, mouse gene targeting experiments, in which PAX2 is replaced by PAX5 under control of endogenous PAX2 regulatory elements, show complementation of developmental abnormalities otherwise resulting from PAX2 deletion [ 28 ]. While there is spatiotemporal overlap of PAX2 / 5 / 8 expression, for instance in parts of the developing nervous system, less overlap occurs in adult tissues [ 29 ]. PAX8 is expressed predominantly in the adult thyroid and PAX2 in the adult kidney, where PAX2 plays a protective role in response to hyperosmolarity encountered by inner medullary cells of nephrons [ 30 ]. Only PAX5 is expressed in lymphocytes.
 
+- PNG larger image
+
+- TIFF original image
+
 Schematic of full-length PAX5 protein. Equivalent domains of PAX2 and PAX8, indicated in key, are shown above. Distance from PAX5 represents level of homology to PAX5, scale at right. See also S1 Fig .
 
 Schematic of full-length PAX5 protein. Equivalent domains of PAX2 and PAX8, indicated in key, are shown above. Distance from PAX5 represents level of homology to PAX5, scale at right. See also S1 Fig .
@@ -62,6 +67,10 @@ PAX5 loss-of-function results in B cell developmental blockade and contributes t
 
 We began by confirming recent findings that re-expression of exogenous PAX5 rescues PAX5 -deficient pre-B ALL cells [ 18 ] and assessing whether exogenous expression of PAX5 paralogs, PAX2 or PAX8 , could function in a similar capacity. We initially evaluated the ability of PAX5 , PAX2 or PAX8 to regulate a subset of PAX5 transcriptional targets, including CD79a , BACH2 , and CD19 . We also included CD10 , which is a marker of B cell differentiation exhibiting a bell-shaped pattern of developmental expression levels that peak at the pro to pre-B cell transition [ 18 , 31 ]. We tested PAX factors in Reh cells, which were derived from a primary clonal culture isolated from pre-B ALL peripheral blood [ 32 ] and contain a heterozygous p.A322fs PAX5 null mutation [ 33 ]. As a PAX5 wild type control, we compared 697 cells, which are derived from a primary clonal culture of ALL bone marrow [ 34 ] and contain an E2A(TCF3) / PBX1 fusion gene arising from a t(1;19) chromosomal translocation [ 35 ]. Cells were stably transduced with lentivirus expressing either full length human PAX5 , PAX2 , or PAX8 , along with a fluorescent marker, ZsGreen, driven from an internal ribosomal entry site (IRES). As a functionally negative control, we used a vector expressing the clinically observed pre-B ALL PAX5 null mutation, PAX5 p.V26fs [ 36 ]. At day 4 following transduction, 2×10 5 ZsGreen-positive cells of each transduction type were sorted by FACS (see S2 Fig for gating strategy). Using quantitative real time PCR, we found that transgene expression of PAX5 , PAX2 , or PAX8 in both Reh and 697 cells led to significant upregulation of PAX5 target gene expression, relative to empty vector or the negative control PAX5 p.V26fs . With the exception of CD10 , which is not a known PAX5 transcriptional target, this upregulation was more pronounced in PAX5 -mutant Reh cells compared to PAX5 -wild type 697 cells ( Fig 2A and 2B , respectively).
 
+- PNG larger image
+
+- TIFF original image
+
 A) qRT-PCR of RNA/cDNA preparation from FACS of ZsGreen-positive Reh cells transduced with lentivirus containing transgenes indicated in key. B) 697 cells treated/harvested similarly. PAX2 and PAX8 levels are presented relative to baseline PAX5 due to the lack of detectable endogenous PAX2 or PAX8 (see Methods ). Both A and B are representative of 3 separate experimental replicates. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. empty vector, assuming unequal variation (EV = 1), p-values * <0.05, ** <0.005, *** <0.0005.
 
 A) qRT-PCR of RNA/cDNA preparation from FACS of ZsGreen-positive Reh cells transduced with lentivirus containing transgenes indicated in key. B) 697 cells treated/harvested similarly. PAX2 and PAX8 levels are presented relative to baseline PAX5 due to the lack of detectable endogenous PAX2 or PAX8 (see Methods ). Both A and B are representative of 3 separate experimental replicates. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. empty vector, assuming unequal variation (EV = 1), p-values * <0.05, ** <0.005, *** <0.0005.
@@ -71,6 +80,10 @@ A) qRT-PCR of RNA/cDNA preparation from FACS of ZsGreen-positive Reh cells trans
 ### PAX2 and PAX8 rescue immunophenotypic advancement of B cell differentiation in pre-B ALL cells
 
 To further evaluate the ability of PAX2 and PAX8 to rescue PAX5 loss-of-function in pre-B ALL cells, we assessed whether their transcriptional redundancy resulted in enhanced immunophenotypic progression by comparing their ability to modulate a subset of surface markers of B cell differentiation. CD10 (CALLA) and CD19 are surface markers found on normal, as well as leukemic, pre-B cells. Increases in both markers are expect to accompany B cell differentiation, whereas CD38 and CD43 are both downregulated during the large-to-small pre-B cell transition [ 18 , 37 ]. Reh and 697 pre-B ALL cells were transduced with lentivirus expressing PAX -IRES-ZsGreen, as before. At day 4 post-transduction, cells were stained with antibodies for cell surface markers, followed by analysis of ZsGreen-positive cells using flow cytometry. Cells expressing PAX5 , PAX2 , or PAX8 constructs showed significantly upregulated levels of CD10 and CD19 with downregulated levels of CD38 and CD43, relative to cells transduced with either empty vector or PAX5 p.V26fs ( Fig 3A and 3B ). These results demonstrate a level of functional phenotypic rescue beyond simple transcriptional activation and show a shared ability within the PAX2 /5/8 subfamily to promote immunophenotypic changes associated with advanced differentiation in pre-B ALL. Interestingly, PAX5 -wild type 697 cells again exhibited similar results ( Fig 3C , note scale of intensity).
+
+- PNG larger image
+
+- TIFF original image
 
 A) Representative histogram comparisons of developmental marker antibody staining intensity for ZsGreen-positive Reh cells transduced with lentivirus containing either empty vector (black outlines) or indicated PAX mutant or wild type transgenes (red-dotted outlines). Antibodies used for flow cytometry denoted beneath each panel. B) Relative mean fluorescence intensity for each antibody, from A, average of 3 separate experimental replicates each for Reh cells, and C) for 697 cells. Values relative to empty vector transduced cells. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. empty vector (EV = 100%), p-values * <0.05, ** <0.005, *** <0.0005.
 
@@ -83,6 +96,10 @@ A) Representative histogram comparisons of developmental marker antibody stainin
 The large-to-small pre-B cell transition occurs just prior to the emergence of the immature B cell and marks the end of the heavily proliferative large pre-B cell state, resulting instead in a population of pre-B cells which are not only smaller, as the name suggests, but also less proliferative [ 38 ]. As noted, we observed that transduction of Reh and 697 cells with PAX paralogs led to decreases in expression of CD38 and CD43, which are both downregulated during this transition [ 18 , 37 ]. This observation suggested that, consistent with prior observations related to PAX5 re-expression in Reh cells [ 18 ], PAX2 and PAX8 could advance differentiation in these cells, driving them through the large-to-small transition and ultimately to a normal, more quiescent state. To address this possibility, we analyzed changes in cell size as well as effects on replicative potential following transduction with PAX factors.
 
 The flow cytometry parameter of forward scatter area (FSC-A) is a widely accepted proxy for estimating cell size [ 39 ]. Similar to PAX5 , exogenous expression of PAX2 and PAX8 led to a reduction in Reh cell FSC-A ranging from 7–10.1%, relative to either empty vector or PAX5 p.V26fs negative control ( Fig 4A and 4B ). Again, 697 cells displayed similar results ( Fig 4B ). However, as a negative control, the human embryonic kidney cell line, HEK293T, transduced with PAX2 / 5 / 8 or controls, did not exhibit a shift in cell size ( S3C Fig ).
+
+- PNG larger image
+
+- TIFF original image
 
 A) Representative histogram of FSC-A intensity for empty vector (black outlines) vs. PAX transduced (red-dotted outlines) Reh cells. B) Percent deviation from empty vector (set to 0) of mean FSC-A values for cells expressing indicated PAX mutant or wild type transgenes (see key) for an averaged 6 and 3 experimental replicates for Reh and 697 cells, respectively. C) Reh (3 experimental replicates) and D) 697 (2 experimental replicates) cell culture density vs. time, following sorting (day 4 post transduction) for ZsGreen-positive cells expressing indicated transgenes. Data points for all replicates are shown, along with lines fitting the mean values for each treatment. (-) ZsGreen cells represent unsuccessfully transduced cells sorted from the PAX5 lentivirus exposed cell suspension. E) Percentage of ZsGreen positive vs. negative cells at 11–14 days post sort for ZsGreen for 2 experimental replicates for per cell line. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. empty vector, p-values * < .05, ** < .005, *** < .0005. See also S3 , S4 and S5 Figs.
 
@@ -99,6 +116,10 @@ We have therefore confirmed previously published literature showing that restora
 The observation that PAX2 and PAX8 can rescue the PAX5 loss-of-function differentiation blockade in pre-B ALL cells suggests their activation in vivo could represent a potential therapeutic strategy. In such a context, the use of small molecules to induce their endogenous expression would be useful.
 
 In attempting to identify drugs capable of activating endogenous PAX2 or PAX8 we initially surveyed a variety of agents targeting epigenetic repressive marks or that have been reported to promote lymphocyte differentiation; however, none induced detectable PAX2 or PAX8 expression. We then evaluated compounds known to induce PAX family gene expression in other model systems. Manipulation of transmembrane voltage potential in Xenopus laevis activates transcription factors, including PAX6 , resulting in ectopic eye formation [ 40 ]. Based on this observation, we tested a variety of hyper- and hypo-polarizing compounds for their ability to induce PAX2 and/or PAX8 expression in Reh cells. We found that 24 hour exposure to membrane depolarizing concentrations (80mM) of C 6 H 11 KO 7 (K-gluconate) in cell media led to induction of PAX2 expression to as much as 0.3 fold of baseline PAX5 , as measured by qRT-PCR. Interestingly, significant upregulation of PAX5 expression was also observed ( Fig 5A and S6A, S6B and S6C Fig ).
+
+- PNG larger image
+
+- TIFF original image
 
 A) Fold-expression of PAX2 , PAX8 (none detected), and PAX5 mRNA in response to 24 hour exposure to 80mM treatments of indicated compounds in Reh cells. B) Fold-expression of downstream markers in response to treatments in A. C) Dose-response curve in Reh cells showing PAX2 and D) PAX5 mRNA expression in response to varying K-gluconate and CaCl 2 concentrations. E) Relative PAX2 , F) relative PAX5 , and G) relative downstream gene levels following pulse chase, where x-axis represents the incubation time in normal media following 24 hours incubation in 80mM K-gluconate or CaCl 2 and flow sorting for live cells via FSC-A/SSC-A. PAX2 values shown are 2 -ΔΔC T , relative to vehicle-treated PAX5 levels (as there is no detectable baseline PAX2 expression). All other gene expression values are 2 -ΔΔC T , relative to corresponding vehicle expression values. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. vehicle treated, assuming unequal variation (vehicle = 1), p-values * <0.05, ** <0.005, *** <0.0005. A and B are each 3 averaged experimental replicates while C-G are each 2. All values shown are relative to ACTB as endogenous reference gene. See also S6A–S6C Fig for PAX amplification curves, S7A and S7B Fig for GAPDH normalized dose-response curves, and S7C and S7D Fig for 697 dose response to K-gluconate.
 
@@ -118,6 +139,10 @@ Using cell surface markers, morphological changes, and a subset of PAX5 transcri
 
 Gene set enrichment analysis (GSEA) revealed common enrichment pathways based on biological process and transcription factor targets ( Fig 6 ). Gene sets previously shown to be either direct transcriptional targets of PAX5 at the pro and mature stages of B cell development or whose regulation relies on PAX5 mediation of differentiation from the pro to mature B cell stages displayed enrichment as well [ 13 , 43 ]. We restricted analysis to gene sets with a false discovery rate less than 0.05.
 
+- PNG larger image
+
+- TIFF original image
+
 A) Venn diagram of enriched gene sets in Reh samples transfected with PAX5 , PAX2 , or PAX8 . B) Venn diagram of enriched gene sets in Reh cells transfected with PAX5 or exposed to either CaCl 2 or K-gluconate (80mM). C) Venn diagram of common PAX2∩PAX5∩PAX8 and common PAX5∩ CaCl 2 ∩ K-gluconate enriched gene sets. D) Gene set enrichment plots for the PAX5 _PROB gene set adapted from [ 13 ]. E) Changes in expression of genes regulated by PAX5 in Reh cells and that are related to remission of B-ALL in mice. A black bar indicates the median gene log 2 fold change for each sample. Liu et al. samples were first reported in [ 18 ]. See also S8 – S11 Figs.
 
 A) Venn diagram of enriched gene sets in Reh samples transfected with PAX5 , PAX2 , or PAX8 . B) Venn diagram of enriched gene sets in Reh cells transfected with PAX5 or exposed to either CaCl 2 or K-gluconate (80mM). C) Venn diagram of common PAX2∩PAX5∩PAX8 and common PAX5∩ CaCl 2 ∩ K-gluconate enriched gene sets. D) Gene set enrichment plots for the PAX5 _PROB gene set adapted from [ 13 ]. E) Changes in expression of genes regulated by PAX5 in Reh cells and that are related to remission of B-ALL in mice. A black bar indicates the median gene log 2 fold change for each sample. Liu et al. samples were first reported in [ 18 ]. See also S8 – S11 Figs.
@@ -125,6 +150,10 @@ A) Venn diagram of enriched gene sets in Reh samples transfected with PAX5 , PAX
 {{cite key="10.1371/journal.pgen.1007642.g006" doi="10.1371/journal.pgen.1007642.g006" text="10.1371/journal.pgen.1007642.g006"}}
 
 We observed enrichment of 420 gene sets in Reh cells transfected with PAX5 . 35% (149) or 26% (108) of these gene sets are also enriched in PAX2 or PAX8 transfected cells, respectively, with 14% (57) common to all three samples ( Fig 6A ). The majority of these gene sets involve genome accessibility and protein translation (e.g., methylation, peptidyl lysine modification, translational initiation, and cytoplasmic translation), but we also see negative enrichment of known cell cycle regulation transcription factor gene sets such as those involving MYC/MAX and E2F1 (MYCMAX_01 and E2F1_Q4, respectively, S1 Table ). PAX2 / 5 / 8 transfected samples also show similar enrichment patterns in the PAX5 B cell developmental gene sets ( Fig 7A and 7B , S2 Table and S1 Dataset ), each factor promoting the upregulation of CD72 , IRF4 , BACH2 , CD19 , EGR1 , IKZF3 , KLF2 , and SAMHD1 as well as the suppression of CYBB and FOS .
+
+- PNG larger image
+
+- TIFF original image
 
 A) Fold change heatmap of PAX5 related pro-B cell genes with PAX5 binding sites in the promoter. B) Fold change heatmap of PAX5 related mature B cell genes with PAX5 binding sites in the promoter. C) Fold change heatmap of genes involved in the PAX5 dependent transition of pro-B cells to mature B cells. Average gene expression across samples is illustrated to the left of each heatmap. The pro-to-mature B cell heatmap has been cut in half and displayed side-by-side due limited space. See also S8 – S11 Figs.
 
@@ -144,6 +173,10 @@ To confirm RNA-seq results, we used qRT-PCR to validate the responses of several
 
 Cellular response to hypertonicity, as brought about by hyperosmolarity, is thought to be largely mediated by the tonicity-responsive enhancer binding protein, TonEBP [ 45 ]. TonEBP , also called (and referred to here as) NFAT5 (nuclear factor of activated T cells 5), is a transcription factor predominantly associated with the kidney but which is also expressed in other tissues, including B cells and, as its name suggests, T cells. Initial response to hypertonicity by NFAT5 involves post-translational modification via phosphorylation, followed by transcriptional activity, including self-induction. Interestingly, NFAT5 mediated gene regulation in the high salt environment of nephrons has been shown to include elevated PAX2 expression, seemingly as part of a survival mechanism during osmotic stress [ 30 ]. Not surprisingly, our RNA-seq data showed that hyperosmolarity in Reh cells led to induction of NFAT5 , as well as several of its downstream targets ( S1 Dataset ), consistent with the notion that hyperosmolar concentrations of K-gluconate and CaCl 2 generate a canonical response to hypertonicity (i.e., an increase in osmotic pressure gradient across the cell membrane). Subsequent evaluation by qRT-PCR confirmed that NFAT5 mRNA levels, as well as a downstream target associated with B cell maturation, B cell activating factor ( BAFF ), along with its receptor, TNFRSF13C ( BAFF-R ) [ 46 ], were upregulated in Reh cells after 24 hour treatment with 80mM K-gluconate or CaCl 2 ( Fig 8A ). BAFF-R alone was also upregulated by PAX transgene expression.
 
+- PNG larger image
+
+- TIFF original image
+
 A) qRT-PCR validation of RNA-seq data for NFAT5 , BAFF-R , and BAFF . Graphs represent the average of two separate experimental replicates. Fold change values are 2 -ΔΔC T , relative to each samples’ respective control (i.e., empty vector or untreated), with ACTB used as endogenous reference gene. B) Representative western blot of PAX5 and NFAT5 protein knockdown by siRNA. C) Fold expression of PAX2 (left scale), PAX5 , NFAT5 , and downstream genes (right scale) after treatment with (+/-) 80mM K-gluconate and (+/-) siRNA knockdown of PAX2 , PAX5 , PAX2/5 , or NFAT5 , for 3 experimental replicates. PAX2 values are 2 -ΔΔC T , relative to vehicle-treated PAX5 levels. All other gene expression values are 2 -ΔΔC T , relative to corresponding vehicle expression values. Protein lysates in part B were bulk harvested from treated cells while RNA in part C was isolated from live cells first flow sorted by FSC-A/SSC-A. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. control treated, assuming unequal variance (i.e., vehicle = 1), p-values * <0.05, ** <0.005, *** <0.0005. See also S9 Fig for TonE elements at PAX2 and PAX5 loci, as well as S8 Fig for NFAT5 target solute channels in response to NFAT5 siRNA knockdown.
 
 A) qRT-PCR validation of RNA-seq data for NFAT5 , BAFF-R , and BAFF . Graphs represent the average of two separate experimental replicates. Fold change values are 2 -ΔΔC T , relative to each samples’ respective control (i.e., empty vector or untreated), with ACTB used as endogenous reference gene. B) Representative western blot of PAX5 and NFAT5 protein knockdown by siRNA. C) Fold expression of PAX2 (left scale), PAX5 , NFAT5 , and downstream genes (right scale) after treatment with (+/-) 80mM K-gluconate and (+/-) siRNA knockdown of PAX2 , PAX5 , PAX2/5 , or NFAT5 , for 3 experimental replicates. PAX2 values are 2 -ΔΔC T , relative to vehicle-treated PAX5 levels. All other gene expression values are 2 -ΔΔC T , relative to corresponding vehicle expression values. Protein lysates in part B were bulk harvested from treated cells while RNA in part C was isolated from live cells first flow sorted by FSC-A/SSC-A. Error bars = standard deviation. Statistical significance derived using one sample t-test vs. control treated, assuming unequal variance (i.e., vehicle = 1), p-values * <0.05, ** <0.005, *** <0.0005. See also S9 Fig for TonE elements at PAX2 and PAX5 loci, as well as S8 Fig for NFAT5 target solute channels in response to NFAT5 siRNA knockdown.
@@ -159,6 +192,10 @@ The PAX5 mutation in Reh cells creates a frameshift leading to premature termina
 ### Primary cell response to K-gluconate and efficacy of near clinically achievable mannitol dosage in Reh cells supports the therapeutic potential of targeting hypertonicity response pathways in pre-B ALL
 
 As numerous studies have shown, long term, in vitro, cell culture inherently selects for gene expression profiles differing from those seen for primary tissue samples [ 49 , 50 ]. To further evaluate whether the PAX2 / 5 response to hyperosmolarity is one that is intrinsic to ALL cells both in vitro and in vivo, we screened 10 primary pre-B ALL samples for PAX5 mutations, using Sanger DNA sequencing. Of those samples, one, from a 19 year-old male with trisomy 21 Down syndrome, possessed a heterozygous p.(K198Qfs*44) mutation, resulting in frameshift leading to early stop and protein truncation (see Methods ). Pre-B ALL occurs more commonly in Down syndrome individuals and is felt to be biologically distinct from disease occurring in non-Down syndrome patients [ 51 ]; nevertheless, inactivating mutations of PAX5 are detected at similar frequency in Down syndrome-associated pre-B ALL [ 52 ]. Due to limited sample availability from this patient, we performed a single test employing primary cells alongside multiple replicates using primary cells expanded through passage in mice (see Methods ). Whether direct from the patient or passaged through mice, 24 hour exposure to 80mM K-gluconate resulted in increased expression of PAX5 , as well as several but not all downstream targets seen previously with Reh and 697 cells ( Fig 9A and S10A Fig ). PAX2 expression was not detected in this assay; however, this may be due in part to low RNA input levels, which were constrained by sample quantity.
+
+- PNG larger image
+
+- TIFF original image
 
 A) qRT-PCR analysis of PAX2 , PAX5 , and several downstream genes for NSGS mouse passaged aliquots of primary patient sample in response to 24 hour treatment with 80mM K-gluconate. Shown are two experimental replicates from separately thawed aliquots. Cells were sorted by FSC-A/SSC-A for live cells prior to isolation/harvest of RNA. B and C) qRT-PCR analysis of gene expression in Reh cells in response to 24 hour treatment with 80 or 160mM mannitol, compared with 80mM K-gluconate. Shown are 3 experimental replicates. Values are 2 -ΔΔC T , relative to vehicle-treated. Statistical significance derived using one sample t-test vs. vehicle treated, assuming unequal variance (vehicle = 1), p-values * <0.05, ** <0.005, *** <0.0005. See also S14A Fig for a single replicate of a non-NSG passaged primary cell sample and S14B Fig for Reh viability in response to 80mM and 160mM mannitol vs. 80mM K-gluconate or CaCl 2 .
 
@@ -414,180 +451,576 @@ We thank members of the Horwitz and Miller labs and Dr. David Wu for their sugge
 
 - 1. Hunger SP, Mullighan CG. Acute Lymphoblastic Leukemia in Children. N Engl J Med. 2015;373: 1541–1552. pmid:26465987 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 2. Fulbright JM, Raman S, McClellan WS, August KJ. Late effects of childhood leukemia therapy. Curr Hematol Malig Rep. 2011;6: 195–205. pmid:21695425 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 3. Curran E, Stock W. How I treat acute lymphoblastic leukemia in older adolescents and young adults. Blood. 2015;125: 3702–3710. pmid:25805810 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 4. Grupp SA, Kalos M, Barrett D, Aplenc R, Porter DL, Rheingold SR, et al. Chimeric antigen receptor-modified T cells for acute lymphoid leukemia. N Engl J Med. 2013;368: 1509–1518. pmid:23527958 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 5. Somasundaram R, Prasad MA, Ungerback J, Sigvardsson M. Transcription factor networks in B-cell differentiation link development to acute lymphoid leukemia. Blood. 2015;126: 144–152. pmid:25990863 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 6. Nowak D, Stewart D, Koeffler HP. Differentiation therapy of leukemia: 3 decades of development. Blood. 2009;113: 3655–3665. pmid:19221035 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 7. Wang ZY, Chen Z. Acute promyelocytic leukemia: from highly fatal to highly curable. Blood. 2008;111: 2505–2515. pmid:18299451 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 8. Mullighan CG. Molecular genetics of B-precursor acute lymphoblastic leukemia. J Clin Invest. 2012;122: 3407–3415. pmid:23023711 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 9. Mullighan CG, Goorha S, Radtke I, Miller CB, Coustan-Smith E, Dalton JD, et al. Genome-wide analysis of genetic alterations in acute lymphoblastic leukaemia. Nature. 2007;446: 758–764. pmid:17344859 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 10. Kuiper RP, Schoenmakers EF, van Reijmersdal SV, Hehir-Kwa JY, van Kessel AG, van Leeuwen FN, et al. High-resolution genomic profiling of childhood ALL reveals novel recurrent genetic lesions affecting pathways involved in lymphocyte differentiation and cell cycle progression. Leukemia. 2007;21: 1258–1266. pmid:17443227 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 11. O’Brien P, Morin P Jr., Ouellette RJ, Robichaud GA. The Pax-5 gene: a pluripotent regulator of B-cell differentiation and cancer disease. Cancer Res. 2011;71: 7345–7350. pmid:22127921 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 12. Kawamata N, Pennella MA, Woo JL, Berk AJ, Koeffler HP. Dominant-negative mechanism of leukemogenic PAX5 fusions. Oncogene. 2012;31: 966–977. pmid:21765475 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 13. Shah S, Schrader KA, Waanders E, Timms AE, Vijai J, Miething C, et al. A recurrent germline PAX5 mutation confers susceptibility to pre-B cell acute lymphoblastic leukemia. Nat Genet. 2013;45: 1226–1231. pmid:24013638 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 14. Auer F, Ruschendorf F, Gombert M, Husemann P, Ginzel S, Izraeli S, et al. Inherited susceptibility to pre B-ALL caused by germline transmission of PAX5 c.547G>A. Leukemia. 2014;28: 1136–1138. pmid:24287434 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 15. Pridans C, Holmes ML, Polli M, Wettenhall JM, Dakic A, Corcoran LM, et al. Identification of Pax5 target genes in early B cell differentiation. J Immunol. 2008;180: 1719–1728. pmid:18209069 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 16. Nutt SL, Urbánek P, Rolink A, Busslinger M. Essential functions of Pax5 (BSAP) in pro-B cell development: difference between fetal and adult B lymphopoiesis and reduced V-to-DJ recombination at the IgH locus. Genes Dev. 1997;11: 476–491. pmid:9042861 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 17. Heltemes-Harris LM, Willette MJ, Ramsey LB, Qiu YH, Neeley ES, Zhang N, et al. Ebf1 or Pax5 haploinsufficiency synergizes with STAT5 activation to initiate acute lymphoblastic leukemia. J Exp Med. 2011;208: 1135–1149. pmid:21606506 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 18. Liu GJ, Cimmino L, Jude JG, Hu Y, Witkowski MT, McKenzie MD, et al. Pax5 loss imposes a reversible differentiation block in B-progenitor acute lymphoblastic leukemia. Genes Dev. 2014;28: 1337–1350. pmid:24939936 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 19. Chan LN, Chen Z, Braas D, Lee JW, Xiao G, Geng H, et al. Metabolic gatekeeper function of B-lymphoid transcription factors. Nature. 2017;542: 479–483. pmid:28192788 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 20. Tijchon E, Havinga J, van Leeuwen FN, Scheijen B. B-lineage transcription factors and cooperating gene lesions required for leukemia development. Leukemia. 2013;27: 541–552. pmid:23047478 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 21. Fontaine F, Overman J, Francois M. Pharmacological manipulation of transcription factor protein-protein interactions: opportunities and obstacles. Cell Regen (Lond). 2015;4: 2. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 22. Yin H, Kauffman KJ, Anderson DG. Delivery technologies for genome editing. Nat Rev Drug Discov. 2017. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 23. Bernt KM, Armstrong SA. Leukemia stem cells and human acute lymphoblastic leukemia. Semin Hematol. 2009;46: 33–38. pmid:19100366 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 24. Miller DJ, Hayward DC, Reece-Hoyes JS, Scholten I, Catmull J, Gehring WJ, et al. Pax gene diversity in the basal cnidarian Acropora millepora (Cnidaria, Anthozoa): implications for the evolution of the Pax gene family. Proc Natl Acad Sci U S A. 2000;97: 4475–4480. pmid:10781047 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 25. Gruss P, Walther C. Pax in development. Cell. 1992;69: 719–722. pmid:1591773 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 26. Bouchard M, Souabni A, Mandler M, Neubüser A, Busslinger M. Nephric lineage specification by Pax2 and Pax8. Genes Dev. 2002;16: 2958–2970. pmid:12435636 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 27. Czerny T, Bouchard M, Kozmik Z, Busslinger M. The characterization of novel Pax genes of the sea urchin and Drosophila reveal an ancient evolutionary origin of the Pax2/5/8 subfamily. Mech Dev. 1997;67: 179–192. pmid:9392515 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 28. Bouchard M, Pfeffer P, Busslinger M. Functional equivalence of the transcription factors Pax2 and Pax5 in mouse development. Development. 2000;127: 3703–3713. pmid:10934015 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 29. Goode DK, Elgar G. The PAX258 gene subfamily: a comparative perspective. Dev Dyn. 2009;238: 2951–2974. pmid:19924770 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 30. Cai Q, Dmitrieva NI, Ferraris JD, Brooks HL, van Balkom BW, Burg M. Pax2 expression occurs in renal medullary epithelial cells in vivo and in cell culture, is osmoregulated, and promotes osmotic tolerance. Proc Natl Acad Sci U S A. 2005;102: 503–508. pmid:15623552 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 31. Hystad ME, Myklebust JH, Bø TH, Sivertsen EA, Rian E, Forfang L, et al. Characterization of early stages of human B cell development by gene expression profiling. J Immunol. 2007;179: 3662–3671. pmid:17785802 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 32. Rosenfeld C, Goutner A, Venuat AM, Choquet C, Pico JL, Dore JF, et al. An effective human leukaemic cell line: Reh. Eur J Cancer. 1977;13: 377–379. pmid:194778 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 33. Dörfler P, Busslinger M. C-terminal activating and inhibitory domains determine the transactivation potential of BSAP (Pax-5), Pax-2 and Pax-8. EMBO J. 1996;15: 1971–1982. pmid:8617244 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 34. Findley HW Jr., Cooper MD, Kim TH, Alvarado C, Ragab AH. Two new acute lymphoblastic leukemia cell lines with early B-cell phenotypes. Blood. 1982;60: 1305–1309. pmid:6982733 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 35. Diakos C, Xiao Y, Zheng S, Kager L, Dworzak M, Wiemels JL. Direct and indirect targets of the E2A-PBX1 leukemia-specific fusion protein. PLoS One. 2014;9: e87602. pmid:24503810 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 36. Santoro A, Bica MG, Dagnino L, Agueli C, Salemi D, Cannella S, et al. Altered mRNA expression of PAX5 is a common event in acute lymphoblastic leukaemia. Br J Haematol. 2009;146: 686–689. pmid:19604238 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 37. Jimi E, Phillips RJ, Rincon M, Voll R, Karasuyama H, Flavell R, et al. Activation of NF-kappaB promotes the transition of large, CD43+ pre-B cells to small, CD43- pre-B cells. Int Immunol. 2005;17: 815–825. pmid:15908447 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 38. Herzog S, Reth M, Jumaa H. Regulation of B-cell proliferation and differentiation by pre-B-cell receptor signalling. Nat Rev Immunol. 2009;9: 195–205. pmid:19240758 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 39. Tzur A, Moore JK, Jorgensen P, Shapiro HM, Kirschner MW. Optimizing optical flow cytometry for cell volume-based sorting and analysis. PLoS One. 2011;6: e16053. pmid:21283800 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 40. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development. 2012;139: 313–323. pmid:22159581 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 41. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M. Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration (Oxf). 2016;3: 3–25. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 42. Sakaguchi T, Kuno M, Kawasaki K. Protection of excitotoxic neuronal death by gluconate through blockade of N-methyl-D-aspartate receptors. Neuroscience. 1999;92: 677–684. pmid:10408615 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 43. Revilla-I-Domingo R, Bilic I, Vilagos B, Tagoh H, Ebert A, Tamir IM, et al. The B-cell identity factor Pax5 regulates distinct transcriptional programmes in early and late B lymphopoiesis. EMBO J. 2012;31: 3130–3146. pmid:22669466 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 44. Iritani BM, Eisenman RN. c-Myc enhances protein synthesis and cell size during B lymphocyte development. Proc Natl Acad Sci U S A. 1999;96: 13180–13185. pmid:10557294 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 45. Burg MB, Ferraris JD, Dmitrieva NI. Cellular response to hyperosmotic stresses. Physiol Rev. 2007;87: 1441–1474. pmid:17928589 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 46. Kino T, Takatori H, Manoli I, Wang Y, Tiulpakov A, Blackman MR, et al. Brx mediates the response of lymphocytes to osmotic stress through the activation of NFAT5. Sci Signal. 2009;2: ra5. pmid:19211510 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 47. Rim JS, Atta MG, Dahl SC, Berry GT, Handler JS, Kwon HM. Transcription of the sodium/myo-inositol cotransporter gene is regulated by multiple tonicity-responsive enhancers spread over 50 kilobase pairs in the 5'-flanking region. J Biol Chem. 1998;273: 20615–20621. pmid:9685419 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 48. Izumi Y, Yang W, Zhu J, Burg MB, Ferraris JD. RNA-Seq analysis of high NaCl-induced gene expression. Physiol Genomics. 2015;47: 500–513. pmid:26220925 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 49. Daniel VC, Marchionni L, Hierman JS, Rhodes JT, Devereux WL, Rudin CM, et al. A primary xenograft model of small-cell lung cancer reveals irreversible changes in gene expression imposed by culture in vitro. Cancer Res. 2009;69: 3364–3373. pmid:19351829 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 50. De Witt Hamer PC, Van Tilborg AA, Eijk PP, Sminia P, Troost D, Van Noorden CJ, et al. The genomic profile of human malignant glioma is altered early in primary cell culture and preserved in spheroids. Oncogene. 2008;27: 2091–2096. pmid:17934519 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 51. Porter CC. Germ line mutations associated with leukemias. Hematology Am Soc Hematol Educ Program. 2016;2016: 302–308. pmid:27913495 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 52. Hanada I, Terui K, Ikeda F, Toki T, Kanezaki R, Sato T, et al. Gene alterations involving the CRLF2-JAK pathway and recurrent gene deletions in Down syndrome-associated acute lymphoblastic leukemia in Japan. Genes Chromosomes Cancer. 2014;53: 902–910. pmid:25044358 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 53. Bittner S, Knoll G, Ehrenschwender M. Hyperosmotic stress enhances cytotoxicity of SMAC mimetics. Cell Death Dis. 2017;8: e2967. pmid:28771230 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 54. Cloyd JC, Snyder BD, Cleeremans B, Bundlie SR, Blomquist CH, Lakatua DJ. Mannitol pharmacokinetics and serum osmolality in dogs and humans. J Pharmacol Exp Ther. 1986;236: 301–306. pmid:3080582 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 55. Dmitrieva NI, Bulavin DV, Fornace AJ, Burg MB. Rapid activation of G2/M checkpoint after hypertonic stress in renal inner medullary epithelial (IME) cells is protective and requires p38 kinase. Proc Natl Acad Sci U S A. 2002;99: 184–189. pmid:11756692 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 56. Weinstein IB. Cancer. Addiction to oncogenes—the Achilles heal of cancer. Science. 2002;297: 63–64. pmid:12098689 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 57. Maude SL, Teachey DT, Porter DL, Grupp SA. CD19-targeted chimeric antigen receptor T-cell therapy for acute lymphoblastic leukemia. Blood. 2015;125: 4017–4023. pmid:25999455 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 58. Jacoby E, Nguyen SM, Fountaine TJ, Welp K, Gryder B, Qin H, et al. CD19 CAR immune pressure induces B-precursor acute lymphoblastic leukaemia lineage switch exposing inherent leukaemic plasticity. Nat Commun. 2016;7: 12320. pmid:27460500 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 59. Hong EE, Erickson H, Lutz RJ, Whiteman KR, Jones G, Kovtun Y, et al. Design of Coltuximab Ravtansine, a CD19-Targeting Antibody-Drug Conjugate (ADC) for the Treatment of B-Cell Malignancies: Structure-Activity Relationships and Preclinical Evaluation. Mol Pharm. 2015;12: 1703–1716. pmid:25856201 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 60. Trama J, Lu Q, Hawley RG, Ho SN. The NFAT-related protein NFATL1 (TonEBP/NFAT5) is induced upon T cell activation in a calcineurin-dependent manner. J Immunol. 2000;165: 4884–4894. pmid:11046013 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 61. Sheikh-Hamad D, Gustin MC. MAP kinases and the adaptive response to hypertonicity: functional preservation from yeast to mammals. Am J Physiol Renal Physiol. 2004;287: F1102–1110. pmid:15522988 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 62. Go WY, Liu X, Roti MA, Liu F, Ho SN. NFAT5/TonEBP mutant mice define osmotic stress as a critical feature of the lymphoid microenvironment. Proc Natl Acad Sci U S A. 2004;101: 10673–10678. pmid:15247420 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 63. Carchman RM, Dechert-Zeger M, Calikoglu AS, Harris BD. A new challenge in pediatric obesity: pediatric hyperglycemic hyperosmolar syndrome. Pediatr Crit Care Med. 2005;6: 20–24. pmid:15636654 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 64. Zhou X. How do kinases contribute to tonicity-dependent regulation of the transcription factor NFAT5? World J Nephrol. 2016;5: 20–32. pmid:26788461 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 65. Lin KI, Angelin-Duclos C, Kuo TC, Calame K. Blimp-1-dependent repression of Pax-5 is required for differentiation of B cells to immunoglobulin M-secreting plasma cells. Mol Cell Biol. 2002;22: 4771–4780. pmid:12052884 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 66. Al-Hujaily EM, Tang Y, Yao DS, Carmona E, Garson K, Vanderhyden BC. Divergent Roles of PAX2 in the Etiology and Progression of Ovarian Cancer. Cancer Prev Res (Phila). 2015;8: 1163–1173. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 67. Wolff F, Leisch M, Greil R, Risch A, Pleyer L. The double-edged sword of (re)expression of genes by hypomethylating agents: from viral mimicry to exploitation as priming agents for targeted immune checkpoint modulation. Cell Commun Signal. 2017;15: 13. pmid:28359286 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 68. Morita K, Suzuki K, Maeda S, Matsuo A, Mitsuda Y, Tokushige C, et al. Genetic regulation of the RUNX transcription factor family has antitumor effects. J Clin Invest. 2017;127: 2815–2828. pmid:28530640 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 69. Corey DR. Nusinersen, an antisense oligonucleotide drug for spinal muscular atrophy. Nat Neurosci. 2017;20: 497–499. pmid:28192393 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 70. Lin YC, Boone M, Meuris L, Lemmens I, Van Roy N, Soete A, et al. Genome dynamics of the human embryonic kidney 293 lineage in response to cell biology manipulations. Nat Commun. 2014;5: 4767. pmid:25182477 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 71. Barretina J, Caponigro G, Stransky N, Venkatesan K, Margolin AA, Kim S, et al. The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity. Nature. 2012;483: 603–607. pmid:22460905 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 72. Pasca di Magliano M, Di Lauro R, Zannini M. Pax8 has a key role in thyroid cell differentiation. Proc Natl Acad Sci U S A. 2000;97: 13144–13149. pmid:11069301 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 73. Love MI, Huber W, Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol. 2014;15: 550. pmid:25516281 View Article PubMed/NCBI Google Scholar
 
-## Bibliography
+- View Article
 
-- {{cite key="10.1371/journal.pgen.1007642" doi="10.1371/journal.pgen.1007642" text="10.1371/journal.pgen.1007642"}}
-- {{cite key="10.1371/journal.pgen.1007642.g001" doi="10.1371/journal.pgen.1007642.g001" text="10.1371/journal.pgen.1007642.g001"}}
-- {{cite key="10.1371/journal.pgen.1007642.g002" doi="10.1371/journal.pgen.1007642.g002" text="10.1371/journal.pgen.1007642.g002"}}
-- {{cite key="10.1371/journal.pgen.1007642.g003" doi="10.1371/journal.pgen.1007642.g003" text="10.1371/journal.pgen.1007642.g003"}}
-- {{cite key="10.1371/journal.pgen.1007642.g004" doi="10.1371/journal.pgen.1007642.g004" text="10.1371/journal.pgen.1007642.g004"}}
-- {{cite key="10.1371/journal.pgen.1007642.g005" doi="10.1371/journal.pgen.1007642.g005" text="10.1371/journal.pgen.1007642.g005"}}
-- {{cite key="10.1371/journal.pgen.1007642.g006" doi="10.1371/journal.pgen.1007642.g006" text="10.1371/journal.pgen.1007642.g006"}}
-- {{cite key="10.1371/journal.pgen.1007642.g007" doi="10.1371/journal.pgen.1007642.g007" text="10.1371/journal.pgen.1007642.g007"}}
-- {{cite key="10.1371/journal.pgen.1007642.g008" doi="10.1371/journal.pgen.1007642.g008" text="10.1371/journal.pgen.1007642.g008"}}
-- {{cite key="10.1371/journal.pgen.1007642.g009" doi="10.1371/journal.pgen.1007642.g009" text="10.1371/journal.pgen.1007642.g009"}}
-- {{cite key="10.1371/journal.pgen.1007642.s001" doi="10.1371/journal.pgen.1007642.s001" text="10.1371/journal.pgen.1007642.s001"}}
-- {{cite key="10.1371/journal.pgen.1007642.s002" doi="10.1371/journal.pgen.1007642.s002" text="10.1371/journal.pgen.1007642.s002"}}
-- {{cite key="10.1371/journal.pgen.1007642.s003" doi="10.1371/journal.pgen.1007642.s003" text="10.1371/journal.pgen.1007642.s003"}}
-- {{cite key="10.1371/journal.pgen.1007642.s004" doi="10.1371/journal.pgen.1007642.s004" text="10.1371/journal.pgen.1007642.s004"}}
-- {{cite key="10.1371/journal.pgen.1007642.s005" doi="10.1371/journal.pgen.1007642.s005" text="10.1371/journal.pgen.1007642.s005"}}
-- {{cite key="10.1371/journal.pgen.1007642.s006" doi="10.1371/journal.pgen.1007642.s006" text="10.1371/journal.pgen.1007642.s006"}}
-- {{cite key="10.1371/journal.pgen.1007642.s007" doi="10.1371/journal.pgen.1007642.s007" text="10.1371/journal.pgen.1007642.s007"}}
-- {{cite key="10.1371/journal.pgen.1007642.s008" doi="10.1371/journal.pgen.1007642.s008" text="10.1371/journal.pgen.1007642.s008"}}
-- {{cite key="10.1371/journal.pgen.1007642.s009" doi="10.1371/journal.pgen.1007642.s009" text="10.1371/journal.pgen.1007642.s009"}}
-- {{cite key="10.1371/journal.pgen.1007642.s010" doi="10.1371/journal.pgen.1007642.s010" text="10.1371/journal.pgen.1007642.s010"}}
-- {{cite key="10.1371/journal.pgen.1007642.s011" doi="10.1371/journal.pgen.1007642.s011" text="10.1371/journal.pgen.1007642.s011"}}
-- {{cite key="10.1371/journal.pgen.1007642.s012" doi="10.1371/journal.pgen.1007642.s012" text="10.1371/journal.pgen.1007642.s012"}}
-- {{cite key="10.1371/journal.pgen.1007642.s013" doi="10.1371/journal.pgen.1007642.s013" text="10.1371/journal.pgen.1007642.s013"}}
-- {{cite key="10.1371/journal.pgen.1007642.s014" doi="10.1371/journal.pgen.1007642.s014" text="10.1371/journal.pgen.1007642.s014"}}
-- {{cite key="10.1371/journal.pgen.1007642.s015" doi="10.1371/journal.pgen.1007642.s015" text="10.1371/journal.pgen.1007642.s015"}}
-- {{cite key="10.1371/journal.pgen.1007642.s016" doi="10.1371/journal.pgen.1007642.s016" text="10.1371/journal.pgen.1007642.s016"}}
-- {{cite key="10.1371/journal.pgen.1007642.s017" doi="10.1371/journal.pgen.1007642.s017" text="10.1371/journal.pgen.1007642.s017"}}
-- {{cite key="10.1371/journal.pgen.1007642.s018" doi="10.1371/journal.pgen.1007642.s018" text="10.1371/journal.pgen.1007642.s018"}}
-- {{cite key="10.1371/journal.pgen.1007642.s019" doi="10.1371/journal.pgen.1007642.s019" text="10.1371/journal.pgen.1007642.s019"}}
-- {{cite key="10.1371/journal.pgen.1007642.s020" doi="10.1371/journal.pgen.1007642.s020" text="10.1371/journal.pgen.1007642.s020"}}
-- {{cite key="10.1371/journal.pgen.1007642.s021" doi="10.1371/journal.pgen.1007642.s021" text="10.1371/journal.pgen.1007642.s021"}}
+- PubMed/NCBI
+
+- Google Scholar

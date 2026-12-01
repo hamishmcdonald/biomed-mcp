@@ -1,14 +1,14 @@
 ---
-title: "\\\\\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\\\\", Development , 139(2): 313-323 [F1000 rating \\\\\"Exceptional\\\\\"]"
+title: "Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis"
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012PaiTransmembraneVoltagePotentialControlsEmbryonicEyePatte.md"
+source_path: "levin_archive/papers/2012PaiTransmembraneVoltagePotentialControlsEmbryonicEyePatte.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# \\"Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis \\", Development , 139(2): 313-323 [F1000 rating \\"Exceptional\\"]
+# Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis
 
 These authors contributed equally to this work
 
@@ -172,7 +172,7 @@ Competing interests statement
 
 The authors declare no competing financial interests.
 
-## Supplementary Material
+Supplementary material
 
 Supplementary material available online at http://dev.biologists.org/lookup/suppl/doi:10.1242/dev.073759/-/DC1
 
@@ -331,77 +331,3 @@ Supplementary material available online at http://dev.biologists.org/lookup/supp
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Articles from Development (Cambridge, England) are provided here courtesy of Company of Biologists
-
-## Bibliography
-
-- {{cite key="Erclik_et_al__2009" text="Erclik et al., 2009"}}
-- {{cite key="Zaghloul_et_al__2005" text="Zaghloul et al., 2005"}}
-- {{cite key="Zuber_2010" text="Zuber, 2010"}}
-- {{cite key="Viczian_et_al__2009" text="Viczian et al., 2009"}}
-- {{cite key="Zuber_et_al__2003" text="Zuber et al., 2003"}}
-- {{cite key="Levin_2009" text="Levin, 2009"}}
-- {{cite key="McCaig_et_al__2009" text="McCaig et al., 2009"}}
-- {{cite key="Prevarskaya_et_al__2010" text="Prevarskaya et al., 2010"}}
-- {{cite key="Yao_et_al__2008" text="Yao et al., 2008"}}
-- {{cite key="Yasuda_and_Adams_2010" text="Yasuda and Adams, 2010"}}
-- {{cite key="Blackiston_et_al__2011" text="Blackiston et al., 2011"}}
-- {{cite key="Sundelacruz_et_al__2009" text="Sundelacruz et al., 2009"}}
-- {{cite key="Reid_et_al__2005" text="Reid et al., 2005"}}
-- {{cite key="Wang_et_al__2005" text="Wang et al., 2005"}}
-- {{cite key="Zhao_et_al__2006" text="Zhao et al., 2006"}}
-- {{cite key="Sive_et_al__2000" text="Sive et al., 2000"}}
-- {{cite key="Gillespie_1983" text="Gillespie, 1983"}}
-- {{cite key="Faber_and_Nieuwkoop_1967" text="Faber and Nieuwkoop, 1967"}}
-- {{cite key="Harland_1991" text="Harland, 1991"}}
-- {{cite key="Pannese_et_al__1995" text="Pannese et al., 1995"}}
-- {{cite key="Hirsch_and_Harris_1997" text="Hirsch and Harris, 1997"}}
-- {{cite key="Andreazzoli_et_al__1999" text="Andreazzoli et al., 1999"}}
-- {{cite key="Secchi_et_al__1976" text="Secchi et al., 1976"}}
-- {{cite key="Pahuja_et_al__1985" text="Pahuja et al., 1985"}}
-- {{cite key="Harris_and_Messersmith_1992" text="Harris and Messersmith, 1992"}}
-- {{cite key="Gargini_et_al__2007" text="Gargini et al., 2007"}}
-- {{cite key="Ericson_et_al__1992" text="Ericson et al., 1992"}}
-- {{cite key="Gurskaya_et_al__2006" text="Gurskaya et al., 2006"}}
-- {{cite key="Nienhaus_et_al__2006" text="Nienhaus et al., 2006"}}
-- {{cite key="Wacker_et_al__2007" text="Wacker et al., 2007"}}
-- {{cite key="Wiedenmann_et_al__2004" text="Wiedenmann et al., 2004"}}
-- {{cite key="Wiedenmann_and_Nienhaus_2006" text="Wiedenmann and Nienhaus, 2006"}}
-- {{cite key="Wolff_et_al__2003" text="Wolff et al., 2003"}}
-- {{cite key="Vandenberg_et_al__2011" text="Vandenberg et al., 2011"}}
-- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
-- {{cite key="Beg_and_Jorgensen_2003" text="Beg and Jorgensen, 2003"}}
-- {{cite key="Davies_et_al__2003" text="Davies et al., 2003"}}
-- {{cite key="Shan_et_al__2001" text="Shan et al., 2001"}}
-- {{cite key="Moody_1987" text="Moody, 1987"}}
-- {{cite key="Levin_et_al__2002" text="Levin et al., 2002"}}
-- {{cite key="Tseng_et_al__2010" text="Tseng et al., 2010"}}
-- {{cite key="Morokuma_et_al__2008" text="Morokuma et al., 2008"}}
-- {{cite key="Acampora_et_al__1995" text="Acampora et al., 1995"}}
-- {{cite key="Bailey_et_al__2004" text="Bailey et al., 2004"}}
-- {{cite key="Gehring_and_Ikeo_1999" text="Gehring and Ikeo, 1999"}}
-- {{cite key="Lupo_et_al__2002" text="Lupo et al., 2002"}}
-- {{cite key="Huang_and_Ingber_2006" text="Huang and Ingber, 2006"}}
-- {{cite key="Ingber_2006" text="Ingber, 2006"}}
-- {{cite key="Levin_2006" text="Levin, 2006"}}
-- {{cite key="Chow_et_al__1999" text="Chow et al., 1999"}}
-- {{cite key="Nichols_2006" text="Nichols, 2006"}}
-- {{cite key="Ficker_et_al__2000" text="Ficker et al., 2000"}}
-- {{cite key="Schwappach_et_al__2000" text="Schwappach et al., 2000"}}
-- {{cite key="Levin_2007" text="Levin, 2007"}}
-- {{cite key="Fukumoto_et_al__2005" text="Fukumoto et al., 2005"}}
-- {{cite key="Nakanishi_and_Okazawa_2006" text="Nakanishi and Okazawa, 2006"}}
-- {{cite key="Nishiyama_et_al__2008" text="Nishiyama et al., 2008"}}
-- {{cite key="Woodruff_and_Telfer_1980" text="Woodruff and Telfer, 1980"}}
-- {{cite key="Adams_et_al__2007" text="Adams et al., 2007"}}
-- {{cite key="Beane_et_al__2011" text="Beane et al., 2011"}}
-- {{cite key="Schrank_1955" text="Schrank, 1955"}}
-- {{cite key="Marsh_and_Beams_1947" text="Marsh and Beams, 1947"}}
-- {{cite key="Shi_and_Borgens_1995" text="Shi and Borgens, 1995"}}
-- {{cite key="Chen_et_al__1998" text="Chen et al., 1998"}}
-- {{cite key="Dike_et_al__1999" text="Dike et al., 1999"}}
-- {{cite key="Hinard_et_al__2008" text="Hinard et al., 2008"}}
-- {{cite key="Konig_et_al__2004" text="Konig et al., 2004"}}
-- {{cite key="Konig_et_al__2006" text="Konig et al., 2006"}}
-- {{cite key="Gruler_and_Nuccitelli_1991" text="Gruler and Nuccitelli, 1991"}}
-- {{cite key="Jurkat_Rott_et_al__2009" text="Jurkat-Rott et al., 2009"}}
-- {{cite key="McDonald_et_al__1972" text="McDonald et al., 1972"}}

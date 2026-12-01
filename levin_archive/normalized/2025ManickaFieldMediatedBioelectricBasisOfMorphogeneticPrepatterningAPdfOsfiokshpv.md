@@ -27,9 +27,11 @@ Running title: Bioelectric Field Morphogenesis
 Keywords: embryogenesis, morphogenesis, bioelectrics, field, pattern, complexity, information, dynamics, machine learning
 
 ## Abstract
+
 Bioelectric communication among cells plays an important role in numerous morphogenetic processes. Computational modeling and experimental modulation of these processes have largely focused on a discrete, localized view of cells and intercellular networks determining spatio-temporal patterns of resting membrane potential (Vmem) within tissues. Here we characterize novel contributions of the electrostatic force ﬁeld, a continuous and pervasive entity existing within living tissues and modulating intercellular interactions. We consider a minimal but biologically-plausible non-neural bioelectric network model endowed with an electrostatic ﬁeld where the Vmem of a cell is regulated by the average strength of the surrounding ﬁeld via negative feedback. A detailed examination of this model revealed that the ﬁeld systematically regulates key statistical and dynamical characteristics of spatiotemporal conﬁgurations of Vmem patterns such as complexity, dimensionality and causality by leveraging a mechanism akin to “synergetics” where it simultaneously forms a lower-dimensional projection of the pattern and enhances the causal strength and distance among its components. Moreover, the almost instantlypenetrating nature of the ﬁeld endows the system with a unique amenability to self-organize complex positional information patterns following a transient stimulation of just the boundary of the tissue – an organizer-like property that suggests new avenues for modulation in biomedical contexts. We used automatic diNerentiation-based machine learning methods to optimize signals from a symmetry-breaking organizer region which would induce development of a vertebrate face prepattern. A detailed spatiotemporal dynamical analysis of a pair of such models with diNering degrees of ﬁeld-sensitivity revealed very diNerent collective coordination strategies with which the model developed the pattern, namely, a ‘preformed’ mosaic mechanism and an ‘emergent’ stigmergic mechanism. The stigmergic pattern, in particular, recapitulated several key features of the developmental sequence of the bioelectric facial prepattern observed in frog embryos. These results highlight the promising potential of the electric ﬁeld per se as a facilitator of collective patterning, providing a kind of master regulator interventional target for applications in regenerative medicine and bioengineering.
 
 ## Introduction
+
 Biological control systems, such as the ones ensuring reliable, robust embryonic and regenerative morphogenesis [1-4], are an important and fascinating target of inquiry. Understanding these systems has direct relevance to the regenerative medicine of birth defects, injury, and cancer as well as to the fundamental dynamics of evolutionary developmental biology. One of their key features is the information ﬂow that enables eNicient control, especially via architectures in which coarse-grained “master regulator” variables serve as control knobs that facilitate highly coordinated, complex downstream eNects. What kind of biophysical modality might underlie the integration and control of information across living tissue in space and time [5-9]? Here we focus on the concept of “biological ﬁeld”, originally formulated by pioneers such Harold S. Burr, Alexander Gurwitsch, Henry Margenau and others during the early twentieth century as a response to Wilhelm Roux’s “mosaic theory of development” that was based on the philosophy of preformism [10-14]. Though the ﬁeld concept has been adapted in several seemingly disparate forms, we apply its core idea, namely, an integrated, continuous, ﬂuid, and invisible (to the naked eye) entity that regulates, and is regulated by, the relatively more segregated, discrete, rigid and palpable constituents of a biological system [1-5]. More commonly known as “morphogenetic ﬁeld” in modern developmental biology, it expresses informational and regional relationships [15], the prototypical example of which is the morphogen gradient or the “French ﬂag” model as is often referred to [16]. In his search for the core dynamics of substrate-invariant decision-making systems, Alan Turing proposed an early version of a biochemical basis of such a system, mimicking the self-organizing properties of embryos [9,17-23]. Here we develop an analogous bioelectrical ﬁeld basis of patterning. One important set of biological regulators concerns ionic signaling; all cells, not just neurons, communicate electrically in vivo [24,25]. Non-neural bioelectric signaling has now been implicated in embryogenesis, regeneration, and cancer suppression (reviewed in [2628]). Bioelectric properties in tissue have been shown to underlie prepatterns regulating the formation of complex structures such as the vertebrate face [29,30], axial patterning of the anterior-posterior [31,32], dorso-ventral [33], and left-right [34,35] axes, the location and identity of speciﬁc organs such as the eye [36,37] and the egg-ovary system [38-42], patterning of epithelia such as skin and feathers [43], and size control [44-48]. Numerous gene expression [49] and epigenetic [50] targets lie downstream of changes in bioelectric state. Moreover, transduction machinery has been characterized for converting changes of cell resting potential into second messenger cascades that impact cell behavior such as migration, diNerentiation, and proliferation [51-53]. However, bioelectricity is fundamentally not a single-cell property; it has been argued [54,55] that its true import is because it reveals high-level, coarse-grained information structures that serve as master regulators for complex cascades of pattern formation. Indeed, modulation of resting potential via ion channel misexpression, pharmacological modulation of channels and pumps, and optogenetics has enabled triggering of whole organ formation [36], appendage regeneration [56], and tumor normalization [50,57]: spatio-temporal patterns of bioelectric
 
 state across tissue trigger complex, organ-level downstream outcomes and all of the transcriptional changes that they require. Thus, the bioelectric control system has been suggested as a promising therapeutic target for biomedicine [58-64], as well as an important component of the machinery of evolutionary changes in body structure and behavior [65-67]. Indeed, it is now becoming clear that modifying the bioelectric prepatterns observed in tissue, in accordance with the predictions of a computational model, can be modiﬁed to control downstream anatomy, such as repairing birth defects [68-70]. However, a fundamental capability gap is being able to induce desired bioelectric patterns. Because of the diNiculty of establishing standing, long-term, spatially complex patterns of resting potential with electrodes, recent eNorts have adopted a micromanagement strategy relying on computational models for picking electroceutical drugs (establishing patterns by turning channels on and oN and relying on the downstream properties of the excitable medium of cells) [61,71,72]. Could including a ﬁeld component in the models facilitate macroscale control of downstream bioelectric events via electrode methods, providing a new toolkit for regenerative medicine beyond the use of electrodes to target nerves [73,74]? Although classic work in this ﬁeld used the tools of applied and measured electric ﬁelds [75-82], more modern approaches have almost exclusively focused on the resting potential of individual cells [83-85] and the rules governing state transitions between neighbors and across tissue [86-93]. In eNect, this agent-based, discrete approach mirrors a key conceptual workhorse in neuroscience – dynamics of neuronal networks and the patterns of information that propagate across these discrete networked nodes according to local interaction rules. It should be noted however, that a founding father of bioelectricity, Harold S. Burr, explicitly predicted that non-neural bioelectricity would not ﬁnd its true depth of understanding and applications until its ﬁeld aspect was incorporated, not just the particle aspect (the latter is how he referred to the discrete approach). Despite his warning in 1935 [94-98], very little work on incorporating actual electric ﬁelds into the quantitative modeling of endogenous developmental bioelectricity has been done. Likewise, the major approaches of targeting bioelectric controls for biomedical applications in morphogenesis have not exploited ﬁeld concepts. However, the tide is shifting in neuroscience, with ﬁeld aspects of neural function starting to take center stage as mediators of memory and long-range coherence [99-110]. Here, we explored the incorporation of true ﬁeld aspects into bioelectric models of pattern generation. What new features of morphogenetic control could a ﬁeld contribute? We chose the electrostatic force ﬁeld in the context of bioelectric cellular networks as a setting of a “continuous force ﬁeld regulating and regulated by a discrete ﬁeld of cells”, a picture that we believe not only captures the essence of the requirements of the concept of the ﬁeld as described above but also potentially serves as a framework for the study of self-organization of coordinate system and positional information. We sought to characterize the role of the electrostatic force ﬁeld in the patterning behavior of minimal bioelectric networks. For simplicity and tractability, we assumed that there is no intracellular or extracellular medium that could pose a hindrance to the transmission of the ﬁeld via “charge screening” eNects [111]. Furthermore, we have limited ourselves to relatively small cellular collectives and studied the general patterning behavior of two-dimensional lattice networks of a ﬁxed 11x11
@@ -47,6 +49,7 @@ top panels, the blue dashed squares represent the ﬁeld perception range and th
 Figure 3. Patterns generated by the 11x11 model under various ﬁeld transduction conditions. Top row panels show models with weak ﬁeld sensitivity (low W and high B), and the bottom row panels represent strong ﬁeld sensitivity (high W and low B). Columns represent models with diFerent ﬁeld action ranges, namely, short, intermediate and long ranges. Patterns displayed are obtained after 1000 steps of simulation each starting from homogenous initial conditions (details in Methods). Shades represent voltage states with darker shades representing more hyperpolarized potentials.
 
 ## Results
+
 Bioelectric ﬁeld enhances the complexity of voltage patterns in the tissue Embryos employ a variety of biomolecular mechanisms, such as diNusion, reactiondiNusion and vector transport, as well as bioelectric pre-patterning mechanisms to selforganize develop positional information patterns during the course of development [15,16,92,127-129]. Here we ask: could the electrostatic ﬁeld endow the bioelectric machinery with an enhanced capacity to pattern? To determine this, we considered the Tononi-Edelman-Sporns complexity measure (TSE) of the Vmem patterns [130]. TSE is an information-theoretic quantity that quantiﬁes the tradeoN between integration and segregation of the Vmem patterns at multiple spatial scales. It is deﬁned as the total sum of mutual information between bipartitions of the system covering all partition sizes (details in Methods). When the tissue is fully integrated the cells tend to behave synchronously as a single whole, and when it is fully segregated the cells tend to behave independently – TSE is zero in both cases. Complexity is maximized when the balance between the opposing forces of integration and segregation is maximized, which is precisely what a good patterning mechanism must possess since a pattern, by deﬁnition, requires a mixture of correlated and uncorrelated regions. We simulated an ensemble of models by sweeping its parameter space consisting of G, W, B and R, representing the gap junction strength, ﬁeld transduction weight and threshold Short field range Long field range Intermediate field range Weak field sensitivity Strong field sensitivity
 
 and ﬁeld action range respectively (details in Methods). For each parameter combination, we computed the TSE of the corresponding model as the average over a set of 100 Vmem timeseries each obtained from a randomly chosen initial Vmem conﬁguration and run for 5000 steps. Since TSE is typically over binary probability distributions (as inferred from timeseries data) and given that the cells of our model are bistable, we computed the TSE over the binarized Vmem timeseries (details in Methods). The results (Figure 4) revealed that models with stronger ﬁeld sensitivities display higher values of TSE (80 ± 20 bits) whereas models with weaker ﬁeld sensitivities display relatively lower TSE values varying in the range 0-30 bits. For comparison, the expected TSE of a randomly generated pattern timeseries is 0 bits (no correlations between partitions on average) and a model without a ﬁeld would behave like models with zero ﬁeld sensitivity, possessing TSE values close to 0 bits. Furthermore, scenarios with stronger ﬁeld sensitivities (top right region of Figure 4) possess an optimal FR where TSE maximizes, the value of which depends on the corresponding parameter combination. For example, the optimal FR for models with W=1000 and B=0.0005 ranges between short and intermediate ranges (1 to 4) that then expands to a range of 15 to 21 as the transduction threshold rises. These observations make sense since a higher threshold means that a cell needs to be responsive to a larger section of the tissue in order to assimilate their activities in its contribution to the complexity of the whole. Models with weaker ﬁeld sensitivities (bottom left region of Figure 4) tend to behave in a linear fashion since the cells respond less to changes in the activities of neighboring cells due to the dampened ﬁeld-mediated communication, as a result of which the complexity of the patterning is reduced regardless of the ﬁeld range. Our results constrain the threshold electrostatic force required for complex patterning to an approximate range of 0.0005 mV/mm to 0.005 mV/mm (estimated by the multiplying W with B and dividing by 1000 to convert length units from meter to millimeter) which is about 100 times smaller than the theoretically expected and empirically observed value of about 0.1 mV/mm [131,132]. However, the corresponding magnitudes of the electrostatic potential observed in our model is about 1% of the magnitudes of the corresponding Vmem (which ranges between -5 to -55 mV), matching empirical observations. Both of these ratios can be easily manipulated in our model by adjusting the relative permittivity of the cell (see model deﬁnition in Methods) without changing the qualitative landscape of the results plotted in Figure 4, but matching one metric would occur at the cost of the other. The other interesting correspondence with biology is that the optimal ﬁeld range is quite small for the strongly sensitive models, matching biological observations that the reach of the ﬁeld is limited to small regions around the cells due to ‘ﬁeld screening’ eNects [111]. In summary, these observations show that endowing a conventional bioelectric system with an electrostatic ﬁeld enhances its patterning capacity, as evidenced by an increase in the complexity of the Vmem patterns with an increase in the ability of the cells to sense changes in the ﬁeld surrounding them.
@@ -94,6 +97,7 @@ patterns in a speciﬁc sequence. In particular, it suggests that morphogenesis 
 Figure 9. Comparison between the pattern sequence of the stigmergic model and the actual sequence of bioelectric prepattern development observed in frog embryos. The inner sequence connected by thick black arrows represents the model and the outer sequence connected by thick grey arrows represents empirical data. Colored arrows in each image represent speciﬁc patterning events. Matching colors in model versus reality indicate matching events. The black dashed lines connecting pairs of model and empirical images indicate the existence of at least one matching event.
 
 ## Methods
+
 Model details
 
 The bioelectric ﬁeld model is a two-dimensional multicellular network where the cells consist of simpliﬁed bioelectric circuits, are structurally connected via gap junctions with a topographic (lattice) connectivity and are endowed with an electrostatic force ﬁeld by virtue of their charge content or equivalently Vmem (Figure 9). The core bioelectric model, consisting of the cells equipped with a pair of generic voltage-gated polarizing and depolarizing ion channels and voltage-gated gap junctional intercellular connectivity was adopted from Refs [69,116]; no extracellular medium is assumed in this model. For the model used in this paper, the conductance of the depolarizing channel, 𝐺!, was set to a ﬁxed value of 1.5 nS (nano Siemens) but modulated by a factor proportional to the diNerence between the Vmem of the equilibrium potential of the depolarizing channel 𝐸!. While the conductance of the polarizing channel, 𝐺", was voltage-gated in an analogous way, it was also subject to further modulation by the electric ﬁeld in a qualitatively similar way as A B C D E a b c Model Model Reality Reality Reality Reality
@@ -191,19 +195,191 @@ We thank Patrick McMillen for helpful comments on the manuscript. We gratefully 
 Author Contribu,ons M.L. and S.M. conceptualized the work. S.M. wrote code and conducted the computa7onal experiments. M.L. and S.M. analyzed and interpreted the data, and wrote the manuscript.
 
 ## References
-[1] K. D. Birnbaum and A. S. Alvarado, Cell 132, 697 (2008). [2] A. K. Harris, Biosystems 173, 65 (2018). [3] M. Levin, Regenerative medicine 6, 667 (2011). [4] D. E. Ingber and M. Levin, Development 134, 2541 (2007). [5] B. C. Goodwin and L. E. Trainor, J Theor Biol 85, 757 (1980). [6] V. French, P. J. Bryant, and S. V. Bryant, Science 193, 969 (1976). [7] W. A. M. Brandts and L. E. H. Trainor, Journal of Theoretical Biology 146, 57 (1990). [8] W. A. M. Brandts and L. E. H. Trainor, Journal of Theoretical Biology 146, 37 (1990). [9] Y. Schiffmann, Prog Biophys Mol Biol 89, 36 (2005). [10] H. S. Burr and F. S. C. Northrop, The Quarterly Review of Biology 10, 322 (1935). [11] H. S. Burr, The Scientific Monthly 64, 217 (1947). [12] H. Margenau, The Scientific Monthly 64, 225 (1947). [13] M. Bischof, in Biophotons {{cite key="Springer_1998" text="Springer, 1998"}}, pp. 375. [14] A. Tzambazakis, Fields of the Cell. Research Signpost, 1 (2015). [15] M. Levin, Biosystems 109, 243 (2012). [16] L. Wolpert, Journal of theoretical biology 25, 1 (1969). [17] A. M. Turing, Philos T Roy Soc B 237, 37 (1952). [18] S. T. Vittadello, T. Leyshon, D. Schnoerr, and M. P. H. Stumpf, Philos Trans A Math Phys Eng Sci 379, 20200272 (2021). [19] T. Leyshon, E. Tonello, D. Schnoerr, H. Siebert, and M. P. H. Stumpf, J Theor Biol 531, 110901 (2021). [20] Y. Schiffmann, Prog Biophys Mol Biol 105, 258 (2011). [21] Y. Schiffmann, Progress in biophysics and molecular biology 98, 107 (2008).
 
-[22] M. L. Steyn-Ross, D. A. Steyn-Ross, M. T. Wilson, and J. W. Sleigh, Physical review. E, Statistical, nonlinear, and soft matter physics 76, 011916 (2007). [23] Y. Schiffmann, Progress in biophysics and molecular biology 56, 79 (1991). [24] R. H. W. Funk and F. Scholkmann, Prog Biophys Mol Biol 177, 185 (2023). [25] R. Funk, Biological Systems (2013). [26] M. Levin, Cell 184, 1971 (2021). [27] E. Bates, Annu Rev Cell Dev Biol 31, 231 (2015). [28] M. P. Harris, Development 148 (2021). [29] D. S. Adams, S. G. Uzel, J. Akagi, D. Wlodkowic, V. Andreeva, P. C. Yelick, A. Devitt-Lee, J. F. Pare, and M. Levin, J Physiol 594, 3245 (2016). [30] L. N. Vandenberg, R. D. Morrie, and D. S. Adams, Dev Dyn 240, 1889 (2011). [31] W. S. Beane, J. Morokuma, D. S. Adams, and M. Levin, Chemistry & Biology 18, 77 (2011). [32] F. Durant, J. Bischof, C. Fields, J. Morokuma, J. LaPalme, A. Hoi, and M. Levin, Biophys J 116, 948 (2019). [33] C. D. Stern, Experimental Cell Research 140, 468 (1982). [34] M. Levin, T. Thorlin, K. R. Robinson, T. Nogi, and M. Mercola, Cell 111, 77 (2002). [35] D. S. Adams, K. R. Robinson, T. Fukumoto, S. Yuan, R. C. Albertson, P. Yelick, L. Kuo, M. McSweeney, and M. Levin, Development 133, 1657 (2006). [36] V. P. Pai, S. Aw, T. Shomrat, J. M. Lemire, and M. Levin, Development 139, 313 (2012). [37] R. J. Nuckels, A. Ng, T. Darland, and J. M. Gross, Invest Ophthalmol Vis Sci 50, 893 (2009). [38] S. K. Schotthofer and J. Bohrmann, BMC Dev Biol 20, 15 (2020). [39] I. Weiss and J. Bohrmann, BMC Dev Biol 19, 22 (2019). [40] I. Weiss and J. Bohrmann, Bmc Developmental Biology 19, 12 (2019). [41] R. I. Woodruff and W. H. Telfer, J Cell Biol 58, 172 (1973). [42] W. H. Telfer and R. I. Woodruff, J Insect Physiol 48, 915 (2002). [43] T.-X. Jiang et al., iScience 24, 102671 (2021). [44] M. R. Silic and G. Zhang, Cells 12 (2023). [45] C. Yi et al., Elife 10 (2021). [46] S. Kujawski et al., Dev Cell 28, 573 (2014). [47] S. Perathoner, J. M. Daane, U. Henrion, G. Seebohm, C. W. Higdon, S. L. Johnson, C. Nusslein-Volhard, and M. P. Harris, PLoS genetics 10, e1004080 (2014). [48] M. T. Belus, M. A. Rogers, A. Elzubeir, M. Josey, S. Rose, V. Andreeva, P. C. Yelick, and E. A. Bates, Dev Biol 444 Suppl 1, S297 (2018). [49] V. P. Pai, C. J. Martyniuk, K. Echeverri, S. Sundelacruz, D. L. Kaplan, and M. Levin, Regeneration (Oxf) 3, 3 (2016). [50] B. T. Chernet and M. Levin, Disease models & mechanisms 6, 595 (2013). [51] S. Sundelacruz, M. Levin, and D. L. Kaplan, Stem Cell Rev Rep 5, 231 (2009). [52] D. J. Blackiston, K. A. McLaughlin, and M. Levin, Cell Cycle 8, 3519 (2009). [53] Y. Zhou et al., Science 349, 873 (2015). [54] M. Levin and C. J. Martyniuk, Biosystems 164, 76 (2018). [55] A. Tseng and M. Levin, Communicative & Integrative Biology 6, 1 (2013).
+- [1] K. D. Birnbaum and A. S.
+- Alvarado, Cell 132, 697 (2008). [2] A. K.
+- Harris, Biosystems 173, 65 (2018). [3] M.
+- Levin, Regenerative medicine 6, 667 (2011). [4] D. E. Ingber and M.
+- Levin, Development 134, 2541 (2007). [5] B. C. Goodwin and L. E.
+- Trainor, J Theor Biol 85, 757 (1980). [6] V.
+- Bryant, Science 193, 969 (1976). [7] W. A. M. Brandts and L. E. H.
+- Trainor, Journal of Theoretical Biology 146, 57 (1990). [8] W. A. M. Brandts and L. E. H.
+- Trainor, Journal of Theoretical Biology 146, 37 (1990). [9] Y.
+- Schiffmann, Prog Biophys Mol Biol 89, 36 (2005). [10] H. S. Burr and F. S. C.
+- Northrop, The Quarterly Review of Biology 10, 322 (1935). [11] H. S.
+- Burr, The Scientific Monthly 64, 217 (1947). [12] H.
+- Margenau, The Scientific Monthly 64, 225 (1947). [13] M.
+- Bischof, in Biophotons {{cite key="Springer_1998" text="Springer, 1998"}}, pp. 375. [14] A.
+- Tzambazakis, Fields of the Cell. Research Signpost, 1 (2015). [15] M.
+- Levin, Biosystems 109, 243 (2012). [16] L.
+- Wolpert, Journal of theoretical biology 25, 1 (1969). [17] A. M.
+- Turing, Philos T Roy Soc B 237, 37 (1952). [18] S. T.
+- Schnoerr, and M. P. H.
+- Stumpf, Philos Trans A Math Phys Eng Sci 379, 20200272 (2021). [19] T.
+- Siebert, and M. P. H.
+- Stumpf, J Theor Biol 531, 110901 (2021). [20] Y.
+- Schiffmann, Prog Biophys Mol Biol 105, 258 (2011). [21] Y.
+- Schiffmann, Progress in biophysics and molecular biology 98, 107 (2008). [22] M. L.
+- Sleigh, Physical review. E, Statistical, nonlinear, and soft matter physics 76, 011916 (2007). [23] Y.
+- Schiffmann, Progress in biophysics and molecular biology 56, 79 (1991). [24] R. H. W. Funk and F.
+- Scholkmann, Prog Biophys Mol Biol 177, 185 (2023). [25] R.
+- Funk, Biological Systems (2013). [26] M.
+- Levin, Cell 184, 1971 (2021). [27] E.
+- Bates, Annu Rev Cell Dev Biol 31, 231 (2015). [28] M. P.
+- Harris, Development 148 (2021). [29] D. S.
+- Levin, J Physiol 594, 3245 (2016). [30] L. N.
+- Adams, Dev Dyn 240, 1889 (2011). [31] W. S.
+- Levin, Chemistry & Biology 18, 77 (2011). [32] F.
+- Levin, Biophys J 116, 948 (2019). [33] C. D.
+- Stern, Experimental Cell Research 140, 468 (1982). [34] M.
+- Mercola, Cell 111, 77 (2002). [35] D. S.
+- Levin, Development 133, 1657 (2006). [36] V. P.
+- Levin, Development 139, 313 (2012). [37] R. J.
+- Gross, Invest Ophthalmol Vis Sci 50, 893 (2009). [38] S. K. Schotthofer and J.
+- Bohrmann, BMC Dev Biol 20, 15 (2020). [39] I. Weiss and J.
+- Bohrmann, BMC Dev Biol 19, 22 (2019). [40] I. Weiss and J.
+- Bohrmann, Bmc Developmental Biology 19, 12 (2019). [41] R. I. Woodruff and W. H.
+- Telfer, J Cell Biol 58, 172 (1973). [42] W. H. Telfer and R. I.
+- Woodruff, J Insect Physiol 48, 915 (2002). [43] T.-X. Jiang et al., iScience 24, 102671 (2021). [44] M. R. Silic and G.
+- Zhang, Cells 12 (2023). [45] C. Yi et al., Elife 10 (2021). [46] S. Kujawski et al., Dev Cell 28, 573 (2014). [47] S.
+- Nusslein-Volhard, and M. P.
+- Harris, PLoS genetics 10, e1004080 (2014). [48] M. T.
+- Bates, Dev Biol 444 Suppl 1, S297 (2018). [49] V. P.
+- Levin, Regeneration (Oxf) 3, 3 (2016). [50] B. T. Chernet and M.
+- Levin, Disease models & mechanisms 6, 595 (2013). [51] S.
+- Kaplan, Stem Cell Rev Rep 5, 231 (2009). [52] D. J.
+- Levin, Cell Cycle 8, 3519 (2009). [53] Y. Zhou et al., Science 349, 873 (2015). [54] M. Levin and C. J.
+- Martyniuk, Biosystems 164, 76 (2018). [55] A. Tseng and M.
+- Levin, Communicative & Integrative Biology 6, 1 (2013). [56] A. S.
+- Levin, J Neurosci 30, 13192 (2010). [57] B. T.
+- Levin, Oncotarget 7, 19575 (2016). [58] S.
+- Zhao, Cell Mol Life Sci 77, 2681 (2020). [59] B. Reid and M.
+- Zhao, Adv Wound Care (New Rochelle) 3, 184 (2014). [60] M.
+- Reid, Progress in retinal and eye research 31, 65 (2012). [61] S.
+- Balasubramanian, D. A.
+- Davidian, Trends Pharmacol Sci 45, 391 (2024). [62] P. Sanjuan-Alberte and F. J.
+- Rawson, Ther Deliv 10, 139 (2019). [63] M.
+- Rolandi, iScience 22, 519 (2019). [64] M.
+- Levin, Wiley Interdisciplinary Reviews: Systems Biology and Medicine 5, 657 (2013). [65] M.
+- Levin, The Journal of Physiology 592, 2295 (2014). [66] K. G.
+- Levin, Commun Integr Biol 9, e1192733 (2016). [67] M. Emmons-Bell et al., Int J Mol Sci 16, 27865 (2015). [68] V. P. Pai and M.
+- Levin, Wound Repair Regen (2022). [69] V. P.
+- Levin, Front Cell Neurosci 14, 136 (2020). [70] V. P.
+- Levin, Nature Communications 9, 998 (2018). [71] S. Tabibzadeh and O. R.
+- Brown, Aging and Cancer 5, 3 (2024). [72] L. Pio-Lopez and M.
+- Levin, Drug Discov Today 28, 103585 (2023). [73] K.
+- Slaoui, Nature 496, 159 (2013). [74] V. A. Pavlov and K. J.
+- Tracey, Neuron 110, 3627 (2022). [75] M. I. Cohen and G. A.
+- Morrill, Biophysical Journal 9, A187 (1969). [76] C. D.
+- McCaig, J Embryol Exp Morphol 94, 245 (1986). [77] R. B. Borgens and R.
+- Shi, Developmental Dynamics 203, 456 (1995). [78] R. Shi and R. B.
+- Borgens, Dev Dyn 202, 101 (1995). [79] R. B.
+- Borgens, Differentiation 28, 87 (1984). [80] R.
+- Nuccitelli, in Electromagnetic Fields1995), pp. 109. [81] R.
+- Nuccitelli, Curr Top Dev Biol 58, 1 (2003). [82] K. R. Robinson and C.
+- McCaig, Annals of the New York Academy of Sciences 339, 132 (1980). [83] C. D. Cone and M.
+- Tongier, Oncology 25, 168 (1971). [84] C. D.
+- Cone, Journal of Theoretical Biology 30, 151 (1971). [85] C. D.
+- Cone, Jr., Oncology 24, 438 (1970). [86] M.
+- Bischof, Semin Cell Dev Biol 87, 125 (2018). [87] J.
+- Mafe, Bioelectrochemistry 123, 45 (2018). [88] A. Pietak and M.
+- Levin, J R Soc Interface 14 (2017). [89] A. Pietak and M.
+- Levin, Frontiers in Bioengineering and Biotechnology 4, 55 (2016). [90] J.
+- Carvalho, J Theor Biol 557, 111338 (2023). [91] J.
+- Mafe, Phys Rev E 102, 052412 (2020). [92] J.
+- Mafe, Bioelectrochemistry 132, 107410 (2020). [93] J.
+- Mafe, The Journal of Physical Chemistry Letters 11, 3234 (2020). [94] H. S.
+- Burr, Proceedings of the National Academy of Sciences of the United States of America 27, 276 (1941). [95] H. S.
+- Burr, Yale Journal of Biology & Medicine 13, 783 (1941). [96] H. S. Burr and F. S. C.
+- Northrop, Proceedings of the National Academy of Sciences of the United States of America 25, 284 (1939). [97] H. S.
+- Burr, Blueprint for immortality; the electric patterns of life (N.
+- Spearman, London,, 1972). [98] H. S. Burr and F. S. C.
+- Northrop, Quarterly Review of Biology 10, 322 (1935). [99] D. A. Pinotsis and E. K.
+- Miller, Cereb Cortex 33, 9877 (2023). [100] D. A.
+- Miller, Prog Neurobiol 226, 102465 (2023). [101] D. A. Pinotsis and E. K.
+- Miller, Neuroimage 253, 119058 (2022). [102] C. C.
+- Gonzalez-Reyes, and D. M.
+- Durand, J Physiol 597, 249 (2019). [103] C.
+- Durand, J Neurosci 35, 15800 (2015). [104] C. A.
+- Koch, Nature neuroscience 14, 217 (2011). [105] C. A.
+- Koch, The Journal of neuroscience : the official journal of the Society for Neuroscience 30, 1925 (2010). [106] M. Kamermans and I.
+- Fahrenfort, Curr Opin Neurobiol 14, 531 (2004). [107] J. G.
+- Jefferys, Physiological reviews 75, 689 (1995). [108] Z. W.
+- Reynolds, Cell reports 43 (2024). [109] E. K.
+- Roy, Current Opinion in Behavioral Sciences 57, 101388 (2024). [110] S. van Bree, D.
+- Gao, PsyArXiv Preprint 10 (2024). [111] P. Urone and R.
+- Hinrichs, College physics 2016). [112] J. Mathews and M.
+- Levin, Dev Neurobiol 77, 643 (2017). [113] N. Palacios-Prado and F. F.
+- Bukauskas, Proc Natl Acad Sci U S A 106, 14855 (2009). [114] F. D.
+- Houghton, Reproduction 129, 129 (2005). [115] J.
+- Mafe, J Phys Chem B 118, 12444 (2014). [116] J.
+- Mafe, Sci Rep 6, 35201 (2016). [117] A. P. Javier Cervera, Michael Levin, Salvador Mafe, Bioelectrochemistry, 45 (2018). [118] J.
+- Mafe, ACS Omega 3, 13567 (2018). [119] J.
+- Mafe, Phys Chem Chem Phys 20, 9343 (2018). [120] S. Manicka and M.
+- Levin, Sci Rep 9, 18612 (2019). [121] S.
+- Levin, iScience 26 (2023). [122] S. J. England and D.
+- Robert, Biological Reviews 97, 383 (2022). [123] K.-i. Nakajima et al., Nature communications 6, 8532 (2015). [124] L.
+- Delemotte, Biophysical journal 119, 190 (2020). [125] M.
+- Nebe, Biomedical Materials & Devices 1, 146 (2023). [126] C. A.
+- Koch, Nat Neurosci 14, 217 (2011). [127] M. D.
+- Gregor, Cell 176, 844 (2019). [128] G. Tkacik and T.
+- Gregor, Development 148 (2021). [129] M. F. Simsek and E. M.
+- Ozbudak, Open Biol 12, 220224 (2022). [130] G.
+- Edelman, Proceedings of the National Academy of Sciences 91, 5033 (1994). [131] J. T.
+- Schiff, Journal of Neuroscience 23, 7255 (2003). [132] J. C.
+- Astumian, Biophysical journal 75, 2251 (1998). [133] J. S.
+- Kelso, Dynamic patterns: The self-organization of brain and behavior. (MIT press, 1997). [134] S. Manicka and M.
+- Levin, Philos Trans R Soc Lond B Biol Sci 374, 20180369 (2019). [135] P.
+- Payne, Frontiers in Cell and Developmental Biology 9, 739024 (2021). [136] T. Berleth and T.
+- Sachs, Current opinion in plant biology 4, 57 (2001). [137] P.
+- Payne, Front Cell Dev Biol 9, 739024 (2021). [138] S. Caviglia and E. A.
+- Ober, Current opinion in cell biology 54, 106 (2018). [139] M.
+- Finkelstein, Annu Rev Biomed Eng 19, 353 (2017). [140] E. M. De Robertis, Mech Dev 126, 925 (2009). [141] T.
+- Bouwmeester, International Journal of Developmental Biology 45, 251 (2001). [142] R. Harland and J.
+- Gerhart, Annu Rev Cell Dev Biol 13, 611 (1997). [143] L.
+- Wolpert, Curr Top Dev Biol 117, 597 (2016). [144] J.
+- Hans, Cymatics: A Study of Wave Phenomena and Vibration (MACROmedia Publishing, 2001). [145] Y.
+- Hasegawa, Nature Communications 14, 2828 (2023). [146] S.-i.
+- Amari, Neurocomputing 5, 185 (1993). [147] K. Asami and A.
+- Irimajiri, Physics in Medicine & Biology 45, 3285 (2000). [148] D.
+- Das, RSC Advances 4, 18178 (2014). [149] N. Nasir and M. Al Ahmad, Journal of Engineering 2020, 9475490 (2020). [150] T. M.
+- Cover, Elements of information theory (John Wiley & Sons, 1999). [151] R. G.
+- Crutchfield, Journal of Open Source Software 3, 738 (2018). [152] S. Manicka and M.
+- Levin, Entropy 24 (2022). [153] M. Riedmiller and H.
+- Braun, in Proc. of ISCIS VII), Universitat {{cite key="Citeseer_1992" text="Citeseer, 1992"}}. [154] D. J.
+- Harraway, Crystals, Fabrics and Fields- Metaphors of Organicism in Twentieth-century Developmental Biology (Yale University Press, New Haven and London, 1976). [155] M.
+- Levin, Biological Theory (2020). [156] J. B. Green and J.
+- Sharpe, Development 142, 1203 (2015). [157] J. Cooke and E. C.
+- Zeeman, J. Theor. Biol 58, 455 (1976). [158] H.
+- Meinhardt, Rep Prog Phys 55, 797 (1992). [159] T.
+- Levin, Curr Biol 15, 794 (2005). [160] T.
+- Levin, Dev Neurosci 27, 349 (2005). [161] A. T.
+- Levin, Dev Dyn 235, 2144 (2006). [162] C. A. Anastassiou and C.
+- Koch, Curr Opin Neurobiol 31, 95 (2015). [163] S. A. Weiss and D. S.
+- Faber, Front Neural Circuits 4, 15 (2010). [164] G.
+- Pascual-Leone, and E.
+- Santarnecchi, PLoS computational biology 16, e1007923 (2020). [165] C.
+- Hesp, Phys Life Rev 36, 40 (2021). [166] S. M.
+- Levin, Development 145 (2018). [167] T. B. Kornberg and S.
+- Roy, Trends Cell Biol 24, 370 (2014). [168] P.
+- O'Shea, Connection Science 10, 185 (1998). [169] A. M.
+- Turing, Bulletin of mathematical biology 52, 153 (1990). [170] B. M.
+- Stramer, Cells & Development 177, 203883 (2024). [171] H. Pauly and H.
+- Schwan, Biophysical journal 6, 621 (1966). [172] K.
+- Takashima, Biochimica et Biophysica Acta (BBA)- Molecular Cell Research 1010, 49 (1989). [173] V. P.
+- Andreev, PloS one 8, e61884 (2013). [174] V. P.
+- Levin, Bioelectricity 6, 65 (2024). [175] V. P.
+- Levin, The Journal of Neuroscience 35, 4366 (2015). [176] V. P.
+- Levin, The International journal of developmental biology 59, 327 (2015). [177] J.
+- Gunawardena, BMC Biol 12 (2014). [178] D.
+- Levin, J R Soc Interface 11, 20130918 (2014). [179] A.
+- Tyka, Google Research 2 (2015). [180] D.
+- Kaplan, Med. Eng. Phys. 32, 1065 (2010). [181] N. J. Murugan et al., Sci Adv 8, eabj2164 (2022). [182] M. R. Ebrahimkhani and M.
+- Levin, iScience 24, 102505 (2021). [183] J. J.
+- Ebrahimkhani, Trends Biotechnol 36, 415 (2018). [184] R. D. Kamm et al., Apl Bioeng 2, 040901 (2018). [185] B. P.
+- Weiss, Cold Spring Harbor perspectives in biology 8 (2016).
 
-[56] A. S. Tseng, W. S. Beane, J. M. Lemire, A. Masi, and M. Levin, J Neurosci 30, 13192 (2010). [57] B. T. Chernet, D. S. Adams, M. Lobikin, and M. Levin, Oncotarget 7, 19575 (2016). [58] S. Zhao, A. S. Mehta, and M. Zhao, Cell Mol Life Sci 77, 2681 (2020). [59] B. Reid and M. Zhao, Adv Wound Care (New Rochelle) 3, 184 (2014). [60] M. Zhao, L. Chalmers, L. Cao, A. C. Vieira, M. Mannis, and B. Reid, Progress in retinal and eye research 31, 65 (2012). [61] S. Balasubramanian, D. A. Weston, M. Levin, and D. C. C. Davidian, Trends Pharmacol Sci 45, 391 (2024). [62] P. Sanjuan-Alberte and F. J. Rawson, Ther Deliv 10, 139 (2019). [63] M. Levin, J. Selberg, and M. Rolandi, iScience 22, 519 (2019). [64] M. Levin, Wiley Interdisciplinary Reviews: Systems Biology and Medicine 5, 657 (2013). [65] M. Levin, The Journal of Physiology 592, 2295 (2014). [66] K. G. Sullivan, M. Emmons-Bell, and M. Levin, Commun Integr Biol 9, e1192733 (2016). [67] M. Emmons-Bell et al., Int J Mol Sci 16, 27865 (2015). [68] V. P. Pai and M. Levin, Wound Repair Regen (2022). [69] V. P. Pai, J. Cervera, S. Mafe, V. Willocq, E. K. Lederer, and M. Levin, Front Cell Neurosci 14, 136 (2020). [70] V. P. Pai, A. Pietak, V. Willocq, B. Ye, N. Q. Shi, and M. Levin, Nature Communications 9, 998 (2018). [71] S. Tabibzadeh and O. R. Brown, Aging and Cancer 5, 3 (2024). [72] L. Pio-Lopez and M. Levin, Drug Discov Today 28, 103585 (2023). [73] K. Famm, B. Litt, K. J. Tracey, E. S. Boyden, and M. Slaoui, Nature 496, 159 (2013). [74] V. A. Pavlov and K. J. Tracey, Neuron 110, 3627 (2022). [75] M. I. Cohen and G. A. Morrill, Biophysical Journal 9, A187 (1969). [76] C. D. McCaig, J Embryol Exp Morphol 94, 245 (1986). [77] R. B. Borgens and R. Shi, Developmental Dynamics 203, 456 (1995). [78] R. Shi and R. B. Borgens, Dev Dyn 202, 101 (1995). [79] R. B. Borgens, Differentiation 28, 87 (1984). [80] R. Nuccitelli, in Electromagnetic Fields1995), pp. 109. [81] R. Nuccitelli, Curr Top Dev Biol 58, 1 (2003). [82] K. R. Robinson and C. McCaig, Annals of the New York Academy of Sciences 339, 132 (1980). [83] C. D. Cone and M. Tongier, Oncology 25, 168 (1971). [84] C. D. Cone, Journal of Theoretical Biology 30, 151 (1971). [85] C. D. Cone, Jr., Oncology 24, 438 (1970). [86] M. Levin, A. M. Pietak, and J. Bischof, Semin Cell Dev Biol 87, 125 (2018). [87] J. Cervera, A. Pietak, M. Levin, and S. Mafe, Bioelectrochemistry 123, 45 (2018). [88] A. Pietak and M. Levin, J R Soc Interface 14 (2017). [89] A. Pietak and M. Levin, Frontiers in Bioengineering and Biotechnology 4, 55 (2016). [90] J. Carvalho, J Theor Biol 557, 111338 (2023).
-
-[91] J. Cervera, P. Ramirez, M. Levin, and S. Mafe, Phys Rev E 102, 052412 (2020). [92] J. Cervera, S. Meseguer, M. Levin, and S. Mafe, Bioelectrochemistry 132, 107410 (2020). [93] J. Cervera, M. Levin, and S. Mafe, The Journal of Physical Chemistry Letters 11, 3234 (2020). [94] H. S. Burr, Proceedings of the National Academy of Sciences of the United States of America 27, 276 (1941). [95] H. S. Burr, Yale Journal of Biology & Medicine 13, 783 (1941). [96] H. S. Burr and F. S. C. Northrop, Proceedings of the National Academy of Sciences of the United States of America 25, 284 (1939). [97] H. S. Burr, Blueprint for immortality; the electric patterns of life (N. Spearman, London,, 1972). [98] H. S. Burr and F. S. C. Northrop, Quarterly Review of Biology 10, 322 (1935). [99] D. A. Pinotsis and E. K. Miller, Cereb Cortex 33, 9877 (2023). [100] D. A. Pinotsis, G. Fridman, and E. K. Miller, Prog Neurobiol 226, 102465 (2023). [101] D. A. Pinotsis and E. K. Miller, Neuroimage 253, 119058 (2022). [102] C. C. Chiang, R. S. Shivacharan, X. Wei, L. E. Gonzalez-Reyes, and D. M. Durand, J Physiol 597, 249 (2019). [103] C. Qiu, R. S. Shivacharan, M. Zhang, and D. M. Durand, J Neurosci 35, 15800 (2015). [104] C. A. Anastassiou, R. Perin, H. Markram, and C. Koch, Nature neuroscience 14, 217 (2011). [105] C. A. Anastassiou, S. M. Montgomery, M. Barahona, G. Buzsaki, and C. Koch, The Journal of neuroscience : the official journal of the Society for Neuroscience 30, 1925 (2010). [106] M. Kamermans and I. Fahrenfort, Curr Opin Neurobiol 14, 531 (2004). [107] J. G. Jefferys, Physiological reviews 75, 689 (1995). [108] Z. W. Davis, A. Busch, C. Steward, L. Muller, and J. Reynolds, Cell reports 43 (2024). [109] E. K. Miller, S. L. Brincat, and J. E. Roy, Current Opinion in Behavioral Sciences 57, 101388 (2024). [110] S. van Bree, D. Levenstein, M. R. Krause, B. Voytek, and R. Gao, PsyArXiv Preprint 10 (2024). [111] P. Urone and R. Hinrichs, College physics 2016). [112] J. Mathews and M. Levin, Dev Neurobiol 77, 643 (2017). [113] N. Palacios-Prado and F. F. Bukauskas, Proc Natl Acad Sci U S A 106, 14855 (2009). [114] F. D. Houghton, Reproduction 129, 129 (2005). [115] J. Cervera, A. Alcaraz, and S. Mafe, J Phys Chem B 118, 12444 (2014). [116] J. Cervera, S. Meseguer, and S. Mafe, Sci Rep 6, 35201 (2016). [117] A. P. Javier Cervera, Michael Levin, Salvador Mafe, Bioelectrochemistry, 45 (2018). [118] J. Cervera, S. Meseguer, and S. Mafe, ACS Omega 3, 13567 (2018). [119] J. Cervera, J. A. Manzanares, and S. Mafe, Phys Chem Chem Phys 20, 9343 (2018). [120] S. Manicka and M. Levin, Sci Rep 9, 18612 (2019).
-
-[121] S. Manicka, V. P. Pai, and M. Levin, iScience 26 (2023). [122] S. J. England and D. Robert, Biological Reviews 97, 383 (2022). [123] K.-i. Nakajima et al., Nature communications 6, 8532 (2015). [124] L. Rems, M. A. Kasimova, I. Testa, and L. Delemotte, Biophysical journal 119, 190 (2020). [125] M. Bielfeldt, H. Rebl, K. Peters, K. Sridharan, S. Staehlke, and J. B. Nebe, Biomedical Materials & Devices 1, 146 (2023). [126] C. A. Anastassiou, R. Perin, H. Markram, and C. Koch, Nat Neurosci 14, 217 (2011). [127] M. D. Petkova, G. Tkacik, W. Bialek, E. F. Wieschaus, and T. Gregor, Cell 176, 844 (2019). [128] G. Tkacik and T. Gregor, Development 148 (2021). [129] M. F. Simsek and E. M. Ozbudak, Open Biol 12, 220224 (2022). [130] G. Tononi, O. Sporns, and G. M. Edelman, Proceedings of the National Academy of Sciences 91, 5033 (1994). [131] J. T. Francis, B. J. Gluckman, and S. J. Schiff, Journal of Neuroscience 23, 7255 (2003). [132] J. C. Weaver, T. E. Vaughan, R. K. Adair, and R. D. Astumian, Biophysical journal 75, 2251 (1998). [133] J. S. Kelso, Dynamic patterns: The self-organization of brain and behavior. (MIT press, 1997). [134] S. Manicka and M. Levin, Philos Trans R Soc Lond B Biol Sci 374, 20180369 (2019). [135] P. McMillen, M. J. Oudin, M. Levin, and S. L. Payne, Frontiers in Cell and Developmental Biology 9, 739024 (2021). [136] T. Berleth and T. Sachs, Current opinion in plant biology 4, 57 (2001). [137] P. McMillen, M. J. Oudin, M. Levin, and S. L. Payne, Front Cell Dev Biol 9, 739024 (2021). [138] S. Caviglia and E. A. Ober, Current opinion in cell biology 54, 106 (2018). [139] M. Levin, G. Pezzulo, and J. M. Finkelstein, Annu Rev Biomed Eng 19, 353 (2017). [140] E. M. De Robertis, Mech Dev 126, 925 (2009). [141] T. Bouwmeester, International Journal of Developmental Biology 45, 251 (2001). [142] R. Harland and J. Gerhart, Annu Rev Cell Dev Biol 13, 611 (1997). [143] L. Wolpert, Curr Top Dev Biol 117, 597 (2016). [144] J. Hans, Cymatics: A Study of Wave Phenomena and Vibration (MACROmedia Publishing, 2001). [145] Y. Hasegawa, Nature Communications 14, 2828 (2023). [146] S.-i. Amari, Neurocomputing 5, 185 (1993). [147] K. Asami and A. Irimajiri, Physics in Medicine & Biology 45, 3285 (2000). [148] D. Das, F. A. Kamil, K. Biswas, and S. Das, RSC Advances 4, 18178 (2014). [149] N. Nasir and M. Al Ahmad, Journal of Engineering 2020, 9475490 (2020). [150] T. M. Cover, Elements of information theory (John Wiley & Sons, 1999). [151] R. G. James, C. J. Ellison, and J. P. Crutchfield, Journal of Open Source Software 3, 738 (2018). [152] S. Manicka and M. Levin, Entropy 24 (2022).
-
-[153] M. Riedmiller and H. Braun, in Proc. of ISCIS VII), Universitat {{cite key="Citeseer_1992" text="Citeseer, 1992"}}. [154] D. J. Harraway, Crystals, Fabrics and Fields- Metaphors of Organicism in Twentieth-century Developmental Biology (Yale University Press, New Haven and London, 1976). [155] M. Levin, Biological Theory (2020). [156] J. B. Green and J. Sharpe, Development 142, 1203 (2015). [157] J. Cooke and E. C. Zeeman, J. Theor. Biol 58, 455 (1976). [158] H. Meinhardt, Rep Prog Phys 55, 797 (1992). [159] T. Fukumoto, I. P. Kema, and M. Levin, Curr Biol 15, 794 (2005). [160] T. Fukumoto, R. Blakely, and M. Levin, Dev Neurosci 27, 349 (2005). [161] A. T. Esser, K. C. Smith, J. C. Weaver, and M. Levin, Dev Dyn 235, 2144 (2006). [162] C. A. Anastassiou and C. Koch, Curr Opin Neurobiol 31, 95 (2015). [163] S. A. Weiss and D. S. Faber, Front Neural Circuits 4, 15 (2010). [164] G. Ruffini, R. Salvador, E. Tadayon, R. Sanchez-Todo, A. Pascual-Leone, and E. Santarnecchi, PLoS computational biology 16, e1007923 (2020). [165] C. Hesp, Phys Life Rev 36, 40 (2021). [166] S. M. Busse, P. T. McMillen, and M. Levin, Development 145 (2018). [167] T. B. Kornberg and S. Roy, Trends Cell Biol 24, 370 (2014). [168] P. Husbands, T. Smith, N. Jakobi, and M. O'Shea, Connection Science 10, 185 (1998). [169] A. M. Turing, Bulletin of mathematical biology 52, 153 (1990). [170] B. M. Stramer, Cells & Development 177, 203883 (2024). [171] H. Pauly and H. Schwan, Biophysical journal 6, 621 (1966). [172] K. Asami, Y. Takahashi, and S. Takashima, Biochimica et Biophysica Acta (BBA)- Molecular Cell Research 1010, 49 (1989). [173] V. P. Andreev, PloS one 8, e61884 (2013). [174] V. P. Pai, G. Zhang, and M. Levin, Bioelectricity 6, 65 (2024). [175] V. P. Pai, J. M. Lemire, J. F. Pare, G. Lin, Y. Chen, and M. Levin, The Journal of Neuroscience 35, 4366 (2015). [176] V. P. Pai, J. M. Lemire, Y. Chen, G. Lin, and M. Levin, The International journal of developmental biology 59, 327 (2015). [177] J. Gunawardena, BMC Biol 12 (2014). [178] D. Lobo, M. Solano, G. A. Bubenik, and M. Levin, J R Soc Interface 11, 20130918 (2014). [179] A. Mordvintsev, C. Olah, and M. Tyka, Google Research 2 (2015). [180] D. Hechavarria, A. Dewilde, S. Braunhut, M. Levin, and D. L. Kaplan, Med. Eng. Phys. 32, 1065 (2010). [181] N. J. Murugan et al., Sci Adv 8, eabj2164 (2022). [182] M. R. Ebrahimkhani and M. Levin, iScience 24, 102505 (2021). [183] J. J. Velazquez, E. Su, P. Cahan, and M. R. Ebrahimkhani, Trends Biotechnol 36, 415 (2018). [184] R. D. Kamm et al., Apl Bioeng 2, 040901 (2018). [185] B. P. Teague, P. Guye, and R. Weiss, Cold Spring Harbor perspectives in biology 8 (2016).
-
-## Extracted citation anchors
+## Bibliography
 
 - {{cite key="Springer_1998" text="Springer, 1998"}}
 - {{cite key="Citeseer_1992" text="Citeseer, 1992"}}

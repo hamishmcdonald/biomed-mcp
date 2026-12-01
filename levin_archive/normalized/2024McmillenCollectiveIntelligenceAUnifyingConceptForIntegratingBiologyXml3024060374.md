@@ -3,7 +3,7 @@ title: "Collective intelligence: A unifying concept for integrating biology acro
 year: "2024"
 doi: "10.1038/s42003-024-06037-4"
 source_format: "xml"
-source_path: "levin_archive\papers\2024McmillenCollectiveIntelligenceAUnifyingConceptForIntegratingB.xml"
+source_path: "levin_archive/papers/2024McmillenCollectiveIntelligenceAUnifyingConceptForIntegratingB.xml"
 quality: "ok"
 quality_reasons: ""
 ---

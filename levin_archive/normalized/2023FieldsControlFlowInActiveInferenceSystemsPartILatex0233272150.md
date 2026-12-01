@@ -1,17 +1,18 @@
 ---
-title: "Control flow in active inference systems Part I: Classical and quantum formulations of active inference"
+title: "Control Flow in Active Inference Systems—Part I: Classical and Quantum Formulations of Active Inference"
 year: "2023"
 doi: "10.1109/TMBMC.2023.3272150"
 source_format: "latex"
-source_path: "levin_archive\papers\2023FieldsControlFlowInActiveInferenceSystemsPartILatex"
+source_path: "levin_archive/papers/2023FieldsControlFlowInActiveInferenceSystemsPartILatex"
 quality: "ok"
 quality_reasons: ""
 ---
-# Control flow in active inference systems Part I: Classical and quantum formulations of active inference
+
+# Control Flow in Active Inference Systems—Part I: Classical and Quantum Formulations of Active Inference
 
 ## Abstract
 
-Living systems face both environmental complexity and limited access to free-energy resources. Survival under these conditions requires a control system that can activate, or deploy, available perception and action resources in a context specific way. We show here that when systems are described as executing active inference driven by the free-energy principle (and hence can be considered Bayesian prediction-error minimizers), their control flow systems can always be represented as tensor networks (TNs). We show how TNs as control systems can be implmented within the general framework of quantum topological neural networks, and discuss the implications of these results for modeling biological systems at multiple scales.
+Living systems face both environmental complexity and limited access to free-energy resources. Survival under these conditions requires a control system that can activate, or deploy, available perception and action resources in a context specific way. We show here that when systems are described as executing active inference driven by the free-energy principle (and hence can be considered Bayesian prediction-error minimizers), their control flow systems can always be represented as tensor networks (TNs). We show how TNs as control systems can be implmented within the general framework of quantum topological neural networks, and discuss the implications of these results for modeling biological systems at multiple scales. 
 
 **Keywords:** Bayesian mechanics; Dynamic attractor; Free-energy principle; Quantum reference frame; Scale-free model; Topological quantum field theory ## Introduction
 
@@ -21,31 +22,37 @@ As a fully-general principle, the FEP applies to all physical systems, not just 
 
 Any system with multiple perception--action (or stimulus--response) capabilities requires a control system that enables context-guided perception and action and precluding the continuous, simultaneous deployment of all available perception--action capabilities. Such self organization entails the selection of a particular course of action -- i.e., policy -- from all plausible policies entertained by the system's GM. In the active inference framework, the system's internal states -- hence its GM -- can be read as encoding posterior probability densities (i.e., Bayesian beliefs) over the causes of its sensory states, including, crucially, its own actions. This leads to the notion of planning and control as inference {{cite key="attias:03" text="attias:03"}} {{cite key="botvinick:12" text="botvinick:12"}} {{cite key="lanillos:21" text="lanillos:21"}}, with the ensuing selection of an action given by the most likely policy. In bacteria such as E. coli, for example, mutual inhibition between gene regulatory networks (GRNs) for different metabolic operons permit the expression of specific carbon-source (e.g., sugar) metabolism pathways only when the target carbon source is detected in the environment {{cite key="chubukov:14" text="chubukov:14"}}. The control of foraging behavior via chemotaxis employs a similar, in this case bistable, mechanism {{cite key="micali:16" text="micali:16"}}. Such mechanisms are active in multicellular morphogenesis, for example, in the head-versus-tail morphology decision in planaria {{cite key="pezzulo:21" text="pezzulo:21"}}. In the human brain, mutual inhibition between competing visual processing streams is evident in binocular rivalry (switching between distinct scenes presented to left and right eyes) or in the changing interpretations of ambiguous figures such as the Necker cube {{cite key="blake:02" text="blake:02"}} {{cite key="stertzer:09" text="stertzer:09"}}; similar competitive effects are observed in other sensory pathways {{cite key="schwartz:12" text="schwartz:12"}}. It also characterizes the competitive interaction between the dorsal and ventral attention systems, which implement top-down and bottom-up targeting of sensory resources, respectively {{cite key="vossel:14" text="vossel:14"}}. It is invoked at a still larger scale in global workspace models of conscious processing, in which incoming information streams must compete, with each inhibiting the others, for ``access to consciousness'' {{cite key="baars:03" text="baars:03"}} {{cite key="baars:13" text="baars:13"}}. Mutual inhibition creates an energetic barrier that the control system that implements switching must expend free-energy resources to overcome; the controller must not only turn ``on'' the preferred system, but also turn ``off'' the inhibition. The required free energy expenditure in turn induces hysteresis and hence the non-linear, winner-takes-all ``switch'' behavior in the time regime. Such barriers and their temporal consequences persist in more complex control systems whenever two perception--action capabilities are either functionally incompatible or too expensive to deploy simultaneously.
 
-Switching between perception--action capabilities can be regarded, from a theoretical, FEP perspective, as selecting a plausible policy, or plan, supported by the GM. Technically, the probability distribution over policies or plans can be computed from a free energy functional expected under the posterior predictive density over possible outcomes, as described in below. The control system that implements the switching process can be considered to employ the GM to predict, or assign probability distribution to, each perception-action capability (i.e., policy) as a function of context {{cite key="kfl:22" text="kfl:22"}} {{cite key="parr:19" text="parr:19"}}. We can consider the GM to generate probabilistic ``beliefs'' about the consequences of actions, where here a ``belief'' is just a mathematically-described structure, e.g., a classical conditional probability density or a quantum state with an assigned amplitude. ``Planning'' or ``control'' can, therefore, always be cast as inference -- again in the basal sense of computation -- implemented by variational message passing or ``belief propagation'' on a (normal style) factor graph: a graph with nodes corresponding to the factors of a probability distribution and undirected edges corresponding to message-passing channels. Factor graphs can be combined with message passing schemes, with the messages generally corresponding to sufficient statistics of the factors in question, to provide an efficient computation of functions such as marginal densities {{cite key="winn:05" text="winn:05"}} {{cite key="dauwels:07" text="dauwels:07"}}. Hence one can formalize control -- under the FEP -- in terms of control as inference, which implies that there is a description of control in terms of message passing on a factor graph. When the GM is over discrete states, this implies a description of control in terms of tensor operators.
+Switching between perception--action capabilities can be regarded, from a theoretical, FEP perspective, as selecting a plausible policy, or plan, supported by the GM. Technically, the probability distribution over policies or plans can be computed from a free energy functional expected under the posterior predictive density over possible outcomes, as described in below. The control system that implements the switching process can be considered to employ the GM to predict, or assign probability distribution to, each perception-action capability (i.e., policy) as a function of context {{cite key="kfl:22" text="kfl:22"}} {{cite key="parr:19" text="parr:19"}}. We can consider the GM to generate probabilistic ``beliefs'' about the consequences of actions, where here a ``belief'' is just a mathematically-described structure, e.g., a classical conditional probability density or a quantum state with an assigned amplitude. ``Planning'' or ``control'' can, therefore, always be cast as inference -- again in the basal sense of computation -- implemented by variational message passing or ``belief propagation'' on a (normal style) factor graph: a graph with nodes corresponding to the factors of a probability distribution and undirected edges corresponding to message-passing channels. Factor graphs can be combined with message passing schemes, with the messages generally corresponding to sufficient statistics of the factors in question, to provide an efficient computation of functions such as marginal densities {{cite key="winn:05" text="winn:05"}} {{cite key="dauwels:07" text="dauwels:07"}}. Hence one can formalize control -- under the FEP -- in terms of control as inference, which implies that there is a description of control in terms of message passing on a factor graph. When the GM is over discrete states, this implies a description of control in terms of tensor operators. 
 
 Nearly all simulations of planning -- under discrete state space GMs -- use the factor-graph formalism. Crucially, the structure of the factor graph embodies the structure of the GM and, effectively, the way that any system represents the (apparent causes of) data on its MB; i.e., the way it ``carves nature at its joints,'' into states, objects and categorical features. Under the (classical) FEP, the factors that constitute the nodes of the factor graph correspond to the state-space factorization in a mean field approximation, as used by physicists, or by statisticians to implement variational Bayesian (a.k.a., approximate Bayesian) inference {{cite key="parr:20a" text="parr:20a"}}. See {{cite key="dacosta:20" text="dacosta:20"}} for technical details, {{cite key="friston:17a" text="friston:17a"}} for an application to the brain, and Supplementary Information, Table 1 for a list of selected applications.
 
 We show in this paper that control flow in such systems can always be formally described as a tensor network, a factorization of some overall tensor (i.e., high-dimensional matrix) operator into multiple component tensor operators that are pairwise contracted on shared degrees of freedom {{cite key="orus:19" text="orus:19"}}. In particular, we show that the factorization conditions that allow the construction of a TN are exactly the same as those that allow the identification of distinct, mutually conditionally independent (in quantum terms, decoherent), sets of data on the MB, and hence allow the identification of distinct ``objects'' or ``features'' in the environment. This equivalence allows the topological structures of TNs -- many of which have been well-characterized in applications of the TN formalism to other domains {{cite key="orus:19" text="orus:19"}} -- to be employed as a classification of control structures in active inference systems; including cells, organisms, and multi-organism communities. It allows, in particular, a principled approach to the question of whether, and to what extent, a cognitive system can impose a decompositional or mereological (i.e., part-whole) structure on its environment. Such structures naturally invoke a notion of locality, and hence of geometry. The geometry of spacetime itself has been described as a particular TN -- a multiscale entanglement renormalization ansatz (MERA) {{cite key="bao:17" text="bao:17"}} {{cite key="hu:17" text="hu:17"}} {{cite key="chandra:21" text="chandra:21"}} -- suggesting a deep link between control flow in systems capable of observing spacetime (i.e., capable of implementing internal representations of spacetime) and the deep structure of spacetime as a physical construct.
 
-We begin in by analyzing the control-flow problem in three different representations of active inference. First, we employ the classical, statistical formulation of the FEP {{cite key="friston:19" text="friston:19"}} {{cite key="ramstead:22" text="ramstead:22"}} in to describe control flow as implementing discrete, probabilistic transitions between dynamical attractors on a manifold of computational states. We then reformulate the physical interaction in quantum information-theoretic terms in ; in this formulation {{cite key="ffgl:22" text="ffgl:22"}}, components of the GM can be considered to be distinct quantum reference frames (QRFs) {{cite key="aharonov:84" text="aharonov:84"}} {{cite key="bartlett:07" text="bartlett:07"}} and represented by hierarchical networks of Barwise-Seligman classifiers {{cite key="barwise:97" text="barwise:97"}} as developed in {{cite key="fg:19a" text="fg:19a"}} {{cite key="fg:20a" text="fg:20a"}} {{cite key="fg:21" text="fg:21"}} {{cite key="fgm:21" text="fgm:21"}}. Control flow then implements discrete transitions between QRFs. The third step, in , employs the mapping between hierarchies of classifiers and topological quantum field theories (TQFTs) developed in {{cite key="fgm:22a" text="fgm:22a"}}. Here, control flow is implemented by a TQFT, with transition amplitudes given by a path integral. The second and third of these representations provide formal characterizations of intrinsic (or ``quantum'') context effects that are consistent with both the sheaf-theoretic treatment of contextuality in {{cite key="abramsky:11" text="abramsky:11"}} {{cite key="abramsky:17" text="abramsky:17"}} and the Contextuality by Default (CbD) approach of {{cite key="Dzha2017a" text="Dzha2017a"}} {{cite key="Dzha2018" text="Dzha2018"}}; see also the discussion in {{cite key="fg:21" text="fg:21"}} and . The underlying theme is that contextuality arises due to the non-existence of any globally definable (maximally connected) conditional probability distribution across all possible observations (see e.g., {{cite key="adlam:21" text="adlam:21"}} for a review from a more general physics perspective). Extending our earlier analysis {{cite key="fg:21" text="fg:21"}}, we discuss reasons to expect that active inference systems will generically exhibit such context effects.
+We begin in by analyzing the control-flow problem in three different representations of active inference. First, we employ the classical, statistical formulation of the FEP {{cite key="friston:19" text="friston:19"}} {{cite key="ramstead:22" text="ramstead:22"}} in to describe control flow as implementing discrete, probabilistic transitions between dynamical attractors on a manifold of computational states. We then reformulate the physical interaction in quantum information-theoretic terms in ; in this formulation {{cite key="ffgl:22" text="ffgl:22"}}, components of the GM can be considered to be distinct quantum reference frames (QRFs) {{cite key="aharonov:84" text="aharonov:84"}} {{cite key="bartlett:07" text="bartlett:07"}} and represented by hierarchical networks of Barwise-Seligman classifiers {{cite key="barwise:97" text="barwise:97"}} as developed in {{cite key="fg:19a" text="fg:19a"}} {{cite key="fg:20a" text="fg:20a"}} {{cite key="fg:21" text="fg:21"}} {{cite key="fgm:21" text="fgm:21"}}. Control flow then implements discrete transitions between QRFs. The third step, in , employs the mapping between hierarchies of classifiers and topological quantum field theories (TQFTs) developed in {{cite key="fgm:22a" text="fgm:22a"}}. Here, control flow is implemented by a TQFT, with transition amplitudes given by a path integral. The second and third of these representations provide formal characterizations of intrinsic (or ``quantum'') context effects that are consistent with both the sheaf-theoretic treatment of contextuality in {{cite key="abramsky:11" text="abramsky:11"}} {{cite key="abramsky:17" text="abramsky:17"}} and the Contextuality by Default (CbD) approach of {{cite key="Dzha2017a" text="Dzha2017a"}} {{cite key="Dzha2018" text="Dzha2018"}}; see also the discussion in {{cite key="fg:21" text="fg:21"}} and . The underlying theme is that contextuality arises due to the non-existence of any globally definable (maximally connected) conditional probability distribution across all possible observations (see e.g., {{cite key="adlam:21" text="adlam:21"}} for a review from a more general physics perspective). Extending our earlier analysis {{cite key="fg:21" text="fg:21"}}, we discuss reasons to expect that active inference systems will generically exhibit such context effects. 
 
-We then develop in a fully-general tensor representation of control flow, and prove that this tensor can be factored into a TN if, and only if, the separability (or conditional statistical independence) conditions needed to identify distinct features of or objects in the environment are met. We show how TN architecture allows classification of control flows, and give two illustrative examples. We discuss in several established relationships between TNs and artificial neural network (ANN) architectures, and how these generalize to topological quantum neural networks {{cite key="fgm:22a" text="fgm:22a"}} {{cite key="tqnn:22a" text="tqnn:22a"}}, of which standard deep-learning (DL) architectures are a classical limit {{cite key="tqnn:22b" text="tqnn:22b"}}. We turn in to implications of these results for biology, and discuss how TN architectures correlate with the observational capabilities of the system being modeled, particularly as regards abilities to detect spatial locality and mereology. We consider how to classify known control pathways in terms of TN architecture and how to employ the TN representation of control flow in experimental design. We conclude by looking forward to how these FEP-based tools can further integrate the physical and life sciences.
+We then develop in a fully-general tensor representation of control flow, and prove that this tensor can be factored into a TN if, and only if, the separability (or conditional statistical independence) conditions needed to identify distinct features of or objects in the environment are met. We show how TN architecture allows classification of control flows, and give two illustrative examples. We discuss in several established relationships between TNs and artificial neural network (ANN) architectures, and how these generalize to topological quantum neural networks {{cite key="fgm:22a" text="fgm:22a"}} {{cite key="tqnn:22a" text="tqnn:22a"}}, of which standard deep-learning (DL) architectures are a classical limit {{cite key="tqnn:22b" text="tqnn:22b"}}. We turn in to implications of these results for biology, and discuss how TN architectures correlate with the observational capabilities of the system being modeled, particularly as regards abilities to detect spatial locality and mereology. We consider how to classify known control pathways in terms of TN architecture and how to employ the TN representation of control flow in experimental design. We conclude by looking forward to how these FEP-based tools can further integrate the physical and life sciences. 
 
 ## Formal description of the control problem
 
+ 
+
 ### The attractor picture
 
+ 
+
 Let $U$ be a random dynamical system that can be decomposed into subsystems with states $(t)$, $b(t)$, and $(t)$ such that the dependence of the $(t)$ on the $(t)$, and vice-versa, is only via the $b(t)$. In this case, the $b(t)$ form an MB separating the $(t)$ from the $(t)$. We will refer to the $(t)$ as ``internal'' states, to the $(t)$ as ``environment'' states, and to the combined $(t) = (b(t), (t))$ as ``particular'' (or ``particle'') states {{cite key="friston:19" text="friston:19"}}. The FEP is a variational or least-action principle stating that any system -- that interacts sufficiently weakly with its environment -- can be considered to be enclosed by an MB, i.e. any ``particle'' with states $(t) = (b(t), (t))$, will evolve in a way that tends to minimize a variational free energy (VFE) $F()$ that is an upper bound on (Bayesian) surprisal. This free energy is effectively the divergence between the variational density encoded by internal states and the density over external states conditioned on the MB states. It can be written ,
+
+ 
 
 F( ) & = _q( )[ q_ ( )- p(, b)]_ & =_q[- p(b| )- p( )]_ ! ! ! !-_q[- q_ ( )]_ & =D_KL[q_ ( )|p( )]_-_q[ p(b| )]_ & =D_KL[q_ ( )||p( |b)]__ - p(b)
 
 The VFE functional $F()$ is an upper bound on surprisal (a.k.a. self-information) $() = - p() > - p(b)$ because the Kullback-Leibler divergence term ($D_KL$) is always non-negative. This KL divergence is between the density over external states $$, given the MB state $b$, and a variational density $Q_ ( )$ over external states parameterized by the internal state $$. If we view the internal state $$ as encoding a posterior over the external state $$, minimizing VFE is, effectively, minimizing a prediction error, under a GM encoded by the NESS density. In this treatment, the NESS density becomes a probabilistic specification of the relationship between external or environmental states and particular (i.e., ``self'') states. We can interpret the internal and active MB states in terms of active inference, i.e., a Bayesian mechanics {{cite key="ramstead:22" text="ramstead:22"}}, in which their expected flow can be read as perception and action, respectively. Here ``active'' states are a subset of the MB states that are not influenced by environmental states and -- for the kinds of particles considered here -- do not influence internal states. In other words, active inference is a process of Bayesian belief updating that incorporates active exploration of the environment. It is one way of interpreting a generalized synchrony between two random dynamical systems that are coupled via an MB.
 
-If the ``particle'' $$ is a biological cell, it is natural to consider the MB $b$ to be implemented by the cell membrane and the ``internal'' states $$ to be the internal macromolecular or biochemical states of the cell; indeed, it is this association that motivated the application of the FEP to cellular life {{cite key="friston:13" text="friston:13"}}. In this case, the NESS corresponds to the state, or neighborhood of states, that maintain homeostasis (or more broadly, allostasis {{cite key="sterling:88" text="sterling:88"}} {{cite key="barrett:16" text="barrett:16"}} {{cite key="corcoran:20" text="corcoran:20"}}) and hence maintain the structural and functional integrity of $$ as a living cell. This activity of self-maintenance has been termed ``self-evidencing'' {{cite key="hohwy:16" text="hohwy:16"}}; systems compliant with the FEP can be considered to be continually generating evidence of -- or for -- their continued existence {{cite key="friston:19" text="friston:19"}}.
+If the ``particle'' $$ is a biological cell, it is natural to consider the MB $b$ to be implemented by the cell membrane and the ``internal'' states $$ to be the internal macromolecular or biochemical states of the cell; indeed, it is this association that motivated the application of the FEP to cellular life {{cite key="friston:13" text="friston:13"}}. In this case, the NESS corresponds to the state, or neighborhood of states, that maintain homeostasis (or more broadly, allostasis {{cite key="sterling:88" text="sterling:88"}} {{cite key="barrett:16" text="barrett:16"}} {{cite key="corcoran:20" text="corcoran:20"}}) and hence maintain the structural and functional integrity of $$ as a living cell. This activity of self-maintenance has been termed ``self-evidencing'' {{cite key="hohwy:16" text="hohwy:16"}}; systems compliant with the FEP can be considered to be continually generating evidence of -- or for -- their continued existence {{cite key="friston:19" text="friston:19"}}. 
 
-In the terminology of {{cite key="friston:22" text="friston:22"}} cells are ``strange particles'' -- their signal transduction pathways monitor (components of) the states of their environments, but do not directly monitor their actions on their environments (i.e., their own active states). The consequences of any action can only, therefore, be deduced from the response of the environment. In this situation, causation is always uncertain: whether an action by the environment on the cell -- what the cell detects as an environmental state change -- is a causal consequence of an action the cell has taken in the past cannot be determined by the data available to the cell. Every action, therefore, increases VFE, while every observation (potentially) decreases it. The (apparent) task of the cell's GM is to minimize the increases, on average, while maximizing the decreases.
+In the terminology of {{cite key="friston:22" text="friston:22"}} cells are ``strange particles'' -- their signal transduction pathways monitor (components of) the states of their environments, but do not directly monitor their actions on their environments (i.e., their own active states). The consequences of any action can only, therefore, be deduced from the response of the environment. In this situation, causation is always uncertain: whether an action by the environment on the cell -- what the cell detects as an environmental state change -- is a causal consequence of an action the cell has taken in the past cannot be determined by the data available to the cell. Every action, therefore, increases VFE, while every observation (potentially) decreases it. The (apparent) task of the cell's GM is to minimize the increases, on average, while maximizing the decreases. 
 
-The Bayesian mechanics afforded by the FEP implies a (classical) thermodynamics; indeed, the FEP can be read as a constrained maximum entropy or caliber principle {{cite key="sakth:22a" text="sakth:22a"}} {{cite key="sakth:22b" text="sakth:22b"}} (Sakthivadivel 2022, Sakthivadivel 2022). This follows from the fact that inference, i.e., self evidencing, entails belief updating and belief updating incurs a thermodynamic cost via the Jarzynski equality {{cite key="landauer:61" text="landauer:61"}} {{cite key="jarzynski:97" text="jarzynski:97"}} {{cite key="evans:03" text="evans:03"}}. This cost provides a lower bound on the thermodynamic free energy required for metabolic maintenance. For example, a cell's actions on its environment -- e.g., chemotactic locomotion -- are largely driven by the need to acquire thermodynamic free energy. The cell's GM cannot, therefore, minimize VFE by minimizing action {{cite key="dark-room:12" text="dark-room:12"}}; instead, it must successfully predict which actions will replenish its free-energy supply. As actions are energetically expensive, this requires trading off short-term costs against long-term goals. As shown in {{cite key="kfl:22" text="kfl:22"}}, selective pressures operating on different timescales favor the development of metaprocessors that control lower-level actions in a context-dependent way; these are often implemented via a hierarchical GM {{cite key="pezzulo:15" text="pezzulo:15"}}. Such meta-level control provides probabilistic models of risk-sensitive actions in context.
+The Bayesian mechanics afforded by the FEP implies a (classical) thermodynamics; indeed, the FEP can be read as a constrained maximum entropy or caliber principle {{cite key="sakth:22a" text="sakth:22a"}} {{cite key="sakth:22b" text="sakth:22b"}} (Sakthivadivel 2022, Sakthivadivel 2022). This follows from the fact that inference, i.e., self evidencing, entails belief updating and belief updating incurs a thermodynamic cost via the Jarzynski equality {{cite key="landauer:61" text="landauer:61"}} {{cite key="jarzynski:97" text="jarzynski:97"}} {{cite key="evans:03" text="evans:03"}}. This cost provides a lower bound on the thermodynamic free energy required for metabolic maintenance. For example, a cell's actions on its environment -- e.g., chemotactic locomotion -- are largely driven by the need to acquire thermodynamic free energy. The cell's GM cannot, therefore, minimize VFE by minimizing action {{cite key="dark-room:12" text="dark-room:12"}}; instead, it must successfully predict which actions will replenish its free-energy supply. As actions are energetically expensive, this requires trading off short-term costs against long-term goals. As shown in {{cite key="kfl:22" text="kfl:22"}}, selective pressures operating on different timescales favor the development of metaprocessors that control lower-level actions in a context-dependent way; these are often implemented via a hierarchical GM {{cite key="pezzulo:15" text="pezzulo:15"}}. Such meta-level control provides probabilistic models of risk-sensitive actions in context. 
 
 While such systems may be described as regulating free-energy seeking actions, they also regulate information-seeking actions, i.e., curiosity-driven exploration {{cite key="friston:15a" text="friston:15a"}} {{cite key="schmidhuber:91" text="schmidhuber:91"}} {{cite key="sun: 11" text="11"}}. This follows because VFE provides an upper bound on complexity minus accuracy {{cite key="sengupta:18" text="sengupta:18"}}. The expected free energy (EFE), conditioned upon any action, can therefore be scored in terms of expected complexity and expected inaccuracy. Expected complexity is ``risk'' and corresponds to the degree of belief updating that incurs a thermodynamic cost; leading to risk-sensitive control (e.g., phototropism). Expected inaccuracy corresponds to ``ambiguity'' leading to epistemic behaviors (e.g., searching for lost keys under a streetlamp) {{cite key="parr:19" text="parr:19"}}.
 
@@ -55,12 +62,15 @@ As noted earlier, we can think of controllable perception-action loops as nodes 
 
 ### The QRF picture
 
-Cellular information processing has traditionally been treated as completely classical, i.e., as implemented by causal networks of macromolecules, each of which undergoes classical state transitions via local dynamical processes that are conditionally independent of the states of other parts of the network. While the ``quantum'' nature of proteins and other macromolecules is broadly acknowledged, the scale at which quantum effects are important remains controversial, with straightforward single-molecule decoherence models predicting decoherence times of attoseconds ($10^-18$ s) or less {{cite key="tegmark:00" text="tegmark:00"}} {{cite key="schloss:07" text="schloss:07"}}: several orders of magnitude below the timescales of processes involved in molecular information processing {{cite key="zwier:10" text="zwier:10"}}. While functional roles for quantum coherence in intramolecular information processing have been demonstrated, intermolecular coherence remains experimentally elusive {{cite key="marais:18" text="marais:18"}} {{cite key="cao:20" text="cao:20"}} {{cite key="kim:21" text="kim:21"}} {{cite key="baiardi:22" text="baiardi:22"}}.
+ 
 
-The free-energy budgets of both prokaryotic and eukaryotic cells are, however, orders of magnitude smaller than would be required to support fully-classical information processing at the molecular scale, suggesting that cells employ quantum coherence as a computational resource {{cite key="fl:21" text="fl:21"}}. Indirect evidence of longer-range, tissue-scale coherence in brains has also been reported {{cite key="kerskens:22" text="kerskens:22"}}. Reformulating the FEP in quantum information-theoretic terms enables it to describe situations in which long-range coherence, and hence quantum computation, cannot be neglected.
+Cellular information processing has traditionally been treated as completely classical, i.e., as implemented by causal networks of macromolecules, each of which undergoes classical state transitions via local dynamical processes that are conditionally independent of the states of other parts of the network. While the ``quantum'' nature of proteins and other macromolecules is broadly acknowledged, the scale at which quantum effects are important remains controversial, with straightforward single-molecule decoherence models predicting decoherence times of attoseconds ($10^-18$ s) or less {{cite key="tegmark:00" text="tegmark:00"}} {{cite key="schloss:07" text="schloss:07"}}: several orders of magnitude below the timescales of processes involved in molecular information processing {{cite key="zwier:10" text="zwier:10"}}. While functional roles for quantum coherence in intramolecular information processing have been demonstrated, intermolecular coherence remains experimentally elusive {{cite key="marais:18" text="marais:18"}} {{cite key="cao:20" text="cao:20"}} {{cite key="kim:21" text="kim:21"}} {{cite key="baiardi:22" text="baiardi:22"}}. 
+
+The free-energy budgets of both prokaryotic and eukaryotic cells are, however, orders of magnitude smaller than would be required to support fully-classical information processing at the molecular scale, suggesting that cells employ quantum coherence as a computational resource {{cite key="fl:21" text="fl:21"}}. Indirect evidence of longer-range, tissue-scale coherence in brains has also been reported {{cite key="kerskens:22" text="kerskens:22"}}. Reformulating the FEP in quantum information-theoretic terms enables it to describe situations in which long-range coherence, and hence quantum computation, cannot be neglected. 
 
 Following the development in {{cite key="ffgl:22" text="ffgl:22"}}, we consider a bipartite decomposition $U = AB$ of a finite, isolated system $U$ for which the interaction Hamiltonian $H_AB = H_U - (H_A + H_B)$ is sufficiently weak over the time period of interest that the joint state $U$ is separable (i.e., factors) as $|U = |A |B $. In this case, we can choose orthogonal basis vectors $|i^k $ so that:
 
+ 
 H_AB = _k K_B , T_k _i^N ^k_i M^k_i,
 
 where $K_B$ denotes Boltzmann's constant, $T$ is the absolute temperature of the environment, $k = A$ or $B$, the $M^k_i$ are $N$ mutually-orthogonal Hermitian operators with eigenvalues in $ -1,1 $, the are such that , and $_k 2$ is an inverse measure of $k$'s thermodynamic efficiency that depends on the internal dynamics $H_k$; see {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}} {{cite key="fm:20" text="fm:20"}} {{cite key="addazi:21" text="addazi:21"}} for further motivation and details of this construction and {{cite key="fgm:22b" text="fgm:22b"}} for a pedagogical review. This description is purely topological, attributing no geometry to either $U$ or $$; hence it allows the ``embedding space'' of perceived ``objects'' to be an observer-dependent construct. It has several relevant consequences:
@@ -68,7 +78,7 @@ where $K_B$ denotes Boltzmann's constant, $T$ is the absolute temperature of the
  We can regard $A$ and $B$ as separated, and determined by independent measures. They are separated by -- and interact via -- a holographic screen $$ that can be represented, without loss of generality, by an array of $N$ non-interacting qubits, where $N$ is the dimension of $H_AB$ {{cite key="fm:20" text="fm:20"}} {{cite key="addazi:21" text="addazi:21"}}.
  $A$ and $B$ can be regarded as exchanging finite $N$-bit strings, each of which encodes one eigenvalue of $H_AB$ {{cite key="fm:20" text="fm:20"}}.
  $A$ and $B$ have free choice of basis for $H_AB$, corresponding to free choice of local frames at $$, e.g., free choice, for each qubit $q_i$ on $$, of the local $z$ axis and hence the $z$-spin operator $s_z$ that acts on $q_i$ {{cite key="fgm:22b" text="fgm:22b"}}.
- Choice of basis corresponds to choosing the zero-point of total energy) by each of $A$ and $B$. The systems $A$ and $B$ are, therefore, in general at informational, but not at thermal equilibrium {{cite key="ffgl:22" text="ffgl:22"}}.
+ Choice of basis corresponds to choosing the zero-point of total energy) by each of $A$ and $B$. The systems $A$ and $B$ are, therefore, in general at informational, but not at thermal equilibrium {{cite key="ffgl:22" text="ffgl:22"}}. 
  As $A$ and $B$ must obtain from $B$ or $A$, respectively, whatever thermodynamic free energy is required, by Landauer's principle {{cite key="landauer:61" text="landauer:61"}} {{cite key="landauer:99" text="landauer:99"}} {{cite key="bennett:82" text="bennett:82"}}, to fund the encoding of classical bits on $$ (as well as any other irreversible classical computation), $A$ and $B$ must each devote some sector $F$ of $$ to free-energy acquisition. The bits in $F$ are ``burned as fuel'' and so do not contribute input data to computations. Waste-heat dissipation by one system is free energy acquisition by the other. The free-energy sectors $F_A$ and $F_B$ of $A$ and $B$ need not align as subsets of qubits on $$; that is, qubits that $A$ regards as free-energy sources may be regarded by $B$ as informative outputs and vice-versa {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}}.
  The actions of the internal dynamics $H_A$ and $H_B$ on $$ can be represented by $A$- and $B$-specific sets of QRFs, each of which both ``measures'' and ``prepares'' qubits on $$. Each QRF acts on the qubits in some specific sector of $$, breaking the permutation symmetry of Eq. {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}} {{cite key="fgm:22a" text="fgm:22a"}}. Only QRFs acting on sectors other than $F$ implement informative computations; we will therefore restrict attention to these QRFs.
  Each ``computational'' QRF can, without loss of generality, be represented by a cone-cocone diagram (CCCD) comprising Barwise-Seligman classifiers and infomorphisms between them {{cite key="barwise:97" text="barwise:97"}} {{cite key="fg:19a" text="fg:19a"}}. The apex of each such CCCD is, by definition, both the category-theoretic limit and colimit of the ``input/output'' classifiers that correspond, formally, to the operators $M^k_i$ in Eq. {{cite key="fg:20a" text="fg:20a"}} {{cite key="fgm:21" text="fgm:21"}} {{cite key="fgm:22a" text="fgm:22a"}}.
@@ -81,16 +91,20 @@ incorporating sets of classifiers $ A_ $ and (logic) infomorphisms $ f_i, g_jk $
 
 The holographic screen $$ functions as an MB separating $A$ from $B$. It can be regarded as having an $N$-dimensional, $N$-qubit Hilbert space $_q_i = _i q_i$. While $_q_i$ is strictly ancillary to $_U = _A _B$, the classical situation can be recovered in the limit in which the entanglement entropies $(|A ), (|B ) 0$ by considering the products $_A _q_i$ and $_B _q_i$ to be ``particle'' state spaces for $A$ and $B$, respectively. In this classical limit, the states of $_q_i$ become the blanket states of an MB that functions as a classical information channel {{cite key="fm:20" text="fm:20"}} {{cite key="addazi:21" text="addazi:21"}} {{cite key="fgm:22b" text="fgm:22b"}}. In quantum holographic coding, for example, $$ is often represented by a polygonal tessellation of the hyperbolic disc, with qubits represented by polygonal centroids. A specific TN model of a pentagon code is developed in {{cite key="pastawski:15" text="pastawski:15"}}; see in particular their Fig. 4. The geometric description of $$ as implementing holographic coding, and its classical limit as an MB structured as a direct acyclic graph (DAG), is further explored in the setting of TQNNs in {{cite key="fgm:23" text="fgm:23"}}.
 
-In this quantum-theoretic picture, ``systems'' or ``objects'' observed and manipulated by $A$ or $B$ correspond to sectors on $$ that are the domains of particular QRFs deployed by $A$ or $B$, respectively {{cite key="fgm:21" text="fgm:21"}} {{cite key="ffgl:22" text="ffgl:22"}} {{cite key="fgm:22a" text="fgm:22a"}}. To simplify notation, we use the same symbol, e.g., `$Q$' to denote both a QRF $Q$ and the sector $dom(Q)$ on $$. Any identifiable system $X$ factors into a ``reference'' component $R$ that maintains a time-invariant state $|R $ or more generally, state density $_R$, that allows re-identification and hence sequential measurements over extended time, and a ``pointer'' component $P$ with a time-varying state $|P $ or density $_P$. It is this pointer component, named for the pointer of an analog instrument, which is the ``state of interest'' for measurements. The QRFs $R$ and $P$ clearly must commute, and the sectors $R$ and $P$ clearly must be mutually decoherent {{cite key="fgm:21" text="fgm:21"}} {{cite key="ffgl:22" text="ffgl:22"}} {{cite key="fgm:22a" text="fgm:22a"}}. All ``system'' sectors must be components of some overall sector $E$ that corresponds to the ``observable environment.'' The recording of measurement outcomes to a classical memory and the reading of previously-recorded outcomes from memory can similarly be represented by a QRF $Y$. As $dom(Y)$ is a sector on $$, recorded memories of $A$ are exposed to and hence subject to modification by $B$ and vice-versa. Both the observable environment $E$ and the memory sector $Y$ must be disjoint from, and decoherent with, the free-energy sector $F$.
+In this quantum-theoretic picture, ``systems'' or ``objects'' observed and manipulated by $A$ or $B$ correspond to sectors on $$ that are the domains of particular QRFs deployed by $A$ or $B$, respectively {{cite key="fgm:21" text="fgm:21"}} {{cite key="ffgl:22" text="ffgl:22"}} {{cite key="fgm:22a" text="fgm:22a"}}. To simplify notation, we use the same symbol, e.g., `$Q$' to denote both a QRF $Q$ and the sector $dom(Q)$ on $$. Any identifiable system $X$ factors into a ``reference'' component $R$ that maintains a time-invariant state $|R $ or more generally, state density $_R$, that allows re-identification and hence sequential measurements over extended time, and a ``pointer'' component $P$ with a time-varying state $|P $ or density $_P$. It is this pointer component, named for the pointer of an analog instrument, which is the ``state of interest'' for measurements. The QRFs $R$ and $P$ clearly must commute, and the sectors $R$ and $P$ clearly must be mutually decoherent {{cite key="fgm:21" text="fgm:21"}} {{cite key="ffgl:22" text="ffgl:22"}} {{cite key="fgm:22a" text="fgm:22a"}}. All ``system'' sectors must be components of some overall sector $E$ that corresponds to the ``observable environment.'' The recording of measurement outcomes to a classical memory and the reading of previously-recorded outcomes from memory can similarly be represented by a QRF $Y$. As $dom(Y)$ is a sector on $$, recorded memories of $A$ are exposed to and hence subject to modification by $B$ and vice-versa. Both the observable environment $E$ and the memory sector $Y$ must be disjoint from, and decoherent with, the free-energy sector $F$. 
 
 As actions on $$ encode classical data, they have an associated free energy cost of at least ln2 $K_B T$ per bit {{cite key="landauer:61" text="landauer:61"}} {{cite key="landauer:99" text="landauer:99"}} {{cite key="bennett:82" text="bennett:82"}} that must originate from the source at $F$. Time-energy complementary associates a minimum time of $h / [ 2 (K_B T)]$, with $h$ being the Planck's constant, to this energy expenditure. We can, therefore, associate actions on $$, including memory writes, with ``ticks'' of an internal time QRF, which we denote $t_A$ and $t_B$ for $A$ and $B$, respectively. Assuming all observational outcomes are written to memory, we can represent the situation as in Fig. . The time QRF is effectively an outgoing bit counter that can be represented by a groupoid operator $_ij: t_i t_j$ {{cite key="fg:20a" text="fg:20a"}}. As outgoing bits are oriented in opposite directions with respect to $$ for $A$ and $B$, the time ``arrows'' $t_A$ and $t_B$ point in opposite directions. Hence $A$ and $B$ can both be regarded as ``interacting with their own futures'' as discussed in {{cite key="fgm:22b" text="fgm:22b"}}.
 
 Measurements of a system $X$ can be considered sequential if: 1) they separated in time according to the internal time QRF, and 2) their outcomes are recorded to memory to enable comparability across time. We show in {{cite key="fgm:22a" text="fgm:22a"}} that sequential measurements can always be represented by one of two schemata. Using the compact notation:
 
+ 
+
  [thick] (0,0) -- (2,1) -- (2,-1) -- (0,0);
  at (1.3,0) $S$;
 
 to represent a QRF $S$, we can represent measurements of a physical situation in which one system divides into two, possibly entangled, systems with a diagram of the form:
+
+ 
 
  at (0,0) $S$;
  [thick] (0.2,0) -- (1,1) -- (2,1.5) -- (2,0.5) -- (1,1);
@@ -99,6 +113,8 @@ to represent a QRF $S$, we can represent measurements of a physical situation in
  at (1.7,-1) $S_2$;
 
 Parametric down-conversion of a photon exemplifies this kind of process. The reverse process can be added to yield:
+
+ 
 
  at (0,0) $S$;
  [thick] (0.2,0) -- (1,1) -- (2,1.5) -- (2,0.5) -- (1,1);
@@ -113,6 +129,8 @@ Parametric down-conversion of a photon exemplifies this kind of process. The rev
  at (4.3,0) $S$;
 
 In the second type of sequential measurement process, the pointer-state QRF $P$ is replaced with an alternative QRF $Q$ with which it does not commute. Sequences in which position and momentum, $s_z$ and $s_x$ are measured alternately are examples. These can be represented by the diagram
+
+ 
 
  at (0,0) $$;
  [thick] (0.2,0) -- (1,1) -- (2,1.5) -- (2,0.5) -- (1,1);
@@ -138,14 +156,20 @@ The sequences of operations depicted in Diagrams and clearly raise the questions
 
 ### The TQFT picture
 
+ 
+
 As a least-action principle, the FEP is fundamentally a statement about the paths followed by the joint system $U$ through its state space. The classical FEP is amenable to a path-integral formulation {{cite key="friston:22" text="friston:22"}} that expresses the expected value of any observable (functional) $$ of paths $x(t)$ through the relevant state space as ({{cite key="seifert:12" text="seifert:12"}}, Eq. 6):
 
+ 
  = d x_0 d [x(t)] p( x(t) | x_0) p_0 (x_0)
 
-where $x_0$ is the initial state and $p( x(t) | x_0)$ is the conditional probability of the path $x(t)$. Quantum theory generalizes this expression by, effectively. replacing $$ with an automorphism on the relevant Hilbert space and $p( x(t) | x_0)$ with an amplitude for $x(t)$ given the initial state $x_0$. For some finite-dimensional Hilbert space $$, the manifold of all such automorphisms is a cobordism on $$, which is by definition a TQFT on $$ {{cite key="atiyah:88" text="atiyah:88"}}.
+where $x_0$ is the initial state and $p( x(t) | x_0)$ is the conditional probability of the path $x(t)$. Quantum theory generalizes this expression by, effectively. replacing $$ with an automorphism on the relevant Hilbert space and $p( x(t) | x_0)$ with an amplitude for $x(t)$ given the initial state $x_0$. For some finite-dimensional Hilbert space $$, the manifold of all such automorphisms is a cobordism on $$, which is by definition a TQFT on $$ {{cite key="atiyah:88" text="atiyah:88"}}. 
 
 We show in {{cite key="fgm:22a" text="fgm:22a"}} that any sequential measurement of any sector $X$ of $$ induces a TQFT on $X$, considered as a projection of the $N$-dimensional boundary Hilbert space $_q_i$ associated with $$. In particular, measurement sequences of the form of Diagram can be mapped to cobordisms, i.e., to manifolds of maps between two designated boundaries, of the form:
 
+ 
+
+[every tqft/.append style=transform shape]
  (0,0) ellipse (2.5cm and 1 cm);
  at (0,1.7) $$;
  at (-0.4,0) $S$;
@@ -176,6 +200,9 @@ We show in {{cite key="fgm:22a" text="fgm:22a"}} that any sequential measurement
 
 while sequences of the form of Diagram can be mapped to cobordisms of the form:
 
+ 
+
+[every tqft/.append style=transform shape]
  (0,0) ellipse (2.5cm and 1 cm);
  at (0,1.7) $$;
  at (-0.5,1.1) $P$;
@@ -211,13 +238,16 @@ while sequences of the form of Diagram can be mapped to cobordisms of the form:
 
 In either case, $: $ is the functor from the category $$ of CCCDs (and hence of QRFs) to the category of $$ finite cobordisms required to define a TQFT. In general, we can state:
 
-[{{cite key="fgm:22a" text="fgm:22a"}} Thm. 1]
+[{{cite key="fgm:22a" text="fgm:22a"}} Thm. 1] 
 For any morphism $$ of CCCDs in $$, there is a cobordism $$ such that a diagram of the form of Diagram or commutes.
 
 referring to {{cite key="fgm:22a" text="fgm:22a"}} for the proof.
 
 Theorem applies to any sequential measurement; therefore, it applies to measurements of a sector $X$ followed by measurements of the associated memory sector $Y$, or vice versa. Assuming for convenience $dim(X) = dim(Y)$, we can consider a composite operation $Q = (, )$, where $ = Q_X Q_Y$ and $ = Q_Y Q_X$, is then a pair of QRF sequences that can be identified with TQFTs that measure and record an outcome, mapping $_X _Y$, and dually use an outcome read from memory to prepare a state, mapping $_Y _X$, respectively as in Diagram :
 
+ 
+
+[every tqft/.append style=transform shape]
  (0,0) ellipse (2.8cm and 1 cm);
  at (0,1.7) $$;
  [thick] (-0.2,1.6) arc [radius=1.6, start angle=90, end angle= 270];
@@ -232,10 +262,13 @@ Theorem applies to any sequential measurement; therefore, it applies to measurem
  [ultra thick, white] (-0.8,-1.1) -- (-1,-1.1);
  [ultra thick, white] (-0.8,-1.3) -- (-1,-1.3);
 
-This composite operator $Q$ is, by Theorem , a TQFT {{cite key="fgm:23" text="fgm:23"}}. Hence the operation of recording observational outcomes for a sector $X$ made at $t$ to memory, and then comparing them to later observations at $t + t$, is formally equivalent to propagating the ``system'' $X$ forward in time from $t$ to $t + t$.
+This composite operator $Q$ is, by Theorem , a TQFT {{cite key="fgm:23" text="fgm:23"}}. Hence the operation of recording observational outcomes for a sector $X$ made at $t$ to memory, and then comparing them to later observations at $t + t$, is formally equivalent to propagating the ``system'' $X$ forward in time from $t$ to $t + t$. 
 
 Identifying QRFs as ``internal'' TQFTs allows a general analysis of information exchange between multiple QRFs deployed by a single system, e.g., $A$. Because all QRFs act on $$, information exchange between QRFs requires a channel that traverses $B$. Any such channel is itself a QRF, one deployed by $B$. Considering $A$ to comprise two observers, one deploying $Q_1$ and the other deploying $Q_2$, that interact via a local operations, classical communication (LOCC {{cite key="chitambar:14" text="chitambar:14"}}) protocol provides an example:
 
+ 
+
+[every tqft/.append style=transform shape]
  (0,0) ellipse (2.8cm and 1 cm);
  at (0,1.9) $$;
  [thick] (-0.2,1.9) arc [radius=1, start angle=90, end angle= 270];
@@ -296,19 +329,21 @@ Identifying QRFs as ``internal'' TQFTs allows a general analysis of information 
 
 In a LOCC protocol, one channel is considered ``classical'' while the other is considered ``quantum''; however, this language masks the fact that both channels are physical. As pointed out in {{cite key="tipler:14" text="tipler:14"}}, all media supporting classical communication are physical, and interactions with these media are always local measurements or preparations. Hence the two channels in a LOCC protocol are physically equivalent -- both are TQFTs implemented by $B$ -- although their conventional semantics are different.
 
-Diagram can, clearly also represent externally-mediated communication between any two functional components of a system, e.g., macromolecular pathways within a cell or functional networks within a brain. We show in {{cite key="fgm:23" text="fgm:23"}} that whenever $Q_1$ and $Q_2$ are deployed by distinct -- technically, separable or mutually decoherent -- ``observers'' or ``systems,'' they fail to commute, i.e., the commutator $[Q_1, Q_2] = Q_1 Q_2 - Q_2 Q_1 h/2$, where again $h$ is Planck's constant. As shown in {{cite key="fg:21" text="fg:21"}}, Theorem 3.4 using the CCCD representation, non-commutativity of QRFs induces quantum contextuality, i.e., dependence of measurement results on ``non-local hidden variables'' that characterize the measurement context {{cite key="bell:66" text="bell:66"}} {{cite key="kochen:67" text="kochen:67"}} {{cite key="mermin:93" text="mermin:93"}}. In the current context, such hidden variables characterize the action of $H_B$ on $$, affecting what $A$ will observe next in every cycle of $A$-$B$ interaction.
+Diagram can, clearly also represent externally-mediated communication between any two functional components of a system, e.g., macromolecular pathways within a cell or functional networks within a brain. We show in {{cite key="fgm:23" text="fgm:23"}} that whenever $Q_1$ and $Q_2$ are deployed by distinct -- technically, separable or mutually decoherent -- ``observers'' or ``systems,'' they fail to commute, i.e., the commutator $[Q_1, Q_2] = Q_1 Q_2 - Q_2 Q_1 h/2$, where again $h$ is Planck's constant. As shown in {{cite key="fg:21" text="fg:21"}}, Theorem 3.4 using the CCCD representation, non-commutativity of QRFs induces quantum contextuality, i.e., dependence of measurement results on ``non-local hidden variables'' that characterize the measurement context {{cite key="bell:66" text="bell:66"}} {{cite key="kochen:67" text="kochen:67"}} {{cite key="mermin:93" text="mermin:93"}}. In the current context, such hidden variables characterize the action of $H_B$ on $$, affecting what $A$ will observe next in every cycle of $A$-$B$ interaction. 
 
 As shown in {{cite key="Dzha2018" text="Dzha2018"}}, such context dependence can, in principle, be captured classically if sufficient measurements of the context can be implemented. Such measurements would, however, have to access all of $B$. The existence of an MB prevents such access; in the current setting, $A$ has access to $B$ only via $$. The finite energetic cost of measurement, and consequent requirement for a thermodynamic sector $F$, prevents measurement even of all of $$ by any finite physical system. Hence, we can expect physical systems, including all biological systems, to employ only local context-dependent control to switch between mutually non-commuting (sets of) QRFs. How context switches implemented by QRF switches induce evolution, development and learning was introduced in {{cite key="fgl:21" text="fgl:21"}}. Some specific of context switching will be discussed .
 
 ## Tensor network representation of control flow
 
+ 
+
 ### Tensor networks and holographic duality
 
 Entanglement and quantum error correction, two concepts developed in quantum information theory, have been proved to have a fundamental role in unveiling quantum gravity {{cite key="Qi:18" text="Qi:18"}}. At the origin of this consideration there has been the discovery by Bekenstein and Hawking {{cite key="Bek:72" text="Bek:72"}} {{cite key="Bek:73" text="Bek:73"}} {{cite key="Haw:71" text="Haw:71"}} {{cite key="Haw:74" text="Haw:74"}} that the second law of thermodynamics can be preserved in the gravitational field of a black hole, if this latter has an entropy proportional to the area of its horizon, by the inverse of the Newton gravitational constant G. This entropy is maximal, as implied by the second law itself, providing an upper bound for possible configurations of matter within a region of the same size {{cite key="Suss:95" text="Suss:95"}} {{cite key="Bous:02" text="Bous:02"}}.
 
-Nonetheless, the scaling of the local degrees of freedom counted by the entropy does not increase as the volume, hinging toward the formulation of the holographic conjecture {{cite key="'tHo:93" text="'tHo:93"}}, suggesting a division between the information that can only be retrieved on the boundary world, and a merely apparent bulk world. AdS/CFT realized the holographic conjecture, postulating a duality between gravity in asymptotically AdS space and quantum field theory on the spatial infinity of the AdS space {{cite key="Mal:99" text="Mal:99"}}. Giving literal meaning to the duality, Ryu and Takayanagi (RT) proposed that entanglement of a boundary region fulfils the same law as for the black hole entropy, replacing the area of the black hole horizon with an extremal surface area that bounds the bulk region under scrutiny.
+Nonetheless, the scaling of the local degrees of freedom counted by the entropy does not increase as the volume, hinging toward the formulation of the holographic conjecture {{cite key="'tHo:93" text="'tHo:93"}}, suggesting a division between the information that can only be retrieved on the boundary world, and a merely apparent bulk world. AdS/CFT realized the holographic conjecture, postulating a duality between gravity in asymptotically AdS space and quantum field theory on the spatial infinity of the AdS space {{cite key="Mal:99" text="Mal:99"}}. Giving literal meaning to the duality, Ryu and Takayanagi (RT) proposed that entanglement of a boundary region fulfils the same law as for the black hole entropy, replacing the area of the black hole horizon with an extremal surface area that bounds the bulk region under scrutiny. 
 
-While on the boundaries the theory can be individuated assigning a specific conformal field theory (CFT), in the bulk the geometry can be associated to specific entanglement structures of the quantum systems. This is for instance what happens to the ground states of a CFT associated to an AdS space: the RT area surface increases less fast than the volume of the boundary. When the boundary is at equilibrium, in a thermal state of finite temperature, the bulk geometry corresponds to that of a black hole, its horizon being parallel to the boundary and its size increasing with the temperature. The RT surface is then confined between the boundary and the back hole horizon, approaching the boundary at higher temperature and increasing its entropy. These considerations suggest the existence of a subtle link interconnecting the structure of space-time and quantum entanglement, and hence that a theory of quantum gravity must be fundamentally holographic, where its states satisfy the RT formula for some bulk geometry.
+While on the boundaries the theory can be individuated assigning a specific conformal field theory (CFT), in the bulk the geometry can be associated to specific entanglement structures of the quantum systems. This is for instance what happens to the ground states of a CFT associated to an AdS space: the RT area surface increases less fast than the volume of the boundary. When the boundary is at equilibrium, in a thermal state of finite temperature, the bulk geometry corresponds to that of a black hole, its horizon being parallel to the boundary and its size increasing with the temperature. The RT surface is then confined between the boundary and the back hole horizon, approaching the boundary at higher temperature and increasing its entropy. These considerations suggest the existence of a subtle link interconnecting the structure of space-time and quantum entanglement, and hence that a theory of quantum gravity must be fundamentally holographic, where its states satisfy the RT formula for some bulk geometry. 
 
 The existence of an exact correspondence between bulk gravity and quantum theory at the boundary may hinge toward possible inconsistencies with locality. This has been discussed in the literature, in terms of local reconstruction theory {{cite key="Alm:15" text="Alm:15"}} {{cite key="Hu:12" text="Hu:12"}} {{cite key="Hea:14" text="Hea:14"}}: variables in the bulk (e.g. bulk spins) can be controlled instantaneously from the boundary, but requiring simultaneous access to a large portion of the boundary: locality and upper speed of light do not hold exactly in this theory. Nonetheless, local observers confined in small regions at the boundary still fulfil locality and the existence of an upper limit of the speed of information exchange, in a way that is reminiscent of quantum error correction code (QECC) in quantum information theory: information is stored redundantly, in such a way that when part of it is corrupted, a reconstruction of information is still possible. Locality in the bulk is therefore a QECC property of the encoding map that realizes the duality between bulk and boundary. On the other hand, these properties are strictly connected to RT, which provides the necessary resource of entanglement for QEEC to emerge.
 
@@ -324,6 +359,7 @@ The dynamics on the boundary, on the other side, shows a chaotic behaviour, with
 
 We can move to prove a general result:
 
+ 
 A system $A$ exhibits non-trivial control flow if, and only if, its control flow can be represented by a TN.
 
 and examine some of its corollaries. We begin by defining:
@@ -343,12 +379,14 @@ Suppose first that control flow in a system $A$ can be represented by a TN. A TN
 
 We can now examine two corollaries of this result:
 
+ 
 Decoherent reference sectors exist on $$ if and only if control flow can be implemented by a TN.
 
 Decoherence sectors require independently-deployable, non-commuting QRFs. This requires a control structure that factors, by Theorem a TN. Conversely, a TN factors the control structure, making QRFs independently deployable, which renders their sectors decoherent.
 
 Equivalently, the GM factors if, and only if, control flow can be implemented by a TN.
 
+ 
 The TN of any system compliant with the FEP is a decomposition of the Identity.
 
 The FEP applies to systems with a NESS, and drives such systems to return to (the vicinity of) the NESS after any perturbation. Hence at a sufficiently large scale, the TN of any such system is a cycle, i.e., a decomposition of the Identity.
@@ -358,11 +396,14 @@ Many standard TN models, e.g., MERAs, assume boundary conditions asymptotically 
 Theorem , together with its corollaries, provides a natural, formal means of classifying systems by their control architectures. At a high level, two characteristics distinguish systems with different architectures:
 
  Hierarchical depth indicates the number of ``virtual machine'' layers {{cite key="smith:05" text="smith:05"}} the architecture supports. The interfaces between these layers implement coarse-graining, removing from the higher-level representation all dimensions, and hence all information, which is contracted out of the lower-level operators.
- Number and location of contractions that yield unitary operators, and hence build in entanglement between lower-level operators. The natural limit is a MERA, in which every pair of lower-level operators is entangled at every hierarchical level {{cite key="orus:19" text="orus:19"}}.
+ Number and location of contractions that yield unitary operators, and hence build in entanglement between lower-level operators. The natural limit is a MERA, in which every pair of lower-level operators is entangled at every hierarchical level {{cite key="orus:19" text="orus:19"}}. 
+ 
 
 The control-flow architecture, in turn, specifies the structure of the ``layout'' of distinguishable sectors on $$ and hence of detectable features/objects in the environment. Locality on $$ requires a hierarchical TN; detectable entanglement requires a MERA-like TN. Locality is required for detectable features/objects to appear to have components with nested decomposition. Any QRF for geometric space, and hence for spacetime, must be hierarchical, and must be a MERA if entanglement in space is to be detected. A MERA is required, in particular, if the use of coherence between spatially-separated systems as a computational or communication resource is detectable.
 
 To illustrate the classification of systems by hierarchical level, consider the ten-step cyclic TN shown in Diagram :
+
+ 
 
  [thick] (0,0) circle [radius=0.3];
  [thick] (1,0) circle [radius=0.3];
@@ -377,6 +418,8 @@ To illustrate the classification of systems by hierarchical level, consider the 
  [ultra thick] (-0.3,0) to [out=170,in=180] (0,0.8) to [out=0,in=180] (1.5,0.8) to [out=0,in=180] (3,0.8) to [out=0,in=10] (3.3,0);
 
 and its extension to a hierarchy as shown in Diagram :
+
+ 
 
  [thick] (0,0) circle [radius=0.3];
  at (0,0) $A$;
@@ -459,9 +502,13 @@ Table 1: Datasets used in ANN simulations. Dataset 1 specifies a ten-step cycle 
 
 ## Implementing control flow with TQNNs
 
+ 
+
 Tensor Networks can be naturally associated to the matrix elements of physical scalar products among topological quantum neural networks (TQNNs). Physical scalar products encode indeed the dynamics of TQFTs, since they fulfill their constraints of imposing flatness of the curvature and gauge invariance. Thus, the matrix elements associated to scalar products can be seen as evolution matrix elements for the spin-network states that span the Hilbert spaces of TQNNs.
 
-### Tensor networks as classifiers for TQNNs
+### Tensor networks as classifiers for TQNNs 
+
+ 
 
 A notable example is provided by BF theories {{cite key="Ba:96" text="Ba:96"}}, a class of TQFTs particularly well studied in the literature of mathematical physics that enables expressing effective theories of particle physics, gravity and condensed matter, and provides as well a general framework for implementations of models of quantum information and quantum computation, machine learning (ML) and neuroscience. These are defined on the principal bundle $M$ of a connection $A$ for some internal gauge group $G$, with algebra $$, according to the action on a *d*-dimensional manifold $_d$
 
@@ -472,10 +519,10 @@ where $B$ is an ad$()$-valued *d-2*-form, $F$ denotes the field-strength of $A$,
 Variation with respect to the conjugated variables, the connection $A$ and the $B$ frame-field, closing a canonical symplectic structure, provide the equations of motion of the theory {{cite key="Ba:96" text="Ba:96"}}:
 
 F=0 ,, d_AB=0 ,,
-
+ 
 respectively the curvature constraint, imposing the flatness of the connection, and the Gau , constraint, imposing invariance under gauge transformations, having denoted with $d_A$ the covariant derivative with respect to the connection $A$.
 
-At the quantum level, the states of the kinematical Hilbert space of the theory, fulfilling by construction the Gau , constraint, can be represented in terms of cylindrical functionals $Cyl$, supported on graphs $$ that are unions of segments $_i$, the end points of which meet in nodes $n$, and with holonomies -- elements of the group $G$ -- $H__i[A]$ of the connection $A$ assigned to $_i$ and intertwiner operators -- invariant tensor product of representations -- $v_n$ assigned to the nodes $n$.
+At the quantum level, the states of the kinematical Hilbert space of the theory, fulfilling by construction the Gau , constraint, can be represented in terms of cylindrical functionals $Cyl$, supported on graphs $$ that are unions of segments $_i$, the end points of which meet in nodes $n$, and with holonomies -- elements of the group $G$ -- $H__i[A]$ of the connection $A$ assigned to $_i$ and intertwiner operators -- invariant tensor product of representations -- $v_n$ assigned to the nodes $n$. 
 
 For $G =$ SU(2), spin-networks $|, j_, _n $, supported on $$ and labelled by the spin $j_$ of the irreducible representations of the group elements assigned to $$ and by the quantum intertwiner numbers $_n$ associated to $v_n$, represent a basis of the kinematical Hilbert space of the theory. In terms of functionals of $Cyl$, one can provide the holonomy representation, which is related to the ``spin and intertwiner'' representation of $|, j_, _n $ by means of the Peter-Weyl transform. This allows us to decompose the spin-network cylindric functional as {{cite key="Ro:04" text="Ro:04"}}:
 
@@ -491,6 +538,7 @@ The functorial evolution among spin-networks is ensured by the projector operato
 We may then regard $| in $ as elements of the Hilbert space, and without loss of generality pick up those ones resulting from composing tensorially in $Cyl$ *k*-representations of holonomies. We may further denote them as $|j_1 j_k $, with some ordering prescription to associate the topological structure of $$ to the sequence of spin labels. Physically evolving states $P | in $ are distinguished from the former ones by labelling them as $| $. Similarly, we introduce $| out $ as the tensor product of (*n-k*)-representations of holonomies, and denote these states as $|i_1 i_n-k $. Then the matrix elements of $ in | P , | out $ naturally give rise {{cite key="fgm:23" text="fgm:23"}} to an *n*-tensor, i.e.
 
  i_1 i_n-k | =T_i_1 i_n-k j_1 j_k ,.
+ 
 
 ### Geometric RG flow for TQNNs and TNs
 
@@ -498,30 +546,30 @@ The mathematical structures of TQNNs we summarized in Sec. are picturing systems
 
 Out-of-equilibrium dynamics is instantiated considering a heat-flow evolution of the fundamental fields of the theory, with respect to a thermal time $$. Typical Langevin equations, complemented with stochastic noise, provide through their convergence toward the equations of motion of the theory the relaxation toward equilibrium of the field configurations representing specific systems {{cite key="Pa:81" text="Pa:81"}}. In general, given some fields $_$, with a classical equation of motion derived, according to the variational principle $ / _$, from an action $$ over a Euclidean manifold $$, the associated Langevin equations read:
 
- _ = - _
-+_ ,,
+ _ = - _ 
++_ ,, 
 
 with $_ $ a stochastic noise term. The theory at equilibrium is characterized by the symmetries of the equations of motion $ / _=0$ that are broken in the transient phase {{cite key="Lulli:2021bme" text="Lulli:2021bme"}}; these symmetries are consistent with -- and in the case of BF theories, actually generated by -- the theories at equilibrium.
 
-A prototype of geometric heat-flow was introduced by Hamilton, and then used by Perelman to prove the Poincar 'e conjecture, which goes under the name of Ricci flow. Here the gravitational field $g_ $ is the basic configurational space field, while the drift terms are the Einstein equations of motion in the vacuum, which indeed are expressed by requiring that the components of the Ricci tensor vanish, i.e. $R_ =0$.
+A prototype of geometric heat-flow was introduced by Hamilton, and then used by Perelman to prove the Poincar 'e conjecture, which goes under the name of Ricci flow. Here the gravitational field $g_ $ is the basic configurational space field, while the drift terms are the Einstein equations of motion in the vacuum, which indeed are expressed by requiring that the components of the Ricci tensor vanish, i.e. $R_ =0$. 
 
-The Ricci flow then reads
+The Ricci flow then reads 
 
  g_ = -2 R_ ,,
-
-having considered now a Lorentzian manifold $$. The Ricci flow equations can be further complemented introducing the Ricci target $R^T_ =^2 (T_-1/2 g_ T) $, expressed in terms of the Newton constant $G=^2/(8 )$ and the energy-momentum tensor of matter $T_$, so as to obtain at equilibrium the Einstein equations:
+ 
+having considered now a Lorentzian manifold $$. The Ricci flow equations can be further complemented introducing the Ricci target $R^T_ =^2 (T_-1/2 g_ T) $, expressed in terms of the Newton constant $G=^2/(8 )$ and the energy-momentum tensor of matter $T_$, so as to obtain at equilibrium the Einstein equations: 
 
 R_-2 g_R= ^2 T_ ,, or , , equivalently R_ =R^T_ ,.
-
+ 
 The stochastic version of the Ricci flow, with heat equation turning into a Langevin equation, has been introduced and deepened in {{cite key="Lulli:2021bme" text="Lulli:2021bme"}} for a generic gravitational system in the presence of matter fields, describing an action $$ for gravity and matter. Moving then from:
 
  g_ = -^2 g^ + , g_ ,,
-
+ 
 in which a multiplicative noise $_ = , g_ $ appears, the Hamiltonian analysis of the stochastic Ricci flow (SRF) in the Adomian decomposition method (ADM) variables has been derived {{cite key="Lulli:2021bme" text="Lulli:2021bme"}}.
 
 An essential by-product of the discussion, from the Ricci flow perspective, is that the equilibration trajectories corresponds to those of a renormalization group (RG) flow. The thermal time $$ plays the role of scale parameter that individuates a dimension in the bulk, which is out-of-equilibrium. The boundaries are recovered asymptotically in $$, in the infra-red regime, and are by definition at equilibrium and thus symmetric.
 
-For a particular class of TQFTs, the BF theories we have introduced in Sec. for implementing TQNNs and TNs, the geometric RG flow acquire a specific expression as the TQFT equivalent of the gravitational Ricci flow {{cite key="Marciano202X" text="Marciano202X"}}.
+For a particular class of TQFTs, the BF theories we have introduced in Sec. for implementing TQNNs and TNs, the geometric RG flow acquire a specific expression as the TQFT equivalent of the gravitational Ricci flow {{cite key="Marciano202X" text="Marciano202X"}}. 
 
 ### TNs as a generalization of the main model architectures in ML
 
@@ -543,9 +591,11 @@ The literature concerning the use of tensor theory in traditional ML is becoming
 
 ## Implications for biological control systems
 
-Scale-free biology requires a smooth transition from quantum-like to classical-like behavior. Typical representations of metabolic, signal-transduction, and gene-regulatory pathways are entirely classical, even though many of their steps involve electron-transfer or other mechanisms that are acknowledged to require a quantum-theoretic description {{cite key="zwier:10" text="zwier:10"}} {{cite key="groenhof:13" text="groenhof:13"}}. As noted earlier, free-energy budget considerations suggest that both prokaryotic and eukaryotic cells employ quantum coherence as a computational resource {{cite key="fl:21" text="fl:21"}}. Emerging empirical evidence for longer-range entanglement in mammalian brains suggests that large-scale networks may also be using quantum coherence as a resource {{cite key="kerskens:22" text="kerskens:22"}}. Control flow models must, therefore, support the possibility of quantum computation in biological systems. Hierarchical TNs that include unitary components, e.g., MERA-type models, provide this capability.
+ 
 
-In prokaryotes, the primary tasks of control flow are adapting metabolism to available resources via metabolite-driven gene regulation {{cite key="ledesma:21" text="ledesma:21"}} and initiating DNA replication and cell division when conditions are favorable. We can, therefore, expect shallow hierarchies of effectively classical control transitions in these organisms. Eukaryotes, however, are characterized by both intracellular compartmentalization and morphological degrees of freedom at the whole-cell scale. We have shown previously that the FEP will induce ``neuromorphic'' morphologies -- i.e. morphologies that segregate inputs from outputs and enable a fan-in/fan-out computational architecture -- in any systems with morphological degrees of freedom {{cite key="ffglm:22" text="ffglm:22"}}. Such systems can be expected to have deep control hierarchies at the cellular level, with hierarchical structure correlating with morphological structure in morphologically-complex cells such as neurons {{cite key="fgl:22" text="fgl:22"}}, and in multicellular assemblages at all scales. As well as managing metabolism and replication, such systems must implement active exploration of the environment, communication with other systems, and -- crucially for cognition -- the writing and reading of stigmergic memories. Thus we can expect such systems to implement QRFs for spacetime and for specific kinds of objects, e.g., conspecifics and suitable substrates for recording stigmergic memories. Such QRFs rely on symmetries, and hence on redundancy of encoded (or encodable) information; they depend, in other words, on the availability of error-correcting codes {{cite key="fl:17" text="fl:17"}} {{cite key="fl:22" text="fl:22"}}. The implementation of spacetime as a quantum error-correcting code by TNs has been extensively studied by physicists; see {{cite key="bain:20" text="bain:20"}} for review and {{cite key="fgm:23" text="fgm:23"}} for a detailed analysis using the present formalism. The use of spacetime as an error-correcting code by organisms -- e.g., the implementation of translational and rotational invariance of objects by dorsal visual processing in mammals {{cite key="flombaum:08" text="flombaum:08"}} {{cite key="fields:11" text="fields:11"}} -- is well-understood phenomenologically, but the details of neural implementation remain to be elucidated.
+Scale-free biology requires a smooth transition from quantum-like to classical-like behavior. Typical representations of metabolic, signal-transduction, and gene-regulatory pathways are entirely classical, even though many of their steps involve electron-transfer or other mechanisms that are acknowledged to require a quantum-theoretic description {{cite key="zwier:10" text="zwier:10"}} {{cite key="groenhof:13" text="groenhof:13"}}. As noted earlier, free-energy budget considerations suggest that both prokaryotic and eukaryotic cells employ quantum coherence as a computational resource {{cite key="fl:21" text="fl:21"}}. Emerging empirical evidence for longer-range entanglement in mammalian brains suggests that large-scale networks may also be using quantum coherence as a resource {{cite key="kerskens:22" text="kerskens:22"}}. Control flow models must, therefore, support the possibility of quantum computation in biological systems. Hierarchical TNs that include unitary components, e.g., MERA-type models, provide this capability. 
+
+In prokaryotes, the primary tasks of control flow are adapting metabolism to available resources via metabolite-driven gene regulation {{cite key="ledesma:21" text="ledesma:21"}} and initiating DNA replication and cell division when conditions are favorable. We can, therefore, expect shallow hierarchies of effectively classical control transitions in these organisms. Eukaryotes, however, are characterized by both intracellular compartmentalization and morphological degrees of freedom at the whole-cell scale. We have shown previously that the FEP will induce ``neuromorphic'' morphologies -- i.e. morphologies that segregate inputs from outputs and enable a fan-in/fan-out computational architecture -- in any systems with morphological degrees of freedom {{cite key="ffglm:22" text="ffglm:22"}}. Such systems can be expected to have deep control hierarchies at the cellular level, with hierarchical structure correlating with morphological structure in morphologically-complex cells such as neurons {{cite key="fgl:22" text="fgl:22"}}, and in multicellular assemblages at all scales. As well as managing metabolism and replication, such systems must implement active exploration of the environment, communication with other systems, and -- crucially for cognition -- the writing and reading of stigmergic memories. Thus we can expect such systems to implement QRFs for spacetime and for specific kinds of objects, e.g., conspecifics and suitable substrates for recording stigmergic memories. Such QRFs rely on symmetries, and hence on redundancy of encoded (or encodable) information; they depend, in other words, on the availability of error-correcting codes {{cite key="fl:17" text="fl:17"}} {{cite key="fl:22" text="fl:22"}}. The implementation of spacetime as a quantum error-correcting code by TNs has been extensively studied by physicists; see {{cite key="bain:20" text="bain:20"}} for review and {{cite key="fgm:23" text="fgm:23"}} for a detailed analysis using the present formalism. The use of spacetime as an error-correcting code by organisms -- e.g., the implementation of translational and rotational invariance of objects by dorsal visual processing in mammals {{cite key="flombaum:08" text="flombaum:08"}} {{cite key="fields:11" text="fields:11"}} -- is well-understood phenomenologically, but the details of neural implementation remain to be elucidated. 
 
 Both the context-sensitivity of, and the occurence of context effects due to non-commutativity of QRFs in, control networks can be expected to increase with their complexity and hierarchical depth. ``Bowtie'' networks with high fan-in/fan-out to/from multi-use proteins or second messengers such as Ca are increasingly recognized as ubiquitous in high eukaryotic cells {{cite key="niss:20" text="niss:20"}}. Such networks have the general for of the CCCD depicted in Diagram . Frequently, such networks evolve via compression of information (e.g. toward share second messengers, as in [Ca]-based interactions {{cite key="carafoli:16" text="carafoli:16"}} {{cite key="pol:09" text="pol:09"}}) as an efficiency-increasing mechanism. Bowties introduce semantic ambiguities that must be resolved by context. Each incoming signal has its own governing semantics, but the relevant context can depend on boundary conditions which can be exceedingly difficult (if not impossible) to predetermine (see e.g., {{cite key="friedlander:15" text="friedlander:15"}} {{cite key="boniolo:21" text="boniolo:21"}} for general discussions of the history and semantic depth of this problem). As pointed out in {{cite key="fgl:21" text="fgl:21"}}, a context change $x y$ is semantically problematic if for a fixed set $ o_i $ of observations, the conditional probability distributions $(o_i x)$ and $(o_i y)$ are well defined, but the joint distribution $(o_i x y)$ is not {{cite key="kochen:67" text="kochen:67"}}. This occurs whenever the QRFs for $x$ and $y$ do not commute . As suggested by Diagram , this context-switching problem affects deep learning using VAEs {{cite key="kingma:19" text="kingma:19"}}; see e.g., the application to antimicrobial peptides in {{cite key="dean:20" text="dean:20"}}. In general, the structure of Diagram can serve as a convenient benchmark for distinguishing signal transduction networks that incorporate co-deployable versus non-co-deployable QRFs {{cite key="fg:21" text="fg:21"}}.
 
@@ -555,9 +605,11 @@ While the notion of ``languages'' has thus far been applied to cells, tissues, a
 
 We expect that further research into quantum biology will unfold significant perspectives on human/mammalian physiology and cognitive capabilities along the lines suggested in the present article. For example, allostatic maintenance, as briefly alluded to in , can be seen as a process regulating a body's physiological conditions relative to costs and benefits while dynamically allocating resources for the purpose of overall adaptability of an organism within its internal environment. Implementing the allostatic and anticipatory mechanisms are the visceromotor cortical regions generating autonomic, hormonal, and immunological predictions leading to interoceptive inference {{cite key="barrett:16" text="barrett:16"}} {{cite key="corcoran:20" text="corcoran:20"}} {{cite key="hohwy:16" text="hohwy:16"}} {{cite key="seth:16" text="seth:16"}} {{cite key="barrett:15" text="barrett:15"}} {{cite key="barrett:17" text="barrett:17"}} {{cite key="hohwy:13" text="hohwy:13"}} {{cite key="kleckner:17" text="kleckner:17"}}. This process of inference in humans and mammals putatively utilizes predictive coding for the processes of homeostasis-allostasis through a hierarchy of cellular to organ-level systems, in turn connecting interoception to the processes of extercoception and proprioception {{cite key="seth:16" text="seth:16"}} {{cite key="barrett:15" text="barrett:15"}} {{cite key="kleckner:17" text="kleckner:17"}} {{cite key="seth:12" text="seth:12"}} {{cite key="seth:13" text="seth:13"}}. The basic principles follow from how allostasis provides protection against potential surprise by utilizing a framework somewhat beyond the error signaling necessary for homeostatic maintenance (it is essentially through minimizing the free energy of internal state trajectories towards combatting surprise, as discussed in ). The net effect of the process is consonant with the Good Regulator theorem of {{cite key="conant:70" text="conant:70"}}, showing how regulation of a given system requires an internal model of that system. A further perspective is to emphasize the predictive nature of an integrated, complex, allostatic-interoceptive cortical system capable of supporting a spectrum of psychological phenomena including memory and emotions {{cite key="kleckner:17" text="kleckner:17"}} (cf. {{cite key="seth:16" text="seth:16"}}). Accordingly, cognitive conditions such as depression and autism have been described as abnormalities of allostatic-interoceptive inference, so impairing predictive coding mechanisms due to aberrant assimilation and mistuning of prediction errors (putatively a connectivity issue), conceivably leading to a root cause of many known cognitive conditions {{cite key="seth:16" text="seth:16"}} {{cite key="barrett:15" text="barrett:15"}} {{cite key="seth:12" text="seth:12"}}.
 
-We anticipate that this fully general, context sensitive model of control flow will be important for understanding morphogenesis, which is not simply a feed-forward emergent system, but rather a highly context-sensitive error-minimizing process {{cite key="levin:22" text="levin:22"}}. Specifically, the collective intelligence of cells during embryonic development, organ regeneration, and metamorphosis can create and repair specific complex structures despite a wide range of perturbations {{cite key="pezzulo:16" text="pezzulo:16"}}. Changes in the genome, the number of cells, or the starting configuration can often be overcome: bisected embryos result in normal twins, amputated salamander limbs re-grow back to normal, and planarian fragments result in perfect little worms {{cite key="sanchez:08" text="sanchez:08"}}. The competency of cellular collectives to reach the correct target morphology despite even drastic interventions requires an understanding of how they navigate, via context-sensitive control flow, problem spaces including anatomical morphospace {{cite key="levin:22a" text="levin:22a"}}, physiological, and transcriptional spaces {{cite key="fl:22" text="fl:22"}} {{cite key="biswas:23" text="biswas:23"}}. Understanding the navigation policies used by unconventional collective intelligences can help not only understand creative problem-solving on rapid timescales (such as the ability to regulate genes to accommodate an entirely novel stressor {{cite key="emmons-bell:19" text="emmons-bell:19"}} without evolutionary adaptation), but may also have implications for predicting and managing the goals and behavioral repertoires of synthetic beings {{cite key="clawson:22" text="clawson:22"}}.
+We anticipate that this fully general, context sensitive model of control flow will be important for understanding morphogenesis, which is not simply a feed-forward emergent system, but rather a highly context-sensitive error-minimizing process {{cite key="levin:22" text="levin:22"}}. Specifically, the collective intelligence of cells during embryonic development, organ regeneration, and metamorphosis can create and repair specific complex structures despite a wide range of perturbations {{cite key="pezzulo:16" text="pezzulo:16"}}. Changes in the genome, the number of cells, or the starting configuration can often be overcome: bisected embryos result in normal twins, amputated salamander limbs re-grow back to normal, and planarian fragments result in perfect little worms {{cite key="sanchez:08" text="sanchez:08"}}. The competency of cellular collectives to reach the correct target morphology despite even drastic interventions requires an understanding of how they navigate, via context-sensitive control flow, problem spaces including anatomical morphospace {{cite key="levin:22a" text="levin:22a"}}, physiological, and transcriptional spaces {{cite key="fl:22" text="fl:22"}} {{cite key="biswas:23" text="biswas:23"}}. Understanding the navigation policies used by unconventional collective intelligences can help not only understand creative problem-solving on rapid timescales (such as the ability to regulate genes to accommodate an entirely novel stressor {{cite key="emmons-bell:19" text="emmons-bell:19"}} without evolutionary adaptation), but may also have implications for predicting and managing the goals and behavioral repertoires of synthetic beings {{cite key="clawson:22" text="clawson:22"}}. 
 
 ## Conclusion
+
+ 
 
 We have shown here how the problem of defining control flow arises in active inference systems, and provided three formal representations of the problem. We have proved that control flow in such systems can always be represented by a tensor network, provided illustrative examples, and shown how the general formalism of topological quantum neural networks can be used to implement a general model of control flow. These results provide a general formalism with which to characterize context dependence in active inference systems at any scale, from that of macromolecular pathways to that of multi-organism communities. They suggest that the concept of communication by language is not just metaphorical when applied to biological systems in general, but rather an appropriate and productive description of interactional dynamics.
 
@@ -570,6 +622,8 @@ K.F. is supported by funding for the Wellcome Centre for Human Neuroimaging (Ref
 ## Conflict of interest
 
 The authors declare no competing, financial, or commercial interests in this research.
+
+999
 
 Friston KJ. A theory of cortical responses. Philos Trans R Soc Lond B, Biol Sci 2005;360:815--36.
 
@@ -616,7 +670,7 @@ Levin, M. 2021 Life, death, and self: Fundamental questions of primitive cogniti
 Fields, C.; Glazebrook, J. F.; Levin, M. 2021 Minimal physicalism as a scale-free substrate for cognition and consciousness. Neurosci. Cons. 7(2), niab013.
 
 Levin, M. 2022 Technological approach to mind everywhere: An experimentally-grounded framework
-for understanding diverse bodies and minds. Front. Syst. Neurosci. 16, 768201.
+for understanding diverse bodies and minds. Front. Syst. Neurosci. 16, 768201. 
 
 Endsley, M. R. 2012 Situational awareness. In: Salvendy, G. (Ed.) Handbook of Human Factors and Ergonomics, 4th Ed. Hoboken, NJ, John Wiley, pp. 553--568.
 
@@ -638,7 +692,7 @@ Chubukov, V., Gerosa, L., Kochanowski, K., Sauer, U. 2014 Coordination of microb
 
 Micali, G., Endres, R. G. 2016 Bacterial chemotaxis: information processing, thermodynamics, and behavior. Curr. Opin. Microbiol. 30, 8--15.
 
-Pezzulo, G., LaPalme, J., Durant, F., Levin, M. 2021 Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Philos. Trans. R. Soc. Lond. B 376(1821), 20190765.
+Pezzulo, G., LaPalme, J., Durant, F., Levin, M. 2021 Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Philos. Trans. R. Soc. Lond. B 376(1821), 20190765. 
 
 Blake, R., Logothetis, N. K. 2002 Visual competition. Nat. Rev. Neurosci. 3, 1--11.
 
@@ -747,9 +801,9 @@ Schlosshauer M. 2007 Decohenece and the Quantum to Classical Transition. Springe
 
 Zweir MC, Chong LT. 2010 Reaching biological timescales with all-atom molecular dynamics simulations. Curr. Opin. Pharmacol. 10: 745--752.
 
-Marais A et al. 2018 The future of quantum biology. J. R. Soc. Interface 15: 20180640.
+Marais A et al. 2018 The future of quantum biology. J. R. Soc. Interface 15: 20180640. 
 
-Cao J et al. 2020 Quantum biology revisited. Science Adv. 6: eaaz4888.
+Cao J et al. 2020 Quantum biology revisited. Science Adv. 6: eaaz4888. 
 
 Kim, Y., Bertagna, F., D'Souza, E. M., Heyes, D. J., Johannissen, L. O., Nery, E. T. 2021 Quantum biology: an update and perspective. Quant. Rep. 3, 1--48.
 
@@ -824,16 +878,22 @@ White, S. R. Density matrix formulation for quantum renormalization groups.
 Phys. Rev. Lett. 69, 2863-2866 (1992).
 
  Verstraete, F., Murg, V. and Cirac, J. I. Matrix product states, projected entangled pair states, and variational renormalization group methods for quantum spin systems. Adv. Phys. 57, 143-224 (2008).
+ 
+ 
 
  DiVincenzo, D. P. et al. in Quantum Computing and Quantum Communications (ed. Williams, C. P.) 247-257 (Springer, Berlin, 1999).
+ 
+ 
 
  Vidal, G. Class of quantum many-body states that can be efficiently simulated. Phys. Rev. Lett. 101, 110501 (2008).
+
+ 
 
 Pastawski, F., Yoshida, B., Harlow, D. and Preskill, J. Holographic quantum error-correcting codes: toy models for the bulk/boundary correspondence. J. High Energy Phys. 2015, 149 (2015).
 
 Yang, Z., Hayden, P. and Qi, X.-L. Bidirectional holographic codes and sub-AdS locality. J. High Energy Phys. 2016, 175 (2016).
 
-Hayden, P. et al. Holographic duality from random tensor networks. J. High Energy Phys. 2016, 9 (2016).
+Hayden, P. et al. Holographic duality from random tensor networks. J. High Energy Phys. 2016, 9 (2016). 
 
 Han, M. and Huang, S. Discrete gravity on random tensor network and holographic R 'enyi entropy. J. High Energy Phys. 2017, 148 (2017).
 
@@ -922,7 +982,7 @@ Polouliakh, N., Nock, R., Nielsen, F. and Kitano, H. G-protein coupled receptor 
 Friedlander, T., Mayo, A. E., Tlusty, T. and Alon. U. Evolution of bow-tie architectures in biology. PLOS Computational Biology 11(3) 2015, e1004055
 
 Boniolo. G., D'Agostino, M., PIazza, M. and Pulcini, G. Molecular biology meets logic: Context-senstivity in focus.
- Foundations of Science 2021 in press,
+ Foundations of Science 2021 in press, 
 https://doi.org/10.1007/s10699-021-09789-y
 
 Kingma, D. P and Welling, M. An Introduction to variational autoencoders. Foundations and Trends in Machine Learning 12(4) (2019), 307--392.
@@ -955,7 +1015,7 @@ Seth, A. K., Suzuki, K, and Critchley, H. D. An interoceptive predictive coding 
 
 Seth, A. K. (2013) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Science* **17** (11): 565--573.
 
-Pezzulo, G., Levin, M. 2016 Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13(124), 20160555.
+Pezzulo, G., Levin, M. 2016 Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13(124), 20160555. 
 
 Birnbaum, K. D., S 'anchez Alvarado, A. 2008 Slicing across kingdoms: Regeneration in plants and animals. Cell 132(4), 697--710.
 
@@ -969,187 +1029,187 @@ Clawson, W., Levin, M. 2022 Endless forms most beautiful 2.0: Teleonomy and the 
 
 ## Bibliography
 
-- {{cite key="friston:05" text="friston:05"}}
-- {{cite key="friston:06" text="friston:06"}}
-- {{cite key="friston:07" text="friston:07"}}
-- {{cite key="friston:10" text="friston:10"}}
-- {{cite key="friston:13" text="friston:13"}}
-- {{cite key="friston:17" text="friston:17"}}
-- {{cite key="ramstead:18" text="ramstead:18"}}
-- {{cite key="ramstead:19" text="ramstead:19"}}
-- {{cite key="kuchling:20" text="kuchling:20"}}
-- {{cite key="friston:19" text="friston:19"}}
-- {{cite key="ramstead:22" text="ramstead:22"}}
-- {{cite key="ffgl:22" text="ffgl:22"}}
-- {{cite key="friston:22" text="friston:22"}}
-- {{cite key="pearl:88" text="pearl:88"}}
-- {{cite key="clark:17" text="clark:17"}}
-- {{cite key="kirchhoff:18" text="kirchhoff:18"}}
-- {{cite key="parr:20" text="parr:20"}}
-- {{cite key="sakth:22" text="sakth:22"}}
-- {{cite key="wheeler:89" text="wheeler:89"}}
-- {{cite key="levin:19" text="levin:19"}}
-- {{cite key="levin:21c" text="levin:21c"}}
-- {{cite key="fgl:21" text="fgl:21"}}
-- {{cite key="levin:22" text="levin:22"}}
-- {{cite key="endsley:12" text="endsley:12"}}
-- {{cite key="fl:17" text="fl:17"}}
-- {{cite key="clark:98" text="clark:98"}}
-- {{cite key="anderson:03" text="anderson:03"}}
-- {{cite key="froese:09" text="froese:09"}}
-- {{cite key="attias:03" text="attias:03"}}
-- {{cite key="botvinick:12" text="botvinick:12"}}
-- {{cite key="lanillos:21" text="lanillos:21"}}
-- {{cite key="chubukov:14" text="chubukov:14"}}
-- {{cite key="micali:16" text="micali:16"}}
-- {{cite key="pezzulo:21" text="pezzulo:21"}}
-- {{cite key="blake:02" text="blake:02"}}
-- {{cite key="stertzer:09" text="stertzer:09"}}
-- {{cite key="schwartz:12" text="schwartz:12"}}
-- {{cite key="vossel:14" text="vossel:14"}}
-- {{cite key="baars:03" text="baars:03"}}
-- {{cite key="baars:13" text="baars:13"}}
-- {{cite key="kfl:22" text="kfl:22"}}
-- {{cite key="parr:19" text="parr:19"}}
-- {{cite key="winn:05" text="winn:05"}}
-- {{cite key="dauwels:07" text="dauwels:07"}}
-- {{cite key="parr:20a" text="parr:20a"}}
-- {{cite key="dacosta:20" text="dacosta:20"}}
-- {{cite key="friston:17a" text="friston:17a"}}
-- {{cite key="orus:19" text="orus:19"}}
-- {{cite key="bao:17" text="bao:17"}}
-- {{cite key="hu:17" text="hu:17"}}
-- {{cite key="chandra:21" text="chandra:21"}}
-- {{cite key="aharonov:84" text="aharonov:84"}}
-- {{cite key="bartlett:07" text="bartlett:07"}}
-- {{cite key="barwise:97" text="barwise:97"}}
-- {{cite key="fg:19a" text="fg:19a"}}
-- {{cite key="fg:20a" text="fg:20a"}}
-- {{cite key="fg:21" text="fg:21"}}
-- {{cite key="fgm:21" text="fgm:21"}}
-- {{cite key="fgm:22a" text="fgm:22a"}}
-- {{cite key="abramsky:11" text="abramsky:11"}}
-- {{cite key="abramsky:17" text="abramsky:17"}}
-- {{cite key="Dzha2017a" text="Dzha2017a"}}
-- {{cite key="Dzha2018" text="Dzha2018"}}
-- {{cite key="adlam:21" text="adlam:21"}}
-- {{cite key="tqnn:22a" text="tqnn:22a"}}
-- {{cite key="tqnn:22b" text="tqnn:22b"}}
-- {{cite key="sterling:88" text="sterling:88"}}
-- {{cite key="barrett:16" text="barrett:16"}}
-- {{cite key="corcoran:20" text="corcoran:20"}}
-- {{cite key="hohwy:16" text="hohwy:16"}}
-- {{cite key="sakth:22a" text="sakth:22a"}}
-- {{cite key="sakth:22b" text="sakth:22b"}}
-- {{cite key="landauer:61" text="landauer:61"}}
-- {{cite key="jarzynski:97" text="jarzynski:97"}}
-- {{cite key="evans:03" text="evans:03"}}
-- {{cite key="dark-room:12" text="dark-room:12"}}
-- {{cite key="pezzulo:15" text="pezzulo:15"}}
-- {{cite key="friston:15a" text="friston:15a"}}
-- {{cite key="schmidhuber:91" text="schmidhuber:91"}}
-- {{cite key="sun: 11" text="11"}}
-- {{cite key="sengupta:18" text="sengupta:18"}}
-- {{cite key="seth:16" text="seth:16"}}
-- {{cite key="emmons-bell:15" text="emmons-bell:15"}}
-- {{cite key="oviedo:10" text="oviedo:10"}}
-- {{cite key="tegmark:00" text="tegmark:00"}}
-- {{cite key="schloss:07" text="schloss:07"}}
-- {{cite key="zwier:10" text="zwier:10"}}
-- {{cite key="marais:18" text="marais:18"}}
-- {{cite key="cao:20" text="cao:20"}}
-- {{cite key="kim:21" text="kim:21"}}
-- {{cite key="baiardi:22" text="baiardi:22"}}
-- {{cite key="fl:21" text="fl:21"}}
-- {{cite key="kerskens:22" text="kerskens:22"}}
-- {{cite key="fm:20" text="fm:20"}}
-- {{cite key="addazi:21" text="addazi:21"}}
-- {{cite key="fgm:22b" text="fgm:22b"}}
-- {{cite key="landauer:99" text="landauer:99"}}
-- {{cite key="bennett:82" text="bennett:82"}}
-- {{cite key="pastawski:15" text="pastawski:15"}}
-- {{cite key="fgm:23" text="fgm:23"}}
-- {{cite key="seifert:12" text="seifert:12"}}
-- {{cite key="atiyah:88" text="atiyah:88"}}
-- {{cite key="chitambar:14" text="chitambar:14"}}
-- {{cite key="tipler:14" text="tipler:14"}}
-- {{cite key="bell:66" text="bell:66"}}
-- {{cite key="kochen:67" text="kochen:67"}}
-- {{cite key="mermin:93" text="mermin:93"}}
-- {{cite key="Qi:18" text="Qi:18"}}
-- {{cite key="Bek:72" text="Bek:72"}}
-- {{cite key="Bek:73" text="Bek:73"}}
-- {{cite key="Haw:71" text="Haw:71"}}
-- {{cite key="Haw:74" text="Haw:74"}}
-- {{cite key="Suss:95" text="Suss:95"}}
-- {{cite key="Bous:02" text="Bous:02"}}
-- {{cite key="'tHo:93" text="'tHo:93"}}
-- {{cite key="Mal:99" text="Mal:99"}}
-- {{cite key="Alm:15" text="Alm:15"}}
-- {{cite key="Hu:12" text="Hu:12"}}
-- {{cite key="Hea:14" text="Hea:14"}}
-- {{cite key="Swin:12" text="Swin:12"}}
-- {{cite key="Whi:92" text="Whi:92"}}
-- {{cite key="Ver:08" text="Ver:08"}}
-- {{cite key="Di:99" text="Di:99"}}
-- {{cite key="Vid:08" text="Vid:08"}}
-- {{cite key="Pa:15" text="Pa:15"}}
-- {{cite key="Yang:16" text="Yang:16"}}
-- {{cite key="Hay:16" text="Hay:16"}}
-- {{cite key="Han:17" text="Han:17"}}
-- {{cite key="Lash:14" text="Lash:14"}}
-- {{cite key="Swin:14" text="Swin:14"}}
-- {{cite key="Shen:14" text="Shen:14"}}
-- {{cite key="Sach:93" text="Sach:93"}}
-- {{cite key="Ki:15" text="Ki:15"}}
-- {{cite key="Mal:16" text="Mal:16"}}
-- {{cite key="smith:05" text="smith:05"}}
-- {{cite key="manevitz:02" text="manevitz:02"}}
-- {{cite key="kosko:88" text="kosko:88"}}
-- {{cite key="Ba:96" text="Ba:96"}}
-- {{cite key="Ro:04" text="Ro:04"}}
-- {{cite key="fgm:22" text="fgm:22"}}
-- {{cite key="Pa:81" text="Pa:81"}}
-- {{cite key="Lulli:2021bme" text="Lulli:2021bme"}}
-- {{cite key="Marciano202X" text="Marciano202X"}}
-- {{cite key="Sen:22" text="Sen:22"}}
-- {{cite key="Stou:16" text="Stou:16"}}
-- {{cite key="No:17" text="No:17"}}
-- {{cite key="Glas:18" text="Glas:18"}}
-- {{cite key="Han:18" text="Han:18"}}
-- {{cite key="Liu:21" text="Liu:21"}}
-- {{cite key="Con:22" text="Con:22"}}
-- {{cite key="groenhof:13" text="groenhof:13"}}
-- {{cite key="ledesma:21" text="ledesma:21"}}
-- {{cite key="ffglm:22" text="ffglm:22"}}
-- {{cite key="fgl:22" text="fgl:22"}}
-- {{cite key="fl:22" text="fl:22"}}
-- {{cite key="bain:20" text="bain:20"}}
-- {{cite key="flombaum:08" text="flombaum:08"}}
-- {{cite key="fields:11" text="fields:11"}}
-- {{cite key="niss:20" text="niss:20"}}
-- {{cite key="carafoli:16" text="carafoli:16"}}
-- {{cite key="pol:09" text="pol:09"}}
-- {{cite key="friedlander:15" text="friedlander:15"}}
-- {{cite key="boniolo:21" text="boniolo:21"}}
-- {{cite key="kingma:19" text="kingma:19"}}
-- {{cite key="dean:20" text="dean:20"}}
-- {{cite key="cervantes:18" text="cervantes:18"}}
-- {{cite key="wang:21" text="wang:21"}}
-- {{cite key="focus:19" text="focus:19"}}
-- {{cite key="atlan:98" text="atlan:98"}}
-- {{cite key="basieva:11" text="basieva:11"}}
-- {{cite key="khrennikov:15" text="khrennikov:15"}}
-- {{cite key="barrett:15" text="barrett:15"}}
-- {{cite key="barrett:17" text="barrett:17"}}
-- {{cite key="hohwy:13" text="hohwy:13"}}
-- {{cite key="kleckner:17" text="kleckner:17"}}
-- {{cite key="seth:12" text="seth:12"}}
-- {{cite key="seth:13" text="seth:13"}}
-- {{cite key="conant:70" text="conant:70"}}
-- {{cite key="pezzulo:16" text="pezzulo:16"}}
-- {{cite key="sanchez:08" text="sanchez:08"}}
-- {{cite key="levin:22a" text="levin:22a"}}
-- {{cite key="biswas:23" text="biswas:23"}}
-- {{cite key="emmons-bell:19" text="emmons-bell:19"}}
-- {{cite key="clawson:22" text="clawson:22"}}
+- {{cite key="friston:05" text="friston:05"}}  ().
+- {{cite key="friston:06" text="friston:06"}}  ().
+- {{cite key="friston:07" text="friston:07"}}  ().
+- {{cite key="friston:10" text="friston:10"}}  ().
+- {{cite key="friston:13" text="friston:13"}}  ().
+- {{cite key="friston:17" text="friston:17"}}  ().
+- {{cite key="ramstead:18" text="ramstead:18"}}  ().
+- {{cite key="ramstead:19" text="ramstead:19"}}  ().
+- {{cite key="kuchling:20" text="kuchling:20"}}  ().
+- {{cite key="friston:19" text="friston:19"}}  ().
+- {{cite key="ramstead:22" text="ramstead:22"}}  ().
+- {{cite key="ffgl:22" text="ffgl:22"}}  ().
+- {{cite key="friston:22" text="friston:22"}}  ().
+- {{cite key="pearl:88" text="pearl:88"}}  ().
+- {{cite key="clark:17" text="clark:17"}}  ().
+- {{cite key="kirchhoff:18" text="kirchhoff:18"}}  ().
+- {{cite key="parr:20" text="parr:20"}}  ().
+- {{cite key="sakth:22" text="sakth:22"}}  ().
+- {{cite key="wheeler:89" text="wheeler:89"}}  ().
+- {{cite key="levin:19" text="levin:19"}}  ().
+- {{cite key="levin:21c" text="levin:21c"}}  ().
+- {{cite key="fgl:21" text="fgl:21"}}  ().
+- {{cite key="levin:22" text="levin:22"}}  ().
+- {{cite key="endsley:12" text="endsley:12"}}  ().
+- {{cite key="fl:17" text="fl:17"}}  ().
+- {{cite key="clark:98" text="clark:98"}}  ().
+- {{cite key="anderson:03" text="anderson:03"}}  ().
+- {{cite key="froese:09" text="froese:09"}}  ().
+- {{cite key="attias:03" text="attias:03"}}  ().
+- {{cite key="botvinick:12" text="botvinick:12"}}  ().
+- {{cite key="lanillos:21" text="lanillos:21"}}  ().
+- {{cite key="chubukov:14" text="chubukov:14"}}  ().
+- {{cite key="micali:16" text="micali:16"}}  ().
+- {{cite key="pezzulo:21" text="pezzulo:21"}}  ().
+- {{cite key="blake:02" text="blake:02"}}  ().
+- {{cite key="stertzer:09" text="stertzer:09"}}  ().
+- {{cite key="schwartz:12" text="schwartz:12"}}  ().
+- {{cite key="vossel:14" text="vossel:14"}}  ().
+- {{cite key="baars:03" text="baars:03"}}  ().
+- {{cite key="baars:13" text="baars:13"}}  ().
+- {{cite key="kfl:22" text="kfl:22"}}  ().
+- {{cite key="parr:19" text="parr:19"}}  ().
+- {{cite key="winn:05" text="winn:05"}}  ().
+- {{cite key="dauwels:07" text="dauwels:07"}}  ().
+- {{cite key="parr:20a" text="parr:20a"}}  ().
+- {{cite key="dacosta:20" text="dacosta:20"}}  ().
+- {{cite key="friston:17a" text="friston:17a"}}  ().
+- {{cite key="orus:19" text="orus:19"}}  ().
+- {{cite key="bao:17" text="bao:17"}}  ().
+- {{cite key="hu:17" text="hu:17"}}  ().
+- {{cite key="chandra:21" text="chandra:21"}}  ().
+- {{cite key="aharonov:84" text="aharonov:84"}}  ().
+- {{cite key="bartlett:07" text="bartlett:07"}}  ().
+- {{cite key="barwise:97" text="barwise:97"}}  ().
+- {{cite key="fg:19a" text="fg:19a"}}  ().
+- {{cite key="fg:20a" text="fg:20a"}}  ().
+- {{cite key="fg:21" text="fg:21"}}  ().
+- {{cite key="fgm:21" text="fgm:21"}}  ().
+- {{cite key="fgm:22a" text="fgm:22a"}}  ().
+- {{cite key="abramsky:11" text="abramsky:11"}}  ().
+- {{cite key="abramsky:17" text="abramsky:17"}}  ().
+- {{cite key="Dzha2017a" text="Dzha2017a"}}  ().
+- {{cite key="Dzha2018" text="Dzha2018"}}  ().
+- {{cite key="adlam:21" text="adlam:21"}}  ().
+- {{cite key="tqnn:22a" text="tqnn:22a"}}  ().
+- {{cite key="tqnn:22b" text="tqnn:22b"}}  ().
+- {{cite key="sterling:88" text="sterling:88"}}  ().
+- {{cite key="barrett:16" text="barrett:16"}}  ().
+- {{cite key="corcoran:20" text="corcoran:20"}}  ().
+- {{cite key="hohwy:16" text="hohwy:16"}}  ().
+- {{cite key="sakth:22a" text="sakth:22a"}}  ().
+- {{cite key="sakth:22b" text="sakth:22b"}}  ().
+- {{cite key="landauer:61" text="landauer:61"}}  ().
+- {{cite key="jarzynski:97" text="jarzynski:97"}}  ().
+- {{cite key="evans:03" text="evans:03"}}  ().
+- {{cite key="dark-room:12" text="dark-room:12"}}  ().
+- {{cite key="pezzulo:15" text="pezzulo:15"}}  ().
+- {{cite key="friston:15a" text="friston:15a"}}  ().
+- {{cite key="schmidhuber:91" text="schmidhuber:91"}}  ().
+- {{cite key="sun: 11" text="11"}}  ().
+- {{cite key="sengupta:18" text="sengupta:18"}}  ().
+- {{cite key="seth:16" text="seth:16"}}  ().
+- {{cite key="emmons-bell:15" text="emmons-bell:15"}}  ().
+- {{cite key="oviedo:10" text="oviedo:10"}}  ().
+- {{cite key="tegmark:00" text="tegmark:00"}}  ().
+- {{cite key="schloss:07" text="schloss:07"}}  ().
+- {{cite key="zwier:10" text="zwier:10"}}  ().
+- {{cite key="marais:18" text="marais:18"}}  ().
+- {{cite key="cao:20" text="cao:20"}}  ().
+- {{cite key="kim:21" text="kim:21"}}  ().
+- {{cite key="baiardi:22" text="baiardi:22"}}  ().
+- {{cite key="fl:21" text="fl:21"}}  ().
+- {{cite key="kerskens:22" text="kerskens:22"}}  ().
+- {{cite key="fm:20" text="fm:20"}}  ().
+- {{cite key="addazi:21" text="addazi:21"}}  ().
+- {{cite key="fgm:22b" text="fgm:22b"}}  ().
+- {{cite key="landauer:99" text="landauer:99"}}  ().
+- {{cite key="bennett:82" text="bennett:82"}}  ().
+- {{cite key="pastawski:15" text="pastawski:15"}}  ().
+- {{cite key="fgm:23" text="fgm:23"}}  ().
+- {{cite key="seifert:12" text="seifert:12"}}  ().
+- {{cite key="atiyah:88" text="atiyah:88"}}  ().
+- {{cite key="chitambar:14" text="chitambar:14"}}  ().
+- {{cite key="tipler:14" text="tipler:14"}}  ().
+- {{cite key="bell:66" text="bell:66"}}  ().
+- {{cite key="kochen:67" text="kochen:67"}}  ().
+- {{cite key="mermin:93" text="mermin:93"}}  ().
+- {{cite key="Qi:18" text="Qi:18"}}  ().
+- {{cite key="Bek:72" text="Bek:72"}}  ().
+- {{cite key="Bek:73" text="Bek:73"}}  ().
+- {{cite key="Haw:71" text="Haw:71"}}  ().
+- {{cite key="Haw:74" text="Haw:74"}}  ().
+- {{cite key="Suss:95" text="Suss:95"}}  ().
+- {{cite key="Bous:02" text="Bous:02"}}  ().
+- {{cite key="'tHo:93" text="'tHo:93"}}  ().
+- {{cite key="Mal:99" text="Mal:99"}}  ().
+- {{cite key="Alm:15" text="Alm:15"}}  ().
+- {{cite key="Hu:12" text="Hu:12"}}  ().
+- {{cite key="Hea:14" text="Hea:14"}}  ().
+- {{cite key="Swin:12" text="Swin:12"}}  ().
+- {{cite key="Whi:92" text="Whi:92"}}  ().
+- {{cite key="Ver:08" text="Ver:08"}}  ().
+- {{cite key="Di:99" text="Di:99"}}  ().
+- {{cite key="Vid:08" text="Vid:08"}}  ().
+- {{cite key="Pa:15" text="Pa:15"}}  ().
+- {{cite key="Yang:16" text="Yang:16"}}  ().
+- {{cite key="Hay:16" text="Hay:16"}}  ().
+- {{cite key="Han:17" text="Han:17"}}  ().
+- {{cite key="Lash:14" text="Lash:14"}}  ().
+- {{cite key="Swin:14" text="Swin:14"}}  ().
+- {{cite key="Shen:14" text="Shen:14"}}  ().
+- {{cite key="Sach:93" text="Sach:93"}}  ().
+- {{cite key="Ki:15" text="Ki:15"}}  ().
+- {{cite key="Mal:16" text="Mal:16"}}  ().
+- {{cite key="smith:05" text="smith:05"}}  ().
+- {{cite key="manevitz:02" text="manevitz:02"}}  ().
+- {{cite key="kosko:88" text="kosko:88"}}  ().
+- {{cite key="Ba:96" text="Ba:96"}}  ().
+- {{cite key="Ro:04" text="Ro:04"}}  ().
+- {{cite key="fgm:22" text="fgm:22"}}  ().
+- {{cite key="Pa:81" text="Pa:81"}}  ().
+- {{cite key="Lulli:2021bme" text="Lulli:2021bme"}}  ().
+- {{cite key="Marciano202X" text="Marciano202X"}}  ().
+- {{cite key="Sen:22" text="Sen:22"}}  ().
+- {{cite key="Stou:16" text="Stou:16"}}  ().
+- {{cite key="No:17" text="No:17"}}  ().
+- {{cite key="Glas:18" text="Glas:18"}}  ().
+- {{cite key="Han:18" text="Han:18"}}  ().
+- {{cite key="Liu:21" text="Liu:21"}}  ().
+- {{cite key="Con:22" text="Con:22"}}  ().
+- {{cite key="groenhof:13" text="groenhof:13"}}  ().
+- {{cite key="ledesma:21" text="ledesma:21"}}  ().
+- {{cite key="ffglm:22" text="ffglm:22"}}  ().
+- {{cite key="fgl:22" text="fgl:22"}}  ().
+- {{cite key="fl:22" text="fl:22"}}  ().
+- {{cite key="bain:20" text="bain:20"}}  ().
+- {{cite key="flombaum:08" text="flombaum:08"}}  ().
+- {{cite key="fields:11" text="fields:11"}}  ().
+- {{cite key="niss:20" text="niss:20"}}  ().
+- {{cite key="carafoli:16" text="carafoli:16"}}  ().
+- {{cite key="pol:09" text="pol:09"}}  ().
+- {{cite key="friedlander:15" text="friedlander:15"}}  ().
+- {{cite key="boniolo:21" text="boniolo:21"}}  ().
+- {{cite key="kingma:19" text="kingma:19"}}  ().
+- {{cite key="dean:20" text="dean:20"}}  ().
+- {{cite key="cervantes:18" text="cervantes:18"}}  ().
+- {{cite key="wang:21" text="wang:21"}}  ().
+- {{cite key="focus:19" text="focus:19"}}  ().
+- {{cite key="atlan:98" text="atlan:98"}}  ().
+- {{cite key="basieva:11" text="basieva:11"}}  ().
+- {{cite key="khrennikov:15" text="khrennikov:15"}}  ().
+- {{cite key="barrett:15" text="barrett:15"}}  ().
+- {{cite key="barrett:17" text="barrett:17"}}  ().
+- {{cite key="hohwy:13" text="hohwy:13"}}  ().
+- {{cite key="kleckner:17" text="kleckner:17"}}  ().
+- {{cite key="seth:12" text="seth:12"}}  ().
+- {{cite key="seth:13" text="seth:13"}}  ().
+- {{cite key="conant:70" text="conant:70"}}  ().
+- {{cite key="pezzulo:16" text="pezzulo:16"}}  ().
+- {{cite key="sanchez:08" text="sanchez:08"}}  ().
+- {{cite key="levin:22a" text="levin:22a"}}  ().
+- {{cite key="biswas:23" text="biswas:23"}}  ().
+- {{cite key="emmons-bell:19" text="emmons-bell:19"}}  ().
+- {{cite key="clawson:22" text="clawson:22"}}  ().

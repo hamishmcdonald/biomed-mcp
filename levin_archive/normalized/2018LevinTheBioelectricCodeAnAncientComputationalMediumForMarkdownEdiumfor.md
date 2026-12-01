@@ -3,7 +3,7 @@ title: "The bioelectric code: An ancient computational medium for dynamic contro
 year: "2018"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2018LevinTheBioelectricCodeAnAncientComputationalMediumFor.md"
+source_path: "levin_archive/papers/2018LevinTheBioelectricCodeAnAncientComputationalMediumFor.md"
 quality: "ok"
 quality_reasons: ""
 ---

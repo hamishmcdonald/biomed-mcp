@@ -3,7 +3,7 @@ title: "Ion Channel and Neurotransmitter Modulators as Electroceutical Approache
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017TuszynskiIonChannelAndNeurotransmitterModulatorsAsElectroceutic.xml"
+source_path: "levin_archive/papers/2017TuszynskiIonChannelAndNeurotransmitterModulatorsAsElectroceutic.xml"
 quality: "ok"
 quality_reasons: ""
 ---

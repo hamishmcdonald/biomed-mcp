@@ -3,7 +3,7 @@ title: "EDEn–Electroceutical Design Environment: Ion Channel Tissue Expression
 year: "2019"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2019ChurchillEdenElectroceuticalDesignEnvironmentIonChannelTissueE.xml"
+source_path: "levin_archive/papers/2019ChurchillEdenElectroceuticalDesignEnvironmentIonChannelTissueE.xml"
 quality: "ok"
 quality_reasons: ""
 ---

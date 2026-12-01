@@ -3,7 +3,7 @@ title: "Long-Distance Signals Are Required for Morphogenesis of the Regenerating
 year: "2011"
 doi: "10.1371/journal.pone.0024953"
 source_format: "markdown"
-source_path: "levin_archive\papers\2011MondiaLongDistanceSignalsAreRequiredForMorphogenesisOf.md"
+source_path: "levin_archive/papers/2011MondiaLongDistanceSignalsAreRequiredForMorphogenesisOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

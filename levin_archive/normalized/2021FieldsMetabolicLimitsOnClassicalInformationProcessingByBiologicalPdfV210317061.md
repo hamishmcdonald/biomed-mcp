@@ -1,16 +1,16 @@
 ---
-title: "Metabolic limits on classical information processing by biological cells , arXiv"
+title: "Metabolic limits on classical information processing by biological cells"
 year: "2021"
 doi: "10.48550/arXiv.2103.17061"
 source_format: "pdf"
-source_path: "levin_archive\papers\2021FieldsMetabolicLimitsOnClassicalInformationProcessingByBiological.pdf"
+source_path: "levin_archive/papers/2021FieldsMetabolicLimitsOnClassicalInformationProcessingByBiological.pdf"
 pages: 15
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Metabolic limits on classical information processing by biological cells , arXiv
+# Metabolic limits on classical information processing by biological cells
 
 Metabolic limits on classical information processing by biological cells Chris Fields1 and Michael Levin2 1 23 Rue des Lavandi`eres 11160 Caunes Minervois, FRANCE ﬁeldsres@gmail.com ORCID: 0000-0002-4812-0744 2 Allen Discovery Center at Tufts University Medford, MA 02155 USA michael.levin@tufts.edu ORCID: 0000-0001-7292-8084 April 1, 2021
 ## Abstract

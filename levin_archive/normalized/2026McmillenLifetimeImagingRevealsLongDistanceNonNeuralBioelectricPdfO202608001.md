@@ -3,7 +3,7 @@ title: "Lifetime imaging reveals long-distance non-neural bioelectric patterns o
 year: "2026"
 doi: "10.1016/j.ydbio.2026.08.001"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026McmillenLifetimeImagingRevealsLongDistanceNonNeuralBioelectri.pdf"
+source_path: "levin_archive/papers/2026McmillenLifetimeImagingRevealsLongDistanceNonNeuralBioelectri.pdf"
 pages: 40
 content_suspect: false
 quality: "ok"

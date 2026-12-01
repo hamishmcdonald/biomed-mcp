@@ -3,7 +3,7 @@ title: "Potential Shortcomings of Genomic Database: The Case of Na v 1.5 Express
 year: "2024"
 doi: "10.1089/bioe.2024.0033"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOf.md"
+source_path: "levin_archive/papers/2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

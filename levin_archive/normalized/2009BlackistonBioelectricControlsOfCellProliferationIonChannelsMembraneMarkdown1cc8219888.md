@@ -1,14 +1,14 @@
 ---
-title: "Bioelectric controls of cell proliferation: ion channels, membrane voltage, and the cell cycle"
+title: "Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle"
 year: "2009"
 doi: "10.4161/cc.8.21.9888"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009BlackistonBioelectricControlsOfCellProliferationIonChannelsMemb.md"
+source_path: "levin_archive/papers/2009BlackistonBioelectricControlsOfCellProliferationIonChannelsMemb.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Bioelectric controls of cell proliferation: ion channels, membrane voltage, and the cell cycle
+# Bioelectric controls of cell proliferation: Ion channels, membrane voltage and the cell cycle
 
 Ion channels, membrane voltage and the cell cycle
 

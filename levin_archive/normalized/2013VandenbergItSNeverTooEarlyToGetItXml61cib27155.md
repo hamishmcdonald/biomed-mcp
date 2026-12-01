@@ -1,14 +1,14 @@
 ---
-title: "It's Never too Early to get it Right: A Conserved Role for the Cytoskeleton in Left-Right Asymmetry , Communicative & Integrative Biology , 6(6): e27155"
+title: "It’s never too early to get it Right"
 year: "2013"
 doi: "10.4161/cib.27155"
 source_format: "xml"
-source_path: "levin_archive\papers\2013VandenbergItSNeverTooEarlyToGetIt.xml"
+source_path: "levin_archive/papers/2013VandenbergItSNeverTooEarlyToGetIt.xml"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# It's Never too Early to get it Right: A Conserved Role for the Cytoskeleton in Left-Right Asymmetry , Communicative & Integrative Biology , 6(6): e27155
+# It’s never too early to get it Right
 
 ## Abstract
 

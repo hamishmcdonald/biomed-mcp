@@ -3,7 +3,7 @@ title: "Somatic multicellularity as a satisficing solution to the prediction-err
 year: "2019"
 doi: "10.1080/19420889.2019.1643666"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019FieldsSomaticMulticellularityAsASatisficingSolutionToThe.md"
+source_path: "levin_archive/papers/2019FieldsSomaticMulticellularityAsASatisficingSolutionToThe.md"
 quality: "ok"
 quality_reasons: ""
 ---

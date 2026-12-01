@@ -3,7 +3,7 @@ title: "A 3D Tissue Model of Traumatic Brain Injury with Excitotoxicity That Is 
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020RouleauA3dTissueModelOfTraumaticBrainInjury.xml"
+source_path: "levin_archive/papers/2020RouleauA3dTissueModelOfTraumaticBrainInjury.xml"
 quality: "ok"
 quality_reasons: ""
 ---

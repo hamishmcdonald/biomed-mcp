@@ -310,762 +310,762 @@ This work was supported by an Allen Discovery Center award from the Paul G. Alle
 
 ## References
 
-- 1. Baddour JA, Sousounis K, Tsonis PA. 
-2012. 
+- 1. Baddour JA, Sousounis K, Tsonis PA.
+
 Organ repair and regeneration: an overview. Birth Defects Res. C Embryo Today
 96, 1–29. ( 10.1002/bdrc.21006) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 2. Birnbaum KD, Sánchez Alvarado A. 
-2008. 
+- 2. Birnbaum KD, Sánchez Alvarado A.
+
 Slicing across kingdoms: regeneration in plants and animals. Cell
 132, 697–710. 10.1016/j.cell.2008.01.040 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 3. Levin M.
-2012. 
+
 Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Biosystems
 109, 243–261. 10.1016/j.biosystems.2012.04.005 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 4. Turing AM.
-1952. 
+
 The chemical basis of morphogenesis. Phil. Trans. R. Soc. Lond. B
 237, 37–72. 10.1098/rstb.1952.0012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 5. Wolpert L.
-1969. 
+
 Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol.
 25, 1–47. ( 10.1016/S0022-5193(69)80016-0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 6. Blackstone NW.
-2008. 
+
 Metabolic gradients: a new system for old questions. Curr. Biol.
 18, R351–R353. 10.1016/j.cub.2008.03.039 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 7. Green JBA, Sharpe J. 
-2015. 
+- 7. Green JBA, Sharpe J.
+
 Positional information and reaction–diffusion: two big ideas in developmental biology combine. Development
 142, 1203–1211. ( 10.1242/dev.114991) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 8. Meinhardt H.
-2008. 
+
 Models of biological pattern formation: from elementary steps to the organization of embryonic axes. Curr. Top. Dev. Biol.
 81, 1–63. ( 10.1016/S0070-2153(07)81001-5) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 9. Slack J.
-2014. 
+
 Establishment of spatial pattern. Wiley Interdiscip. Rev. Dev. Biol.
 3, 379–388. ( 10.1002/wdev.144) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 10. Karlebach G, Shamir R. 
-2008. 
+- 10. Karlebach G, Shamir R.
+
 Modelling and analysis of gene regulatory networks. Nat. Rev. Mol. Cell Biol.
 9, 770–780. ( 10.1038/nrm2503) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 11. Annunziata R, Arnone MI. 
-2014. 
+- 11. Annunziata R, Arnone MI.
+
 A dynamic regulatory network explains ParaHox gene control of gut patterning in the sea urchin. Development
 141, 2462–2472. ( 10.1242/dev.105775) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 12. Beccari L, Marco-Ferreres R, Bovolenta P. 
-2013. 
+- 12. Beccari L, Marco-Ferreres R, Bovolenta P.
+
 The logic of gene regulatory networks in early vertebrate forebrain patterning. Mech. Dev.
 130, 95–111. 10.1016/j.mod.2012.10.004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 13. Cavalieri V, Spinelli G. 
-2014. 
+- 13. Cavalieri V, Spinelli G.
+
 Early asymmetric cues triggering the dorsal/ventral gene regulatory network of the sea urchin embryo. ELife
 3, e04664 ( 10.7554/eLife.04664) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 14. Uzkudun M, Marcon L, Sharpe J. 
-2015. 
+- 14. Uzkudun M, Marcon L, Sharpe J.
+
 Data-driven modelling of a gene regulatory network for cell fate decisions in the growing limb bud. Mol. Syst. Biol.
 11, 815 10.15252/msb.20145882 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Jhamb D, Rao N, Milner DJ, Song F, Cameron JA, Stocum DL, Palakal MJ. 
-2011. 
+- 15. Jhamb D, Rao N, Milner DJ, Song F, Cameron JA, Stocum DL, Palakal MJ.
+
 Network based transcription factor analysis of regenerating axolotl limbs. BMC Bioinformatics
 12, 80 ( 10.1186/1471-2105-12-80) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 16. Schiffmann Y.
-2004. 
+
 Segmentation and zooid formation in animals with a posterior growing region: the case for metabolic gradients and Turing waves. Prog. Biophys. Mol. Biol.
 84, 61–84. ( 10.1016/S0079-6107(03)00059-2) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 17. König M, Holzhütter HG, Berndt N. 
-2013. 
+- 17. König M, Holzhütter HG, Berndt N.
+
 Metabolic gradients as key regulators in zonation of tumor energy metabolism: a tissue-scale model-based study. Biotechnol. J
 8, 1058–1069. 10.1002/biot.201200393 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 18. Watson E, MacNeil LT, Arda HE, Zhu LJ, Walhout AJM. 
-2013. 
+- 18. Watson E, MacNeil LT, Arda HE, Zhu LJ, Walhout AJM.
+
 Integration of metabolic and gene regulatory networks modulates the C. Elegans dietary response. Cell
 153, 253–266. 10.1016/j.cell.2013.02.050 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Veech RL, Kashiwaya Y, Gates DN, King MT, Clarke K. 
-2002. 
+- 19. Veech RL, Kashiwaya Y, Gates DN, King MT, Clarke K.
+
 The energetics of ion distribution: the origin of the resting electric potential of cells. IUBMB Life
 54, 241–252. ( 10.1080/15216540215678) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 20. Nuccitelli R.
-2003. 
+
 Endogenous electric fields in embryos during development, regeneration and wound healing. Radiat. Prot. Dosimetry
 106, 375–383. ( 10.1093/oxfordjournals.rpd.a006375) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 21. Borgens RB.
-1988. 
+
 Voltage gradients and ionic currents in injured and regenerating axons. Adv. Neurol.
 47, 51–66. [ PubMed ] [ Google Scholar ]
 
-- 22. McCaig CD, Rajnicek AM, Song B, Zhao M. 
-2005. 
+- 22. McCaig CD, Rajnicek AM, Song B, Zhao M.
+
 Controlling cell behavior electrically: current views and future potential. Physiol. Rev.
 85, 943–978. 10.1152/physrev.00020.2004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 23. Chifflet S, Hernández JA, Grasso S. 
-2005. 
+- 23. Chifflet S, Hernández JA, Grasso S.
+
 A possible role for membrane depolarization in epithelial wound healing. Am. J. Physiol. Cell Physiol.
 288, C1420–C1430. 10.1152/ajpcell.00259.2004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 24. Lund EJ.
-1924. 
+
 Experimental control of organic polarity by the electric current. IV. The quantitative relations between current density, orientation, and inhibition of regeneration. J. Exp. Zool.
 39, 357–379. ( 10.1002/jez.1400390208) [ DOI ] [ Google Scholar ]
 
 - 25. Mathews AP.
-1903. 
+
 Electrical polarity in the hydroids. Am. J. Physiol.
 8, 294–299. [ Google Scholar ]
 
-- 26. Marsh G, Beams HW. 
-1952. 
+- 26. Marsh G, Beams HW.
+
 Electrical control of morphogenesis in regenerating Dugesia tigrina . I. Relation of axial polarity to field strength. J. Cell. Comp. Physiol.
 39, 191–213. ( 10.1002/jcp.1030390203) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 27. Dimmitt J, Marsh G. 
-1952. 
+- 27. Dimmitt J, Marsh G.
+
 Electrical control of morphogenesis in regenerating Dugesia tigrina . II. Potential gradient vs. current density as control factors. J. Cell. Comp. Physiol.
 40, 11–23. ( 10.1002/jcp.1030400103) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 28. Adams DS, Levin M. 
-2006. 
+- 28. Adams DS, Levin M.
+
 Inverse drug screens: a rapid and inexpensive method for implicating molecular targets. Genesis
 44, 530–540. 10.1002/dvg.20246 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 29. Adams DS, Levin M. 
-2006. 
+- 29. Adams DS, Levin M.
+
 Strategies and techniques for investigation of biophysical signals in patterning. In Analysis of growth factor signaling in embryos (eds Whitman M, Sater AK), pp. 177–262. London, UK: Taylor and Francis Books. [ Google Scholar ]
 
-- 30. Adams DS, Levin M. 
-2012. 
+- 30. Adams DS, Levin M.
+
 Measuring resting membrane potential using the fluorescent voltage reporters DiBAC 4 (3) and CC2-DMPE. Cold Spring Harb. Protoc.
 2012, 459–464. ( 10.1101/pdb.prot067702) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 31. Adams DS, Tseng AS, Levin M. 
-2013. 
+- 31. Adams DS, Tseng AS, Levin M.
+
 Light-activation of the Archaerhodopsin H + -pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo . Biol. Open
 2, 306–313. 10.1242/bio.20133665 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Adams DS, Lemire JM, Kramer RH, Levin M. 
-2014. 
+- 32. Adams DS, Lemire JM, Kramer RH, Levin M.
+
 Optogenetics in developmental biology: using light to control ion flux-dependent signals in Xenopus embryos. Int. J. Dev. Biol.
 58, 851–861. ( 10.1387/ijdb.140207ml) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 33. Levin M.
-2014. 
+
 Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo . Mol. Biol. Cell.
 25, 3835–3850. ( 10.1091/mbc.E13-12-0708) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. McCaig CD, Song B, Rajnicek AM. 
-2009. 
+- 34. McCaig CD, Song B, Rajnicek AM.
+
 Electrical dimensions in cell science. J. Cell Sci.
 122, 4267–4276. ( 10.1242/jcs.023564) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 35. Sundelacruz S, Levin M, Kaplan DL. 
-2009. 
+- 35. Sundelacruz S, Levin M, Kaplan DL.
+
 Role of membrane potential in the regulation of cell proliferation and differentiation. Stem Cell Rev. Rep.
 5, 231–246. 10.1007/s12015-009-9080-2 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 36. Sundelacruz S, Levin M, Kaplan DL. 
-2008. 
+- 36. Sundelacruz S, Levin M, Kaplan DL.
+
 Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE
 3, e3737 ( 10.1371/journal.pone.0003737) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 37. Sundelacruz S, Levin M, Kaplan DL. 
-2015. 
+- 37. Sundelacruz S, Levin M, Kaplan DL.
+
 Comparison of the depolarization response of human mesenchymal stem cells from different donors. Sci. Rep.
 5, 18279 ( 10.1038/srep18279) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 38. Beane WS, Morokuma J, Adams DS, Levin M. 
-2011. 
+- 38. Beane WS, Morokuma J, Adams DS, Levin M.
+
 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem. Biol.
 18, 77–89. 10.1016/j.chembiol.2010.11.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 39. Vandenberg LN, Morrie RD, Adams DS. 
-2011. 
+- 39. Vandenberg LN, Morrie RD, Adams DS.
+
 V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis. Dev. Dyn.
 240, 1889–1904. ( 10.1002/dvdy.22685) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 40. Adams DS, Uzel SG, Akagi J, Wlodkowic D, Andreeva V, Yelick PC, Devitt-Lee A, Pare JF, Levin M. 
-2016. 
+- 40. Adams DS, Uzel SG, Akagi J, Wlodkowic D, Andreeva V, Yelick PC, Devitt-Lee A, Pare JF, Levin M.
+
 Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil syndrome. J. Physiol.
 594, 3245–3270. 10.1113/JP271930 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 41. Pai VP, Lemire JM, Pare JF, Lin G, Chen Y, Levin M. 
-2015. 
+- 41. Pai VP, Lemire JM, Pare JF, Lin G, Chen Y, Levin M.
+
 Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signalling and regulation of proliferation. J. Neurosci.
 35, 4366–4385. 10.1523/JNEUROSCI.1877-14.2015 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 42. Beane WS, Morokuma J, Lemire JM, Levin M. 
-2013. 
+- 42. Beane WS, Morokuma J, Lemire JM, Levin M.
+
 Bioelectric signalling regulates head and organ size during planarian regeneration. Development
 140, 313–322. ( 10.1242/dev.086900) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 43. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M. 
-2010. 
+- 43. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, Hwang JS, Gojobori T, Levin M.
+
 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev. Biol.
 339, 188–199. 10.1016/j.ydbio.2009.12.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 44. Pai VP, Vandenberg LN, Blackiston D, Levin M. 
-2012. 
+- 44. Pai VP, Vandenberg LN, Blackiston D, Levin M.
+
 Neurally derived tissues in Xenopus laevis embryos exhibit a consistent bioelectrical left-right asymmetry. Stem Cells Int.
 2012, 353491 10.1155/2012/353491 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 45. Barghouth PG, Thiruvalluvan M, Oviedo NJ. 
-2015. 
+- 45. Barghouth PG, Thiruvalluvan M, Oviedo NJ.
+
 Bioelectrical regulation of cell cycle and the planarian model system. Biochim. Biophys. Acta
 1848, 2629–2637. 10.1016/j.bbamem.2015.02.024 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 46. Krüger J, Bohrmann J. 
-2015. 
+- 46. Krüger J, Bohrmann J.
+
 Bioelectric patterning during oogenesis: stage-specific distribution of membrane potentials, intracellular pH and ion-transport mechanisms in Drosophila ovarian follicles. BMC. Dev. Biol.
 15, 1 ( 10.1186/s12861-015-0051-3) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 47. Emmons-Bell M, et al. 
-2015. 
+- 47. Emmons-Bell M, et al.
+
 Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms. Int. J. Mol. Sci.
 16, 27 865–27 896. ( 10.3390/ijms161126065) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 48. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M. 
-2012. 
+- 48. Pai VP, Aw S, Shomrat T, Lemire JM, Levin M.
+
 Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis . Development
 139, 313–323. ( 10.1242/dev.073759) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 49. Adams DS, Masi A, Levin M. 
-2007. 
+- 49. Adams DS, Masi A, Levin M.
+
 H + pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development
 134, 1323–1335. ( 10.1242/dev.02812) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 50. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M. 
-2010. 
+- 50. Tseng AS, Beane WS, Lemire JM, Masi A, Levin M.
+
 Induction of vertebrate regeneration by a transient sodium current. J. Neurosci.
 30, 13 192–13 200. 10.1523/JNEUROSCI.3315-10.2010 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Chernet BT, Adams DS, Lobikin M, Levin M. 
-2016. 
+- 51. Chernet BT, Adams DS, Lobikin M, Levin M.
+
 Use of genetically encoded, light-gated ion translocators to control tumorigenesis. Oncotarget
 7, 19 575–19 588. ( 10.18632/oncotarget.8036) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 52. Chernet BT, Levin M. 
-2013. 
+- 52. Chernet BT, Levin M.
+
 Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model. Dis. Models Mech.
 6, 595–607. ( 10.1242/dmm.010835) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M. 
-2016. 
+- 53. Pai VP, Martyniuk CJ, Echeverri K, Sundelacruz S, Kaplan DL, Levin M.
+
 Genome-wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation. Regeneration
 3, 3–25. ( 10.1002/reg2.48) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Tseng AS, Carneiro K, Lemire JM, Levin M. 
-2011. 
+- 54. Tseng AS, Carneiro K, Lemire JM, Levin M.
+
 HDAC activity is required during Xenopus tail regeneration. PLoS ONE
 6, e26382 ( 10.1371/journal.pone.0026382) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 55. Tseng AS, Levin M. 
-2012. 
+- 55. Tseng AS, Levin M.
+
 Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration. Anat. Rec.
 295, 1541–1551. ( 10.1002/ar.22495) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 56. Levin M, Stevenson CG. 
-2012. 
+- 56. Levin M, Stevenson CG.
+
 Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering. Annu. Rev. Biomed. Eng.
 14, 295–323. ( 10.1146/annurev-bioeng-071811-150114) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 57. Lobo D, Levin M. 
-2015. 
+- 57. Lobo D, Levin M.
+
 Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration. PLoS Comput. Biol.
 11, e1004295 ( 10.1371/journal.pcbi.1004295) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Allen JM, Ross KG, Zayas RM. 
-2001. 
+- 58. Allen JM, Ross KG, Zayas RM.
+
 Regeneration in invertebrates: model systems. eLS
 1–9. ( 10.1002/9780470015902.a0001095.pub2) [ DOI ] [ Google Scholar ]
 
-- 59. Almuedo-Castillo M, Sureda-Gómez M, Adell T. 
-2012. 
+- 59. Almuedo-Castillo M, Sureda-Gómez M, Adell T.
+
 Wnt signalling in planarians: new answers to old questions. Int. J. Dev. Biol.
 56, 53–65. ( 10.1387/ijdb.113451ma) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 60. Bayascas JR, Castillo E, Munoz-Marmol AM, Salo E. 
-1997. 
+- 60. Bayascas JR, Castillo E, Munoz-Marmol AM, Salo E.
+
 Planarian Hox genes: novel patterns of expression during regeneration. Development
 124, 141–148. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 61. Chen X, Xu C. 
-2015. 
+- 61. Chen X, Xu C.
+
 Protein expression profiling in head fragments during planarian regeneration after amputation. Dev. Genes Evol.
 225, 79–93. ( 10.1007/s00427-015-0494-3) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 62. Werner S, Stückemann T, Beirán Amigo M, Rink JC, Jülicher F, Friedrich BM. 
-2015. 
+- 62. Werner S, Stückemann T, Beirán Amigo M, Rink JC, Jülicher F, Friedrich BM.
+
 Scaling and regeneration of self-organized patterns. Phys. Rev. Lett.
 114, 138101 ( 10.1103/PhysRevLett.114.138101) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 63. Meinhardt H.
-2009. 
+
 Beta-catenin and axis formation in planarians. BioEssays
 31, 5–9. ( 10.1002/bies.080193) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 64. Lange CS, Steele VE. 
-1978. 
+- 64. Lange CS, Steele VE.
+
 The mechanism of anterior-posterior polarity control in planarians. Differentiation
 11, 1–12. 10.1111/j.1432-0436.1978.tb00965.x [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 65. Pietak A, Levin M. 
-2016. 
+- 65. Pietak A, Levin M.
+
 Exploring instructive physiological signalling with the bioelectric tissue simulation engine. Front. Bioeng. Biotechnol.
 4, 55 10.3389/fbioe.2016.00055 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 66. Cervera J, Alcaraz A, Mafe S. 
-2016. 
+- 66. Cervera J, Alcaraz A, Mafe S.
+
 Bioelectrical signals and ion channels in the modelling of multicellular patterns and cancer biophysics. Sci. Rep.
 6, 20403 10.1038/srep20403 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 67. Mathews J, Levin M. 
-2016. 
+- 67. Mathews J, Levin M.
+
 Gap junctional signalling in pattern regulation: physiological network connectivity instructs growth and form. Dev. Neurobiol.
 77, 643–673. ( 10.1002/dneu.22405) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 68. Makary SM, Claydon TW, Enkvetchakul D, Nichols CG, Boyett MR. 
-2005. 
+- 68. Makary SM, Claydon TW, Enkvetchakul D, Nichols CG, Boyett MR.
+
 A difference in inward rectification and polyamine block and permeation between the Kir2.1 and Kir3.1/Kir3.4 K + channels. J. Physiol.
 568, 749–766. 10.1113/jphysiol.2005.085746 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 69. Yan DH, Nishimura K, Yoshida K, Nakahira K, Ehara T, Igarashi K, Ishihara K. 
-2005. 
+- 69. Yan DH, Nishimura K, Yoshida K, Nakahira K, Ehara T, Igarashi K, Ishihara K.
+
 Different intracellular polyamine concentrations underlie the difference in the inward rectifier K + currents in atria and ventricles of the guinea-pig heart. J. Physiol.
 563, 713–724. 10.1113/jphysiol.2004.077677 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 70. Haghighi AP, Cooper E. 
-1998. 
+- 70. Haghighi AP, Cooper E.
+
 Neuronal nicotinic acetylcholine receptors are blocked by intracellular spermine in a voltage-dependent manner. J. Neurosci.
 18, 4050–4062. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 71. Han X, et al. 
-2008. 
+- 71. Han X, et al.
+
 Binding of spermine and ifenprodil to a purified, soluble regulatory domain of the N-methyl-d-aspartate receptor. J. Neurochem.
 107, 1566–1577. 10.1111/j.1471-4159.2008.05729.x [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 72. Kurata HT, Marton LJ, Nichols CG. 
-2006. 
+- 72. Kurata HT, Marton LJ, Nichols CG.
+
 The polyamine binding site in inward rectifier K + channels. J. Gen. Physiol.
 127, 467–480. 10.1085/jgp.200509467 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 73. Ifune CK, Steinbach JH. 
-1991. 
+- 73. Ifune CK, Steinbach JH.
+
 Voltage-dependent block by magnesium of neuronal nicotinic acetylcholine receptor channels in rat phaeochromocytoma cells. J. Physiol.
 443, 683–701. 10.1113/jphysiol.1991.sp018858 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 74. Horie M, Irisawa H, Noma A. 
-1987. 
+- 74. Horie M, Irisawa H, Noma A.
+
 Voltage-dependent magnesium block of adenosine-triphosphate-sensitive potassium channel in guinea-pig ventricular cells. J. Physiol.
 387, 251–272. 10.1113/jphysiol.1987.sp016572 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 75. Avery RB, Johnston D. 
-1996. 
+- 75. Avery RB, Johnston D.
+
 Multiple channel types contribute to the low-voltage-activated calcium current in hippocampal CA3 pyramidal neurons. J. Neurosci.
 16, 5567–5582. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 76. Philipson LH, Hice RE, Schaefer K, LaMendola J, Bell GI, Nelson DJ, Steiner DF. 
-1991. 
+- 76. Philipson LH, Hice RE, Schaefer K, LaMendola J, Bell GI, Nelson DJ, Steiner DF.
+
 Sequence and functional expression in Xenopus oocytes of a human insulinoma and islet potassium channel. Proc. Natl Acad. Sci. USA
 88, 53–57. ( 10.1073/pnas.88.1.53) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 77. Harris AL, Spray DC, Bennett MV. 
-1983. 
+- 77. Harris AL, Spray DC, Bennett MV.
+
 Control of intercellular communication by voltage dependence of gap junctional conductance. J. Neurosci.
 3, 79–100. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 78. Wright SH.
-2004. 
+
 Generation of resting membrane potential. AJP: Adv. Physiol. Educ.
 28, 139–142. 10.1152/advan.00029.2004 [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 79. Pekař M.
-2015. 
+
 The thermodynamic driving force for kinetics in general and enzyme kinetics in particular. ChemPhysChem
 16, 884–885. 10.1002/cphc.201402778 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 80. Vrbjar N, Dzurba A, Ziegelhöffer A. 
-1994. 
+- 80. Vrbjar N, Dzurba A, Ziegelhöffer A.
+
 Enzyme kinetics and the activation energy of (Na, K)-ATPase in ischaemic hearts: influence of the duration of ischaemia. Gen. Physiol. Biophys.
 13, 405–411. [ PubMed ] [ Google Scholar ]
 
 - 81. Sachs JR.
-1977. 
+
 Kinetic evaluation of the Na-K pump reaction mechanism. J. Physiol. (Lond.)
 273, 489–514. 10.1113/jphysiol.1977.sp012106 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 82. Noske R, Cornelius F, Clarke RJ. 
-2010. 
+- 82. Noske R, Cornelius F, Clarke RJ.
+
 Investigation of the enzymatic activity of the Na + , K + -ATPase via isothermal titration microcalorimetry. Biochim. Biophys. Acta
 1797, 1540–1545. 10.1016/j.bbabio.2010.03.021 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 83. Lin CH, Lee TH. 
-2005. 
+- 83. Lin CH, Lee TH.
+
 Sodium or potassium ions activate different kinetics of Gill Na, K-ATPase in three seawater- and freshwater-acclimated euryhaline teleosts. J. Exp. Zool. A
 303A, 57–65. ( 10.1002/jez.a.130) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 84. Galli A, Petersen CI. 
-1997. 
+- 84. Galli A, Petersen CI.
+
 Drosophila serotonin transporters have voltage-dependent uptake coupled to a serotonin-gated ion channel. J. Neurosci.
 17, 3401–3411. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 85. Barnes NM, Neumaier JF. 
-2011. 
+- 85. Barnes NM, Neumaier JF.
+
 Neuronal 5-HT receptors and SERT. Tocris Biosci. Sci. Rev. Ser.
 34, 1–16. [ Google Scholar ]
 
-- 86. Chen L, et al. 
-2010. 
+- 86. Chen L, et al.
+
 Role of organic cation transporter 3 (SLC22A3) and its missense variants in the pharmacologic action of metformin. Pharmacogenet. Genomics
 20, 687–699. ( 10.1097/FPC.0b013e32833fe789) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 87. Kekuda R, Prasad PD, Wu X, Wang H, Fei YJ, Leibach FH, Ganapathy V. 
-1998. 
+- 87. Kekuda R, Prasad PD, Wu X, Wang H, Fei YJ, Leibach FH, Ganapathy V.
+
 Cloning and functional characterization of a potential-sensitive, polyspecific organic cation transporter (OCT3) most abundantly expressed in placenta. J. Biol. Chem.
 273, 15 971–15 979. ( 10.1074/jbc.273.26.15971) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 88. Wessler I, Roth E, Deutsch C, Brockerhoff P, Bittinger F, Kirkpatrick CJ, Kilbinger H. 
-2001. 
+- 88. Wessler I, Roth E, Deutsch C, Brockerhoff P, Bittinger F, Kirkpatrick CJ, Kilbinger H.
+
 Release of non-neuronal acetylcholine from the isolated human placenta is mediated by organic cation transporters. Br. J. Pharmacol.
 134, 951–956. ( 10.1038/sj.bjp.0704335) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 89. Wu X, Kekuda R, Huang W, Fei YJ, Leibach FH, Chen J, Conway SJ, Ganapathy V. 
-1998. 
+- 89. Wu X, Kekuda R, Huang W, Fei YJ, Leibach FH, Chen J, Conway SJ, Ganapathy V.
+
 Identity of the organic cation transporter OCT3 as the extraneuronal monoamine transporter (Uptake2) and evidence for the expression of the transporter in the brain. J. Biol. Chem.
 273, 32776–32786. ( 10.1074/jbc.273.49.32776) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 90. Mackenzie B, Ujwal ML, Chang MH, Romero MF, Hediger MA. 
-2006. 
+- 90. Mackenzie B, Ujwal ML, Chang MH, Romero MF, Hediger MA.
+
 Divalent metal-ion transporter DMT1 mediates both H + -coupled Fe2 + transport and uncoupled fluxes. Pflügers Archiv. Eur. J. Physiol.
 451, 544–558. ( 10.1007/s00424-005-1494-3) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 91. Skjørringe T, Burkhart A, Johnsen KB, Moos T. 
-2015. 
+- 91. Skjørringe T, Burkhart A, Johnsen KB, Moos T.
+
 Divalent metal transporter 1 (DMT1) in the brain: implications for a role in iron transport at the blood-brain barrier, and neuronal and glial pathology. Front. Mol. Neurosci.
 8, 19 10.3389/fnmol.2015.00019 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 92. Chong WS.
-2005. 
+
 Expression of divalent metal transporter 1 (DMT1) isoforms in first trimester human placenta and embryonic tissues. Hum. Reprod.
 20, 3532–3538. ( 10.1093/humrep/dei246) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 93. Talley EM, Sirois JE, Lei Q, Bayliss DA. 
-2003. 
+- 93. Talley EM, Sirois JE, Lei Q, Bayliss DA.
+
 Two-pore-domain (Kcnk) potassium channels: dynamic roles in neuronal function. Neuroscientist
 9, 46–56. ( 10.1177/1073858402239590) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 94. Miki T, Nagashima K, Seino S. 
-1999. 
+- 94. Miki T, Nagashima K, Seino S.
+
 The structure and function of the ATP-sensitive K + channel in insulin-secreting pancreatic beta-cells. J. Mol. Endocrinol.
 22, 113–123. 10.1677/jme.0.0220113 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 95. Craig TJ, Ashcroft FM, Proks P. 
-2008. 
+- 95. Craig TJ, Ashcroft FM, Proks P.
+
 How ATP inhibits the open K ATP channel. J. Gen. Physiol.
 132, 131–144. 10.1085/jgp.200709874 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 96. Morris KA.
-2011. 
+
 What is hysteresis?
 Appl. Mech. Rev.
 64, 050801 ( 10.1115/1.4007112) [ DOI ] [ Google Scholar ]
 
-- 97. Gruss M, Mathie A, Lieb WR, Franks NP. 
-2004. 
+- 97. Gruss M, Mathie A, Lieb WR, Franks NP.
+
 The two-pore-domain K + channels TREK-1 and TASK-3 are differentially modulated by copper and zinc. Mol. Pharmacol.
 66, 530–537. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 98. Ishihara K.
-1997. 
+
 Time-dependent outward currents through the inward rectifier potassium channel IRK1. J. Gen. Physiol.
 109, 229–243. ( 10.1085/jgp.109.2.229) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 99. McKay MC, Worley JF. 
-2001. 
+- 99. McKay MC, Worley JF.
+
 Linoleic acid both enhances activation and blocks Kv1.5 and Kv2.1 channels by two separate mechanisms. Am. J. Physiol. Cell Physiol.
 281, C1277–C1284. [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 100. Morgan TH, Dimon AC. 
-1904. 
+- 100. Morgan TH, Dimon AC.
+
 An examination of the problems of physiological ‘polarity’ and of electrical polarity in the earthworm. J. Exp. Zool.
 1, 331–347. ( 10.1002/jez.1400010206) [ DOI ] [ Google Scholar ]
 
 - 101. Sater AK.
-2011. 
+
 A jump-start for planarian head regeneration. Chem. Biol.
 18, 4–5. 10.1016/j.chembiol.2011.01.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 102. Lobo D, Beane WS, Levin M. 
-2012. 
+- 102. Lobo D, Beane WS, Levin M.
+
 Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comput. Biol.
 8, e1002481 ( 10.1371/journal.pcbi.1002481) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 103. Gentile L, Cebrià F, Bartscherer K. 
-2011. 
+- 103. Gentile L, Cebrià F, Bartscherer K.
+
 The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration. Dis. Models Mech.
 4, 12–19. ( 10.1242/dmm.006692) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 104. Durant F, Lobo D, Hammelman J, Levin M. 
-2016. 
+- 104. Durant F, Lobo D, Hammelman J, Levin M.
+
 Physiological controls of large-scale patterning in planarian regeneration: a molecular and computational perspective on growth and form: physiological controls of anatomy. Regeneration
 3, 78–102. ( 10.1002/reg2.54) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 105. Adell T, Cebria F, Salo E. 
-2010. 
+- 105. Adell T, Cebria F, Salo E.
+
 Gradients in planarian regeneration and homeostasis. Cold Spring Harb. Perspect. Biol.
 2, a000505 ( 10.1101/cshperspect.a000505) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 106. Oviedo NJ, Levin M. 
-2007. 
+- 106. Oviedo NJ, Levin M.
+
 Smedinx-11 is a planarian stem cell gap junction gene required for regeneration and homeostasis. Development
 134, 3121–3131. ( 10.1242/dev.006635) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 107. Maricq AV, Peterson AS, Brake AJ, Myers RM, Julius D. 
-1991. 
+- 107. Maricq AV, Peterson AS, Brake AJ, Myers RM, Julius D.
+
 Primary structure and functional expression of the 5HT3 receptor, a serotonin-gated ion channel. Science
 254, 432–437. ( 10.1126/science.1718042) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 108. Torrão AS, Britto LRG. 
-2002. 
+- 108. Torrão AS, Britto LRG.
+
 Neurotransmitter regulation of neural development: acetylcholine and nicotinic receptors. An. Acad. Bras. Ciênc.
 74, 453–461. 10.1590/S0001-37652002000300008 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 109. Blanke ML, VanDongen AMJ. 
-2009. 
+- 109. Blanke ML, VanDongen AMJ.
+
 Activation mechanisms of the NMDA receptor. In Biology of the NMDA receptor (ed. Van Dongen AM.), pp. 283–312. Boca Raton, FL: CRC Press. [ PubMed ] [ Google Scholar ]
 
-- 110. Zhao X, Yeh JZ, Salgado VL, Narahashi T. 
-2004. 
+- 110. Zhao X, Yeh JZ, Salgado VL, Narahashi T.
+
 Fipronil is a potent open channel blocker of glutamate-activated chloride channels in cockroach neurons. J. Pharmacol. Exp. Ther.
 310, 192–201. ( 10.1124/jpet.104.065516) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 111. Geng Y, Magleby KL. 
-2015. 
+- 111. Geng Y, Magleby KL.
+
 Single-channel kinetics of BK (Slo1) channels. Front. Physiol.
 5, 532 10.3389/fphys.2014.00532 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 112. Noam Y, Wadman WJ. 
-2008. 
+- 112. Noam Y, Wadman WJ.
+
 On the voltage-dependent Ca 2+ block of serotonin 5-HT3 receptors: a critical role of intracellular phosphates. J. Physiol.
 586, 3629–3638. 10.1113/jphysiol.2008.153486 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 113. Kirson ED, Schirra C, Konnerth A, Yaari Y. 
-1999. 
+- 113. Kirson ED, Schirra C, Konnerth A, Yaari Y.
+
 Early postnatal switch in magnesium sensitivity of NMDA receptors in rat CA1 pyramidal cells. J. Physiol.
 521, 99–111. 10.1111/j.1469-7793.1999.00099.x [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 114. Noh S, Lee SR, Jeong YJ, Ko KS, Rhee BD, Kim N, Han J. 
-2015. 
+- 114. Noh S, Lee SR, Jeong YJ, Ko KS, Rhee BD, Kim N, Han J.
+
 The direct modulatory activity of zinc toward ion channels. Integr. Med. Res.
 4, 142–146. 10.1016/j.imr.2015.07.004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 115. Ashcroft FM.
-2005. 
+
 ATP-sensitive potassium channelopathies: focus on insulin secretion. J. Clin. Investig.
 115, 2047–2058. ( 10.1172/JCI25495) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 116. Tang XD, Santarelli LC, Hoshi T. 
-2004. 
+- 116. Tang XD, Santarelli LC, Hoshi T.
+
 Metabolic regulation of potassium channels. Annu. Rev. Physiol.
 66, 131–159. ( 10.1146/annurev.physiol.66.041002.142720) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 117. Willert K, Nusse R. 
-2012. 
+- 117. Willert K, Nusse R.
+
 Wnt proteins. Cold Spring Harb. Perspect. Biol.
 4, a007864 ( 10.1101/cshperspect.a007864) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 118. Stolow MA, Shi YB. 
-1995. 
+- 118. Stolow MA, Shi YB.
+
 Xenopus sonic hedgehog as a potential morphogen during embryogenesis and thyroid hormone-dependent metamorphosis. Nucleic Acids Res.
 23, 2555–2562. ( 10.1093/nar/23.13.2555) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 119. Taylor JM, Mitchell WM, Cohen S. 
-1972. 
+- 119. Taylor JM, Mitchell WM, Cohen S.
+
 Epidermal growth factor physical and chemical properties. J. Biol. Chem.
 247, 5928–5934. [ PubMed ] [ Google Scholar ]
 
-- 120. Gospodarowicz D, Ferrara N, Schweigerer L, Neufeld G. 
-1987. 
+- 120. Gospodarowicz D, Ferrara N, Schweigerer L, Neufeld G.
+
 Structural characterization and biological functions of fibroblast growth factor. Endocr. Rev.
 8, 95–114. ( 10.1210/edrv-8-2-95) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 121. Adams DS, Levin M. 
-2012. 
+- 121. Adams DS, Levin M.
+
 General principles for measuring resting membrane potential and ion concentration using fluorescent bioelectricity reporters. Cold Spring Harb. Protoc.
 2012, 385–397. ( 10.1101/pdb.top067710) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 122. Costa PF, Emilio MG, Fernandes PL, Ferreira HG, Ferreira KG. 
-1989. 
+- 122. Costa PF, Emilio MG, Fernandes PL, Ferreira HG, Ferreira KG.
+
 Determination of ionic permeability coefficients of the plasma membrane of Xenopus laevis oocytes under voltage clamp. J. Physiol. (Lond.)
 413, 199–211. 10.1113/jphysiol.1989.sp017649 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 123. Rose EM, Koo JCP, Antflick JE, Ahmed SM, Angers S, Hampson DR. 
-2009. 
+- 123. Rose EM, Koo JCP, Antflick JE, Ahmed SM, Angers S, Hampson DR.
+
 Glutamate transporter coupling to Na,K-ATPase. J. Neurosci.
 29, 8143–8155. 10.1523/JNEUROSCI.1081-09.2009 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 124. Blackiston D, Adams DS, Lemire JM, Lobikin M, Levin M. 
-2011. 
+- 124. Blackiston D, Adams DS, Lemire JM, Lobikin M, Levin M.
+
 Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway. Dis. Models Mech.
 4, 67–85. ( 10.1242/dmm.005561) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 125. Tanaka EM, Reddien PW. 
-2011. 
+- 125. Tanaka EM, Reddien PW.
+
 The cellular basis for animal regeneration. Dev. Cell.
 21, 172–185. 10.1016/j.devcel.2011.06.016 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 126. Cooke J.
-1981. 
+
 Scale of body pattern adjusts to available cell number in amphibian embryos. Nature
 290, 775–778. ( 10.1038/290775a0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 127. Tam PPL, Rossant J. 
-2003. 
+- 127. Tam PPL, Rossant J.
+
 Mouse embryonic chimeras: tools for studying mammalian development. Development
 130, 6155–6163. ( 10.1242/dev.00893) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 128. Perathoner S, Daane JM, Henrion U, Seebohm G, Higdon CW, Johnson SL, Nüsslein-Volhard C, Harris MP. 
-2014. 
+- 128. Perathoner S, Daane JM, Henrion U, Seebohm G, Higdon CW, Johnson SL, Nüsslein-Volhard C, Harris MP.
+
 Bioelectric signaling regulates size in zebrafish fins. PLoS Genet.
 10, e1004080 ( 10.1371/journal.pgen.1004080) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 129. Litan A, Langhans SA. 
-2015. 
+- 129. Litan A, Langhans SA.
+
 Cancer as a channelopathy: ion channels and pumps in tumor development and progression. Front. Cell. Neurosci.
 9, 86 10.3389/fncel.2015.00086 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 130. Veale EL, Hassan M, Walsh Y, Al-Moubarak E, Mathie A. 
-2014. 
+- 130. Veale EL, Hassan M, Walsh Y, Al-Moubarak E, Mathie A.
+
 Recovery of current through mutated TASK3 potassium channels underlying Birk Barel syndrome. Mol. Pharmacol.
 85, 397–407. ( 10.1124/mol.113.090530) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 131. Kortüm F, et al. 
-2015. 
+- 131. Kortüm F, et al.
+
 Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome. Nat. Genet.
 47, 661–667. ( 10.1038/ng.3282) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 132. Masotti A, et al. 
-2015. 
+- 132. Masotti A, et al.
+
 Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K + channel encoded by KCNJ6. Am. J. Hum. Genet.
 96, 295–300. 10.1016/j.ajhg.2014.12.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 133. Skarsfeldt MA, Carstensen H, Skibsbye L, Tang C, Buhl R, Bentzen BH, Jespersen T. 
-2016. 
+- 133. Skarsfeldt MA, Carstensen H, Skibsbye L, Tang C, Buhl R, Bentzen BH, Jespersen T.
+
 Pharmacological inhibition of I 1 K by PA-6 in isolated rat hearts affects ventricular repolarization and refractoriness. Physiol. Rep.
 4, e12734 ( 10.14814/phy2.12734) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 134. Sim JH, Yang DK, Kim YC, Park SJ, Kang TM, So I, Kim KW. 
-2002. 
+- 134. Sim JH, Yang DK, Kim YC, Park SJ, Kang TM, So I, Kim KW.
+
 ATP-sensitive K + channels composed of Kir6.1 and SUR2B subunits in guinea pig gastric myocytes. Am. J. Physiol. Gastrointest. Liver Physiol.
 282, G137–G144. 10.1152/ajpgi.00057.2002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 135. Aw S, Koster JC, Pearson W, Nichols CG, Shi NQ, Carneiro K, Levin M. 
-2010. 
+- 135. Aw S, Koster JC, Pearson W, Nichols CG, Shi NQ, Carneiro K, Levin M.
+
 The ATP-sensitive K + -channel (KATP) controls early left–right patterning in Xenopus and chick embryos. Dev. Biol.
 346, 39–53. 10.1016/j.ydbio.2010.07.011 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 136. Lobo D, Solano M, Bubenik GA, Levin M. 
-2014. 
+- 136. Lobo D, Solano M, Bubenik GA, Levin M.
+
 A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. Interface
 11, 20130918 10.1098/rsif.2013.0918 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 137. Salo E, et al. 
-2009. 
+- 137. Salo E, et al.
+
 Planarian regeneration: achievements and future directions after 20 years of research. Int. J. Dev. Biol.
 53, 1317–1327. ( 10.1387/ijdb.072414es) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 138. Schiffmann Y.
-1991. 
+
 An hypothesis: phosphorylation fields as the source of positional information and cell differentiation—(cAMP, ATP) as the universal morphogenetic turing couple. Prog. Biophys. Mol. Biol.
 56, 79–105. ( 10.1016/0079-6107(91)90015-K) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 139. Nogi T, Levin M. 
-2005. 
+- 139. Nogi T, Levin M.
+
 Characterization of Innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev. Biol.
 287, 314–335. 10.1016/j.ydbio.2005.09.002 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 140. Fukumoto T, Kema I, Levin M. 
-2005. 
+- 140. Fukumoto T, Kema I, Levin M.
+
 Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos. Curr. Biol.
 15, 794–803. 10.1016/j.cub.2005.03.044 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 141. Vandenberg LN, Blackiston DJ, Rea AC, Dore TM, Levin M. 
-2014. 
+- 141. Vandenberg LN, Blackiston DJ, Rea AC, Dore TM, Levin M.
+
 Left-right patterning in Xenopus conjoined twin embryos requires serotonin signaling and gap junctions. Int. J. Dev. Biol.
 58, 799–809. ( 10.1387/ijdb.140215ml) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 142. Esser AT, Smith KC, Weaver JC, Levin M. 
-2006. 
+- 142. Esser AT, Smith KC, Weaver JC, Levin M.
+
 Mathematical model of morphogen electrophoresis through gap junctions. Dev. Dyn.
 235, 2144–2159. 10.1002/dvdy.20870 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 143. Cooper MS, Miller JP, Fraser SE. 
-1989. 
+- 143. Cooper MS, Miller JP, Fraser SE.
+
 Electrophoretic repatterning of charged cytoplasmic molecules within tissues coupled by gap junctions by externally applied electric fields. Dev. Biol.
 132, 179–188. ( 10.1016/0012-1606(89)90216-9) [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 144. Jansson B.
-1989. 
+
 Dietary, total body, and intracellular potassium-to-sodium ratios and their influence on cancer. Cancer Detect. Prev.
 14, 563–565. [ PubMed ] [ Google Scholar ]
 
 - 145. Jansson B.
-1996. 
+
 Potassium, sodium, and cancer: a review. J. Environ. Pathol. Toxicol. Oncol.
 15, 65–73. [ PubMed ] [ Google Scholar ]
 
 - 146. Bates E.
-2015. 
+
 Ion channels in development and cancer. Annu. Rev. Cell. Dev. Biol.
 31, 231–247. ( 10.1146/annurev-cellbio-100814-125338) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 147. Doan TN, Stephans K, Ramirez AN, Glazebrook PA, Andresen MC, Kunze DL. 
-2004. 
+- 147. Doan TN, Stephans K, Ramirez AN, Glazebrook PA, Andresen MC, Kunze DL.
+
 Differential distribution and function of hyperpolarization-activated channels in sensory neurons and mechanosensitive fibers. J. Neurosci.
 24, 3335–3343. 10.1523/JNEUROSCI.5156-03.2004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 148. Long X, Ye J, Zhao D, Zhang SJ. 
-2015. 
+- 148. Long X, Ye J, Zhao D, Zhang SJ.
+
 Magnetogenetics: remote non-invasive magnetic activation of neuronal activity with a magnetoreceptor. Sci. Bull.
 60, 2107–2119. ( 10.1007/s11434-015-0902-0) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 149. Kastrup CJ, Runyon MK, Lucchetta EM, Price JM, Ismagilov RF. 
-2008. 
+- 149. Kastrup CJ, Runyon MK, Lucchetta EM, Price JM, Ismagilov RF.
+
 Using chemistry and microfluidics to understand the spatial dynamics of complex biological networks. Acc. Chem. Res.
 41, 549–558. ( 10.1021/ar700174g) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 150. Cervera J, Manzanares JA, Mafe S. 
-2015. 
+- 150. Cervera J, Manzanares JA, Mafe S.
+
 Electrical coupling in ensembles of nonexcitable cells: modeling the spatial map of single cell potentials. J. Phys. Chem. B
 119, 2968–2978. ( 10.1021/jp512900x) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 151. Cervera J, Alcaraz A, Mafe S. 
-2014. 
+- 151. Cervera J, Alcaraz A, Mafe S.
+
 Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels. J. Phys. Chem. B
 118, 12 444–12 450. ( 10.1021/jp508304h) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 152. Hoel EP, Albantakis L, Tononi G. 
-2013. 
+- 152. Hoel EP, Albantakis L, Tononi G.
+
 Quantifying causal emergence shows that macro can beat micro. Proc. Natl Acad. Sci. USA
 110, 19 790–19 795. ( 10.1073/pnas.1314922110) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -1074,3 +1074,7 @@ Quantifying causal emergence shows that macro can beat micro. Proc. Natl Acad. S
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 Fully open code and documentation for the BETSE software program are available from the online repository: https://gitlab.com/betse/betse . The BETSE software will run the model files supplied in the electronic supplementary material and exploration of user-defined BIGR network models.
+
+## Bibliography
+
+- {{cite key="10.6084/m9.figshare.c.3878404" doi="10.6084/m9.figshare.c.3878404" text="10.6084/m9.figshare.c.3878404"}}

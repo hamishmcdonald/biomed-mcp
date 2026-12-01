@@ -3,7 +3,7 @@ title: "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Bi
 year: "2026"
 doi: "10.1007/s13752-025-00524-5"
 source_format: "xml"
-source_path: "levin_archive\papers\2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirecte.xml"
+source_path: "levin_archive/papers/2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirecte.xml"
 quality: "ok"
 quality_reasons: ""
 ---

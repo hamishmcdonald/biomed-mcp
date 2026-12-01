@@ -1,16 +1,16 @@
 ---
-title: "Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts , arXiv"
+title: "Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts"
 year: "2026"
 doi: "10.48550/arXiv.2605.30109"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026SamantaTrainingEcosystemsAComputationalApproachToUncoveringLearning.pdf"
+source_path: "levin_archive/papers/2026SamantaTrainingEcosystemsAComputationalApproachToUncoveringLearning.pdf"
 pages: 26
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts , arXiv
+# Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts
 
 Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts Adrita Samanta1, Hananel Hazan2, and Michael Levin2* 1 Greater Commonwealth Virtual School, Greenfield, MA, USA 2 Allen Discovery Center at Tufts University, Medford, MA, USA * Author for Correspondence: michael.levin@tufts.edu
 ## Abstract

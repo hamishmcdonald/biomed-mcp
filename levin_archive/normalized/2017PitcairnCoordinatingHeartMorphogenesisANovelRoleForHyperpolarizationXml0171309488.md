@@ -3,7 +3,7 @@ title: "Coordinating heart morphogenesis: A novel role for hyperpolarization-act
 year: "2017"
 doi: "10.1080/19420889.2017.1309488"
 source_format: "xml"
-source_path: "levin_archive\papers\2017PitcairnCoordinatingHeartMorphogenesisANovelRoleForHyperpolar.xml"
+source_path: "levin_archive/papers/2017PitcairnCoordinatingHeartMorphogenesisANovelRoleForHyperpolar.xml"
 quality: "ok"
 quality_reasons: ""
 ---

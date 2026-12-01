@@ -3,7 +3,7 @@ title: "Neurally Derived Tissues in Xenopus laevis Embryos Exhibit a Consistent 
 year: "2012"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2012PaiNeurallyDerivedTissuesInXenopusLaevisEmbryosExhibit.xml"
+source_path: "levin_archive/papers/2012PaiNeurallyDerivedTissuesInXenopusLaevisEmbryosExhibit.xml"
 quality: "ok"
 quality_reasons: ""
 ---

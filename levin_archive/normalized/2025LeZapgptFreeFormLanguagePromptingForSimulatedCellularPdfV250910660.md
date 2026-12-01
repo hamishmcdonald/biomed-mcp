@@ -1,16 +1,16 @@
 ---
-title: "ZapGPT: Free-form Language Prompting for Simulated Cellular Control , arXiv"
+title: "ZapGPT: Free-form Language Prompting for Simulated Cellular Control."
 year: "2025"
 doi: "10.48550/arXiv.2509.10660"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025LeZapgptFreeFormLanguagePromptingForSimulatedCellular.pdf"
+source_path: "levin_archive/papers/2025LeZapgptFreeFormLanguagePromptingForSimulatedCellular.pdf"
 pages: 15
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# ZapGPT: Free-form Language Prompting for Simulated Cellular Control , arXiv
+# ZapGPT: Free-form Language Prompting for Simulated Cellular Control.
 
 ZAPGPT: FREE-FORM LANGUAGE PROMPTING FOR SIMULATED CELLULAR CONTROL. Nam H. Le Department of Computer Science University of Vermont Burlington, VT 05405, USA nam.le@uvm.edu Patrick Erickson Department of Biology Tufts University Boston, MA 02155, USA Patrick.Erickson@tufts.edu Yanbo Zhang Department of Biology Tufts University Boston, MA 02155, USA Yanbo.Zhang@tufts.edu Michael Levin Department of Biology Tufts University Boston, MA 02155, USA michael.levin@tufts.edu Josh Bongard Department of Computer Science University of Vermont Burlington, VT 05405, USA jbongard@uvm.edu September 16, 2025
 ## Abstract

@@ -3,13 +3,12 @@ title: "Lab Members"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownLabMembersLatex"
+source_path: "levin_archive/papers/0000UnknownLabMembersLatex"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
 ---
 
 # Lab Members
-
 
 ## Abstract
 

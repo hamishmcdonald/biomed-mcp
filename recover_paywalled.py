@@ -348,16 +348,32 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("--year", type=str, default="")
+    parser.add_argument(
+        "--categories",
+        default="peer_reviewed,preprint,research,editorial",
+        help="Comma-separated content categories to attempt (default: peer_reviewed,preprint,research,editorial)",
+    )
     args = parser.parse_args()
 
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    targets = [
-        e
-        for e in manifest["entries"]
-        if e.get("status") == "paywalled" and e.get("category") == "papers"
-    ]
+    # Manifest uses content categories (peer_reviewed, preprint, …), not "papers".
+    # Also skip citation-graph nodes (citation_depth > 0).
+    wanted = {c.strip().lower() for c in (args.categories or "").split(",") if c.strip()}
+    targets = []
+    for e in manifest["entries"]:
+        if e.get("status") != "paywalled":
+            continue
+        depth = e.get("citation_depth")
+        if isinstance(depth, int) and depth > 0:
+            continue
+        cat = (e.get("category") or e.get("content_type") or "").strip().lower()
+        if wanted and cat not in wanted:
+            continue
+        targets.append(e)
     if args.year:
         targets = [e for e in targets if str(e.get("year")) == args.year]
+    # Prefer DOI-bearing entries (Unpaywall/OpenAlex/EPMC work best with DOI).
+    targets.sort(key=lambda e: (0 if e.get("doi") else 1, str(e.get("year") or ""), e.get("title") or ""))
     targets = targets[args.offset :]
     if args.limit:
         targets = targets[: args.limit]

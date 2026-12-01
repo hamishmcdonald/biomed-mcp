@@ -3,7 +3,7 @@ title: "The Yin and Yang of Breast Cancer: Ion Channels as Determinants of Leftâ
 year: "2023"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2023MasuelliTheYinAndYangOfBreastCancerIon.xml"
+source_path: "levin_archive/papers/2023MasuelliTheYinAndYangOfBreastCancerIon.xml"
 quality: "ok"
 quality_reasons: ""
 ---

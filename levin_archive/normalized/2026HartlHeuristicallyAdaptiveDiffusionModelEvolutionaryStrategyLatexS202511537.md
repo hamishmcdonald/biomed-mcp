@@ -3,13 +3,12 @@ title: "Heuristically Adaptive Diffusion-Model Evolutionary Strategy"
 year: "2026"
 doi: "10.1002/advs.202511537"
 source_format: "latex"
-source_path: "levin_archive\papers\2026HartlHeuristicallyAdaptiveDiffusionModelEvolutionaryStrategyLatex"
+source_path: "levin_archive/papers/2026HartlHeuristicallyAdaptiveDiffusionModelEvolutionaryStrategyLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Heuristically Adaptive Diffusion-Model Evolutionary Strategy
-
 
 ## Abstract
 

@@ -3,10 +3,11 @@ title: "Design for an Individual: Connectionist Approaches to the Evolutionary T
 year: "2022"
 doi: "10.3389/fevo.2022.823588/full"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022WatsonDesignForAnIndividualConnectionistApproachesToThe.md"
+source_path: "levin_archive/papers/2022WatsonDesignForAnIndividualConnectionistApproachesToThe.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Design for an Individual: Connectionist Approaches to the Evolutionary Transitions in Individuality
 
 - R A Richard A. Watson 1 *
@@ -399,579 +400,1151 @@ The authors declare that the research was conducted in the absence of any commer
 
 Bechtel W. Bich L. ( 2021 ). Grounding cognition: heterarchical control mechanisms in biology. Philos. Trans. R. Soc. Lond. B Biol. Sci. 376 : 20190751 . 10.1098/rstb.2019.0751
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 2 Birch J. ( 2017 ). The Philosophy of Social Evolution. Oxford : Oxford University Press . Google Scholar View reference in article
 
 Birch J. ( 2017 ). The Philosophy of Social Evolution. Oxford : Oxford University Press .
 
+- Google Scholar
+
+- View reference in article
+
 - 3 Black A. J. Bourrat P. Rainey P. B. ( 2020 ). Ecological scaffolding and the evolution of individuality. Nat. Ecol. Evol. 4 426 – 436 . 10.1038/s41559-019-1086-9 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Black A. J. Bourrat P. Rainey P. B. ( 2020 ). Ecological scaffolding and the evolution of individuality. Nat. Ecol. Evol. 4 426 – 436 . 10.1038/s41559-019-1086-9
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 4 Blackiston D. Lederer E. Kriegman S. Garnier S. Bongard J. Levin M. ( 2021 ). A cellular platform for the development of synthetic living machines. Sci. Robot. 6 : eabf1571 . 10.1126/scirobotics.abf1571 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Blackiston D. Lederer E. Kriegman S. Garnier S. Bongard J. Levin M. ( 2021 ). A cellular platform for the development of synthetic living machines. Sci. Robot. 6 : eabf1571 . 10.1126/scirobotics.abf1571
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 5 Bonner J. T. ( 2003 ). On the origin of differentiation . J. Biosci. 28 , 523 – 528 . 10.1007/BF02705126 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bonner J. T. ( 2003 ). On the origin of differentiation . J. Biosci. 28 , 523 – 528 . 10.1007/BF02705126
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 6 Bourrat P. ( 2021b ). Transitions in evolution: a formal analysis. Synthese 198 3699 – 3731 . Google Scholar View reference in article
 
 Bourrat P. ( 2021b ). Transitions in evolution: a formal analysis. Synthese 198 3699 – 3731 .
 
+- Google Scholar
+
+- View reference in article
+
 - 7 Bourrat P. ( 2021a ). Facts, Conventions, and the Levels of Selection. Elements in the Philosophy of Biology. Cambridge : Cambridge University Press . Google Scholar View reference in article
 
 Bourrat P. ( 2021a ). Facts, Conventions, and the Levels of Selection. Elements in the Philosophy of Biology. Cambridge : Cambridge University Press .
+
+- Google Scholar
+
+- View reference in article
 
 - 8 Brun-Usan M. Thies C. Watson R. A. ( 2020 ). How to fit in: the learning principles of cell differentiation. PLoS Comput. Biol. 16 : e1006811 . 10.1371/journal.pcbi.1006811 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Brun-Usan M. Thies C. Watson R. A. ( 2020 ). How to fit in: the learning principles of cell differentiation. PLoS Comput. Biol. 16 : e1006811 . 10.1371/journal.pcbi.1006811
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 9 Buss L. W. ( 2014 ). The Evolution of Individuality. Princeton, NJ : Princeton University Press . Google Scholar View reference in article
 
 Buss L. W. ( 2014 ). The Evolution of Individuality. Princeton, NJ : Princeton University Press .
 
+- Google Scholar
+
+- View reference in article
+
 - 10 Caldwell J. Knowles J. Thies C. Kubacki F. Watson R. ( 2021 ). “ Deep optimisation: multi-scale evolution by inducing and searching in deep representations ,” in Paper Presented at the International Conference on the Applications of Evolutionary Computation (Part of EvoStar) ( Cham : Springer ). Google Scholar View reference in article
+
+10
 
 Caldwell J. Knowles J. Thies C. Kubacki F. Watson R. ( 2021 ). “ Deep optimisation: multi-scale evolution by inducing and searching in deep representations ,” in Paper Presented at the International Conference on the Applications of Evolutionary Computation (Part of EvoStar) ( Cham : Springer ).
 
+- Google Scholar
+
+- View reference in article
+
 - 11 Caldwell J. Watson R. A. Thies C. Knowles J. D. ( 2018 ). Deep optimisation: solving combinatorial optimisation problems using deep neural networks. arXiv [Preprint]. arXiv:1811.00784 Google Scholar View reference in article
+
+11
 
 Caldwell J. Watson R. A. Thies C. Knowles J. D. ( 2018 ). Deep optimisation: solving combinatorial optimisation problems using deep neural networks. arXiv [Preprint]. arXiv:1811.00784
 
+- Google Scholar
+
+- View reference in article
+
 - 12 Chastain E. Livnat A. Papadimitriou C. Vazirani U. ( 2014 ). Algorithms, games, and evolution. Proc. Natl. Acad. Sci. U.S.A. 111 10620 – 10623 . 10.1073/pnas.1406556111 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+12
 
 Chastain E. Livnat A. Papadimitriou C. Vazirani U. ( 2014 ). Algorithms, games, and evolution. Proc. Natl. Acad. Sci. U.S.A. 111 10620 – 10623 . 10.1073/pnas.1406556111
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 13 Clarke E. ( 2010 ). The problem of biological individuality. Biol. Theory 5 312 – 325 . 10.1162/biot_a_00068 CrossRef Google Scholar
+
+13
 
 Clarke E. ( 2010 ). The problem of biological individuality. Biol. Theory 5 312 – 325 . 10.1162/biot_a_00068
 
 - CrossRef
 
+- Google Scholar
+
 - 14 Clarke E. ( 2014 ). Origins of evolutionary transitions. J. Biosci. 39 303 – 317 . 10.1007/s12038-013-9375-y Pubmed Abstract CrossRef Google Scholar
+
+14
 
 Clarke E. ( 2014 ). Origins of evolutionary transitions. J. Biosci. 39 303 – 317 . 10.1007/s12038-013-9375-y
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 15 Clarke E. ( 2016 ). A levels-of-selection approach to evolutionary individuality. Biol. Philos. 31 893 – 911 . 10.1007/s10539-016-9540-4 CrossRef Google Scholar
+
+15
 
 Clarke E. ( 2016 ). A levels-of-selection approach to evolutionary individuality. Biol. Philos. 31 893 – 911 . 10.1007/s10539-016-9540-4
 
 - CrossRef
 
+- Google Scholar
+
 - 16 Clune J. Mouret J. B. Lipson H. ( 2013 ). The evolutionary origins of modularity. Proc. Biol. Sci. 280 : 20122863 . 10.1098/rspb.2012.2863 Pubmed Abstract CrossRef Google Scholar
+
+16
 
 Clune J. Mouret J. B. Lipson H. ( 2013 ). The evolutionary origins of modularity. Proc. Biol. Sci. 280 : 20122863 . 10.1098/rspb.2012.2863
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 17 Corning P. A. Szathmary E. ( 2015 ). “Synergistic selection”: a Darwinian frame for the evolution of complexity. J. Theor. Biol. 371 45 – 58 . 10.1016/j.jtbi.2015.02.002 Pubmed Abstract CrossRef Google Scholar
 
+17
+
 Corning P. A. Szathmary E. ( 2015 ). “Synergistic selection”: a Darwinian frame for the evolution of complexity. J. Theor. Biol. 371 45 – 58 . 10.1016/j.jtbi.2015.02.002
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 18 Czégel D. Zachar I. Szathmáry E. ( 2018 ). Major evolutionary transitions as Bayesian structure learning. bioRxiv [Preprint] . 10.1101/359596 CrossRef Google Scholar
+
+18
 
 Czégel D. Zachar I. Szathmáry E. ( 2018 ). Major evolutionary transitions as Bayesian structure learning. bioRxiv [Preprint] . 10.1101/359596
 
 - CrossRef
 
+- Google Scholar
+
 - 19 Czégel D. Zachar I. Szathmáry E. ( 2019 ). Multilevel selection as Bayesian inference, major transitions in individuality as structure learning. R. Soc. Open Sci. 6 : 190202 . 10.1098/rsos.190202 Pubmed Abstract CrossRef Google Scholar
+
+19
 
 Czégel D. Zachar I. Szathmáry E. ( 2019 ). Multilevel selection as Bayesian inference, major transitions in individuality as structure learning. R. Soc. Open Sci. 6 : 190202 . 10.1098/rsos.190202
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 20 Davies A. P. Watson R. A. Mills R. Buckley C. Noble J. ( 2011 ). “If you can’t be with the one you love, love the one you’re with”: how individual habituation of agent interactions improves global utility. Artif. Life 17 167 – 181 . 10.1162/artl_a_00030 Pubmed Abstract CrossRef Google Scholar
 
+20
+
 Davies A. P. Watson R. A. Mills R. Buckley C. Noble J. ( 2011 ). “If you can’t be with the one you love, love the one you’re with”: how individual habituation of agent interactions improves global utility. Artif. Life 17 167 – 181 . 10.1162/artl_a_00030
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 21 Deisboeck T. S. Couzin I. D. ( 2009 ). Collective behavior in cancer cell populations. Bioessays 31 190 – 197 . 10.1002/bies.200800084 Pubmed Abstract CrossRef Google Scholar
 
+21
+
 Deisboeck T. S. Couzin I. D. ( 2009 ). Collective behavior in cancer cell populations. Bioessays 31 190 – 197 . 10.1002/bies.200800084
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 22 Doursat R. Sayama H. Michel O. ( 2013 ). A review of morphogenetic engineering. Nat. Comput. 12 517 – 535 . 10.1007/S11047-013-9398-1 CrossRef Google Scholar
+
+22
 
 Doursat R. Sayama H. Michel O. ( 2013 ). A review of morphogenetic engineering. Nat. Comput. 12 517 – 535 . 10.1007/S11047-013-9398-1
 
 - CrossRef
 
+- Google Scholar
+
 - 23 Fields C. Levin M. ( 2020 ). Scale-free biology: integrating evolutionary and developmental thinking. Bioessays 42 : e1900228 . 10.1002/bies.201900228 Pubmed Abstract CrossRef Google Scholar
+
+23
 
 Fields C. Levin M. ( 2020 ). Scale-free biology: integrating evolutionary and developmental thinking. Bioessays 42 : e1900228 . 10.1002/bies.201900228
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 24 Frank S. A. ( 2009 ). Natural selection maximizes Fisher information. J. Evol. Biol. 22 231 – 244 . 10.1111/j.1420-9101.2008.01647.x Pubmed Abstract CrossRef Google Scholar
 
+24
+
 Frank S. A. ( 2009 ). Natural selection maximizes Fisher information. J. Evol. Biol. 22 231 – 244 . 10.1111/j.1420-9101.2008.01647.x
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 25 Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one’s place: a free-energy approach to pattern regulation. J. R. Soc. Interface 12 : 20141383 . 10.1098/rsif.2014.1383 Pubmed Abstract CrossRef Google Scholar
 
+25
+
 Friston K. Levin M. Sengupta B. Pezzulo G. ( 2015 ). Knowing one’s place: a free-energy approach to pattern regulation. J. R. Soc. Interface 12 : 20141383 . 10.1098/rsif.2014.1383
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 26 Godfrey-Smith P. ( 2009 ). Darwinian Populations and Natural Selection. Oxford : Oxford University Press . Google Scholar
 
+26
+
 Godfrey-Smith P. ( 2009 ). Darwinian Populations and Natural Selection. Oxford : Oxford University Press .
+
+- Google Scholar
 
 - 27 Griesemer J. R. ( 2005 ). “ The informational gene and the substantial body: on the generalization of evolutionary theory by abstraction ,” in Idealization XII: Correcting the Model , eds Jones M. R. Cartwright N. ( Leiden : Brill ), 59 – 115 . Google Scholar
 
+27
+
 Griesemer J. R. ( 2005 ). “ The informational gene and the substantial body: on the generalization of evolutionary theory by abstraction ,” in Idealization XII: Correcting the Model , eds Jones M. R. Cartwright N. ( Leiden : Brill ), 59 – 115 .
+
+- Google Scholar
 
 - 28 Grossberg S. ( 1978 ). “ Communication, memory, and development ,” in Progress in Theoretical Biology , Vol. 5 eds Rosen R. Snell F. ( New York, NY : Academic Press ). Google Scholar
 
+28
+
 Grossberg S. ( 1978 ). “ Communication, memory, and development ,” in Progress in Theoretical Biology , Vol. 5 eds Rosen R. Snell F. ( New York, NY : Academic Press ).
+
+- Google Scholar
 
 - 29 Harper M. ( 2009 ). The replicator equation as an inference dynamic. arXiv [Preprint]. arXiv:0911.1763 Google Scholar
 
+29
+
 Harper M. ( 2009 ). The replicator equation as an inference dynamic. arXiv [Preprint]. arXiv:0911.1763
+
+- Google Scholar
 
 - 30 Hayek F. A. ( 1980 ). Individualism and Economic Order. Chicago, IL : University of Chicago Press . Google Scholar
 
+30
+
 Hayek F. A. ( 1980 ). Individualism and Economic Order. Chicago, IL : University of Chicago Press .
+
+- Google Scholar
 
 - 31 Hofbauer J. Sigmund K. ( 1988 ). The Theory of Evolution and Dynamical Systems: Mathematical Aspects of Selection. Cambridge : Cambridge University Press . Google Scholar
 
+31
+
 Hofbauer J. Sigmund K. ( 1988 ). The Theory of Evolution and Dynamical Systems: Mathematical Aspects of Selection. Cambridge : Cambridge University Press .
+
+- Google Scholar
 
 - 32 Hopfield J. J. Tank D. W. ( 1986 ). Computing with neural circuits: a model. Science 233 625 – 633 . 10.1126/science.3755256 Pubmed Abstract CrossRef Google Scholar
 
+32
+
 Hopfield J. J. Tank D. W. ( 1986 ). Computing with neural circuits: a model. Science 233 625 – 633 . 10.1126/science.3755256
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 33 Ispolatov I. Ackermann M. Doebeli M. ( 2012 ). Division of labour and the evolution of multicellularity. Proc. Biol. Sci. 279 1768 – 1776 . 10.1098/rspb.2011.1999 Pubmed Abstract CrossRef Google Scholar
 
+33
+
 Ispolatov I. Ackermann M. Doebeli M. ( 2012 ). Division of labour and the evolution of multicellularity. Proc. Biol. Sci. 279 1768 – 1776 . 10.1098/rspb.2011.1999
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 34 Jackson A. Watson R. ( 2013 ). “ The effects of assortment on population structuring traits on the evolution of cooperation ,” in Paper Presented at the ECAL 2013: The 12th European Conference on Artificial Life September 2-6, 2013 , Sicily . Google Scholar
 
+34
+
 Jackson A. Watson R. ( 2013 ). “ The effects of assortment on population structuring traits on the evolution of cooperation ,” in Paper Presented at the ECAL 2013: The 12th European Conference on Artificial Life September 2-6, 2013 , Sicily .
+
+- Google Scholar
 
 - 35 Kirk D. L. ( 2005 ). A twelve-step program for evolving multicellularity and a division of labor . BioEssays 27 , 299 – 310 . 10.1002/bies.20197 Pubmed Abstract CrossRef Google Scholar
 
+35
+
 Kirk D. L. ( 2005 ). A twelve-step program for evolving multicellularity and a division of labor . BioEssays 27 , 299 – 310 . 10.1002/bies.20197
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 36 Kounios L. Clune J. Kouvaris K. Wagner G. P. Pavlicev M. Weinreich D. M. et al ( 2016 ). Resolving the paradox of evolvability with learning theory: how evolution learns to improve evolvability on rugged fitness landscapes. arXiv [Preprint]. arXiv:1612.05955 Google Scholar
 
+36
+
 Kounios L. Clune J. Kouvaris K. Wagner G. P. Pavlicev M. Weinreich D. M. et al ( 2016 ). Resolving the paradox of evolvability with learning theory: how evolution learns to improve evolvability on rugged fitness landscapes. arXiv [Preprint]. arXiv:1612.05955
+
+- Google Scholar
 
 - 37 Kouvaris K. Clune J. Kounios L. Brede M. Watson R. A. ( 2017 ). How evolution learns to generalise: using the principles of learning theory to understand the evolution of developmental organisation. PLoS Comput. Biol. 13 : e1005358 . 10.1371/journal.pcbi.1005358 Pubmed Abstract CrossRef Google Scholar
 
+37
+
 Kouvaris K. Clune J. Kounios L. Brede M. Watson R. A. ( 2017 ). How evolution learns to generalise: using the principles of learning theory to understand the evolution of developmental organisation. PLoS Comput. Biol. 13 : e1005358 . 10.1371/journal.pcbi.1005358
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 38 Kuchling F. Friston K. Georgiev G. Levin M. ( 2020 ). Morphogenesis as Bayesian inference: a variational approach to pattern formation and control in complex biological systems. Phys. Life Rev. 33 88 – 108 . 10.1016/j.plrev.2019.06.001 Pubmed Abstract CrossRef Google Scholar
 
+38
+
 Kuchling F. Friston K. Georgiev G. Levin M. ( 2020 ). Morphogenesis as Bayesian inference: a variational approach to pattern formation and control in complex biological systems. Phys. Life Rev. 33 88 – 108 . 10.1016/j.plrev.2019.06.001
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 39 LeCun Y. Bengio Y. Hinton G. ( 2015 ). Deep learning. Nature 521 436 – 444 . 10.1038/nature14539 Pubmed Abstract CrossRef Google Scholar
 
+39
+
 LeCun Y. Bengio Y. Hinton G. ( 2015 ). Deep learning. Nature 521 436 – 444 . 10.1038/nature14539
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 40 Levin M. ( 2019 ). The computational boundary of a “Self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
 
+40
+
 Levin M. ( 2019 ). The computational boundary of a “Self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 41 Levin M. ( 2021b ). Technological Approach to Mind Everywhere (TAME): an experimentally-grounded framework for understanding diverse bodies and minds. arXiv [Preprint]. arXiv:2201.10346 Google Scholar
 
+41
+
 Levin M. ( 2021b ). Technological Approach to Mind Everywhere (TAME): an experimentally-grounded framework for understanding diverse bodies and minds. arXiv [Preprint]. arXiv:2201.10346
+
+- Google Scholar
 
 - 42 Levin M. ( 2021a ). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell 184 1971 – 1989 . 10.1016/j.cell.2021.02.034 Pubmed Abstract CrossRef Google Scholar
 
+42
+
 Levin M. ( 2021a ). Bioelectric signaling: reprogrammable circuits underlying embryogenesis, regeneration, and cancer. Cell 184 1971 – 1989 . 10.1016/j.cell.2021.02.034
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 43 Levin M. Dennett D. C. ( 2020 ). Cognition All the Way Down. Aeon Essays . Available online at: https://aeon.co/essays/how-to-understand-cells-tissues-and-organisms-as-agents-with-agendas Google Scholar
 
+43
+
 Levin M. Dennett D. C. ( 2020 ). Cognition All the Way Down. Aeon Essays . Available online at: https://aeon.co/essays/how-to-understand-cells-tissues-and-organisms-as-agents-with-agendas
+
+- Google Scholar
 
 - 44 Levin M. Keijzer F. Lyon P. Arendt D. ( 2021 ). Uncovering cognitive similarities and differences, conservation and innovation. Philos. Trans. R. Soc. Lond. B Biol. Sci. 376 : 20200458 . 10.1098/rstb.2020.0458 Pubmed Abstract CrossRef Google Scholar
 
+44
+
 Levin M. Keijzer F. Lyon P. Arendt D. ( 2021 ). Uncovering cognitive similarities and differences, conservation and innovation. Philos. Trans. R. Soc. Lond. B Biol. Sci. 376 : 20200458 . 10.1098/rstb.2020.0458
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 45 Levin M. Pietak A. M. Bischof J. ( 2019 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol. 87 125 – 144 . 10.1016/j.semcdb.2018.04.003 Pubmed Abstract CrossRef Google Scholar
 
+45
+
 Levin M. Pietak A. M. Bischof J. ( 2019 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol. 87 125 – 144 . 10.1016/j.semcdb.2018.04.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 46 Lewontin R. C. ( 1970 ). The units of selection. Annu. Rev. Ecol. Syst. 1 1 – 18 . Google Scholar
 
+46
+
 Lewontin R. C. ( 1970 ). The units of selection. Annu. Rev. Ecol. Syst. 1 1 – 18 .
+
+- Google Scholar
 
 - 47 Lobo D. Beane W. S. Levin M. ( 2012 ). Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comput. Biol. 8 : e1002481 . 10.1371/journal.pcbi.1002481 Pubmed Abstract CrossRef Google Scholar
 
+47
+
 Lobo D. Beane W. S. Levin M. ( 2012 ). Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comput. Biol. 8 : e1002481 . 10.1371/journal.pcbi.1002481
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 48 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021a ). Basal cognition: multicellularity, neurons and the cognitive lens. Philos. Trans. R. Soc. B Biol. Sci. 376 : 20190750 . Google Scholar
 
+48
+
 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021a ). Basal cognition: multicellularity, neurons and the cognitive lens. Philos. Trans. R. Soc. B Biol. Sci. 376 : 20190750 .
+
+- Google Scholar
 
 - 49 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021b ). Reframing cognition: getting down to biological basics. Philos. Trans. R. Soc. Lond. B Biol. Sci. 376 : 20190750 . 10.1098/rstb.2019.0750 Pubmed Abstract CrossRef Google Scholar
 
+49
+
 Lyon P. Keijzer F. Arendt D. Levin M. ( 2021b ). Reframing cognition: getting down to biological basics. Philos. Trans. R. Soc. Lond. B Biol. Sci. 376 : 20190750 . 10.1098/rstb.2019.0750
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 50 Manicka S. Levin M. ( 2019a ). The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180369 . 10.1098/rstb.2018.0369 Pubmed Abstract CrossRef Google Scholar
 
+50
+
 Manicka S. Levin M. ( 2019a ). The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180369 . 10.1098/rstb.2018.0369
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 51 Manicka S. Levin M. ( 2019b ). Modeling somatic computation with non-neural bioelectric networks. Sci. Rep. 9 : 18612 . 10.1038/s41598-019-54859-8 Pubmed Abstract CrossRef Google Scholar
 
+51
+
 Manicka S. Levin M. ( 2019b ). Modeling somatic computation with non-neural bioelectric networks. Sci. Rep. 9 : 18612 . 10.1038/s41598-019-54859-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 52 Margulis L. Fester R. ( 1991 ). Symbiosis as a Source of Evolutionary Innovation: Speciation and Morphogenesis. Cambridge, MA : MIT Press . Google Scholar
 
+52
+
 Margulis L. Fester R. ( 1991 ). Symbiosis as a Source of Evolutionary Innovation: Speciation and Morphogenesis. Cambridge, MA : MIT Press .
+
+- Google Scholar
 
 - 53 Maynard Smith J. Szathmary E. ( 1997 ). The Major Transitions in Evolution. Oxford : Oxford University Press . Google Scholar
 
+53
+
 Maynard Smith J. Szathmary E. ( 1997 ). The Major Transitions in Evolution. Oxford : Oxford University Press .
+
+- Google Scholar
 
 - 54 Mengistu H. Huizinga J. Mouret J. B. Clune J. ( 2016 ). The evolutionary origins of hierarchy. PLoS Comput. Biol. 12 : e1004829 . 10.1371/journal.pcbi.1004829 Pubmed Abstract CrossRef Google Scholar
 
+54
+
 Mengistu H. Huizinga J. Mouret J. B. Clune J. ( 2016 ). The evolutionary origins of hierarchy. PLoS Comput. Biol. 12 : e1004829 . 10.1371/journal.pcbi.1004829
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 55 Michod R. E. ( 2000 ). Darwinian Dynamics: Evolutionary Transitions in Fitness and Individuality. Princeton, NJ : Princeton University Press . Google Scholar
 
+55
+
 Michod R. E. ( 2000 ). Darwinian Dynamics: Evolutionary Transitions in Fitness and Individuality. Princeton, NJ : Princeton University Press .
+
+- Google Scholar
 
 - 56 Mills R. ( 2010 ). How Micro-Evolution Can Guide Macro-Evolution: Multi-Scale Search via Evolved Modular Variation . Ph.D. Thesis , School of Electronics and Computer Science, University of Southampton , Southampton, United Kingdom . Google Scholar
 
+56
+
 Mills R. ( 2010 ). How Micro-Evolution Can Guide Macro-Evolution: Multi-Scale Search via Evolved Modular Variation . Ph.D. Thesis , School of Electronics and Computer Science, University of Southampton , Southampton, United Kingdom .
+
+- Google Scholar
 
 - 57 Mills R. Jansen T. Watson R. A. ( 2014 ). Transforming evolutionary search into higher-level evolutionary search by capturing problem structure. IEEE Trans. Evol. Comput. 18 628 – 642 . Google Scholar
 
+57
+
 Mills R. Jansen T. Watson R. A. ( 2014 ). Transforming evolutionary search into higher-level evolutionary search by capturing problem structure. IEEE Trans. Evol. Comput. 18 628 – 642 .
+
+- Google Scholar
 
 - 58 Minsky M. L. Papert S. A. ( 1988 ). Perceptrons: Expanded Edition. Cambridge, MA : MIT press . Google Scholar
 
+58
+
 Minsky M. L. Papert S. A. ( 1988 ). Perceptrons: Expanded Edition. Cambridge, MA : MIT press .
+
+- Google Scholar
 
 - 59 Nash F. K. L. Thies C. Kouvaris K. Tarapore D. Watson R. ( 2021 ). Scaling-up variation and evolvability: the causes and consequences of developmental hierarchy. bioRxiv [Preprint] . Google Scholar
 
+59
+
 Nash F. K. L. Thies C. Kouvaris K. Tarapore D. Watson R. ( 2021 ). Scaling-up variation and evolvability: the causes and consequences of developmental hierarchy. bioRxiv [Preprint] .
+
+- Google Scholar
 
 - 60 O’Gorman R. Sheldon K. M. Wilson D. S. ( 2008 ). For the good of the group? Exploring group-level evolutionary adaptations using multilevel selection theory. Group Dyn. 12 17 – 26 . Google Scholar
 
+60
+
 O’Gorman R. Sheldon K. M. Wilson D. S. ( 2008 ). For the good of the group? Exploring group-level evolutionary adaptations using multilevel selection theory. Group Dyn. 12 17 – 26 .
+
+- Google Scholar
 
 - 61 Okasha S. ( 2006 ). Evolution and the Levels of Selection. Oxford : Oxford University Press . Google Scholar
 
+61
+
 Okasha S. ( 2006 ). Evolution and the Levels of Selection. Oxford : Oxford University Press .
+
+- Google Scholar
 
 - 62 Okasha S. ( 2021 ). The strategy of endogenization in evolutionary biology. Synthese 198 3413 – 3435 . Google Scholar
 
+62
+
 Okasha S. ( 2021 ). The strategy of endogenization in evolutionary biology. Synthese 198 3413 – 3435 .
+
+- Google Scholar
 
 - 63 Pezzulo G. Lapalme J. Durant F. Levin M. ( 2021 ). Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Philos. Proc. R. Soc. B 376 : 20190765 . 10.1098/rstb.2019.0765 Pubmed Abstract CrossRef Google Scholar
 
+63
+
 Pezzulo G. Lapalme J. Durant F. Levin M. ( 2021 ). Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Philos. Proc. R. Soc. B 376 : 20190765 . 10.1098/rstb.2019.0765
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 64 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. 7 1487 – 1517 . 10.1039/c5ib00221d Pubmed Abstract CrossRef Google Scholar
 
+64
+
 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. 7 1487 – 1517 . 10.1039/c5ib00221d
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 65 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555 Pubmed Abstract CrossRef Google Scholar
 
+65
+
 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 66 Power D. ( 2019 ). Distributed Associative Learning in Ecological Community Networks . Ph.D. dissertation . Southampton : University of Southampton . Google Scholar
 
+66
+
 Power D. ( 2019 ). Distributed Associative Learning in Ecological Community Networks . Ph.D. dissertation . Southampton : University of Southampton .
+
+- Google Scholar
 
 - 67 Power D. A. Watson R. A. Szathmary E. Mills R. Powers S. T. Doncaster C. P. et al ( 2015 ). What can ecosystems learn? Expanding evolutionary ecology with learning theory. Biol. Direct 10 : 69 . 10.1186/s13062-015-0094-1 Pubmed Abstract CrossRef Google Scholar
 
+67
+
 Power D. A. Watson R. A. Szathmary E. Mills R. Powers S. T. Doncaster C. P. et al ( 2015 ). What can ecosystems learn? Expanding evolutionary ecology with learning theory. Biol. Direct 10 : 69 . 10.1186/s13062-015-0094-1
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 68 Powers S. Watson R. ( 2011 ). “ Evolution of individual group size preference can increase group-level selection and cooperation ,” in Advances in Artificial Life. Darwin Meets von Neumann , eds Kampis G. Karsai I. Szathmáry E. ( Berlin : Springer ), 53 – 60 . 10.1111/mec.12941 Pubmed Abstract CrossRef Google Scholar
 
+68
+
 Powers S. Watson R. ( 2011 ). “ Evolution of individual group size preference can increase group-level selection and cooperation ,” in Advances in Artificial Life. Darwin Meets von Neumann , eds Kampis G. Karsai I. Szathmáry E. ( Berlin : Springer ), 53 – 60 . 10.1111/mec.12941
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 69 Powers S. T. Mills R. Penn A. S. Watson R. A. ( 2009 ). “ Social environment construction provides an adaptive explanation for new levels of individuality ,” in Proceedings of the ECAL 2009 Workshop on Levels of Selection and Individuality in Evolution: Conceptual Issues and the Role of Artificial Life Models (Budapest : Springer Science & Business Media). Google Scholar
 
+69
+
 Powers S. T. Mills R. Penn A. S. Watson R. A. ( 2009 ). “ Social environment construction provides an adaptive explanation for new levels of individuality ,” in Proceedings of the ECAL 2009 Workshop on Levels of Selection and Individuality in Evolution: Conceptual Issues and the Role of Artificial Life Models (Budapest : Springer Science & Business Media).
+
+- Google Scholar
 
 - 70 Powers S. T. Penn A. S. Watson R. A. ( 2011 ). The concurrent evolution of cooperation and the population structures that support it. Evolution 65 1527 – 1543 . 10.1111/j.1558-5646.2011.01250.x Pubmed Abstract CrossRef Google Scholar
 
+70
+
 Powers S. T. Penn A. S. Watson R. A. ( 2011 ). The concurrent evolution of cooperation and the population structures that support it. Evolution 65 1527 – 1543 . 10.1111/j.1558-5646.2011.01250.x
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 71 Queller D. C. ( 1997 ). Cooperators Since Life Began. Chicago, IL : University of Chicago Press . Google Scholar
 
+71
+
 Queller D. C. ( 1997 ). Cooperators Since Life Began. Chicago, IL : University of Chicago Press .
+
+- Google Scholar
 
 - 72 Ratcliff W. C. Denison R. F. Borrello M. Travisano M. ( 2012 ). Experimental evolution of multicellularity . Proc. Natl. Acad. Sci. USA. 109 , 1595 – 1600 . 10.1073/pnas.1115323109 Pubmed Abstract CrossRef Google Scholar
 
+72
+
 Ratcliff W. C. Denison R. F. Borrello M. Travisano M. ( 2012 ). Experimental evolution of multicellularity . Proc. Natl. Acad. Sci. USA. 109 , 1595 – 1600 . 10.1073/pnas.1115323109
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 73 Rubenstein M. Cornejo A. Nagpal R. ( 2014 ). Programmable self-assembly in a thousand-robot swarm. Science 345 795 – 799 . 10.1126/science.1254295 Pubmed Abstract CrossRef Google Scholar
 
+73
+
 Rubenstein M. Cornejo A. Nagpal R. ( 2014 ). Programmable self-assembly in a thousand-robot swarm. Science 345 795 – 799 . 10.1126/science.1254295
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 74 Ryan P. Powers S. Watson R. ( 2016 ). Social niche construction and evolutionary transitions in individuality. Philos. Biol. 31 59 – 79 . 10.1007/s10539-015-9505-z Pubmed Abstract CrossRef Google Scholar
 
+74
+
 Ryan P. Powers S. Watson R. ( 2016 ). Social niche construction and evolutionary transitions in individuality. Philos. Biol. 31 59 – 79 . 10.1007/s10539-015-9505-z
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 75 Santos F. C. Pacheco J. M. Lenaerts T. ( 2006 ). Cooperation prevails when individuals adjust their social ties. PLoS Comput. Biol. 2 : e140 . 10.1371/journal.pcbi.0020140 Pubmed Abstract CrossRef Google Scholar
 
+75
+
 Santos F. C. Pacheco J. M. Lenaerts T. ( 2006 ). Cooperation prevails when individuals adjust their social ties. PLoS Comput. Biol. 2 : e140 . 10.1371/journal.pcbi.0020140
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 76 Shalizi C. R. ( 2009 ). Dynamics of Bayesian updating with dependent data and misspecified models. Electron. J. Stat. 3 1039 – 1074 . 10.1890/13-0187.1 Pubmed Abstract CrossRef Google Scholar
 
+76
+
 Shalizi C. R. ( 2009 ). Dynamics of Bayesian updating with dependent data and misspecified models. Electron. J. Stat. 3 1039 – 1074 . 10.1890/13-0187.1
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 77 Skinner B. F. ( 1981 ). Selection by consequences. Science 213 501 – 504 . 10.1126/science.7244649 Pubmed Abstract CrossRef Google Scholar
 
+77
+
 Skinner B. F. ( 1981 ). Selection by consequences. Science 213 501 – 504 . 10.1126/science.7244649
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 78 Simpson C. ( 2012 ). The evolutionary history of the division of labour . Proc. R. Soc. B 279 , 116 – 121 . 10.1098/rspb.2011.0766 Pubmed Abstract CrossRef Google Scholar
 
+78
+
 Simpson C. ( 2012 ). The evolutionary history of the division of labour . Proc. R. Soc. B 279 , 116 – 121 . 10.1098/rspb.2011.0766
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 79 Slavkov I. Carrillo-Zapata D. Carranza N. Diego X. Jansson F. Kaandorp J. et al ( 2018 ). Morphogenesis in robot swarms. Sci. Robot. 3 : eaau9178 . 10.1126/scirobotics.aau9178 Pubmed Abstract CrossRef Google Scholar
 
+79
+
 Slavkov I. Carrillo-Zapata D. Carranza N. Diego X. Jansson F. Kaandorp J. et al ( 2018 ). Morphogenesis in robot swarms. Sci. Robot. 3 : eaau9178 . 10.1126/scirobotics.aau9178
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 80 Stanley K. O. Miikkulainen R. ( 2002 ). Evolving neural networks through augmenting topologies. Evol. Comput. 10 99 – 127 . 10.1162/106365602320169811 Pubmed Abstract CrossRef Google Scholar
 
+80
+
 Stanley K. O. Miikkulainen R. ( 2002 ). Evolving neural networks through augmenting topologies. Evol. Comput. 10 99 – 127 . 10.1162/106365602320169811
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 81 Such F. P. Madhavan V. Conti E. Lehman J. Stanley K. O. Clune J. ( 2017 ). Deep neuroevolution: genetic algorithms are a competitive alternative for training deep neural networks for reinforcement learning. arXiv [Preprint]. arXiv:1712.06567 Google Scholar
 
+81
+
 Such F. P. Madhavan V. Conti E. Lehman J. Stanley K. O. Clune J. ( 2017 ). Deep neuroevolution: genetic algorithms are a competitive alternative for training deep neural networks for reinforcement learning. arXiv [Preprint]. arXiv:1712.06567
+
+- Google Scholar
 
 - 82 Szathmary E. ( 2015 ). Toward major evolutionary transitions theory 2.0. Proc. Natl. Acad. Sci. U.S.A. 112 10104 – 10111 . 10.1073/pnas.1421398112 Pubmed Abstract CrossRef Google Scholar
 
+82
+
 Szathmary E. ( 2015 ). Toward major evolutionary transitions theory 2.0. Proc. Natl. Acad. Sci. U.S.A. 112 10104 – 10111 . 10.1073/pnas.1421398112
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 83 Tank D. W. Hopfield J. J. ( 1987a ). Collective computation in neuronlike circuits. Sci. Am. 257 104 – 114 . 10.1038/scientificamerican1287-104 Pubmed Abstract CrossRef Google Scholar
 
+83
+
 Tank D. W. Hopfield J. J. ( 1987a ). Collective computation in neuronlike circuits. Sci. Am. 257 104 – 114 . 10.1038/scientificamerican1287-104
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 84 Tank D. W. Hopfield J. J. ( 1987b ). Neural computation by concentrating information in time. Proc. Natl. Acad. Sci. U.S.A. 84 1896 – 1900 . 10.1073/pnas.84.7.1896 Pubmed Abstract CrossRef Google Scholar
 
+84
+
 Tank D. W. Hopfield J. J. ( 1987b ). Neural computation by concentrating information in time. Proc. Natl. Acad. Sci. U.S.A. 84 1896 – 1900 . 10.1073/pnas.84.7.1896
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 85 Taylor C. Nowak M. A. ( 2007 ). Transforming the dilemma. Evolution 61 2281 – 2292 . 10.1111/j.1558-5646.2007.00196.x Pubmed Abstract CrossRef Google Scholar
 
+85
+
 Taylor C. Nowak M. A. ( 2007 ). Transforming the dilemma. Evolution 61 2281 – 2292 . 10.1111/j.1558-5646.2007.00196.x
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 86 Thies C. Watson R. A. ( 2021 ) Identifying causes of social evolution: contextual analysis, the price approach, and multilevel selection. Front. Ecol. Evol. 9 : 780508 . 10.3389/fevo.2021.780508 CrossRef Google Scholar
+
+86
 
 Thies C. Watson R. A. ( 2021 ) Identifying causes of social evolution: contextual analysis, the price approach, and multilevel selection. Front. Ecol. Evol. 9 : 780508 . 10.3389/fevo.2021.780508
 
 - CrossRef
 
+- Google Scholar
+
 - 87 Tudge S. Watson R. Brede M. ( 2013 ). “ Cooperation and the division of labour ,” in Paper Presented at the Artificial Life Conference Proceedings ( Cambridge, MA : MIT Press ), 13 . Google Scholar
+
+87
 
 Tudge S. Watson R. Brede M. ( 2013 ). “ Cooperation and the division of labour ,” in Paper Presented at the Artificial Life Conference Proceedings ( Cambridge, MA : MIT Press ), 13 .
 
+- Google Scholar
+
 - 88 Tudge S. J. Watson R. A. Brede M. ( 2016 ). Game theoretic treatments for the differentiation of functional roles in the transition to multicellularity. J. Theor. Biol. 395 161 – 173 . 10.1016/j.jtbi.2016.01.041 Pubmed Abstract CrossRef Google Scholar
+
+88
 
 Tudge S. J. Watson R. A. Brede M. ( 2016 ). Game theoretic treatments for the differentiation of functional roles in the transition to multicellularity. J. Theor. Biol. 395 161 – 173 . 10.1016/j.jtbi.2016.01.041
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 89 Uller T. Moczek A. P. Watson R. A. Brakefield P. M. Laland K. N. ( 2018 ). Developmental bias and evolution: a regulatory network perspective. Genetics 209 949 – 966 . 10.1534/genetics.118.300995 Pubmed Abstract CrossRef Google Scholar
 
+89
+
 Uller T. Moczek A. P. Watson R. A. Brakefield P. M. Laland K. N. ( 2018 ). Developmental bias and evolution: a regulatory network perspective. Genetics 209 949 – 966 . 10.1534/genetics.118.300995
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 90 Valiant L. ( 2013 ). Probably Approximately Correct: Nature’s Algorithms for Learning and Prospering in a Complex World. New York, NY : Basic Books . Google Scholar
 
+90
+
 Valiant L. ( 2013 ). Probably Approximately Correct: Nature’s Algorithms for Learning and Prospering in a Complex World. New York, NY : Basic Books .
+
+- Google Scholar
 
 - 91 Vanchurin V. Wolf Y. I. Katsnelson M. I. Koonin E. V. ( 2021 ). Towards a theory of evolution as multilevel learning. arXiv [Preprint] . arXiv:2110.14602 10.1073/pnas.2120037119 Pubmed Abstract CrossRef Google Scholar
 
+91
+
 Vanchurin V. Wolf Y. I. Katsnelson M. I. Koonin E. V. ( 2021 ). Towards a theory of evolution as multilevel learning. arXiv [Preprint] . arXiv:2110.14602 10.1073/pnas.2120037119
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 92 Veit W. ( 2021 ). Scaffolding natural selection . Biol. Theory 1 – 18 . 10.1007/s13752-021-00387-6 CrossRef Google Scholar
+
+92
 
 Veit W. ( 2021 ). Scaffolding natural selection . Biol. Theory 1 – 18 . 10.1007/s13752-021-00387-6
 
 - CrossRef
 
+- Google Scholar
+
 - 93 Wade M. J. ( 2016 ). Adaptation in Metapopulations. Chicago, IL : University of Chicago Press . Google Scholar
+
+93
 
 Wade M. J. ( 2016 ). Adaptation in Metapopulations. Chicago, IL : University of Chicago Press .
 
+- Google Scholar
+
 - 94 Wagner G. P. Laubichler M. D. ( 2004 ). Rupert Riedl and the re-synthesis of evolutionary and developmental biology: body plans and evolvability. J. Exp. Zool. B Mol. Dev. Evol. 302 92 – 102 . 10.1002/jez.b.20005 Pubmed Abstract CrossRef Google Scholar
+
+94
 
 Wagner G. P. Laubichler M. D. ( 2004 ). Rupert Riedl and the re-synthesis of evolutionary and developmental biology: body plans and evolvability. J. Exp. Zool. B Mol. Dev. Evol. 302 92 – 102 . 10.1002/jez.b.20005
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 95 Watson R. A. ( 2021 ). “ Evolvability ,” in Evolutionary Developmental Biology: A Reference Guide , eds Nuño de la Rosa L. Müller G. B. ( Cham : Springer ), 133 – 148 . Google Scholar
 
+95
+
 Watson R. A. ( 2021 ). “ Evolvability ,” in Evolutionary Developmental Biology: A Reference Guide , eds Nuño de la Rosa L. Müller G. B. ( Cham : Springer ), 133 – 148 .
+
+- Google Scholar
 
 - 96 Watson R. A. Buckley C. Mills R. ( 2009 ). The Effect of Hebbian Learning on Optimisation in Hopfield Networks. Southampton : ECS, University of Southampton . Google Scholar
 
+96
+
 Watson R. A. Buckley C. Mills R. ( 2009 ). The Effect of Hebbian Learning on Optimisation in Hopfield Networks. Southampton : ECS, University of Southampton .
+
+- Google Scholar
 
 - 97 Watson R. A. Buckley C. L. Mills R. Davies A. ( 2010 ). “ Associative memory in gene regulation networks ,” in Proceedings of the 12th International Conference on the Synthesis and Simulation of Living Systems (Artificial Life XII) , Odense . Google Scholar
 
+97
+
 Watson R. A. Buckley C. L. Mills R. Davies A. ( 2010 ). “ Associative memory in gene regulation networks ,” in Proceedings of the 12th International Conference on the Synthesis and Simulation of Living Systems (Artificial Life XII) , Odense .
 
+- Google Scholar
+
 - 98 Watson R. A. Buckley C. L. Mills R. ( 2011c ). Optimization in “self-modeling” complex adaptive systems. Complexity 16 17 – 26 . 10.1002/cplx.20346 CrossRef Google Scholar
+
+98
 
 Watson R. A. Buckley C. L. Mills R. ( 2011c ). Optimization in “self-modeling” complex adaptive systems. Complexity 16 17 – 26 . 10.1002/cplx.20346
 
 - CrossRef
 
+- Google Scholar
+
 - 99 Watson R. A. Mills R. Buckley C. ( 2011a ). Global adaptation in networks of selfish components: emergent associative memory at the system scale. Artif. Life 17 147 – 166 . 10.1162/artl_a_00029 Pubmed Abstract CrossRef Google Scholar
+
+99
 
 Watson R. A. Mills R. Buckley C. ( 2011a ). Global adaptation in networks of selfish components: emergent associative memory at the system scale. Artif. Life 17 147 – 166 . 10.1162/artl_a_00029
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 100 Watson R. A. Mills R. Buckley C. ( 2011b ). Transformations in the scale of behavior and the global optimization of constraints in adaptive networks. Adapt. Behav. 19 227 – 249 . 10.1186/s12868-016-0283-6 Pubmed Abstract CrossRef Google Scholar
 
+100
+
 Watson R. A. Mills R. Buckley C. ( 2011b ). Transformations in the scale of behavior and the global optimization of constraints in adaptive networks. Adapt. Behav. 19 227 – 249 . 10.1186/s12868-016-0283-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 101 Watson R. A. Palmius N. Mills R. Powers S. Penn A. ( 2011d ). “ Can selfish symbioses effect higher-level selection? ,” in Advances in Artificial Life. Darwin Meets von Neumann , eds Kampis G. Karsai I. Szathmáry E. ( Berlin : Springer ), 27 – 36 . Google Scholar
 
+101
+
 Watson R. A. Palmius N. Mills R. Powers S. Penn A. ( 2011d ). “ Can selfish symbioses effect higher-level selection? ,” in Advances in Artificial Life. Darwin Meets von Neumann , eds Kampis G. Karsai I. Szathmáry E. ( Berlin : Springer ), 27 – 36 .
+
+- Google Scholar
 
 - 102 Watson R. A. Mills R. Buckley C. Kouvaris K. Jackson A. Powers S. T. et al ( 2016 ). Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions. Evol. Biol. 43 553 – 581 . 10.1007/s11692-015-9358-z Pubmed Abstract CrossRef Google Scholar
 
+102
+
 Watson R. A. Mills R. Buckley C. Kouvaris K. Jackson A. Powers S. T. et al ( 2016 ). Evolutionary connectionism: algorithmic principles underlying the evolution of biological organisation in evo-devo, evo-eco and evolutionary transitions. Evol. Biol. 43 553 – 581 . 10.1007/s11692-015-9358-z
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 103 Watson R. A. Szathmary E. ( 2016 ). How can evolution learn? Trends Ecol. Evol. 31 147 – 157 . 10.1016/j.tree.2015.11.009 Pubmed Abstract CrossRef Google Scholar
 
+103
+
 Watson R. A. Szathmary E. ( 2016 ). How can evolution learn? Trends Ecol. Evol. 31 147 – 157 . 10.1016/j.tree.2015.11.009
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 104 Watson R. A. Thies C. ( 2019 ). “ Are developmental plasticity, niche construction, and extended inheritance necessary for evolution by natural selection? The role of active phenotypes in the minimal criteria for Darwinian individuality ,” in Evolutionary Causation: Biological and Philosophical Reflections , eds Uller T. Laland K. N. ( Cambridge, MA : MIT Press ), 197 – 226 . Google Scholar
 
+104
+
 Watson R. A. Thies C. ( 2019 ). “ Are developmental plasticity, niche construction, and extended inheritance necessary for evolution by natural selection? The role of active phenotypes in the minimal criteria for Darwinian individuality ,” in Evolutionary Causation: Biological and Philosophical Reflections , eds Uller T. Laland K. N. ( Cambridge, MA : MIT Press ), 197 – 226 .
+
+- Google Scholar
 
 - 105 Watson R. A. Wagner G. P. Pavlicev M. Weinreich D. M. Mills R. ( 2014 ). The evolution of phenotypic correlations and ‘developmental memory. Evolution 68 1124 – 1138 . 10.1111/evo.12337 Pubmed Abstract CrossRef Google Scholar
 
+105
+
 Watson R. A. Wagner G. P. Pavlicev M. Weinreich D. M. Mills R. ( 2014 ). The evolution of phenotypic correlations and ‘developmental memory. Evolution 68 1124 – 1138 . 10.1111/evo.12337
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 106 Weinreich D. M. Watson R. A. Chao L. ( 2005 ). Perspective: sign epistasis and genetic costraint on evolutionary trajectories. Evolution 59 1165 – 1174 . Pubmed Abstract Google Scholar
 
+106
+
 Weinreich D. M. Watson R. A. Chao L. ( 2005 ). Perspective: sign epistasis and genetic costraint on evolutionary trajectories. Evolution 59 1165 – 1174 .
+
+- Pubmed Abstract
+
+- Google Scholar
 
 - 107 West S. A. Fisher R. M. Gardner A. Kiers E. T. ( 2015 ). Major evolutionary transitions in individuality. Proc. Natl. Acad. Sci. U.S.A. 112 10112 – 10119 . 10.1073/pnas.1421402112 Pubmed Abstract CrossRef Google Scholar
 
+107
+
 West S. A. Fisher R. M. Gardner A. Kiers E. T. ( 2015 ). Major evolutionary transitions in individuality. Proc. Natl. Acad. Sci. U.S.A. 112 10112 – 10119 . 10.1073/pnas.1421402112
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 108 Wilson D. S. ( 1975 ). A theory of group selection. Proc. Natl. Acad. Sci. U.S.A. 72 143 – 146 . Google Scholar
 
+108
+
 Wilson D. S. ( 1975 ). A theory of group selection. Proc. Natl. Acad. Sci. U.S.A. 72 143 – 146 .
+
+- Google Scholar
 
 - 109 Wilson D. S. ( 1997 ). Altruism and organism: disentangling the themes of multilevel selection theory. Am. Nat. 150 S122 – S134 . 10.1086/286053 Pubmed Abstract CrossRef Google Scholar
 
+109
+
 Wilson D. S. ( 1997 ). Altruism and organism: disentangling the themes of multilevel selection theory. Am. Nat. 150 S122 – S134 . 10.1086/286053
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 110 Wilson E. O. ( 2013 ). The Social Conquest of Earth. New York, NY : Liveright Publishing Corp . Google Scholar
+
+110
 
 Wilson E. O. ( 2013 ). The Social Conquest of Earth. New York, NY : Liveright Publishing Corp .
 
+- Google Scholar
+
 - 111 Wimsatt W. C. ( 1980 ). “ The units of selection and the structure of the multi-level genome ,” in Paper Presented at the PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association (Chicago, IL : University of Chicago Press). Google Scholar
 
+111
+
 Wimsatt W. C. ( 1980 ). “ The units of selection and the structure of the multi-level genome ,” in Paper Presented at the PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association (Chicago, IL : University of Chicago Press).
+
+- Google Scholar
 
 ## Summary
 
@@ -1054,79 +1627,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Smith_and_Szathmary_1997" text="Smith and Szathmary, 1997"}}
-- {{cite key="Michod_2000" text="Michod, 2000"}}
-- {{cite key="Okasha_2006" text="Okasha, 2006"}}
-- {{cite key="Godfrey_Smith_2009" text="Godfrey-Smith, 2009"}}
-- {{cite key="Szathmary_2015" text="Szathmary, 2015"}}
-- {{cite key="West_et_al__2015" text="West et al., 2015"}}
-- {{cite key="Margulis_and_Fester_1991" text="Margulis and Fester, 1991"}}
-- {{cite key="Buss_2014" text="Buss, 2014"}}
-- {{cite key="Black_et_al__2020" text="Black et al., 2020"}}
-- {{cite key="Veit_2021" text="Veit, 2021"}}
-- {{cite key="Griesemer_2005" text="Griesemer, 2005"}}
-- {{cite key="Clarke_2016" text="Clarke, 2016"}}
-- {{cite key="Manicka_and_Levin_2019a" text="Manicka and Levin, 2019a"}}
-- {{cite key="Lyon_et_al__2021a" text="Lyon et al., 2021a"}}
-- {{cite key="Watson_et_al__2016" text="Watson et al., 2016"}}
-- {{cite key="Skinner_1981" text="Skinner, 1981"}}
-- {{cite key="Watson_and_Szathmary_2016" text="Watson and Szathmary, 2016"}}
-- {{cite key="Frank_2009" text="Frank, 2009"}}
-- {{cite key="Harper_2009" text="Harper, 2009"}}
-- {{cite key="Shalizi_2009" text="Shalizi, 2009"}}
-- {{cite key="Valiant_2013" text="Valiant, 2013"}}
-- {{cite key="Chastain_et_al__2014" text="Chastain et al., 2014"}}
-- {{cite key="LeCun_et_al__2015" text="LeCun et al., 2015"}}
-- {{cite key="Vanchurin_et_al__2021" text="Vanchurin et al., 2021"}}
-- {{cite key="Birch_2017" text="Birch, 2017"}}
-- {{cite key="Grossberg_1978" text="Grossberg, 1978"}}
-- {{cite key="Levin_2019" text="Levin, 2019"}}
-- {{cite key="Levin_et_al__2019" text="Levin et al., 2019"}}
-- {{cite key="Bechtel_and_Bich_2021" text="Bechtel and Bich, 2021"}}
-- {{cite key="Wilson_1975" text="Wilson, 1975"}}
-- {{cite key="Wade_2016" text="Wade, 2016"}}
-- {{cite key="Powers_and_Watson_2011" text="Powers and Watson, 2011"}}
-- {{cite key="Ryan_et_al__2016" text="Ryan et al., 2016"}}
-- {{cite key="Watson_and_Thies_2019" text="Watson and Thies, 2019"}}
-- {{cite key="Bourrat_2021b" text="Bourrat, 2021b"}}
-- {{cite key="Okasha_2021" text="Okasha, 2021"}}
-- {{cite key="Taylor_and_Nowak_2007" text="Taylor and Nowak, 2007"}}
-- {{cite key="Jackson_and_Watson_2013" text="Jackson and Watson, 2013"}}
-- {{cite key="Powers_et_al__2009" text="Powers et al., 2009"}}
-- {{cite key="Powers_et_al__2011" text="Powers et al., 2011"}}
-- {{cite key="Santos_et_al__2006" text="Santos et al., 2006"}}
-- {{cite key="Wilson_1997" text="Wilson, 1997"}}
-- {{cite key="Gorman_et_al__2008" text="Gorman et al., 2008"}}
-- {{cite key="Bourrat_2021a" text="Bourrat, 2021a"}}
-- {{cite key="Clarke_2014" text="Clarke, 2014"}}
-- {{cite key="Lewontin_1970" text="Lewontin, 1970"}}
-- {{cite key="Corning_and_Szathmary_2015" text="Corning and Szathmary, 2015"}}
-- {{cite key="Weinreich_et_al__2005" text="Weinreich et al., 2005"}}
-- {{cite key="Hofbauer_and_Sigmund_1988" text="Hofbauer and Sigmund, 1988"}}
-- {{cite key="Ispolatov_et_al__2012" text="Ispolatov et al., 2012"}}
-- {{cite key="Tudge_et_al__2013" text="Tudge et al., 2013"}}
-- {{cite key="Hayek_1980" text="Hayek, 1980"}}
-- {{cite key="Bonner_2003" text="Bonner, 2003"}}
-- {{cite key="Kirk_2005" text="Kirk, 2005"}}
-- {{cite key="Ratcliff_et_al__2012" text="Ratcliff et al., 2012"}}
-- {{cite key="Simpson_2012" text="Simpson, 2012"}}
-- {{cite key="Wilson_2013" text="Wilson, 2013"}}
-- {{cite key="Queller_1997" text="Queller, 1997"}}
-- {{cite key="Clarke_2010" text="Clarke, 2010"}}
-- {{cite key="Lobo_et_al__2012" text="Lobo et al., 2012"}}
-- {{cite key="Deisboeck_and_Couzin_2009" text="Deisboeck and Couzin, 2009"}}
-- {{cite key="Doursat_et_al__2013" text="Doursat et al., 2013"}}
-- {{cite key="Rubenstein_et_al__2014" text="Rubenstein et al., 2014"}}
-- {{cite key="Friston_et_al__2015" text="Friston et al., 2015"}}
-- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-- {{cite key="Slavkov_et_al__2018" text="Slavkov et al., 2018"}}
-- {{cite key="Pezzulo_et_al__2021" text="Pezzulo et al., 2021"}}
-- {{cite key="Levin_2021a" text="Levin, 2021a"}}
-- {{cite key="Blackiston_et_al__2021" text="Blackiston et al., 2021"}}
-- {{cite key="Levin_and_Dennett_2020" text="Levin and Dennett, 2020"}}
-- {{cite key="Levin_et_al__2021" text="Levin et al., 2021"}}
-- {{cite key="Brun_Usan_et_al__2020" text="Brun-Usan et al., 2020"}}
-- {{cite key="Watson_et_al__2014" text="Watson et al., 2014"}}

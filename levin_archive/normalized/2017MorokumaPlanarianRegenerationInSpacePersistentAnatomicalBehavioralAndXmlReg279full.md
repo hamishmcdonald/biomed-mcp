@@ -3,10 +3,11 @@ title: "Planarian regeneration in space: Persistent anatomical, behavioral, and 
 year: "2017"
 doi: "10.1002/reg2.79/full"
 source_format: "xml"
-source_path: "levin_archive\papers\2017MorokumaPlanarianRegenerationInSpacePersistentAnatomicalBehavi.xml"
+source_path: "levin_archive/papers/2017MorokumaPlanarianRegenerationInSpacePersistentAnatomicalBehavi.xml"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Planarian regeneration in space: Persistent anatomical, behavioral, and bacteriological changes induced by space travel
 
 ## Abstract
@@ -97,6 +98,8 @@ Our experiments illustrate a template for regeneration experiments in space, pil
 
 ## MATERIALS AND METHODS
 
+4
+
 ## Animals
 
 4.1A clonal planarian flatworm stain of *D. japonica*, cultured at 20˚C in commercial Poland Spring water (Poland, ME, U.S.A.) in the dark, was used.
@@ -167,191 +170,177 @@ Ten randomly chosen worms from each group were homogenized in 400 μL of phospha
 
 Figure S1. Temperature profile for planaria during the SpX‐5 mission. The timing of critical events is also listed below the plot.
 
+Click here for additional data file.
+
 Figure S2. Total ion chromatograms for Earth‐only (red) and space‐exposed (blue) worms. (A) The LC‐MS was run in positive ion mode. (B) The LC‐MS was run in negative ion mode.
+
+Click here for additional data file.
 
 Supplemental Figure 3. Worm colony growth before and after being in space. The number of worms before and after one month in a sealed tube, either while traveling to space and back (circles + dotted lines), or left on Earth (triangles + solid lines), together with number of worms after additional two months on Earth (same starting sample N = same color). Worm colonies which have traveled to space, all have shown slightly reduced rate in colony size growth, compared to their Earth counterparts. (See Supplemental Table 2.) Note that the colony from 10 whole worms left of Earth did not survive the duration of the additional two months on Earth for an unknown reason.
 
+Click here for additional data file.
+
 Supplemental Data: Protein sequence alignments for the proteins identified in Supplemental Table 1
+
+Click here for additional data file.
 
 Table S1: Proteins identified using mass spectrometry that were present in the space‐exposed worm water sample but not in the Earth‐only worm water sample
 
+Click here for additional data file.
+
 Supplemental Table 2: Worm colony growth after space mission.
+
+Click here for additional data file.
 
 Video S1. Control worms transferred into fresh water, after spending a month in a sealed tube on Earth. Note that after being gathered and placed in the middle of a Petri dish, the worms immediately extend and begin to move and spread out, avoiding the bright light from above, similarly to normal worms.
 
+Click here for additional data file.
+
 Video S2. Worms after spending a month in a sealed tube in space, transferred into fresh water. Note that after being gathered and placed in the middle of a Petri dish, the worms will stay in a ventrally curled position as in a state of shock, and will not extend nor begin to move for an extended period of time, notwithstanding the presence of a bright light from above.
+
+Click here for additional data file.
 
 ## Bibliography
 
-- {{cite key="reg279-bib-0111" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="Reddien et al., 2004"}}
-- {{cite key="reg279-bib-0117" doi="10.1016/s0959-437x(03)00082-0" pmid="12888018" text="Sanchez Alvarado, 2003"}}
-- {{cite key="reg279-bib-0121" pmid="25898529" text="Sheiman et al., 2015"}}
-- {{cite key="reg279-bib-0059" doi="10.1242/dev.123612" pmid="26525673" text="Hill et al., 2015"}}
-- {{cite key="reg279-bib-0091" text="Morgan, 1898"}}
-- {{cite key="reg279-bib-0102" text="Pagán, 2014"}}
-- {{cite key="reg279-bib-0120" doi="10.1017/s031716710003537x" pmid="4084864" text="Sarnat et al., 1985"}}
-- {{cite key="reg279-bib-0031" doi="10.1016/j.neures.2008.04.005" pmid="18499291" text="Cebria, 2008"}}
-- {{cite key="reg279-bib-0005" doi="10.1016/j.neuroscience.2008.11.011" pmid="19063945" text="Aoki et al., 2009"}}
-- {{cite key="reg279-bib-0037" doi="10.1080/00223980.1964.9916729" pmid="14163619" text="Corning, 1964"}}
-- {{cite key="reg279-bib-0063" doi="10.1186/s40851-014-0010-z" pmid="26605052" text="Inoue et al., 2015"}}
-- {{cite key="reg279-bib-0007" doi="10.1242/jeb.201.9.1263" pmid="9547303" text="Asano et al., 1998"}}
-- {{cite key="reg279-bib-0025" text="Brown, 1962a"}}
-- {{cite key="reg279-bib-0026" doi="10.1038/209533b0" pmid="5919597" text="Jr. Brown, 1966"}}
-- {{cite key="reg279-bib-0024" doi="10.1038/202469a0" pmid="14167828" text="Brown et al., 1964"}}
-- {{cite key="reg279-bib-0028" text="Brown et al., 1966"}}
-- {{cite key="reg279-bib-0030" doi="10.1007/BF00224579" pmid="4836487" text="Carpenter et al., 1974"}}
-- {{cite key="reg279-bib-0062" text="Hyman, 1951"}}
-- {{cite key="reg279-bib-0080" doi="10.1007/BF00337119" pmid="4881294" text="MacRae, 1967"}}
-- {{cite key="reg279-bib-0016" doi="10.1037/h0044394" pmid="13868584" text="Best et al., 1962"}}
-- {{cite key="reg279-bib-0038" doi="10.1038/2191227a0" pmid="5677412" text="Corning et al., 1968"}}
-- {{cite key="reg279-bib-0083" text="McConnell, 1965"}}
-- {{cite key="reg279-bib-0136" text="Wells et al., 1967"}}
-- {{cite key="reg279-bib-0048" doi="10.1242/dmm.006692" pmid="21135057" text="Gentile et al., 2011"}}
-- {{cite key="reg279-bib-0056" doi="10.1126/science.1150029" pmid="18063757" text="Gurley et al., 2008"}}
-- {{cite key="reg279-bib-0065" doi="10.1006/dbio.2001.0226" pmid="11319861" text="Kato et al., 2001"}}
-- {{cite key="reg279-bib-0070" doi="10.1111/j.1432-0436.1978.tb00965.x" pmid="680426" text="Lange et al., 1978"}}
-- {{cite key="reg279-bib-0089" doi="10.1016/j.ydbio.2007.08.019" pmid="17905225" text="Molina et al., 2007"}}
-- {{cite key="reg279-bib-0098" doi="10.1111/j.1440-169X.2007.00931.x" pmid="17501910" text="Orii et al., 2007"}}
-- {{cite key="reg279-bib-0101" doi="10.1002/reg2.56" pmid="27606065" text="Owlarn et al., 2016"}}
-- {{cite key="reg279-bib-0110" doi="10.1242/dev.007138" pmid="17942485" text="Reddien et al., 2007"}}
-- {{cite key="reg279-bib-0118" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez Alvarado et al., 2002"}}
-- {{cite key="reg279-bib-0108" doi="10.1016/j.ejphar.2008.02.018" pmid="18342307" text="Rawls et al., 2008a"}}
-- {{cite key="reg279-bib-0109" doi="10.1002/syn.20571" pmid="18792993" text="Rawls et al., 2008b"}}
-- {{cite key="reg279-bib-0115" doi="10.1016/j.ejphar.2008.01.012" pmid="18275955" text="Rowlands et al., 2008"}}
-- {{cite key="reg279-bib-0116" doi="10.1016/j.neulet.2008.04.086" pmid="18511196" text="Sacavage et al., 2008"}}
-- {{cite key="reg279-bib-0034" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="Chernet et al., 2013"}}
-- {{cite key="reg279-bib-0046" doi="10.1159/000093061" pmid="16804297" text="Funk et al., 2006"}}
-- {{cite key="reg279-bib-0045" doi="10.1016/j.proghi.2008.07.001" pmid="19167986" text="Funk et al., 2009"}}
-- {{cite key="reg279-bib-0001" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams, 2008"}}
-- {{cite key="reg279-bib-0002" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="Adams et al., 2013"}}
-- {{cite key="reg279-bib-0075" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin, 2014b"}}
-- {{cite key="reg279-bib-0079" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="Lobikin et al., 2012"}}
-- {{cite key="reg279-bib-0093" text="Mustard et al., 2014"}}
-- {{cite key="reg279-bib-0126" doi="10.1002/bies.20656" pmid="17935197" text="Stewart et al., 2007"}}
-- {{cite key="reg279-bib-0023" pmid="13480046" text="Bonaventure, 1957"}}
-- {{cite key="reg279-bib-0061" text="Hyman, 1932"}}
-- {{cite key="reg279-bib-0081" doi="10.1002/jcp.1030390203" pmid="14946235" text="Marsh et al., 1952"}}
-- {{cite key="reg279-bib-0011" doi="10.1016/j.bbamem.2015.02.024" pmid="25749155" text="Barghouth et al., 2015"}}
-- {{cite key="reg279-bib-0013" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}}
-- {{cite key="reg279-bib-0014" doi="10.1242/dev.086900" pmid="23250205" text="Beane et al., 2013"}}
-- {{cite key="reg279-bib-0043" doi="10.3390/ijms161126065" pmid="26610482" text="Emmons‐Bell et al., 2015"}}
-- {{cite key="reg279-bib-0017" doi="10.1155/2014/934038" pmid="25013812" text="Bizzarri et al., 2014"}}
-- {{cite key="reg279-bib-0042" text="Dubrov, 1978"}}
-- {{cite key="reg279-bib-0015" doi="10.1111/j.1749-6632.1971.tb13107.x" pmid="5288862" text="Beischer, 1971"}}
-- {{cite key="reg279-bib-0140" pmid="22624476" text="Zamoshchina et al., 2012"}}
-- {{cite key="reg279-bib-0119" text="Sandoze et al., 1995"}}
-- {{cite key="reg279-bib-0087" doi="10.1007/s11427-014-4644-z" pmid="24777382" text="Mo et al., 2014"}}
-- {{cite key="reg279-bib-0036" doi="10.1016/s0753-3322(01)90004-6" pmid="11774867" text="Cornelissen et al., 2001"}}
-- {{cite key="reg279-bib-0044" doi="10.1161/STROKEAHA.113.004577" pmid="24757102" text="Feigin et al., 2014"}}
-- {{cite key="reg279-bib-0049" doi="10.1002/bem.10173" pmid="14735558" text="Gmitrov et al., 2004"}}
-- {{cite key="reg279-bib-0127" pmid="16943895" text="Stoupel, 2006"}}
-- {{cite key="reg279-bib-0128" doi="10.1111/pace.12383" pmid="24645938" text="Stoupel et al., 2014"}}
-- {{cite key="reg279-bib-0010" doi="10.1016/s0273-1177(98)80014-8" pmid="11541400" text="Baevsky et al., 1998"}}
-- {{cite key="reg279-bib-0135" text="Wang et al., 2003"}}
-- {{cite key="reg279-bib-0137" text="Xiao et al., 2009"}}
-- {{cite key="reg279-bib-0142" doi="10.1016/j.neulet.2004.08.072" pmid="15519755" text="Zhang et al., 2004"}}
-- {{cite key="reg279-bib-0122" doi="10.1080/01616412.1987.11758590" pmid="2895898" text="Shibib et al., 1987"}}
-- {{cite key="reg279-bib-0058" text="Hays, 1971"}}
-- {{cite key="reg279-bib-0106" text="Plotnick, 1980"}}
-- {{cite key="reg279-bib-0057" text="Harrison et al., 1964"}}
-- {{cite key="reg279-bib-0027" text="Brown, 1962b"}}
-- {{cite key="reg279-bib-0067" doi="10.3109/15368378.2012.700291" pmid="23320498" text="Krylov et al., 2013"}}
-- {{cite key="reg279-bib-0068" text="Krylov et al., 2014"}}
-- {{cite key="reg279-bib-0141" pmid="12125279" text="Zaporozhan et al., 2002"}}
-- {{cite key="reg279-bib-0040" pmid="8759154" text="Dorofteiu et al., 1995"}}
-- {{cite key="reg279-bib-0134" doi="10.1016/j.bbrc.2008.08.156" pmid="18782559" text="Wang et al., 2008"}}
-- {{cite key="reg279-bib-0008" doi="10.1002/bem.2250120403" pmid="1930306" text="Asashima et al., 1991"}}
-- {{cite key="reg279-bib-0088" doi="10.1002/bem.20699" pmid="21853450" text="Mo et al., 2012"}}
-- {{cite key="reg279-bib-0018" text="Bizzarri et al., 2014"}}
-- {{cite key="reg279-bib-0039" doi="10.1387/ijdb.052077sc" pmid="16479487" text="Crawford‐Young, 2003"}}
-- {{cite key="reg279-bib-0132" text="Testa et al., 2014"}}
-- {{cite key="reg279-bib-0082" doi="10.1155/2014/652434" pmid="25215287" text="Masiello et al., 2014"}}
-- {{cite key="reg279-bib-0097" pmid="26591615" text="Ogneva, 2015"}}
-- {{cite key="reg279-bib-0041" doi="10.1016/s1569-2574(03)09005-1" pmid="14631631" text="Dournon, 2003"}}
-- {{cite key="reg279-bib-0050" doi="10.1007/BF02873330" pmid="12043748" text="Goldermann et al., 2001"}}
-- {{cite key="reg279-bib-0103" doi="10.1152/ajpcell.00222.2004" pmid="15689415" text="Pardo et al., 2005"}}
-- {{cite key="reg279-bib-0105" doi="10.1155/2014/470253" pmid="25276790" text="Pisanu et al., 2014"}}
-- {{cite key="reg279-bib-0090" doi="10.1002/jcb.20747" pmid="16365883" text="Monici et al., 2006"}}
-- {{cite key="reg279-bib-0020" doi="10.1016/j.scr.2014.05.005" pmid="25011075" text="Blaber et al., 2014b"}}
-- {{cite key="reg279-bib-0054" doi="10.1089/ten.teb.2013.0704" pmid="24597549" text="Grimm et al., 2014"}}
-- {{cite key="reg279-bib-0124" doi="10.1038/nnano.2010.23" pmid="20228788" text="Souza et al., 2010"}}
-- {{cite key="reg279-bib-0107" doi="10.1016/0022-5193(65)90097-4" pmid="5875248" text="Pollard, 1965"}}
-- {{cite key="reg279-bib-0060" doi="10.1128/MMBR.00016-09" pmid="20197502" text="Horneck et al., 2010"}}
-- {{cite key="reg279-bib-0066" doi="10.1128/AEM.04037-13" pmid="24487539" text="Kim et al., 2014"}}
-- {{cite key="reg279-bib-0114" doi="10.1007/s00253-009-2237-8" pmid="19847423" text="Rosenzweig et al., 2010"}}
-- {{cite key="reg279-bib-0078" pmid="15471227" text="Leys et al., 2004"}}
-- {{cite key="reg279-bib-0094" doi="10.1128/iai.68.6.3147-3152.2000" pmid="10816456" text="Nickerson et al., 2000"}}
-- {{cite key="reg279-bib-0095" doi="10.1016/s0167-7012(03)00018-6" pmid="12732416" text="Nickerson et al., 2003"}}
-- {{cite key="reg279-bib-0053" doi="10.1016/s0273-1177(02)00392-7" pmid="12528722" text="Grigoryan et al., 2002"}}
-- {{cite key="reg279-bib-0086" doi="10.1016/0273-1177(95)00641-q" pmid="11538623" text="Mitashov et al., 1996"}}
-- {{cite key="reg279-bib-0019" doi="10.1089/scd.2014.0408" pmid="25457968" text="Blaber et al., 2014a"}}
-- {{cite key="reg279-bib-0052" doi="10.1016/s0273-1177(98)80023-9" pmid="11541409" text="Grigoryan et al., 1998"}}
-- {{cite key="reg279-bib-0055" doi="10.1016/0273-1177(95)00640-z" pmid="11538622" text="Grinfeld et al., 1996"}}
-- {{cite key="reg279-bib-0003" doi="10.1155/2014/679672" pmid="25309918" text="Adell et al., 2014"}}
-- {{cite key="reg279-bib-0051" doi="10.1134/s0012496608040078" pmid="18841805" text="Gorgiladze, 2008"}}
-- {{cite key="reg279-bib-0074" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin, 2014a"}}
-- {{cite key="reg279-bib-0100" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}}
-- {{cite key="reg279-bib-0084" text="Mcwhinnie, 1955"}}
-- {{cite key="reg279-bib-0085" text="Mcwhinnie et al., 1957"}}
-- {{cite key="reg279-bib-0112" text="Richard et al., 2012"}}
-- {{cite key="reg279-bib-0032" doi="10.1371/journal.ppat.1003942" pmid="24586156" text="Chan et al., 2014"}}
-- {{cite key="reg279-bib-0143" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" text="Zhang et al., 2011"}}
-- {{cite key="reg279-bib-0012" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates, 2015"}}
-- {{cite key="reg279-bib-0073" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin, 2007"}}
-- {{cite key="reg279-bib-0077" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="Levin et al., 2012"}}
-- {{cite key="reg279-bib-0129" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}}
-- {{cite key="reg279-bib-0104" doi="10.1126/science.1149943" pmid="18063755" text="Petersen et al., 2007"}}
-- {{cite key="reg279-bib-0139" doi="10.1073/pnas.0907464106" pmid="20018728" text="Yazawa et al., 2009"}}
-- {{cite key="reg279-bib-0096" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}}
-- {{cite key="reg279-bib-0021" doi="10.1089/scd.2015.0218" pmid="26414276" text="Blaber et al., 2015"}}
-- {{cite key="reg279-bib-0099" doi="10.1242/dev.006635" pmid="17670787" text="Oviedo et al., 2007"}}
-- {{cite key="reg279-bib-0125" doi="10.1534/genetics.114.168815" pmid="25195067" text="Starich et al., 2014"}}
-- {{cite key="reg279-bib-0131" doi="10.1242/dev.129.10.2529" pmid="11973283" text="Tazuke et al., 2002"}}
-- {{cite key="reg279-bib-0133" doi="10.1046/j.1471-4159.2003.01571.x" pmid="12562510" text="Ulloth et al., 2003"}}
-- {{cite key="reg279-bib-0138" doi="10.1007/s11011-016-9935-6" pmid="27928692" text="Yan et al., 2016"}}
-- {{cite key="reg279-bib-0047" doi="10.1016/j.bcp.2014.08.009" pmid="25149102" text="Gao et al., 2014"}}
-- {{cite key="reg279-bib-0069" doi="10.1002/jcp.21463" pmid="18446788" text="Lambertucci et al., 2008"}}
-- {{cite key="reg279-bib-0064" doi="10.1042/BJ20151108" pmid="27026396" text="Jensen et al., 2016"}}
-- {{cite key="reg279-bib-0072" doi="10.1016/j.abb.2016.10.007" pmid="27746119" text="Legowska et al., 2016"}}
-- {{cite key="reg279-bib-0071" doi="10.1146/annurev-cellbio-101512-122333" pmid="23808845" text="Lee et al., 2013"}}
-- {{cite key="reg279-bib-0006" doi="10.7554/eLife.16793" pmid="27441386" text="Arnold et al., 2016"}}
-- {{cite key="reg279-bib-0092" doi="10.1136/bcr-2016-214486" pmid="27053540" text="Mukerji et al., 2016"}}
-- {{cite key="reg279-bib-0004" doi="10.1128/AEM.00010-15" pmid="25819964" text="Antwis et al., 2015"}}
-- {{cite key="reg279-bib-0035" doi="10.1111/mec.12771" pmid="24766707" text="Coon et al., 2014"}}
-- {{cite key="reg279-bib-0130" doi="10.1021/ac300698c" pmid="22533540" text="Tautenhahn et al., 2012"}}
-- {{cite key="reg279-bib-0033" doi="10.1016/j.dib.2016.11.022" pmid="27909700" text="Chan et al., 2016"}}
-- {{cite key="reg279-bib-0113" doi="10.1002/dvg.22872" pmid="26138588" text="Robb et al., 2015"}}
-- {{cite key="reg279-bib-0022" doi="10.1371/journal.pone.0014370" pmid="21179424" text="Blackiston et al., 2010"}}
-- {{cite key="reg279-bib-0123" doi="10.1242/jeb.087809" pmid="23821717" text="Shomrat et al., 2013"}}
-- {{cite key="reg279-bib-0009" text="Azuma et al., 1999"}}
-- {{cite key="reg279-bib-0029" doi="10.1085/jgp.51.2.237" pmid="5641637" text="Brown et al., 1968"}}
-- {{cite key="reg279-bib-0001" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}}
-- {{cite key="reg279-bib-0012" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}}
-- {{cite key="reg279-bib-0015" doi="10.1111/j.1749-6632.1971.tb13107.x" pmid="5288862" text="Beischer et al., 1971"}}
-- {{cite key="reg279-bib-0023" pmid="13480046" text="Bonaventure et al., 1957"}}
-- {{cite key="reg279-bib-0025" text="Brown et al., 1962a"}}
-- {{cite key="reg279-bib-0026" doi="10.1038/209533b0" pmid="5919597" text="Jr. et al., 1966"}}
-- {{cite key="reg279-bib-0027" text="Brown et al., 1962b"}}
-- {{cite key="reg279-bib-0031" doi="10.1016/j.neures.2008.04.005" pmid="18499291" text="Cebria et al., 2008"}}
-- {{cite key="reg279-bib-0037" doi="10.1080/00223980.1964.9916729" pmid="14163619" text="Corning et al., 1964"}}
-- {{cite key="reg279-bib-0039" doi="10.1387/ijdb.052077sc" pmid="16479487" text="Crawford‐Young et al., 2003"}}
-- {{cite key="reg279-bib-0041" doi="10.1016/s1569-2574(03)09005-1" pmid="14631631" text="Dournon et al., 2003"}}
-- {{cite key="reg279-bib-0042" text="Dubrov et al., 1978"}}
-- {{cite key="reg279-bib-0051" doi="10.1134/s0012496608040078" pmid="18841805" text="Gorgiladze et al., 2008"}}
-- {{cite key="reg279-bib-0058" text="Hays et al., 1971"}}
-- {{cite key="reg279-bib-0061" text="Hyman et al., 1932"}}
-- {{cite key="reg279-bib-0062" text="Hyman et al., 1951"}}
-- {{cite key="reg279-bib-0073" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007"}}
-- {{cite key="reg279-bib-0074" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014a"}}
-- {{cite key="reg279-bib-0075" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014b"}}
-- {{cite key="reg279-bib-0080" doi="10.1007/BF00337119" pmid="4881294" text="MacRae et al., 1967"}}
-- {{cite key="reg279-bib-0083" text="McConnell et al., 1965"}}
-- {{cite key="reg279-bib-0084" text="Mcwhinnie et al., 1955"}}
-- {{cite key="reg279-bib-0091" text="Morgan et al., 1898"}}
-- {{cite key="reg279-bib-0097" pmid="26591615" text="Ogneva et al., 2015"}}
-- {{cite key="reg279-bib-0102" text="Pagán et al., 2014"}}
-- {{cite key="reg279-bib-0106" text="Plotnick et al., 1980"}}
-- {{cite key="reg279-bib-0107" doi="10.1016/0022-5193(65)90097-4" pmid="5875248" text="Pollard et al., 1965"}}
-- {{cite key="reg279-bib-0117" doi="10.1016/s0959-437x(03)00082-0" pmid="12888018" text="Sanchez et al., 2003"}}
-- {{cite key="reg279-bib-0118" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez et al., 2002"}}
-- {{cite key="reg279-bib-0127" pmid="16943895" text="Stoupel et al., 2006"}}
+- {{cite key="reg279-bib-0001" doi="10.1089/ten.tea.2008.0080" pmid="18601591" text="Adams et al., 2008"}} Adams (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration Tissue Engineering
+- {{cite key="reg279-bib-0002" doi="10.1007/s00441-012-1329-4" pmid="22350846" text="Adams et al., 2013"}} Adams, Levin (2013). Endogenous voltage gradients as mediators of cell−cell communication: strategies for investigating bioelectrical signals during pattern formation Cell and Tissue Research
+- {{cite key="reg279-bib-0003" doi="10.1155/2014/679672" pmid="25309918" text="Adell et al., 2014"}} Adell, Salo, van Loon et al. (2014). Planarians sense simulated microgravity and hypergravity BioMed Research International
+- {{cite key="reg279-bib-0004" doi="10.1128/AEM.00010-15" pmid="25819964" text="Antwis et al., 2015"}} Antwis, Preziosi, Harrison et al. (2015). Amphibian symbiotic bacteria do not show a universal ability to inhibit growth of the global panzootic lineage of Batrachochytrium dendrobatidis Applied and Environmental Microbiology
+- {{cite key="reg279-bib-0005" doi="10.1016/j.neuroscience.2008.11.011" pmid="19063945" text="Aoki et al., 2009"}} Aoki, Wake, Sasaki et al. (2009). Recording and spectrum analysis of the planarian electroencephalogram Neuroscience
+- {{cite key="reg279-bib-0006" doi="10.7554/eLife.16793" pmid="27441386" text="Arnold et al., 2016"}} Arnold, Merryman, Harris‐Arnold (2016). Pathogenic shifts in endogenous microbiota impede tissue regeneration via distinct activation of TAK1/MKK/p38 eLife
+- {{cite key="reg279-bib-0007" doi="10.1242/jeb.201.9.1263" pmid="9547303" text="Asano et al., 1998"}} Asano, Nakamura, Ishida et al. (1998). Rhodopsin‐like proteins in planarian eye and auricle: detection and functional analysis Journal of Experimental Biology
+- {{cite key="reg279-bib-0008" doi="10.1002/bem.2250120403" pmid="1930306" text="Asashima et al., 1991"}} Asashima, Shimada, Pfeiffer (1991). Magnetic shielding induces early developmental abnormalities in the newt, Cynops pyrrhogaster Bioelectromagnetics
+- {{cite key="reg279-bib-0009" text="Azuma et al., 1999"}} Azuma, Iwasaki, Ohtsu (1999). Absorption spectra of planarian visual pigments and two states of the metarhodopsin intermediates Photochemistry and Photobiology
+- {{cite key="reg279-bib-0010" doi="10.1016/s0273-1177(98)80014-8" pmid="11541400" text="Baevsky et al., 1998"}} Baevsky, Petrov, Chernikova (1998). Regulation of autonomic nervous system in space and magnetic storms Advances in Space Research
+- {{cite key="reg279-bib-0011" doi="10.1016/j.bbamem.2015.02.024" pmid="25749155" text="Barghouth et al., 2015"}} Barghouth, Thiruvalluvan, Oviedo (2015). Bioelectrical regulation of cell cycle and the planarian model system Biochimica Et Biophysica Acta
+- {{cite key="reg279-bib-0012" doi="10.1146/annurev-cellbio-100814-125338" pmid="26566112" text="Bates et al., 2015"}} Bates (2015). Ion channels in development and cancer Annual Review of Cell and Developmental Biology
+- {{cite key="reg279-bib-0013" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A chemical genetics approach reveals H,K‐ATPase‐mediated membrane voltage is required for planarian head regeneration Chemistry & Biology
+- {{cite key="reg279-bib-0014" doi="10.1242/dev.086900" pmid="23250205" text="Beane et al., 2013"}} Beane, Morokuma, Lemire et al. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration Development
+- {{cite key="reg279-bib-0015" doi="10.1111/j.1749-6632.1971.tb13107.x" pmid="5288862" text="Beischer et al., 1971"}} Beischer (1971). The null magnetic field as reference for the study of geomagnetic directional effects in animals and man Annals of the New York Academy of Sciences
+- {{cite key="reg279-bib-0016" doi="10.1037/h0044394" pmid="13868584" text="Best et al., 1962"}} Best, Rubenstein (1962). Maze learning and associated behavior in Planaria Journal of Comparative and Physiological Psychology
+- {{cite key="reg279-bib-0017" doi="10.1155/2014/934038" pmid="25013812" text="Bizzarri et al., 2014"}} Bizzarri, Cucina (2014). Tumor and the microenvironment: a chance to reframe the paradigm of carcinogenesis BioMed Research International
+- {{cite key="reg279-bib-0018" text="Bizzarri et al., 2014"}} Bizzarri, Cucina, Palombo et al. (2014). Gravity sensing by cells: mechanisms and theoretical grounds Rendiconti Lincei
+- {{cite key="reg279-bib-0019" doi="10.1089/scd.2014.0408" pmid="25457968" text="Blaber et al., 2014a"}} Blaber, Sato, Almeida (2014a). Stem cell health and tissue regeneration in microgravity Stem Cells and Development
+- {{cite key="reg279-bib-0020" doi="10.1016/j.scr.2014.05.005" pmid="25011075" text="Blaber et al., 2014b"}} Blaber, Dvorochkin, Torres (2014b). Mechanical unloading of bone in microgravity reduces mesenchymal and hematopoietic stem cell‐mediated tissue regeneration Stem Cell Research
+- {{cite key="reg279-bib-0021" doi="10.1089/scd.2015.0218" pmid="26414276" text="Blaber et al., 2015"}} Blaber, Finkelstein, Dvorochkin (2015). Microgravity reduces the differentiation and regenerative potential of embryonic stem cells Stem Cells and Development
+- {{cite key="reg279-bib-0022" doi="10.1371/journal.pone.0014370" pmid="21179424" text="Blackiston et al., 2010"}} Blackiston, Shomrat, Nicolas et al. (2010). A second‐generation device for automated training and quantitative behavior analyses of molecularly‐tractable model organisms PLoS One
+- {{cite key="reg279-bib-0023" pmid="13480046" text="Bonaventure et al., 1957"}} Bonaventure (1957). Galvanotropisme de regenerats monstrueux de planaires—monstres bifides et heteromorphoses Comptes Rendus des Seances de la Societe de Biologie et de ses Filiales
+- {{cite key="reg279-bib-0024" doi="10.1038/202469a0" pmid="14167828" text="Brown et al., 1964"}} Brown, Park (1964). Seasonal variations in sign and strength of gamma‐taxis in planarians Nature
+- {{cite key="reg279-bib-0025" text="Brown et al., 1962a"}} Brown (1962a). Responses of the planarian, Dugesia, to very weak horizontal electrostatic fields Biol Bull
+- {{cite key="reg279-bib-0026" doi="10.1038/209533b0" pmid="5919597" text="Jr. et al., 1966"}} Jr. Brown (1966). Effects and after‐effects on planarians of reversals of the horizontal magnetic vector Nature
+- {{cite key="reg279-bib-0027" text="Brown et al., 1962b"}} Brown (1962b). Responses of the planarian, Dugesia, and the protozoan, Paramecium, to very weak horizontal magnetic fields Biol Bull
+- {{cite key="reg279-bib-0028" text="Brown et al., 1966"}} Brown, Dustman, Beck (1966). Experimental procedures that modify light response frequency of regenerated planaria Physiology & Behavior
+- {{cite key="reg279-bib-0029" doi="10.1085/jgp.51.2.237" pmid="5641637" text="Brown et al., 1968"}} Brown, Ogden (1968). The electrical response of the planarian ocellus Journal of General Physiology
+- {{cite key="reg279-bib-0030" doi="10.1007/BF00224579" pmid="4836487" text="Carpenter et al., 1974"}} Carpenter, Morita, Best (1974). Ultrastructure of the photoreceptor of the planarian Dugesia dorotocephala Cell and Tissue Research
+- {{cite key="reg279-bib-0031" doi="10.1016/j.neures.2008.04.005" pmid="18499291" text="Cebria et al., 2008"}} Cebria (2008). Organization of the nervous system in the model planarian Schmidtea mediterranea: an immunocytochemical study Neuroscience Research
+- {{cite key="reg279-bib-0032" doi="10.1371/journal.ppat.1003942" pmid="24586156" text="Chan et al., 2014"}} Chan, Agbedanu, Zamanian (2014). Death and axes’: unexpected Ca(2+) entry phenologs predict new anti‐schistosomal agents PLoS Pathogens
+- {{cite key="reg279-bib-0033" doi="10.1016/j.dib.2016.11.022" pmid="27909700" text="Chan et al., 2016"}} Chan, Zhang, Liu et al. (2016). Dataset for a Dugesia japonica de novo transcriptome assembly, utilized for defining the voltage‐gated like ion channel superfamily Data in Brief
+- {{cite key="reg279-bib-0034" doi="10.4172/2324-9110.S1-002" pmid="25525610" text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer Journal of Clinical and Experimental Oncology
+- {{cite key="reg279-bib-0035" doi="10.1111/mec.12771" pmid="24766707" text="Coon et al., 2014"}} Coon, Vogel, Brown et al. (2014). Mosquitoes rely on their gut microbiota for development Molecular Ecology
+- {{cite key="reg279-bib-0036" doi="10.1016/s0753-3322(01)90004-6" pmid="11774867" text="Cornelissen et al., 2001"}} Cornelissen, Engebretson, Johnson (2001). The week, inherited in neonatal human twins, found also in geomagnetic pulsations in isolated Antarctica Biomed Pharmacother
+- {{cite key="reg279-bib-0037" doi="10.1080/00223980.1964.9916729" pmid="14163619" text="Corning et al., 1964"}} Corning (1964). Evidence of right−left discrimination in planarians Journal of Psychology
+- {{cite key="reg279-bib-0038" doi="10.1038/2191227a0" pmid="5677412" text="Corning et al., 1968"}} Corning, Freed (1968). Planarian behaviour and biochemistry Nature
+- {{cite key="reg279-bib-0039" doi="10.1387/ijdb.052077sc" pmid="16479487" text="Crawford‐Young et al., 2003"}} Crawford‐Young (2003). Effects of microgravity on cell cytoskeleton and embryogenesis International Journal of Developmental Biology
+- {{cite key="reg279-bib-0040" pmid="8759154" text="Dorofteiu et al., 1995"}} Dorofteiu, Morariu, Marina et al. (1995). The effects of near null magnetic field upon the leucocyte response in rats Cytobios
+- {{cite key="reg279-bib-0041" doi="10.1016/s1569-2574(03)09005-1" pmid="14631631" text="Dournon et al., 2003"}} Dournon (2003). Developmental biology of urodele amphibians in microgravity conditions Advances in Space Biology and Medicine
+- {{cite key="reg279-bib-0042" text="Dubrov et al., 1978"}} Dubrov (1978).  The Geomagnetic Field and Life
+- {{cite key="reg279-bib-0043" doi="10.3390/ijms161126065" pmid="26610482" text="Emmons‐Bell et al., 2015"}} Emmons‐Bell, Durant, Hammelman (2015). Gap junctional blockade stochastically induces different species‐specific head anatomies in genetically wild‐type Girardia dorotocephala flatworms International Journal of Molecular Sciences
+- {{cite key="reg279-bib-0044" doi="10.1161/STROKEAHA.113.004577" pmid="24757102" text="Feigin et al., 2014"}} Feigin, Parmar, Barker‐Collo (2014). Geomagnetic storms can trigger stroke: evidence from 6 large population‐based studies in Europe and Australasia Stroke
+- {{cite key="reg279-bib-0045" doi="10.1016/j.proghi.2008.07.001" pmid="19167986" text="Funk et al., 2009"}} Funk, Monsees, Ozkucur (2009). Electromagnetic effects—from cell biology to medicine Progress in Histochemistry and Cytochemistry
+- {{cite key="reg279-bib-0046" doi="10.1159/000093061" pmid="16804297" text="Funk et al., 2006"}} Funk, Monsees (2006). Effects of electromagnetic fields on cells: physiological and therapeutical approaches and molecular mechanisms of interaction. A review Cells, tissues, organs
+- {{cite key="reg279-bib-0047" doi="10.1016/j.bcp.2014.08.009" pmid="25149102" text="Gao et al., 2014"}} Gao, Zhang, Liu (2014). Cyclooxygenase‐2‐dependent oxidative stress mediates palmitate‐induced impairment of endothelium‐dependent relaxations in mouse arteries Biochemical Pharmacology
+- {{cite key="reg279-bib-0048" doi="10.1242/dmm.006692" pmid="21135057" text="Gentile et al., 2011"}} Gentile, Cebria, Bartscherer (2011). The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration Disease Models & Mechanisms
+- {{cite key="reg279-bib-0049" doi="10.1002/bem.10173" pmid="14735558" text="Gmitrov et al., 2004"}} Gmitrov, Gmitrova (2004). Geomagnetic field effect on cardiovascular regulation Bioelectromagnetics
+- {{cite key="reg279-bib-0050" doi="10.1007/BF02873330" pmid="12043748" text="Goldermann et al., 2001"}} Goldermann, Hanke (2001). Ion channels are sensitive to gravity changes Microgravity Science and Technology
+- {{cite key="reg279-bib-0051" doi="10.1134/s0012496608040078" pmid="18841805" text="Gorgiladze et al., 2008"}} Gorgiladze (2008). Regenerative capacity of the planarian Girardia tigrina and the snail Helix lucorum exposed to microgravity during an orbital flight on board the International Space Station Doklady Biological Sciences
+- {{cite key="reg279-bib-0052" doi="10.1016/s0273-1177(98)80023-9" pmid="11541409" text="Grigoryan et al., 1998"}} Grigoryan, Anton, Mitashov (1998). Microgravity effects on neural retina regeneration in the newt Advances in Space Research : The Official Journal of the Committee on Space Research
+- {{cite key="reg279-bib-0053" doi="10.1016/s0273-1177(02)00392-7" pmid="12528722" text="Grigoryan et al., 2002"}} Grigoryan, Mitashov, Anton (2002). Urodelean amphibians in studies on microgravity: effects upon organ and tissue regeneration Advances in Space Research
+- {{cite key="reg279-bib-0054" doi="10.1089/ten.teb.2013.0704" pmid="24597549" text="Grimm et al., 2014"}} Grimm, Wehland, Pietsch (2014). Growing tissues in real and simulated microgravity: new methods for tissue engineering Tissue Engineering Part B: Reviews
+- {{cite key="reg279-bib-0055" doi="10.1016/0273-1177(95)00640-z" pmid="11538622" text="Grinfeld et al., 1996"}} Grinfeld, Foulquier, Mitashov et al. (1996). Amphibian tail regeneration in space: Effect on the pigmentation of the blastema Advances in Space Research
+- {{cite key="reg279-bib-0056" doi="10.1126/science.1150029" pmid="18063757" text="Gurley et al., 2008"}} Gurley, Rink, Alvarado (2008). β‐catenin defines head versus tail identity during planarian regeneration and homeostasis Science
+- {{cite key="reg279-bib-0057" text="Harrison et al., 1964"}} Harrison, Funnel (1964). Relationship of paleomagnetic reversals and micropaleontology in two late Caenozoic cores from the Pacific Ocean Nature
+- {{cite key="reg279-bib-0058" text="Hays et al., 1971"}} Hays (1971). Faunal extinctions and reversals of the Earth's magnetic field Geological Society of America Bulletin
+- {{cite key="reg279-bib-0059" doi="10.1242/dev.123612" pmid="26525673" text="Hill et al., 2015"}} Hill, Petersen (2015). Wnt/Notum spatial feedback inhibition controls neoblast differentiation to regulate reversible growth of the planarian brain Development
+- {{cite key="reg279-bib-0060" doi="10.1128/MMBR.00016-09" pmid="20197502" text="Horneck et al., 2010"}} Horneck, Klaus, Mancinelli (2010). Space microbiology Microbiology and Molecular Biology Reviews
+- {{cite key="reg279-bib-0061" text="Hyman et al., 1932"}} Hyman (1932). Studies on the correlation between metabolic gradients, electrical gradients, and galvanotaxis II: Galvanotaxis of the brown hydra and some non‐fissioning planarians Physiological Zoology
+- {{cite key="reg279-bib-0062" text="Hyman et al., 1951"}} Hyman (1951). The Invertebrates: Platyhelminthes and Rhynchocoela: The Acoelomate Bilateria (Volume 2)
+- {{cite key="reg279-bib-0063" doi="10.1186/s40851-014-0010-z" pmid="26605052" text="Inoue et al., 2015"}} Inoue, Hoshino, Yamashita et al. (2015). Planarian shows decision‐making behavior in response to multiple stimuli by integrative brain function Zoological Letters
+- {{cite key="reg279-bib-0064" doi="10.1042/BJ20151108" pmid="27026396" text="Jensen et al., 2016"}} Jensen, Handford (2016). New insights into the structure, assembly and biological roles of 10−12 nm connective tissue microfibrils from fibrillin‐1 studies The Biochemical Journal
+- {{cite key="reg279-bib-0065" doi="10.1006/dbio.2001.0226" pmid="11319861" text="Kato et al., 2001"}} Kato, Orii, Watanabe et al. (2001). Dorsal and ventral positional cues required for the onset of planarian regeneration may reside in differentiated cells Developmental Biology
+- {{cite key="reg279-bib-0066" doi="10.1128/AEM.04037-13" pmid="24487539" text="Kim et al., 2014"}} Kim, Matin, Rhee (2014). Microgravity alters the physiological characteristics of Escherichia coli O157: H7 ATCC 35150, ATCC 43889, and ATCC 43895 under different nutrient conditions Applied and Environmental Microbiology
+- {{cite key="reg279-bib-0067" doi="10.3109/15368378.2012.700291" pmid="23320498" text="Krylov et al., 2013"}} Krylov, Bolotovskaya, Osipova (2013). The response of European Daphnia magna Straus and Australian Daphnia carinata King to changes in geomagnetic field Electromagnetic Biology and Medicine
+- {{cite key="reg279-bib-0068" text="Krylov et al., 2014"}} Krylov, Zotov, Klain (2014). An experimental study of the biological effects of geomagnetic disturbances: the impact of a typical geomagnetic storm and its constituents on plants and animals Journal of Atmospheric and Solar‐Terrestrial Physics
+- {{cite key="reg279-bib-0069" doi="10.1002/jcp.21463" pmid="18446788" text="Lambertucci et al., 2008"}} Lambertucci, Hirabara, Silveira Ldos et al. (2008). Palmitate increases superoxide production through mitochondrial electron transport chain and NADPH oxidase activity in skeletal muscle cells Journal of Cellular Physiology
+- {{cite key="reg279-bib-0070" doi="10.1111/j.1432-0436.1978.tb00965.x" pmid="680426" text="Lange et al., 1978"}} Lange, Steele (1978). The mechanism of anterior−posterior polarity control in planarians Differentiation
+- {{cite key="reg279-bib-0071" doi="10.1146/annurev-cellbio-101512-122333" pmid="23808845" text="Lee et al., 2013"}} Lee, Brey (2013). How microbiomes influence metazoan development: insights from history and Drosophila modeling of gut−microbe interactions Annual Review of Cell and Developmental Biology
+- {{cite key="reg279-bib-0072" doi="10.1016/j.abb.2016.10.007" pmid="27746119" text="Legowska et al., 2016"}} Legowska, Hamon, Wojtysiak (2016). Development of the first internally‐quenched fluorescent substrates of human cathepsin C: the application in the enzyme detection in biological samples Archives of Biochemistry and Biophysics
+- {{cite key="reg279-bib-0073" doi="10.1016/j.tcb.2007.04.007" pmid="17498955" text="Levin et al., 2007"}} Levin (2007). Large‐scale biophysics: ion flows and regeneration Trends in Cell Biology
+- {{cite key="reg279-bib-0074" doi="10.1113/jphysiol.2014.271940" pmid="24882814" text="Levin et al., 2014a"}} Levin (2014a). Endogenous bioelectrical networks store non‐genetic patterning information during development and regeneration Journal of Physiology
+- {{cite key="reg279-bib-0075" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014b"}} Levin (2014b). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Molecular Biology of the Cell
+- {{cite key="reg279-bib-0077" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" text="Levin et al., 2012"}} Levin, Stevenson (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering Annual Review of Biomedical Engineering
+- {{cite key="reg279-bib-0078" pmid="15471227" text="Leys et al., 2004"}} Leys, Hendrickx, De Boever et al. (2004). Space flight effects on bacterial physiology Journal of Biological Regulators and Homeostatic Agents
+- {{cite key="reg279-bib-0079" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene‐induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo Physical Biology
+- {{cite key="reg279-bib-0080" doi="10.1007/BF00337119" pmid="4881294" text="MacRae et al., 1967"}} MacRae (1967). The fine structure of sensory receptor processes in the auricular epithelium of the planarian, Dugesia tigrina Zeitschrift für Zellforschung und mikroskopische Anatomie
+- {{cite key="reg279-bib-0081" doi="10.1002/jcp.1030390203" pmid="14946235" text="Marsh et al., 1952"}} Marsh, Beams (1952). Electrical control of morphogenesis in regenerating Dugesia tigrina. I. Relation of axial polarity to field strength Journal of Cellular and Comparative Physiology
+- {{cite key="reg279-bib-0082" doi="10.1155/2014/652434" pmid="25215287" text="Masiello et al., 2014"}} Masiello, Cucina, Proietti (2014). Phenotypic switch induced by simulated microgravity on MDA‐MB‐231 breast cancer cells BioMed Research International
+- {{cite key="reg279-bib-0083" text="McConnell et al., 1965"}} McConnell (1965).  A Manual of Psychological Experimentation on Planarians
+- {{cite key="reg279-bib-0084" text="Mcwhinnie et al., 1955"}} Mcwhinnie (1955). The effect of colchicine on reconstitutional development in Dugesia dorotocephala Biological Bulletin
+- {{cite key="reg279-bib-0085" text="Mcwhinnie et al., 1957"}} Mcwhinnie, Gleason (1957). Histological changes in regenerating pieces of Dugesia dorotocephala treated with colchicine Biological Bulletin
+- {{cite key="reg279-bib-0086" doi="10.1016/0273-1177(95)00641-q" pmid="11538623" text="Mitashov et al., 1996"}} Mitashov, Brushlinskaya, Grigoryan et al. (1996). Regeneration of organs and tissues in lower vertebrates during and after space flight Advances in Space Research : The Official Journal of the Committee on Space Research
+- {{cite key="reg279-bib-0087" doi="10.1007/s11427-014-4644-z" pmid="24777382" text="Mo et al., 2014"}} Mo, Liu, Bartlett et al. (2014). Transcriptome profile of human neuroblastoma cells in the hypomagnetic field Science China Life Sciences
+- {{cite key="reg279-bib-0088" doi="10.1002/bem.20699" pmid="21853450" text="Mo et al., 2012"}} Mo, Liu, Cooper et al. (2012). Altered development of Xenopus embryos in a hypogeomagnetic field Bioelectromagnetics
+- {{cite key="reg279-bib-0089" doi="10.1016/j.ydbio.2007.08.019" pmid="17905225" text="Molina et al., 2007"}} Molina, Saló, Cebrià (2007). The BMP pathway is essential for re‐specification and maintenance of the dorsoventral axis in regenerating and intact planarians Developmental Biology
+- {{cite key="reg279-bib-0090" doi="10.1002/jcb.20747" pmid="16365883" text="Monici et al., 2006"}} Monici, Fusi, Paglierani (2006). Modeled gravitational unloading triggers differentiation and apoptosis in preosteoclastic cells Journal of Cellular Biochemistry
+- {{cite key="reg279-bib-0091" text="Morgan et al., 1898"}} Morgan (1898). Experimental studies of the regeneration of Planaria maculata Arch Entwicklungsmech Org
+- {{cite key="reg279-bib-0092" doi="10.1136/bcr-2016-214486" pmid="27053540" text="Mukerji et al., 2016"}} Mukerji, Kakarala, Smith et al. (2016). Chryseobacterium indologenes: an emerging infection in the USA BMJ Case Reports
+- {{cite key="reg279-bib-0093" text="Mustard et al., 2014"}} Mustard, Levin (2014). Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics Soft Robotics
+- {{cite key="reg279-bib-0094" doi="10.1128/iai.68.6.3147-3152.2000" pmid="10816456" text="Nickerson et al., 2000"}} Nickerson, Ott, Mister et al. (2000). Microgravity as a novel environmental signal affecting Salmonella enterica serovar Typhimurium virulence Infection and Immunity
+- {{cite key="reg279-bib-0095" doi="10.1016/s0167-7012(03)00018-6" pmid="12732416" text="Nickerson et al., 2003"}} Nickerson, Ott, Wilson (2003). Low‐shear modeled microgravity: a global environmental regulatory signal affecting bacterial gene expression, physiology, and pathogenesis Journal of Microbiological Methods
+- {{cite key="reg279-bib-0096" doi="10.1016/j.ydbio.2005.09.002" pmid="16243308" text="Nogi et al., 2005"}} Nogi, Levin (2005). Characterization of innexin gene expression and functional roles of gap‐junctional communication in planarian regeneration Developmental Biology
+- {{cite key="reg279-bib-0097" pmid="26591615" text="Ogneva et al., 2015"}} Ogneva (2015). Early development under microgravity conditions Biophysics
+- {{cite key="reg279-bib-0098" doi="10.1111/j.1440-169X.2007.00931.x" pmid="17501910" text="Orii et al., 2007"}} Orii, Watanabe (2007). Bone morphogenetic protein is required for dorso‐ventral patterning in the planarian Dugesia japonica Development, Growth & Differentiation
+- {{cite key="reg279-bib-0099" doi="10.1242/dev.006635" pmid="17670787" text="Oviedo et al., 2007"}} Oviedo, Levin (2007). Smedinx‐11 is a planarian stem cell gap junction gene required for regeneration and homeostasis Development
+- {{cite key="reg279-bib-0100" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek (2010). Long‐range neural and gap junction protein‐mediated cues control polarity during planarian regeneration Developmental Biology
+- {{cite key="reg279-bib-0101" doi="10.1002/reg2.56" pmid="27606065" text="Owlarn et al., 2016"}} Owlarn, Bartscherer (2016). Go ahead, grow a head! A planarian's guide to anterior regeneration Regeneration (Oxf)
+- {{cite key="reg279-bib-0102" text="Pagán et al., 2014"}} Pagán (2014). The First Brain : the Neuroscience of Planarians
+- {{cite key="reg279-bib-0103" doi="10.1152/ajpcell.00222.2004" pmid="15689415" text="Pardo et al., 2005"}} Pardo, Patel, Sykes (2005). Simulated microgravity using the random positioning machine inhibits differentiation and alters gene expression profiles of 2T3 preosteoblasts American Journal of Physiology—Cell Physiology
+- {{cite key="reg279-bib-0104" doi="10.1126/science.1149943" pmid="18063755" text="Petersen et al., 2007"}} Petersen, Reddien (2007). Smed‐{beta}catenin‐1 is required for anteroposterior blastema polarity in planarian regeneration Science
+- {{cite key="reg279-bib-0105" doi="10.1155/2014/470253" pmid="25276790" text="Pisanu et al., 2014"}} Pisanu, Noto, De Vitis (2014). Lung cancer stem cell lose their stemness default state after exposure to microgravity BioMed Research International
+- {{cite key="reg279-bib-0106" text="Plotnick et al., 1980"}} Plotnick (1980). Relationship between biological extinctions and geomagnetic reversals Geology
+- {{cite key="reg279-bib-0107" doi="10.1016/0022-5193(65)90097-4" pmid="5875248" text="Pollard et al., 1965"}} Pollard (1965). Theoretical studies on living systems in the absence of mechanical stress Journal of Theoretical Biology
+- {{cite key="reg279-bib-0108" doi="10.1016/j.ejphar.2008.02.018" pmid="18342307" text="Rawls et al., 2008a"}} Rawls, Cavallo, Capasso et al. (2008a). The beta‐lactam antibiotic ceftriaxone inhibits physical dependence and abstinence‐induced withdrawal from cocaine, amphetamine, methamphetamine, and clorazepate in planarians European Journal of Pharmacology
+- {{cite key="reg279-bib-0109" doi="10.1002/syn.20571" pmid="18792993" text="Rawls et al., 2008b"}} Rawls, Gerber, Ding et al. (2008b). Agmatine: identification and inhibition of methamphetamine, kappa opioid, and cannabinoid withdrawal in planarians Synapse
+- {{cite key="reg279-bib-0110" doi="10.1242/dev.007138" pmid="17942485" text="Reddien et al., 2007"}} Reddien, Bermange, Kicza et al. (2007). BMP signaling regulates the dorsal planarian midline and is needed for asymmetric regeneration Development
+- {{cite key="reg279-bib-0111" doi="10.1146/annurev.cellbio.20.010403.095114" pmid="15473858" text="Reddien et al., 2004"}} Reddien, Sanchez Alvarado (2004). Fundamentals of planarian regeneration Annual Review of Cell and Developmental Biology
+- {{cite key="reg279-bib-0112" text="Richard et al., 2012"}} Richard, Henggeler, Ille (2012). A semi‐automated electrophysiology system for recording from xenopus oocytes under microgravity conditions Microgravity Science and Technology
+- {{cite key="reg279-bib-0113" doi="10.1002/dvg.22872" pmid="26138588" text="Robb et al., 2015"}} Robb, Gotting, Ross et al. (2015). SmedGD 2.0: the Schmidtea mediterranea genome database Genesis (New York, NY : 2000)
+- {{cite key="reg279-bib-0114" doi="10.1007/s00253-009-2237-8" pmid="19847423" text="Rosenzweig et al., 2010"}} Rosenzweig, Abogunde, Thomas (2010). Spaceflight and modeled microgravity effects on microbial growth and virulence Applied Microbiology and Biotechnology
+- {{cite key="reg279-bib-0115" doi="10.1016/j.ejphar.2008.01.012" pmid="18275955" text="Rowlands et al., 2008"}} Rowlands, Pagan (2008). Parthenolide prevents the expression of cocaine‐induced withdrawal behavior in planarians European Journal of Pharmacology
+- {{cite key="reg279-bib-0116" doi="10.1016/j.neulet.2008.04.086" pmid="18511196" text="Sacavage et al., 2008"}} Sacavage, Patel, Zielinski (2008). Withdrawal‐like behavior in planarians is dependent on drug exposure duration Neuroscience Letters
+- {{cite key="reg279-bib-0117" doi="10.1016/s0959-437x(03)00082-0" pmid="12888018" text="Sanchez et al., 2003"}} Sanchez Alvarado (2003). The freshwater planarian Schmidtea mediterranea: embryogenesis, stem cells and regeneration Current Opinion in Genetics & Development
+- {{cite key="reg279-bib-0118" doi="10.1242/dev.00167" pmid="12421706" text="Sánchez et al., 2002"}} Sánchez Alvarado, Newmark, Robb et al. (2002). The Schmidtea mediterranea database as a molecular resource for studying platyhelminthes, stem cells and regeneration Development
+- {{cite key="reg279-bib-0119" text="Sandoze et al., 1995"}} Sandoze, Svanidze, Didimova (1995). Effects of the action of a hypomagnetic field in the motor activity of ciliary apparatus of ependymal cells in vivo Radiotzionnaya Biologia Radioekologia
+- {{cite key="reg279-bib-0120" doi="10.1017/s031716710003537x" pmid="4084864" text="Sarnat et al., 1985"}} Sarnat, Netsky (1985). The brain of the planarian as the ancestor of the human brain Canadian Journal of Neurological Sciences
+- {{cite key="reg279-bib-0121" pmid="25898529" text="Sheiman et al., 2015"}} Sheiman, Kreshchenko (2015). Regeneration of planarians: experimental object The Russian Journal of Developmental Biology
+- {{cite key="reg279-bib-0122" doi="10.1080/01616412.1987.11758590" pmid="2895898" text="Shibib et al., 1987"}} Shibib, Brock, Gosztony (1987). The geomagnetic field: a factor in cellular interactions Neuroscience Research
+- {{cite key="reg279-bib-0123" doi="10.1242/jeb.087809" pmid="23821717" text="Shomrat et al., 2013"}} Shomrat, Levin (2013). An automated training paradigm reveals long‐term memory in planarians and its persistence through head regeneration The Journal of Experimental Biology
+- {{cite key="reg279-bib-0124" doi="10.1038/nnano.2010.23" pmid="20228788" text="Souza et al., 2010"}} Souza, Molina, Raphael (2010). Three‐dimensional tissue culture based on magnetic cell levitation Nature Nanotechnology
+- {{cite key="reg279-bib-0125" doi="10.1534/genetics.114.168815" pmid="25195067" text="Starich et al., 2014"}} Starich, Hall, Greenstein (2014). Two classes of gap junction channels mediate soma−germline interactions essential for germline proliferation and gametogenesis in Caenorhabditis elegans Genetics
+- {{cite key="reg279-bib-0126" doi="10.1002/bies.20656" pmid="17935197" text="Stewart et al., 2007"}} Stewart, Rojas‐Munoz, Izpisua Belmonte (2007). Bioelectricity and epimorphic regeneration Bioessays
+- {{cite key="reg279-bib-0127" pmid="16943895" text="Stoupel et al., 2006"}} Stoupel (2006). Cardiac arrhythmia and geomagnetic activity Indian Pacing and Electrophysiology Journal
+- {{cite key="reg279-bib-0128" doi="10.1111/pace.12383" pmid="24645938" text="Stoupel et al., 2014"}} Stoupel, Kusniec, Golovchiner et al. (2014). Association of time of occurrence of electrical heart storms with environmental physical activity Pacing and Clinical Electrophysiology
+- {{cite key="reg279-bib-0129" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Reviews and Reports
+- {{cite key="reg279-bib-0130" doi="10.1021/ac300698c" pmid="22533540" text="Tautenhahn et al., 2012"}} Tautenhahn, Patti, Rinehart et al. (2012). XCMS Online: a web‐based platform to process untargeted metabolomic data Analytical Chemistry
+- {{cite key="reg279-bib-0131" doi="10.1242/dev.129.10.2529" pmid="11973283" text="Tazuke et al., 2002"}} Tazuke, Schulz, Gilboa (2002). A germline‐specific gap junction protein required for survival of differentiating early germ cells Development
+- {{cite key="reg279-bib-0132" text="Testa et al., 2014"}} Testa, Palombo, Dinicola (2014). Fractal analysis of shape changes in murine osteoblasts cultured under simulated microgravity Rendiconti Lincei
+- {{cite key="reg279-bib-0133" doi="10.1046/j.1471-4159.2003.01571.x" pmid="12562510" text="Ulloth et al., 2003"}} Ulloth, Casiano, De Leon (2003). Palmitic and stearic fatty acids induce caspase‐dependent and ‐independent cell death in nerve growth factor differentiated PC12 cells Journal of Neurochemistry
+- {{cite key="reg279-bib-0134" doi="10.1016/j.bbrc.2008.08.156" pmid="18782559" text="Wang et al., 2008"}} Wang, Wang, Xiao et al. (2008). Tubulin assembly is disordered in a hypogeomagnetic field Biochemical and Biophysical Research Communications
+- {{cite key="reg279-bib-0135" text="Wang et al., 2003"}} Wang, Xu, Li et al. (2003). Long‐term memory was impaired in one‐trial passive avoidance task of day‐old chicks hatching from hypomagnetic field space Chinese Science Bulletin
+- {{cite key="reg279-bib-0136" text="Wells et al., 1967"}} Wells, Corning, Ratner (1967).  Chemistry of Learning
+- {{cite key="reg279-bib-0137" text="Xiao et al., 2009"}} Xiao, Wang, Xu et al. (2009). Chicks incubated in hypomagnetic field need more exogenous noradrenaline for memory consolidation Advances in Space Research
+- {{cite key="reg279-bib-0138" doi="10.1007/s11011-016-9935-6" pmid="27928692" text="Yan et al., 2016"}} Yan, Tang, Zhang et al. (2016). Palmitic acid triggers cell apoptosis in RGC‐5 retinal ganglion cells through the Akt/FoxO1 signaling pathway Metabolic Brain Disease
+- {{cite key="reg279-bib-0139" doi="10.1073/pnas.0907464106" pmid="20018728" text="Yazawa et al., 2009"}} Yazawa, Umesono, Hayashi et al. (2009). Planarian hedgehog/patched establishes anterior‐posterior polarity by regulating wnt signaling Proceedings of the National Academy of Sciences of the United States of America
+- {{cite key="reg279-bib-0140" pmid="22624476" text="Zamoshchina et al., 2012"}} Zamoshchina, Krivova, Khodanovich (2012). [Influence of simulated hypomagnetic environment in a far space flight on the rhythmic structure of rat's behavior] Aerospace and Environmental Medicine
+- {{cite key="reg279-bib-0141" pmid="12125279" text="Zaporozhan et al., 2002"}} Zaporozhan, Nasibullin, Hozhenko et al. (2002). [Effects of hypogeomagnetic fields on the structural‐functional activity of rat cerebral cortex] Fiziol Zh
+- {{cite key="reg279-bib-0142" doi="10.1016/j.neulet.2004.08.072" pmid="15519755" text="Zhang et al., 2004"}} Zhang, Lu, Xi (2004). Exposure to hypomagnetic field space for multiple generations causes amnesia in Drosophila melanogaster Neuroscience Letters
+- {{cite key="reg279-bib-0143" doi="10.1523/JNEUROSCI.3029-11.2011" pmid="22049441" text="Zhang et al., 2011"}} Zhang, Chan, Nogi et al. (2011). Opposing roles of voltage‐gated Ca2+ channels in neuronal control of regenerative patterning Journal of Neuroscience

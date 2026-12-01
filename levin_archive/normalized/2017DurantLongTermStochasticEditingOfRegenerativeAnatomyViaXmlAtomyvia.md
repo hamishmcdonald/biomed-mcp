@@ -3,7 +3,7 @@ title: "Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endo
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017DurantLongTermStochasticEditingOfRegenerativeAnatomyVia.xml"
+source_path: "levin_archive/papers/2017DurantLongTermStochasticEditingOfRegenerativeAnatomyVia.xml"
 quality: "ok"
 quality_reasons: ""
 ---

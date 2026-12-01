@@ -3,7 +3,7 @@ title: "The Cognitive Lens: a primer on conceptual tools for analysing informati
 year: "2019"
 doi: "10.1098/rstb.2018.0369"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019ManickaTheCognitiveLensAPrimerOnConceptualTools.md"
+source_path: "levin_archive/papers/2019ManickaTheCognitiveLensAPrimerOnConceptualTools.md"
 quality: "ok"
 quality_reasons: ""
 ---

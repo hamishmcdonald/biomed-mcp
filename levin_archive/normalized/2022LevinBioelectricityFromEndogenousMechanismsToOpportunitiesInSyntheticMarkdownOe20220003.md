@@ -3,7 +3,7 @@ title: "Bioelectricity: From Endogenous Mechanisms to Opportunities in Synthetic
 year: "2022"
 doi: "10.1089/bioe.2022.0003"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022LevinBioelectricityFromEndogenousMechanismsToOpportunitiesInSynth.md"
+source_path: "levin_archive/papers/2022LevinBioelectricityFromEndogenousMechanismsToOpportunitiesInSynth.md"
 quality: "ok"
 quality_reasons: ""
 ---

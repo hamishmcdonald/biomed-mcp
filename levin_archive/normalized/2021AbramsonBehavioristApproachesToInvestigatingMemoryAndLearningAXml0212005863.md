@@ -3,7 +3,7 @@ title: "Behaviorist approaches to investigating memory and learning: A primer fo
 year: "2021"
 doi: "10.1080/19420889.2021.2005863"
 source_format: "xml"
-source_path: "levin_archive\papers\2021AbramsonBehavioristApproachesToInvestigatingMemoryAndLearning.xml"
+source_path: "levin_archive/papers/2021AbramsonBehavioristApproachesToInvestigatingMemoryAndLearning.xml"
 quality: "ok"
 quality_reasons: ""
 ---

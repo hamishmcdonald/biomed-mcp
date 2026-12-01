@@ -1,0 +1,315 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ibra12077" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Ibrain</journal-id><journal-id journal-id-type="iso-abbrev">Ibrain</journal-id><journal-id journal-id-type="pmc-domain-id">4509</journal-id><journal-id journal-id-type="pmc-domain">ibrain</journal-id><journal-id journal-id-type="nlm-id">9918680988706676</journal-id><journal-id journal-id-type="publisher-id">IBRA</journal-id><journal-title-group><journal-title>Ibrain</journal-title></journal-title-group><issn pub-type="ppub">2313-1934</issn><issn pub-type="epub">2769-2795</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10529330</article-id><article-id pub-id-type="pmcid-ver">PMC10529330.1</article-id><article-id pub-id-type="pmcaid">10529330</article-id><article-id pub-id-type="pmcaiid">10529330</article-id><article-id pub-id-type="pmid">37786588</article-id><article-id pub-id-type="doi">10.1002/ibra.12077</article-id><article-id pub-id-type="publisher-id">IBRA12077</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Neuroscience of consciousness in the locked‐in syndrome: Prognostic and diagnostic review</article-title><alt-title alt-title-type="left-running-head">MACIEJEWICZ</alt-title></title-group><contrib-group><contrib id="ibra12077-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Maciejewicz</surname><given-names initials="B">Berenika</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-5218-7768</contrib-id><xref rid="ibra12077-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>office@drberenikamaciejewicz.com</email></address></contrib></contrib-group><aff id="ibra12077-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical Engineering</named-content>
+<institution>Einstein Medical Institute</institution>
+<city>North Palm Beach</city>
+<named-content content-type="country-part">Florida</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Berenika Maciejewicz, Department of Biomedical Engineering, Einstein Medical Institute, North Palm Beach, FL, USA.<break/>
+Email: <email>office@drberenikamaciejewicz.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>11</month><year>2022</year></pub-date><pub-date pub-type="collection"><season>Winter</season><year>2022</year></pub-date><volume>8</volume><issue seq="60">4</issue><issue-id pub-id-type="pmc-issue-id">446158</issue-id><issue-id pub-id-type="doi">10.1002/ibra.v8.4</issue-id><fpage>476</fpage><lpage>480</lpage><history>
+<date date-type="rev-recd"><day>20</day><month>10</month><year>2022</year></date>
+<date date-type="received"><day>04</day><month>9</month><year>2022</year></date>
+<date date-type="accepted"><day>24</day><month>10</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>07</day><month>11</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>02</day><month>10</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-10-19 13:25:15.047"><day>19</day><month>10</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Ibrain</italic> published by Affiliated Hospital of Zunyi Medical University (AHZMU) and Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="IBRA-8-476.pdf"><?pdf-name IBRA-8-476.pdf?><?pdf-size 1045766?><?pdf-md5 6236cd825f7181ebf52f90b57f76afc3?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:61ab/10529330/6236cd825f71/IBRA-8-476.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:IBRA-8-476.pdf"/><abstract><title>Abstract</title><p>The neurological illness known as a locked‐in syndrome is brought on by damage to the brainstem, usually as a consequence of a stroke. It is characterized by total paralysis with intact consciousness and cognitive capacity. The subjective experiences of people with locked‐in syndrome are poorly understood. Presently, there is no systematic evaluation developed to describe them. The most compelling resources come from individuals’ own words; however, only a small fraction of these accounts have been explored. When it comes to bioethics, locked‐in syndrome protocols are almost completely absent. Investigations on how people with this condition feel about their sense of continuity are of importance. Utilizing the locked‐in syndrome to pose questions on embodied cognition and levels of consciousness could serve as a lens through which to examine problems in the phenomenology of neuroparalysis and communication. Care and quality of patients’ lives might be improved by an effort to understand this condition better, and ontological questions like “what makes a person a person?,” “what makes a person appear in continuity?,” and “what are the dynamics of embodiment and intersubjectivity?” might be better explored through that lens. This article aims to explore some biomedical factors that contribute to locked‐in syndrome and offers some prognostic and diagnostic recommendations for this rare condition.</p></abstract><abstract abstract-type="graphical"><p>Locked‐in syndrome classification after acute brain injury. Patients are often initially in a come before gradually regaining consciousness. The motor recovery chart shows full recovery in 7% of the cases. No recovery comprises 21% of all cases.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="IBRA-8-476-g001.jpg"><?image-name IBRA-8-476-g001.jpg?><?image-size 7055?><?image-md5 d3a6bb089cbc5415775c2f781912fe03?><?image-image-server-status NEVER_LOAD?><?image-original-height 150?><?image-original-width 180?><?image-scaled-height 150?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/61ab/10529330/d3a6bb089cbc/IBRA-8-476-g001.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group><kwd id="ibra12077-kwd-0001">brain injury</kwd><kwd id="ibra12077-kwd-0002">cognition</kwd><kwd id="ibra12077-kwd-0003">disorders of consciousness</kwd><kwd id="ibra12077-kwd-0004">locked‐in syndrome</kwd><kwd id="ibra12077-kwd-0005">neuroscience of consciousness</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>None</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="0"/><page-count count="5"/><word-count count="3212"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>Winter 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.4 mode:remove_FC converted:26.09.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ibra12077-cit-0022">
+<string-name name-style="western">
+<surname>Maciejewicz</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Neuroscience of consciousness in the locked‐in syndrome: prognostic and diagnostic review</article-title>. <source>ibrain</source>. <year>2022</year>;<volume>8</volume>:<fpage>476</fpage>‐<lpage>480</lpage>. <pub-id pub-id-type="doi">10.1002/ibra.12077</pub-id>
+<pub-id pub-id-type="pmcid">PMC10529330</pub-id><pub-id pub-id-type="pmid">37786588</pub-id></mixed-citation>
+</p></notes></front><body><sec id="ibra12077-sec-0010"><label>1</label><title>INTRODUCTION</title><p>Locked‐in syndrome (LIS) happens in persons with bilateral ventral central nervous system injuries. One of the most common triggers of this condition is a stroke in the pontine region. Other common causes include encephalitis, brain tumors, malignant neoplasms, head trauma, and central forebrain myelinolysis.<xref rid="ibra12077-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> The patient is a quadriplegic due to injuries to both ventral pons corticospinal circuits. As a result of trauma to the corticobulbar tracts, a person loses the ability to express themselves verbally and via facial expressions. The syndrome is sometimes abbreviated as LIS and is very rare. Some of the patients who have LIS can have satisfying lives, can communicate with others through eye movements and externally provided tools, and in some unusual cases even find employment.<xref rid="ibra12077-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The syndrome causes the patient's voluntary muscles to become paralyzed, except for the muscles that control the vertical movement of the eyes.<xref rid="ibra12077-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> People who have LIS are awake, aware, and have their regular cognitive skills. This means that they can think and reason, but they are unable to talk, move, or express facial emotions. Although those who have LIS can hear, their main form of communication is often through the use of blinking, deliberate eye movements, or both.<xref rid="ibra12077-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> They also have the option of using a wide variety of assistive technologies in the course of their conversation. Injury to the pons, which is a portion of the brainstem, is what causes the LIS. People who suffer from the many forms of LIS tend to not feel pain, although this is not a given. Patients who experience the form of LIS described as incomplete could still experience pain and perhaps other physical sensations as well.<xref rid="ibra12077-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Due to the significant possibility of misdiagnosis and underreporting of cases, researchers have a difficult time gaining an accurate estimate of the yearly number of individuals affected. LIS as a condition poses key questions on cognition and levels of consciousness in the field of neuroscience. As such, it might serve as an important lens through which to investigate dilemmas in the areas of neuroparalysis, communication, and detection of levels of awareness in this disorder of consciousness.</p></sec><sec sec-type="methods" id="ibra12077-sec-0020"><label>2</label><title>METHODOLOGY</title><p>The primary type of information used in the investigation of LIS was qualitative data. Qualitative data was more useful for this research and evaluation than quantitative data that nearly does not exist in this still newly emerging subject of study. Patients with LIS may interact with researchers, so physicians can use a battery of diagnostic tools to look into the disease, determine what causes it, and rule out other neurological disorders. Examples of such examinations are computed tomography (CT) scans or magnetic resonance imaging (MRI): The effects of an MRI or a CT scan may reveal whether or not the pons or other brain regions have been damaged. Cerebral angiography is a diagnostic procedure used to find out the presence or absence of a blood clot in the brainstem or brain arteries. The electrical activity of a patient's brain may be measured using an electroencephalogram (EEG). It may help doctors tell whether a subject has LIS by gauging whether or not their brain activity and sleep–wake cycles are atypical.</p></sec><sec id="ibra12077-sec-0030"><label>3</label><title>RESEARCH</title><p>Individuals who suffer from LIS are deficient in certain neurotransmitters, which is the reason why they are unable to talk or move their limbs or facial muscles. As a result of the brainstem injuries that cause the LIS, the majority of affected individuals can communicate with the outside world via eye blinking and motions of the eye.<xref rid="ibra12077-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> There are three subtypes of LIS, all of which have the characteristic of inhibiting all movements apart from vertical eye blinking and movements. Additionally, some imperfect voluntary mobility may still be apparent in a patient, such as in the head or fingers. Patients of most LIS types, however, are rendered entirely motionless, sometimes including their eyes.<xref rid="ibra12077-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> As a result of advancements in central nervous system interface technology, patients who fall into this group are now able to manage their environment by using synthetic voice and eye‐controlled machine communication to command machines, browse the internet, and write.</p><p>In the first, classical form of this condition, although individuals are unable to blink, look up, and preserve all mental abilities, full immobility or a loss of muscle movement is one of the defining characteristics. Hearing is also preserved. In the incomplete form of the condition, the sole difference between this iteration of LIS and the more conventional one is that it may be possible to restore some functions related to movement and sensations in certain parts of the body. In the total immobility form of this illness, one loses the ability to move their eyes or any part of their body, and cognitive functions of the brain may also be impaired. An EEG is a type of test that looks at brain waves. It may be able to show if a person with this type of condition still has cognitive abilities left.</p><p>When there is significant damage to the brainstem, the LIS patient will become entirely paralyzed, except for their eyes, which they may be able to open and shut at their own will.<xref rid="ibra12077-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> The fact that many people with LIS begin in a coma or a vegetative state before recovering from it, possibly without anyone knowing as they are not able to communicate their alertness to their doctors or families, adds a layer of complexity to the challenge of getting an accurate diagnosis.<xref rid="ibra12077-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Although life with LIS looks dreadful, there is rising awareness of this uncommon condition. National Organization for Rare Disorders<xref rid="ibra12077-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> is one of these organizations that posts and promotes information on therapeutic and treatment options for those who have LIS. In many instances, the symptoms that are present at the numerous other states of the disorders of consciousness overlap with one another, and there is always the chance that some of these symptoms may vary over the course of time. When clinicians have an accurate picture of their vegetative patients’ state of consciousness and awareness, they are better equipped to diagnose their patients, successfully provide sufficient treatments, and make decisions for their end‐of‐life care.<xref rid="ibra12077-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</p><p>Aphasia and quadriplegia are some of the characteristics of locked‐in syndrome. Quadriplegia is the inability to move or utilize any of one's limbs. Paralyzed individuals might be able to connect with others via the use of coded signals because eye blinking and movement are rarely impaired by paralysis.<xref rid="ibra12077-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> There is a chance that some individuals may recover mobility in their extraocular muscles as well as their facial muscles.<xref rid="ibra12077-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> However they are unable to create sounds at their own will, regardless of whether or not their vocal cords are paralyzed.</p><p>LIS is the opposite of a protracted vegetative state, which is initiated by damage to higher brain areas while leaving lower brainstem regions uninjured.<xref rid="ibra12077-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> An injury to the pons is the most common and studied reason for the syndrome to emerge. The symptoms might also come from poisoning, most often resulting from the bite of a krait or one of many other neurotoxic poisonous bites. Paralysis affects not only the patient's skeletal muscles but also their breathing muscles; however, artificial respiration can keep the patient alive.<xref rid="ibra12077-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> LIS caused by impairment to the pons may be brought on by a variety of different health conditions and accidents. The utmost shared cause of this condition is a stroke, either ischemic or hemorrhagic, which may impair the corticospinal, corticopontine, or corticobulbar circuits of the brainstem.<xref rid="ibra12077-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> A hemorrhagic stroke is a term given to the condition that occurs when arterial blood abruptly seeps into the brain. Other causes may involve tumors that are cancerous and may be found on the pons, amyotrophic lateral sclerosis, or Guillain–Barré syndrome.<xref rid="ibra12077-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>Locked‐in syndrome may be difficult to diagnose. Patients do not display conventional motor responses like pain avoidance. They do not demonstrate muscular movements like withdrawal from painful stimuli, which are used to evaluate attentiveness; thus, medical professionals may make the mistaken assumption that these patients are unresponsive (Figure <xref rid="ibra12077-fig-0001" ref-type="fig">1</xref>). As a remedy, testing may entail requesting specific actions from the patient, like a wink or a vertical eye gaze. Individuals also need the ability to start typical motor responses. Performing an EEG test may show patterns of sleep and wakefulness, which produces some evidence that the person is not unconscious but only paralyzed.</p><fig position="float" fig-type="Figure" id="ibra12077-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Locked‐in syndrome classification and motor recovery [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="IBRA-8-476-g002.jpg"><?image-name IBRA-8-476-g002.jpg?><?image-size 34353?><?image-md5 04019dfd13991aa6245ba948e71b7c7c?><?image-image-server-status NEVER_LOAD?><?image-original-height 417?><?image-original-width 500?><?image-scaled-height 417?><?image-scaled-width 500?><?image-cloudpmc-urn urn:cdn:blobs/61ab/10529330/04019dfd1399/IBRA-8-476-g002.jpg?><?thumb-name IBRA-8-476-g002.gif?><?thumb-size 1965?><?thumb-md5 183629e0da39611d1324c1370be8d2da?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/61ab/10529330/183629e0da39/IBRA-8-476-g002.gif?></graphic></fig><p>There is presently no treatment that is generally recognized for this condition, let alone a cure for it. With the use of neuromuscular electrical stimulation (NMES), some patients can regain a part of their muscle function. In most other situations, the treatment of symptoms is the standard practice.<xref rid="ibra12077-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> People with LIS may be able to connect with their environment better if they are offered eye‐tracking technologies like Dasher.<xref rid="ibra12077-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Recommended tests to confirm a diagnosis of locked‐in syndrome, ascertain its etiology, and rule out confounding factors are scans using MRI or CT. This is to determine which regions of the brain sustained the damage. Next, cerebral angiography would help in determining if there is a presence of a blood clot in the brainstem or any arteries in the brain. An electroencephalogram is a device that is used to measure the electrical impulses that occur in human brains. Determining if brain activity and sleep–wake cycles are abnormal helps to diagnose LIS as well. Next, evoked potentials are a type of neuroimaging that can detect changes in the brain and spinal cord electrical activity in response to particular inputs from the outside. The findings of these evaluations are used by medical specialists to establish how much of one's brain and brainstem have been damaged. The health of one's muscles and nerves can be assessed with the use of a test called electromyography. The results of this test might assist medical experts in ruling out the possibility of just muscle and nerve injury.<xref rid="ibra12077-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Pontine myelinolysis can be found with blood tests, like a full metabolic panel. Examination of cerebrospinal fluid (CSF) is also recommended. CSF in the brain and spinal cord can be tested to see if the symptoms are caused by an infection or an autoimmune disease.</p><p>Treatment of the underlying causes and prevention of consequences, if feasible, are the only options for those suffering from LIS. LIS is treated with a mix of psychosocial approaches, such as teaching people how to talk to their physicians and families, and if the extent of damage allows for regaining some motor functions, a supportive physical therapy might also be recommended. Treatment to aid breathing and eating must start right away. To help those with LIS breathe, doctors will often perform a tracheotomy and insert a tube into the patient's airway via a tiny incision in the throat. Many people with LIS have a gastrostomy tube surgically injected into their abdomen instead. Avoiding complications like pneumonia, urinary tract infections, and thrombosis that may arise from inactivity by engaging in basic physical therapy is a viable option. Some degree of voluntary movement may be regained in rare cases.<xref rid="ibra12077-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>Communication training is recommended as well. Patients with LIS may benefit from speech therapists’ guidance in using eye movements and blinking to express themselves. Each individual has their preferred means of conveying ideas. For instance, one may communicate “yes” by looking up and “no” by looking down, or vice versa. Words and phrases may be formed by people with LIS by having them indicate individual letters of the alphabet while another person vocally lists the letters. Patients with LIS can also communicate and use websites and online communications equipment like the infrared movement of the eye detectors and PC voice prostheses, in addition to using coded visual stimuli for interacting with others.</p></sec><sec sec-type="conclusions" id="ibra12077-sec-0040"><label>4</label><title>CONCLUSION</title><p>In conclusion, LIS is a relatively rare condition. It occurs in certain people with quadriplegia and decreased horizontal eye movements due to bilateral ventral pontine lesions. Patients may blink and move their eyes up and down because the supranuclear oculomotor pathways are more deeply embedded in the brain's dorsal cortex. Restrictions to horizontal eye movement occur because of damage to the nucleus and fibers of cranial nerve VI. If the reticular formation has not been compromised, mental integrity has been preserved. If the dorsal supranuclear oculomotor pathways were spared, the patient's ability to blink and perform vertical eye movements may be intact. The only way the patient can communicate is by blinking his or her eyes; all other movements are frozen. The development of new brain–computer interfaces may lead to the discovery of more seamless future therapies. Currently, medical professionals and neuroscientists are successful in eliciting yes‐or‐no responses from patients who otherwise are entirely immobilized to express themselves by movement or speed by utilizing a computer interface and specialized programs. There is also some ongoing research to develop new means for individuals who are confined to communicate with their relatives and physicians by using their unaffected sense of smell. Solutions using implants that could interpret brain activity are currently undergoing testing in Europe.<xref rid="ibra12077-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The applications of diagnostic and prognostic protocols covered in this article will continue to face a multitude of logistical, theoretical, ethical, and psychological challenges. However, due to the significance of their clinical and scientific implications, the efforts of the research in the area of neuroscience of consciousness remain of paramount importance.</p></sec><sec id="ibra12077-sec-0050"><title>AUTHOR CONTRIBUTIONS</title><p>The listed authors contributed to the conceptual framework and revised the manuscript and were responsible for the design, operation, data collection, data curation, data statistics, graphic production, writing, and revision.</p></sec><sec sec-type="COI-statement" id="ibra12077-sec-0070"><title>CONFLICT OF INTEREST</title><p>The author declares no conflict of interest.</p></sec><sec id="ibra12077-sec-0080"><title>TRANSPARENCY STATEMENT</title><p>All the authors affirm that this manuscript is an honest, accurate, and transparent account of the study being reported; that no important aspects of the study have been omitted; and that any discrepancies from the study as planned (and, if relevant, registered) have been explained.</p></sec><sec id="ibra12077-sec-0110"><title>ETHICS STATEMENT</title><p>The research was conducted in accordance with the principles embodied in the Declaration of Helsinki and in accordance with local statutory requirements. All participants or their legal guardians gave written informed consent to participate in the study.</p></sec></body><back><ack id="ibra12077-sec-0060"><title>ACKNOWLEDGMENT</title><p>The author declares that the work was self‐funded.</p></ack><sec sec-type="data-availability" id="ibra12077-sec-0100"><title>DATA AVAILABILITY STATEMENT</title><p>The data used to support this study is available from the corresponding author upon request.</p></sec><ref-list content-type="cited-references" id="ibra12077-bibl-0001"><title>REFERENCES</title><ref id="ibra12077-bib-0001"><label>1</label><mixed-citation publication-type="book" id="ibra12077-cit-0001">
+<string-name name-style="western">
+<surname>Adama</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaudhary</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birbaumer</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogdan</surname>
+<given-names>M</given-names>
+</string-name>. <part-title>Longitudinal analysis of the connectivity and complexity of complete locked‐in syndrome patients electroencephalographic signal</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Park</surname>
+<given-names>T</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>Y‐R</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>X</given-names>
+</string-name>
+</person-group>, et al, eds. <source>2020 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</source>. <publisher-name>IEEE</publisher-name>; <year>2020</year>:<fpage>958</fpage>‐<lpage>962</lpage>. <pub-id pub-id-type="doi">10.1109/BIBM49941.2020.9313391</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0002"><label>2</label><mixed-citation publication-type="book" id="ibra12077-cit-0002">
+<string-name name-style="western">
+<surname>Adama</surname>
+<given-names>VS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogdan</surname>
+<given-names>M</given-names>
+</string-name>. <part-title>Consciousness detection in complete locked‐in state patients using electroencephalogram coherency and artificial neural networks</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>SL</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Favorskaya</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Chao</surname>
+<given-names>HC</given-names>
+</string-name>
+</person-group>, eds., <source>Sensor Networks and Signal Processing</source>. <publisher-name>Springer</publisher-name>; <year>2021</year>:<fpage>397</fpage>‐<lpage>409</lpage>. <pub-id pub-id-type="doi">10.1007/978-981-15-4917-5_29</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="ibra12077-cit-0003">
+<string-name name-style="western">
+<surname>Khalili Ardali</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rana</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Purmohammad</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birbaumer</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaudhary</surname>
+<given-names>U</given-names>
+</string-name>. <article-title>Semantic and BCI‐performance in completely paralyzed patients: possibility of language attrition in completely locked in syndrome</article-title>. <source>Brain Lang</source>. <year>2019</year>;<volume>194</volume>:<fpage>93</fpage>‐<lpage>97</lpage>. <pub-id pub-id-type="doi">10.1016/j.bandl.2019.05.004</pub-id>
+<pub-id pub-id-type="pmid">31151035</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="ibra12077-cit-0004">
+<string-name name-style="western">
+<surname>Bernat</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Medical decision making by patients in the locked‐in syndrome</article-title>. <source>Neuroethics</source>. <year>2020</year>;<volume>13</volume>(<issue>2</issue>):<fpage>229</fpage>‐<lpage>238</lpage>. <pub-id pub-id-type="doi">10.1007/s12152-018-9358-7</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="ibra12077-cit-0005">
+<string-name name-style="western">
+<surname>Bonin</surname>
+<given-names>EAC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delsemme</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blandin</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>French survey on pain perception and management in patients with locked‐in syndrome</article-title>. <source>Diagnostics</source>. <year>2022</year>;<volume>12</volume>(<issue>3</issue>):<elocation-id>769</elocation-id>. <pub-id pub-id-type="doi">10.3390/diagnostics12030769</pub-id>
+<pub-id pub-id-type="pmid">35328322</pub-id><pub-id pub-id-type="pmcid">PMC8947195</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="ibra12077-cit-0006">
+<string-name name-style="western">
+<surname>Candia‐Rivera</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Brain–heart interactions in the neurobiology of consciousness</article-title>. <source>Curr Res Neurobiol</source>. <year>2022</year>;<volume>3</volume>:<elocation-id>100050</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.crneur.2022.100050</pub-id>
+<pub-id pub-id-type="pmid">36685762</pub-id><pub-id pub-id-type="pmcid">PMC9846460</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="ibra12077-cit-0007">
+<string-name name-style="western">
+<surname>Casper</surname>
+<given-names>ST</given-names>
+</string-name>. <article-title>A history of the locked‐in‐syndrome: ethics in the making of neurological consciousness, 1880–present</article-title>. <source>Neuroethics</source>. <year>2020</year>;<volume>13</volume>(<issue>2</issue>):<fpage>145</fpage>‐<lpage>161</lpage>. <pub-id pub-id-type="doi">10.1007/s12152-018-9374-7</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="ibra12077-cit-0008">
+<string-name name-style="western">
+<surname>Chaves</surname>
+<given-names>JPG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mezadri</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Twardowsky</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>TVHF</given-names>
+</string-name>. <article-title>Locked‐in syndrome after trauma—a rare case in the literature</article-title>. <source>Indian J Neurotrauma</source>. <year>2018</year>;<volume>15</volume>(<issue>02/03</issue>):<fpage>074</fpage>‐<lpage>077</lpage>. <pub-id pub-id-type="doi">10.1055/s-0039-1694694</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0009"><label>9</label><mixed-citation publication-type="miscellaneous" id="ibra12077-cit-0009">
+<string-name name-style="western">
+<surname>Corput</surname>
+<given-names>DVD</given-names>
+</string-name>. Locked in syndrome machine learning classification using sentence comprehension EEG data. <italic toggle="yes">arXiv</italic> preprint. <year>2020</year>. <pub-id pub-id-type="doi">10.48550/arXiv.2006.12336</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0010"><label>10</label><mixed-citation publication-type="miscellaneous" id="ibra12077-cit-0010">National Organization for Rare Disorders. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rarediseases.org" ext-link-type="uri">https://rarediseases.org</ext-link>
+</mixed-citation></ref><ref id="ibra12077-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="ibra12077-cit-0011">
+<string-name name-style="western">
+<surname>Graham</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>The cost of compassion: resource allocation and disorders of consciousness</article-title>. <source>AJOB Neurosci</source>. <year>2021</year>;<volume>12</volume>(<issue>2‐3</issue>):<fpage>159</fpage>‐<lpage>162</lpage>. <pub-id pub-id-type="doi">10.1080/21507740.2021.1904041</pub-id>
+<pub-id pub-id-type="pmid">33960878</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="ibra12077-cit-0012">
+<string-name name-style="western">
+<surname>Klein</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higger</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Ethical considerations in ending exploratory brain–computer interface research studies in locked‐in syndrome</article-title>. <source>Camb Q Healthc Ethics</source>. <year>2018</year>;<volume>27</volume>(<issue>4</issue>):<fpage>660</fpage>‐<lpage>674</lpage>. <pub-id pub-id-type="doi">10.1017/S0963180118000154</pub-id>
+<pub-id pub-id-type="pmid">30198467</pub-id><pub-id pub-id-type="pmcid">PMC8219386</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="ibra12077-cit-0013">
+<string-name name-style="western">
+<surname>Kübler</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>The history of BCI: from a vision for the future to real support for personhood in people with locked‐in syndrome</article-title>. <source>Neuroethics</source>. <year>2020</year>;<volume>13</volume>(<issue>2</issue>):<fpage>163</fpage>‐<lpage>180</lpage>. <pub-id pub-id-type="doi">10.1007/s12152-019-09409-4</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="ibra12077-cit-0014">
+<string-name name-style="western">
+<surname>Lesenfants</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Habbal</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chatelle</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soddu</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laureys</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noirhomme</surname>
+<given-names>Q</given-names>
+</string-name>. <article-title>Toward an attention‐based diagnostic tool for patients with locked‐in syndrome</article-title>. <source>Clin EEG Neurosci</source>. <year>2018</year>;<volume>49</volume>(<issue>2</issue>):<fpage>122</fpage>‐<lpage>135</lpage>. <pub-id pub-id-type="doi">10.1177/1550059416674842</pub-id>
+<pub-id pub-id-type="pmid">27821482</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="ibra12077-cit-0015">
+<string-name name-style="western">
+<surname>Nizzi</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blandin</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demertzi</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Attitudes towards personhood in the locked‐in syndrome: from third‐to first‐person perspective and to interpersonal significance</article-title>. <source>Neuroethics</source>. <year>2020</year>;<volume>13</volume>(<issue>2</issue>):<fpage>193</fpage>‐<lpage>201</lpage>. <pub-id pub-id-type="doi">10.1007/s12152-018-9375-6</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="ibra12077-cit-0016">
+<string-name name-style="western">
+<surname>Razaqyar</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Towne</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishaque</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiang</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Evidence of locked‐in‐syndrome in pediatric nonfatal drowning: results of a family caregiver survey (P7‐5.005)</article-title>. <source>Neurology</source>. <year>2022</year>;<volume>98</volume>(<issue>18, suppl</issue>). <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://n.neurology.org/content/98/18_Supplement/3048" ext-link-type="uri">https://n.neurology.org/content/98/18_Supplement/3048</ext-link>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pediatrneurol.2023.11.001</pub-id><pub-id pub-id-type="pmcid">PMC12885176</pub-id><pub-id pub-id-type="pmid">38091919</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="ibra12077-cit-0017">
+<string-name name-style="western">
+<surname>Scott</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carhart‐Harris</surname>
+<given-names>RL</given-names>
+</string-name>. <article-title>Psychedelics as a treatment for disorders of consciousness</article-title>. <source>Neurosci Conscious</source>. <year>2019</year>;<volume>2019</volume>(<issue>1</issue>):<elocation-id>niz003</elocation-id>. <pub-id pub-id-type="doi">10.1093/nc/niz003</pub-id>
+<pub-id pub-id-type="pmid">31024740</pub-id><pub-id pub-id-type="pmcid">PMC6475593</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="ibra12077-cit-0018">
+<string-name name-style="western">
+<surname>Sonkar</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tandon</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Hyperhomocysteinemia induced locked‐in syndrome in a young adult due to folic acid deficiency</article-title>. <source>Nutr Neurosci</source>. <year>2021</year>;<volume>24</volume>(<issue>10</issue>):<fpage>781</fpage>‐<lpage>783</lpage>. <pub-id pub-id-type="doi">10.1080/1028415X.2019.1681064</pub-id>
+<pub-id pub-id-type="pmid">31642398</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="ibra12077-cit-0019">
+<string-name name-style="western">
+<surname>Vanhaudenhuyse</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charland‐Verville</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thibaut</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Conscious while being considered in an unresponsive wakefulness syndrome for 20 years</article-title>. <source>Front Neurol</source>. <year>2018</year>;<volume>9</volume>:<elocation-id>671</elocation-id>. <pub-id pub-id-type="doi">10.3389/fneur.2018.00671</pub-id>
+<pub-id pub-id-type="pmid">30233480</pub-id><pub-id pub-id-type="pmcid">PMC6127614</pub-id></mixed-citation></ref><ref id="ibra12077-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="ibra12077-cit-0020">
+<string-name name-style="western">
+<surname>Vidal</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Phenomenology of the locked‐in syndrome: an overview and some suggestions</article-title>. <source>Neuroethics</source>. <year>2020</year>;<volume>13</volume>(<issue>2</issue>):<fpage>119</fpage>‐<lpage>143</lpage>. <pub-id pub-id-type="doi">10.1007/s12152-018-9388-1</pub-id>
+</mixed-citation></ref><ref id="ibra12077-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="ibra12077-cit-0021">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolaou</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bogdan</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Consciousness detection in a complete locked‐in syndrome patient through multiscale approach analysis</article-title>. <source>Entropy</source>. <year>2020</year>;<volume>22</volume>(<issue>12</issue>):<elocation-id>1411</elocation-id>. <pub-id pub-id-type="doi">10.3390/e22121411</pub-id>
+<pub-id pub-id-type="pmid">33333814</pub-id><pub-id pub-id-type="pmcid">PMC7765169</pub-id></mixed-citation></ref></ref-list></back></article>

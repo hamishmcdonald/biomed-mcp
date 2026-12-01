@@ -3,7 +3,7 @@ title: "Fusicoccin signaling reveals 14-3-3 protein function as a novel step in 
 year: "2003"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2003BunneyFusicoccinSignalingReveals1433ProteinFunction.md"
+source_path: "levin_archive/papers/2003BunneyFusicoccinSignalingReveals1433ProteinFunction.md"
 quality: "ok"
 quality_reasons: ""
 ---

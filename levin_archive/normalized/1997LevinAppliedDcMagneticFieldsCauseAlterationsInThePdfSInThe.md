@@ -9,9 +9,8 @@ content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
-# Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea urchin embryos
 
-Applied DC Magnetic Fields Cause Alterations in the Time of Cell Divisions and Developmental Abnormalities in Early Sea-urchin Embryos Michael Levin*1, and Susan G. Ernst Dept. of Biology Tufts University Medford, MA 02155 1 Present address: Department of Genetics, Harvard Medical School Boston, MA 02115 * Address for correspondence. key words: sea urchin, static magnetic field, gastrulation, development, mitotic cycle, teratogenic effects running title: static Magnetic Field Effects on Development
+# Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea urchin embryos
 
 ## Abstract
 

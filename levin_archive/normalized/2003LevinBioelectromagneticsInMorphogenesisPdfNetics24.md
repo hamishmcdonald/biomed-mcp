@@ -3,7 +3,7 @@ title: "Bioelectromagnetics in morphogenesis"
 year: "2003"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2003LevinBioelectromagneticsInMorphogenesisBioelectromagnetics24.pdf"
+source_path: "levin_archive/papers/2003LevinBioelectromagneticsInMorphogenesisBioelectromagnetics24.pdf"
 pages: 21
 content_suspect: false
 quality: "ok"

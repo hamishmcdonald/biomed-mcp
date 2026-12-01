@@ -3,7 +3,7 @@ title: "Exploring Instructive Physiological Signaling with the Bioelectric Tissu
 year: "2016"
 doi: "10.3389/fbioe.2016.00055/full"
 source_format: "markdown"
-source_path: "levin_archive\papers\2016PietakExploringInstructivePhysiologicalSignalingWithTheBioel.md"
+source_path: "levin_archive/papers/2016PietakExploringInstructivePhysiologicalSignalingWithTheBioel.md"
 quality: "ok"
 quality_reasons: ""
 ---

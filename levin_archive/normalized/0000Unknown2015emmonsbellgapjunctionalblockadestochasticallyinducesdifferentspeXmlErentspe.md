@@ -3,7 +3,7 @@ title: "Gap Junctional Blockade Stochastically Induces Different Species-Specifi
 year: ""
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml"
+source_path: "levin_archive/papers/2015EmmonsBellGapJunctionalBlockadeStochasticallyInducesDifferentSpe.xml"
 quality: "ok"
 quality_reasons: ""
 ---

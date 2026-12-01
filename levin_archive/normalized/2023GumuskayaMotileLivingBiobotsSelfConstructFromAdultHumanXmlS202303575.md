@@ -3,7 +3,7 @@ title: "Motile Living Biobots Self‐Construct from Adult Human Somatic Progenit
 year: "2023"
 doi: "10.1002/advs.202303575"
 source_format: "xml"
-source_path: "levin_archive\papers\2023GumuskayaMotileLivingBiobotsSelfConstructFromAdultHuman.xml"
+source_path: "levin_archive/papers/2023GumuskayaMotileLivingBiobotsSelfConstructFromAdultHuman.xml"
 quality: "ok"
 quality_reasons: ""
 ---

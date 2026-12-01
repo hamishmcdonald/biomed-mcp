@@ -3,7 +3,7 @@ title: "Minimal physicalism as a scale-free substrate for cognition and consciou
 year: "2021"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2021FieldsMinimalPhysicalismAsAScaleFreeSubstrateFor.xml"
+source_path: "levin_archive/papers/2021FieldsMinimalPhysicalismAsAScaleFreeSubstrateFor.xml"
 quality: "ok"
 quality_reasons: ""
 ---

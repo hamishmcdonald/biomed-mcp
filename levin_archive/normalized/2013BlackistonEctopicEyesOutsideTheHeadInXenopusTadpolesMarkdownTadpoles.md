@@ -3,7 +3,7 @@ title: "Ectopic eyes outside the head in Xenopus tadpoles provide sensory data f
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013BlackistonEctopicEyesOutsideTheHeadInXenopusTadpoles.md"
+source_path: "levin_archive/papers/2013BlackistonEctopicEyesOutsideTheHeadInXenopusTadpoles.md"
 quality: "ok"
 quality_reasons: ""
 ---

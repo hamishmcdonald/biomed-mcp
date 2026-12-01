@@ -3,7 +3,7 @@ title: "Towards a bioinformatics of patterning: a computational approach to unde
 year: "2013"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2013LoboTowardsABioinformaticsOfPatterningAComputationalAppro.xml"
+source_path: "levin_archive/papers/2013LoboTowardsABioinformaticsOfPatterningAComputationalAppro.xml"
 quality: "ok"
 quality_reasons: ""
 ---

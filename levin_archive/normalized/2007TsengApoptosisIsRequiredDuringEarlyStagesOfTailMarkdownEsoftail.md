@@ -3,7 +3,7 @@ title: "Apoptosis is required during early stages of tail regeneration in Xenopu
 year: "2007"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2007TsengApoptosisIsRequiredDuringEarlyStagesOfTail.md"
+source_path: "levin_archive/papers/2007TsengApoptosisIsRequiredDuringEarlyStagesOfTail.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Bioelectrical model of head-tail patterning based on cell ion channels a
 year: "2020"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2020CerveraBioelectricalModelOfHeadTailPatterningBasedOn.pdf"
+source_path: "levin_archive/papers/2020CerveraBioelectricalModelOfHeadTailPatterningBasedOn.pdf"
 pages: 34
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Introducing Simulated Stem Cells into a Bio-Inspired Cell-Cell Communica
 year: "2018"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2018FerreiraIntroducingSimulatedStemCellsIntoABioInspired.pdf"
+source_path: "levin_archive/papers/2018FerreiraIntroducingSimulatedStemCellsIntoABioInspired.pdf"
 pages: 8
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Endless forms most beautiful 2.0: teleonomy and the bioengineering of ch
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023ClawsonEndlessFormsMostBeautiful20TeleonomyAnd.pdf"
+source_path: "levin_archive/papers/2023ClawsonEndlessFormsMostBeautiful20TeleonomyAnd.pdf"
 pages: 30
 content_suspect: false
 quality: "ok"

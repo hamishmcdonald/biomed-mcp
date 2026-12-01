@@ -3,7 +3,7 @@ title: "Evolution by natural induction II: further interactions with natural sel
 year: "2025"
 doi: "10.1098/rsfs.2025.0036"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025WatsonEvolutionByNaturalInductionIiFurtherInteractionsWith.pdf"
+source_path: "levin_archive/papers/2025WatsonEvolutionByNaturalInductionIiFurtherInteractionsWith.pdf"
 pages: 23
 content_suspect: false
 quality: "ok"

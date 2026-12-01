@@ -3,7 +3,7 @@ title: "$e^+e^- e^+e^-^0^0$ at DA$$NE"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownELatex"
+source_path: "levin_archive/papers/0000UnknownELatex"
 quality: "ok"
 quality_reasons: ""
 ---

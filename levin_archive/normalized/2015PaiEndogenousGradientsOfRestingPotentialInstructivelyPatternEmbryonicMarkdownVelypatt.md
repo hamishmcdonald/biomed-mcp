@@ -3,7 +3,7 @@ title: "Endogenous Gradients of Resting Potential Instructively Pattern Embryoni
 year: "2015"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2015PaiEndogenousGradientsOfRestingPotentialInstructivelyPatt.md"
+source_path: "levin_archive/papers/2015PaiEndogenousGradientsOfRestingPotentialInstructivelyPatt.md"
 quality: "ok"
 quality_reasons: ""
 ---

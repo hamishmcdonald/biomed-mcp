@@ -3,7 +3,7 @@ title: "Chick Floating Filter Culture"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownChickFloatingFilterCulture.pdf"
+source_path: "levin_archive/papers/0000UnknownChickFloatingFilterCulture.pdf"
 pages: 2
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "The H + Vacuolar ATPase Maintains Neural Stem Cells in the Developing Mo
 year: "2011"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2011LangeTheHVacuolarAtpaseMaintainsNeuralStemCells.md"
+source_path: "levin_archive/papers/2011LangeTheHVacuolarAtpaseMaintainsNeuralStemCells.md"
 quality: "ok"
 quality_reasons: ""
 ---

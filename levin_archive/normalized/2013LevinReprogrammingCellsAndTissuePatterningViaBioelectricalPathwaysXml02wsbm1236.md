@@ -1,14 +1,14 @@
 ---
-title: "Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities , Wiley Interdisciplinary Reviews: Systems Biology and Medicine , 5(6): 657-676"
+title: "Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities"
 year: "2013"
 doi: "10.1002/wsbm.1236/"
 source_format: "xml"
-source_path: "levin_archive\papers\2013LevinReprogrammingCellsAndTissuePatterningViaBioelectrical.xml"
+source_path: "levin_archive/papers/2013LevinReprogrammingCellsAndTissuePatterningViaBioelectrical.xml"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities , Wiley Interdisciplinary Reviews: Systems Biology and Medicine , 5(6): 657-676
+# Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities
 
 ## Abstract
 

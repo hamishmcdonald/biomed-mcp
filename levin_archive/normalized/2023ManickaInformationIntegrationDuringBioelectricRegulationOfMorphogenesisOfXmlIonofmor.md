@@ -3,7 +3,7 @@ title: "Information integration during bioelectric regulation of morphogenesis o
 year: "2023"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2023ManickaInformationIntegrationDuringBioelectricRegulationOfMor.xml"
+source_path: "levin_archive/papers/2023ManickaInformationIntegrationDuringBioelectricRegulationOfMor.xml"
 quality: "ok"
 quality_reasons: ""
 ---

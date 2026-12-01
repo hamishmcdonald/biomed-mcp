@@ -1,16 +1,16 @@
 ---
-title: "Brains and Where Else? Mapping Theories of Consciousness to Unconventional Embodiments , PsyArXiv Preprints"
+title: "Brains and where else? Mapping theories of consciousness to unconventional embodiments"
 year: "2025"
 doi: "10.31234/osf.io/va5mk"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025RouleauBrainsAndWhereElseMappingTheoriesOfConsciousness.pdf"
+source_path: "levin_archive/papers/2025RouleauBrainsAndWhereElseMappingTheoriesOfConsciousness.pdf"
 pages: 32
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Brains and Where Else? Mapping Theories of Consciousness to Unconventional Embodiments , PsyArXiv Preprints
+# Brains and where else? Mapping theories of consciousness to unconventional embodiments
 
 Title: Brains and Where Else? Mapping Theories of Consciousness to Unconventional Embodiments
 

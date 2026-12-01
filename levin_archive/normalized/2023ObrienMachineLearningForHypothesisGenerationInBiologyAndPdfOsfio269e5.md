@@ -1,16 +1,16 @@
 ---
-title: "Machine Learning for Hypothesis Generation in Biology and Medicine: Exploring the latent space of neuroscience and developmental bioelectricity , OSF Preprints"
+title: "Machine learning for hypothesis generation in biology and medicine: exploring the latent space of neuroscience and developmental bioelectricity"
 year: "2023"
 doi: "10.31219/osf.io/269e5"
 source_format: "pdf"
-source_path: "levin_archive\papers\2023OBrienMachineLearningForHypothesisGenerationInBiologyAnd.pdf"
+source_path: "levin_archive/papers/2023OBrienMachineLearningForHypothesisGenerationInBiologyAnd.pdf"
 pages: 28
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Machine Learning for Hypothesis Generation in Biology and Medicine: Exploring the latent space of neuroscience and developmental bioelectricity , OSF Preprints
+# Machine learning for hypothesis generation in biology and medicine: exploring the latent space of neuroscience and developmental bioelectricity
 
 Machine Learning for Hypothesis Generation in Biology and Medicine: Exploring the latent space of neuroscience and developmental bioelectricity
 

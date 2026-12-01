@@ -1,0 +1,287 @@
+{
+  "attempted": 28,
+  "recovered": 0,
+  "failed": 28,
+  "results": [
+    {
+      "year": "2026",
+      "title": "Bioelectrical regionalization of multicellular aggregates by microRNAs",
+      "doi": "10.1063/5.0345058",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "MEB: “From Development to Cognitive Glue: My Journey in Bioelectricity”",
+      "doi": "10.1177/25763113261454327",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2025",
+      "title": "Electrical Impedance Correlated to Flow Rate in Elastomeric Valves: An Analog Material Memory",
+      "doi": "10.1021/acsami.5c03769",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2025",
+      "title": "A microfluidic sucrose gap device for electrical measurement of gap junction connectivity",
+      "doi": "10.1063/5.0224298",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2023",
+      "title": "Long Range Communication via Gap Junctions and Stress in Planarian Morphogenesis: A Computational Study",
+      "doi": "10.1089/bioe.2023.0032",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2023",
+      "title": "Bioelectricity of non-excitable cells and multicellular pattern memories: Biophysical modeling",
+      "doi": "10.1016/j.physrep.2022.12.003",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2022",
+      "title": "HCN2 channel‐induced rescue of brain, eye, heart and gut teratogenesis caused by nicotine, ethanol and aberrant notch signalling",
+      "doi": "10.1111/wrr.13032",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2021",
+      "title": "Unlimited plasticity of embodied, cognitive subjects: a new playground for the UAL framework",
+      "doi": "10.1007/s10539-021-09792-4",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2020",
+      "title": "Competitive and Coordinative Interactions between Body Parts Produce Adaptive Developmental Outcomes",
+      "doi": "10.1002/bies.201900245",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2020",
+      "title": "Bioelectrical Coupling of Single-Cell States in Multicellular Systems",
+      "doi": "10.1021/acs.jpclett.0c00641",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2020",
+      "title": "The Biophysics of Regenerative Repair Suggests New Perspectives on Biological Causation",
+      "doi": "10.1002/bies.201900146",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2018",
+      "title": "A Computational Framework for Autonomous Self-repair Systems",
+      "doi": "10.1007/978-3-030-03991-2_16",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2017",
+      "title": "Reversals of Bodies, Brains, and Behavior",
+      "doi": "10.1007/978-1-4939-6725-4_21",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2016",
+      "title": "Artificial Neural Networks as Models of Robustness in Development and Regeneration: Stability of Memory During Morphological Remodeling",
+      "doi": "10.1007/978-3-319-28495-8_3",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2015",
+      "title": "Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation",
+      "doi": "10.1126/scisignal.aac6609",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2014",
+      "title": "Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics",
+      "doi": "10.1089/soro.2014.0011",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2014",
+      "title": ", V-ATPase maintains neural stem cells in the developing mouse cortex , in S",
+      "doi": "10.1201/b14984/handbook-atpases-suguru-nakamura",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2007",
+      "title": "Large-scale biophysics: ion flows and regeneration",
+      "doi": "10.1016/j.tcb.2007.04.007",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2026",
+      "title": "World models, artificial general intelligence and the hard problems of life–mind continuity: toward a unified understanding of natural and artificial intelligence",
+      "doi": "10.1098/rsta.2024.0533",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2024",
+      "title": "Daniel C. Dennett (1942—2024)",
+      "doi": "10.1126/science.adq5873",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2023",
+      "title": "Bioelectricity: A Multifaceted Discipline, and a Multifaceted Issue!",
+      "doi": "10.1089/bioe.2023.0022.editorial",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2022",
+      "title": "Another Leap Forward for Bioelectricity",
+      "doi": "10.1089/bioe.2022.0035.editorial",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2022",
+      "title": "Bioelectricity: An Update",
+      "doi": "10.1089/bioe.2022.0024",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "2021",
+      "title": "Bioelectricity Is the Bridge Where Cancer Meets Neuroscience",
+      "doi": "10.1089/bioe.2021.0024",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "1921",
+      "title": "On relations of symmetry in transplanted limbs",
+      "doi": "10.1002/jez.1400320102/",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "1966",
+      "title": "Comparative Physiology: Learning in Invertebrates",
+      "doi": "10.1146/annurev.ph.28.030166.000543",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "1955",
+      "title": "Life, information theory, and topology",
+      "doi": "10.1007/BF02477860",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    },
+    {
+      "year": "1954",
+      "title": "Topology and life: In search of general mathematical principles in biology and sociology",
+      "doi": "10.1007/BF02484495",
+      "recovered": false,
+      "format": "",
+      "url": "",
+      "path": null,
+      "status": "paywalled"
+    }
+  ]
+}

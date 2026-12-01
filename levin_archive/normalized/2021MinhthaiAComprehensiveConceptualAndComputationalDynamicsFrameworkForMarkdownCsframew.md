@@ -3,7 +3,7 @@ title: "A comprehensive conceptual and computational dynamics framework for Auto
 year: "2021"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2021MinhThaiAComprehensiveConceptualAndComputationalDynamicsFramew.md"
+source_path: "levin_archive/papers/2021MinhThaiAComprehensiveConceptualAndComputationalDynamicsFramew.md"
 quality: "ok"
 quality_reasons: ""
 ---

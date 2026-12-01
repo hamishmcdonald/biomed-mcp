@@ -3,7 +3,7 @@ title: "On chirality of slime mould , BioSystems , 140: 23-27"
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016DimonteOnChiralityOfSlimeMould.md"
+source_path: "levin_archive/papers/2016DimonteOnChiralityOfSlimeMould.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Far From Solved: A Perspective on What We Know About Early Mechanisms of
 year: "2010"
 doi: "10.1002/dvdy.22450/full"
 source_format: "xml"
-source_path: "levin_archive\papers\2010VandenbergFarFromSolvedAPerspectiveOnWhatWe.xml"
+source_path: "levin_archive/papers/2010VandenbergFarFromSolvedAPerspectiveOnWhatWe.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Fishing on Chips: Up-and-Coming Technological Advances in Analysis of Ze
 year: "2014"
 doi: "10.1002/cyto.a.22571/abstract"
 source_format: "xml"
-source_path: "levin_archive\papers\2014ZhuFishingOnChipsUpAndComingTechnologicalAdvances.xml"
+source_path: "levin_archive/papers/2014ZhuFishingOnChipsUpAndComingTechnologicalAdvances.xml"
 quality: "ok"
 quality_reasons: ""
 ---

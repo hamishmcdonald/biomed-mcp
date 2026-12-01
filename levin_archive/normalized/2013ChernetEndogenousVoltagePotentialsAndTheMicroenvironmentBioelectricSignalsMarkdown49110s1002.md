@@ -3,7 +3,7 @@ title: "Endogenous Voltage Potentials and the Microenvironment: Bioelectric Sign
 year: "2013"
 doi: "10.4172/2324-9110.S1-002"
 source_format: "markdown"
-source_path: "levin_archive\papers\2013ChernetEndogenousVoltagePotentialsAndTheMicroenvironmentBioel.md"
+source_path: "levin_archive/papers/2013ChernetEndogenousVoltagePotentialsAndTheMicroenvironmentBioel.md"
 quality: "ok"
 quality_reasons: ""
 ---

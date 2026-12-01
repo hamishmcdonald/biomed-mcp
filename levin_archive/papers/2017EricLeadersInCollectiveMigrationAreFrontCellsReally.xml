@@ -1,0 +1,941 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="review-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">F1000Res</journal-id><journal-id journal-id-type="iso-abbrev">F1000Res</journal-id><journal-id journal-id-type="pmc-domain-id">2005</journal-id><journal-id journal-id-type="pmc-domain">f1000res</journal-id><journal-id journal-id-type="nlm-id">101594320</journal-id><journal-title-group><journal-title>F1000Research</journal-title></journal-title-group><issn pub-type="epub">2046-1402</issn><?publisher_abbrev medrep?><publisher><publisher-name>Faculty of 1000 Ltd</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5664975</article-id><article-id pub-id-type="pmcid-ver">PMC5664975.1</article-id><article-id pub-id-type="pmcaid">5664975</article-id><article-id pub-id-type="pmcaiid">5664975</article-id><article-id pub-id-type="pmid">29152225</article-id><article-id pub-id-type="doi">10.12688/f1000research.11889.1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Review</subject></subj-group><subj-group><subject>Articles</subject><subj-group><subject>Cell Adhesion</subject></subj-group><subj-group><subject>Cell Growth &amp; Division</subject></subj-group><subj-group><subject>Cell Signaling</subject></subj-group><subj-group><subject>Cytoskeleton</subject></subj-group><subj-group><subject>Developmental Molecular Mechanisms</subject></subj-group><subj-group><subject>Morphogenesis &amp; Cell Biology</subject></subj-group></subj-group></article-categories><title-group><article-title>Leaders in collective migration: are front cells really endowed with a particular set of skills?</article-title><fn-group content-type="pub-status"><fn><p>[version 1; referees: 2 approved]</p></fn></fn-group></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Theveneau</surname><given-names initials="E">Eric</given-names></name><role content-type="http://credit.casrai.org/">Conceptualization</role><role content-type="http://credit.casrai.org/">Supervision</role><role content-type="http://credit.casrai.org/">Writing – Original Draft Preparation</role><role content-type="http://credit.casrai.org/">Writing – Review &amp; Editing</role><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6510-5717</contrib-id><xref ref-type="corresp" rid="c1">a</xref><xref ref-type="aff" rid="a1">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Linker</surname><given-names initials="C">Claudia</given-names></name><role content-type="http://credit.casrai.org/">Conceptualization</role><role content-type="http://credit.casrai.org/">Writing – Original Draft Preparation</role><role content-type="http://credit.casrai.org/">Writing – Review &amp; Editing</role><xref ref-type="corresp" rid="c2">b</xref><xref ref-type="aff" rid="a2">2</xref></contrib><aff id="a1">
+<label>1</label>Centre de Biologie du Développement (CBD), Centre de Biologie Intégrative (CBI), Université de Toulouse, CNRS, UPS, France</aff><aff id="a2">
+<label>2</label>Randall Division of Cell &amp; Molecular Biophysics, King's College London, London, UK</aff></contrib-group><author-notes><corresp id="c1"><label>a</label><email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="mailto:eric.theveneau@univ-tlse3.fr">eric.theveneau@univ-tlse3.fr</email></corresp><corresp id="c2"><label>b</label><email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="mailto:claudia.linker@kcl.ac.uk">claudia.linker@kcl.ac.uk</email></corresp><fn fn-type="COI-statement"><p>
+<bold>Competing interests: </bold>The authors declare that they have no competing interests.</p></fn></author-notes><pub-date pub-type="epub"><day>27</day><month>10</month><year>2017</year></pub-date><pub-date pub-type="collection"><year>2017</year></pub-date><volume>6</volume><issue-id pub-id-type="pmc-issue-id">284925</issue-id><elocation-id>1899</elocation-id><history><date date-type="accepted"><day>28</day><month>10</month><year>2017</year></date></history><pub-history><event event-type="pmc-release"><date><day>27</day><month>10</month><year>2017</year></date></event><event event-type="pmc-live"><date><day>17</day><month>11</month><year>2017</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2020-12-12 13:16:16.777"><day>12</day><month>12</month><year>2020</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2017 Theveneau E and Linker C</copyright-statement><copyright-year>2017</copyright-year><license xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://creativecommons.org/licenses/by/4.0/"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the Creative Commons Attribution Licence, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="f1000research-6-12847.pdf"><?pdf-name f1000research-6-12847.pdf?><?pdf-size 1349100?><?pdf-md5 7fcd2983f1565a3709024de10cb91322?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:3a13/5664975/7fcd2983f156/f1000research-6-12847.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="f1000research-6-12847.pdf"/><abstract><p>Collective cell migration is the coordinated movement emerging from the interaction of at least two cells. In multicellular organisms, collective cell migration is ubiquitous. During development, embryonic cells often travel in numbers, whereas in adults, epithelial cells close wounds collectively. There is often a division of labour and two categories of cells have been proposed: leaders and followers. These two terms imply that followers are subordinated to leaders whose proposed broad range of actions significantly biases the direction of the group of cells towards a specific target. These two terms are also tied to topology. Leaders are at the front while followers are located behind them. Here, we review recent work on some of the main experimental models for collective cell migration, concluding that leader-follower terminology may not be the most appropriate. It appears that not all collectively migrating groups are driven by cells located at the front. Moreover, the qualities that define leaders (pathfinding, traction forces and matrix remodelling) are not specific to front cells. These observations indicate that the terms leaders and followers are not suited to every case. We think that it would be more accurate to dissociate the function of a cell from its position in the group. The position of cells can be precisely defined with respect to the direction of movement by purely topological terms such as “front” or “rear” cells. In addition, we propose the more ample and strictly functional definition of “steering cells” which are able to determine the directionality of movement for the entire group. In this context, a leader cell represents only a specific case in which a steering cell is positioned at the front of the group.</p></abstract><kwd-group kwd-group-type="author"><kwd>collective cell migration</kwd><kwd>migratory cells</kwd><kwd>cell topology</kwd></kwd-group><funding-group><award-group xmlns:xlink="http://www.w3.org/1999/xlink" id="fund-1" xlink:href="http://dx.doi.org/10.13039/100004440"><funding-source>Wellcome Trust</funding-source></award-group><award-group xmlns:xlink="http://www.w3.org/1999/xlink" id="fund-2" xlink:href="http://dx.doi.org/10.13039/501100002915"><funding-source>Fondation pour la Recherche Médicale</funding-source><award-id>AJE201224</award-id></award-group><award-group id="fund-3"><funding-source>Conseil Régional Midi-Pyrénées</funding-source><award-id>13053025</award-id></award-group><award-group id="fund-4"><funding-source>Toulouse Cancer Santé</funding-source></award-group><award-group xmlns:xlink="http://www.w3.org/1999/xlink" id="fund-5" xlink:href="http://dx.doi.org/10.13039/501100004794"><funding-source>Centre National de la Recherche Scientifique</funding-source></award-group><award-group xmlns:xlink="http://www.w3.org/1999/xlink" id="fund-6" xlink:href="http://dx.doi.org/10.13039/501100000265"><funding-source>Medical Research Council</funding-source></award-group><funding-statement>Work in the ET lab is supported by the Centre National de la Recherche Scientifique (CNRS) and grants from the Fondation pour la Recherche Médicale (FRM AJE201224), the Midi-Pyrénées regional council (13053025) and Fondation Toulouse Cancer Santé (Math/Bio Interface grant). Work in the CL lab is supported by the Medical Research Council and the Wellcome Trust.</funding-statement><funding-statement><italic toggle="yes">The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</italic></funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta><notes><sec sec-type="editor-note"><title>Editorial Note on the Review Process</title><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://f1000research.com/browse/f1000-faculty-reviews">F1000 Faculty Reviews</ext-link> are commissioned from members of the prestigious
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://f1000.com/prime/thefaculty">F1000 Faculty</ext-link> and are edited as a service to readers. In order to make these reviews as comprehensive and accessible as possible, the referees provide input before publication and only the final, revised version is published. The referees who approved the final version are listed with their names and affiliations but without their reports on earlier versions (any comments will already have been addressed in the published version).</p><p>The referees who approved this article are: </p><list list-type="simple" list-content="reviewer-list"><list-item><p>
+<named-content content-type="reviewer-name">Denise Montell</named-content>, Molecular, Cellular, and Developmental Biology Department, University of California, Santa Barbara, Santa Barbara, USA
+<fn fn-type="COI-statement"><p>No competing interests were disclosed.</p></fn>
+</p></list-item><list-item><p>
+<named-content content-type="reviewer-name">Benoit Ladoux</named-content>, Institut Jacques Monod,UMR 7592 CNRS, Universite Paris Diderot, Paris, France
+<fn fn-type="COI-statement"><p>No competing interests were disclosed.</p></fn>
+</p></list-item></list></sec></notes></front><body><sec sec-type="intro"><title>Introduction</title><p>Collective cell migration is the coordinated motion of a group of cells that emerges from their chemical, physical and/or mechanical interaction
+<sup><xref rid="ref-1" ref-type="bibr">1</xref>–
+<xref rid="ref-3" ref-type="bibr">3</xref></sup>. Collective cell migration is a prevalent feature during development. Morphogenesis is achieved by orchestrating cell specification and patterning and coordinating movement of cells over time. The main movements of cells are intercalation and single or collective cell migration. Collectively migrating groups can be formed of epithelial or mesenchymal cells originating from one cell population or composed of a mixture of cell types. Different modes of cooperation have been described, from the tightly interconnected epithelial sheets or strands to the loose streams of individual cells communicating via transient contacts and secreted signals.</p><p>Often the role of the different cells in the collectively migrating group is described through division of labour in two categories: leader or follower cells
+<sup><xref rid="ref-4" ref-type="bibr">4</xref>–
+<xref rid="ref-6" ref-type="bibr">6</xref></sup>. Leader cells are located at the front of the group and allegedly control directionality of movement. Khalil and Friedl originally proposed that leaders would act by “exploring the environment, finding the path, generating traction force and proteolytically remodelling the extracellular matrix”
+<sup><xref rid="ref-6" ref-type="bibr">6</xref></sup>. Accordingly, follower cells trail leaders and have been proposed to be defined by their inability to generate their own tracks
+<sup><xref rid="ref-7" ref-type="bibr">7</xref></sup>. Since this original framing of the concept, experimental data from epithelial and mesenchymal models of collective migration, which we comment on hereafter, indicate that (i) directionality of the group is not systematically set by cells located at the front, (ii) generation of traction forces and protrusive and proteolytic activities are not specific to front cells, and (iii) protrusive activity and the ability to guide a group of cells are uncoupled.</p><p>It was recently recognized that, in conjunction with chemical signals, the physical interaction between cells plays a fundamental role during collective migration
+<sup><xref rid="ref-2" ref-type="bibr">2</xref></sup>. Therefore, unveiling the mechanisms regulating this process will require an interdisciplinary approach comprising biology, physics and mathematics. Multiple agent-based or continuous mathematical models of collective cell movement have been proposed and reviewed elsewhere
+<sup><xref rid="ref-8" ref-type="bibr">8</xref>–
+<xref rid="ref-17" ref-type="bibr">17</xref></sup>. These models incorporate strategies previously used in a variety of systems from swarming of bacteria, flocking of birds or schooling fish to foam dynamics. It turns out that modulation of cell motility and cell mechanical interactions are the key parameters sufficient to recapitulate the main cell behaviours observed
+<italic toggle="yes">in vivo</italic> and
+<italic toggle="yes">in vitro</italic>. Interestingly, in the context of mechanically interacting cells, a small fraction of cells responding to an external signal is sufficient to significantly bias the direction of movement
+<sup><xref rid="ref-10" ref-type="bibr">10</xref></sup>. Importantly, though, these cells do not need to be at the front of the population or to be organized into a specific subgroup. They can act while being evenly scattered across the cell population. Additionally, models of epithelial cell monolayers in which no differentiation into leader cells is implemented
+<sup><xref rid="ref-18" ref-type="bibr">18</xref></sup> still recapitulate experimental data on wound closure
+<sup><xref rid="ref-19" ref-type="bibr">19</xref></sup>. Furthermore, models of cooperation among mesenchymal cells show that local cell interactions and confinement, in the absence of leader-follower identities and external gradients, are sufficient to achieve directional movement
+<sup><xref rid="ref-9" ref-type="bibr">9</xref></sup>. Overall,
+<italic toggle="yes">in silico</italic> studies suggest that (i) directional collective migration can occur in the absence of a specialized subset of cells and (ii) when specialized cells are present, these do not need to be localized at the front of the group to drive collective migration.</p><p>Altogether, experimental and
+<italic toggle="yes">in silico</italic> data indicate that the original do-it-all leader and passive follower nomenclature is not suitable. In addition, we think that the leader-follower terminology is biased as it combines function and position when these may be uncoupled and leads to the expectation that front cells have a prominent guidance role. Therefore, we propose to introduce a purely functional “steering cell” term, of which a looser leader cell definition might represent a specific subtype of specialized front cell. The steering cell term should, in turn, be used together with purely topological terms such as “front cell” or “rear cell”.</p></sec><sec><title>Epithelial models of collective cell migration</title><p>There are several models of collective migration of epithelial cells. Some of the most common include mammalian epithelial monolayers in culture
+<sup><xref rid="ref-20" ref-type="bibr">20</xref></sup>, sprouting blood vessels
+<sup><xref rid="ref-21" ref-type="bibr">21</xref></sup>, tracheal cells
+<sup><xref rid="ref-22" ref-type="bibr">22</xref></sup> and germ-band extension
+<sup><xref rid="ref-23" ref-type="bibr">23</xref></sup> of the
+<italic toggle="yes">Drosophila</italic> embryo as well as border cells of the drosophila egg chamber
+<sup><xref rid="ref-24" ref-type="bibr">24</xref></sup>.</p><p>Epithelial monolayers are extremely large systems formed by hundreds of cells. Experimental setups start with a confluent monolayer in which space is generated by wounding, scratching or lifting barriers that separate two populations. A limited number of leader cells emerge at the free edge. It has been shown that Notch lateral inhibition, mechanical cues and topology
+<sup><xref rid="ref-25" ref-type="bibr">25</xref>,
+<xref rid="ref-26" ref-type="bibr">26</xref></sup> are pivotal for leader cell selection. Indeed, once leaders emerge, they take on a specific morphology characterized by a pseudomesenchymal phenotype with a large lamellipodia at the free edge
+<sup><xref rid="ref-20" ref-type="bibr">20</xref>,
+<xref rid="ref-25" ref-type="bibr">25</xref>,
+<xref rid="ref-27" ref-type="bibr">27</xref>,
+<xref rid="ref-28" ref-type="bibr">28</xref></sup>. Leader cells are linked to the rest of the group by actomyosin cables
+<sup><xref rid="ref-29" ref-type="bibr">29</xref></sup>. Such cables mechanically couple leaders with their immediate neighbours and play a role in preventing adjacent cells from displaying protrusive activity. Follower cells, located behind leaders, establish their directionality through communication with leaders. This relies on signalling molecules and on the local balance of forces. In extreme cases, leader cells can pull a so-called finger, formed of multiple follower cells, from the epithelial monolayer to invade the free space
+<sup><xref rid="ref-30" ref-type="bibr">30</xref>,
+<xref rid="ref-31" ref-type="bibr">31</xref></sup>. The whole structure has actin cables running along the side membranes from the leader at the tip through the several rows of followers behind. Thus, the finger behaves as a super cell with a distribution of actin polymerization and actomyosin contraction spanning several cells along the finger
+<sup><xref rid="ref-30" ref-type="bibr">30</xref></sup>. In this situation, motility is not restricted to front cells, even if leaders can exert more force
+<sup><xref rid="ref-28" ref-type="bibr">28</xref>,
+<xref rid="ref-29" ref-type="bibr">29</xref>,
+<xref rid="ref-32" ref-type="bibr">32</xref>,
+<xref rid="ref-33" ref-type="bibr">33</xref></sup>. The number of leader cells has been shown to be regulated by Notch lateral inhibition
+<sup><xref rid="ref-25" ref-type="bibr">25</xref>,
+<xref rid="ref-26" ref-type="bibr">26</xref></sup> and mechanical coupling that prevent follower cells from becoming leaders
+<sup><xref rid="ref-25" ref-type="bibr">25</xref>,
+<xref rid="ref-26" ref-type="bibr">26</xref></sup>. Interestingly, during wound healing, metalloproteinase expression differs between leading and trailing populations (reviewed in
+<xref rid="ref-34" ref-type="bibr">34</xref>–
+<xref rid="ref-36" ref-type="bibr">36</xref>). Matrix metalloproteinase 1 (MMP1), 9 and 10 are expressed in keratinocytes at the leading edge
+<sup><xref rid="ref-35" ref-type="bibr">35</xref></sup>, while other MMPs are expressed by keratinocytes away from the leading edge, such as MMP3
+<sup><xref rid="ref-36" ref-type="bibr">36</xref></sup> and MMP28
+<sup><xref rid="ref-37" ref-type="bibr">37</xref></sup>, or by stromal cells near the wound, like MMP8
+<sup><xref rid="ref-38" ref-type="bibr">38</xref></sup>. In summary, in epithelial sheets, specialized front cells emerge at the leading edge and are maintained for long periods of time through local interactions among migratory cells, but matrix remodelling and traction forces are not restricted to these specialized cells.</p><p>In invasive carcinoma (tumour of an epithelial tissue), cancer cells invade by themselves with tip cells either adopting a pseudomesenchymal phenotype or associated with non-tumoral cells such as cancer-associated fibroblasts (CAFs)
+<sup><xref rid="ref-39" ref-type="bibr">39</xref></sup>. In the former case, tip cells are similar to leader cells emerging in the aforementioned epithelial monolayers. The emergence of leader cancer cells can be enhanced via environmental changes such as local increase of compression
+<sup><xref rid="ref-40" ref-type="bibr">40</xref></sup>. In the latter case, CAFs are thought to be induced from various cell types to become invasive, capable of matrix remodelling (that is, expressing MMP2, 9 and 14) and able to determine the directionality of the metastatic group. CAFs can generate tracks in the matrix for cancer cells to use
+<sup><xref rid="ref-41" ref-type="bibr">41</xref>,
+<xref rid="ref-42" ref-type="bibr">42</xref></sup> and even directly pull cancer cells out of a tumour
+<sup><xref rid="ref-43" ref-type="bibr">43</xref></sup>. The strand formed by a leading CAF followed by carcinoma cells resembles the structure of epithelial fingers described above.</p><p>Angiogenesis is the process by which new blood vessels are formed from existing vessels. At the onset of vessel sprouting, all endothelial cells are able to respond to the chemoattractant VEGF (vascular endothelium-derived growth factor) by upregulating the expression of the Notch ligand Dll4 (Delta like-4), which results in the downregulation of VEGF receptor in adjacent cells. In this manner, the VEGF-Dll4/Notch lateral inhibition pathway generates heterogeneity in the population and singles out tip (leader) cells
+<sup><xref rid="ref-44" ref-type="bibr">44</xref></sup>. Importantly, high levels of VEGF activity also determine tip cell morphology by inducing the formation of large lamellipodia and high numbers of filopodia and defining the strength of cell-cell adhesion by controlling the polarized presentation of vascular endothelial (VE)-cadherin at the cell surface
+<sup><xref rid="ref-45" ref-type="bibr">45</xref></sup>. In the stalk (follower cell), on the other hand, active Notch signalling interacts with the Wnt/PCP pathway to define its polarity and differentiation (lumen formation). In consequence, transcriptional control through Notch lateral inhibition initially sorts out leader cells and then maintains the identity of follower cells. Dynamic identity allocation, that is concomitant with movement, can also be achieved by asymmetric cell division
+<sup><xref rid="ref-46" ref-type="bibr">46</xref></sup>. To summarize, in this system, tip cells have a highly dynamic actin cytoskeleton with a large protrusion and are mechanically coupled via cadherins and actomyosin to their direct followers
+<sup><xref rid="ref-47" ref-type="bibr">47</xref></sup>. Functionally, epithelial/endothelial fingers or strands resemble a bike with multiple riders (
+<xref ref-type="fig" rid="f1">Figure 1A</xref>). All riders are interconnected, they all contribute physically but the front rider sets the directionality of the course.</p><fig fig-type="figure" id="f1" orientation="portrait" position="anchor"><label>Figure 1. </label><caption><title>The many ways of steering a cell collective.</title><p>(
+<bold>A</bold>) Endothelial cells. One tip cell responds to vascular endothelium-derived growth factor (VEGF) and adopts a pseudomesenchymal phenotype with distinctive lamellipodia. This works as a bicycle with multiple riders (tandem, triplets, quads or quints). The front cyclist (the tip cell) is responsible for sensing and steering while traction force is shared among cyclists. (
+<bold>B</bold>) Border cells. One cell responds better to platelet-derived/vascular endothelium-derived growth factor homologue (PVF) and adopts a pseudomesenchymal phenotype with a distinctive protrusion. This works as several persons carrying a sedan chair. The front person (front cell) is responsible for sensing and steering and exerts traction force but all cells are mechanically coupled and traction is shared. (
+<bold>C</bold>) Placodes and neural crest cells. Epithelial placodes and mesenchymal neural crest cells have intrinsic motility (low for placodes and high for neural crest cells) but no directionality on their own. Neural crest cells sense placodes via Cxcl12. Placodes do not sense an external cue but are repelled by repeated physical contact with the neural crest. This works as a sheepdog (neural crest cells) and livestock (placodes) interaction. The sheepdog (highly motile) is attracted by the livestock (gregarious). The livestock only moves to go away from the sheepdog. When they are separated, motility is conserved but directionality is lost. (
+<bold>D</bold>) Lateral line primordium. Front cells are mesenchymal while back cells are epithelial. Homogenous Cxcl12 distribution is transiently and locally converted into a gradient by the back cells. Front cells sense this gradient. This works as horse-drawn carriage. The driver in the carriage (back cells) is responsible for steering while horses (front cells) follow available instructions and pull the whole structure. When the two are separated, horses remain motile but lose directionality while the carriage is immobile.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="f1000research-6-12847-g0000.jpg"><?image-name f1000research-6-12847-g0000.jpg?><?image-size 23985?><?image-md5 965262c7fd981cdcc1b2dff0e90b574c?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 420?><?image-original-width 980?><?image-scaled-height 210?><?image-scaled-width 490?><?image-cloudpmc-urn urn:cdn:blobs/3a13/5664975/965262c7fd98/f1000research-6-12847-g0000.jpg?><?thumb-name f1000research-6-12847-g0000.gif?><?thumb-size 4877?><?thumb-md5 d48da406002d8a6e9be5768be6bdac58?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 186?><?thumb-cloudpmc-urn urn:cdn:blobs/3a13/5664975/d48da406002d/f1000research-6-12847-g0000.gif?></graphic></fig><p>Border cells in
+<italic toggle="yes">Drosophila</italic> ovaries form a small cluster of about eight cells in total, organized around a core of two immobile cells named polar cells
+<sup><xref rid="ref-48" ref-type="bibr">48</xref></sup>. They migrate through the surrounding nurse cells towards the oocyte in two distinct ways. An almost linear migration (the running mode) dominates during the earliest phase towards the oocyte. Running is characterized by protrusive activity essentially restricted to the front cell and oriented towards the nurse cells facing it
+<sup><xref rid="ref-49" ref-type="bibr">49</xref></sup>. The late phase of displacement, near the oocyte, is dominated by the rotating mode of migration. During rotation, all cells display protrusive activity, protrusions are even detected in between border cells and some neighbour exchange can take place
+<sup><xref rid="ref-49" ref-type="bibr">49</xref></sup>. During the running part of the migration, the cluster has one front cell at a time. The role of leader is taken by the cell that better responds to the external gradient of molecules secreted by the oocyte, including PVF (platelet-derived/vascular endothelium-derived growth factor homologue) and epidermal growth factor (EGF) ligands
+<sup><xref rid="ref-48" ref-type="bibr">48</xref>,
+<xref rid="ref-50" ref-type="bibr">50</xref></sup>. The cell with the highest receptor tyrosine kinase signalling levels in turn generates higher Rac1 levels, resulting in the formation of a stronger protrusion, which allows this cell to take the leading role. As in sheets, the mechanical coupling of the cells via cadherin junction within the cluster prevents other cells from forming protrusions
+<sup><xref rid="ref-51" ref-type="bibr">51</xref>–
+<xref rid="ref-55" ref-type="bibr">55</xref></sup>. Impairing this physical coupling induces the formation of protrusions in all cells and loss of directional migration. This is in agreement with the observation that during the rotating phase all cells display high protrusive activity
+<sup><xref rid="ref-49" ref-type="bibr">49</xref></sup>. Furthermore, mechanical coupling is such that experimental activation of Rac1 in a cell different from the leader
+<sup><xref rid="ref-56" ref-type="bibr">56</xref></sup> inhibits protrusion formation elsewhere in the group and migration is redirected to a new location. In summary, in border cells, during the linear migration phase, a leader emerges in response to an environmental chemoattractant and leader-follower roles are maintained via mechanical coupling preventing excessive protrusive activity in non-front cells. All outer, migratory cells of the group contribute motile force, but the lead cell likely contributes more than followers
+<sup><xref rid="ref-13" ref-type="bibr">13</xref></sup>. Occasionally, a follower cell takes over the lead position and this suggests that there is nothing unique in the identity of the lead cell. The reasons behind this turnover remain unknown. Although desensitization by endocytosis of the guidance receptor may explain this behaviour, cell turnover has been proposed as a mechanism to prevent desensitization in large groups of chemotactic immune cells
+<sup><xref rid="ref-57" ref-type="bibr">57</xref></sup>. Functionally, the border cell cluster can be compared to a sedan chair (
+<xref ref-type="fig" rid="f1">Figure 1B</xref>). Several active persons carry passive travellers. All carriers are mechanically coupled to each other and to their passive load, but the front carriers set the direction of the course.</p><p>Mammary glands develop by progressive branching of an initial epithelium
+<sup><xref rid="ref-58" ref-type="bibr">58</xref></sup>. Each branch has a terminal end bud migrating into the stroma. End buds are formed of non-protrusive front cells, called cap cells
+<sup><xref rid="ref-59" ref-type="bibr">59</xref></sup>, and ensheathing terminal end bud body cells that collectively migrate without direct physical contact with the local environment
+<sup><xref rid="ref-59" ref-type="bibr">59</xref></sup>. Branching is thought to depend on remodelling of the extracellular matrix by MMPs expressed by end bud cells and stromal cells. However, there is no
+<italic toggle="yes">in vivo</italic> evidence that mammary epithelial cells degrade their basement membranes. Furthermore, recent
+<italic toggle="yes">in vivo</italic> data indicate that MMP14 and 15 found in the terminal end bud during branching are required for non-catalytic purposes (see
+<xref rid="ref-60" ref-type="bibr">60</xref> for further discussion). Therefore, in this system, front cells are not pathfinding, they do not actively remodel the matrix
+<italic toggle="yes">in vivo</italic> and the bulk of the traction force is coming from motile end bud body cells that do not occupy the leading edge position.</p><p>Ganglia of the cranial nerves VII, IX and X are formed by neural crest and epibranchial placodal cells
+<sup><xref rid="ref-61" ref-type="bibr">61</xref></sup>. These placodes are epithelial cells located laterally to the neural plate at early stages of development
+<sup><xref rid="ref-62" ref-type="bibr">62</xref></sup>. Epibranchial placode precursors collectively migrate ventrally and progressively split into distinct subgroups distributed along the antero-posterior axis. Interestingly, placodal cells are motile but lack directionality on their own. They produce a chemokine CXCL12 that attracts nearby, dorsally located, neural crest cells. When a physical contact occurs, N-cadherin–dependent contact inhibition of locomotion promotes the collapse of cell protrusion on both cell populations
+<sup><xref rid="ref-63" ref-type="bibr">63</xref></sup>. However, neural crest cells are more motile and systematically fill the gap. This difference in motility biases the direction of movement such that neural crest cells progressively repel placodes to advance ventrally. The two populations migrate in a coordinated manner with placodes at the front and neural crest cells at the back displaying a chase-and-run (attraction-repulsion) behaviour
+<sup><xref rid="ref-63" ref-type="bibr">63</xref></sup>. Contrary to the CAF-cancer cell situation, in this case neural crest cells are the cells that set the directionality to the group and the directional migration of placodal cells is not initiated by cells present at the front of the placode population. It is the transient, repeated, physical contacts between neural crest cells and placodes, occurring at the back of the placode population, that consistently inhibit the formation of lasting protrusions by back placodal cells. This mechanism establishes a front-rear polarity across the placodal group and sustains their ventral-ward directional movement. At the single level, the importance of the back (or rear) for the emergence and stabilization of polarity is well known and has been discussed elsewhere in the context of collective cell migration
+<sup><xref rid="ref-4" ref-type="bibr">4</xref>,
+<xref rid="ref-64" ref-type="bibr">64</xref></sup>. The heterotypic neural crest/placode relationship works similarly to a sheepdog (neural crest) and cattle (placodes) situation (
+<xref ref-type="fig" rid="f1">Figure 1C</xref>).</p><p>Overall, data on epithelial cells show that directional collective migration can occur in groups where (i) traction forces and matrix remodelling capabilities are shared among migratory cells even when a morphologically distinct tip cell is present (epithelial fingers, vessels sprouting, border cells), (ii) front cells do not display extensive protrusive or matrix remodelling capabilities (mammary gland), and (iii) specific events take place at the rear rather than at the front of the population (placodes).</p></sec><sec><title>Mesenchymal models of collective cell migration</title><p>The main models for the analysis of collective migration in mesenchymal cells are the neural crest and the lateral line primordium populations. Neural crest cells are a highly migratory population that emerges from the dorsal neuroepithelium and colonizes the entire developing embryo
+<sup><xref rid="ref-65" ref-type="bibr">65</xref></sup>.</p><p>Cephalic neural crest cells from
+<italic toggle="yes">Xenopus</italic> and fish embryos polarize according to their contact with other cells and the cell-free space through contact inhibition of locomotion (CIL), which is mediated by homophilic cadherin contacts
+<sup><xref rid="ref-66" ref-type="bibr">66</xref>,
+<xref rid="ref-67" ref-type="bibr">67</xref></sup>. In an unbiased environment, CIL promotes the radial dispersion of cells. This is simply because cells facing the cell-free interface do not experience CIL all around their cell membrane. Cells polarize accordingly, forming a protrusion towards the cell-free space and move away from the main group.
+<italic toggle="yes">In vivo</italic>, this mechanism is reinforced by confinement
+<sup><xref rid="ref-68" ref-type="bibr">68</xref></sup> and the chemoattractant CXCL12 that positively biases the protrusion lifetime
+<sup><xref rid="ref-69" ref-type="bibr">69</xref></sup>.
+<italic toggle="yes">In vitro</italic>, cells at the front of the group at any given time present larger and more stable protrusion than the rest of the cells. Yet their actual impact on the direction of followers has not been established. Indeed, the combination of cell cooperation via adhesion
+<sup><xref rid="ref-69" ref-type="bibr">69</xref></sup>, paracrine signalling
+<sup><xref rid="ref-70" ref-type="bibr">70</xref></sup> and confinement
+<sup><xref rid="ref-68" ref-type="bibr">68</xref></sup> is sufficient to promote directional movement in the absence of chemotaxis
+<sup><xref rid="ref-9" ref-type="bibr">9</xref>,
+<xref rid="ref-68" ref-type="bibr">68</xref></sup>.</p><p>Experiments in chick embryos combining transcriptomic analysis and computational modelling support the importance of cell-cell contact for neural crest migration
+<sup><xref rid="ref-71" ref-type="bibr">71</xref>–
+<xref rid="ref-73" ref-type="bibr">73</xref></sup> but bring into play different roles for cells at distinct positions of the group
+<sup><xref rid="ref-74" ref-type="bibr">74</xref>–
+<xref rid="ref-77" ref-type="bibr">77</xref></sup>. A small number of specialized trailblazer cells at the migration front, presenting a stable and characteristic transcriptomic signature, would be the only cells that respond to a gradient of the chemoattractant VEGF. Accordingly, trailblazers direct the movement of follower cells directly in contact with them. These followers in turn contact cells further back, forming chains of directionally migrating cells. The gradient of VEGF would be sculpted by the neural crest population as a consequence of the different response to VEGF of front and back cells. While trailblazers could bind and respond to VEGF, follower cells can only bind and consume the factor, acting as a sink
+<sup><xref rid="ref-78" ref-type="bibr">78</xref></sup>. While this is an interesting proposition, the existence of a VEGF gradient remains speculative. In addition, the importance of the transcriptomic differences observed for the migratory behaviour of cephalic chick neural crest has not been functionally tested.</p><p>A different analysis using
+<italic toggle="yes">in vivo</italic> tracking of cephalic neural crest in chick and fish embryos revealed that the relative position of cells within the group is not stable during migration
+<sup><xref rid="ref-79" ref-type="bibr">79</xref></sup>. Cells intermingle every time they move the equivalent of one cell diameter (about every 50 minutes), and only 5% of the cells retain the front position throughout migration. Furthermore, the migration of the group is not altered by the total ablation of front cells. Together, these observations show that all cells in the group have the capability to imbue directionality and that cells occupy the front positions only transiently. One possibility for such quick adaptation would be via the selective presentation of CXCR4 at the cell surface. CXCR4, the main receptor of CXCL12, could localize at the cell membrane in a cell-cell adhesion–dependent manner downstream of CIL. The activity of the exocyst complex is influenced by cadherin junctions
+<sup><xref rid="ref-80" ref-type="bibr">80</xref></sup>, and cytoplasmic pools of CXCR4 are driven to the plasma membrane by this pathway in human cancer cells
+<sup><xref rid="ref-81" ref-type="bibr">81</xref></sup>. Therefore, as soon as a cell reaches the migration front and acquires a free edge, differential endocytosis would enrich the guidance receptor CXCR4 at the front of the cell. This mechanism would explain the seemingly immediate acquisition of leader traits as it does not require transcriptional or translational delays. In such a case, the characteristic trailblazer transcriptomic signature would be the consequence, and not the cause, of leading edge incorporation.</p><p>Alternatively, cells at the front of the cephalic neural crest population may not represent a subgroup of specialized cells. Leader/trailblazer identity would not exist as such. Interestingly, CXCR4 mRNA is detected in the whole population in a salt-and-pepper manner in chick
+<sup><xref rid="ref-82" ref-type="bibr">82</xref>,
+<xref rid="ref-83" ref-type="bibr">83</xref></sup>, fish
+<sup><xref rid="ref-84" ref-type="bibr">84</xref></sup>, mouse
+<sup><xref rid="ref-82" ref-type="bibr">82</xref></sup> and
+<italic toggle="yes">Xenopus</italic>
+<sup><xref rid="ref-69" ref-type="bibr">69</xref></sup> embryos. Thus, CXCL12-responding cells are expected to be found throughout the migrating group.
+<italic toggle="yes">In silico</italic> data, previously discussed, indicate that chemotaxing cells within a migrating group can influence the directionality of their neighbours if a functional mechanical connection exists (that is, CIL for neural crest)
+<sup><xref rid="ref-10" ref-type="bibr">10</xref></sup>. Thus, CXCL12 signalling could very well bias migration by acting only on CXCR4-positive cells that are scattered within the population. In this case, there would be no need for a specialized group of front cells or a fancy (and speculative) contact-dependent endocytosis of CXCR4. Similarly to the widespread expression of CXCR4, numerous proteolytic enzymes from the MMP and ADAM families (that is, MMP2/8/9/14/15/17 and ADAM9/10/13/19) are expressed throughout the cephalic neural crest population in chick
+<sup><xref rid="ref-85" ref-type="bibr">85</xref>–
+<xref rid="ref-88" ref-type="bibr">88</xref></sup>, mouse
+<sup><xref rid="ref-89" ref-type="bibr">89</xref></sup>, fish
+<sup><xref rid="ref-90" ref-type="bibr">90</xref>–
+<xref rid="ref-92" ref-type="bibr">92</xref></sup> and
+<italic toggle="yes">Xenopus</italic>
+<sup><xref rid="ref-93" ref-type="bibr">93</xref>–
+<xref rid="ref-98" ref-type="bibr">98</xref></sup>. This strongly suggests that proteolytic capabilities are shared among cephalic neural crest cells and might further explain why specific ablation of front cells did not impair migration.</p><p>In the trunk of fish embryos, neural crest cells migrate as a single file of loosely interacting cells. Leader cells at the front of the group are a permanent population and the only cells capable of defining the directionality of the group—traits that define them as leaders. Moreover, leader and follower identities are established before initiation of migration and are not exchangeable during migration
+<sup><xref rid="ref-79" ref-type="bibr">79</xref></sup>. The molecular pathways controlling identity specification and maintenance of trunk fish neural crest leader cells remain to be unveiled, but it is tempting to make analogies with epithelial sheets and sprouting angiogenesis where the Notch pathway plays a pivotal role.</p><p>The posterior lateral line primordium is a 150-micrometre-long heterogeneous migratory population composed in its two front thirds of mesenchymal cells while its rear third is epithelial. This structure migrates along the antero-posterior axis during late phases of fish and amphibian development to deposit mechanosensitive organs, the neuromasts
+<sup><xref rid="ref-99" ref-type="bibr">99</xref></sup>. The front mesenchymal cells are motile and display polarized and highly protrusive activity at the front of each cell. The rear cells are deposited as epithelial rosettes and are barely motile. The front and rear subpopulations are generated via Wnt/FGF-dependent communication between cells at the onset of migration
+<sup><xref rid="ref-99" ref-type="bibr">99</xref></sup>. Directionality of migration in this system is set by a gradient of the chemokine CXCL12
+<sup><xref rid="ref-100" ref-type="bibr">100</xref></sup>. It has been shown that CXCL12 is homogeneously expressed along the antero-posterior axis and that the formation of a gradient results from different expression of CXCL12 receptors in front and rear populations. CXCR4 is found in all cells, whereas CXCR7 expression is restricted to epithelial rear cells
+<sup><xref rid="ref-100" ref-type="bibr">100</xref>–
+<xref rid="ref-103" ref-type="bibr">103</xref></sup>. CXCR4 is responsible for the chemotactic response to CXCL12, a capacity of all cells in the population
+<sup><xref rid="ref-101" ref-type="bibr">101</xref></sup>. CXCR7, on the other hand, acts as a decoy receptor that internalizes CXCL12 at the rear of the group
+<sup><xref rid="ref-104" ref-type="bibr">104</xref></sup>. In this way, the differential localization and activity of these receptors are responsible for a self-generated local gradient of CXCL12 that spans the whole migratory group and creates the directional bias
+<sup><xref rid="ref-101" ref-type="bibr">101</xref>,
+<xref rid="ref-102" ref-type="bibr">102</xref></sup>. Removing rear cells by laser ablation
+<sup><xref rid="ref-105" ref-type="bibr">105</xref></sup>, or inhibiting CXCR7 expression
+<sup><xref rid="ref-103" ref-type="bibr">103</xref></sup>, is sufficient to block directional migration even if protrusive activity and CXCR4 expression are not affected in front cells. Interestingly, CXCR7 expression is restricted to rear cells in a CXCR4-dependent manner, such that CXCR4 knockdown leads to widespread expression of CXCR7 through the primordium, lack of gradient formation and misguided migration
+<sup><xref rid="ref-103" ref-type="bibr">103</xref></sup>. Similar to the migration of cranial placodes, here it is a specific event (local epithelialization and restricted CXCR7 expression) occurring at the back of the migrating group that is responsible for steering the whole population in the right direction. The lateral line primordium functions as a horse-drawn carriage (
+<xref ref-type="fig" rid="f1">Figure 1D</xref>) in which a non-mobile rear end sets the course of an otherwise non-directional mobile group.</p></sec><sec sec-type="conclusions"><title>Conclusions</title><p>The current nomenclature of leader and follower cells ties the position of a cell to its function. Moreover, it implies that front cells represent a particular subgroup of cells that guide the population by exploring the local environment, finding the path, remodelling the matrix and exerting significant traction force. In the meantime, followers are deemed passive cells mostly defined by their inability to generate their own migratory path.</p><p>However, the discussed experimental data and
+<italic toggle="yes">in silico</italic> simulations show that (i) the proposed characteristics of leader cells (pathfinding, traction force, matrix remodelling) are not systematically associated with front cells, (ii) directional collective migration can emerge from homogenous cell populations subjected to external information (gradients, confinement), and (iii) when specialized cells are present these are not necessarily organized as a specific subgroup or positioned at the leading edge. In this context, we think that the leader cell terminology should be simplified and restricted to a specific subset of cases. Leaders are defined as front cells that imbue directionality to the entire group. They may do so in various non-exclusive ways such as displaying an intense protrusive activity, specifically expressing a guidance receptor. The particular mechanism may differ depending on the population studied and the local environment in which migration takes place.</p><p>In order to have a term that could apply to all situations, we propose to name the cells that set the overall directionality of a collectively migrating group: steering cells. To steer means “to guide in a particular direction or manner”; we think it is an appropriately ample term that does not imply how the guidance is achieved and that does not associate it with a particular location. That is a general term based solely on a cell’s function that does not overlap and therefore can be used in combination with purely topological terms such as front and rear (or back). Steering cells may be at the front or not. They may be motile or not. Therefore, when studying what controls directionality, one should (i) experimentally test whether the population is homogenous (Are all cells required for directionality? Are some subgroups required and others dispensable?), (ii) explore the mechanisms at play (external gradient, paracrine communication, physical contact, and confinement) and (iii) define which cells respond to what signals.</p><p>This concept of steering cells does not preclude the possibility of complex systems where some cells scattered throughout the population might chemotax while a subset of front cells could exhibit proteolytic activities, for instance. There may be several categories of steering cells within a collective.</p></sec></body><back><ack><title>Acknowledgements</title><p>We are grateful to Pascal Silberzan, Nicolas David and Bertrand Bénazéraf for critical comments on the manuscript.</p></ack><ref-list><ref id="ref-1"><label>1</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Friedl</surname><given-names>P</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Tuning Collective Cell Migration by Cell-Cell Junction Regulation.</article-title>
+<source><italic toggle="yes">Cold Spring Harb Perspect Biol.</italic></source>
+<year>2017</year>;<volume>9</volume>(<issue>4</issue>): pii: a029199.
+<pub-id pub-id-type="doi">10.1101/cshperspect.a029199</pub-id>
+<pub-id pub-id-type="pmid">28096261</pub-id><pub-id pub-id-type="pmcid">PMC5378050</pub-id></mixed-citation></ref><ref id="ref-2"><label>2</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Hakim</surname><given-names>V</given-names></name><name name-style="western"><surname>Silberzan</surname><given-names>P</given-names></name></person-group>:
+<article-title>Collective cell migration: a physics perspective.</article-title>
+<source><italic toggle="yes">Rep Prog Phys.</italic></source>
+<year>2017</year>;<volume>80</volume>(<issue>7</issue>):<fpage>076601</fpage>.
+<pub-id pub-id-type="doi">10.1088/1361-6633/aa65ef</pub-id>
+<pub-id pub-id-type="pmid">28282028</pub-id></mixed-citation></ref><ref id="ref-3"><label>3</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Collective cell migration of epithelial and mesenchymal cells.</article-title>
+<source><italic toggle="yes">Cell Mol Life Sci.</italic></source>
+<year>2013</year>;<volume>70</volume>(<issue>19</issue>):<fpage>3481</fpage>–<lpage>92</lpage>.
+<pub-id pub-id-type="doi">10.1007/s00018-012-1251-7</pub-id>
+<pub-id pub-id-type="pmid">23314710</pub-id><pub-id pub-id-type="pmcid">PMC11113167</pub-id></mixed-citation></ref><ref id="ref-4"><label>4</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name><name name-style="western"><surname>Etienne-Manneville</surname><given-names>S</given-names></name></person-group>:
+<article-title>The front and rear of collective cell migration.</article-title>
+<source><italic toggle="yes">Nat Rev Mol Cell Biol.</italic></source>
+<year>2016</year>;<volume>17</volume>(<issue>2</issue>):<fpage>97</fpage>–<lpage>109</lpage>.
+<pub-id pub-id-type="doi">10.1038/nrm.2015.14</pub-id>
+<pub-id pub-id-type="pmid">26726037</pub-id></mixed-citation></ref><ref id="ref-5"><label>5</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Haeger</surname><given-names>A</given-names></name><name name-style="western"><surname>Wolf</surname><given-names>K</given-names></name><name name-style="western"><surname>Zegers</surname><given-names>MM</given-names></name><etal/></person-group>:
+<article-title>Collective cell migration: guidance principles and hierarchies.</article-title>
+<source><italic toggle="yes">Trends Cell Biol.</italic></source>
+<year>2015</year>;<volume>25</volume>(<issue>9</issue>):<fpage>556</fpage>–<lpage>66</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.tcb.2015.06.003</pub-id>
+<pub-id pub-id-type="pmid">26137890</pub-id></mixed-citation></ref><ref id="ref-6"><label>6</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Khalil</surname><given-names>AA</given-names></name><name name-style="western"><surname>Friedl</surname><given-names>P</given-names></name></person-group>:
+<article-title>Determinants of leader cells in collective cell migration.</article-title>
+<source><italic toggle="yes">Integr Biol (Camb).</italic></source>
+<year>2010</year>;<volume>2</volume>(<issue>11–12</issue>):<fpage>568</fpage>–<lpage>74</lpage>.
+<pub-id pub-id-type="doi">10.1039/c0ib00052c</pub-id>
+<pub-id pub-id-type="pmid">20886167</pub-id></mixed-citation></ref><ref id="ref-7"><label>7</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Haeger</surname><given-names>A</given-names></name><name name-style="western"><surname>Krause</surname><given-names>M</given-names></name><name name-style="western"><surname>Wolf</surname><given-names>K</given-names></name><etal/></person-group>:
+<article-title>Cell jamming: collective invasion of mesenchymal tumor cells imposed by tissue confinement.</article-title>
+<source><italic toggle="yes">Biochim Biophys Acta.</italic></source>
+<year>2014</year>;<volume>1840</volume>(<issue>8</issue>):<fpage>2386</fpage>–<lpage>95</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.bbagen.2014.03.020</pub-id>
+<pub-id pub-id-type="pmid">24721714</pub-id></mixed-citation></ref><ref id="ref-8"><label>8</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Schumacher</surname><given-names>LJ</given-names></name><name name-style="western"><surname>Kulesa</surname><given-names>PM</given-names></name><name name-style="western"><surname>McLennan</surname><given-names>R</given-names></name><etal/></person-group>:
+<article-title>Multidisciplinary approaches to understanding collective cell migration in developmental biology.</article-title>
+<source><italic toggle="yes">Open Biol.</italic></source>
+<year>2016</year>;<volume>6</volume>(<issue>6</issue>): pii: 160056.
+<pub-id pub-id-type="doi">10.1098/rsob.160056</pub-id>
+
+<pub-id pub-id-type="pmid">27278647</pub-id><pub-id pub-id-type="pmcid">PMC4929938</pub-id></mixed-citation></ref><ref id="ref-9"><label>9</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Szabó</surname><given-names>A</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Modelling collective cell migration of neural crest.</article-title>
+<source><italic toggle="yes">Curr Opin Cell Biol.</italic></source>
+<year>2016</year>;<volume>42</volume>:<fpage>22</fpage>–<lpage>8</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ceb.2016.03.023</pub-id>
+
+<pub-id pub-id-type="pmid">27085004</pub-id><pub-id pub-id-type="pmcid">PMC5017515</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726290457">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-10"><label>10</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Kabla</surname><given-names>AJ</given-names></name></person-group>:
+<article-title>Collective cell migration: leadership, invasion and segregation.</article-title>
+<source><italic toggle="yes">J R Soc Interface.</italic></source>
+<year>2012</year>;<volume>9</volume>(<issue>77</issue>):<fpage>3268</fpage>–<lpage>78</lpage>.
+<pub-id pub-id-type="doi">10.1098/rsif.2012.0448</pub-id>
+
+<pub-id pub-id-type="pmid">22832363</pub-id><pub-id pub-id-type="pmcid">PMC3481577</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/721462199">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-11"><label>11</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Ferguson</surname><given-names>EA</given-names></name><name name-style="western"><surname>Matthiopoulos</surname><given-names>J</given-names></name><name name-style="western"><surname>Insall</surname><given-names>RH</given-names></name><etal/></person-group>:
+<article-title>Inference of the drivers of collective movement in two cell types:
+<italic toggle="yes">Dictyostelium</italic> and melanoma.</article-title>
+<source><italic toggle="yes">J R Soc Interface.</italic></source>
+<year>2016</year>;<volume>13</volume>(<issue>123</issue>): pii: 20160695.
+<pub-id pub-id-type="doi">10.1098/rsif.2016.0695</pub-id>
+
+<pub-id pub-id-type="pmid">27798280</pub-id><pub-id pub-id-type="pmcid">PMC5095226</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726938986">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-12"><label>12</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Méhes</surname><given-names>E</given-names></name><name name-style="western"><surname>Vicsek</surname><given-names>T</given-names></name></person-group>:
+<article-title>Collective motion of cells: from experiments to models.</article-title>
+<source><italic toggle="yes">Integr Biol (Camb).</italic></source>
+<year>2014</year>;<volume>6</volume>(<issue>9</issue>):<fpage>831</fpage>–<lpage>54</lpage>.
+<pub-id pub-id-type="doi">10.1039/c4ib00115j</pub-id>
+<pub-id pub-id-type="pmid">25056221</pub-id></mixed-citation></ref><ref id="ref-13"><label>13</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cai</surname><given-names>D</given-names></name><name name-style="western"><surname>Dai</surname><given-names>W</given-names></name><name name-style="western"><surname>Prasad</surname><given-names>M</given-names></name><etal/></person-group>:
+<article-title>Modeling and analysis of collective cell migration in an
+<italic toggle="yes">in vivo</italic> three-dimensional environment.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2016</year>;<volume>113</volume>(<issue>15</issue>):<fpage>E2134</fpage>–<lpage>41</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.1522656113</pub-id>
+
+<pub-id pub-id-type="pmid">27035964</pub-id><pub-id pub-id-type="pmcid">PMC4839456</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726258630">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-14"><label>14</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Bi</surname><given-names>D</given-names></name><name name-style="western"><surname>Yang</surname><given-names>X</given-names></name><name name-style="western"><surname>Marchetti</surname><given-names>MC</given-names></name><etal/></person-group>:
+<article-title>Motility-driven glass and jamming transitions in biological tissues.</article-title>
+<source><italic toggle="yes">Phys Rev X.</italic></source>
+<year>2016</year>;<volume>6</volume>(<issue>2</issue>): pii: 021011.
+<pub-id pub-id-type="doi">10.1103/PhysRevX.6.021011</pub-id>
+
+<pub-id pub-id-type="pmid">28966874</pub-id><pub-id pub-id-type="pmcid">PMC5619672</pub-id></mixed-citation></ref><ref id="ref-15"><label>15</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Ariel</surname><given-names>G</given-names></name><name name-style="western"><surname>Ayali</surname><given-names>A</given-names></name></person-group>:
+<article-title>Locust Collective Motion and Its Modeling.</article-title>
+<source><italic toggle="yes">PLoS Comput Biol.</italic></source>
+<year>2015</year>;<volume>11</volume>(<issue>12</issue>):<fpage>e1004522</fpage>.
+<pub-id pub-id-type="doi">10.1371/journal.pcbi.1004522</pub-id>
+
+<pub-id pub-id-type="pmid">26656851</pub-id><pub-id pub-id-type="pmcid">PMC4675544</pub-id></mixed-citation></ref><ref id="ref-16"><label>16</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Ranft</surname><given-names>J</given-names></name><name name-style="western"><surname>Basan</surname><given-names>M</given-names></name><name name-style="western"><surname>Elgeti</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Fluidization of tissues by cell division and apoptosis.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2010</year>;<volume>107</volume>(<issue>49</issue>):<fpage>20863</fpage>–<lpage>8</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.1011086107</pub-id>
+
+<pub-id pub-id-type="pmid">21078958</pub-id><pub-id pub-id-type="pmcid">PMC3000289</pub-id></mixed-citation></ref><ref id="ref-17"><label>17</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Prost</surname><given-names>J</given-names></name><name name-style="western"><surname>Jülicher</surname><given-names>F</given-names></name><name name-style="western"><surname>Joanny</surname><given-names>JF</given-names></name></person-group>:
+<article-title>Active gel physics.</article-title>
+<source><italic toggle="yes">Nat Phys.</italic></source>
+<year>2015</year>;<volume>11</volume>:<fpage>111</fpage>–<lpage>7</lpage>.
+<pub-id pub-id-type="doi">10.1038/nphys3224</pub-id>
+</mixed-citation></ref><ref id="ref-18"><label>18</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Lee</surname><given-names>P</given-names></name><name name-style="western"><surname>Wolgemuth</surname><given-names>CW</given-names></name></person-group>:
+<article-title>Crawling cells can close wounds without purse strings or signaling.</article-title>
+<source><italic toggle="yes">PLoS Comput Biol.</italic></source>
+<year>2011</year>;<volume>7</volume>(<issue>3</issue>):<fpage>e1002007</fpage>.
+<pub-id pub-id-type="doi">10.1371/journal.pcbi.1002007</pub-id>
+
+<pub-id pub-id-type="pmid">21423710</pub-id><pub-id pub-id-type="pmcid">PMC3053312</pub-id></mixed-citation></ref><ref id="ref-19"><label>19</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Poujade</surname><given-names>M</given-names></name><name name-style="western"><surname>Grasland-Mongrain</surname><given-names>E</given-names></name><name name-style="western"><surname>Hertzog</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Collective migration of an epithelial monolayer in response to a model wound.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2007</year>;<volume>104</volume>(<issue>41</issue>):<fpage>15988</fpage>–<lpage>93</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.0705062104</pub-id>
+
+<pub-id pub-id-type="pmid">17905871</pub-id><pub-id pub-id-type="pmcid">PMC2042149</pub-id></mixed-citation></ref><ref id="ref-20"><label>20</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Trepat</surname><given-names>X</given-names></name><name name-style="western"><surname>Fredberg</surname><given-names>JJ</given-names></name></person-group>:
+<article-title>Plithotaxis and emergent dynamics in collective cellular migration.</article-title>
+<source><italic toggle="yes">Trends Cell Biol.</italic></source>
+<year>2011</year>;<volume>21</volume>(<issue>11</issue>):<fpage>638</fpage>–<lpage>46</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.tcb.2011.06.006</pub-id>
+
+<pub-id pub-id-type="pmid">21784638</pub-id><pub-id pub-id-type="pmcid">PMC3202659</pub-id></mixed-citation></ref><ref id="ref-21"><label>21</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Geudens</surname><given-names>I</given-names></name><name name-style="western"><surname>Gerhardt</surname><given-names>H</given-names></name></person-group>:
+<article-title>Coordinating cell behaviour during blood vessel formation.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2011</year>;<volume>138</volume>(<issue>21</issue>):<fpage>4569</fpage>–<lpage>83</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.062323</pub-id>
+<pub-id pub-id-type="pmid">21965610</pub-id></mixed-citation></ref><ref id="ref-22"><label>22</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Ochoa-Espinosa</surname><given-names>A</given-names></name><name name-style="western"><surname>Affolter</surname><given-names>M</given-names></name></person-group>:
+<article-title>Branching morphogenesis: from cells to organs and back.</article-title>
+<source><italic toggle="yes">Cold Spring Harb Perspect Biol.</italic></source>
+<year>2012</year>;<volume>4</volume>(<issue>10</issue>): pii: a008243.
+<pub-id pub-id-type="doi">10.1101/cshperspect.a008243</pub-id>
+
+<pub-id pub-id-type="pmid">22798543</pub-id><pub-id pub-id-type="pmcid">PMC3475165</pub-id></mixed-citation></ref><ref id="ref-23"><label>23</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Kong</surname><given-names>D</given-names></name><name name-style="western"><surname>Wolf</surname><given-names>F</given-names></name><name name-style="western"><surname>Großhans</surname><given-names>J</given-names></name></person-group>:
+<article-title>Forces directing germ-band extension in
+<italic toggle="yes">Drosophila</italic> embryos.</article-title>
+<source><italic toggle="yes">Mech Dev.</italic></source>
+<year>2017</year>;<volume>144</volume>(<issue>Pt A</issue>):<fpage>11</fpage>–<lpage>22</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.mod.2016.12.001</pub-id>
+<pub-id pub-id-type="pmid">28013027</pub-id></mixed-citation></ref><ref id="ref-24"><label>24</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Prasad</surname><given-names>M</given-names></name><name name-style="western"><surname>Wang</surname><given-names>X</given-names></name><name name-style="western"><surname>He</surname><given-names>L</given-names></name><etal/></person-group>:
+<article-title>Border Cell Migration: A Model System for Live Imaging and Genetic Analysis of Collective Cell Movement.</article-title>
+<source><italic toggle="yes">Methods Mol Biol.</italic></source>
+<year>2015</year>;<volume>1328</volume>:<fpage>89</fpage>–<lpage>97</lpage>.
+<pub-id pub-id-type="doi">10.1007/978-1-4939-2851-4_6</pub-id>
+
+<pub-id pub-id-type="pmid">26324431</pub-id><pub-id pub-id-type="pmcid">PMC4762686</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725760994">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-25"><label>25</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Riahi</surname><given-names>R</given-names></name><name name-style="western"><surname>Sun</surname><given-names>J</given-names></name><name name-style="western"><surname>Wang</surname><given-names>S</given-names></name><etal/></person-group>:
+<article-title>Notch1-Dll4 signalling and mechanical force regulate leader cell formation during collective cell migration.</article-title>
+<source><italic toggle="yes">Nat Commun.</italic></source>
+<year>2015</year>;<volume>6</volume>: 6556.
+<pub-id pub-id-type="doi">10.1038/ncomms7556</pub-id>
+
+<pub-id pub-id-type="pmid">25766473</pub-id><pub-id pub-id-type="pmcid">PMC4380165</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725388703">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-26"><label>26</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Kollimada</surname><given-names>SA</given-names></name><name name-style="western"><surname>Kulkarni</surname><given-names>AH</given-names></name><name name-style="western"><surname>Ravan</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Advancing Edge Speeds of Epithelial Monolayers Depend on Their Initial Confining Geometry.</article-title>
+<source><italic toggle="yes">PLoS One.</italic></source>
+<year>2016</year>;<volume>11</volume>(<issue>4</issue>):<fpage>e0153471</fpage>.
+<pub-id pub-id-type="doi">10.1371/journal.pone.0153471</pub-id>
+
+<pub-id pub-id-type="pmid">27078632</pub-id><pub-id pub-id-type="pmcid">PMC4831833</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726286234">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-27"><label>27</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Plutoni</surname><given-names>C</given-names></name><name name-style="western"><surname>Bazellieres</surname><given-names>E</given-names></name><name name-style="western"><surname>Le Borgne-Rochet</surname><given-names>M</given-names></name><etal/></person-group>:
+<article-title>P-cadherin promotes collective cell migration via a Cdc42-mediated increase in mechanical forces.</article-title>
+<source><italic toggle="yes">J Cell Biol.</italic></source>
+<year>2016</year>;<volume>212</volume>(<issue>2</issue>):<fpage>199</fpage>–<lpage>217</lpage>.
+<pub-id pub-id-type="doi">10.1083/jcb.201505105</pub-id>
+
+<pub-id pub-id-type="pmid">26783302</pub-id><pub-id pub-id-type="pmcid">PMC4738379</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726084566">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-28"><label>28</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Sunyer</surname><given-names>R</given-names></name><name name-style="western"><surname>Conte</surname><given-names>V</given-names></name><name name-style="western"><surname>Escribano</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Collective cell durotaxis emerges from long-range intercellular force transmission.</article-title>
+<source><italic toggle="yes">Science.</italic></source>
+<year>2016</year>;<volume>353</volume>(<issue>6304</issue>):<fpage>1157</fpage>–<lpage>61</lpage>.
+<pub-id pub-id-type="doi">10.1126/science.aaf7119</pub-id>
+<pub-id pub-id-type="pmid">27609894</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726723339">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-29"><label>29</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Brugués</surname><given-names>A</given-names></name><name name-style="western"><surname>Anon</surname><given-names>E</given-names></name><name name-style="western"><surname>Conte</surname><given-names>V</given-names></name><etal/></person-group>:
+<article-title>Forces driving epithelial wound healing.</article-title>
+<source><italic toggle="yes">Nat Phys.</italic></source>
+<year>2014</year>;<volume>10</volume>(<issue>9</issue>):<fpage>683</fpage>–<lpage>90</lpage>.
+<pub-id pub-id-type="doi">10.1038/nphys3040</pub-id>
+
+<pub-id pub-id-type="pmid">27340423</pub-id><pub-id pub-id-type="pmcid">PMC4915550</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727342515">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-30"><label>30</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Reffay</surname><given-names>M</given-names></name><name name-style="western"><surname>Parrini</surname><given-names>MC</given-names></name><name name-style="western"><surname>Cochet-Escartin</surname><given-names>O</given-names></name><etal/></person-group>:
+<article-title>Interplay of RhoA and mechanical forces in collective cell migration driven by leader cells.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2014</year>;<volume>16</volume>(<issue>3</issue>):<fpage>217</fpage>–<lpage>23</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb2917</pub-id>
+<pub-id pub-id-type="pmid">24561621</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718285408">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-31"><label>31</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Yamaguchi</surname><given-names>N</given-names></name><name name-style="western"><surname>Mizutani</surname><given-names>T</given-names></name><name name-style="western"><surname>Kawabata</surname><given-names>K</given-names></name><etal/></person-group>:
+<article-title>Leader cells regulate collective cell migration via Rac activation in the downstream signaling of integrin β1 and PI3K.</article-title>
+<source><italic toggle="yes">Sci Rep.</italic></source>
+<year>2015</year>;<volume>5</volume>: 7656.
+<pub-id pub-id-type="doi">10.1038/srep07656</pub-id>
+
+<pub-id pub-id-type="pmid">25563751</pub-id><pub-id pub-id-type="pmcid">PMC5379035</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725299947">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-32"><label>32</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Yokoyama</surname><given-names>S</given-names></name><name name-style="western"><surname>Matsui</surname><given-names>TS</given-names></name><name name-style="western"><surname>Deguchi</surname><given-names>S</given-names></name></person-group>:
+<article-title>New wrinkling substrate assay reveals traction force fields of leader and follower cells undergoing collective migration.</article-title>
+<source><italic toggle="yes">Biochem Biophys Res Commun.</italic></source>
+<year>2017</year>;<volume>482</volume>(<issue>4</issue>):<fpage>975</fpage>–<lpage>9</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.bbrc.2016.11.142</pub-id>
+<pub-id pub-id-type="pmid">27899318</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727054625">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-33"><label>33</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Serra-Picamal</surname><given-names>X</given-names></name><name name-style="western"><surname>Conte</surname><given-names>V</given-names></name><name name-style="western"><surname>Sunyer</surname><given-names>R</given-names></name><etal/></person-group>:
+<article-title>Mapping forces and kinematics during collective cell migration.</article-title>
+<source><italic toggle="yes">Methods Cell Biol.</italic></source>
+<year>2015</year>;<volume>125</volume>:<fpage>309</fpage>–<lpage>30</lpage>.
+<pub-id pub-id-type="doi">10.1016/bs.mcb.2014.11.003</pub-id>
+<pub-id pub-id-type="pmid">25640436</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725337094">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-34"><label>34</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Caley</surname><given-names>MP</given-names></name><name name-style="western"><surname>Martins</surname><given-names>VL</given-names></name><name name-style="western"><surname>O'Toole</surname><given-names>EA</given-names></name></person-group>:
+<article-title>Metalloproteinases and Wound Healing.</article-title>
+<source><italic toggle="yes">Adv Wound Care (New Rochelle).</italic></source>
+<year>2015</year>;<volume>4</volume>(<issue>4</issue>):<fpage>225</fpage>–<lpage>34</lpage>.
+<pub-id pub-id-type="doi">10.1089/wound.2014.0581</pub-id>
+
+<pub-id pub-id-type="pmid">25945285</pub-id><pub-id pub-id-type="pmcid">PMC4397992</pub-id></mixed-citation></ref><ref id="ref-35"><label>35</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Rohani</surname><given-names>MG</given-names></name><name name-style="western"><surname>Parks</surname><given-names>WC</given-names></name></person-group>:
+<article-title>Matrix remodeling by MMPs during wound repair.</article-title>
+<source><italic toggle="yes">Matrix Biol.</italic></source>
+<year>2015</year>;<volume>44–46</volume>:<fpage>113</fpage>–<lpage>21</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.matbio.2015.03.002</pub-id>
+<pub-id pub-id-type="pmid">25770908</pub-id></mixed-citation></ref><ref id="ref-36"><label>36</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Saarialho-Kere</surname><given-names>UK</given-names></name><name name-style="western"><surname>Pentland</surname><given-names>AP</given-names></name><name name-style="western"><surname>Birkedal-Hansen</surname><given-names>H</given-names></name><etal/></person-group>:
+<article-title>Distinct populations of basal keratinocytes express stromelysin-1 and stromelysin-2 in chronic wounds.</article-title>
+<source><italic toggle="yes">J Clin Invest.</italic></source>
+<year>1994</year>;<volume>94</volume>(<issue>1</issue>):<fpage>79</fpage>–<lpage>88</lpage>.
+<pub-id pub-id-type="doi">10.1172/JCI117351</pub-id>
+
+<pub-id pub-id-type="pmid">8040294</pub-id><pub-id pub-id-type="pmcid">PMC296284</pub-id></mixed-citation></ref><ref id="ref-37"><label>37</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Saarialho-Kere</surname><given-names>U</given-names></name><name name-style="western"><surname>Kerkelä</surname><given-names>E</given-names></name><name name-style="western"><surname>Jahkola</surname><given-names>T</given-names></name><etal/></person-group>:
+<article-title>Epilysin (MMP-28) expression is associated with cell proliferation during epithelial repair.</article-title>
+<source><italic toggle="yes">J Invest Dermatol.</italic></source>
+<year>2002</year>;<volume>119</volume>(<issue>1</issue>):<fpage>14</fpage>–<lpage>21</lpage>.
+<pub-id pub-id-type="doi">10.1046/j.1523-1747.2002.01790.x</pub-id>
+<pub-id pub-id-type="pmid">12164918</pub-id></mixed-citation></ref><ref id="ref-38"><label>38</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Danielsen</surname><given-names>PL</given-names></name><name name-style="western"><surname>Holst</surname><given-names>AV</given-names></name><name name-style="western"><surname>Maltesen</surname><given-names>HR</given-names></name><etal/></person-group>:
+<article-title>Matrix metalloproteinase-8 overexpression prevents proper tissue repair.</article-title>
+<source><italic toggle="yes">Surgery.</italic></source>
+<year>2011</year>;<volume>150</volume>(<issue>5</issue>):<fpage>897</fpage>–<lpage>906</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.surg.2011.06.016</pub-id>
+<pub-id pub-id-type="pmid">21875735</pub-id></mixed-citation></ref><ref id="ref-39"><label>39</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Gascard</surname><given-names>P</given-names></name><name name-style="western"><surname>Tlsty</surname><given-names>TD</given-names></name></person-group>:
+<article-title>Carcinoma-associated fibroblasts: orchestrating the composition of malignancy.</article-title>
+<source><italic toggle="yes">Genes Dev.</italic></source>
+<year>2016</year>;<volume>30</volume>(<issue>9</issue>):<fpage>1002</fpage>–<lpage>19</lpage>.
+<pub-id pub-id-type="doi">10.1101/gad.279737.116</pub-id>
+
+<pub-id pub-id-type="pmid">27151975</pub-id><pub-id pub-id-type="pmcid">PMC4863733</pub-id></mixed-citation></ref><ref id="ref-40"><label>40</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Tse</surname><given-names>JM</given-names></name><name name-style="western"><surname>Cheng</surname><given-names>G</given-names></name><name name-style="western"><surname>Tyrrell</surname><given-names>JA</given-names></name><etal/></person-group>:
+<article-title>Mechanical compression drives cancer cells toward invasive phenotype.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2012</year>;<volume>109</volume>(<issue>3</issue>):<fpage>911</fpage>–<lpage>6</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.1118910109</pub-id>
+
+<pub-id pub-id-type="pmid">22203958</pub-id><pub-id pub-id-type="pmcid">PMC3271885</pub-id></mixed-citation></ref><ref id="ref-41"><label>41</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Gaggioli</surname><given-names>C</given-names></name><name name-style="western"><surname>Hooper</surname><given-names>S</given-names></name><name name-style="western"><surname>Hidalgo-Carcedo</surname><given-names>C</given-names></name><etal/></person-group>:
+<article-title>Fibroblast-led collective invasion of carcinoma cells with differing roles for RhoGTPases in leading and following cells.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2007</year>;<volume>9</volume>(<issue>12</issue>):<fpage>1392</fpage>–<lpage>400</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb1658</pub-id>
+<pub-id pub-id-type="pmid">18037882</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1098276">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-42"><label>42</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Attieh</surname><given-names>Y</given-names></name><name name-style="western"><surname>Vignjevic</surname><given-names>DM</given-names></name></person-group>:
+<article-title>The hallmarks of CAFs in cancer invasion.</article-title>
+<source><italic toggle="yes">Eur J Cell Biol.</italic></source>
+<year>2016</year>;<volume>95</volume>(<issue>11</issue>):<fpage>493</fpage>–<lpage>502</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ejcb.2016.07.004</pub-id>
+<pub-id pub-id-type="pmid">27575401</pub-id></mixed-citation></ref><ref id="ref-43"><label>43</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Labernadie</surname><given-names>A</given-names></name><name name-style="western"><surname>Kato</surname><given-names>T</given-names></name><name name-style="western"><surname>Brugués</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>A mechanically active heterotypic E-cadherin/N-cadherin adhesion enables fibroblasts to drive cancer cell invasion.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2017</year>;<volume>19</volume>(<issue>3</issue>):<fpage>224</fpage>–<lpage>37</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb3478</pub-id>
+<pub-id pub-id-type="pmid">28218910</pub-id><pub-id pub-id-type="pmcid">PMC5831988</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727326037">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-44"><label>44</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Ubezio</surname><given-names>B</given-names></name><name name-style="western"><surname>Blanco</surname><given-names>RA</given-names></name><name name-style="western"><surname>Geudens</surname><given-names>I</given-names></name><etal/></person-group>:
+<article-title>Synchronization of endothelial Dll4-Notch dynamics switch blood vessels from branching to expansion.</article-title>
+<source><italic toggle="yes">eLife.</italic></source>
+<year>2016</year>;<volume>5</volume>: pii: e12167.
+<pub-id pub-id-type="doi">10.7554/eLife.12167</pub-id>
+
+<pub-id pub-id-type="pmid">27074663</pub-id><pub-id pub-id-type="pmcid">PMC4894757</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726281277">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-45"><label>45</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Bentley</surname><given-names>K</given-names></name><name name-style="western"><surname>Franco</surname><given-names>CA</given-names></name><name name-style="western"><surname>Philippides</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>The role of differential VE-cadherin dynamics in cell rearrangement during angiogenesis.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2014</year>;<volume>16</volume>(<issue>4</issue>):<fpage>309</fpage>–<lpage>21</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb2926</pub-id>
+<pub-id pub-id-type="pmid">24658686</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718321244">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-46"><label>46</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Costa</surname><given-names>G</given-names></name><name name-style="western"><surname>Harrington</surname><given-names>KI</given-names></name><name name-style="western"><surname>Lovegrove</surname><given-names>HE</given-names></name><etal/></person-group>:
+<article-title>Asymmetric division coordinates collective cell migration in angiogenesis.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2016</year>;<volume>18</volume>(<issue>12</issue>):<fpage>1292</fpage>–<lpage>301</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb3443</pub-id>
+
+<pub-id pub-id-type="pmid">27870831</pub-id><pub-id pub-id-type="pmcid">PMC5548250</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727004293">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-47"><label>47</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Yang</surname><given-names>Y</given-names></name><name name-style="western"><surname>Jamilpour</surname><given-names>N</given-names></name><name name-style="western"><surname>Yao</surname><given-names>B</given-names></name><etal/></person-group>:
+<article-title>Probing Leader Cells in Endothelial Collective Migration by Plasma Lithography Geometric Confinement.</article-title>
+<source><italic toggle="yes">Sci Rep.</italic></source>
+<year>2016</year>;<volume>6</volume>: 22707.
+<pub-id pub-id-type="doi">10.1038/srep22707</pub-id>
+
+<pub-id pub-id-type="pmid">26936382</pub-id><pub-id pub-id-type="pmcid">PMC4776176</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726190677">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-48"><label>48</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Bianco</surname><given-names>A</given-names></name><name name-style="western"><surname>Poukkula</surname><given-names>M</given-names></name><name name-style="western"><surname>Cliffe</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Two distinct modes of guidance signalling during collective migration of border cells.</article-title>
+<source><italic toggle="yes">Nature.</italic></source>
+<year>2007</year>;<volume>448</volume>(<issue>7151</issue>):<fpage>362</fpage>–<lpage>5</lpage>.
+<pub-id pub-id-type="doi">10.1038/nature05965</pub-id>
+<pub-id pub-id-type="pmid">17637670</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1088953">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-49"><label>49</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cliffe</surname><given-names>A</given-names></name><name name-style="western"><surname>Doupé</surname><given-names>DP</given-names></name><name name-style="western"><surname>Sung</surname><given-names>H</given-names></name><etal/></person-group>:
+<article-title>Quantitative 3D analysis of complex single border cell behaviors in coordinated collective cell migration.</article-title>
+<source><italic toggle="yes">Nat Commun.</italic></source>
+<year>2017</year>;<volume>8</volume>: 14905.
+<pub-id pub-id-type="doi">10.1038/ncomms14905</pub-id>
+
+<pub-id pub-id-type="pmid">28374738</pub-id><pub-id pub-id-type="pmcid">PMC5382290</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727475616">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-50"><label>50</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Inaki</surname><given-names>M</given-names></name><name name-style="western"><surname>Vishnu</surname><given-names>S</given-names></name><name name-style="western"><surname>Cliffe</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Effective guidance of collective migration based on differences in cell states.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2012</year>;<volume>109</volume>(<issue>6</issue>):<fpage>2027</fpage>–<lpage>32</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.1115260109</pub-id>
+
+<pub-id pub-id-type="pmid">22308382</pub-id><pub-id pub-id-type="pmcid">PMC3277546</pub-id></mixed-citation></ref><ref id="ref-51"><label>51</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Combedazou</surname><given-names>A</given-names></name><name name-style="western"><surname>Choesmel-Cadamuro</surname><given-names>V</given-names></name><name name-style="western"><surname>Gay</surname><given-names>G</given-names></name><etal/></person-group>:
+<article-title>Myosin II governs collective cell migration behaviour downstream of guidance receptor signalling.</article-title>
+<source><italic toggle="yes">J Cell Sci.</italic></source>
+<year>2017</year>;<volume>130</volume>(<issue>1</issue>):<fpage>97</fpage>–<lpage>103</lpage>.
+<pub-id pub-id-type="doi">10.1242/jcs.179952</pub-id>
+<pub-id pub-id-type="pmid">27034137</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726260000">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-52"><label>52</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cai</surname><given-names>D</given-names></name><name name-style="western"><surname>Chen</surname><given-names>SC</given-names></name><name name-style="western"><surname>Prasad</surname><given-names>M</given-names></name><etal/></person-group>:
+<article-title>Mechanical feedback through E-cadherin promotes direction sensing during collective cell migration.</article-title>
+<source><italic toggle="yes">Cell.</italic></source>
+<year>2014</year>;<volume>157</volume>(<issue>5</issue>):<fpage>1146</fpage>–<lpage>59</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.cell.2014.03.045</pub-id>
+
+<pub-id pub-id-type="pmid">24855950</pub-id><pub-id pub-id-type="pmcid">PMC4118667</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718415460">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-53"><label>53</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Montell</surname><given-names>DJ</given-names></name><name name-style="western"><surname>Yoon</surname><given-names>WH</given-names></name><name name-style="western"><surname>Starz-Gaiano</surname><given-names>M</given-names></name></person-group>:
+<article-title>Group choreography: mechanisms orchestrating the collective movement of border cells.</article-title>
+<source><italic toggle="yes">Nat Rev Mol Cell Biol.</italic></source>
+<year>2012</year>;<volume>13</volume>(<issue>10</issue>):<fpage>631</fpage>–<lpage>45</lpage>.
+<pub-id pub-id-type="doi">10.1038/nrm3433</pub-id>
+
+<pub-id pub-id-type="pmid">23000794</pub-id><pub-id pub-id-type="pmcid">PMC4099007</pub-id></mixed-citation></ref><ref id="ref-54"><label>54</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Colombié</surname><given-names>N</given-names></name><name name-style="western"><surname>Choesmel-Cadamuro</surname><given-names>V</given-names></name><name name-style="western"><surname>Series</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Non-autonomous role of Cdc42 in cell-cell communication during collective migration.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>2017</year>;<volume>423</volume>(<issue>1</issue>):<fpage>12</fpage>–<lpage>8</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ydbio.2017.01.018</pub-id>
+<pub-id pub-id-type="pmid">28143705</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727259206">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-55"><label>55</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Fernández-Espartero</surname><given-names>CH</given-names></name><name name-style="western"><surname>Ramel</surname><given-names>D</given-names></name><name name-style="western"><surname>Farago</surname><given-names>M</given-names></name><etal/></person-group>:
+<article-title>GTP exchange factor Vav regulates guided cell migration by coupling guidance receptor signalling to local Rac activation.</article-title>
+<source><italic toggle="yes">J Cell Sci.</italic></source>
+<year>2013</year>;<volume>126</volume>(<issue>Pt 10</issue>):<fpage>2285</fpage>–<lpage>93</lpage>.
+<pub-id pub-id-type="doi">10.1242/jcs.124438</pub-id>
+<pub-id pub-id-type="pmid">23525006</pub-id></mixed-citation></ref><ref id="ref-56"><label>56</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Wang</surname><given-names>X</given-names></name><name name-style="western"><surname>He</surname><given-names>L</given-names></name><name name-style="western"><surname>Wu</surname><given-names>YI</given-names></name><etal/></person-group>:
+<article-title>Light-mediated activation reveals a key role for Rac in collective guidance of cell movement
+<italic toggle="yes">in vivo</italic>.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2010</year>;<volume>12</volume>(<issue>6</issue>):<fpage>591</fpage>–<lpage>7</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb2061</pub-id>
+
+<pub-id pub-id-type="pmid">20473296</pub-id><pub-id pub-id-type="pmcid">PMC2929827</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/3437967">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-57"><label>57</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Malet-Engra</surname><given-names>G</given-names></name><name name-style="western"><surname>Yu</surname><given-names>W</given-names></name><name name-style="western"><surname>Oldani</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Collective cell motility promotes chemotactic prowess and resistance to chemorepulsion.</article-title>
+<source><italic toggle="yes">Curr Biol.</italic></source>
+<year>2015</year>;<volume>25</volume>(<issue>2</issue>):<fpage>242</fpage>–<lpage>50</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.cub.2014.11.030</pub-id>
+<pub-id pub-id-type="pmid">25578904</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725308768">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-58"><label>58</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Inman</surname><given-names>JL</given-names></name><name name-style="western"><surname>Robertson</surname><given-names>C</given-names></name><name name-style="western"><surname>Mott</surname><given-names>JD</given-names></name><etal/></person-group>:
+<article-title>Mammary gland development: cell fate specification, stem cells and the microenvironment.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2015</year>;<volume>142</volume>(<issue>6</issue>):<fpage>1028</fpage>–<lpage>42</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.087643</pub-id>
+<pub-id pub-id-type="pmid">25758218</pub-id></mixed-citation></ref><ref id="ref-59"><label>59</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Spurlin</surname><given-names>JW</given-names><suffix>3rd</suffix></name><name name-style="western"><surname>Nelson</surname><given-names>CM</given-names></name></person-group>:
+<article-title>Building branched tissue structures: from single cell guidance to coordinated construction.</article-title>
+<source><italic toggle="yes">Philos Trans R Soc Lond B Biol Sci.</italic></source>
+<year>2017</year>;<volume>372</volume>(<issue>1720</issue>): pii: 20150527.
+<pub-id pub-id-type="doi">10.1098/rstb.2015.0527</pub-id>
+
+<pub-id pub-id-type="pmid">28348257</pub-id><pub-id pub-id-type="pmcid">PMC5379029</pub-id></mixed-citation></ref><ref id="ref-60"><label>60</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Feinberg</surname><given-names>TY</given-names></name><name name-style="western"><surname>Rowe</surname><given-names>RG</given-names></name><name name-style="western"><surname>Saunders</surname><given-names>TL</given-names></name><etal/></person-group>:
+<article-title>Functional roles of MMP14 and MMP15 in early postnatal mammary gland development.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2016</year>;<volume>143</volume>(<issue>21</issue>):<fpage>3956</fpage>–<lpage>68</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.136259</pub-id>
+
+<pub-id pub-id-type="pmid">27633994</pub-id><pub-id pub-id-type="pmcid">PMC5117140</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726742284">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-61"><label>61</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Collective cell migration of the cephalic neural crest: the art of integrating information.</article-title>
+<source><italic toggle="yes">Genesis.</italic></source>
+<year>2011</year>;<volume>49</volume>(<issue>4</issue>):<fpage>164</fpage>–<lpage>76</lpage>.
+<pub-id pub-id-type="doi">10.1002/dvg.20700</pub-id>
+<pub-id pub-id-type="pmid">21157935</pub-id></mixed-citation></ref><ref id="ref-62"><label>62</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Schlosser</surname><given-names>G</given-names></name></person-group>:
+<article-title>Vertebrate cranial placodes as evolutionary innovations--the ancestor's tale.</article-title>
+<source><italic toggle="yes">Curr Top Dev Biol.</italic></source>
+<year>2015</year>;<volume>111</volume>:<fpage>235</fpage>–<lpage>300</lpage>.
+<pub-id pub-id-type="doi">10.1016/bs.ctdb.2014.11.008</pub-id>
+<pub-id pub-id-type="pmid">25662263</pub-id></mixed-citation></ref><ref id="ref-63"><label>63</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Steventon</surname><given-names>B</given-names></name><name name-style="western"><surname>Scarpa</surname><given-names>E</given-names></name><etal/></person-group>:
+<article-title>Chase-and-run between adjacent cell populations promotes directional collective migration.</article-title>
+<source><italic toggle="yes">Nat Cell Biol.</italic></source>
+<year>2013</year>;<volume>15</volume>(<issue>7</issue>):<fpage>763</fpage>–<lpage>72</lpage>.
+<pub-id pub-id-type="doi">10.1038/ncb2772</pub-id>
+
+<pub-id pub-id-type="pmid">23770678</pub-id><pub-id pub-id-type="pmcid">PMC4910871</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718020528">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-64"><label>64</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Petrie</surname><given-names>RJ</given-names></name><name name-style="western"><surname>Doyle</surname><given-names>AD</given-names></name><name name-style="western"><surname>Yamada</surname><given-names>KM</given-names></name></person-group>:
+<article-title>Random versus directionally persistent cell migration.</article-title>
+<source><italic toggle="yes">Nat Rev Mol Cell Biol.</italic></source>
+<year>2009</year>;<volume>10</volume>(<issue>8</issue>):<fpage>538</fpage>–<lpage>49</lpage>.
+<pub-id pub-id-type="doi">10.1038/nrm2729</pub-id>
+
+<pub-id pub-id-type="pmid">19603038</pub-id><pub-id pub-id-type="pmcid">PMC2752299</pub-id></mixed-citation></ref><ref id="ref-65"><label>65</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Neural crest delamination and migration: from epithelium-to-mesenchyme transition to collective cell migration.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>2012</year>;<volume>366</volume>(<issue>1</issue>):<fpage>34</fpage>–<lpage>54</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ydbio.2011.12.041</pub-id>
+<pub-id pub-id-type="pmid">22261150</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725274929">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-66"><label>66</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Stramer</surname><given-names>B</given-names></name><name name-style="western"><surname>Mayor</surname><given-names>R</given-names></name></person-group>:
+<article-title>Mechanisms and
+<italic toggle="yes">in vivo</italic> functions of contact inhibition of locomotion.</article-title>
+<source><italic toggle="yes">Nat Rev Mol Cell Biol.</italic></source>
+<year>2016</year>.
+<pub-id pub-id-type="doi">10.1038/nrm.2016.118</pub-id>
+<pub-id pub-id-type="pmid">27677859</pub-id></mixed-citation></ref><ref id="ref-67"><label>67</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Carmona-Fontaine</surname><given-names>C</given-names></name><name name-style="western"><surname>Matthews</surname><given-names>HK</given-names></name><name name-style="western"><surname>Kuriyama</surname><given-names>S</given-names></name><etal/></person-group>:
+<article-title>Contact inhibition of locomotion
+<italic toggle="yes">in vivo</italic> controls neural crest directional migration.</article-title>
+<source><italic toggle="yes">Nature.</italic></source>
+<year>2008</year>;<volume>456</volume>(<issue>7224</issue>):<fpage>957</fpage>–<lpage>61</lpage>.
+<pub-id pub-id-type="doi">10.1038/nature07441</pub-id>
+
+<pub-id pub-id-type="pmid">19078960</pub-id><pub-id pub-id-type="pmcid">PMC2635562</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1137995">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-68"><label>68</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Szabó</surname><given-names>A</given-names></name><name name-style="western"><surname>Melchionda</surname><given-names>M</given-names></name><name name-style="western"><surname>Nastasi</surname><given-names>G</given-names></name><etal/></person-group>:
+<article-title>
+<italic toggle="yes">In vivo</italic> confinement promotes collective migration of neural crest cells.</article-title>
+<source><italic toggle="yes">J Cell Biol.</italic></source>
+<year>2016</year>;<volume>213</volume>(<issue>5</issue>):<fpage>543</fpage>–<lpage>55</lpage>.
+<pub-id pub-id-type="doi">10.1083/jcb.201602083</pub-id>
+
+<pub-id pub-id-type="pmid">27241911</pub-id><pub-id pub-id-type="pmcid">PMC4896058</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726389887">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-69"><label>69</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Marchant</surname><given-names>L</given-names></name><name name-style="western"><surname>Kuriyama</surname><given-names>S</given-names></name><etal/></person-group>:
+<article-title>Collective chemotaxis requires contact-dependent cell polarity.</article-title>
+<source><italic toggle="yes">Dev Cell.</italic></source>
+<year>2010</year>;<volume>19</volume>(<issue>1</issue>):<fpage>39</fpage>–<lpage>53</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.devcel.2010.06.012</pub-id>
+
+<pub-id pub-id-type="pmid">20643349</pub-id><pub-id pub-id-type="pmcid">PMC2913244</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/4576956">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-70"><label>70</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Carmona-Fontaine</surname><given-names>C</given-names></name><name name-style="western"><surname>Theveneau</surname><given-names>E</given-names></name><name name-style="western"><surname>Tzekou</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>Complement fragment C3a controls mutual cell attraction during collective cell migration.</article-title>
+<source><italic toggle="yes">Dev Cell.</italic></source>
+<year>2011</year>;<volume>21</volume>(<issue>6</issue>):<fpage>1026</fpage>–<lpage>37</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.devcel.2011.10.012</pub-id>
+
+<pub-id pub-id-type="pmid">22118769</pub-id><pub-id pub-id-type="pmcid">PMC3272547</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/13386960">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-71"><label>71</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Kulesa</surname><given-names>PM</given-names></name><name name-style="western"><surname>Fraser</surname><given-names>SE</given-names></name></person-group>:
+<article-title>Neural crest cell dynamics revealed by time-lapse video microscopy of whole embryo chick explant cultures.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>1998</year>;<volume>204</volume>(<issue>2</issue>):<fpage>327</fpage>–<lpage>44</lpage>.
+<pub-id pub-id-type="doi">10.1006/dbio.1998.9082</pub-id>
+<pub-id pub-id-type="pmid">9882474</pub-id></mixed-citation></ref><ref id="ref-72"><label>72</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Kulesa</surname><given-names>PM</given-names></name><name name-style="western"><surname>Fraser</surname><given-names>SE</given-names></name></person-group>:
+<article-title>In ovo time-lapse analysis of chick hindbrain neural crest cell migration shows cell interactions during migration to the branchial arches.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2000</year>;<volume>127</volume>(<issue>6</issue>):<fpage>1161</fpage>–<lpage>72</lpage>.
+<pub-id pub-id-type="pmid">10683170</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/dev.127.6.1161</pub-id></mixed-citation></ref><ref id="ref-73"><label>73</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Teddy</surname><given-names>JM</given-names></name><name name-style="western"><surname>Kulesa</surname><given-names>PM</given-names></name></person-group>:
+<article-title>
+<italic toggle="yes">In vivo</italic> evidence for short- and long-range cell communication in cranial neural crest cells.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2004</year>;<volume>131</volume>(<issue>24</issue>):<fpage>6141</fpage>–<lpage>51</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.01534</pub-id>
+<pub-id pub-id-type="pmid">15548586</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1022407">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-74"><label>74</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>McLennan</surname><given-names>R</given-names></name><name name-style="western"><surname>Schumacher</surname><given-names>LJ</given-names></name><name name-style="western"><surname>Morrison</surname><given-names>JA</given-names></name><etal/></person-group>:
+<article-title>Neural crest migration is driven by a few trailblazer cells with a unique molecular signature narrowly confined to the invasive front.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2015</year>;<volume>142</volume>(<issue>11</issue>):<fpage>2014</fpage>–<lpage>25</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.117507</pub-id>
+<pub-id pub-id-type="pmid">25977364</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725498765">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-75"><label>75</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>McLennan</surname><given-names>R</given-names></name><name name-style="western"><surname>Schumacher</surname><given-names>LJ</given-names></name><name name-style="western"><surname>Morrison</surname><given-names>JA</given-names></name><etal/></person-group>:
+<article-title>VEGF signals induce trailblazer cell identity that drives neural crest migration.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>2015</year>;<volume>407</volume>(<issue>1</issue>):<fpage>12</fpage>–<lpage>25</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ydbio.2015.08.011</pub-id>
+<pub-id pub-id-type="pmid">26278036</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/725726995">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-76"><label>76</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Wynn</surname><given-names>ML</given-names></name><name name-style="western"><surname>Rupp</surname><given-names>P</given-names></name><name name-style="western"><surname>Trainor</surname><given-names>PA</given-names></name><etal/></person-group>:
+<article-title>Follow-the-leader cell migration requires biased cell-cell contact and local microenvironmental signals.</article-title>
+<source><italic toggle="yes">Phys Biol.</italic></source>
+<year>2013</year>;<volume>10</volume>(<issue>3</issue>):<fpage>35003</fpage>.
+<pub-id pub-id-type="doi">10.1088/1478-3975/10/3/035003</pub-id>
+
+<pub-id pub-id-type="pmid">23735560</pub-id><pub-id pub-id-type="pmcid">PMC3756809</pub-id></mixed-citation></ref><ref id="ref-77"><label>77</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Wynn</surname><given-names>ML</given-names></name><name name-style="western"><surname>Kulesa</surname><given-names>PM</given-names></name><name name-style="western"><surname>Schnell</surname><given-names>S</given-names></name></person-group>:
+<article-title>Computational modelling of cell chain migration reveals mechanisms that sustain follow-the-leader behaviour.</article-title>
+<source><italic toggle="yes">J R Soc Interface.</italic></source>
+<year>2012</year>;<volume>9</volume>(<issue>72</issue>):<fpage>1576</fpage>–<lpage>88</lpage>.
+<pub-id pub-id-type="doi">10.1098/rsif.2011.0726</pub-id>
+
+<pub-id pub-id-type="pmid">22219399</pub-id><pub-id pub-id-type="pmcid">PMC3367809</pub-id></mixed-citation></ref><ref id="ref-78"><label>78</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>McLennan</surname><given-names>R</given-names></name><name name-style="western"><surname>Dyson</surname><given-names>L</given-names></name><name name-style="western"><surname>Prather</surname><given-names>KW</given-names></name><etal/></person-group>:
+<article-title>Multiscale mechanisms of cell migration during development: theory and experiment.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2012</year>;<volume>139</volume>(<issue>16</issue>):<fpage>2935</fpage>–<lpage>44</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.081471</pub-id>
+
+<pub-id pub-id-type="pmid">22764050</pub-id><pub-id pub-id-type="pmcid">PMC3403103</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/717951354">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-79"><label>79</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Richardson</surname><given-names>J</given-names></name><name name-style="western"><surname>Gauert</surname><given-names>A</given-names></name><name name-style="western"><surname>Briones Montecinos</surname><given-names>L</given-names></name><etal/></person-group>:
+<article-title>Leader Cells Define Directionality of Trunk, but Not Cranial, Neural Crest Cell Migration.</article-title>
+<source><italic toggle="yes">Cell Rep.</italic></source>
+<year>2016</year>;<volume>15</volume>(<issue>6</issue>):<fpage>2076</fpage>–<lpage>88</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.celrep.2016.04.067</pub-id>
+
+<pub-id pub-id-type="pmid">27210753</pub-id><pub-id pub-id-type="pmcid">PMC4893160</pub-id></mixed-citation></ref><ref id="ref-80"><label>80</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Martin-Urdiroz</surname><given-names>M</given-names></name><name name-style="western"><surname>Deeks</surname><given-names>MJ</given-names></name><name name-style="western"><surname>Horton</surname><given-names>CG</given-names></name><etal/></person-group>:
+<article-title>The Exocyst Complex in Health and Disease.</article-title>
+<source><italic toggle="yes">Front Cell Dev Biol.</italic></source>
+<year>2016</year>;<volume>4</volume>:<fpage>24</fpage>.
+<pub-id pub-id-type="doi">10.3389/fcell.2016.00024</pub-id>
+
+<pub-id pub-id-type="pmid">27148529</pub-id><pub-id pub-id-type="pmcid">PMC4828438</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/726337324">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-81"><label>81</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cepeda</surname><given-names>EB</given-names></name><name name-style="western"><surname>Dediulia</surname><given-names>T</given-names></name><name name-style="western"><surname>Fernando</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Mechanisms regulating cell membrane localization of the chemokine receptor CXCR4 in human hepatocarcinoma cells.</article-title>
+<source><italic toggle="yes">Biochim Biophys Acta.</italic></source>
+<year>2015</year>;<volume>1853</volume>(<issue>5</issue>):<fpage>1205</fpage>–<lpage>18</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.bbamcr.2015.02.012</pub-id>
+<pub-id pub-id-type="pmid">25704914</pub-id></mixed-citation></ref><ref id="ref-82"><label>82</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Escot</surname><given-names>S</given-names></name><name name-style="western"><surname>Blavet</surname><given-names>C</given-names></name><name name-style="western"><surname>Faure</surname><given-names>E</given-names></name><etal/></person-group>:
+<article-title>Disruption of CXCR4 signaling in pharyngeal neural crest cells causes DiGeorge syndrome-like malformations.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2016</year>;<volume>143</volume>(<issue>4</issue>):<fpage>582</fpage>–<lpage>8</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.126573</pub-id>
+<pub-id pub-id-type="pmid">26755698</pub-id></mixed-citation></ref><ref id="ref-83"><label>83</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Escot</surname><given-names>S</given-names></name><name name-style="western"><surname>Blavet</surname><given-names>C</given-names></name><name name-style="western"><surname>Härtle</surname><given-names>S</given-names></name><etal/></person-group>:
+<article-title>Misregulation of SDF1-CXCR4 signaling impairs early cardiac neural crest cell migration leading to conotruncal defects.</article-title>
+<source><italic toggle="yes">Circ Res.</italic></source>
+<year>2013</year>;<volume>113</volume>(<issue>5</issue>):<fpage>505</fpage>–<lpage>16</lpage>.
+<pub-id pub-id-type="doi">10.1161/CIRCRESAHA.113.301333</pub-id>
+<pub-id pub-id-type="pmid">23838132</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718029054">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-84"><label>84</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Olesnicky Killian</surname><given-names>EC</given-names></name><name name-style="western"><surname>Birkholz</surname><given-names>DA</given-names></name><name name-style="western"><surname>Artinger</surname><given-names>KB</given-names></name></person-group>:
+<article-title>A role for chemokine signaling in neural crest cell migration and craniofacial development.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>2009</year>;<volume>333</volume>(<issue>1</issue>):<fpage>161</fpage>–<lpage>72</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.ydbio.2009.06.031</pub-id>
+
+<pub-id pub-id-type="pmid">19576198</pub-id><pub-id pub-id-type="pmcid">PMC2728170</pub-id></mixed-citation></ref><ref id="ref-85"><label>85</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Patterson</surname><given-names>RA</given-names></name><name name-style="western"><surname>Cavanaugh</surname><given-names>AM</given-names></name><name name-style="western"><surname>Cantemir</surname><given-names>V</given-names></name><etal/></person-group>:
+<article-title>MT2-MMP expression during early avian morphogenesis.</article-title>
+<source><italic toggle="yes">Anat Rec (Hoboken).</italic></source>
+<year>2013</year>;<volume>296</volume>(<issue>1</issue>):<fpage>64</fpage>–<lpage>70</lpage>.
+<pub-id pub-id-type="doi">10.1002/ar.22618</pub-id>
+
+<pub-id pub-id-type="pmid">23161772</pub-id><pub-id pub-id-type="pmcid">PMC3535580</pub-id></mixed-citation></ref><ref id="ref-86"><label>86</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cantemir</surname><given-names>V</given-names></name><name name-style="western"><surname>Cai</surname><given-names>DH</given-names></name><name name-style="western"><surname>Reedy</surname><given-names>MV</given-names></name><etal/></person-group>:
+<article-title>Tissue inhibitor of metalloproteinase-2 (TIMP-2) expression during cardiac neural crest cell migration and its role in proMMP-2 activation.</article-title>
+<source><italic toggle="yes">Dev Dyn.</italic></source>
+<year>2004</year>;<volume>231</volume>(<issue>4</issue>):<fpage>709</fpage>–<lpage>19</lpage>.
+<pub-id pub-id-type="doi">10.1002/dvdy.20171</pub-id>
+<pub-id pub-id-type="pmid">15497141</pub-id></mixed-citation></ref><ref id="ref-87"><label>87</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Duong</surname><given-names>TD</given-names></name><name name-style="western"><surname>Erickson</surname><given-names>CA</given-names></name></person-group>:
+<article-title>MMP-2 plays an essential role in producing epithelial-mesenchymal transformations in the avian embryo.</article-title>
+<source><italic toggle="yes">Dev Dyn.</italic></source>
+<year>2004</year>;<volume>229</volume>(<issue>1</issue>):<fpage>42</fpage>–<lpage>53</lpage>.
+<pub-id pub-id-type="doi">10.1002/dvdy.10465</pub-id>
+<pub-id pub-id-type="pmid">14699576</pub-id></mixed-citation></ref><ref id="ref-88"><label>88</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cai</surname><given-names>DH</given-names></name><name name-style="western"><surname>Vollberg</surname><given-names>TM</given-names><suffix>Sr</suffix></name><name name-style="western"><surname>Hahn-Dantona</surname><given-names>E</given-names></name><etal/></person-group>:
+<article-title>MMP-2 expression during early avian cardiac and neural crest morphogenesis.</article-title>
+<source><italic toggle="yes">Anat Rec.</italic></source>
+<year>2000</year>;<volume>259</volume>(<issue>2</issue>):<fpage>168</fpage>–<lpage>79</lpage>.
+<pub-id pub-id-type="doi">10.1002/(SICI)1097-0185(20000601)259:2&lt;168::AID-AR7&gt;3.0.CO;2-U</pub-id>
+<pub-id pub-id-type="pmid">10820319</pub-id></mixed-citation></ref><ref id="ref-89"><label>89</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Giambernardi</surname><given-names>TA</given-names></name><name name-style="western"><surname>Sakaguchi</surname><given-names>AY</given-names></name><name name-style="western"><surname>Gluhak</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Neutrophil collagenase (MMP-8) is expressed during early development in neural crest cells as well as in adult melanoma cells.</article-title>
+<source><italic toggle="yes">Matrix Biol.</italic></source>
+<year>2001</year>;<volume>20</volume>(<issue>8</issue>):<fpage>577</fpage>–<lpage>87</lpage>.
+<pub-id pub-id-type="doi">10.1016/S0945-053X(01)00166-4</pub-id>
+<pub-id pub-id-type="pmid">11731274</pub-id></mixed-citation></ref><ref id="ref-90"><label>90</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Leigh</surname><given-names>NR</given-names></name><name name-style="western"><surname>Schupp</surname><given-names>MO</given-names></name><name name-style="western"><surname>Li</surname><given-names>K</given-names></name><etal/></person-group>:
+<article-title>Mmp17b is essential for proper neural crest cell migration
+<italic toggle="yes">in vivo</italic>.</article-title>
+<source><italic toggle="yes">PLoS One.</italic></source>
+<year>2013</year>;<volume>8</volume>(<issue>10</issue>):<fpage>e76484</fpage>.
+<pub-id pub-id-type="doi">10.1371/journal.pone.0076484</pub-id>
+
+<pub-id pub-id-type="pmid">24098510</pub-id><pub-id pub-id-type="pmcid">PMC3788140</pub-id></mixed-citation></ref><ref id="ref-91"><label>91</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Quick</surname><given-names>RE</given-names></name><name name-style="western"><surname>Dunlap</surname><given-names>JA</given-names></name><name name-style="western"><surname>Jessen</surname><given-names>JR</given-names></name></person-group>:
+<article-title>Expression analysis of zebrafish membrane type-2 matrix metalloproteinases during embryonic development.</article-title>
+<source><italic toggle="yes">Gene Expr Patterns.</italic></source>
+<year>2012</year>;<volume>12</volume>(<issue>7–8</issue>):<fpage>254</fpage>–<lpage>60</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.gep.2012.05.003</pub-id>
+<pub-id pub-id-type="pmid">22684036</pub-id></mixed-citation></ref><ref id="ref-92"><label>92</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Williams</surname><given-names>BB</given-names></name><name name-style="western"><surname>Cantrell</surname><given-names>VA</given-names></name><name name-style="western"><surname>Mundell</surname><given-names>NA</given-names></name><etal/></person-group>:
+<article-title>VANGL2 regulates membrane trafficking of MMP14 to control cell polarity and migration.</article-title>
+<source><italic toggle="yes">J Cell Sci.</italic></source>
+<year>2012</year>;<volume>125</volume>(<issue>Pt 9</issue>):<fpage>2141</fpage>–<lpage>7</lpage>.
+<pub-id pub-id-type="doi">10.1242/jcs.097964</pub-id>
+
+<pub-id pub-id-type="pmid">22357946</pub-id><pub-id pub-id-type="pmcid">PMC3367937</pub-id></mixed-citation></ref><ref id="ref-93"><label>93</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Alfandari</surname><given-names>D</given-names></name><name name-style="western"><surname>Wolfsberg</surname><given-names>TG</given-names></name><name name-style="western"><surname>White</surname><given-names>JM</given-names></name><etal/></person-group>:
+<article-title>ADAM 13: a novel ADAM expressed in somitic mesoderm and neural crest cells during
+<italic toggle="yes">Xenopus laevis</italic> development.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>1997</year>;<volume>182</volume>(<issue>2</issue>):<fpage>314</fpage>–<lpage>30</lpage>.
+<pub-id pub-id-type="doi">10.1006/dbio.1996.8458</pub-id>
+<pub-id pub-id-type="pmid">9070330</pub-id></mixed-citation></ref><ref id="ref-94"><label>94</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Cai</surname><given-names>H</given-names></name><name name-style="western"><surname>Krätzschmar</surname><given-names>J</given-names></name><name name-style="western"><surname>Alfandari</surname><given-names>D</given-names></name><etal/></person-group>:
+<article-title>Neural crest-specific and general expression of distinct metalloprotease-disintegrins in early Xenopus laevis development.</article-title>
+<source><italic toggle="yes">Dev Biol.</italic></source>
+<year>1998</year>;<volume>204</volume>(<issue>2</issue>):<fpage>508</fpage>–<lpage>24</lpage>.
+<pub-id pub-id-type="doi">10.1006/dbio.1998.9017</pub-id>
+<pub-id pub-id-type="pmid">9882486</pub-id></mixed-citation></ref><ref id="ref-95"><label>95</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Alfandari</surname><given-names>D</given-names></name><name name-style="western"><surname>Cousin</surname><given-names>H</given-names></name><name name-style="western"><surname>Gaultier</surname><given-names>A</given-names></name><etal/></person-group>:
+<article-title>
+<italic toggle="yes">Xenopus</italic> ADAM 13 is a metalloprotease required for cranial neural crest-cell migration.</article-title>
+<source><italic toggle="yes">Curr Biol.</italic></source>
+<year>2001</year>;<volume>11</volume>(<issue>12</issue>):<fpage>918</fpage>–<lpage>30</lpage>.
+<pub-id pub-id-type="doi">10.1016/S0960-9822(01)00263-9</pub-id>
+<pub-id pub-id-type="pmid">11448768</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1001711">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-96"><label>96</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Neuner</surname><given-names>R</given-names></name><name name-style="western"><surname>Cousin</surname><given-names>H</given-names></name><name name-style="western"><surname>McCusker</surname><given-names>C</given-names></name><etal/></person-group>:
+<article-title>Xenopus ADAM19 is involved in neural, neural crest and muscle development.</article-title>
+<source><italic toggle="yes">Mech Dev.</italic></source>
+<year>2009</year>;<volume>126</volume>(<issue>3–4</issue>):<fpage>240</fpage>–<lpage>55</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.mod.2008.10.010</pub-id>
+
+<pub-id pub-id-type="pmid">19027850</pub-id><pub-id pub-id-type="pmcid">PMC2754070</pub-id></mixed-citation></ref><ref id="ref-97"><label>97</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Tomlinson</surname><given-names>ML</given-names></name><name name-style="western"><surname>Guan</surname><given-names>P</given-names></name><name name-style="western"><surname>Morris</surname><given-names>RJ</given-names></name><etal/></person-group>:
+<article-title>A chemical genomic approach identifies matrix metalloproteinases as playing an essential and specific role in
+<italic toggle="yes">Xenopus</italic> melanophore migration.</article-title>
+<source><italic toggle="yes">Chem Biol.</italic></source>
+<year>2009</year>;<volume>16</volume>(<issue>1</issue>):<fpage>93</fpage>–<lpage>104</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.chembiol.2008.12.005</pub-id>
+<pub-id pub-id-type="pmid">19171309</pub-id></mixed-citation></ref><ref id="ref-98"><label>98</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Harrison</surname><given-names>M</given-names></name><name name-style="western"><surname>Abu-Elmagd</surname><given-names>M</given-names></name><name name-style="western"><surname>Grocott</surname><given-names>T</given-names></name><etal/></person-group>:
+<article-title>Matrix metalloproteinase genes in
+<italic toggle="yes">Xenopus</italic> development.</article-title>
+<source><italic toggle="yes">Dev Dyn.</italic></source>
+<year>2004</year>;<volume>231</volume>(<issue>1</issue>):<fpage>214</fpage>–<lpage>20</lpage>.
+<pub-id pub-id-type="doi">10.1002/dvdy.20113</pub-id>
+<pub-id pub-id-type="pmid">15305302</pub-id></mixed-citation></ref><ref id="ref-99"><label>99</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Dalle Nogare</surname><given-names>D</given-names></name><name name-style="western"><surname>Chitnis</surname><given-names>AB</given-names></name></person-group>:
+<article-title>A framework for understanding morphogenesis and migration of the zebrafish posterior Lateral Line primordium.</article-title>
+<source><italic toggle="yes">Mech Dev.</italic></source>
+<year>2017</year>; pii: S0925-4773(17)30077-1.
+<pub-id pub-id-type="doi">10.1016/j.mod.2017.04.005</pub-id>
+<pub-id pub-id-type="pmid">28460893</pub-id><pub-id pub-id-type="pmcid">PMC10993927</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/727572935">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-100"><label>100</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>David</surname><given-names>NB</given-names></name><name name-style="western"><surname>Sapède</surname><given-names>D</given-names></name><name name-style="western"><surname>Saint-Etienne</surname><given-names>L</given-names></name><etal/></person-group>:
+<article-title>Molecular basis of cell migration in the fish lateral line: role of the chemokine receptor CXCR4 and of its ligand, SDF1.</article-title>
+<source><italic toggle="yes">Proc Natl Acad Sci U S A.</italic></source>
+<year>2002</year>;<volume>99</volume>(<issue>25</issue>):<fpage>16297</fpage>–<lpage>302</lpage>.
+<pub-id pub-id-type="doi">10.1073/pnas.252339399</pub-id>
+
+<pub-id pub-id-type="pmid">12444253</pub-id><pub-id pub-id-type="pmcid">PMC138605</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/1005134">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-101"><label>101</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Donà</surname><given-names>E</given-names></name><name name-style="western"><surname>Barry</surname><given-names>JD</given-names></name><name name-style="western"><surname>Valentin</surname><given-names>G</given-names></name><etal/></person-group>:
+<article-title>Directional tissue migration through a self-generated chemokine gradient.</article-title>
+<source><italic toggle="yes">Nature.</italic></source>
+<year>2013</year>;<volume>503</volume>(<issue>7475</issue>):<fpage>285</fpage>–<lpage>9</lpage>.
+<pub-id pub-id-type="doi">10.1038/nature12635</pub-id>
+<pub-id pub-id-type="pmid">24067609</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718121015">F1000 Recommendation</ext-link>
+</p></note></ref><ref id="ref-102"><label>102</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Venkiteswaran</surname><given-names>G</given-names></name><name name-style="western"><surname>Lewellis</surname><given-names>SW</given-names></name><name name-style="western"><surname>Wang</surname><given-names>J</given-names></name><etal/></person-group>:
+<article-title>Generation and dynamics of an endogenous, self-generated signaling gradient across a migrating tissue.</article-title>
+<source><italic toggle="yes">Cell.</italic></source>
+<year>2013</year>;<volume>155</volume>(<issue>3</issue>):<fpage>674</fpage>–<lpage>87</lpage>.
+<pub-id pub-id-type="doi">10.1016/j.cell.2013.09.046</pub-id>
+
+<pub-id pub-id-type="pmid">24119842</pub-id><pub-id pub-id-type="pmcid">PMC3842034</pub-id></mixed-citation></ref><ref id="ref-103"><label>103</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Dambly-Chaudière</surname><given-names>C</given-names></name><name name-style="western"><surname>Cubedo</surname><given-names>N</given-names></name><name name-style="western"><surname>Ghysen</surname><given-names>A</given-names></name></person-group>:
+<article-title>Control of cell migration in the development of the posterior lateral line: antagonistic interactions between the chemokine receptors CXCR4 and CXCR7/RDC1.</article-title>
+<source><italic toggle="yes">BMC Dev Biol.</italic></source>
+<year>2007</year>;<volume>7</volume>:<fpage>23</fpage>.
+<pub-id pub-id-type="doi">10.1186/1471-213X-7-23</pub-id>
+
+<pub-id pub-id-type="pmid">17394634</pub-id><pub-id pub-id-type="pmcid">PMC1847803</pub-id></mixed-citation></ref><ref id="ref-104"><label>104</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Mahabaleshwar</surname><given-names>H</given-names></name><name name-style="western"><surname>Boldajipour</surname><given-names>B</given-names></name><name name-style="western"><surname>Raz</surname><given-names>E</given-names></name></person-group>:
+<article-title>Killing the messenger: The role of CXCR7 in regulating primordial germ cell migration.</article-title>
+<source><italic toggle="yes">Cell Adh Migr.</italic></source>
+<year>2008</year>;<volume>2</volume>(<issue>2</issue>):<fpage>69</fpage>–<lpage>70</lpage>.
+<pub-id pub-id-type="doi">10.4161/cam.2.2.6027</pub-id>
+
+<pub-id pub-id-type="pmid">19262101</pub-id><pub-id pub-id-type="pmcid">PMC2634986</pub-id></mixed-citation></ref><ref id="ref-105"><label>105</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author"><name name-style="western"><surname>Dalle Nogare</surname><given-names>D</given-names></name><name name-style="western"><surname>Somers</surname><given-names>K</given-names></name><name name-style="western"><surname>Rao</surname><given-names>S</given-names></name><etal/></person-group>:
+<article-title>Leading and trailing cells cooperate in collective migration of the zebrafish posterior lateral line primordium.</article-title>
+<source><italic toggle="yes">Development.</italic></source>
+<year>2014</year>;<volume>141</volume>(<issue>16</issue>):<fpage>3188</fpage>–<lpage>96</lpage>.
+<pub-id pub-id-type="doi">10.1242/dev.106690</pub-id>
+
+<pub-id pub-id-type="pmid">25063456</pub-id><pub-id pub-id-type="pmcid">PMC4197546</pub-id></mixed-citation><note><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://f1000.com/prime/718507454">F1000 Recommendation</ext-link>
+</p></note></ref></ref-list></back></article>

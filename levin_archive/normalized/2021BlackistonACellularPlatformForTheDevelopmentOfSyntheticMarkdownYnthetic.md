@@ -3,7 +3,7 @@ title: "A cellular platform for the development of synthetic living machines"
 year: "2021"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2021BlackistonACellularPlatformForTheDevelopmentOfSynthetic.md"
+source_path: "levin_archive/papers/2021BlackistonACellularPlatformForTheDevelopmentOfSynthetic.md"
 quality: "ok"
 quality_reasons: ""
 ---

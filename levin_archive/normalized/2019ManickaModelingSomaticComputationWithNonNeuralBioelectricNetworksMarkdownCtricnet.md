@@ -3,10 +3,11 @@ title: "Modeling somatic computation with non-neural bioelectric networks , Scie
 year: "2019"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2019ManickaModelingSomaticComputationWithNonNeuralBioelectricNet.md"
+source_path: "levin_archive/papers/2019ManickaModelingSomaticComputationWithNonNeuralBioelectricNet.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Modeling somatic computation with non-neural bioelectric networks , Scientific Reports , 9: 18612
 
 ## Abstract
@@ -179,6 +180,8 @@ ADS CAS PubMed Google Scholar
 
 Manicka, S. & Levin, M. The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos Trans R Soc Lond B Biol Sci 374 , 20180369, {{cite key="10.1098/rstb.2018.0369" doi="10.1098/rstb.2018.0369" text="10.1098/rstb.2018.0369"}} (2019).
 
+Article PubMed PubMed Central Google Scholar
+
 - Moore, D., Walker, S. I. & Levin, M. Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Convergent Science Physical . Oncology 3 , 043001 (2017). Google Scholar
 
 Moore, D., Walker, S. I. & Levin, M. Cancer as a disorder of patterning information: computational and biophysical perspectives on the cancer problem. Convergent Science Physical . Oncology 3 , 043001 (2017).
@@ -188,6 +191,8 @@ Google Scholar
 - Levin, M. & Martyniuk, C. J. The bioelectric code: An ancient computational medium for dynamic control of growth and form. Biosystems , {{cite key="10.1016/j.biosystems.2017.08.009" doi="10.1016/j.biosystems.2017.08.009" text="10.1016/j.biosystems.2017.08.009"}} (2017). Article PubMed Google Scholar
 
 Levin, M. & Martyniuk, C. J. The bioelectric code: An ancient computational medium for dynamic control of growth and form. Biosystems , {{cite key="10.1016/j.biosystems.2017.08.009" doi="10.1016/j.biosystems.2017.08.009" text="10.1016/j.biosystems.2017.08.009"}} (2017).
+
+Article PubMed Google Scholar
 
 - Pezzulo, G. & Levin, M. Top-down models in biology: explanation and control of complex living systems above the molecular level. J R Soc Interface 13 , {{cite key="10.1098/rsif.2016.0555" doi="10.1098/rsif.2016.0555" text="10.1098/rsif.2016.0555"}} (2016). Article PubMed Central PubMed Google Scholar
 
@@ -199,33 +204,49 @@ Article PubMed Central PubMed Google Scholar
 
 Baluška, F. & Levin, M. On Having No Head: Cognition throughout Biological Systems. Front Psychol 7 , 902, {{cite key="10.3389/fpsyg.2016.00902" doi="10.3389/fpsyg.2016.00902" text="10.3389/fpsyg.2016.00902"}} (2016).
 
+Article PubMed PubMed Central Google Scholar
+
 - Tang, S. K. Y. & Marshall, W. F. Cell learning. Curr Biol 28 , R1180–R1184, {{cite key="10.1016/j.cub.2018.09.015" doi="10.1016/j.cub.2018.09.015" text="10.1016/j.cub.2018.09.015"}} (2018). Article CAS PubMed Google Scholar
 
 Tang, S. K. Y. & Marshall, W. F. Cell learning. Curr Biol 28 , R1180–R1184, {{cite key="10.1016/j.cub.2018.09.015" doi="10.1016/j.cub.2018.09.015" text="10.1016/j.cub.2018.09.015"}} (2018).
+
+Article CAS PubMed Google Scholar
 
 - Mitchell, A. & Lim, W. Cellular perception and misperception: Internal models for decision-making shaped by evolutionary experience. Bioessays 38 , 845–849, {{cite key="10.1002/bies.201600090" doi="10.1002/bies.201600090" text="10.1002/bies.201600090"}} (2016). Article PubMed PubMed Central Google Scholar
 
 Mitchell, A. & Lim, W. Cellular perception and misperception: Internal models for decision-making shaped by evolutionary experience. Bioessays 38 , 845–849, {{cite key="10.1002/bies.201600090" doi="10.1002/bies.201600090" text="10.1002/bies.201600090"}} (2016).
 
+Article PubMed PubMed Central Google Scholar
+
 - Lyon, P. The cognitive cell: bacterial behavior reconsidered. Front Microbiol 6 , 264, {{cite key="10.3389/fmicb.2015.00264" doi="10.3389/fmicb.2015.00264" text="10.3389/fmicb.2015.00264"}} (2015). Article PubMed PubMed Central Google Scholar
 
 Lyon, P. The cognitive cell: bacterial behavior reconsidered. Front Microbiol 6 , 264, {{cite key="10.3389/fmicb.2015.00264" doi="10.3389/fmicb.2015.00264" text="10.3389/fmicb.2015.00264"}} (2015).
+
+Article PubMed PubMed Central Google Scholar
 
 - Silva-Rocha, R., Tamames, J., dos Santos, V. M. & de Lorenzo, V. The logicome of environmental bacteria: merging catabolic and regulatory events with Boolean formalisms. Environ Microbiol 13 , 2389–2402, {{cite key="10.1111/j.1462-2920.2011.02455.x" doi="10.1111/j.1462-2920.2011.02455.x" text="10.1111/j.1462-2920.2011.02455.x"}} (2011). Article CAS PubMed Google Scholar
 
 Silva-Rocha, R., Tamames, J., dos Santos, V. M. & de Lorenzo, V. The logicome of environmental bacteria: merging catabolic and regulatory events with Boolean formalisms. Environ Microbiol 13 , 2389–2402, {{cite key="10.1111/j.1462-2920.2011.02455.x" doi="10.1111/j.1462-2920.2011.02455.x" text="10.1111/j.1462-2920.2011.02455.x"}} (2011).
 
+Article CAS PubMed Google Scholar
+
 - Vandenberg, L. N., Adams, D. S. & Levin, M. Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev Dyn 241 , 863–878, {{cite key="10.1002/dvdy.23770" doi="10.1002/dvdy.23770" text="10.1002/dvdy.23770"}} (2012). Article PubMed PubMed Central Google Scholar
 
 Vandenberg, L. N., Adams, D. S. & Levin, M. Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev Dyn 241 , 863–878, {{cite key="10.1002/dvdy.23770" doi="10.1002/dvdy.23770" text="10.1002/dvdy.23770"}} (2012).
+
+Article PubMed PubMed Central Google Scholar
 
 - Pezzulo, G. & Levin, M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr Biol (Camb) 7 , 1487–1517, {{cite key="10.1039/c5ib00221d" doi="10.1039/c5ib00221d" text="10.1039/c5ib00221d"}} (2015). Article CAS Google Scholar
 
 Pezzulo, G. & Levin, M. Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr Biol (Camb) 7 , 1487–1517, {{cite key="10.1039/c5ib00221d" doi="10.1039/c5ib00221d" text="10.1039/c5ib00221d"}} (2015).
 
+Article CAS Google Scholar
+
 - Farinella-Ferruzza, N. The transformation of a tail into a limb after xenoplastic transformation. Experientia 15 , 304–305 (1956). Article Google Scholar
 
 Farinella-Ferruzza, N. The transformation of a tail into a limb after xenoplastic transformation. Experientia 15 , 304–305 (1956).
+
+Article Google Scholar
 
 - Friston, K., Levin, M., Sengupta, B. & Pezzulo, G. Knowing one’s place: a free-energy approach to pattern regulation. J R Soc Interface 12 , {{cite key="10.1098/rsif.2014.1383" doi="10.1098/rsif.2014.1383" text="10.1098/rsif.2014.1383"}} (2015). Article PubMed Central PubMed Google Scholar
 
@@ -237,9 +258,13 @@ Article PubMed Central PubMed Google Scholar
 
 Lyon, P. The biogenic approach to cognition. Cogn Process 7 , 11–29, {{cite key="10.1007/s10339-005-0016-8" doi="10.1007/s10339-005-0016-8" text="10.1007/s10339-005-0016-8"}} (2006).
 
+Article PubMed Google Scholar
+
 - Prindle, A. et al . Ion channels enable electrical communication in bacterial communities. Nature , {{cite key="10.1038/nature15709" doi="10.1038/nature15709" text="10.1038/nature15709"}} (2015). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Prindle, A. et al . Ion channels enable electrical communication in bacterial communities. Nature , {{cite key="10.1038/nature15709" doi="10.1038/nature15709" text="10.1038/nature15709"}} (2015).
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Levin, M. Morphogenetic fields in embryogenesis, regeneration, and cancer: non-local control of complex patterning. Bio Systems 109 , 243–261, {{cite key="10.1016/j.biosystems.2012.04.005" doi="10.1016/j.biosystems.2012.04.005" text="10.1016/j.biosystems.2012.04.005"}} (2012). Article ADS PubMed PubMed Central Google Scholar
 
@@ -251,21 +276,31 @@ Article ADS PubMed PubMed Central Google Scholar
 
 Bates, E. Ion Channels in Development and Cancer. Annu Rev Cell Dev Biol 31 , 231–247, {{cite key="10.1146/annurev-cellbio-100814-125338" doi="10.1146/annurev-cellbio-100814-125338" text="10.1146/annurev-cellbio-100814-125338"}} (2015).
 
+Article CAS PubMed Google Scholar
+
 - Pietak, A. & Levin, M. Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances. Prog Biophys Mol Biol 137 , 52–68, {{cite key="10.1016/j.pbiomolbio.2018.03.008" doi="10.1016/j.pbiomolbio.2018.03.008" text="10.1016/j.pbiomolbio.2018.03.008"}} (2018). Article PubMed Google Scholar
 
 Pietak, A. & Levin, M. Bioelectrical control of positional information in development and regeneration: A review of conceptual and computational advances. Prog Biophys Mol Biol 137 , 52–68, {{cite key="10.1016/j.pbiomolbio.2018.03.008" doi="10.1016/j.pbiomolbio.2018.03.008" text="10.1016/j.pbiomolbio.2018.03.008"}} (2018).
+
+Article PubMed Google Scholar
 
 - McLaughlin, K. A. & Levin, M. Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form. Dev Biol 433 , 177–189, {{cite key="10.1016/j.ydbio.2017.08.032" doi="10.1016/j.ydbio.2017.08.032" text="10.1016/j.ydbio.2017.08.032"}} (2018). Article CAS PubMed Google Scholar
 
 McLaughlin, K. A. & Levin, M. Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form. Dev Biol 433 , 177–189, {{cite key="10.1016/j.ydbio.2017.08.032" doi="10.1016/j.ydbio.2017.08.032" text="10.1016/j.ydbio.2017.08.032"}} (2018).
 
+Article CAS PubMed Google Scholar
+
 - Mathews, J. & Levin, M. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr Opin Biotechnol 52 , 134–144, {{cite key="10.1016/j.copbio.2018.03.008" doi="10.1016/j.copbio.2018.03.008" text="10.1016/j.copbio.2018.03.008"}} (2018). Article CAS PubMed Google Scholar
 
 Mathews, J. & Levin, M. The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering. Curr Opin Biotechnol 52 , 134–144, {{cite key="10.1016/j.copbio.2018.03.008" doi="10.1016/j.copbio.2018.03.008" text="10.1016/j.copbio.2018.03.008"}} (2018).
 
+Article CAS PubMed Google Scholar
+
 - Durant, F. et al . Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophys J 112 , 2231–2243, {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}} (2017). Article CAS PubMed PubMed Central Google Scholar
 
 Durant, F. et al . Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophys J 112 , 2231–2243, {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}} (2017).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Beane, W. S., Morokuma, J., Adams, D. S. & Levin, M. A Chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chemistry & . Biology 18 , 77–89 (2011). CAS Google Scholar
 
@@ -277,45 +312,67 @@ CAS Google Scholar
 
 Pitcairn, E. et al . Coordinating heart morphogenesis: A novel role for Hyperpolarization-activated cyclic nucleotide-gated (HCN) channels during cardiogenesis in Xenopus laevis. Communicative & Integrative Biology 10 , e1309488, {{cite key="10.1080/19420889.2017.1309488" doi="10.1080/19420889.2017.1309488" text="10.1080/19420889.2017.1309488"}} (2017).
 
+Article CAS Google Scholar
+
 - Pai, V. P. et al . HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a nodal and lefty asymmetric gene expression-independent manner. Biology Open 6 , 1445–1457, {{cite key="10.1242/bio.025957" doi="10.1242/bio.025957" text="10.1242/bio.025957"}} (2017). Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al . HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a nodal and lefty asymmetric gene expression-independent manner. Biology Open 6 , 1445–1457, {{cite key="10.1242/bio.025957" doi="10.1242/bio.025957" text="10.1242/bio.025957"}} (2017).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323, {{cite key="10.1242/dev.073759" doi="10.1242/dev.073759" text="10.1242/dev.073759"}} (2012). Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P., Aw, S., Shomrat, T., Lemire, J. M. & Levin, M. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139 , 313–323, {{cite key="10.1242/dev.073759" doi="10.1242/dev.073759" text="10.1242/dev.073759"}} (2012).
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Pai, V. P. et al . Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation. The Journal of Neuroscience 35 , 4366–4385, {{cite key="10.1523/JNEUROSCI.1877-14.2015" doi="10.1523/JNEUROSCI.1877-14.2015" text="10.1523/JNEUROSCI.1877-14.2015"}} (2015). Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al . Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation. The Journal of Neuroscience 35 , 4366–4385, {{cite key="10.1523/JNEUROSCI.1877-14.2015" doi="10.1523/JNEUROSCI.1877-14.2015" text="10.1523/JNEUROSCI.1877-14.2015"}} (2015).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One 3 , e3737 (2008). Article ADS PubMed PubMed Central CAS Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan, D. L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS One 3 , e3737 (2008).
 
+Article ADS PubMed PubMed Central CAS Google Scholar
+
 - Perathoner, S. et al . Bioelectric signaling regulates size in zebrafish fins. PLoS genetics 10 , e1004080, {{cite key="10.1371/journal.pgen.1004080" doi="10.1371/journal.pgen.1004080" text="10.1371/journal.pgen.1004080"}} (2014). Article CAS PubMed PubMed Central Google Scholar
 
 Perathoner, S. et al . Bioelectric signaling regulates size in zebrafish fins. PLoS genetics 10 , e1004080, {{cite key="10.1371/journal.pgen.1004080" doi="10.1371/journal.pgen.1004080" text="10.1371/journal.pgen.1004080"}} (2014).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J Neurosci 30 , 13192–13200, 30/39/13192 [pii], {{cite key="10.1523/JNEUROSCI.3315-10.2010" doi="10.1523/JNEUROSCI.3315-10.2010" text="10.1523/JNEUROSCI.3315-10.2010"}} (2010). Article CAS PubMed Google Scholar
 
 Tseng, A. S., Beane, W. S., Lemire, J. M., Masi, A. & Levin, M. Induction of vertebrate regeneration by a transient sodium current. J Neurosci 30 , 13192–13200, 30/39/13192 [pii], {{cite key="10.1523/JNEUROSCI.3315-10.2010" doi="10.1523/JNEUROSCI.3315-10.2010" text="10.1523/JNEUROSCI.3315-10.2010"}} (2010).
 
+Article CAS PubMed Google Scholar
+
 - Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 (2007). Article CAS PubMed Google Scholar
 
 Adams, D. S., Masi, A. & Levin, M. H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration. Development 134 , 1323–1335 (2007).
+
+Article CAS PubMed Google Scholar
 
 - Oviedo, N. J. et al . Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol 339 , 188–199, S0012-1606(09)01402-X [pii], {{cite key="10.1016/j.ydbio.2009.12.012" doi="10.1016/j.ydbio.2009.12.012" text="10.1016/j.ydbio.2009.12.012"}} (2010). Article CAS PubMed Google Scholar
 
 Oviedo, N. J. et al . Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol 339 , 188–199, S0012-1606(09)01402-X [pii], {{cite key="10.1016/j.ydbio.2009.12.012" doi="10.1016/j.ydbio.2009.12.012" text="10.1016/j.ydbio.2009.12.012"}} (2010).
 
+Article CAS PubMed Google Scholar
+
 - Adams, D. S. et al . Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J Physiol 594 , 3245–3270, {{cite key="10.1113/JP271930" doi="10.1113/JP271930" text="10.1113/JP271930"}} (2016). Article CAS PubMed PubMed Central Google Scholar
 
 Adams, D. S. et al . Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil Syndrome. J Physiol 594 , 3245–3270, {{cite key="10.1113/JP271930" doi="10.1113/JP271930" text="10.1113/JP271930"}} (2016).
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Masotti, A. et al . Keppen-Lubinsky Syndrome Is Caused by Mutations in the Inwardly Rectifying K(+) Channel Encoded by KCNJ6. Am J Hum Genet 96 , 295–300, {{cite key="10.1016/j.ajhg.2014.12.011" doi="10.1016/j.ajhg.2014.12.011" text="10.1016/j.ajhg.2014.12.011"}} (2015). Article CAS PubMed PubMed Central Google Scholar
 
 Masotti, A. et al . Keppen-Lubinsky Syndrome Is Caused by Mutations in the Inwardly Rectifying K(+) Channel Encoded by KCNJ6. Am J Hum Genet 96 , 295–300, {{cite key="10.1016/j.ajhg.2014.12.011" doi="10.1016/j.ajhg.2014.12.011" text="10.1016/j.ajhg.2014.12.011"}} (2015).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Pai, V. P. et al . HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nature Communications 9 , {{cite key="10.1038/s41467-018-03334-5" doi="10.1038/s41467-018-03334-5" text="10.1038/s41467-018-03334-5"}} (2018).
 
@@ -329,6 +386,8 @@ McCulloch, W. S. & Pitts, W. A logical calculus of the ideas immanent in nervous
 
 Goldental, A., Guberman, S., Vardi, R. & Kanter, I. A computational paradigm for dynamic logic-gates in neuronal activity. Front Comput Neurosci 8 , 52, {{cite key="10.3389/fncom.2014.00052" doi="10.3389/fncom.2014.00052" text="10.3389/fncom.2014.00052"}} (2014).
 
+Article PubMed PubMed Central Google Scholar
+
 - Albert, R. E. In Complex Networks. Lecture Notes in Physics Vol. 650 (ed Frauenfelder H. Ben-Naim E., Toroczkai Z.) (Springer, 2004).
 
 Albert, R. E. In Complex Networks. Lecture Notes in Physics Vol. 650 (ed Frauenfelder H. Ben-Naim E., Toroczkai Z.) (Springer, 2004).
@@ -336,6 +395,8 @@ Albert, R. E. In Complex Networks. Lecture Notes in Physics Vol. 650 (ed Frauenf
 - Albert, R. & Thakar, J. Boolean modeling: a logic-based dynamic approach for understanding signaling and regulatory networks and for making useful predictions. Wiley Interdisciplinary Reviews: Systems Biology and Medicine 6 , 353–369, {{cite key="10.1002/wsbm.1273" doi="10.1002/wsbm.1273" text="10.1002/wsbm.1273"}} (2014). Article CAS PubMed Google Scholar
 
 Albert, R. & Thakar, J. Boolean modeling: a logic-based dynamic approach for understanding signaling and regulatory networks and for making useful predictions. Wiley Interdisciplinary Reviews: Systems Biology and Medicine 6 , 353–369, {{cite key="10.1002/wsbm.1273" doi="10.1002/wsbm.1273" text="10.1002/wsbm.1273"}} (2014).
+
+Article CAS PubMed Google Scholar
 
 - Crama, Y. & Peter L. Hammer. Boolean functions: Theory, algorithms, and applications . (Cambridge University Press, 2011).
 
@@ -367,17 +428,25 @@ Harvey, I. Cognition is Not Computation; Evolution is Not Optimisation (1996).
 
 Pietak, A. & Levin, M. Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine. Front Bioeng Biotechnol 4 , 55, {{cite key="10.3389/fbioe.2016.00055" doi="10.3389/fbioe.2016.00055" text="10.3389/fbioe.2016.00055"}} (2016).
 
+Article PubMed PubMed Central Google Scholar
+
 - Javier Cervera, A. P. & Levin, M. Salvador Mafe. Bioelectrical coupling in multicellular domains regulated by gap junctions - A conceptual approach. Bioelectrochemistry , 45–61, {{cite key="10.1016/j.bioelechem.2018.04.013" doi="10.1016/j.bioelechem.2018.04.013" text="10.1016/j.bioelechem.2018.04.013"}} (2018). Article CAS PubMed Google Scholar
 
 Javier Cervera, A. P. & Levin, M. Salvador Mafe. Bioelectrical coupling in multicellular domains regulated by gap junctions - A conceptual approach. Bioelectrochemistry , 45–61, {{cite key="10.1016/j.bioelechem.2018.04.013" doi="10.1016/j.bioelechem.2018.04.013" text="10.1016/j.bioelechem.2018.04.013"}} (2018).
+
+Article CAS PubMed Google Scholar
 
 - Pai, V. P. et al . HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nat Commun 9 , 998, {{cite key="10.1038/s41467-018-03334-5" doi="10.1038/s41467-018-03334-5" text="10.1038/s41467-018-03334-5"}} (2018). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al . HCN2 Rescues brain defects by enforcing endogenous voltage pre-patterns. Nat Commun 9 , 998, {{cite key="10.1038/s41467-018-03334-5" doi="10.1038/s41467-018-03334-5" text="10.1038/s41467-018-03334-5"}} (2018).
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Levin, M., Pietak, A. M. & Bischof, J. Planarian regeneration as a model of anatomical homeostasis: Recent progress in biophysical and computational approaches. Semin Cell Dev Biol , {{cite key="10.1016/j.semcdb.2018.04.003" doi="10.1016/j.semcdb.2018.04.003" text="10.1016/j.semcdb.2018.04.003"}} (2018). Article CAS Google Scholar
 
 Levin, M., Pietak, A. M. & Bischof, J. Planarian regeneration as a model of anatomical homeostasis: Recent progress in biophysical and computational approaches. Semin Cell Dev Biol , {{cite key="10.1016/j.semcdb.2018.04.003" doi="10.1016/j.semcdb.2018.04.003" text="10.1016/j.semcdb.2018.04.003"}} (2018).
+
+Article CAS Google Scholar
 
 - Pietak, A. & Levin, M. Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation. J R Soc Interface 14 , {{cite key="10.1098/rsif.2017.0425" doi="10.1098/rsif.2017.0425" text="10.1098/rsif.2017.0425"}} (2017). Article PubMed Central CAS PubMed Google Scholar
 
@@ -389,37 +458,55 @@ Article PubMed Central CAS PubMed Google Scholar
 
 Mathews, J. & Levin, M. Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form. Developmental neurobiology 77 , 643–673, {{cite key="10.1002/dneu.22405" doi="10.1002/dneu.22405" text="10.1002/dneu.22405"}} (2017).
 
+Article PubMed Google Scholar
+
 - Koseska, A. & Bastiaens, P. I. Cell signaling as a cognitive process. EMBO J 36 , 568–582, {{cite key="10.15252/embj.201695383" doi="10.15252/embj.201695383" text="10.15252/embj.201695383"}} (2017). Article CAS PubMed PubMed Central Google Scholar
 
 Koseska, A. & Bastiaens, P. I. Cell signaling as a cognitive process. EMBO J 36 , 568–582, {{cite key="10.15252/embj.201695383" doi="10.15252/embj.201695383" text="10.15252/embj.201695383"}} (2017).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Barnard, A., Wolfe, A. & Busby, S. Regulation at complex bacterial promoters: how bacteria use different promoter organizations to produce different regulatory outcomes. Curr Opin Microbiol 7 , 102–108, {{cite key="10.1016/j.mib.2004.02.011" doi="10.1016/j.mib.2004.02.011" text="10.1016/j.mib.2004.02.011"}} (2004). Article CAS PubMed Google Scholar
 
 Barnard, A., Wolfe, A. & Busby, S. Regulation at complex bacterial promoters: how bacteria use different promoter organizations to produce different regulatory outcomes. Curr Opin Microbiol 7 , 102–108, {{cite key="10.1016/j.mib.2004.02.011" doi="10.1016/j.mib.2004.02.011" text="10.1016/j.mib.2004.02.011"}} (2004).
 
+Article CAS PubMed Google Scholar
+
 - Brodskiy, P. A. & Zartman, J. J. Calcium as a signal integrator in developing epithelial tissues. Physical biology 15 , 051001, {{cite key="10.1088/1478-3975/aabb18" doi="10.1088/1478-3975/aabb18" text="10.1088/1478-3975/aabb18"}} (2018). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Brodskiy, P. A. & Zartman, J. J. Calcium as a signal integrator in developing epithelial tissues. Physical biology 15 , 051001, {{cite key="10.1088/1478-3975/aabb18" doi="10.1088/1478-3975/aabb18" text="10.1088/1478-3975/aabb18"}} (2018).
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Guillermo Solovey, S. P. D. Intra-Cluster Percolation of Calcium Signals. PLoS One 5 , {{cite key="10.1371/journal.pone.0008997" doi="10.1371/journal.pone.0008997" text="10.1371/journal.pone.0008997"}} (2010). Article ADS PubMed PubMed Central CAS Google Scholar
 
 Guillermo Solovey, S. P. D. Intra-Cluster Percolation of Calcium Signals. PLoS One 5 , {{cite key="10.1371/journal.pone.0008997" doi="10.1371/journal.pone.0008997" text="10.1371/journal.pone.0008997"}} (2010).
 
+Article ADS PubMed PubMed Central CAS Google Scholar
+
 - Lopez, L., Piegari, E., Sigaut, L. & Ponce Dawson, S. Intracellular calcium signals display an avalanche-like behavior over multiple lengthscales. Front Physiol 3 , 350, {{cite key="10.3389/fphys.2012.00350" doi="10.3389/fphys.2012.00350" text="10.3389/fphys.2012.00350"}} (2012). Article PubMed PubMed Central Google Scholar
 
 Lopez, L., Piegari, E., Sigaut, L. & Ponce Dawson, S. Intracellular calcium signals display an avalanche-like behavior over multiple lengthscales. Front Physiol 3 , 350, {{cite key="10.3389/fphys.2012.00350" doi="10.3389/fphys.2012.00350" text="10.3389/fphys.2012.00350"}} (2012).
+
+Article PubMed PubMed Central Google Scholar
 
 - Polsky, A., Mel, B. W. & Schiller, J. Computational subunits in thin dendrites of pyramidal cells. Nat Neurosci 7 , 621–627, {{cite key="10.1038/nn1253" doi="10.1038/nn1253" text="10.1038/nn1253"}} (2004). Article CAS PubMed Google Scholar
 
 Polsky, A., Mel, B. W. & Schiller, J. Computational subunits in thin dendrites of pyramidal cells. Nat Neurosci 7 , 621–627, {{cite key="10.1038/nn1253" doi="10.1038/nn1253" text="10.1038/nn1253"}} (2004).
 
+Article CAS PubMed Google Scholar
+
 - Panayiota Poirazi, T. B. & Bartlett, W. Mel. Pyramidal neuron as two-layer neural network. Neuron 37 , 989–999 (2003). Article PubMed Google Scholar
 
 Panayiota Poirazi, T. B. & Bartlett, W. Mel. Pyramidal neuron as two-layer neural network. Neuron 37 , 989–999 (2003).
 
+Article PubMed Google Scholar
+
 - Antic, S. D., Hines, M. & Lytton, W. W. Embedded ensemble encoding hypothesis: The role of the “Prepared” cell. J Neurosci Res , {{cite key="10.1002/jnr.24240" doi="10.1002/jnr.24240" text="10.1002/jnr.24240"}} (2018). Article CAS PubMed PubMed Central Google Scholar
 
 Antic, S. D., Hines, M. & Lytton, W. W. Embedded ensemble encoding hypothesis: The role of the “Prepared” cell. J Neurosci Res , {{cite key="10.1002/jnr.24240" doi="10.1002/jnr.24240" text="10.1002/jnr.24240"}} (2018).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Sperelakis, N. Cell physiology source book: essentials of membrane biophysics . (Elsevier, 2012).
 
@@ -429,9 +516,13 @@ Sperelakis, N. Cell physiology source book: essentials of membrane biophysics . 
 
 Bukauskas, F. F. & Verselis, V. K. Gap junction channel gating. Biochim Biophys Acta 1662 , 42–60, {{cite key="10.1016/j.bbamem.2004.01.008" doi="10.1016/j.bbamem.2004.01.008" text="10.1016/j.bbamem.2004.01.008"}} (2004).
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Brink, P. Gap Junction Voltage Dependence - a clear picture emerges. J. Gen. Physiol 116 , 11–12 (2000). Article CAS PubMed PubMed Central Google Scholar
 
 Brink, P. Gap Junction Voltage Dependence - a clear picture emerges. J. Gen. Physiol 116 , 11–12 (2000).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Nielsen, M. A. Neural networks and deep learning . Vol. 25 (Determination press, 2015).
 
@@ -449,9 +540,13 @@ Hinczewski, M. & Thirumalai, D. Cellular signaling networks function as generali
 
 Becker, N. B., Mugler, A. & Ten Wolde, P. R. Optimal Prediction by Cellular Signaling Networks. Phys Rev Lett 115 , 258103, {{cite key="10.1103/PhysRevLett.115.258103" doi="10.1103/PhysRevLett.115.258103" text="10.1103/PhysRevLett.115.258103"}} (2015).
 
+Article ADS CAS PubMed Google Scholar
+
 - Sagner, A. & Briscoe, J. Morphogen interpretation: concentration, time, competence, and signaling dynamics. Wiley Interdiscip Rev Dev Biol 6 , {{cite key="10.1002/wdev.271" doi="10.1002/wdev.271" text="10.1002/wdev.271"}} (2017). Article Google Scholar
 
 Sagner, A. & Briscoe, J. Morphogen interpretation: concentration, time, competence, and signaling dynamics. Wiley Interdiscip Rev Dev Biol 6 , {{cite key="10.1002/wdev.271" doi="10.1002/wdev.271" text="10.1002/wdev.271"}} (2017).
+
+Article Google Scholar
 
 - Ebisuya, M. & Briscoe, J. What does time mean in development? Development 145 , {{cite key="10.1242/dev.164368" doi="10.1242/dev.164368" text="10.1242/dev.164368"}} (2018). Article PubMed PubMed Central CAS Google Scholar
 
@@ -463,6 +558,8 @@ Article PubMed PubMed Central CAS Google Scholar
 
 Herrera-Rincon, C. et al . Brief Local Application of Progesterone via a Wearable Bioreactor Induces Long-Term Regenerative Response in Adult Xenopus Hindlimb. Cell Rep 25 , 1593–1609 e1597, {{cite key="10.1016/j.celrep.2018.10.010" doi="10.1016/j.celrep.2018.10.010" text="10.1016/j.celrep.2018.10.010"}} (2018).
 
+Article CAS PubMed Google Scholar
+
 - Amor, D. R., Ratzke, C. & Gore, J. Transient invaders can induce shifts between alternative stable states of microbial communities. BioRxiv , {{cite key="10.1101/659052" doi="10.1101/659052" text="10.1101/659052"}} (2019).
 
 Amor, D. R., Ratzke, C. & Gore, J. Transient invaders can induce shifts between alternative stable states of microbial communities. BioRxiv , {{cite key="10.1101/659052" doi="10.1101/659052" text="10.1101/659052"}} (2019).
@@ -470,6 +567,8 @@ Amor, D. R., Ratzke, C. & Gore, J. Transient invaders can induce shifts between 
 - Durant, F. et al . The role of early bioelectric signals in the regeneration of planarian anterior-posterior polarity. Biophys J , {{cite key="10.1016/j.bpj.2019.01.029" doi="10.1016/j.bpj.2019.01.029" text="10.1016/j.bpj.2019.01.029"}} (2019). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Durant, F. et al . The role of early bioelectric signals in the regeneration of planarian anterior-posterior polarity. Biophys J , {{cite key="10.1016/j.bpj.2019.01.029" doi="10.1016/j.bpj.2019.01.029" text="10.1016/j.bpj.2019.01.029"}} (2019).
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Davidson, S. I. A. E. H. Logic functions of the genomic cis-regulatory code. PNAS 102 , 4954–4959 (2004). Google Scholar
 
@@ -487,13 +586,19 @@ Article ADS CAS Google Scholar
 
 Birnbaum, K. D. & Alvarado, A. S. Slicing across kingdoms: regeneration in plants and animals. Cell 132 , 697–710 (2008).
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Pinet, K. & McLaughlin, K. A. Mechanisms of physiological tissue remodeling in animals: Manipulating tissue, organ, and organism morphology. Dev Biol , {{cite key="10.1016/j.ydbio.2019.04.001" doi="10.1016/j.ydbio.2019.04.001" text="10.1016/j.ydbio.2019.04.001"}} (2019). Article CAS PubMed Google Scholar
 
 Pinet, K. & McLaughlin, K. A. Mechanisms of physiological tissue remodeling in animals: Manipulating tissue, organ, and organism morphology. Dev Biol , {{cite key="10.1016/j.ydbio.2019.04.001" doi="10.1016/j.ydbio.2019.04.001" text="10.1016/j.ydbio.2019.04.001"}} (2019).
 
+Article CAS PubMed Google Scholar
+
 - Wolpert, L. Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol 25 , 1–47 (1969). Article CAS PubMed Google Scholar
 
 Wolpert, L. Positional information and the spatial pattern of cellular differentiation. J. Theor. Biol 25 , 1–47 (1969).
+
+Article CAS PubMed Google Scholar
 
 - Dawkins, R. The blind watchmaker: Why the evidence of evolution reveals a universe without design . (WW Norton & Company, 1996).
 
@@ -502,6 +607,8 @@ Dawkins, R. The blind watchmaker: Why the evidence of evolution reveals a univer
 - Espinosa-Soto, C. On the role of sparseness in the evolution of modularity in gene regulatory networks. PLoS computational biology 14 (2018). Article ADS PubMed PubMed Central CAS Google Scholar
 
 Espinosa-Soto, C. On the role of sparseness in the evolution of modularity in gene regulatory networks. PLoS computational biology 14 (2018).
+
+Article ADS PubMed PubMed Central CAS Google Scholar
 
 - Hilger, K., Ekman, M., Fiebach, C. J. & Basten, U. Intelligence is associated with the modular structure of intrinsic brain networks. Scientific reports 7 (2017).
 
@@ -515,6 +622,8 @@ Meunier, D., Renaud, L. & Edward T. Bullmore. Modular and hierarchically modular
 
 Marchisio, M. A. & Stelling, J. Automatic design of digital synthetic gene circuits. PLoS Comput Biol 7 , e1001083, {{cite key="10.1371/journal.pcbi.1001083" doi="10.1371/journal.pcbi.1001083" text="10.1371/journal.pcbi.1001083"}} (2011).
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Alon, U. An Introduction to Systems Biology: Design Principles of Biological Circuits . (Chapman and Hall/CRC Press, 2006).
 
 Alon, U. An Introduction to Systems Biology: Design Principles of Biological Circuits . (Chapman and Hall/CRC Press, 2006).
@@ -522,6 +631,8 @@ Alon, U. An Introduction to Systems Biology: Design Principles of Biological Cir
 - Wang, B., Kitney, R. I., Joly, N. & Buck, M. Engineering modular and orthogonal genetic logic gates for robust digital-like synthetic biology. Nat Commun 2 , 508, {{cite key="10.1038/ncomms1516" doi="10.1038/ncomms1516" text="10.1038/ncomms1516"}} (2011). Article ADS CAS PubMed Google Scholar
 
 Wang, B., Kitney, R. I., Joly, N. & Buck, M. Engineering modular and orthogonal genetic logic gates for robust digital-like synthetic biology. Nat Commun 2 , 508, {{cite key="10.1038/ncomms1516" doi="10.1038/ncomms1516" text="10.1038/ncomms1516"}} (2011).
+
+Article ADS CAS PubMed Google Scholar
 
 - Amos, A. G. N.-M. A. M. A reconfigurable NAND-NOR genetic logic gate. BMC Syst Biol 6 (2012).
 
@@ -531,6 +642,8 @@ Amos, A. G. N.-M. A. M. A reconfigurable NAND-NOR genetic logic gate. BMC Syst B
 
 Sole, R., Moses, M. & Forrest, S. Liquid brains, solid brains. Philos Trans R Soc Lond B Biol Sci 374 , 20190040, {{cite key="10.1098/rstb.2019.0040" doi="10.1098/rstb.2019.0040" text="10.1098/rstb.2019.0040"}} (2019).
 
+Article PubMed PubMed Central Google Scholar
+
 - Chaitin, G. J. Proving Darwin: Making Biology Mathematical . (Pantheon Books, 2012).
 
 Chaitin, G. J. Proving Darwin: Making Biology Mathematical . (Pantheon Books, 2012).
@@ -538,6 +651,8 @@ Chaitin, G. J. Proving Darwin: Making Biology Mathematical . (Pantheon Books, 20
 - Adamatzky, A. A brief history of liquid computers. Philos Trans R Soc Lond B Biol Sci 374 , 20180372, {{cite key="10.1098/rstb.2018.0372" doi="10.1098/rstb.2018.0372" text="10.1098/rstb.2018.0372"}} (2019). Article CAS PubMed PubMed Central Google Scholar
 
 Adamatzky, A. A brief history of liquid computers. Philos Trans R Soc Lond B Biol Sci 374 , 20180372, {{cite key="10.1098/rstb.2018.0372" doi="10.1098/rstb.2018.0372" text="10.1098/rstb.2018.0372"}} (2019).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Allen Hjelmfelt, E. D. W. & Ross, J. Chemical implementation of finite-state machines. PNAS 89 , 383–387 (1992). Article ADS Google Scholar
 
@@ -577,9 +692,13 @@ Article ADS MathSciNet CAS PubMed PubMed Central Google Scholar
 
 Fernando, C. T. et al . Molecular circuits for associative learning in single-celled organisms. J R Soc Interface 6 , 463–469, {{cite key="10.1098/rsif.2008.0344" doi="10.1098/rsif.2008.0344" text="10.1098/rsif.2008.0344"}} (2009).
 
+Article CAS PubMed Google Scholar
+
 - Cherry, K. M. & Qian, L. Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks. Nature 559 , 370–376, {{cite key="10.1038/s41586-018-0289-6" doi="10.1038/s41586-018-0289-6" text="10.1038/s41586-018-0289-6"}} (2018). Article ADS CAS PubMed Google Scholar
 
 Cherry, K. M. & Qian, L. Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks. Nature 559 , 370–376, {{cite key="10.1038/s41586-018-0289-6" doi="10.1038/s41586-018-0289-6" text="10.1038/s41586-018-0289-6"}} (2018).
+
+Article ADS CAS PubMed Google Scholar
 
 - Nicolas E. B. U. G. & Terence H. On schemes of combinatorial transcription logic. PNAS 100 , 5136–5141 (2003).
 
@@ -589,25 +708,37 @@ Nicolas E. B. U. G. & Terence H. On schemes of combinatorial transcription logic
 
 Woods, D. et al . Diverse and robust molecular algorithms using reprogrammable DNA self-assembly. Nature 567 , 366–372, {{cite key="10.1038/s41586-019-1014-9" doi="10.1038/s41586-019-1014-9" text="10.1038/s41586-019-1014-9"}} (2019).
 
+Article ADS CAS PubMed Google Scholar
+
 - Sorek, M., Balaban, N. Q. & Loewenstein, Y. Stochasticity, bistability and the wisdom of crowds: a model for associative learning in genetic regulatory networks. PLoS computational biology 9 , e1003179, {{cite key="10.1371/journal.pcbi.1003179" doi="10.1371/journal.pcbi.1003179" text="10.1371/journal.pcbi.1003179"}} (2013). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Sorek, M., Balaban, N. Q. & Loewenstein, Y. Stochasticity, bistability and the wisdom of crowds: a model for associative learning in genetic regulatory networks. PLoS computational biology 9 , e1003179, {{cite key="10.1371/journal.pcbi.1003179" doi="10.1371/journal.pcbi.1003179" text="10.1371/journal.pcbi.1003179"}} (2013).
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Watson, R. A., Wagner, G. P., Pavlicev, M., Weinreich, D. M. & Mills, R. The evolution of phenotypic correlations and “developmental memory”. Evolution 68 , 1124–1138, {{cite key="10.1111/evo.12337" doi="10.1111/evo.12337" text="10.1111/evo.12337"}} (2014). Article PubMed PubMed Central Google Scholar
 
 Watson, R. A., Wagner, G. P., Pavlicev, M., Weinreich, D. M. & Mills, R. The evolution of phenotypic correlations and “developmental memory”. Evolution 68 , 1124–1138, {{cite key="10.1111/evo.12337" doi="10.1111/evo.12337" text="10.1111/evo.12337"}} (2014).
 
+Article PubMed PubMed Central Google Scholar
+
 - Goni-Moreno, A. & Amos, M. Continuous computation in engineered gene circuits. Biosystems 109 , 52–56, {{cite key="10.1016/j.biosystems.2012.02.001" doi="10.1016/j.biosystems.2012.02.001" text="10.1016/j.biosystems.2012.02.001"}} (2012). Article PubMed Google Scholar
 
 Goni-Moreno, A. & Amos, M. Continuous computation in engineered gene circuits. Biosystems 109 , 52–56, {{cite key="10.1016/j.biosystems.2012.02.001" doi="10.1016/j.biosystems.2012.02.001" text="10.1016/j.biosystems.2012.02.001"}} (2012).
+
+Article PubMed Google Scholar
 
 - Bradley, R. W., Buck, M. & Wang, B. Recognizing and engineering digital-like logic gates and switches in gene regulatory networks. Curr Opin Microbiol 33 , 74–82, {{cite key="10.1016/j.mib.2016.07.004" doi="10.1016/j.mib.2016.07.004" text="10.1016/j.mib.2016.07.004"}} (2016). Article CAS PubMed Google Scholar
 
 Bradley, R. W., Buck, M. & Wang, B. Recognizing and engineering digital-like logic gates and switches in gene regulatory networks. Curr Opin Microbiol 33 , 74–82, {{cite key="10.1016/j.mib.2016.07.004" doi="10.1016/j.mib.2016.07.004" text="10.1016/j.mib.2016.07.004"}} (2016).
 
+Article CAS PubMed Google Scholar
+
 - TerAvest, M. A., Li, Z. & Angenent, L. T. Bacteria-based biocomputing with Cellular Computing Circuits to sense, decide, signal, and act. Energy & Environmental Science 4 , {{cite key="10.1039/c1ee02455h" doi="10.1039/c1ee02455h" text="10.1039/c1ee02455h"}} (2011). Article Google Scholar
 
 TerAvest, M. A., Li, Z. & Angenent, L. T. Bacteria-based biocomputing with Cellular Computing Circuits to sense, decide, signal, and act. Energy & Environmental Science 4 , {{cite key="10.1039/c1ee02455h" doi="10.1039/c1ee02455h" text="10.1039/c1ee02455h"}} (2011).
+
+Article Google Scholar
 
 - Ayrinhac, S. Electric current solves mazes. Phys. Educ 49 (2014). Article ADS Google Scholar
 
@@ -618,6 +749,8 @@ Article ADS Google Scholar
 - Safonov, A. A. Computing via natural erosion of sandstone. International Journal of Parallel, Emergent and Distributed Systems 33 , 742–751, {{cite key="10.1080/17445760.2018.1455836" doi="10.1080/17445760.2018.1455836" text="10.1080/17445760.2018.1455836"}} (2018). Article Google Scholar
 
 Safonov, A. A. Computing via natural erosion of sandstone. International Journal of Parallel, Emergent and Distributed Systems 33 , 742–751, {{cite key="10.1080/17445760.2018.1455836" doi="10.1080/17445760.2018.1455836" text="10.1080/17445760.2018.1455836"}} (2018).
+
+Article Google Scholar
 
 - Ashikaga, H. et al . Modelling the heart as a communication system. J R Soc Interface 12 , {{cite key="10.1098/rsif.2014.1201" doi="10.1098/rsif.2014.1201" text="10.1098/rsif.2014.1201"}} (2015). Article PubMed Central PubMed Google Scholar
 
@@ -633,25 +766,37 @@ Srinivasa V. & Chakravarthy, J. G. On Hebbian-like adaptation in heart muscle: a
 
 Gatenby, R. A. & Frieden, B. R. Cellular information dynamics through transmembrane flow of ions. Sci Rep 7 , 15075, {{cite key="10.1038/s41598-017-15182-2" doi="10.1038/s41598-017-15182-2" text="10.1038/s41598-017-15182-2"}} (2017).
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Couto, D. & Zipfel, C. Regulation of pattern recognition receptor signalling in plants. Nat Rev Immunol 16 , 537–552, {{cite key="10.1038/nri.2016.77" doi="10.1038/nri.2016.77" text="10.1038/nri.2016.77"}} (2016). Article CAS PubMed Google Scholar
 
 Couto, D. & Zipfel, C. Regulation of pattern recognition receptor signalling in plants. Nat Rev Immunol 16 , 537–552, {{cite key="10.1038/nri.2016.77" doi="10.1038/nri.2016.77" text="10.1038/nri.2016.77"}} (2016).
+
+Article CAS PubMed Google Scholar
 
 - Stuckemann, T. et al . Antagonistic Self-Organizing Patterning Systems Control Maintenance and Regeneration of the Anteroposterior Axis in Planarians. Dev Cell 40 , 248–263 e244, {{cite key="10.1016/j.devcel.2016.12.024" doi="10.1016/j.devcel.2016.12.024" text="10.1016/j.devcel.2016.12.024"}} (2017). Article CAS PubMed Google Scholar
 
 Stuckemann, T. et al . Antagonistic Self-Organizing Patterning Systems Control Maintenance and Regeneration of the Anteroposterior Axis in Planarians. Dev Cell 40 , 248–263 e244, {{cite key="10.1016/j.devcel.2016.12.024" doi="10.1016/j.devcel.2016.12.024" text="10.1016/j.devcel.2016.12.024"}} (2017).
 
+Article CAS PubMed Google Scholar
+
 - Glen, C. M., McDevitt, T. C. & Kemp, M. L. Dynamic intercellular transport modulates the spatial patterning of differentiation during early neural commitment. Nat Commun 9 , 4111, {{cite key="10.1038/s41467-018-06693-1" doi="10.1038/s41467-018-06693-1" text="10.1038/s41467-018-06693-1"}} (2018). Article ADS CAS PubMed PubMed Central Google Scholar
 
 Glen, C. M., McDevitt, T. C. & Kemp, M. L. Dynamic intercellular transport modulates the spatial patterning of differentiation during early neural commitment. Nat Commun 9 , 4111, {{cite key="10.1038/s41467-018-06693-1" doi="10.1038/s41467-018-06693-1" text="10.1038/s41467-018-06693-1"}} (2018).
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Gross, P. et al . Guiding self-organized pattern formation in cell polarity establishment. Nature Physics , {{cite key="10.1038/s41567-018-0358-7" doi="10.1038/s41567-018-0358-7" text="10.1038/s41567-018-0358-7"}} (2018). Article ADS PubMed PubMed Central CAS Google Scholar
 
 Gross, P. et al . Guiding self-organized pattern formation in cell polarity establishment. Nature Physics , {{cite key="10.1038/s41567-018-0358-7" doi="10.1038/s41567-018-0358-7" text="10.1038/s41567-018-0358-7"}} (2018).
 
+Article ADS PubMed PubMed Central CAS Google Scholar
+
 - Karig, D. et al . Stochastic Turing patterns in a synthetic bacterial population. Proc Natl Acad Sci USA , {{cite key="10.1073/pnas.1720770115" doi="10.1073/pnas.1720770115" text="10.1073/pnas.1720770115"}} (2018). Article CAS Google Scholar
 
 Karig, D. et al . Stochastic Turing patterns in a synthetic bacterial population. Proc Natl Acad Sci USA , {{cite key="10.1073/pnas.1720770115" doi="10.1073/pnas.1720770115" text="10.1073/pnas.1720770115"}} (2018).
+
+Article CAS Google Scholar
 
 - Ferreira, G. B., Matthias, S. & Levin, M. In European Conference on Artificial Life . 170–177 (MIT Press).
 
@@ -665,6 +810,8 @@ Minh-Thai, T. N., Aryal, J., Samarasinghe, S. & Levin, M. In AI 2018: Advances i
 
 De, A., Chakravarthy, V. S. & Levin, M. A computational model of planarian regeneration. International Journal of Parallel, Emergent and Distributed Systems 32 , 331–347, {{cite key="10.1080/17445760.2016.1185521" doi="10.1080/17445760.2016.1185521" text="10.1080/17445760.2016.1185521"}} (2016).
 
+Article Google Scholar
+
 - Levin, M. Z. B. A. M. In Artificial Life 351–358 (MIT Press, 2018).
 
 Levin, M. Z. B. A. M. In Artificial Life 351–358 (MIT Press, 2018).
@@ -672,6 +819,8 @@ Levin, M. Z. B. A. M. In Artificial Life 351–358 (MIT Press, 2018).
 - Cervera, J., Manzanares, J. A., Mafe, S. & Levin, M. Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States. J Phys Chem B 123 , 3924–3934, {{cite key="10.1021/acs.jpcb.9b01717" doi="10.1021/acs.jpcb.9b01717" text="10.1021/acs.jpcb.9b01717"}} (2019). Article CAS PubMed Google Scholar
 
 Cervera, J., Manzanares, J. A., Mafe, S. & Levin, M. Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States. J Phys Chem B 123 , 3924–3934, {{cite key="10.1021/acs.jpcb.9b01717" doi="10.1021/acs.jpcb.9b01717" text="10.1021/acs.jpcb.9b01717"}} (2019).
+
+Article CAS PubMed Google Scholar
 
 - Brodsky, M. Turing-like patterns can arise from purely bioelectric mechanisms. bioRxiv , {{cite key="10.1101/336461" doi="10.1101/336461" text="10.1101/336461"}} (2018).
 
@@ -681,13 +830,19 @@ Brodsky, M. Turing-like patterns can arise from purely bioelectric mechanisms. b
 
 Cervera, J., Manzanares, J. A. & Mafe, S. Cell-cell bioelectrical interactions and local heterogeneities in genetic networks: a model for the stabilization of single-cell states and multicellular oscillations. Phys Chem Chem Phys 20 , 9343–9354, {{cite key="10.1039/C8CP00648B" doi="10.1039/C8CP00648B" text="10.1039/C8CP00648B"}} (2018).
 
+Article CAS PubMed Google Scholar
+
 - Blackiston, D., Shomrat, T. & Levin, M. The Stability of Memories During Brain Remodeling: a Perspective. Communicative & Integrative Biology 8 , e1073424, {{cite key="10.1080/19420889.2015.1073424" doi="10.1080/19420889.2015.1073424" text="10.1080/19420889.2015.1073424"}} (2015). Article Google Scholar
 
 Blackiston, D., Shomrat, T. & Levin, M. The Stability of Memories During Brain Remodeling: a Perspective. Communicative & Integrative Biology 8 , e1073424, {{cite key="10.1080/19420889.2015.1073424" doi="10.1080/19420889.2015.1073424" text="10.1080/19420889.2015.1073424"}} (2015).
 
+Article Google Scholar
+
 - Cooke, J. Scale of body pattern adjusts to available cell number in amphibian embryos. Nature 290 , 775–778 (1981). Article ADS CAS PubMed Google Scholar
 
 Cooke, J. Scale of body pattern adjusts to available cell number in amphibian embryos. Nature 290 , 775–778 (1981).
+
+Article ADS CAS PubMed Google Scholar
 
 - Bellec, G. et al . Biologically inspired alternatives to backpropagation through time for learning in recurrent neural nets. ArXiv (2019).
 
@@ -715,6 +870,8 @@ Article ADS Google Scholar
 
 Araque, A. & Navarrete., M. Glial cells in neuronal network function. Philosophical Transactions of the Royal Society B: Biological Sciences 365 , 2375–2381 (2010).
 
+Article Google Scholar
+
 - De Pittà, M. B. H. In C omputati o na l Glioscience (ed. Berry H. & De Pittà M.) (Springer, Cham, 2019).
 
 De Pittà, M. B. H. In C omputati o na l Glioscience (ed. Berry H. & De Pittà M.) (Springer, Cham, 2019).
@@ -723,13 +880,19 @@ De Pittà, M. B. H. In C omputati o na l Glioscience (ed. Berry H. & De Pittà M
 
 Levin, M. & Martyniuk, C. J. The bioelectric code: An ancient computational medium for dynamic control of growth and form. Biosystems 164 , 76–93, {{cite key="10.1016/j.biosystems.2017.08.009" doi="10.1016/j.biosystems.2017.08.009" text="10.1016/j.biosystems.2017.08.009"}} (2018).
 
+Article PubMed Google Scholar
+
 - Pinet, K., Deolankar, M., Leung, B. & McLaughlin, K. A. Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling. Development 146 , {{cite key="10.1242/dev.175893" doi="10.1242/dev.175893" text="10.1242/dev.175893"}} (2019). Article PubMed Google Scholar
 
 Pinet, K., Deolankar, M., Leung, B. & McLaughlin, K. A. Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling. Development 146 , {{cite key="10.1242/dev.175893" doi="10.1242/dev.175893" text="10.1242/dev.175893"}} (2019).
 
+Article PubMed Google Scholar
+
 - Emmons-Bell, M. et al . Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms. Int J Mol Sci 16 , 27865–27896, {{cite key="10.3390/ijms161126065" doi="10.3390/ijms161126065" text="10.3390/ijms161126065"}} (2015). Article CAS PubMed PubMed Central Google Scholar
 
 Emmons-Bell, M. et al . Gap Junctional Blockade Stochastically Induces Different Species-Specific Head Anatomies in Genetically Wild-Type Girardia dorotocephala Flatworms. Int J Mol Sci 16 , 27865–27896, {{cite key="10.3390/ijms161126065" doi="10.3390/ijms161126065" text="10.3390/ijms161126065"}} (2015).
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Harvey, I. In Advances in Artificial Life. Darwin Meets von Neumann. ECAL 2009 . (ed Karsai, I. Kampis, G. & Szathmáry, E.) 126–133 (Springer, Berlin, Heidelberg).
 
@@ -808,90 +971,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="10.1098/rstb.2018.0369" doi="10.1098/rstb.2018.0369" text="10.1098/rstb.2018.0369"}}
-- {{cite key="10.1016/j.biosystems.2017.08.009" doi="10.1016/j.biosystems.2017.08.009" text="10.1016/j.biosystems.2017.08.009"}}
-- {{cite key="10.1098/rsif.2016.0555" doi="10.1098/rsif.2016.0555" text="10.1098/rsif.2016.0555"}}
-- {{cite key="10.3389/fpsyg.2016.00902" doi="10.3389/fpsyg.2016.00902" text="10.3389/fpsyg.2016.00902"}}
-- {{cite key="10.1016/j.cub.2018.09.015" doi="10.1016/j.cub.2018.09.015" text="10.1016/j.cub.2018.09.015"}}
-- {{cite key="10.1002/bies.201600090" doi="10.1002/bies.201600090" text="10.1002/bies.201600090"}}
-- {{cite key="10.3389/fmicb.2015.00264" doi="10.3389/fmicb.2015.00264" text="10.3389/fmicb.2015.00264"}}
-- {{cite key="10.1111/j.1462-2920.2011.02455.x" doi="10.1111/j.1462-2920.2011.02455.x" text="10.1111/j.1462-2920.2011.02455.x"}}
-- {{cite key="10.1002/dvdy.23770" doi="10.1002/dvdy.23770" text="10.1002/dvdy.23770"}}
-- {{cite key="10.1039/c5ib00221d" doi="10.1039/c5ib00221d" text="10.1039/c5ib00221d"}}
-- {{cite key="10.1098/rsif.2014.1383" doi="10.1098/rsif.2014.1383" text="10.1098/rsif.2014.1383"}}
-- {{cite key="10.1007/s10339-005-0016-8" doi="10.1007/s10339-005-0016-8" text="10.1007/s10339-005-0016-8"}}
-- {{cite key="10.1038/nature15709" doi="10.1038/nature15709" text="10.1038/nature15709"}}
-- {{cite key="10.1016/j.biosystems.2012.04.005" doi="10.1016/j.biosystems.2012.04.005" text="10.1016/j.biosystems.2012.04.005"}}
-- {{cite key="10.1146/annurev-cellbio-100814-125338" doi="10.1146/annurev-cellbio-100814-125338" text="10.1146/annurev-cellbio-100814-125338"}}
-- {{cite key="10.1016/j.pbiomolbio.2018.03.008" doi="10.1016/j.pbiomolbio.2018.03.008" text="10.1016/j.pbiomolbio.2018.03.008"}}
-- {{cite key="10.1016/j.ydbio.2017.08.032" doi="10.1016/j.ydbio.2017.08.032" text="10.1016/j.ydbio.2017.08.032"}}
-- {{cite key="10.1016/j.copbio.2018.03.008" doi="10.1016/j.copbio.2018.03.008" text="10.1016/j.copbio.2018.03.008"}}
-- {{cite key="10.1016/j.bpj.2017.04.011" doi="10.1016/j.bpj.2017.04.011" text="10.1016/j.bpj.2017.04.011"}}
-- {{cite key="10.1080/19420889.2017.1309488" doi="10.1080/19420889.2017.1309488" text="10.1080/19420889.2017.1309488"}}
-- {{cite key="10.1242/bio.025957" doi="10.1242/bio.025957" text="10.1242/bio.025957"}}
-- {{cite key="10.1242/dev.073759" doi="10.1242/dev.073759" text="10.1242/dev.073759"}}
-- {{cite key="10.1523/JNEUROSCI.1877-14.2015" doi="10.1523/JNEUROSCI.1877-14.2015" text="10.1523/JNEUROSCI.1877-14.2015"}}
-- {{cite key="10.1371/journal.pgen.1004080" doi="10.1371/journal.pgen.1004080" text="10.1371/journal.pgen.1004080"}}
-- {{cite key="10.1523/JNEUROSCI.3315-10.2010" doi="10.1523/JNEUROSCI.3315-10.2010" text="10.1523/JNEUROSCI.3315-10.2010"}}
-- {{cite key="10.1016/j.ydbio.2009.12.012" doi="10.1016/j.ydbio.2009.12.012" text="10.1016/j.ydbio.2009.12.012"}}
-- {{cite key="10.1113/JP271930" doi="10.1113/JP271930" text="10.1113/JP271930"}}
-- {{cite key="10.1016/j.ajhg.2014.12.011" doi="10.1016/j.ajhg.2014.12.011" text="10.1016/j.ajhg.2014.12.011"}}
-- {{cite key="10.1038/s41467-018-03334-5" doi="10.1038/s41467-018-03334-5" text="10.1038/s41467-018-03334-5"}}
-- {{cite key="10.3389/fncom.2014.00052" doi="10.3389/fncom.2014.00052" text="10.3389/fncom.2014.00052"}}
-- {{cite key="10.1002/wsbm.1273" doi="10.1002/wsbm.1273" text="10.1002/wsbm.1273"}}
-- {{cite key="10.1098/rspa.2014.0182" doi="10.1098/rspa.2014.0182" text="10.1098/rspa.2014.0182"}}
-- {{cite key="10.1016/j.jtbi.2019.06.002" doi="10.1016/j.jtbi.2019.06.002" text="10.1016/j.jtbi.2019.06.002"}}
-- {{cite key="10.3389/fbioe.2016.00055" doi="10.3389/fbioe.2016.00055" text="10.3389/fbioe.2016.00055"}}
-- {{cite key="10.1016/j.bioelechem.2018.04.013" doi="10.1016/j.bioelechem.2018.04.013" text="10.1016/j.bioelechem.2018.04.013"}}
-- {{cite key="10.1016/j.semcdb.2018.04.003" doi="10.1016/j.semcdb.2018.04.003" text="10.1016/j.semcdb.2018.04.003"}}
-- {{cite key="10.1098/rsif.2017.0425" doi="10.1098/rsif.2017.0425" text="10.1098/rsif.2017.0425"}}
-- {{cite key="10.1002/dneu.22405" doi="10.1002/dneu.22405" text="10.1002/dneu.22405"}}
-- {{cite key="10.15252/embj.201695383" doi="10.15252/embj.201695383" text="10.15252/embj.201695383"}}
-- {{cite key="10.1016/j.mib.2004.02.011" doi="10.1016/j.mib.2004.02.011" text="10.1016/j.mib.2004.02.011"}}
-- {{cite key="10.1088/1478-3975/aabb18" doi="10.1088/1478-3975/aabb18" text="10.1088/1478-3975/aabb18"}}
-- {{cite key="10.1371/journal.pone.0008997" doi="10.1371/journal.pone.0008997" text="10.1371/journal.pone.0008997"}}
-- {{cite key="10.3389/fphys.2012.00350" doi="10.3389/fphys.2012.00350" text="10.3389/fphys.2012.00350"}}
-- {{cite key="10.1038/nn1253" doi="10.1038/nn1253" text="10.1038/nn1253"}}
-- {{cite key="10.1002/jnr.24240" doi="10.1002/jnr.24240" text="10.1002/jnr.24240"}}
-- {{cite key="10.1016/j.bbamem.2004.01.008" doi="10.1016/j.bbamem.2004.01.008" text="10.1016/j.bbamem.2004.01.008"}}
-- {{cite key="10.1103/PhysRevLett.115.258103" doi="10.1103/PhysRevLett.115.258103" text="10.1103/PhysRevLett.115.258103"}}
-- {{cite key="10.1002/wdev.271" doi="10.1002/wdev.271" text="10.1002/wdev.271"}}
-- {{cite key="10.1242/dev.164368" doi="10.1242/dev.164368" text="10.1242/dev.164368"}}
-- {{cite key="10.1016/j.celrep.2018.10.010" doi="10.1016/j.celrep.2018.10.010" text="10.1016/j.celrep.2018.10.010"}}
-- {{cite key="10.1101/659052" doi="10.1101/659052" text="10.1101/659052"}}
-- {{cite key="10.1016/j.bpj.2019.01.029" doi="10.1016/j.bpj.2019.01.029" text="10.1016/j.bpj.2019.01.029"}}
-- {{cite key="10.1073/pnas.0901923106" doi="10.1073/pnas.0901923106" text="10.1073/pnas.0901923106"}}
-- {{cite key="10.1016/j.ydbio.2019.04.001" doi="10.1016/j.ydbio.2019.04.001" text="10.1016/j.ydbio.2019.04.001"}}
-- {{cite key="10.1371/journal.pcbi.1001083" doi="10.1371/journal.pcbi.1001083" text="10.1371/journal.pcbi.1001083"}}
-- {{cite key="10.1038/ncomms1516" doi="10.1038/ncomms1516" text="10.1038/ncomms1516"}}
-- {{cite key="10.1098/rstb.2019.0040" doi="10.1098/rstb.2019.0040" text="10.1098/rstb.2019.0040"}}
-- {{cite key="10.1098/rstb.2018.0372" doi="10.1098/rstb.2018.0372" text="10.1098/rstb.2018.0372"}}
-- {{cite key="10.1098/rsif.2018.0169" doi="10.1098/rsif.2018.0169" text="10.1098/rsif.2018.0169"}}
-- {{cite key="10.1371/journal.pcbi.1002739" doi="10.1371/journal.pcbi.1002739" text="10.1371/journal.pcbi.1002739"}}
-- {{cite key="10.1098/rsif.2008.0344" doi="10.1098/rsif.2008.0344" text="10.1098/rsif.2008.0344"}}
-- {{cite key="10.1038/s41586-018-0289-6" doi="10.1038/s41586-018-0289-6" text="10.1038/s41586-018-0289-6"}}
-- {{cite key="10.1038/s41586-019-1014-9" doi="10.1038/s41586-019-1014-9" text="10.1038/s41586-019-1014-9"}}
-- {{cite key="10.1371/journal.pcbi.1003179" doi="10.1371/journal.pcbi.1003179" text="10.1371/journal.pcbi.1003179"}}
-- {{cite key="10.1111/evo.12337" doi="10.1111/evo.12337" text="10.1111/evo.12337"}}
-- {{cite key="10.1016/j.biosystems.2012.02.001" doi="10.1016/j.biosystems.2012.02.001" text="10.1016/j.biosystems.2012.02.001"}}
-- {{cite key="10.1016/j.mib.2016.07.004" doi="10.1016/j.mib.2016.07.004" text="10.1016/j.mib.2016.07.004"}}
-- {{cite key="10.1039/c1ee02455h" doi="10.1039/c1ee02455h" text="10.1039/c1ee02455h"}}
-- {{cite key="10.1080/17445760.2018.1455836" doi="10.1080/17445760.2018.1455836" text="10.1080/17445760.2018.1455836"}}
-- {{cite key="10.1098/rsif.2014.1201" doi="10.1098/rsif.2014.1201" text="10.1098/rsif.2014.1201"}}
-- {{cite key="10.1038/s41598-017-15182-2" doi="10.1038/s41598-017-15182-2" text="10.1038/s41598-017-15182-2"}}
-- {{cite key="10.1038/nri.2016.77" doi="10.1038/nri.2016.77" text="10.1038/nri.2016.77"}}
-- {{cite key="10.1016/j.devcel.2016.12.024" doi="10.1016/j.devcel.2016.12.024" text="10.1016/j.devcel.2016.12.024"}}
-- {{cite key="10.1038/s41467-018-06693-1" doi="10.1038/s41467-018-06693-1" text="10.1038/s41467-018-06693-1"}}
-- {{cite key="10.1038/s41567-018-0358-7" doi="10.1038/s41567-018-0358-7" text="10.1038/s41567-018-0358-7"}}
-- {{cite key="10.1073/pnas.1720770115" doi="10.1073/pnas.1720770115" text="10.1073/pnas.1720770115"}}
-- {{cite key="10.1080/17445760.2016.1185521" doi="10.1080/17445760.2016.1185521" text="10.1080/17445760.2016.1185521"}}
-- {{cite key="10.1021/acs.jpcb.9b01717" doi="10.1021/acs.jpcb.9b01717" text="10.1021/acs.jpcb.9b01717"}}
-- {{cite key="10.1101/336461" doi="10.1101/336461" text="10.1101/336461"}}
-- {{cite key="10.1039/C8CP00648B" doi="10.1039/C8CP00648B" text="10.1039/C8CP00648B"}}
-- {{cite key="10.1080/19420889.2015.1073424" doi="10.1080/19420889.2015.1073424" text="10.1080/19420889.2015.1073424"}}
-- {{cite key="10.1242/dev.175893" doi="10.1242/dev.175893" text="10.1242/dev.175893"}}
-- {{cite key="10.3390/ijms161126065" doi="10.3390/ijms161126065" text="10.3390/ijms161126065"}}
-- {{cite key="10.1038/s41598-019-54859-8" doi="10.1038/s41598-019-54859-8" text="10.1038/s41598-019-54859-8"}}

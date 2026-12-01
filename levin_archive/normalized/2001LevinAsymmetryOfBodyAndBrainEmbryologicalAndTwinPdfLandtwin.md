@@ -3,7 +3,7 @@ title: "Asymmetry of Body and Brain: Embryological and Twin Studies"
 year: "2001"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwin.pdf"
+source_path: "levin_archive/papers/2001LevinAsymmetryOfBodyAndBrainEmbryologicalAndTwin.pdf"
 pages: 7
 content_suspect: true
 quality: "fail"

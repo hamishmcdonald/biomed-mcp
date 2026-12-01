@@ -3,7 +3,7 @@ title: "Use of genetically encoded, light-gated ion translocators to control tum
 year: "2016"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2016ChernetUseOfGeneticallyEncodedLightGatedIonTranslocators.xml"
+source_path: "levin_archive/papers/2016ChernetUseOfGeneticallyEncodedLightGatedIonTranslocators.xml"
 quality: "ok"
 quality_reasons: ""
 ---

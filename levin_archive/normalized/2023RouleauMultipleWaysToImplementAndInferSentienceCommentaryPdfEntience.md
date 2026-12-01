@@ -3,7 +3,7 @@ title: "Multiple ways to implement and infer sentience: Commentary on Segundo-Or
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023RouleauMultipleWaysToImplementAndInferSentience.pdf"
+source_path: "levin_archive/papers/2023RouleauMultipleWaysToImplementAndInferSentience.pdf"
 pages: 4
 content_suspect: false
 quality: "ok"

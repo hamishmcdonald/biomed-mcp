@@ -3,7 +3,7 @@ title: "Inverse Drug Screens: A Rapid and Inexpensive Method for Implicating Mol
 year: "2006"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2006AdamsInverseDrugScreensARapidAndInexpensiveMethod.md"
+source_path: "levin_archive/papers/2006AdamsInverseDrugScreensARapidAndInexpensiveMethod.md"
 quality: "ok"
 quality_reasons: ""
 ---

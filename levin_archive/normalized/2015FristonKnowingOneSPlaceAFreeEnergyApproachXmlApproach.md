@@ -3,7 +3,7 @@ title: "Knowing one's place: a free-energy approach to pattern regulation"
 year: "2015"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2015FristonKnowingOneSPlaceAFreeEnergyApproach.xml"
+source_path: "levin_archive/papers/2015FristonKnowingOneSPlaceAFreeEnergyApproach.xml"
 quality: "ok"
 quality_reasons: ""
 ---

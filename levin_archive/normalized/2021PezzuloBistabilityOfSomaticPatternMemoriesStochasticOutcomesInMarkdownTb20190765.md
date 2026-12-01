@@ -1,14 +1,14 @@
 ---
-title: "Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Philosophical Proceedings of the Royal Society B , 376(1821): 20190765"
+title: "Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration"
 year: "2021"
 doi: "10.1098/rstb.2019.0765"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomes.md"
+source_path: "levin_archive/papers/2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomes.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Philosophical Proceedings of the Royal Society B , 376(1821): 20190765
+# Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration
 
 Present address: Harvard University, Cambridge, MA, USA.
 

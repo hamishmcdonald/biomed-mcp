@@ -3,7 +3,7 @@ title: "Measuring Resting Membrane Potential Using the Fluorescent Voltage Repor
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012AdamsMeasuringRestingMembranePotentialUsingTheFluorescentV.md"
+source_path: "levin_archive/papers/2012AdamsMeasuringRestingMembranePotentialUsingTheFluorescentV.md"
 quality: "ok"
 quality_reasons: ""
 ---

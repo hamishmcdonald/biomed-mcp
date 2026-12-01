@@ -3,7 +3,7 @@ title: "Living Things Are Not Machines (Also, They Totally Are) , Noēma , March
 year: "2025"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2025LevinLivingThingsAreNotMachinesAlsoTheyTotally.md"
+source_path: "levin_archive/papers/2025LevinLivingThingsAreNotMachinesAlsoTheyTotally.md"
 quality: "ok"
 quality_reasons: ""
 ---

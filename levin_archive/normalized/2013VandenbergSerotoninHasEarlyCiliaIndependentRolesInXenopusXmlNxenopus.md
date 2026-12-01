@@ -3,7 +3,7 @@ title: "Serotonin has early, cilia-independent roles in Xenopus left-right patte
 year: "2013"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2013VandenbergSerotoninHasEarlyCiliaIndependentRolesInXenopus.xml"
+source_path: "levin_archive/papers/2013VandenbergSerotoninHasEarlyCiliaIndependentRolesInXenopus.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Chick In Situ Hybridization"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownChickInSituHybridization.pdf"
+source_path: "levin_archive/papers/0000UnknownChickInSituHybridization.pdf"
 pages: 7
 content_suspect: false
 quality: "ok"

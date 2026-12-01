@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2024SolOpenProblemsInSyntheticMulticellularit
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Open problems in synthetic multicellularity , npj Systems Biology and Applications 10, 151
 
 ## Abstract

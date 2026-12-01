@@ -3,7 +3,7 @@ title: "A Novel Method for Inducing Nerve Growth via Modulation of Host Resting 
 year: "2015"
 doi: "10.1007/s13311-014-0317-7"
 source_format: "xml"
-source_path: "levin_archive\papers\2015BlackistonANovelMethodForInducingNerveGrowthVia.xml"
+source_path: "levin_archive/papers/2015BlackistonANovelMethodForInducingNerveGrowthVia.xml"
 quality: "ok"
 quality_reasons: ""
 ---

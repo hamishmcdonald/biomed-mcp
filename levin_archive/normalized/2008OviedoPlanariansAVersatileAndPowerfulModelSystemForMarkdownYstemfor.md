@@ -3,7 +3,7 @@ title: "Planarians: A Versatile and Powerful Model System for Molecular Studies 
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008OviedoPlanariansAVersatileAndPowerfulModelSystemFor.md"
+source_path: "levin_archive/papers/2008OviedoPlanariansAVersatileAndPowerfulModelSystemFor.md"
 quality: "ok"
 quality_reasons: ""
 ---

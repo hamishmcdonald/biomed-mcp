@@ -1,14 +1,14 @@
 ---
-title: "Uncovering cognitive similarities and differences, conservation and innovation , Philosophical Transactions of the Royal Society B , 376(1821): 20200458"
+title: "Uncovering cognitive similarities and differences, conservation and innovation"
 year: "2021"
 doi: "10.1098/rstb.2020.0458"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021LevinUncoveringCognitiveSimilaritiesAndDifferencesConservati.md"
+source_path: "levin_archive/papers/2021LevinUncoveringCognitiveSimilaritiesAndDifferencesConservati.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Uncovering cognitive similarities and differences, conservation and innovation , Philosophical Transactions of the Royal Society B , 376(1821): 20200458
+# Uncovering cognitive similarities and differences, conservation and innovation
 
 ## Abstract
 

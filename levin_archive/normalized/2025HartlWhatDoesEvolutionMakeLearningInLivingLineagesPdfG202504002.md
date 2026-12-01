@@ -1,16 +1,16 @@
 ---
-title: "What does evolution make? Learning in living lineages and machines , Trends in Genetics , 41(6)"
+title: "What does evolution make? Learning in living lineages and machines"
 year: "2025"
 doi: "10.1016/j.tig.2025.04.002"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025HartlWhatDoesEvolutionMakeLearningInLivingLineages.pdf"
+source_path: "levin_archive/papers/2025HartlWhatDoesEvolutionMakeLearningInLivingLineages.pdf"
 pages: 24
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# What does evolution make? Learning in living lineages and machines , Trends in Genetics , 41(6)
+# What does evolution make? Learning in living lineages and machines
 
 What does evolution make? Learning in living lineages and machines. Benedikt Hartl1,2, and Michael Levin1,3, ,* 1Allen Discovery Center at Tufts University, Medford, MA, USA 2Institute for Theoretical Physics, TU Wien, Vienna, Austria 3Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, USA *Correspondence: michael.levin@tufts.edu (M. Levin) Keywords: Evolution, Learning, Generative Model, Intelligence
 

@@ -3,7 +3,7 @@ title: "Discussions of machine versus living intelligence need more clarity"
 year: "2024"
 doi: "10.31219/osf.io/gz3km"
 source_format: "pdf"
-source_path: "levin_archive\papers\2024RouleauDiscussionsOfMachineVersusLivingIntelligenceNeedMore.pdf"
+source_path: "levin_archive/papers/2024RouleauDiscussionsOfMachineVersusLivingIntelligenceNeedMore.pdf"
 pages: 9
 content_suspect: false
 quality: "ok"

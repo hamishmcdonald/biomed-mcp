@@ -3,13 +3,12 @@ title: "The Meaning of Truth"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownTheMeaningOfTruthLatex"
+source_path: "levin_archive/papers/0000UnknownTheMeaningOfTruthLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # The Meaning of Truth
-
 
 ## Abstract
 

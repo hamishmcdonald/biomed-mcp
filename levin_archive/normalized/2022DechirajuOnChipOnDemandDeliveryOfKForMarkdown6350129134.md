@@ -3,29 +3,30 @@ title: "On-chip on-demand delivery of K + for in vitro bioelectronics Open Acces
 year: "2022"
 doi: "10.1063/5.0129134"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022DechirajuOnChipOnDemandDeliveryOfKFor.md"
+source_path: "levin_archive/papers/2022DechirajuOnChipOnDemandDeliveryOfKFor.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # On-chip on-demand delivery of K + for in vitro bioelectronics Open Access
 
 Harika Dechiraju
 
- 0000-0002-2991-9075
+ 0000-0002-2991-9075 
 
-;
+; 
 
 Close author information for Harika Dechiraju
 
-John Selberg;
+John Selberg; 
 
 Close author information for John Selberg
 
-Manping Jia;
+Manping Jia; 
 
 Close author information for Manping Jia
 
-Pattawong Pansodtee;
+Pattawong Pansodtee; 
 
 Houpu Li
 
@@ -33,11 +34,11 @@ Close author information for Houpu Li
 
 Hao-Chieh Hsieh
 
-Cristian Hernandez;
+Cristian Hernandez; 
 
 Close author information for Cristian Hernandez
 
-Narges Asefifeyzabadi;
+Narges Asefifeyzabadi; 
 
 Tiffany Nguyen
 
@@ -45,11 +46,11 @@ Close author information for Tiffany Nguyen
 
 Prabhat Baniya
 
-Giovanny Marquez;
+Giovanny Marquez; 
 
 Close author information for Giovanny Marquez
 
-Cody Rasmussen-Ivey;
+Cody Rasmussen-Ivey; 
 
 Close author information for Cody Rasmussen-Ivey
 
@@ -57,91 +58,121 @@ Carrie Bradley
 
 Close author information for Carrie Bradley
 
-Mircea Teodorescu;
+Mircea Teodorescu; 
 
 Close author information for Mircea Teodorescu
 
-Marcella Gomez;
+Marcella Gomez; 
 
 Close author information for Marcella Gomez
 
 Close author information for Michael Levin
 
-Marco Rolandi Corresponding Author
+Marco Rolandi Corresponding Author 
 
 Close author information for Marco Rolandi
 
- Harika Dechiraju
+ Harika Dechiraju 
 
- John Selberg 1
+ 1 
 
- Manping Jia 1
+ John Selberg 1 
 
- Pattawong Pansodtee 1
+ Manping Jia 1 
 
- Houpu Li
+ Pattawong Pansodtee 1 
 
- Hao-Chieh Hsieh
+ Houpu Li 
 
- Cristian Hernandez 1
+ 1 
 
- Narges Asefifeyzabadi 1
+ Hao-Chieh Hsieh 
 
- Tiffany Nguyen
+ 1 
 
- Prabhat Baniya
+ Cristian Hernandez 1 
 
- Giovanny Marquez 2
+ Narges Asefifeyzabadi 1 
 
- Cody Rasmussen-Ivey 3
+ Tiffany Nguyen 
 
- Carrie Bradley
+ 1 
 
- Mircea Teodorescu 1,4
+ Prabhat Baniya 
 
- Marcella Gomez 2,5
+ 1 
 
- Michael Levin
+ Giovanny Marquez 2 
 
- Marco Rolandi
+ Cody Rasmussen-Ivey 3 
 
- https://orcid.org/0000-0001-7898-2479
+ Carrie Bradley 
 
- 1,4,5,a)
+ 1 
+
+ Mircea Teodorescu 1,4 
+
+ Marcella Gomez 2,5 
+
+ Michael Levin 
+
+ 3 
+
+ Marco Rolandi 
+
+ https://orcid.org/0000-0001-7898-2479 
+
+ 1,4,5,a) 
 
 Department of Electrical and Computer Engineering, University of California Santa Cruz
 
+, Santa Cruz, California 95060, 
+
 USA
+
+2
 
 Department of Applied Mathematics and Statistics, University of California Santa Cruz
 
+, Santa Cruz, California 95060, 
+
 USA
+
+3
 
 Department of Biology and Center for Regenerative and Developmental Biology, Tufts University
 
-, Medford, Massachusetts 02155,
+, Medford, Massachusetts 02155, 
 
 USA
+
+4
 
 Genomics Institute, University of California Santa Cruz
 
+, Santa Cruz, California 95060, 
+
 USA
+
+5
 
 Institute for the Biology of Stem Cells, University of California Santa Cruz
 
+, Santa Cruz, California 95060, 
+
 USA
 
- a) Author to whom correspondence should be addressed: mrolandi@ucsc.edu
+ a) Author to whom correspondence should be addressed: mrolandi@ucsc.edu 
 
 Bioelectronic devices that interface electronics with biological systems can actuate and control biological processes. The potassium ion plays a vital role in cell membrane physiology, maintaining the cell membrane potential (V mem) and generating action potentials. In this work, we present two bioelectronic ion pumps that use an electronic signal to modulate the potassium ion concentration in solution. The first ion pump is designed to integrate directly with six-well cell culture plates for optimal ease of integration with in vitro cell culture, and the second on-chip ion pump provides high spatial resolution. These pumps offer increased ease of integration with in vitro systems and demonstrate K + concentration distribution with high spatial resolution. We systematically investigate the ion pump’s performance using electrical characterization and computational modeling, and we explore closed-loop control of K + concentration using fluorescent dyes as indicators. As a proof-of-concept, we study the effects of modulating K + concentration on V mem of THP-1 macrophages.
 
 ## I. INTRODUCTION
 
-Bioelectronics bridges the gap between biology and electronics in sensing and actuation. 1–4 One of the main challenges for bioelectronic devices is translating ionic currents prevalent in biology to electronic signals and vice versa. This is because signal transmission in biological systems relies on the movement of ions and biomolecules instead of electrons and holes. 5–7 Ion pumps address this issue by translating currents to the flow of a particular species of ions and biomolecules at the device level. 8–10 They facilitate the movement of ions and molecules with an induced electric field 11 and have various applications, such as in reducing inflammation, 1 treatment of epilepsy, 2 influencing cell differentiation, 12 and promoting wound healing. 13
+Bioelectronics bridges the gap between biology and electronics in sensing and actuation. 1–4 One of the main challenges for bioelectronic devices is translating ionic currents prevalent in biology to electronic signals and vice versa. This is because signal transmission in biological systems relies on the movement of ions and biomolecules instead of electrons and holes. 5–7 Ion pumps address this issue by translating currents to the flow of a particular species of ions and biomolecules at the device level. 8–10 They facilitate the movement of ions and molecules with an induced electric field 11 and have various applications, such as in reducing inflammation, 1 treatment of epilepsy, 2 influencing cell differentiation, 12 and promoting wound healing. 13 
 
-The potassium ion is of great significance in biological systems. 14 It plays a vital role in cell membrane physiology, particularly in maintaining the cell membrane potential (V mem) and generating action potentials. 15 Propagating waves of potassium have also been shown to trigger the conductance of long-range electrical signals in bacterial colonies. 16 The active transport of potassium ions across the cell membrane is essential to nerve function. 14,17 Potassium ions are also important in maintaining cardiovascular function. 18
+The potassium ion is of great significance in biological systems. 14 It plays a vital role in cell membrane physiology, particularly in maintaining the cell membrane potential (V mem) and generating action potentials. 15 Propagating waves of potassium have also been shown to trigger the conductance of long-range electrical signals in bacterial colonies. 16 The active transport of potassium ions across the cell membrane is essential to nerve function. 14,17 Potassium ions are also important in maintaining cardiovascular function. 18 
 
-Cell-based in vitro studies are increasingly becoming popular, with applications in drug discovery, tissue engineering, and regeneration, due to their lower cost and greater standardization than in vivo studies. 19 There is a need to develop bioelectronic systems to interface with and control these in vitro systems. 20
+Cell-based in vitro studies are increasingly becoming popular, with applications in drug discovery, tissue engineering, and regeneration, due to their lower cost and greater standardization than in vivo studies. 19 There is a need to develop bioelectronic systems to interface with and control these in vitro systems. 20 
 
 This work presents two bioelectronic potassium ion pumps that modulate the ion concentration for in vitro cell culture. The first ion pump is designed to integrate directly with six-well cell culture plates for optimal ease of integration with in vitro cell culture and is fabricated using simple replica molding with polydimethylsiloxane (PDMS) and 3D printed molds. The second on-chip ion pump evolved from the first ion pump with an on-chip cell culture chamber and a 3 × 3 microchannel array to interact with cells with a high spatial resolution of K + delivery and is fabricated using photolithography with SU-8. The on-chip ion pump eliminates a cell culture plate and provides a continuous flow of cell culture media for long-term cell activity monitoring.
 

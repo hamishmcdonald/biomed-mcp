@@ -3,7 +3,7 @@ title: "Left-Right asymmetry determination in vertebrates"
 year: "2001"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2001MercolaLeftRightAsymmetryDeterminationInVertebratesAnnualRev.pdf"
+source_path: "levin_archive/papers/2001MercolaLeftRightAsymmetryDeterminationInVertebratesAnnualRev.pdf"
 pages: 32
 content_suspect: false
 quality: "ok"

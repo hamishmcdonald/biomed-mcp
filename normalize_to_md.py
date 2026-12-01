@@ -638,11 +638,15 @@ def markdown_to_md(path: Path, meta: dict[str, Any]) -> tuple[str, list[dict[str
         r"###\s+Article purchase|##\s+Access options|##\s+Information)\b",
         re.I,
     )
+    has_md_heading = any(re.match(r"^#{1,3}\s+\S", ln) for ln in lines)
     for idx, line in enumerate(lines):
         if re.match(r"^#\s+\S", line):
             started = True
         if not started:
             if re.match(r"^##\s+Abstract", line, re.I):
+                started = True
+            elif not has_md_heading:
+                # Plain-text / DOCX exports often lack Markdown headings — keep full body.
                 started = True
             else:
                 continue
@@ -995,10 +999,16 @@ def out_stem_for(entry: dict[str, Any], path: Path, fmt: str) -> str:
     return "".join(_upper_camel_token(p) for p in parts if p)[:140]
 
 
+def resolve_local(rel: str) -> Path:
+    """Manifest paths are often Windows-style (levin_archive\\papers\\...)."""
+    rel = (rel or "").replace("\\", "/").lstrip("./")
+    return ROOT / rel
+
+
 def convert_entry(entry: dict[str, Any]) -> tuple[str, list[dict[str, str]], str, Path]:
     """Convert one entry. Returns (md, cites, fmt, path)."""
     rel = entry.get("local_path") or ""
-    path = ROOT / rel
+    path = resolve_local(rel)
     if not rel or not path.exists():
         raise FileNotFoundError(rel or "<no path>")
     fmt = detect_format(path, entry.get("status") or entry.get("format") or "")
@@ -1030,7 +1040,7 @@ def siblings_by_doi(manifest: dict[str, Any], doi: str, title: str, year: str) -
         st = e.get("status")
         if st not in FORMAT_RANK:
             continue
-        if not e.get("local_path") or not (ROOT / e["local_path"]).exists():
+        if not e.get("local_path") or not resolve_local(e["local_path"]).exists():
             continue
         ed = (e.get("doi") or "").strip().lower().rstrip("/")
         if doi_k and ed == doi_k:
@@ -1052,7 +1062,7 @@ def normalize_one(
     rel = entry.get("local_path")
     if not rel:
         return None
-    path = ROOT / rel
+    path = resolve_local(rel)
     if not path.exists():
         log(f"missing {rel}")
         return None
@@ -1121,7 +1131,7 @@ def pick_samples(manifest: dict[str, Any], per_format: int = 2) -> list[dict[str
     buckets = {"latex": [], "xml": [], "markdown": [], "pdf": []}
     for e in manifest.get("entries", []):
         st = e.get("status")
-        if st in buckets and e.get("local_path") and (ROOT / e["local_path"]).exists():
+        if st in buckets and e.get("local_path") and resolve_local(e["local_path"]).exists():
             # skip huge book for early tests unless needed
             if st == "pdf" and "Embodied_Intelligence_Multidisciplinary" in (e.get("local_path") or ""):
                 continue
@@ -1201,7 +1211,7 @@ def main() -> None:
             for e in manifest["entries"]
             if e.get("status") in {"latex", "xml", "markdown", "pdf"}
             and e.get("local_path")
-            and (ROOT / e["local_path"]).exists()
+            and resolve_local(e["local_path"]).exists()
         ]
     else:
         targets = pick_samples(manifest, per_format=args.samples)

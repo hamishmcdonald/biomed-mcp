@@ -1,16 +1,16 @@
 ---
-title: "Scale-Free Biology: Integrating Evolutionary and Developmental Thinking"
+title: "Scale‐Free Biology: Integrating Evolutionary and Developmental Thinking"
 year: "2020"
 doi: "10.1002/bies.201900228"
 source_format: "pdf"
-source_path: "levin_archive\papers\2020FieldsScaleFreeBiologyIntegratingEvolutionaryAndDevelopmenta.pdf"
+source_path: "levin_archive/papers/2020FieldsScaleFreeBiologyIntegratingEvolutionaryAndDevelopmenta.pdf"
 pages: 22
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Scale-Free Biology: Integrating Evolutionary and Developmental Thinking
+# Scale‐Free Biology: Integrating Evolutionary and Developmental Thinking
 
 Submitted version; for published version see https://onlinelibrary.wiley.com/doi/full/{{cite key="10.1002/bies.201900228" doi="10.1002/bies.201900228" text="10.1002/bies.201900228"}} Integrating Evolutionary and Developmental Thinking Into a Scale-free Biology Chris Fields1 and Michael Levin2 1. 23 Rue des Lavandieres, 11160 Caunes Minervois, France, fieldsres@gmail.com (ORCID: 0000-0002-4812-0744) 2. Allen Discovery Center at Tufts University, Medford, MA 02155 USA, michael.levin@tufts.edu (ORCID: 0000-0001-7292-8084) Abstract: When the history of life on Earth is viewed as a history of cell division, all of life becomes a single cell lineage. The growth and differentiation of this lineage in reciprocal interaction with its environment can be viewed as a developmental process; hence the evolution of life on Earth can also be seen as the development of life on Earth. Here we highlight some potentially-fruitful research directions suggested by this change in perspective. Variation and selection become, for example, bidirectional information flows between scales, while the notions of “cooperation” and “competition” become scale-relative. The language of communication, inference, and information processing becomes more useful than the language of causation to describe the interactions of both homogeneous and heterogeneous living systems at any scale. Emerging scale-free theoretical frameworks such as predictive coding and active inference provide conceptual tools for reconceptualizing biology as the study of a unified, multiscale dynamical system. Keywords: Active inference; Evo-Devo; Extended synthesis; Free-energy principle; Hierarchical dynamics; Holobiont; Individuality Running Title: Scale-free Evo-Devo
 

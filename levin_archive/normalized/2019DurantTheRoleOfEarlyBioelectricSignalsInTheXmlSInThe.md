@@ -3,6 +3,7 @@ title: ""
 quality: "ok"
 quality_reasons: ""
 ---
+
 # The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity , Biophysical Journal , 116(5): 948-961
 
 The Role of Early Bioelectric Signals in the Regeneration of Planarian Anterior/Posterior Polarity - PMC

@@ -3,13 +3,12 @@ title: "Diffusion Models are Evolutionary Algorithms , ICLR 2025 conference pape
 year: "2025"
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\2025ZhangDiffusionModelsAreEvolutionaryAlgorithmsIclr2025ConfeLatex"
+source_path: "levin_archive/papers/2025ZhangDiffusionModelsAreEvolutionaryAlgorithmsIclr2025ConfeLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Diffusion Models are Evolutionary Algorithms , ICLR 2025 conference paper (peer-reviewed)
-
 
 ## Abstract
 

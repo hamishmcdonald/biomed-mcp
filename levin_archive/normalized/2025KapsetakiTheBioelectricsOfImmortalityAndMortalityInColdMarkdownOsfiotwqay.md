@@ -3,7 +3,7 @@ title: "The Bioelectrics of Immortality and Mortality in Cold-Sensitive Hydra ol
 year: "2025"
 doi: "10.31219/osf.io/twqay"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025KapsetakiTheBioelectricsOfImmortalityAndMortalityInCold.md"
+source_path: "levin_archive/papers/2025KapsetakiTheBioelectricsOfImmortalityAndMortalityInCold.md"
 quality: "ok"
 quality_reasons: ""
 ---

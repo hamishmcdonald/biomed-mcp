@@ -3,7 +3,7 @@ title: "Learning in Transcriptional Network Models: Computational Discovery of P
 year: "2023"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2023BiswasLearningInTranscriptionalNetworkModelsComputationalDis.xml"
+source_path: "levin_archive/papers/2023BiswasLearningInTranscriptionalNetworkModelsComputationalDis.xml"
 quality: "ok"
 quality_reasons: ""
 ---

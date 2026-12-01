@@ -3,7 +3,7 @@ title: "From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative p
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016McdowellFromCytoskeletalDynamicsToOrganAsymmetryANonlinear.md"
+source_path: "levin_archive/papers/2016McdowellFromCytoskeletalDynamicsToOrganAsymmetryANonlinear.md"
 quality: "ok"
 quality_reasons: ""
 ---

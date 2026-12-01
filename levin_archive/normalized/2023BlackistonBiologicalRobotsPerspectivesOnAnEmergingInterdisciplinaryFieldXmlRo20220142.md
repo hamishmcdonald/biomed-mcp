@@ -3,7 +3,7 @@ title: "Biological Robots: Perspectives on an Emerging Interdisciplinary Field"
 year: "2023"
 doi: "10.1089/soro.2022.0142"
 source_format: "xml"
-source_path: "levin_archive\papers\2023BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplin.xml"
+source_path: "levin_archive/papers/2023BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplin.xml"
 quality: "ok"
 quality_reasons: ""
 ---

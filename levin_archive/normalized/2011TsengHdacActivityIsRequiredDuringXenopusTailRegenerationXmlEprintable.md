@@ -3,7 +3,7 @@ title: "HDAC Activity Is Required during Xenopus Tail Regeneration"
 year: "2011"
 doi: "10.1371/journal.pone.0026382&type=printable"
 source_format: "xml"
-source_path: "levin_archive\papers\2011TsengHdacActivityIsRequiredDuringXenopusTailRegeneration.xml"
+source_path: "levin_archive/papers/2011TsengHdacActivityIsRequiredDuringXenopusTailRegeneration.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Precise control of ion channel and gap junction expression is required f
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020SousounisPreciseControlOfIonChannelAndGapJunction.xml"
+source_path: "levin_archive/papers/2020SousounisPreciseControlOfIonChannelAndGapJunction.xml"
 quality: "ok"
 quality_reasons: ""
 ---

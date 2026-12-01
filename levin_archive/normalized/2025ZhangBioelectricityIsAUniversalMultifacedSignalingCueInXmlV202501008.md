@@ -68,161 +68,181 @@ In conclusion, bioelectricity is a universal, multifaceted signaling modality fo
 
 ## Bibliography
 
-- {{cite key="B1" doi="10.3389/fphys.2018.01661" pmid="30519193" text="Abdul et al., 2018"}} Abdul Kadir, Stacey, Barrett-Jolley (2018). Emerging roles of the membrane potential: Action beyond the action potential Front Physiol
-- {{cite key="B2" doi="10.3389/fncel.2023.1133984" pmid="37006466" text="Abed et al., 2023"}} Abed, Ganser, Eckert et al. (2023). Ion channels as molecular targets of glioblastoma electrotherapy Front Cell Neurosci
-- {{cite key="B3" doi="10.1242/jcs.083279" pmid="22399801" text="Abounit et al., 2012"}} Abounit, Zurzolo (2012). Wiring through tunneling nanotubes – from electrical signals to organelle transfer J Cell Sci
-- {{cite key="B4" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
-- {{cite key="B5" doi="10.1242/bio.20133665" pmid="23519324" text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo Biol Open
-- {{cite key="B6" doi="10.1113/JP271930" pmid="26864374" text="Adams et al., 2016"}} Adams, Uzel, Akagi et al. (2016). Bioelectric signaling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2-associated Andersen-Tawil syndrome J Physiol
-- {{cite key="B7" doi="10.1016/j.tcb.2013.05.004" pmid="23756093" text="Agathocleous et al., 2013"}} Agathocleous, Harris (2013). Metabolism in physiological cell proliferation and differentiation Trends Cell Biol
-- {{cite key="B8" doi="10.1242/dmm.050404" pmid="38037877" text="Alam et al., 2023"}} Alam, Doherty, Ortega-Prieto et al. (2023). Membrane transporters in cell physiology, cancer metabolism and drug response Dis Model Mech
-- {{cite key="B10" doi="10.1038/s44318-023-00016-x" pmid="38177502" text="Bahcheli et al., 2024"}} Bahcheli, Min, Bayati et al. (2024). Pan-cancer ion transport signature reveals functional regulators of glioblastoma aggression EMBO J
-- {{cite key="B11" doi="10.1016/j.tips.2024.03.001" pmid="38641490" text="Balasubramanian et al., 2024"}} Balasubramanian, Weston, Levin et al. (2024). Electroceuticals: Emerging applications beyond the nervous system and excitable tissues Trends Pharmacol Sci
-- {{cite key="B13" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration Chem Biol
-- {{cite key="B14" doi="10.1242/dev.086900" pmid="23250205" text="Beane et al., 2013"}} Beane, Morokuma, Lemire et al. (2013). Bioelectric signaling regulates head and organ size during planarian regeneration Development
-- {{cite key="B15" doi="10.1038/235109a0" pmid="4550399" text="Becker et al., 1972"}} Becker (1972). Stimulation of partial limb regeneration in rats Nature
-- {{cite key="B16" text="Bell et al., 2023"}} Bell, Leanza, Gentile et al. (2023). News and views on ion channels in cancer: Is cancer a channelopathy? Front Pharmacol
-- {{cite key="B17" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" text="Belus et al., 2018"}} Belus, Rogers, Elzubeir et al. (2018). Kir2.1 is important for efficient BMP signaling in mammalian face development Dev Biol
-- {{cite key="B18" doi="10.1634/stemcells.2004-0264" pmid="16100002" text="Biagiotti et al., 2006"}} Biagiotti, D'Amico, Marzi et al. (2006). Cell renewing in neuroblastoma: electrophysiological and immunocytochemical characterization of stem cells and derivatives Stem Cells
-- {{cite key="B19" doi="10.1016/j.neuroscience.2007.07.021" pmid="17870247" text="Biella et al., 2007"}} Biella, Di Febo, Goffredo et al. (2007). Differentiating embryonic stem-derived neural stem cells show a maturation-dependent pattern of voltage-gated sodium current expression and graded action potentials Neuroscience
-- {{cite key="B20" doi="10.4161/cc.8.21.9888" pmid="19823012" text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
-- {{cite key="B21" doi="10.1002/jez.1402000310" pmid="301554" text="Borgens et al., 1977a"}} Borgens, Vanable, Jaffe (1977a). Bioelectricity and regeneration. I. Initiation of frog limb regeneration by minute currents J Exp Zool
-- {{cite key="B22" doi="10.1073/pnas.74.10.4528" pmid="270701" text="Borgens et al., 1977b"}} Borgens, Vanable, Jaffe (1977b). Bioelectricity and regeneration: Large currents leave the stumps of regenerating newt limbs Proc Natl Acad Sci U S A
-- {{cite key="B23" doi="10.1242/dev.129452" pmid="26628090" text="Briscoe et al., 2015"}} Briscoe, Small (2015). Morphogen rules: design principles of gradient-mediated embryo patterning Development
-- {{cite key="B24" text="Burr et al., 1935"}} Burr, Northrop (1935). The electro-dynamic theory of life Q Rev Biol
-- {{cite key="B25" doi="10.1016/j.cdev.2021.203683" pmid="33994356" text="Canales et al., 2021"}} Canales, Mayor (2021). Mechanosensitive ion channels in cell migration Cells Dev
-- {{cite key="B26" doi="10.15252/embj.2020105789" pmid="33646572" text="Cervantes et al., 2021"}} Cervantes, Zurzolo (2021). Peering into tunneling nanotubes-the path forward EMBO J
-- {{cite key="B27" doi="10.1016/j.ydbio.2017.03.010" pmid="28322738" text="Chen et al., 2017"}} Chen, Xia, Bruchas et al. (2017). Imaging early embryonic calcium activity with GCaMP6s transgenic zebrafish Dev Biol
-- {{cite key="B28" doi="10.18632/oncotarget.8036" pmid="26988909" text="Chernet et al., 2016"}} Chernet, Adams, Lobikin et al. (2016). Use of genetically encoded, light-gated ion translocators to control tumorigenesis Oncotarget
-- {{cite key="B29" doi="10.1242/dmm.010835" pmid="23471912" text="Chernet et al., 2013"}} Chernet, Levin (2013). Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model Dis Model Mech
-- {{cite key="B30" doi="10.1016/j.cell.2007.11.028" pmid="18083096" text="Clapham et al., 2007"}} Clapham (2007). Calcium signaling Cell
-- {{cite key="B31" doi="10.1016/j.cub.2021.08.054" pmid="34534441" text="Daane et al., 2021"}} Daane, Blum, Lanni et al. (2021). Modulation of bioelectric cues in the evolution of flying fishes Curr Biol
-- {{cite key="B32" doi="10.1242/dev.146647" pmid="28684627" text="Dahal et al., 2017"}} Dahal, Pradhan, Bates (2017). Inwardly rectifying potassium channels influence Drosophila wing morphogenesis by regulating Dpp release Development
-- {{cite key="B33" doi="10.1016/j.cell.2018.03.033" pmid="29625049" text="Ding et al., 2018"}} Ding, Bailey, Porta-Pardo et al. (2018). Perspective on oncogenic processes at the end of the beginning of cancer genomics Cell
-- {{cite key="B34" doi="10.1126/science.1171643" pmid="19556500" text="Discher et al., 2009"}} Discher, Mooney, Zandstra (2009). Growth factors, matrices, and forces combine and control stem cells Science
-- {{cite key="B35" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="Durant et al., 2019"}} Durant, Bischof, Fields et al. (2019). The role of early bioelectric signals in the regeneration of planarian anterior/posterior polarity Biophys J
-- {{cite key="B36" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}} Durant, Morokuma, Fields et al. (2017). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients Biophys J
-- {{cite key="B37" doi="10.15252/embr.202051861" pmid="33629503" text="Emmons-Bell et al., 2021"}} Emmons-Bell, Hariharan (2021). Membrane potential regulates hedgehog signaling in the Drosophila wing imaginal disc EMBO Rep
-- {{cite key="B38" doi="10.1016/j.cell.2006.06.044" pmid="16923388" text="Engler et al., 2006"}} Engler, Sen, Sweeney et al. (2006). Matrix elasticity directs stem cell lineage specification Cell
-- {{cite key="B39" doi="10.1016/j.mcn.2005.12.003" pmid="16446100" text="Faure et al., 2006"}} Faure, Lachenal, Court et al. (2006). Exosomes are released by cultured cortical neurones Mol Cell Neurosci
-- {{cite key="B40" doi="10.1242/dev.142034" pmid="27827821" text="Ferreira et al., 2016"}} Ferreira, Luxardi, Reid et al. (2016). Early bioelectric activities mediate redox-modulated regeneration Development
-- {{cite key="B9" text="Foust et al., 2023"}} Foust AJ, Quicke PE, Sun Y et al. (2023). Voltage-sensitive optical probes for measuring cell membrane potentials: An update and applications to “nonexcitable” cells Bioelectricity
-- {{cite key="B41" doi="10.1038/s41586-023-06888-7" pmid="38172636" text="Fu et al., 2024"}} Fu, Vasylyev, Bi et al. (2024). Na(v)1.7 as a chondrocyte regulator and therapeutic target for osteoarthritis Nature
-- {{cite key="B42" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005"}} Fukumoto, Kema, Levin (2005). Serotonin signaling is a very early step in patterning of the left-right axis in chick and frog embryos Curr Biol
-- {{cite key="B43" doi="10.1038/s42003-019-0550-z" pmid="31428691" text="Garg et al., 2019"}} Garg, Jones, Moss et al. (2019). Electromagnetic fields alter the motility of metastatic breast cancer cells Commun Biol
-- {{cite key="B44" doi="10.3389/fcell.2022.772230" pmid="35237593" text="George et al., 2022"}} George, Bates (2022). Mechanisms underlying influence of bioelectricity in development Front Cell Dev Biol
-- {{cite key="B45" text="Gillespie et al., 2020"}} Gillespie, Monje (2020). The neural regulation of cancer Annu Rev Canc Biol
-- {{cite key="B46" doi="10.3390/ijms24129805" pmid="37372953" text="Golia et al., 2023"}} Golia, Gabrielli, Verderio (2023). P2X(7) receptor and extracellular vesicle release Int J Mol Sci
-- {{cite key="B47" doi="10.26508/lsa.202302091" pmid="37696576" text="Gorospe et al., 2023"}} Gorospe, Carvalho, Curbelo et al. (2023). Mitochondrial membrane potential acts as a retrograde signal to regulate cell cycle progression Life Sci Alliance
-- {{cite key="B48" doi="10.1242/dev.180794" pmid="33999994" text="Harris et al., 2021"}} Harris (2021). Bioelectric signaling as a unique regulator of development and regeneration Development
-- {{cite key="B49" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" text="Hechavarria et al., 2010"}} Hechavarria, Dewilde, Braunhut et al. (2010). BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration Med Eng Phys
-- {{cite key="B50" doi="10.1016/j.ceca.2017.07.006" pmid="28801101" text="Humeau et al., 2018"}} Humeau, Bravo-San Pedro, Vitale et al. (2018). Calcium signaling and cell cycle: Progression or death Cell Calcium
-- {{cite key="B51" doi="10.1080/19420862.2018.1548232" pmid="30526315" text="Hutchings et al., 2019"}} Hutchings, Colussi, Clark (2019). Ion channels as therapeutic antibody targets MAbs
-- {{cite key="B52" doi="10.1186/1471-2202-10-13" pmid="19236721" text="Imbeault et al., 2009"}} Imbeault, Gauvin, Toeg et al. (2009). The extracellular matrix controls gap junction protein expression and function in postnatal hippocampal neural progenitor cells BMC Neurosci
-- {{cite key="B53" doi="10.1016/j.ydbio.2004.11.005" pmid="15649473" text="Iovine et al., 2005"}} Iovine, Higgins, Hindes et al. (2005). Mutations in connexin43 (GJA1) perturb bone growth in zebrafish fins Dev Biol
-- {{cite key="B54" doi="10.1093/genetics/155.3.1321" pmid="10880491" text="Iovine et al., 2000"}} Iovine, Johnson (2000). Genetic analysis of isometric growth control mechanisms in the zebrafish caudal Fin Genetics
-- {{cite key="B55" doi="10.1016/j.isci.2021.102671" pmid="34179734" text="Jiang et al., 2021"}} Jiang, Li, Lin et al. (2021). Global feather orientations changed by electric current iScience
-- {{cite key="B56" doi="10.1146/annurev-neuro-070918-050509" pmid="32084327" text="Jin et al., 2020"}} Jin, Jan, Jan (2020). Mechanosensitive ion channels: Structural features relevant to mechanotransduction mechanisms Annu Rev Neurosci
-- {{cite key="B57" doi="10.3390/membranes13020167" pmid="36837670" text="Karska et al., 2023"}} Karska, Kowalski, Saczko et al. (2023). Mechanosensitive ion channels and their role in cancer cells Membranes (Basel)
-- {{cite key="B58" doi="10.3389/fcell.2017.00041" pmid="28534026" text="Kay et al., 2017"}} Kay (2017). How cells can control their size by pumping ions Front Cell Dev Biol
-- {{cite key="B59" doi="10.1074/jbc.M313932200" pmid="15084602" text="Konig et al., 2004"}} Konig, Hinard, Arnaudeau et al. (2004). Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation J Biol Chem
-- {{cite key="B60" text="Koshland et al., 1983"}} Koshland (1983). The bacterium as a model neuron Trends Neurosci
-- {{cite key="B12" doi="10.1096/fj.202002559R" pmid="33811695" text="Lamus et al., 2021"}} Lamus, Carotti, Vries et al. (2021). Extracellular vesicles regulate purinergic signaling and epithelial sodium channel expression in renal collecting duct cells FASEB J
-- {{cite key="B61" doi="10.1016/j.cell.2011.03.009" pmid="21414486" text="Lander et al., 2011"}} Lander (2011). Pattern, growth, and control Cell
-- {{cite key="B62" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" text="Lanni et al., 2019"}} Lanni, Peal, Ekstrom et al. (2019). Integrated K+ channel and K+Cl- cotransporter functions are required for the coordination of size and proportion during development Dev Biol
-- {{cite key="B63" doi="10.1038/srep18353" pmid="26678416" text="Leppik et al., 2015"}} Leppik, Froemel, Slavici et al. (2015). Effects of electrical stimulation on rat limb regeneration, a new look at an old model Sci Rep
-- {{cite key="B64" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009"}} Levin (2009). Bioelectric mechanisms in regeneration: Unique aspects and future perspectives Semin Cell Dev Biol
-- {{cite key="B65" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: How endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Mol Biol Cell
-- {{cite key="B66" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021a"}} Levin (2021a). Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer Cell
-- {{cite key="B67" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" text="Levin et al., 2021b"}} Levin (2021b). Bioelectrical approaches to cancer as a problem of the scaling of the cellular self Prog Biophys Mol Biol
-- {{cite key="B68" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="Levin et al., 2018"}} Levin, Martyniuk (2018). The bioelectric code: An ancient computational medium for dynamic control of growth and form Biosystems
-- {{cite key="B69" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}} Levin, Pezzulo, Finkelstein (2017). Endogenous bioelectric signaling networks: Exploiting voltage gradients for control of growth and form Annu Rev Biomed Eng
-- {{cite key="B70" doi="10.4103/2321-3868.113331" pmid="27574618" text="Li et al., 2013"}} Li, He, Zhao et al. (2013). Collective cell migration: Implications for wound healing and cancer invasion Burns Trauma
-- {{cite key="B71" doi="10.1126/scisignal.aac6609" pmid="26443706" text="Lobikin et al., 2015"}} Lobikin, Lobo, Blackiston et al. (2015). Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochastic all-or-none hyperpigmentation Sci Signal
-- {{cite key="B72" doi="10.1016/j.bbamem.2013.07.015" pmid="23886913" text="Martinac et al., 2014"}} Martinac (2014). The ion channels to cytoskeleton connection as potential mechanism of mechanosensitivity Biochim Biophys Acta
-- {{cite key="B73" doi="10.1038/s41568-020-0290-x" pmid="32778778" text="Martinez-Jimenez et al., 2020"}} Martinez-Jimenez, Muinos, Sentis et al. (2020). A compendium of mutational cancer driver genes Nat Rev Cancer
-- {{cite key="B74" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" text="Masotti et al., 2015"}} Masotti, Uva, Davis-Keppen et al. (2015). Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K(+) channel encoded by KCNJ6 Am J Hum Genet
-- {{cite key="B75" doi="10.1242/jcs.023564" pmid="19923270" text="McCaig et al., 2009"}} McCaig, Song, Rajnicek (2009). Electrical dimensions in cell science J Cell Sci
-- {{cite key="B76" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}} McLaughlin, Levin (2018). Bioelectric signaling in regeneration: Mechanisms of ionic controls of growth and form Dev Biol
-- {{cite key="B77" doi="10.1371/journal.pone.0092594" pmid="24671205" text="Monteiro et al., 2014"}} Monteiro, Aires, Becker et al. (2014). V-ATPase proton pumping activity is required for adult zebrafish appendage regeneration PLoS One
-- {{cite key="B78" doi="10.1016/j.celrep.2020.03.064" pmid="32294436" text="Montgomery et al., 2020"}} Montgomery, Kim, Dovas et al. (2020). Glioma-induced alterations in neuronal activity and neurovascular coupling during disease progression Cell Rep
-- {{cite key="B79" doi="10.1073/pnas.0808328105" pmid="18931301" text="Morokuma et al., 2008"}} Morokuma, Blackiston, Adams et al. (2008). Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells Proc Natl Acad Sci U S A
-- {{cite key="B80" doi="10.1038/s41467-018-03502-7" pmid="29545531" text="Moroni et al., 2018"}} Moroni, Servin-Vences, Fleischer et al. (2018). Voltage gating of mechanosensitive PIEZO channels Nat Commun
-- {{cite key="B81" doi="10.1038/s41576-021-00355-7" pmid="33972772" text="Negrete et al., 2021"}} Negrete, Oates (2021). Towards a physical understanding of developmental patterning Nat Rev Genet
-- {{cite key="B82" doi="10.1152/ajpcell.00092.2020" pmid="34288724" text="Nouri et al., 2021"}} Nouri, Yu, Liu et al. (2021). Increased endothelial sodium channel activity by extracellular vesicles in human aortic endothelial cells: putative role of MLP1 and bioactive lipids Am J Physiol Cell Physiol
-- {{cite key="B83" doi="10.1016/j.molmed.2023.03.007" pmid="37076339" text="Ostroverkhova et al., 2023"}} Ostroverkhova, Przytycka, Panchenko (2023). Cancer driver mutations: Predictions and reality Trends Mol Med
-- {{cite key="B84" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}} Oviedo, Morokuma, Walentek et al. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration Dev Biol
-- {{cite key="B85" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
-- {{cite key="B86" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="Pai et al., 2015"}} Pai, Lemire, Pare et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J Neurosci
-- {{cite key="B87" doi="10.1089/bioe.2024.0006" pmid="38525485" text="Pai et al., 2024"}} Pai, Zhang, Levin (2024). “Bioelectricity in development, regeneration, and cancers” cell bio 2023: A joint meeting of the American society of cell biology and European Molecular Biology Organization December 2–6, 2023, in Boston, MA, USA Bioelectricity
-- {{cite key="B88" doi="10.1152/ajprenal.00644.2016" pmid="28274929" text="Pathare et al., 2017"}} Pathare, Tutakhel, van der Wel et al. (2017). Hydrochlorothiazide treatment increases the abundance of the NaCl cotransporter in urinary extracellular vesicles of essential hypertensive patients Am J Physiol Renal Physiol
-- {{cite key="B89" doi="10.1089/bioe.2019.0013" pmid="32292893" text="Payne et al., 2019"}} Payne, Levin, Oudin (2019). Bioelectric control of metastasis in solid tumors Bioelectricity
-- {{cite key="B90" doi="10.1038/nrg1726" pmid="16341070" text="Pearson et al., 2005"}} Pearson, Lemons, McGinnis (2005). Modulating Hox gene functions during animal body patterning Nat Rev Genet
-- {{cite key="B91" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="Perathoner et al., 2014"}} Perathoner, Daane, Henrion et al. (2014). Bioelectric signaling regulates size in zebrafish fins PLoS Genet
-- {{cite key="B92" doi="10.1016/j.devcel.2020.08.002" pmid="32860743" text="Petrov et al., 2020"}} Petrov, Wierbowski, Liu et al. (2020). Distinct cation gradients power cholesterol transport at different key points in the Hedgehog signaling pathway Dev Cell
-- {{cite key="B93" doi="10.1038/s41586-023-06627-y" pmid="37722602" text="Petsakou et al., 2023"}} Petsakou, Liu, Liu et al. (2023). Cholinergic neurons trigger epithelial Ca2+ currents to heal the gut Nature
-- {{cite key="B94" doi="10.1098/rstb.2019.0765" pmid="33550952" text="Pezzulo et al., 2021"}} Pezzulo, LaPalme, Durant et al. (2021). Bistability of somatic pattern memories: Stochastic outcomes in bioelectric circuits underlying regeneration Philos Trans R Soc Lond B Biol Sci
-- {{cite key="B95" doi="10.1039/c5ib00221d" pmid="26571046" text="Pezzulo et al., 2015"}} Pezzulo, Levin (2015). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs Integr Biol (Camb)
-- {{cite key="B96" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="Pietak et al., 2016"}} Pietak, Levin (2016). Exploring instructive physiological signaling with the bioelectric tissue simulation engine (BETSE) Front Bioeng Biotechnol
-- {{cite key="B97" doi="10.1016/j.drudis.2023.103585" pmid="37059328" text="Pio-Lopez et al., 2023"}} Pio-Lopez, Levin (2023). Morphoceuticals: Perspectives for discovery of drugs targeting anatomical control mechanisms in regenerative medicine, cancer and aging Drug Discov Today
-- {{cite key="B98" doi="10.1016/j.arr.2024.102310" pmid="38636560" text="Pio-Lopez et al., 2024"}} Pio-Lopez, Levin (2024). Aging as a loss of morphostatic information: A developmental bioelectricity perspective Ageing Res Rev
-- {{cite key="B99" doi="10.1152/physrev.00044.2016" pmid="29412049" text="Prevarskaya et al., 2018"}} Prevarskaya, Skryma, Shuba (2018). Ion channels in cancer: Are cancer hallmarks oncochannelopathies? Physiol Rev
-- {{cite key="B100" doi="10.1038/nature15709" pmid="26503040" text="Prindle et al., 2015"}} Prindle, Liu, Asally et al. (2015). Ion channels enable electrical communication in bacterial communities Nature
-- {{cite key="B101" doi="10.1016/j.cell.2024.04.034" pmid="38788689" text="Reddien et al., 2024"}} Reddien (2024). The purpose and ubiquity of turnover Cell
-- {{cite key="B102" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" text="Reid et al., 2009"}} Reid, Song, Zhao (2009). Electric currents in Xenopus tadpole tail regeneration Dev Biol
-- {{cite key="B103" doi="10.1089/wound.2013.0442" pmid="24761358" text="Reid et al., 2014"}} Reid, Zhao (2014). The electrical response to injury: Molecular mechanisms and wound healing Adv Wound Care (New Rochelle)
-- {{cite key="B104" doi="10.3389/fnins.2020.00404" pmid="32425751" text="Ribeiro et al., 2020"}} Ribeiro, Elghajiji, Fraser et al. (2020). Human breast cancer cells demonstrate electrical excitability Front Neurosci
-- {{cite key="B105" text="Robinson et al., 2021"}} Robinson, Jain, Sherman et al. (2021). Toward hijacking bioelectricity in cancer to develop new bioelectronic medicine Adv Ther
-- {{cite key="B106" doi="10.1038/s41416-020-01136-5" pmid="33144698" text="Rominiyi et al., 2021"}} Rominiyi, Vanderlinden, Clenton et al. (2021). Tumour treating fields therapy for glioblastoma: current advances and future directions Br J Cancer
-- {{cite key="B107" doi="10.1210/endrev/bnac009" pmid="35552682" text="Salomon et al., 2022"}} Salomon, Das, Erdbrügger et al. (2022). Extracellular vesicles and their emerging roles as cellular messengers in endocrinology: An endocrine society scientific statement Endocr Rev
-- {{cite key="B108" doi="10.1098/rsif.2020.0013" pmid="32429828" text="Schofield et al., 2020"}} Schofield, Meloni, Tran et al. (2020). Bioelectrical understanding and engineering of cell biology J R Soc Interface
-- {{cite key="B109" doi="10.1152/ajprenal.2001.280.5.F739" pmid="11292615" text="Schwab et al., 2001"}} Schwab (2001). Function and spatial distribution of ion channels and transporters in cell migration Am J of Physiol
-- {{cite key="B110" doi="10.1152/physrev.00018.2011" pmid="23073633" text="Schwab et al., 2012"}} Schwab, Fabian, Hanley et al. (2012). Role of ion channels and transporters in cell migration Physiol Rev
-- {{cite key="B111" doi="10.3389/fonc.2022.846917" pmid="35359398" text="Sheth et al., 2022"}} Sheth, Esfandiari (2022). Bioelectric dysregulation in cancer initiation, promotion, and progression Front Oncol
-- {{cite key="B112" doi="10.1038/s41467-024-47079-w" pmid="38580690" text="Shim et al., 2024"}} Shim, Breinyn, Martinez-Calvo et al. (2024). Bioelectric stimulation controls tissue shape and size Nat Commun
-- {{cite key="B113" doi="10.3390/cells11223586" pmid="36429015" text="Silic et al., 2022"}} Silic, Dong, Chen et al. (2022). Zebrafish embryos display characteristic bioelectric signals during early development Cells
-- {{cite key="B114" doi="10.1534/genetics.120.303390" pmid="32546498" text="Silic et al., 2020"}} Silic, Wu, Kim et al. (2020). Potassium channel-associated bioelectricity of the dermomyotome determines fin patterning in zebrafish Genetics
-- {{cite key="B115" doi="10.3390/cells12081148" pmid="37190057" text="Silic et al., 2023"}} Silic, Zhang (2023). Bioelectricity in developmental patterning and size control: Evidence and genetically encoded tools in the zebrafish model Cells
-- {{cite key="B116" doi="10.3389/fcell.2018.00021" pmid="29560350" text="Silver et al., 2018"}} Silver, Nelson (2018). The bioelectric code: Reprogramming cancer and aging from the interface of mechanical and chemical microenvironments Front Cell Dev Biol
-- {{cite key="B117" doi="10.1016/j.bpj.2011.03.007" pmid="21504718" text="Smith et al., 2011"}} Smith, Shuai, Parker (2011). Active generation and propagation of Ca2+ signals within tunneling membrane nanotubes Biophys J
-- {{cite key="B118" doi="10.1038/srep13243" pmid="26285688" text="Soares et al., 2015"}} Soares, Martins-Marques, Ribeiro-Rodrigues et al. (2015). Gap junctional protein Cx43 is involved in the communication between extracellular vesicles and mammalian cells (vol 5, 13243, 2015) Sci Rep
-- {{cite key="B119" doi="10.1016/j.pbiomolbio.2016.07.004" pmid="27498170" text="Sonnenschein et al., 2016"}} Sonnenschein, Soto (2016). Carcinogenesis explained within the context of a theory of organisms Prog Biophys Mol Biol
-- {{cite key="B120" doi="10.1002/bies.201100025" pmid="21503935" text="Soto et al., 2011"}} Soto, Sonnenschein (2011). The tissue organization field theory of cancer: a testable replacement for the somatic mutation theory Bioessays
-- {{cite key="B121" doi="10.15252/embj.2021107925" pmid="33792087" text="Spannl et al., 2021"}} Spannl, Buhl, Nellas et al. (2021). Glycolysis regulates Hedgehog signaling via the plasma membrane potential EMBO J
-- {{cite key="B122" doi="10.1242/dev.199384" pmid="34061172" text="Stewart et al., 2021"}} Stewart, Le Bleu, Yette et al. (2021). longfin causes cis-ectopic expression of the kcnh2a ether-a-go-go K+ channel to autonomously prolong fin outgrowth Development
-- {{cite key="B123" doi="10.1073/pnas.1005485107" pmid="20566861" text="Strahl et al., 2010"}} Strahl, Hamoen (2010). Membrane potential is important for bacterial cell division Proc Natl Acad Sci U S A
-- {{cite key="B124" doi="10.1038/nature07943" pmid="19360079" text="Stratton et al., 2009"}} Stratton, Campbell, Futreal (2009). The cancer genome Nature
-- {{cite key="B125" doi="10.1080/19420889.2016.1192733" pmid="27574538" text="Sullivan et al., 2016"}} Sullivan, Emmons-Bell, Levin (2016). Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration Commun Integr Biol
-- {{cite key="B126" doi="10.1126/science.aav5386" pmid="31857479" text="Sun et al., 2019"}} Sun, Yuan, Fukuda et al. (2019). Potassium channel dysfunction in human neuronal models of Angelman syndrome Science
-- {{cite key="B127" doi="10.1371/journal.pone.0003737" pmid="19011685" text="Sundelacruz et al., 2008"}} Sundelacruz, Levin, Kaplan (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells PLoS One
-- {{cite key="B128" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Rev Rep
-- {{cite key="B129" doi="10.1158/2159-8290.CD-23-0389" pmid="37553760" text="Tagore et al., 2023"}} Tagore, Hergenreder, Perlee et al. (2023). GABA regulates electrical activity and tumor initiation in melanoma Cancer Discov
-- {{cite key="B130" doi="10.1073/pnas.221383198" pmid="11606736" text="Takahashi et al., 2001"}} Takahashi, Osumi, Patel (2001). Body patterning Proc Natl Acad Sci U S A
-- {{cite key="B131" doi="10.1158/1535-7163.MCT-19-0929" pmid="33008831" text="Takayasu et al., 2020"}} Takayasu, Kurisu, Esquenazi et al. (2020). Ion channels and their role in the pathophysiology of gliomas Mol Cancer Ther
-- {{cite key="B132" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013a"}} Tseng, Levin (2013a). Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation Commun Integ Biol
-- {{cite key="B133" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013b"}} Tseng, Levin (2013b). Cracking the bioelectric code: Probing endogenous ionic controls of pattern formation Commun Integr Biol
-- {{cite key="B134" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J Neurosci
-- {{cite key="B135" doi="10.1371/journal.pbio.3002636" pmid="38743770" text="Tseng et al., 2023"}} Tseng, Woolley, Jiang et al. (2023). Gap junctions in Turing-type periodic feather pattern formation bioRxiv
-- {{cite key="B136" doi="10.3389/fphys.2017.00627" pmid="28928669" text="Tyler et al., 2017"}} Tyler (2017). Nature's electric potential: A systematic review of the role of bioelectricity in wound healing and regenerative processes in animals, humans, and plants Front Physiol
-- {{cite key="B137" doi="10.1098/rstb.2013.0094" pmid="24493742" text="Urrego et al., 2014"}} Urrego, Tomczak, Zahed et al. (2014). Potassium channels in cell cycle and cell proliferation Philos Trans R Soc Lond B Biol Sci
-- {{cite key="B138" doi="10.1124/pharmrev.123.000841" pmid="37280097" text="van et al., 2023"}} van de Wakker, Meijers, Sluijter et al. (2023). Extracellular vesicle heterogeneity and its impact for regenerative medicine applications Pharmacol Rev
-- {{cite key="B139" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev Dyn
-- {{cite key="B140" doi="10.15252/embj.2018101230" pmid="31625188" text="Vargas et al., 2019"}} Vargas, Loria, Wu et al. (2019). The Wnt/Ca(2+) pathway is involved in interneuronal communication mediated by tunneling nanotubes EMBO J
-- {{cite key="B141" doi="10.1038/s41586-019-1563-y" pmid="31534222" text="Venkatesh et al., 2019"}} Venkatesh, Morishita, Geraghty et al. (2019). Electrical and synaptic integration of glioma into neural circuits Nature
-- {{cite key="B142" doi="10.1159/000149791" pmid="18769040" text="Vigetti et al., 2008"}} Vigetti, Andrini, Clerici et al. (2008). Chondroitin sulfates act as extracellular gating modifiers on voltage-dependent ion channels Cell Physiol Biochem
-- {{cite key="B143" doi="10.1073/pnas.1006785107" pmid="20855598" text="Wang et al., 2010"}} Wang, Veruki, Bukoreshtliev et al. (2010). Animal cells connected by nanotubes can be electrically coupled through interposed gap-junction channels Proc Natl Acad Sci U S A
-- {{cite key="B144" doi="10.1016/j.bbrc.2023.149368" pmid="38091838" text="Wang et al., 2024"}} Wang, Han, Deng et al. (2024). Tunneling nanotube-transmitted mechanical signal and its cellular response Biochem Biophys Res Commun
-- {{cite key="B145" doi="10.1016/s1040-7952(05)80012-6" pmid="7695995" text="Whitaker et al., 1995"}} Whitaker (1995). Regulation of the cell division cycle by inositol trisphosphate and the calcium signaling pathway Adv Second Messenger Phosphoprotein Res
-- {{cite key="B146" doi="10.1016/j.cell.2023.02.002" pmid="37059069" text="Winkler et al., 2023"}} Winkler, Venkatesh, Amit et al. (2023). Cancer neuroscience: State of the field, emerging directions Cell
-- {{cite key="B147" doi="10.1016/s0022-5193(69)80016-0" pmid="4390734" text="Wolpert et al., 1969"}} Wolpert (1969). Positional information and the spatial pattern of cellular differentiation J Theor Biol
-- {{cite key="B148" doi="10.1002/jcp.1041650121" pmid="7559799" text="Wonderlin et al., 1995"}} Wonderlin, Woodfork, Strobl (1995). Changes in membrane potential during the progression of MCF-7 human mammary tumor cells through the cell cycle J Cell Physiol
-- {{cite key="B149" doi="10.1016/j.cels.2020.04.002" pmid="32343961" text="Yang et al., 2020"}} Yang, Bialecka-Fornal, Weatherwax et al. (2020). Encoding membrane-potential-based memory within a microbial community Cell Syst
-- {{cite key="B150" doi="10.3389/fphys.2013.00185" pmid="23882223" text="Yang et al., 2013"}} Yang, Brackenbury (2013). Membrane potential and cancer progression Front Physiol
-- {{cite key="B151" doi="10.1172/JCI81134" pmid="27035811" text="Zappulli et al., 2016"}} Zappulli, Friis, Fitzpatrick et al. (2016). Extracellular vesicles and intercellular communication within the nervous system J Clin Invest
-- {{cite key="B152" text="Zhang et al., 2023"}} Zhang, Yan, Wu et al. (2023). Modulating lineage specification in stem cell differentiation via bioelectrical stimulation intensity matching Adv Mater Interfaces
-- {{cite key="B153" doi="10.1038/s41417-024-00782-8" pmid="39048663" text="Zhang et al., 2024"}} Zhang, Gu, Li et al. (2024). Pathophysiological role of ion channels and transporters in hepatocellular carcinoma Cancer Gene Ther
-- {{cite key="B154" doi="10.1093/jmcb/mjy052" pmid="30239845" text="Zhang et al., 2019"}} Zhang, Zhang, Sun et al. (2019). The SLC transporter in nutrient and metabolic sensing, regulation, and drug development J Mol Cell Biol
-- {{cite key="B155" doi="10.1038/nature04925" pmid="16871217" text="Zhao et al., 2006"}} Zhao, Song, Pu et al. (2006). Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-gamma and PTEN Nature
-- {{cite key="B156" doi="10.1126/science.aaa5619" pmid="26293964" text="Zhou et al., 2015"}} Zhou, Wong, Cho et al. (2015). SIGNAL TRANSDUCTION. Membrane potential modulates plasma membrane phospholipid dynamics and K-Ras signaling Science
-- {{cite key="B157" doi="10.1038/s41598-020-65566-0" pmid="32457381" text="Zhu et al., 2020"}} Zhu, Hum, Reid et al. (2020). Electric fields at breast cancer and cancer cell collective galvanotaxis Sci Rep
-- {{cite key="B158" doi="10.1016/j.ceb.2021.03.003" pmid="33866130" text="Zurzolo et al., 2021"}} Zurzolo (2021). Tunneling nanotubes: Reshaping connectivity Curr Opin Cell Biol
+- {{cite key="B24" text="Burr et al., 1935"}}
+- {{cite key="B75" doi="10.1242/jcs.023564" pmid="19923270" text="McCaig et al., 2009"}}
+- {{cite key="B58" doi="10.3389/fcell.2017.00041" pmid="28534026" text="Kay, 2017"}}
+- {{cite key="B109" doi="10.1152/ajprenal.2001.280.5.F739" pmid="11292615" text="Schwab, 2001"}}
+- {{cite key="B110" doi="10.1152/physrev.00018.2011" pmid="23073633" text="Schwab et al., 2012"}}
+- {{cite key="B25" doi="10.1016/j.cdev.2021.203683" pmid="33994356" text="Canales et al., 2021"}}
+- {{cite key="B154" doi="10.1093/jmcb/mjy052" pmid="30239845" text="Zhang et al., 2019"}}
+- {{cite key="B8" doi="10.1242/dmm.050404" pmid="38037877" text="Alam et al., 2023"}}
+- {{cite key="B108" doi="10.1098/rsif.2020.0013" pmid="32429828" text="Schofield et al., 2020"}}
+- {{cite key="B20" doi="10.4161/cc.8.21.9888" pmid="19823012" text="Blackiston et al., 2009"}}
+- {{cite key="B1" doi="10.3389/fphys.2018.01661" pmid="30519193" text="Abdul Kadir et al., 2018"}}
+- {{cite key="B137" doi="10.1098/rstb.2013.0094" pmid="24493742" text="Urrego et al., 2014"}}
+- {{cite key="B148" doi="10.1002/jcp.1041650121" pmid="7559799" text="Wonderlin et al., 1995"}}
+- {{cite key="B47" doi="10.26508/lsa.202302091" pmid="37696576" text="Gorospe et al., 2023"}}
+- {{cite key="B123" doi="10.1073/pnas.1005485107" pmid="20566861" text="Strahl et al., 2010"}}
+- {{cite key="B60" text="Koshland, 1983"}}
+- {{cite key="B100" doi="10.1038/nature15709" pmid="26503040" text="Prindle et al., 2015"}}
+- {{cite key="B149" doi="10.1016/j.cels.2020.04.002" pmid="32343961" text="Yang et al., 2020"}}
+- {{cite key="B113" doi="10.3390/cells11223586" pmid="36429015" text="Silic et al., 2022"}}
+- {{cite key="B145" doi="10.1016/s1040-7952(05)80012-6" pmid="7695995" text="Whitaker, 1995"}}
+- {{cite key="B50" doi="10.1016/j.ceca.2017.07.006" pmid="28801101" text="Humeau et al., 2018"}}
+- {{cite key="B7" doi="10.1016/j.tcb.2013.05.004" pmid="23756093" text="Agathocleous et al., 2013"}}
+- {{cite key="B128" doi="10.1007/s12015-009-9080-2" pmid="19562527" text="Sundelacruz et al., 2009"}}
+- {{cite key="B127" doi="10.1371/journal.pone.0003737" pmid="19011685" text="Sundelacruz et al., 2008"}}
+- {{cite key="B59" doi="10.1074/jbc.M313932200" pmid="15084602" text="Konig et al., 2004"}}
+- {{cite key="B152" text="Zhang et al., 2023"}}
+- {{cite key="B55" doi="10.1016/j.isci.2021.102671" pmid="34179734" text="Jiang et al., 2021"}}
+- {{cite key="B135" doi="10.1371/journal.pbio.3002636" pmid="38743770" text="Tseng et al., 2023"}}
+- {{cite key="B130" doi="10.1073/pnas.221383198" pmid="11606736" text="Takahashi et al., 2001"}}
+- {{cite key="B61" doi="10.1016/j.cell.2011.03.009" pmid="21414486" text="Lander, 2011"}}
+- {{cite key="B147" doi="10.1016/s0022-5193(69)80016-0" pmid="4390734" text="Wolpert, 1969"}}
+- {{cite key="B90" doi="10.1038/nrg1726" pmid="16341070" text="Pearson et al., 2005"}}
+- {{cite key="B23" doi="10.1242/dev.129452" pmid="26628090" text="Briscoe et al., 2015"}}
+- {{cite key="B81" doi="10.1038/s41576-021-00355-7" pmid="33972772" text="Negrete et al., 2021"}}
+- {{cite key="B139" doi="10.1002/dvdy.22685" pmid="21761475" text="Vandenberg et al., 2011"}}
+- {{cite key="B86" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" text="Pai et al., 2015"}}
+- {{cite key="B32" doi="10.1242/dev.146647" pmid="28684627" text="Dahal et al., 2017"}}
+- {{cite key="B17" doi="10.1016/j.ydbio.2018.02.012" pmid="29571612" text="Belus et al., 2018"}}
+- {{cite key="B69" doi="10.1146/annurev-bioeng-071114-040647" pmid="28633567" text="Levin et al., 2017"}}
+- {{cite key="B48" doi="10.1242/dev.180794" pmid="33999994" text="Harris, 2021"}}
+- {{cite key="B66" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin, 2021a"}}
+- {{cite key="B44" doi="10.3389/fcell.2022.772230" pmid="35237593" text="George et al., 2022"}}
+- {{cite key="B115" doi="10.3390/cells12081148" pmid="37190057" text="Silic et al., 2023"}}
+- {{cite key="B74" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" text="Masotti et al., 2015"}}
+- {{cite key="B6" doi="10.1113/JP271930" pmid="26864374" text="Adams et al., 2016"}}
+- {{cite key="B126" doi="10.1126/science.aav5386" pmid="31857479" text="Sun et al., 2019"}}
+- {{cite key="B54" doi="10.1093/genetics/155.3.1321" pmid="10880491" text="Iovine et al., 2000"}}
+- {{cite key="B53" doi="10.1016/j.ydbio.2004.11.005" pmid="15649473" text="Iovine et al., 2005"}}
+- {{cite key="B91" doi="10.1371/journal.pgen.1004080" pmid="24453984" text="Perathoner et al., 2014"}}
+- {{cite key="B62" doi="10.1016/j.ydbio.2019.08.016" pmid="31472116" text="Lanni et al., 2019"}}
+- {{cite key="B114" doi="10.1534/genetics.120.303390" pmid="32546498" text="Silic et al., 2020"}}
+- {{cite key="B31" doi="10.1016/j.cub.2021.08.054" pmid="34534441" text="Daane et al., 2021"}}
+- {{cite key="B122" doi="10.1242/dev.199384" pmid="34061172" text="Stewart et al., 2021"}}
+- {{cite key="B85" doi="10.1242/dev.073759" pmid="22159581" text="Pai et al., 2012"}}
+- {{cite key="B4" doi="10.1242/dev.02812" pmid="17329365" text="Adams et al., 2007"}}
+- {{cite key="B112" doi="10.1038/s41467-024-47079-w" pmid="38580690" text="Shim et al., 2024"}}
+- {{cite key="B133" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013b"}}
+- {{cite key="B68" doi="10.1016/j.biosystems.2017.08.009" pmid="28855098" text="Levin et al., 2018"}}
+- {{cite key="B101" doi="10.1016/j.cell.2024.04.034" pmid="38788689" text="Reddien, 2024"}}
+- {{cite key="B64" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin, 2009"}}
+- {{cite key="B136" doi="10.3389/fphys.2017.00627" pmid="28928669" text="Tyler, 2017"}}
+- {{cite key="B76" doi="10.1016/j.ydbio.2017.08.032" pmid="29291972" text="McLaughlin et al., 2018"}}
+- {{cite key="B22" doi="10.1073/pnas.74.10.4528" pmid="270701" text="Borgens et al., 1977b"}}
+- {{cite key="B102" doi="10.1016/j.ydbio.2009.08.028" pmid="19733557" text="Reid et al., 2009"}}
+- {{cite key="B21" doi="10.1002/jez.1402000310" pmid="301554" text="Borgens et al., 1977a"}}
+- {{cite key="B134" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" text="Tseng et al., 2010"}}
+- {{cite key="B15" doi="10.1038/235109a0" pmid="4550399" text="Becker, 1972"}}
+- {{cite key="B49" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" text="Hechavarria et al., 2010"}}
+- {{cite key="B77" doi="10.1371/journal.pone.0092594" pmid="24671205" text="Monteiro et al., 2014"}}
+- {{cite key="B63" doi="10.1038/srep18353" pmid="26678416" text="Leppik et al., 2015"}}
+- {{cite key="B155" doi="10.1038/nature04925" pmid="16871217" text="Zhao et al., 2006"}}
+- {{cite key="B103" doi="10.1089/wound.2013.0442" pmid="24761358" text="Reid et al., 2014"}}
+- {{cite key="B40" doi="10.1242/dev.142034" pmid="27827821" text="Ferreira et al., 2016"}}
+- {{cite key="B13" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" text="Beane et al., 2011"}}
+- {{cite key="B14" doi="10.1242/dev.086900" pmid="23250205" text="Beane et al., 2013"}}
+- {{cite key="B35" doi="10.1016/j.bpj.2019.01.029" pmid="30799071" text="Durant et al., 2019"}}
+- {{cite key="B84" doi="10.1016/j.ydbio.2009.12.012" pmid="20026026" text="Oviedo et al., 2010"}}
+- {{cite key="B36" doi="10.1016/j.bpj.2017.04.011" pmid="28538159" text="Durant et al., 2017"}}
+- {{cite key="B94" doi="10.1098/rstb.2019.0765" pmid="33550952" text="Pezzulo et al., 2021"}}
+- {{cite key="B132" doi="10.4161/cib.22595" pmid="23802040" text="Tseng et al., 2013a"}}
+- {{cite key="B93" doi="10.1038/s41586-023-06627-y" pmid="37722602" text="Petsakou et al., 2023"}}
+- {{cite key="B41" doi="10.1038/s41586-023-06888-7" pmid="38172636" text="Fu et al., 2024"}}
+- {{cite key="B116" doi="10.3389/fcell.2018.00021" pmid="29560350" text="Silver et al., 2018"}}
+- {{cite key="B98" doi="10.1016/j.arr.2024.102310" pmid="38636560" text="Pio-Lopez et al., 2024"}}
+- {{cite key="B124" doi="10.1038/nature07943" pmid="19360079" text="Stratton et al., 2009"}}
+- {{cite key="B33" doi="10.1016/j.cell.2018.03.033" pmid="29625049" text="Ding et al., 2018"}}
+- {{cite key="B73" doi="10.1038/s41568-020-0290-x" pmid="32778778" text="Martinez-Jimenez et al., 2020"}}
+- {{cite key="B83" doi="10.1016/j.molmed.2023.03.007" pmid="37076339" text="Ostroverkhova et al., 2023"}}
+- {{cite key="B51" doi="10.1080/19420862.2018.1548232" pmid="30526315" text="Hutchings et al., 2019"}}
+- {{cite key="B120" doi="10.1002/bies.201100025" pmid="21503935" text="Soto et al., 2011"}}
+- {{cite key="B119" doi="10.1016/j.pbiomolbio.2016.07.004" pmid="27498170" text="Sonnenschein et al., 2016"}}
+- {{cite key="B67" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" text="Levin, 2021b"}}
+- {{cite key="B99" doi="10.1152/physrev.00044.2016" pmid="29412049" text="Prevarskaya et al., 2018"}}
+- {{cite key="B16" text="Bell et al., 2023"}}
+- {{cite key="B78" doi="10.1016/j.celrep.2020.03.064" pmid="32294436" text="Montgomery et al., 2020"}}
+- {{cite key="B150" doi="10.3389/fphys.2013.00185" pmid="23882223" text="Yang et al., 2013"}}
+- {{cite key="B105" text="Robinson et al., 2021"}}
+- {{cite key="B111" doi="10.3389/fonc.2022.846917" pmid="35359398" text="Sheth et al., 2022"}}
+- {{cite key="B79" doi="10.1073/pnas.0808328105" pmid="18931301" text="Morokuma et al., 2008"}}
+- {{cite key="B71" doi="10.1126/scisignal.aac6609" pmid="26443706" text="Lobikin et al., 2015"}}
+- {{cite key="B29" doi="10.1242/dmm.010835" pmid="23471912" text="Chernet et al., 2013"}}
+- {{cite key="B28" doi="10.18632/oncotarget.8036" pmid="26988909" text="Chernet et al., 2016"}}
+- {{cite key="B129" doi="10.1158/2159-8290.CD-23-0389" pmid="37553760" text="Tagore et al., 2023"}}
+- {{cite key="B141" doi="10.1038/s41586-019-1563-y" pmid="31534222" text="Venkatesh et al., 2019"}}
+- {{cite key="B10" doi="10.1038/s44318-023-00016-x" pmid="38177502" text="Bahcheli et al., 2024"}}
+- {{cite key="B18" doi="10.1634/stemcells.2004-0264" pmid="16100002" text="Biagiotti et al., 2006"}}
+- {{cite key="B19" doi="10.1016/j.neuroscience.2007.07.021" pmid="17870247" text="Biella et al., 2007"}}
+- {{cite key="B45" text="Gillespie et al., 2020"}}
+- {{cite key="B146" doi="10.1016/j.cell.2023.02.002" pmid="37059069" text="Winkler et al., 2023"}}
+- {{cite key="B89" doi="10.1089/bioe.2019.0013" pmid="32292893" text="Payne et al., 2019"}}
+- {{cite key="B153" doi="10.1038/s41417-024-00782-8" pmid="39048663" text="Zhang et al., 2024"}}
+- {{cite key="B104" doi="10.3389/fnins.2020.00404" pmid="32425751" text="Ribeiro et al., 2020"}}
+- {{cite key="B70" doi="10.4103/2321-3868.113331" pmid="27574618" text="Li et al., 2013"}}
+- {{cite key="B43" doi="10.1038/s42003-019-0550-z" pmid="31428691" text="Garg et al., 2019"}}
+- {{cite key="B157" doi="10.1038/s41598-020-65566-0" pmid="32457381" text="Zhu et al., 2020"}}
+- {{cite key="B131" doi="10.1158/1535-7163.MCT-19-0929" pmid="33008831" text="Takayasu et al., 2020"}}
+- {{cite key="B2" doi="10.3389/fncel.2023.1133984" pmid="37006466" text="Abed et al., 2023"}}
+- {{cite key="B106" doi="10.1038/s41416-020-01136-5" pmid="33144698" text="Rominiyi et al., 2021"}}
+- {{cite key="B87" doi="10.1089/bioe.2024.0006" pmid="38525485" text="Pai et al., 2024"}}
+- {{cite key="B125" doi="10.1080/19420889.2016.1192733" pmid="27574538" text="Sullivan et al., 2016"}}
+- {{cite key="B65" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin, 2014"}}
+- {{cite key="B37" doi="10.15252/embr.202051861" pmid="33629503" text="Emmons-Bell et al., 2021"}}
+- {{cite key="B121" doi="10.15252/embj.2021107925" pmid="33792087" text="Spannl et al., 2021"}}
+- {{cite key="B92" doi="10.1016/j.devcel.2020.08.002" pmid="32860743" text="Petrov et al., 2020"}}
+- {{cite key="B27" doi="10.1016/j.ydbio.2017.03.010" pmid="28322738" text="Chen et al., 2017"}}
+- {{cite key="B30" doi="10.1016/j.cell.2007.11.028" pmid="18083096" text="Clapham, 2007"}}
+- {{cite key="B42" doi="10.1016/j.cub.2005.03.044" pmid="15886096" text="Fukumoto et al., 2005"}}
+- {{cite key="B156" doi="10.1126/science.aaa5619" pmid="26293964" text="Zhou et al., 2015"}}
+- {{cite key="B72" doi="10.1016/j.bbamem.2013.07.015" pmid="23886913" text="Martinac, 2014"}}
+- {{cite key="B56" doi="10.1146/annurev-neuro-070918-050509" pmid="32084327" text="Jin et al., 2020"}}
+- {{cite key="B80" doi="10.1038/s41467-018-03502-7" pmid="29545531" text="Moroni et al., 2018"}}
+- {{cite key="B142" doi="10.1159/000149791" pmid="18769040" text="Vigetti et al., 2008"}}
+- {{cite key="B52" doi="10.1186/1471-2202-10-13" pmid="19236721" text="Imbeault et al., 2009"}}
+- {{cite key="B38" doi="10.1016/j.cell.2006.06.044" pmid="16923388" text="Engler et al., 2006"}}
+- {{cite key="B34" doi="10.1126/science.1171643" pmid="19556500" text="Discher et al., 2009"}}
+- {{cite key="B57" doi="10.3390/membranes13020167" pmid="36837670" text="Karska et al., 2023"}}
+- {{cite key="B96" doi="10.3389/fbioe.2016.00055" pmid="27458581" text="Pietak et al., 2016"}}
+- {{cite key="B95" doi="10.1039/c5ib00221d" pmid="26571046" text="Pezzulo et al., 2015"}}
+- {{cite key="B9" text="Foust AJ et al., 2023"}}
+- {{cite key="B11" doi="10.1016/j.tips.2024.03.001" pmid="38641490" text="Balasubramanian et al., 2024"}}
+- {{cite key="B5" doi="10.1242/bio.20133665" pmid="23519324" text="Adams et al., 2013"}}
+- {{cite key="B97" doi="10.1016/j.drudis.2023.103585" pmid="37059328" text="Pio-Lopez et al., 2023"}}
+- {{cite key="B151" doi="10.1172/JCI81134" pmid="27035811" text="Zappulli et al., 2016"}}
+- {{cite key="B107" doi="10.1210/endrev/bnac009" pmid="35552682" text="Salomon et al., 2022"}}
+- {{cite key="B138" doi="10.1124/pharmrev.123.000841" pmid="37280097" text="van de Wakker et al., 2023"}}
+- {{cite key="B39" doi="10.1016/j.mcn.2005.12.003" pmid="16446100" text="Faure et al., 2006"}}
+- {{cite key="B118" doi="10.1038/srep13243" pmid="26285688" text="Soares et al., 2015"}}
+- {{cite key="B88" doi="10.1152/ajprenal.00644.2016" pmid="28274929" text="Pathare et al., 2017"}}
+- {{cite key="B12" doi="10.1096/fj.202002559R" pmid="33811695" text="Lamus et al., 2021"}}
+- {{cite key="B82" doi="10.1152/ajpcell.00092.2020" pmid="34288724" text="Nouri et al., 2021"}}
+- {{cite key="B46" doi="10.3390/ijms24129805" pmid="37372953" text="Golia et al., 2023"}}
+- {{cite key="B26" doi="10.15252/embj.2020105789" pmid="33646572" text="Cervantes et al., 2021"}}
+- {{cite key="B158" doi="10.1016/j.ceb.2021.03.003" pmid="33866130" text="Zurzolo, 2021"}}
+- {{cite key="B144" doi="10.1016/j.bbrc.2023.149368" pmid="38091838" text="Wang et al., 2024"}}
+- {{cite key="B117" doi="10.1016/j.bpj.2011.03.007" pmid="21504718" text="Smith et al., 2011"}}
+- {{cite key="B140" doi="10.15252/embj.2018101230" pmid="31625188" text="Vargas et al., 2019"}}
+- {{cite key="B143" doi="10.1073/pnas.1006785107" pmid="20855598" text="Wang et al., 2010"}}
+- {{cite key="B3" doi="10.1242/jcs.083279" pmid="22399801" text="Abounit et al., 2012"}}
+- {{cite key="B1" doi="10.3389/fphys.2018.01661" pmid="30519193" text="Abdul et al., 2018"}}
+- {{cite key="B15" doi="10.1038/235109a0" pmid="4550399" text="Becker et al., 1972"}}
+- {{cite key="B30" doi="10.1016/j.cell.2007.11.028" pmid="18083096" text="Clapham et al., 2007"}}
+- {{cite key="B9" text="Foust et al., 2023"}}
+- {{cite key="B48" doi="10.1242/dev.180794" pmid="33999994" text="Harris et al., 2021"}}
+- {{cite key="B58" doi="10.3389/fcell.2017.00041" pmid="28534026" text="Kay et al., 2017"}}
+- {{cite key="B60" text="Koshland et al., 1983"}}
+- {{cite key="B61" doi="10.1016/j.cell.2011.03.009" pmid="21414486" text="Lander et al., 2011"}}
+- {{cite key="B64" doi="10.1016/j.semcdb.2009.04.013" pmid="19406249" text="Levin et al., 2009"}}
+- {{cite key="B65" doi="10.1091/mbc.E13-12-0708" pmid="25425556" text="Levin et al., 2014"}}
+- {{cite key="B66" doi="10.1016/j.cell.2021.02.034" pmid="33826908" text="Levin et al., 2021a"}}
+- {{cite key="B67" doi="10.1016/j.pbiomolbio.2021.04.007" pmid="33961843" text="Levin et al., 2021b"}}
+- {{cite key="B72" doi="10.1016/j.bbamem.2013.07.015" pmid="23886913" text="Martinac et al., 2014"}}
+- {{cite key="B101" doi="10.1016/j.cell.2024.04.034" pmid="38788689" text="Reddien et al., 2024"}}
+- {{cite key="B109" doi="10.1152/ajprenal.2001.280.5.F739" pmid="11292615" text="Schwab et al., 2001"}}
+- {{cite key="B136" doi="10.3389/fphys.2017.00627" pmid="28928669" text="Tyler et al., 2017"}}
+- {{cite key="B138" doi="10.1124/pharmrev.123.000841" pmid="37280097" text="van et al., 2023"}}
+- {{cite key="B145" doi="10.1016/s1040-7952(05)80012-6" pmid="7695995" text="Whitaker et al., 1995"}}
+- {{cite key="B147" doi="10.1016/s0022-5193(69)80016-0" pmid="4390734" text="Wolpert et al., 1969"}}
+- {{cite key="B158" doi="10.1016/j.ceb.2021.03.003" pmid="33866130" text="Zurzolo et al., 2021"}}

@@ -3,7 +3,7 @@ title: "The Bacterial Metabolite Indole Inhibits Regeneration of the Planarian F
 year: "2018"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2018LeeTheBacterialMetaboliteIndoleInhibitsRegenerationOfThe.xml"
+source_path: "levin_archive/papers/2018LeeTheBacterialMetaboliteIndoleInhibitsRegenerationOfThe.xml"
 quality: "ok"
 quality_reasons: ""
 ---

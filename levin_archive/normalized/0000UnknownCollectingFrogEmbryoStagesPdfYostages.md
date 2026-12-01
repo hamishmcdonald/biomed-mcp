@@ -3,7 +3,7 @@ title: "Collecting frog embryo stages"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownCollectingFrogEmbryoStages.pdf"
+source_path: "levin_archive/papers/0000UnknownCollectingFrogEmbryoStages.pdf"
 pages: 3
 content_suspect: false
 quality: "fail"

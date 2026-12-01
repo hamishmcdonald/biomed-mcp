@@ -3,10 +3,11 @@ title: "Living Things Are Not (20th Century) Machines: Updating Mechanism Metaph
 year: "2021"
 doi: "10.3389/fevo.2021.650726/full"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021BongardLivingThingsAreNot20thCenturyMachinesUpdating.md"
+source_path: "levin_archive/papers/2021BongardLivingThingsAreNot20thCenturyMachinesUpdating.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Living Things Are Not (20th Century) Machines: Updating Mechanism Metaphors in Light of the Modern Science of Machine Behavior
 
 - J B Joshua Bongard 1 †
@@ -175,13 +176,25 @@ The authors declare that the research was conducted in the absence of any commer
 
 Alcala-Zermeno J. J. Gregg N. M. Van Gompel J. J. Stead M. Worrell G. A. Lundstrom B. N. ( 2020 ). Cortical and thalamic electrode implant followed by temporary continuous subthreshold stimulation yields long-term seizure freedom: a case report. Epilepsy Behav. Rep. 14 : 100390 . 10.1016/j.ebr.2020.100390
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 2 Ando N. Kanzaki R. ( 2020 ). Insect-machine hybrid robot. Curr. Opin Insect. Sci. 42 61 – 69 . 10.1016/j.cois.2020.09.006 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Ando N. Kanzaki R. ( 2020 ). Insect-machine hybrid robot. Curr. Opin Insect. Sci. 42 61 – 69 . 10.1016/j.cois.2020.09.006
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 3 Applewhite P. B. ( 1975 ). “ Plant and animal behavior: an introductory comparison ,” in Aneural Organisms in Neurobiology , ed. Eisenstein E. M. ( New York : Plenum Press ), 131 – 139 . 10.1007/978-1-4613-4473-5_9 CrossRef Google Scholar View reference in article
 
@@ -189,925 +202,1823 @@ Applewhite P. B. ( 1975 ). “ Plant and animal behavior: an introductory compar
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 4 Arbib M. ( 1961 ). Turing Machines, Finite Automata and Neural Nets. New York, NY : ACM . Google Scholar View reference in article
 
 Arbib M. ( 1961 ). Turing Machines, Finite Automata and Neural Nets. New York, NY : ACM .
+
+- Google Scholar
+
+- View reference in article
 
 - 5 Bacchus W. Aubel D. Fussenegger M. ( 2013 ). Biomedically relevant circuit-design strategies in mammalian synthetic biology. Mol. Syst. Biol. 9 : 691 . 10.1038/msb.2013.48 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Bacchus W. Aubel D. Fussenegger M. ( 2013 ). Biomedically relevant circuit-design strategies in mammalian synthetic biology. Mol. Syst. Biol. 9 : 691 . 10.1038/msb.2013.48
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 6 Bach-y-Rita P. ( 1967 ). Sensory plasticity. applications to a vision substitution system. Acta Neurol. Scand. 43 417 – 426 . Google Scholar
 
 Bach-y-Rita P. ( 1967 ). Sensory plasticity. applications to a vision substitution system. Acta Neurol. Scand. 43 417 – 426 .
 
+- Google Scholar
+
 - 7 Baluška F. Levin M. ( 2016 ). On having no head: cognition throughout biological systems. Front. Psychol. 7 : 902 . Google Scholar View reference in article
 
 Baluška F. Levin M. ( 2016 ). On having no head: cognition throughout biological systems. Front. Psychol. 7 : 902 .
+
+- Google Scholar
+
+- View reference in article
 
 - 8 Barbieri M. ( 1998 ). The organic codes. the basic mechanism of macroevolution. Riv. Biol. 91 481 – 513 . Google Scholar View reference in article
 
 Barbieri M. ( 1998 ). The organic codes. the basic mechanism of macroevolution. Riv. Biol. 91 481 – 513 .
 
+- Google Scholar
+
+- View reference in article
+
 - 9 Barbieri M. ( 2018 ). What is code biology? Biosystems 164 1 – 10 . 10.1016/j.biosystems.2017.10.005 Pubmed Abstract CrossRef Google Scholar View reference in article
 
 Barbieri M. ( 2018 ). What is code biology? Biosystems 164 1 – 10 . 10.1016/j.biosystems.2017.10.005
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 10 Barbieri M. ( 2019 ). A general model on the origin of biological codes. Biosystems 181 11 – 19 . 10.1016/j.biosystems.2019.04.010 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+10
+
 Barbieri M. ( 2019 ). A general model on the origin of biological codes. Biosystems 181 11 – 19 . 10.1016/j.biosystems.2019.04.010
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 11 Beer R. D. ( 2004 ). Autopoiesis and cognition in the game of life. Artif. Life 10 309 – 326 . 10.1162/1064546041255539 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+11
+
 Beer R. D. ( 2004 ). Autopoiesis and cognition in the game of life. Artif. Life 10 309 – 326 . 10.1162/1064546041255539
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 12 Beer R. D. ( 2014 ). The cognitive domain of a glider in the game of life. Artif. Life 20 183 – 206 . 10.1162/artl_a_00125 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+12
+
 Beer R. D. ( 2014 ). The cognitive domain of a glider in the game of life. Artif. Life 20 183 – 206 . 10.1162/artl_a_00125
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 13 Beer R. D. ( 2015 ). Characterizing autopoiesis in the game of life. Artif. Life 21 1 – 19 . 10.1162/artl_a_00143 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+13
+
 Beer R. D. ( 2015 ). Characterizing autopoiesis in the game of life. Artif. Life 21 1 – 19 . 10.1162/artl_a_00143
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 14 Beer R. D. Williams P. L. ( 2015 ). Information processing and dynamics in minimally cognitive agents. Cogn. Sci. 39 1 – 38 . 10.1111/cogs.12142 Pubmed Abstract CrossRef Google Scholar
 
+14
+
 Beer R. D. Williams P. L. ( 2015 ). Information processing and dynamics in minimally cognitive agents. Cogn. Sci. 39 1 – 38 . 10.1111/cogs.12142
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 15 Beinhocker E. D. ( 2020 ). The Origin of Wealth: Evolution, Complexity, and the Radical Remaking of Economics. Boston, MA : Harvard Business Press . Google Scholar View reference in article
+
+15
 
 Beinhocker E. D. ( 2020 ). The Origin of Wealth: Evolution, Complexity, and the Radical Remaking of Economics. Boston, MA : Harvard Business Press .
 
+- Google Scholar
+
+- View reference in article
+
 - 16 Belousov L. V. ( 2008 ). “Our standpoint different from common.” (scientific heritage of alexander gurwitsch) [English]. Russ. J. Dev. Biol. 39 307 – 315 . 10.1134/s1062360408050081 CrossRef Google Scholar View reference in article
+
+16
 
 Belousov L. V. ( 2008 ). “Our standpoint different from common.” (scientific heritage of alexander gurwitsch) [English]. Russ. J. Dev. Biol. 39 307 – 315 . 10.1134/s1062360408050081
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 17 Bernatskiy A. Bongard J. ( 2017 ). Choice of robot morphology can prohibit modular control and disrupt evolution. in Proceedings of the Fourteenth European Conference on Artificial Life. Switzerland : ECAL . Google Scholar
+
+17
 
 Bernatskiy A. Bongard J. ( 2017 ). Choice of robot morphology can prohibit modular control and disrupt evolution. in Proceedings of the Fourteenth European Conference on Artificial Life. Switzerland : ECAL .
 
+- Google Scholar
+
 - 18 Bernheim-Groswasser A. Gov N. S. Safran S. A. Tzlil S. ( 2018 ). Living matter: mesoscopic active materials. Adv. Mater. 30 : e1707028 . Google Scholar View reference in article
+
+18
 
 Bernheim-Groswasser A. Gov N. S. Safran S. A. Tzlil S. ( 2018 ). Living matter: mesoscopic active materials. Adv. Mater. 30 : e1707028 .
 
+- Google Scholar
+
+- View reference in article
+
 - 19 Bertschinger N. Olbrich E. Ay N. Jost J. ( 2008 ). Autonomy: an information theoretic perspective. Bio. Syst. 91 331 – 345 . 10.1016/j.biosystems.2007.05.018 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+19
 
 Bertschinger N. Olbrich E. Ay N. Jost J. ( 2008 ). Autonomy: an information theoretic perspective. Bio. Syst. 91 331 – 345 . 10.1016/j.biosystems.2007.05.018
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 20 Birnbaum K. D. Alvarado A. S. ( 2008 ). Slicing across kingdoms: regeneration in plants and animals. Cell 132 697 – 710 . 10.1016/j.cell.2008.01.040 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+20
+
 Birnbaum K. D. Alvarado A. S. ( 2008 ). Slicing across kingdoms: regeneration in plants and animals. Cell 132 697 – 710 . 10.1016/j.cell.2008.01.040
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 21 Biswas S. Manicka S. Hoel E. Levin M. ( 2021 ). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience 102131 . 10.1016/j.isci.2021.102131 CrossRef Google Scholar View reference in article
+
+21
 
 Biswas S. Manicka S. Hoel E. Levin M. ( 2021 ). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. iScience 102131 . 10.1016/j.isci.2021.102131
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 22 Bolukbasi T. Chang K. W. Zou J. Y. Saligrama V. Kalai A. T. ( 2016 ). “ Man is to computer programmer as woman is to homemaker? debiasing word embeddings ,” in Proceedings of the 30th Annual Conference on Neural Information Processing Systems , ( Barcelona : Spain ), 4349 – 4357 . Google Scholar
+
+22
 
 Bolukbasi T. Chang K. W. Zou J. Y. Saligrama V. Kalai A. T. ( 2016 ). “ Man is to computer programmer as woman is to homemaker? debiasing word embeddings ,” in Proceedings of the 30th Annual Conference on Neural Information Processing Systems , ( Barcelona : Spain ), 4349 – 4357 .
 
+- Google Scholar
+
 - 23 Bongard J. C. ( 2013 ). Evolutionary robotics. Commun. ACM 56 74 – 83 . Google Scholar
+
+23
 
 Bongard J. C. ( 2013 ). Evolutionary robotics. Commun. ACM 56 74 – 83 .
 
+- Google Scholar
+
 - 24 Bongard J. Zykov V. Lipson H. ( 2006 ). Resilient machines through continuous self-modeling. Science 314 1118 – 1121 . 10.1126/science.1133687 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+24
 
 Bongard J. Zykov V. Lipson H. ( 2006 ). Resilient machines through continuous self-modeling. Science 314 1118 – 1121 . 10.1126/science.1133687
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 25 Bozorgzadeh B. Schuweiler D. R. Bobak M. J. Garris P. A. Mohseni P. ( 2016 ). Neurochemostat: a neural interface soc with integrated chemometrics for closed-loop regulation of brain dopamine. IEEE Trans. Biomed. Circ. Syst. 10 654 – 667 . 10.1109/tbcas.2015.2453791 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+25
+
 Bozorgzadeh B. Schuweiler D. R. Bobak M. J. Garris P. A. Mohseni P. ( 2016 ). Neurochemostat: a neural interface soc with integrated chemometrics for closed-loop regulation of brain dopamine. IEEE Trans. Biomed. Circ. Syst. 10 654 – 667 . 10.1109/tbcas.2015.2453791
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 26 Braitenberg V. ( 1984 ). Vehicles, Experiments in Synthetic Psychology. Cambridge : MIT Press . Google Scholar View reference in article
+
+26
 
 Braitenberg V. ( 1984 ). Vehicles, Experiments in Synthetic Psychology. Cambridge : MIT Press .
 
+- Google Scholar
+
+- View reference in article
+
 - 27 Bray D. ( 2009 ). Wetware: a Computer in Every Living Cell. New Haven : Yale University Press . Google Scholar View reference in article
+
+27
 
 Bray D. ( 2009 ). Wetware: a Computer in Every Living Cell. New Haven : Yale University Press .
 
+- Google Scholar
+
+- View reference in article
+
 - 28 Brodbeck L. Hauser S. Iida F. ( 2018 ). “ Robotic invention: challenges and perspectives for model-free design optimization of dynamic locomotion robots ,” in Robotics Research , eds Bicchi A. Burgard W. ( Cham : Springer ), 581 – 596 . 10.1007/978-3-319-60916-4_33 CrossRef Google Scholar View reference in article
+
+28
 
 Brodbeck L. Hauser S. Iida F. ( 2018 ). “ Robotic invention: challenges and perspectives for model-free design optimization of dynamic locomotion robots ,” in Robotics Research , eds Bicchi A. Burgard W. ( Cham : Springer ), 581 – 596 . 10.1007/978-3-319-60916-4_33
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 29 Bronfman Z. Z. Ginsburg S. Jablonka E. ( 2016 ). The transition to minimal consciousness through the evolution of associative learning. Front. Psychol. 7 : 1954 . Google Scholar View reference in article
+
+29
 
 Bronfman Z. Z. Ginsburg S. Jablonka E. ( 2016 ). The transition to minimal consciousness through the evolution of associative learning. Front. Psychol. 7 : 1954 .
 
+- Google Scholar
+
+- View reference in article
+
 - 30 Calabretta R. Nolfi S. Parisi D. Wagner G. P. ( 2000 ). Duplication of modules facilitates the evolution of functional specialization. Artif. Life 6 69 – 84 . 10.1162/106454600568320 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+30
 
 Calabretta R. Nolfi S. Parisi D. Wagner G. P. ( 2000 ). Duplication of modules facilitates the evolution of functional specialization. Artif. Life 6 69 – 84 . 10.1162/106454600568320
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 31 Calvo P. Sahi V. P. Trewavas A. ( 2017 ). Are plants sentient? Plant Cell Environ. 40 2858 – 2869 . Google Scholar View reference in article
 
+31
+
 Calvo P. Sahi V. P. Trewavas A. ( 2017 ). Are plants sentient? Plant Cell Environ. 40 2858 – 2869 .
+
+- Google Scholar
+
+- View reference in article
 
 - 32 Chamola V. Vineet A. Nayyar A. Hossain E. ( 2020 ). Brain-computer interface-based humanoid control: a review. Sensors 20 : 3620 . 10.3390/s20133620 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+32
+
 Chamola V. Vineet A. Nayyar A. Hossain E. ( 2020 ). Brain-computer interface-based humanoid control: a review. Sensors 20 : 3620 . 10.3390/s20133620
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 33 Chatterjee G. Dalchau N. Muscat R. A. Phillips A. Seelig G. ( 2017 ). A spatially localized architecture for fast and modular DNA computing. Nat. Nanotechnol. 12 920 – 927 . 10.1038/nnano.2017.127 Pubmed Abstract CrossRef Google Scholar View reference in article
 
+33
+
 Chatterjee G. Dalchau N. Muscat R. A. Phillips A. Seelig G. ( 2017 ). A spatially localized architecture for fast and modular DNA computing. Nat. Nanotechnol. 12 920 – 927 . 10.1038/nnano.2017.127
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 34 Chen J. P. Rogers L. G. Anderson L. Andrews U. Brzoska A. Coffey A. ( 2017 ). Power dissipation in fractal AC circuits. J. Phys. Math. Theor. 50 : 325205 . 10.1088/1751-8121/aa7a66 CrossRef Google Scholar View reference in article
+
+34
 
 Chen J. P. Rogers L. G. Anderson L. Andrews U. Brzoska A. Coffey A. ( 2017 ). Power dissipation in fractal AC circuits. J. Phys. Math. Theor. 50 : 325205 . 10.1088/1751-8121/aa7a66
 
 - CrossRef
 
+- Google Scholar
+
+- View reference in article
+
 - 35 Clark A. Chalmers D. ( 1998 ). The extended mind. Analysis 58 7 – 19 . Google Scholar View reference in article
+
+35
 
 Clark A. Chalmers D. ( 1998 ). The extended mind. Analysis 58 7 – 19 .
 
+- Google Scholar
+
+- View reference in article
+
 - 36 Clune J. Mouret J. B. Lipson H. ( 2013 ). The evolutionary origins of modularity. Proc. Biol. Sci. 280 : 20122863 . 10.1098/rspb.2012.2863 Pubmed Abstract CrossRef Google Scholar View reference in article
+
+36
 
 Clune J. Mouret J. B. Lipson H. ( 2013 ). The evolutionary origins of modularity. Proc. Biol. Sci. 280 : 20122863 . 10.1098/rspb.2012.2863
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
+
+- View reference in article
 
 - 37 Conrad M. ( 1989 ). The brain-machine disanalogy. Biosystems 22 197 – 213 . 10.1016/0303-2647(89)90061-0 Pubmed Abstract CrossRef Google Scholar
 
+37
+
 Conrad M. ( 1989 ). The brain-machine disanalogy. Biosystems 22 197 – 213 . 10.1016/0303-2647(89)90061-0
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 38 Corucci F. Cheney N. Lipson H. Laschi C. Bongard J. C. ( 2015 ). “ Material properties affect evolution’s ability to exploit morphological computation in growing soft-bodied creatures ,” in Proceedings of The Fifteenth International Conference on the Synthesis and Simulation of Living Systems , ( Cambridge : MIT press ). Google Scholar
 
+38
+
 Corucci F. Cheney N. Lipson H. Laschi C. Bongard J. C. ( 2015 ). “ Material properties affect evolution’s ability to exploit morphological computation in growing soft-bodied creatures ,” in Proceedings of The Fifteenth International Conference on the Synthesis and Simulation of Living Systems , ( Cambridge : MIT press ).
+
+- Google Scholar
 
 - 39 Cruse H. Schilling M. ( 2013 ). How and to what end may consciousness contribute to action? attributing properties of consciousness to an embodied, minimally cognitive artificial neural network. Front. Psychol. 4 : 324 . Google Scholar View reference in article
 
+39
+
 Cruse H. Schilling M. ( 2013 ). How and to what end may consciousness contribute to action? attributing properties of consciousness to an embodied, minimally cognitive artificial neural network. Front. Psychol. 4 : 324 .
+
+- Google Scholar
+
+- View reference in article
 
 - 40 Cvrckova F. Zarsky V. Markos A. ( 2016 ). Plant studies may lead us to rethink the concept of behavior. Front. Psychol. 7 : 622 . Google Scholar
 
+40
+
 Cvrckova F. Zarsky V. Markos A. ( 2016 ). Plant studies may lead us to rethink the concept of behavior. Front. Psychol. 7 : 622 .
+
+- Google Scholar
 
 - 41 Danilov Y. Tyler M. ( 2005 ). Brainport: an alternative input to the brain. J. Integr. Neurosci. 4 537 – 550 . Google Scholar
 
+41
+
 Danilov Y. Tyler M. ( 2005 ). Brainport: an alternative input to the brain. J. Integr. Neurosci. 4 537 – 550 .
+
+- Google Scholar
 
 - 42 Davidson L. A. ( 2012 ). Epithelial machines that shape the embryo. Trends Cell Biol. 22 82 – 87 . 10.1016/j.tcb.2011.10.005 Pubmed Abstract CrossRef Google Scholar
 
+42
+
 Davidson L. A. ( 2012 ). Epithelial machines that shape the embryo. Trends Cell Biol. 22 82 – 87 . 10.1016/j.tcb.2011.10.005
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 43 De Nicola F. Puthiya Purayil N. S. Miseikis V. Spirito D. Tomadin A. Coletti C. ( 2020 ). Graphene plasmonic fractal metamaterials for broadband photodetectors. Sci. Rep. 10 : 6882 . Google Scholar
 
+43
+
 De Nicola F. Puthiya Purayil N. S. Miseikis V. Spirito D. Tomadin A. Coletti C. ( 2020 ). Graphene plasmonic fractal metamaterials for broadband photodetectors. Sci. Rep. 10 : 6882 .
+
+- Google Scholar
 
 - 44 DeMarse T. B. Dockendorf K. P. ( 2005 ). Adaptive Flight Control with Living Neuronal Networks on Microelectrode Arrays. Piscataway, NJ : IEEE . Google Scholar
 
+44
+
 DeMarse T. B. Dockendorf K. P. ( 2005 ). Adaptive Flight Control with Living Neuronal Networks on Microelectrode Arrays. Piscataway, NJ : IEEE .
+
+- Google Scholar
 
 - 45 Dennett D. ( 1987 ). The Intentional Stance. Cambridge, Mass : MIT Press . Google Scholar
 
+45
+
 Dennett D. ( 1987 ). The Intentional Stance. Cambridge, Mass : MIT Press .
+
+- Google Scholar
 
 - 46 Dennett D. C. ( 2017 ). From Bacteria to Bach and Back : the Evolution of Minds. New York : W.W. Norton & Company . Google Scholar
 
+46
+
 Dennett D. C. ( 2017 ). From Bacteria to Bach and Back : the Evolution of Minds. New York : W.W. Norton & Company .
+
+- Google Scholar
 
 - 47 Diaspro A. ( 2004 ). Introduction: a nanoworld under the microscope–from cell trafficking to molecular machines. Microsc. Res. Tech. 65 167 – 168 . 10.1002/jemt.20137 Pubmed Abstract CrossRef Google Scholar
 
+47
+
 Diaspro A. ( 2004 ). Introduction: a nanoworld under the microscope–from cell trafficking to molecular machines. Microsc. Res. Tech. 65 167 – 168 . 10.1002/jemt.20137
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 48 Durant F. Morokuma J. Fields C. Williams K. Adams D. S. Levin M. ( 2017 ). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys. J. 112 2231 – 2243 . 10.1016/j.bpj.2017.04.011 Pubmed Abstract CrossRef Google Scholar
 
+48
+
 Durant F. Morokuma J. Fields C. Williams K. Adams D. S. Levin M. ( 2017 ). Long-term, stochastic editing of regenerative anatomy via targeting endogenous bioelectric gradients. Biophys. J. 112 2231 – 2243 . 10.1016/j.bpj.2017.04.011
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 49 Fields C. Levin M. ( 2017 ). Multiscale memory and bioelectric error correction in the cytoplasm–cytoskeleton-membrane system. Wiley Interdiscipl. Rev. Syst. Biol. Med. 10 : e1410 – n/a . 10.1002/wsbm.1410 Pubmed Abstract CrossRef Google Scholar
 
+49
+
 Fields C. Levin M. ( 2017 ). Multiscale memory and bioelectric error correction in the cytoplasm–cytoskeleton-membrane system. Wiley Interdiscipl. Rev. Syst. Biol. Med. 10 : e1410 – n/a . 10.1002/wsbm.1410
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 50 Fields C. Levin M. ( 2018 ). Are planaria individuals? what regenerative biology is telling us about the nature of multicellularity. Evol. Biol. 45 237 – 247 . 10.1007/s11692-018-9448-9 CrossRef Google Scholar
+
+50
 
 Fields C. Levin M. ( 2018 ). Are planaria individuals? what regenerative biology is telling us about the nature of multicellularity. Evol. Biol. 45 237 – 247 . 10.1007/s11692-018-9448-9
 
 - CrossRef
 
+- Google Scholar
+
 - 51 Fields C. Levin M. ( 2020 ). Scale-free biology: integrating evolutionary and developmental thinking. BioEssays 42 : e1900228 . 10.1002/bies.201900228 Pubmed Abstract CrossRef Google Scholar
+
+51
 
 Fields C. Levin M. ( 2020 ). Scale-free biology: integrating evolutionary and developmental thinking. BioEssays 42 : e1900228 . 10.1002/bies.201900228
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 52 Froese T. McGann M. Bigge W. Spiers A. Seth A. K. ( 2012 ). The enactive torch: a new tool for the science of perception. Ieee T Haptics 5 365 – 375 . 10.1109/TOH.2011.57 Pubmed Abstract CrossRef Google Scholar
 
+52
+
 Froese T. McGann M. Bigge W. Spiers A. Seth A. K. ( 2012 ). The enactive torch: a new tool for the science of perception. Ieee T Haptics 5 365 – 375 . 10.1109/TOH.2011.57
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 53 Fuchslin R. M. Dzyakanchuk A. Flumini D. Hauser H. Hunt K. J. Luchsinger R. ( 2013 ). Morphological computation and morphological control: steps toward a formal theory and applications. Artif. Life 19 9 – 34 . Google Scholar
 
+53
+
 Fuchslin R. M. Dzyakanchuk A. Flumini D. Hauser H. Hunt K. J. Luchsinger R. ( 2013 ). Morphological computation and morphological control: steps toward a formal theory and applications. Artif. Life 19 9 – 34 .
+
+- Google Scholar
 
 - 54 Garcia S. Trinh C. T. ( 2019 ). Modular design: implementing proven engineering principles in biotechnology. Biotechnol. Adv. 37 : 107403 . 10.1016/j.biotechadv.2019.06.002 Pubmed Abstract CrossRef Google Scholar
 
+54
+
 Garcia S. Trinh C. T. ( 2019 ). Modular design: implementing proven engineering principles in biotechnology. Biotechnol. Adv. 37 : 107403 . 10.1016/j.biotechadv.2019.06.002
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 55 Garzon P. C. Keijzer F. ( 2011 ). Plants: adaptive behavior, root-brains, and minimal cognition. Adapt. Behav. 19 155 – 171 . 10.1177/1059712311409446 CrossRef Google Scholar
+
+55
 
 Garzon P. C. Keijzer F. ( 2011 ). Plants: adaptive behavior, root-brains, and minimal cognition. Adapt. Behav. 19 155 – 171 . 10.1177/1059712311409446
 
 - CrossRef
 
+- Google Scholar
+
 - 56 Gawne R. McKenna K. Z. Levin M. ( 2020 ). Competitive and coordinative interactions between body parts produce adaptive developmental outcomes. BioEssays 42 : e1900245 . 10.1002/bies.201900245 Pubmed Abstract CrossRef Google Scholar
+
+56
 
 Gawne R. McKenna K. Z. Levin M. ( 2020 ). Competitive and coordinative interactions between body parts produce adaptive developmental outcomes. BioEssays 42 : e1900245 . 10.1002/bies.201900245
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 57 Gilbert S. F. Sarkar S. ( 2000 ). Embracing complexity: organicism for the 21st century. Dev. Dyn. 219 1 – 9 . 10.1002/1097-0177(2000)9999:9999<::AID-DVDY1036>3.0.CO;2-A CrossRef Google Scholar
+
+57
 
 Gilbert S. F. Sarkar S. ( 2000 ). Embracing complexity: organicism for the 21st century. Dev. Dyn. 219 1 – 9 . 10.1002/1097-0177(2000)9999:9999<::AID-DVDY1036>3.0.CO;2-A
 
 - CrossRef
 
+- Google Scholar
+
 - 58 Goodwin B. C. ( 1977 ). Cognitive biology. Commun. Cogn. 10 87 – 91 . Google Scholar
+
+58
 
 Goodwin B. C. ( 1977 ). Cognitive biology. Commun. Cogn. 10 87 – 91 .
 
+- Google Scholar
+
 - 59 Goodwin B. C. ( 1978 ). A cognitive view of biological process. J. Soc. Biol. Struct. 1 117 – 125 . 10.1016/S0140-1750(78)80001-3 CrossRef Google Scholar
+
+59
 
 Goodwin B. C. ( 1978 ). A cognitive view of biological process. J. Soc. Biol. Struct. 1 117 – 125 . 10.1016/S0140-1750(78)80001-3
 
 - CrossRef
 
+- Google Scholar
+
 - 60 Goodwin B. C. ( 2000 ). The life of form. emergent patterns of morphological transformation. comptes rendus de l’Academie des sciences. Serie III Sci. de la vie 323 15 – 21 . 10.1016/S0764-4469(00)00107-4 CrossRef Google Scholar
+
+60
 
 Goodwin B. C. ( 2000 ). The life of form. emergent patterns of morphological transformation. comptes rendus de l’Academie des sciences. Serie III Sci. de la vie 323 15 – 21 . 10.1016/S0764-4469(00)00107-4
 
 - CrossRef
 
+- Google Scholar
+
 - 61 Green A. M. Kalaska J. F. ( 2011 ). Learning to move machines with the mind. Trends Neurosci. 34 61 – 75 . Google Scholar
+
+61
 
 Green A. M. Kalaska J. F. ( 2011 ). Learning to move machines with the mind. Trends Neurosci. 34 61 – 75 .
 
+- Google Scholar
+
 - 62 Gromski P. S. Granda J. M. Cronin L. ( 2020 ). Universal chemical synthesis and discovery with ‘the chemputer’. Trends Chem. 2 4 – 12 . 10.1016/j.trechm.2019.07.004 CrossRef Google Scholar
+
+62
 
 Gromski P. S. Granda J. M. Cronin L. ( 2020 ). Universal chemical synthesis and discovery with ‘the chemputer’. Trends Chem. 2 4 – 12 . 10.1016/j.trechm.2019.07.004
 
 - CrossRef
 
+- Google Scholar
+
 - 63 Grosenick L. Marshel J. H. Deisseroth K. ( 2015 ). Closed-loop and activity-guided optogenetic control. Neuron 86 106 – 139 . 10.1016/j.neuron.2015.03.034 Pubmed Abstract CrossRef Google Scholar
+
+63
 
 Grosenick L. Marshel J. H. Deisseroth K. ( 2015 ). Closed-loop and activity-guided optogenetic control. Neuron 86 106 – 139 . 10.1016/j.neuron.2015.03.034
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 64 Guidotti R. Monreale A. Ruggieri S. Turin F. Giannotti F. Pedreschi D. ( 2019 ). A survey of methods for explaining black box models. ACM Comput. Surv. 51 : 93 . Google Scholar
 
+64
+
 Guidotti R. Monreale A. Ruggieri S. Turin F. Giannotti F. Pedreschi D. ( 2019 ). A survey of methods for explaining black box models. ACM Comput. Surv. 51 : 93 .
+
+- Google Scholar
 
 - 65 Gurwitsch A. G. ( 1944 ). A Biological Field Theory. Moscow : Nauka . Google Scholar
 
+65
+
 Gurwitsch A. G. ( 1944 ). A Biological Field Theory. Moscow : Nauka .
+
+- Google Scholar
 
 - 66 Haensch W. Gokmen T. Puri R. ( 2018 ). The Next Generation of Deep Learning Hardware: Analog Computing. Piscataway, NJ : IEEE . Google Scholar
 
+66
+
 Haensch W. Gokmen T. Puri R. ( 2018 ). The Next Generation of Deep Learning Hardware: Analog Computing. Piscataway, NJ : IEEE .
+
+- Google Scholar
 
 - 67 Hamann H. Wahby M. Schmickl T. Zahadat P. Hofstadler D. Stoy K. ( 2015 ). “ flora robotica - mixed societies of symbiotic robot-plant bio-hybrids ,” in Proceedings of the 2015 IEEE Symposium Series on Computational Intelligence , ( Piscataway : IEEE ), 1102 – 1109 . Google Scholar
 
+67
+
 Hamann H. Wahby M. Schmickl T. Zahadat P. Hofstadler D. Stoy K. ( 2015 ). “ flora robotica - mixed societies of symbiotic robot-plant bio-hybrids ,” in Proceedings of the 2015 IEEE Symposium Series on Computational Intelligence , ( Piscataway : IEEE ), 1102 – 1109 .
+
+- Google Scholar
 
 - 68 Hawkes E. An B. Benbernou N. M. Tanaka H. Kim S. Demaine E. D. ( 2010 ). Programmable matter by folding. Proc. Natl. Acad. Sci. U.S.A. 107 12441 – 12445 . Google Scholar
 
+68
+
 Hawkes E. An B. Benbernou N. M. Tanaka H. Kim S. Demaine E. D. ( 2010 ). Programmable matter by folding. Proc. Natl. Acad. Sci. U.S.A. 107 12441 – 12445 .
 
+- Google Scholar
+
 - 69 Hiett P. J. ( 1999 ). Characterizing critical rules at the ‘edge of chaos’. Bio. Syst. 49 127 – 142 . 10.1016/S0303-2647(98)00039-2 CrossRef Google Scholar
+
+69
 
 Hiett P. J. ( 1999 ). Characterizing critical rules at the ‘edge of chaos’. Bio. Syst. 49 127 – 142 . 10.1016/S0303-2647(98)00039-2
 
 - CrossRef
 
+- Google Scholar
+
 - 70 Ho W. M. Fox S. W. ( 1988 ). Evolutionary Processes and Metaphors. New York : Wiley . Google Scholar
+
+70
 
 Ho W. M. Fox S. W. ( 1988 ). Evolutionary Processes and Metaphors. New York : Wiley .
 
+- Google Scholar
+
 - 71 Hoffmeyer J. ( 2000 ). Code-duality and the epistemic cut. Ann. N. Y. Acad. Sci. 901 175 – 186 . 10.1111/j.1749-6632.2000.tb06277.x Pubmed Abstract CrossRef Google Scholar
+
+71
 
 Hoffmeyer J. ( 2000 ). Code-duality and the epistemic cut. Ann. N. Y. Acad. Sci. 901 175 – 186 . 10.1111/j.1749-6632.2000.tb06277.x
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 72 Honeck R. P. Hoffman R. R. ( 1980 ). Cognition and Figurative Language. Hillsdale, N.J : L. Erlbaum Associates . Google Scholar
 
+72
+
 Honeck R. P. Hoffman R. R. ( 1980 ). Cognition and Figurative Language. Hillsdale, N.J : L. Erlbaum Associates .
+
+- Google Scholar
 
 - 73 Jiang L. Stocco A. Losey D. M. Abernethy J. A. Prat C. S. Rao P. N. ( 2019 ). BrainNet: a multi-person brain-to-brain interface for direct collaboration between brains. Sci. Rep. 9 : 6115 . 10.1038/s41598-019-41895-7 Pubmed Abstract CrossRef Google Scholar
 
+73
+
 Jiang L. Stocco A. Losey D. M. Abernethy J. A. Prat C. S. Rao P. N. ( 2019 ). BrainNet: a multi-person brain-to-brain interface for direct collaboration between brains. Sci. Rep. 9 : 6115 . 10.1038/s41598-019-41895-7
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 74 Jonas E. Kording K. ( 2016 ). Could a neuroscientist understand a microprocessor? biooRxiv [preprint] 10.1371/journal.pcbi.1005268 Pubmed Abstract CrossRef Google Scholar
 
+74
+
 Jonas E. Kording K. ( 2016 ). Could a neuroscientist understand a microprocessor? biooRxiv [preprint] 10.1371/journal.pcbi.1005268
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 75 Jones R. Haufe P. Sells E. Iravani P. Olliver V. Palmer C. et al ( 2011 ). RepRap - the replicating rapid prototyper. Robotica 29 177 – 191 . 10.1017/S026357471000069X CrossRef Google Scholar
+
+75
 
 Jones R. Haufe P. Sells E. Iravani P. Olliver V. Palmer C. et al ( 2011 ). RepRap - the replicating rapid prototyper. Robotica 29 177 – 191 . 10.1017/S026357471000069X
 
 - CrossRef
 
+- Google Scholar
+
 - 76 Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines. Ann. Biomed. Eng. 42 445 – 459 . 10.1007/s10439-013-0902-7 Pubmed Abstract CrossRef Google Scholar
+
+76
 
 Kamm R. D. Bashir R. ( 2014 ). Creating living cellular machines. Ann. Biomed. Eng. 42 445 – 459 . 10.1007/s10439-013-0902-7
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 77 Kamm R. D. Bashir R. Arora N. Dar R. D. Gillette M. U. Griffith L. G. ( 2018 ). Perspective: the promise of multi-cellular engineered living systems. APL Bioeng. 2 : 040901 . Google Scholar
 
+77
+
 Kamm R. D. Bashir R. Arora N. Dar R. D. Gillette M. U. Griffith L. G. ( 2018 ). Perspective: the promise of multi-cellular engineered living systems. APL Bioeng. 2 : 040901 .
 
+- Google Scholar
+
 - 78 Kauffman S. A. Johnsen S. ( 1991 ). Coevolution to the edge of chaos: coupled fitness landscapes, poised states, and coevolutionary avalanches. J. Theor. Biol. 149 467 – 505 . 10.1016/S0022-5193(05)80094-3 CrossRef Google Scholar
+
+78
 
 Kauffman S. A. Johnsen S. ( 1991 ). Coevolution to the edge of chaos: coupled fitness landscapes, poised states, and coevolutionary avalanches. J. Theor. Biol. 149 467 – 505 . 10.1016/S0022-5193(05)80094-3
 
 - CrossRef
 
+- Google Scholar
+
 - 79 Kingma D. P. Ba J. ( 2014 ). Adam: a method for stochastic optiization. arXiv [preprint]. Google Scholar
+
+79
 
 Kingma D. P. Ba J. ( 2014 ). Adam: a method for stochastic optiization. arXiv [preprint].
 
+- Google Scholar
+
 - 80 Klyubin A. S. Polani D. Nehaniv C. L. ( 2005 ). Empowerment: a Universal Agent-Centric Measure of Control. Piscataway, NJ : IEEE . Google Scholar
+
+80
 
 Klyubin A. S. Polani D. Nehaniv C. L. ( 2005 ). Empowerment: a Universal Agent-Centric Measure of Control. Piscataway, NJ : IEEE .
 
+- Google Scholar
+
 - 81 Kriegman S. Blackiston D. Levin M. Bongard J. ( 2020 ). A scalable pipeline for designing reconfigurable organisms. Proc. Natl. Acad. Sci. U.S.A. 117 1853 – 1859 . 10.1073/pnas.1910837117 Pubmed Abstract CrossRef Google Scholar
+
+81
 
 Kriegman S. Blackiston D. Levin M. Bongard J. ( 2020 ). A scalable pipeline for designing reconfigurable organisms. Proc. Natl. Acad. Sci. U.S.A. 117 1853 – 1859 . 10.1073/pnas.1910837117
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 82 Kriegman S. Walker S. Shah D. S. Levin M. Kramer-Bottiglio R. Bongard J. ( 2019 ). Automated Shapeshifting for Function Recovery in Damaged Robots. Freiburg im Breisgau : Robotics: Science and Systems XV , 28 . Google Scholar
 
+82
+
 Kriegman S. Walker S. Shah D. S. Levin M. Kramer-Bottiglio R. Bongard J. ( 2019 ). Automated Shapeshifting for Function Recovery in Damaged Robots. Freiburg im Breisgau : Robotics: Science and Systems XV , 28 .
 
+- Google Scholar
+
 - 83 Krizhevsky A. Sutskever I. Hinton G. E. ( 2017 ). ImageNet classification with deep convolutional neural networks. Commun. ACM 60 84 – 90 . 10.1145/3065386 CrossRef Google Scholar
+
+83
 
 Krizhevsky A. Sutskever I. Hinton G. E. ( 2017 ). ImageNet classification with deep convolutional neural networks. Commun. ACM 60 84 – 90 . 10.1145/3065386
 
 - CrossRef
 
+- Google Scholar
+
 - 84 Kwiatkowski R. Lipson H. ( 2019 ). Task-agnostic self-modeling machines. Sci. Robot. 4 : eaau9354 . 10.1126/scirobotics.aau9354 Pubmed Abstract CrossRef Google Scholar
+
+84
 
 Kwiatkowski R. Lipson H. ( 2019 ). Task-agnostic self-modeling machines. Sci. Robot. 4 : eaau9354 . 10.1126/scirobotics.aau9354
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 85 Langton C. G. ( 1995 ). Artificial life : an Overview. Cambridge, Mass : MIT Press . 10.7551/mitpress/1427.001.0001 CrossRef Google Scholar
+
+85
 
 Langton C. G. ( 1995 ). Artificial life : an Overview. Cambridge, Mass : MIT Press . 10.7551/mitpress/1427.001.0001
 
 - CrossRef
 
+- Google Scholar
+
 - 86 Lee S. H. Piao H. Cho Y. C. Kim S. N. Choi G. Kim C. R. ( 2019 ). Implantable multireservoir device with stimulus-responsive membrane for on-demand and pulsatile delivery of growth hormone. Proc. Natl. Acad. Sci. U.S.A. 116 11664 – 11672 . Google Scholar
+
+86
 
 Lee S. H. Piao H. Cho Y. C. Kim S. N. Choi G. Kim C. R. ( 2019 ). Implantable multireservoir device with stimulus-responsive membrane for on-demand and pulsatile delivery of growth hormone. Proc. Natl. Acad. Sci. U.S.A. 116 11664 – 11672 .
 
+- Google Scholar
+
 - 87 Lehman J. Stanley K. O. ( 2011 ). “ Novelty search and the problem with objectives ,” in Genetic Programming Theory and Practice , eds Riola R. Vladislavleva E. Moore J. H. ( Berlin : Springer ), 37 – 56 . Google Scholar
+
+87
 
 Lehman J. Stanley K. O. ( 2011 ). “ Novelty search and the problem with objectives ,” in Genetic Programming Theory and Practice , eds Riola R. Vladislavleva E. Moore J. H. ( Berlin : Springer ), 37 – 56 .
 
+- Google Scholar
+
 - 88 Lehman J. Clune J. Misevic D. Adami C. Altenberg L. Beaulieu J. ( 2020 ). The surprising creativity of digital evolution: a collection of anecdotes from the evolutionary computation and artificial life research communities. Artif. Life 26 274 – 306 . Google Scholar
+
+88
 
 Lehman J. Clune J. Misevic D. Adami C. Altenberg L. Beaulieu J. ( 2020 ). The surprising creativity of digital evolution: a collection of anecdotes from the evolutionary computation and artificial life research communities. Artif. Life 26 274 – 306 .
 
+- Google Scholar
+
 - 89 Levin M. ( 2019 ). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688 Pubmed Abstract CrossRef Google Scholar
+
+89
 
 Levin M. ( 2019 ). The computational boundary of a “self”: developmental bioelectricity drives multicellularity and scale-free cognition. Front. Psychol. 10 : 2688 . 10.3389/fpsyg.2019.02688
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 90 Levin M. ( 2020a ). Life, death, and self: fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms. Biochem. Biophys. Res. Commun. 10.1016/j.bbrc.2020.10.077 Online ahead of print. Pubmed Abstract CrossRef Google Scholar
 
+90
+
 Levin M. ( 2020a ). Life, death, and self: fundamental questions of primitive cognition viewed through the lens of body plasticity and synthetic organisms. Biochem. Biophys. Res. Commun. 10.1016/j.bbrc.2020.10.077 Online ahead of print.
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 91 Levin M. ( 2020b ). The biophysics of regenerative repair suggests new perspectives on biological causation. BioEssays 42 : e1900146 . 10.1002/bies.201900146 Pubmed Abstract CrossRef Google Scholar
 
+91
+
 Levin M. ( 2020b ). The biophysics of regenerative repair suggests new perspectives on biological causation. BioEssays 42 : e1900146 . 10.1002/bies.201900146
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 92 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems 164 76 – 93 . 10.1016/j.biosystems.2017.08.009 Pubmed Abstract CrossRef Google Scholar
 
+92
+
 Levin M. Martyniuk C. J. ( 2018 ). The bioelectric code: an ancient computational medium for dynamic control of growth and form. Biosystems 164 76 – 93 . 10.1016/j.biosystems.2017.08.009
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 93 Levin M. Bongard J. Lunshof J. E. ( 2020 ). Applications and ethics of computer-designed organisms. Nat. Rev. Mol. Cell Biol. 21 655 – 656 . 10.1038/s41580-020-00284-z Pubmed Abstract CrossRef Google Scholar
 
+93
+
 Levin M. Bongard J. Lunshof J. E. ( 2020 ). Applications and ethics of computer-designed organisms. Nat. Rev. Mol. Cell Biol. 21 655 – 656 . 10.1038/s41580-020-00284-z
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 94 Levin M. Pietak A. M. Bischof J. ( 2018 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol. 87 125 – 144 . 10.1016/j.semcdb.2018.04.003 Pubmed Abstract CrossRef Google Scholar
 
+94
+
 Levin M. Pietak A. M. Bischof J. ( 2018 ). Planarian regeneration as a model of anatomical homeostasis: recent progress in biophysical and computational approaches. Semin. Cell Dev. Biol. 87 125 – 144 . 10.1016/j.semcdb.2018.04.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 95 Lewis A. C. F. ( 2020 ). Where bioethics meets machine ethics. Am. J. Bioeth. 20 22 – 24 . 10.1080/15265161.2020.1819471 Pubmed Abstract CrossRef Google Scholar
 
+95
+
 Lewis A. C. F. ( 2020 ). Where bioethics meets machine ethics. Am. J. Bioeth. 20 22 – 24 . 10.1080/15265161.2020.1819471
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 96 Liu X. Ramirez S. Tonegawa S. ( 2014 ). Inception of a false memory by optogenetic manipulation of a hippocampal memory engram. Philos. Trans. R. Soc. Lond. B Biol. Sci. 369 : 20130142 . 10.1098/rstb.2013.0142 Pubmed Abstract CrossRef Google Scholar
 
+96
+
 Liu X. Ramirez S. Tonegawa S. ( 2014 ). Inception of a false memory by optogenetic manipulation of a hippocampal memory engram. Philos. Trans. R. Soc. Lond. B Biol. Sci. 369 : 20130142 . 10.1098/rstb.2013.0142
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 97 Lobo D. Solano M. Bubenik G. A. Levin M. ( 2014 ). A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. 11 : 20130918 . Google Scholar
+
+97
 
 Lobo D. Solano M. Bubenik G. A. Levin M. ( 2014 ). A linear-encoding model explains the variability of the target morphology in regeneration. J. R. Soc. 11 : 20130918 .
 
+- Google Scholar
+
 - 98 Lucas J. R. ( 1961 ). Minds, machines, and godel. Philosophy 36 112 – 127 . 10.1017/S0031819100057983 CrossRef Google Scholar
+
+98
 
 Lucas J. R. ( 1961 ). Minds, machines, and godel. Philosophy 36 112 – 127 . 10.1017/S0031819100057983
 
 - CrossRef
 
+- Google Scholar
+
 - 99 Lyon P. ( 2006 ). The biogenic approach to cognition. Cogn. Process. 7 11 – 29 . 10.1007/s10339-005-0016-8 Pubmed Abstract CrossRef Google Scholar
+
+99
 
 Lyon P. ( 2006 ). The biogenic approach to cognition. Cogn. Process. 7 11 – 29 . 10.1007/s10339-005-0016-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 100 Ma Z. Stork T. Bergles D. E. Freeman M. R. ( 2016 ). Neuromodulators signal through astrocytes to alter neural circuit activity and behaviour. Nature 539 428 – 432 . Google Scholar
 
+100
+
 Ma Z. Stork T. Bergles D. E. Freeman M. R. ( 2016 ). Neuromodulators signal through astrocytes to alter neural circuit activity and behaviour. Nature 539 428 – 432 .
 
+- Google Scholar
+
 - 101 Man K. Damasio A. ( 2019 ). Homeostasis and soft robotics in the design of feeling machines. Nat. Mach. Intell. 1 446 – 452 . 10.1038/s42256-019-0103-7 CrossRef Google Scholar
+
+101
 
 Man K. Damasio A. ( 2019 ). Homeostasis and soft robotics in the design of feeling machines. Nat. Mach. Intell. 1 446 – 452 . 10.1038/s42256-019-0103-7
 
 - CrossRef
 
+- Google Scholar
+
 - 102 Manicka S. Levin M. ( 2019 ). The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180369 . 10.1098/rstb.2018.0369 Pubmed Abstract CrossRef Google Scholar
+
+102
 
 Manicka S. Levin M. ( 2019 ). The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Philos. Trans. R. Soc. Lond. B Biol. Sci. 374 : 20180369 . 10.1098/rstb.2018.0369
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 103 Mariscal C. Doolittle W. F. ( 2020 ). Life and life only: a radical alternative to life definitionism. Synthese 197 2975 – 2989 . 10.1007/s11229-018-1852-2 CrossRef Google Scholar
+
+103
 
 Mariscal C. Doolittle W. F. ( 2020 ). Life and life only: a radical alternative to life definitionism. Synthese 197 2975 – 2989 . 10.1007/s11229-018-1852-2
 
 - CrossRef
 
+- Google Scholar
+
 - 104 Marr D. ( 1982 ). Vision : a Computational Investigation into the Human Representation and Processing of Visual Information. San Francisco : Freeman, W. H . Google Scholar
+
+104
 
 Marr D. ( 1982 ). Vision : a Computational Investigation into the Human Representation and Processing of Visual Information. San Francisco : Freeman, W. H .
 
+- Google Scholar
+
 - 105 McGivern P. ( 2019 ). Active materials: minimal models of cognition? Adapt. Behav. 28 : 105971231989174 . 10.1177/1059712319891742 CrossRef Google Scholar
+
+105
 
 McGivern P. ( 2019 ). Active materials: minimal models of cognition? Adapt. Behav. 28 : 105971231989174 . 10.1177/1059712319891742
 
 - CrossRef
 
+- Google Scholar
+
 - 106 McLennan-Smith T. A. Roberts D. O. Sidhu H. S. ( 2020 ). Emergent behavior in an adversarial synchronization and swarming model. Phys Rev. E 102 : 032607 . 10.1103/PhysRevE.102.032607 Pubmed Abstract CrossRef Google Scholar
+
+106
 
 McLennan-Smith T. A. Roberts D. O. Sidhu H. S. ( 2020 ). Emergent behavior in an adversarial synchronization and swarming model. Phys Rev. E 102 : 032607 . 10.1103/PhysRevE.102.032607
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 107 Mnih V. Kavukcuoglu K. Silver D. Rusu A. A. Veness J. Bellemare M. G. ( 2015 ). Human-level control through deep reinforcement learning. Nature 518 529 – 533 . Google Scholar
 
+107
+
 Mnih V. Kavukcuoglu K. Silver D. Rusu A. A. Veness J. Bellemare M. G. ( 2015 ). Human-level control through deep reinforcement learning. Nature 518 529 – 533 .
+
+- Google Scholar
 
 - 108 Montevil M. Mossio M. ( 2015 ). Biological organisation as closure of constraints. J. Theor. Biol. 372 179 – 191 . 10.1016/j.jtbi.2015.02.029 Pubmed Abstract CrossRef Google Scholar
 
+108
+
 Montevil M. Mossio M. ( 2015 ). Biological organisation as closure of constraints. J. Theor. Biol. 372 179 – 191 . 10.1016/j.jtbi.2015.02.029
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 109 Moore C. I. Cao R. ( 2008 ). The hemo-neural hypothesis: on the role of blood flow in information processing. J. Neurophysiol. 99 2035 – 2047 . 10.1152/jn.01366.2006 Pubmed Abstract CrossRef Google Scholar
 
+109
+
 Moore C. I. Cao R. ( 2008 ). The hemo-neural hypothesis: on the role of blood flow in information processing. J. Neurophysiol. 99 2035 – 2047 . 10.1152/jn.01366.2006
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 110 Mora T. Bialek W. ( 2011 ). Are biological systems poised at criticality? J. Stat. Phys. 144 268 – 302 . 10.1007/s10955-011-0229-4 CrossRef Google Scholar
+
+110
 
 Mora T. Bialek W. ( 2011 ). Are biological systems poised at criticality? J. Stat. Phys. 144 268 – 302 . 10.1007/s10955-011-0229-4
 
 - CrossRef
 
+- Google Scholar
+
 - 111 Nakajima K. Hauser H. Li T. Pfeifer R. ( 2015 ). Information processing via physical soft body. Sci. Rep. 5 : 10487 . Google Scholar
+
+111
 
 Nakajima K. Hauser H. Li T. Pfeifer R. ( 2015 ). Information processing via physical soft body. Sci. Rep. 5 : 10487 .
 
+- Google Scholar
+
 - 112 Newman J. P. Fong M. F. Millard D. C. Whitmire C. J. Stanley G. B. Potter S. M. ( 2015 ). Optogenetic feedback control of neural activity. Elife 4 : e07192 . Google Scholar
+
+112
 
 Newman J. P. Fong M. F. Millard D. C. Whitmire C. J. Stanley G. B. Potter S. M. ( 2015 ). Optogenetic feedback control of neural activity. Elife 4 : e07192 .
 
+- Google Scholar
+
 - 113 Nicholson D. J. ( 2012 ). The concept of mechanism in biology. Stud. Hist. Philos. Biol. Biomed. Sci. 43 152 – 163 . Google Scholar
+
+113
 
 Nicholson D. J. ( 2012 ). The concept of mechanism in biology. Stud. Hist. Philos. Biol. Biomed. Sci. 43 152 – 163 .
 
+- Google Scholar
+
 - 114 Nicholson D. J. ( 2013 ). Organisms not equal machines. Stud. Hist. Philos. Biol. Biomed. Sci. 44 669 – 678 . Google Scholar
+
+114
 
 Nicholson D. J. ( 2013 ). Organisms not equal machines. Stud. Hist. Philos. Biol. Biomed. Sci. 44 669 – 678 .
 
+- Google Scholar
+
 - 115 Nicholson D. J. ( 2014 ). The machine conception of the organism in development and evolution: a critical analysis. Stud. Hist. Philos. Biol. Biomed. Sci. 48 162 – 174 . 10.1016/j.shpsc.2014.08.003 Pubmed Abstract CrossRef Google Scholar
+
+115
 
 Nicholson D. J. ( 2014 ). The machine conception of the organism in development and evolution: a critical analysis. Stud. Hist. Philos. Biol. Biomed. Sci. 48 162 – 174 . 10.1016/j.shpsc.2014.08.003
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 116 Nicholson D. J. ( 2019 ). Is the cell really a machine? J. Theor. Biol. 477 108 – 126 . 10.1016/j.jtbi.2019.06.002 Pubmed Abstract CrossRef Google Scholar
 
+116
+
 Nicholson D. J. ( 2019 ). Is the cell really a machine? J. Theor. Biol. 477 108 – 126 . 10.1016/j.jtbi.2019.06.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 117 Nitsch V. Popp M. ( 2014 ). Emotions in robot psychology. Biol. Cybern. 108 621 – 629 . 10.1007/s00422-014-0594-6 Pubmed Abstract CrossRef Google Scholar
 
+117
+
 Nitsch V. Popp M. ( 2014 ). Emotions in robot psychology. Biol. Cybern. 108 621 – 629 . 10.1007/s00422-014-0594-6
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 118 Noble D. ( 2012 ). A theory of biological relativity: no privileged level of causation. Interface Focus 2 55 – 64 . 10.1098/rsfs.2011.0067 Pubmed Abstract CrossRef Google Scholar
 
+118
+
 Noble D. ( 2012 ). A theory of biological relativity: no privileged level of causation. Interface Focus 2 55 – 64 . 10.1098/rsfs.2011.0067
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 119 Oudeyer P. Y. Kaplan F. ( 2007 ). What is intrinsic motivation? a typology of computational approaches. Front. Neurorobot. 1 : 6 . 10.3389/neuro.12.006.2007 Pubmed Abstract CrossRef Google Scholar
 
+119
+
 Oudeyer P. Y. Kaplan F. ( 2007 ). What is intrinsic motivation? a typology of computational approaches. Front. Neurorobot. 1 : 6 . 10.3389/neuro.12.006.2007
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 120 Pais-Vieira M. Chiuffa G. Lebedev M. Yadav A. Nicolelis M. A. ( 2015 ). Building an organic computing device with multiple interconnected brains. Sci. Rep. 5 : 11869 . 10.1038/srep14937 Pubmed Abstract CrossRef Google Scholar
 
+120
+
 Pais-Vieira M. Chiuffa G. Lebedev M. Yadav A. Nicolelis M. A. ( 2015 ). Building an organic computing device with multiple interconnected brains. Sci. Rep. 5 : 11869 . 10.1038/srep14937
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 121 Pashaie R. Baumgartner R. Richner T. J. Brodnick S. K. Azimipour M. Eliceiri K. W. et al ( 2015 ). Closed-loop optogenetic brain interface. IEEE Trans. Biomed. Eng. 62 2327 – 2337 . Google Scholar
 
+121
+
 Pashaie R. Baumgartner R. Richner T. J. Brodnick S. K. Azimipour M. Eliceiri K. W. et al ( 2015 ). Closed-loop optogenetic brain interface. IEEE Trans. Biomed. Eng. 62 2327 – 2337 .
+
+- Google Scholar
 
 - 122 Pattee H. H. ( 1979 ). The complementarity principle and the origin of macromolecular information. Biosystems 11 217 – 226 . 10.1016/0303-2647(79)90013-3 Pubmed Abstract CrossRef Google Scholar
 
+122
+
 Pattee H. H. ( 1979 ). The complementarity principle and the origin of macromolecular information. Biosystems 11 217 – 226 . 10.1016/0303-2647(79)90013-3
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 123 Pattee H. H. ( 1982 ). Cell psychology: an evolutionary approach to the symbol-matter problem. Cogn. Brain Theory 5 325 – 341 . Google Scholar
 
+123
+
 Pattee H. H. ( 1982 ). Cell psychology: an evolutionary approach to the symbol-matter problem. Cogn. Brain Theory 5 325 – 341 .
+
+- Google Scholar
 
 - 124 Pattee H. H. ( 1989 ). The measurement problem in artificial world models. Biosystems 23 281 – 289 . 10.1016/0303-2647(89)90036-1 Pubmed Abstract CrossRef Google Scholar
 
+124
+
 Pattee H. H. ( 1989 ). The measurement problem in artificial world models. Biosystems 23 281 – 289 . 10.1016/0303-2647(89)90036-1
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 125 Pattee H. H. ( 2001 ). The physics of symbols: bridging the epistemic cut. Biosystems 60 5 – 21 . 10.1016/S0303-2647(01)00104-6 CrossRef Google Scholar
+
+125
 
 Pattee H. H. ( 2001 ). The physics of symbols: bridging the epistemic cut. Biosystems 60 5 – 21 . 10.1016/S0303-2647(01)00104-6
 
 - CrossRef
 
+- Google Scholar
+
 - 126 Pavlic T. P. Pratt S. C. ( 2013 ). “ Superorganismic behavior via human computation ,” in Handbook of Human COmputtion , ed. Michelucci P. ( Arizona State University : Tempe ). 10.1007/978-1-4614-8806-4_74 CrossRef Google Scholar
+
+126
 
 Pavlic T. P. Pratt S. C. ( 2013 ). “ Superorganismic behavior via human computation ,” in Handbook of Human COmputtion , ed. Michelucci P. ( Arizona State University : Tempe ). 10.1007/978-1-4614-8806-4_74
 
 - CrossRef
 
+- Google Scholar
+
 - 127 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. 7 1487 – 1517 . 10.1039/C5IB00221D Pubmed Abstract CrossRef Google Scholar
+
+127
 
 Pezzulo G. Levin M. ( 2015 ). Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol. 7 1487 – 1517 . 10.1039/C5IB00221D
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 128 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555 Pubmed Abstract CrossRef Google Scholar
 
+128
+
 Pezzulo G. Levin M. ( 2016 ). Top-down models in biology: explanation and control of complex living systems above the molecular level. J. R. Soc. Interface 13 : 20160555 . 10.1098/rsif.2016.0555
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 129 Pfeifer R. Bongard J. ( 2006 ). How the Body Shapes the Way We Think: a New View of Intelligence. Cambridge, MA : MIT Press . 10.7551/mitpress/3585.001.0001 CrossRef Google Scholar
+
+129
 
 Pfeifer R. Bongard J. ( 2006 ). How the Body Shapes the Way We Think: a New View of Intelligence. Cambridge, MA : MIT Press . 10.7551/mitpress/3585.001.0001
 
 - CrossRef
 
+- Google Scholar
+
 - 130 Pishvar M. Harne R. L. ( 2020 ). Foundations for soft, smart matter by active mechanical metamaterials. Adv. Sci. 7 : 2001384 . 10.1002/advs.202001384 Pubmed Abstract CrossRef Google Scholar
+
+130
 
 Pishvar M. Harne R. L. ( 2020 ). Foundations for soft, smart matter by active mechanical metamaterials. Adv. Sci. 7 : 2001384 . 10.1002/advs.202001384
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 131 Powers J. Grindle R. Kriegman S. Frati L. Cheney N. et al ( 2020 ). “ Morphology dictates learnability in neural controllers ,” in Proceedings of the ALIFE 2020: The 2020 Conference on Artificial Life , ( Cambridge : MIT Press ). 10.1162/isal_a_00243 CrossRef Google Scholar
+
+131
 
 Powers J. Grindle R. Kriegman S. Frati L. Cheney N. et al ( 2020 ). “ Morphology dictates learnability in neural controllers ,” in Proceedings of the ALIFE 2020: The 2020 Conference on Artificial Life , ( Cambridge : MIT Press ). 10.1162/isal_a_00243
 
 - CrossRef
 
+- Google Scholar
+
 - 132 Preskill J. ( 2018 ). Quantum computing in the NISQ era and beyond. Quantum 2 : 79 . 10.22331/q-2018-08-06-79 CrossRef Google Scholar
+
+132
 
 Preskill J. ( 2018 ). Quantum computing in the NISQ era and beyond. Quantum 2 : 79 . 10.22331/q-2018-08-06-79
 
 - CrossRef
 
+- Google Scholar
+
 - 133 Ptito M. Moesgaard S. M. Gjedde A. Kupers R. ( 2005 ). Cross-modal plasticity revealed by electrotactile stimulation of the tongue in the congenitally blind. Brain J. Neurol. 128 606 – 614 . 10.1093/brain/awh380 Pubmed Abstract CrossRef Google Scholar
+
+133
 
 Ptito M. Moesgaard S. M. Gjedde A. Kupers R. ( 2005 ). Cross-modal plasticity revealed by electrotactile stimulation of the tongue in the congenitally blind. Brain J. Neurol. 128 606 – 614 . 10.1093/brain/awh380
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 134 Rahwan I. Cebrian M. Obradovich N. Bongard J. Bonnefon J. F. Breazeal C. ( 2019 ). Machine behaviour. Nature 568 477 – 486 . Google Scholar
 
+134
+
 Rahwan I. Cebrian M. Obradovich N. Bongard J. Bonnefon J. F. Breazeal C. ( 2019 ). Machine behaviour. Nature 568 477 – 486 .
+
+- Google Scholar
 
 - 135 Ramirez S. Liu X. Lin P. A. Suh J. Pignatelli M. Redondo R. L. ( 2013 ). Creating a false memory in the hippocampus. Science 341 387 – 391 . Google Scholar
 
+135
+
 Ramirez S. Liu X. Lin P. A. Suh J. Pignatelli M. Redondo R. L. ( 2013 ). Creating a false memory in the hippocampus. Science 341 387 – 391 .
+
+- Google Scholar
 
 - 136 Reger B. D. Fleming K. M. Sanguineti V. Alford S. Mussa-Ivaldi F. A. ( 2000 ). Connecting brains to robots: an artificial body for studying the computational properties of neural tissues. Artif. Life 6 307 – 324 . 10.1162/106454600300103656 Pubmed Abstract CrossRef Google Scholar
 
+136
+
 Reger B. D. Fleming K. M. Sanguineti V. Alford S. Mussa-Ivaldi F. A. ( 2000 ). Connecting brains to robots: an artificial body for studying the computational properties of neural tissues. Artif. Life 6 307 – 324 . 10.1162/106454600300103656
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 137 Rosen R. ( 1974 ). Biological-systems as organizational paradigms. Int. J. Gen. Syst. 1 165 – 174 . 10.1080/03081077408960769 CrossRef Google Scholar
+
+137
 
 Rosen R. ( 1974 ). Biological-systems as organizational paradigms. Int. J. Gen. Syst. 1 165 – 174 . 10.1080/03081077408960769
 
 - CrossRef
 
+- Google Scholar
+
 - 138 Rosen R. ( 1985 ). Anticipatory Systems : Philosophical, Mathematical, and Methodological Foundations. New York : Pergamon Press . Google Scholar
+
+138
 
 Rosen R. ( 1985 ). Anticipatory Systems : Philosophical, Mathematical, and Methodological Foundations. New York : Pergamon Press .
 
+- Google Scholar
+
 - 139 Roy D. S. Kitamura T. Okuyama T. Ogawa S. K. Sun C. Obata Y. et al ( 2017 ). Distinct neural circuits for the formation and retrieval of episodic memories. Cell 170 1000 – 1012 e19 . Google Scholar
+
+139
 
 Roy D. S. Kitamura T. Okuyama T. Ogawa S. K. Sun C. Obata Y. et al ( 2017 ). Distinct neural circuits for the formation and retrieval of episodic memories. Cell 170 1000 – 1012 e19 .
 
+- Google Scholar
+
 - 140 Rudin C. ( 2019 ). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nat. Mach. Intell. 1 206 – 215 . 10.1038/s42256-019-0048-x CrossRef Google Scholar
+
+140
 
 Rudin C. ( 2019 ). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nat. Mach. Intell. 1 206 – 215 . 10.1038/s42256-019-0048-x
 
 - CrossRef
 
+- Google Scholar
+
 - 141 Salvi C. Beeman M. Bikson M. McKinley R. Grafman J. ( 2020 ). TDCS to the right anterior temporal lobe facilitates insight problem-solving. Sci. Rep. 10 : 946 . 10.1038/s41598-020-57724-1 Pubmed Abstract CrossRef Google Scholar
+
+141
 
 Salvi C. Beeman M. Bikson M. McKinley R. Grafman J. ( 2020 ). TDCS to the right anterior temporal lobe facilitates insight problem-solving. Sci. Rep. 10 : 946 . 10.1038/s41598-020-57724-1
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 142 Sampaio E. Maris S. Bach-y-Rita P. ( 2001 ). Brain plasticity: ‘visual’ acuity of blind persons via the tongue. Brain Res. 908 204 – 207 . 10.1016/S0006-8993(01)02667-1 CrossRef Google Scholar
+
+142
 
 Sampaio E. Maris S. Bach-y-Rita P. ( 2001 ). Brain plasticity: ‘visual’ acuity of blind persons via the tongue. Brain Res. 908 204 – 207 . 10.1016/S0006-8993(01)02667-1
 
 - CrossRef
 
+- Google Scholar
+
 - 143 Santello M. Toni N. Volterra A. ( 2019 ). Astrocyte function from information processing to cognition and cognitive impairment. Nat. Neurosci. 22 154 – 166 . 10.1038/s41593-018-0325-8 Pubmed Abstract CrossRef Google Scholar
+
+143
 
 Santello M. Toni N. Volterra A. ( 2019 ). Astrocyte function from information processing to cognition and cognitive impairment. Nat. Neurosci. 22 154 – 166 . 10.1038/s41593-018-0325-8
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 144 Savva M. Kadian A. Maksymets O. Zhao Y. Wijmans E. Jain B. ( 2019 ). “ Habitat: a platform for embodied ai research ,” in Proceedings of the 2019 IEEE/CVF International Conference on Computer Vision (ICCV) , ( Piscataway, NJ : IEEE ), 9339 – 9347 . Google Scholar
 
+144
+
 Savva M. Kadian A. Maksymets O. Zhao Y. Wijmans E. Jain B. ( 2019 ). “ Habitat: a platform for embodied ai research ,” in Proceedings of the 2019 IEEE/CVF International Conference on Computer Vision (ICCV) , ( Piscataway, NJ : IEEE ), 9339 – 9347 .
+
+- Google Scholar
 
 - 145 Schmidt M. Lipson H. ( 2009 ). Distilling free-form natural laws from experimental data. Science 324 81 – 85 . 10.1126/science.1165893 Pubmed Abstract CrossRef Google Scholar
 
+145
+
 Schmidt M. Lipson H. ( 2009 ). Distilling free-form natural laws from experimental data. Science 324 81 – 85 . 10.1126/science.1165893
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 146 Schulkin J. Sterling P. ( 2019 ). Allostasis: a brain-centered, predictive mode of physiological regulation. Trends Neurosci. 42 740 – 752 . 10.1016/j.tins.2019.07.010 Pubmed Abstract CrossRef Google Scholar
 
+146
+
 Schulkin J. Sterling P. ( 2019 ). Allostasis: a brain-centered, predictive mode of physiological regulation. Trends Neurosci. 42 740 – 752 . 10.1016/j.tins.2019.07.010
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 147 Sejnowski T. J. ( 2020 ). The unreasonable effectiveness of deep learning in artificial intelligence. Proc. Natl. Acad. Sci. U.S.A. 117 30033 – 30038 . 10.1073/pnas.1907373117 Pubmed Abstract CrossRef Google Scholar
 
+147
+
 Sejnowski T. J. ( 2020 ). The unreasonable effectiveness of deep learning in artificial intelligence. Proc. Natl. Acad. Sci. U.S.A. 117 30033 – 30038 . 10.1073/pnas.1907373117
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 148 Semenov A. S. ( 2020 ). Essentials of Fractal Programming, Advances in Theory and Practice of Computational Mechanics. Singapore : Springer , 373 – 386 . 10.1007/978-981-15-2600-8_25 CrossRef Google Scholar
+
+148
 
 Semenov A. S. ( 2020 ). Essentials of Fractal Programming, Advances in Theory and Practice of Computational Mechanics. Singapore : Springer , 373 – 386 . 10.1007/978-981-15-2600-8_25
 
 - CrossRef
 
+- Google Scholar
+
 - 149 Shah D. S. Powers J. P. Tilton L. G. Kriegman S. Bongard J. Kramer-Bottiglio R. ( 2020 ). A soft robot that adapts to environments through shape change. Nat. Mach. Intell. 3 51 – 59 . 10.1038/s42256-020-00263-1 CrossRef Google Scholar
+
+149
 
 Shah D. S. Powers J. P. Tilton L. G. Kriegman S. Bongard J. Kramer-Bottiglio R. ( 2020 ). A soft robot that adapts to environments through shape change. Nat. Mach. Intell. 3 51 – 59 . 10.1038/s42256-020-00263-1
 
 - CrossRef
 
+- Google Scholar
+
 - 150 Shanechi M. M. Hu R. C. Williams Z. M. ( 2014 ). A cortical-spinal prosthesis for targeted limb movement in paralysed primate avatars. Nat. Commun. 5 : 3237 . 10.1038/ncomms4237 Pubmed Abstract CrossRef Google Scholar
+
+150
 
 Shanechi M. M. Hu R. C. Williams Z. M. ( 2014 ). A cortical-spinal prosthesis for targeted limb movement in paralysed primate avatars. Nat. Commun. 5 : 3237 . 10.1038/ncomms4237
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 151 Shen G. Dwivedi K. Majima K. Horikawa T. Kamitani Y. ( 2019a ). End-to-end deep image reconstruction from human brain activity. Front. Comput. Neurosci. 13 : 21 . Google Scholar
 
+151
+
 Shen G. Dwivedi K. Majima K. Horikawa T. Kamitani Y. ( 2019a ). End-to-end deep image reconstruction from human brain activity. Front. Comput. Neurosci. 13 : 21 .
+
+- Google Scholar
 
 - 152 Shen G. Horikawa T. Majima K. Kamitani Y. ( 2019b ). Deep image reconstruction from human brain activity. PLoS Comput. Biol. 15 : e1006633 . 10.1371/journal.pcbi.1006633 Pubmed Abstract CrossRef Google Scholar
 
+152
+
 Shen G. Horikawa T. Majima K. Kamitani Y. ( 2019b ). Deep image reconstruction from human brain activity. PLoS Comput. Biol. 15 : e1006633 . 10.1371/journal.pcbi.1006633
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 153 Silva A. Monticone F. Castaldi G. Galdi V. Alu A. Engheta N. ( 2014 ). Performing mathematical operations with metamaterials. Science 343 160 – 163 . Google Scholar
 
+153
+
 Silva A. Monticone F. Castaldi G. Galdi V. Alu A. Engheta N. ( 2014 ). Performing mathematical operations with metamaterials. Science 343 160 – 163 .
+
+- Google Scholar
 
 - 154 Slavkov I. Carrillo-Zapata D. Carranza N. Diego X. Jansson F. Kaandorp J. et al ( 2018 ). Morphogenesis in robot swarms. Sci. Robot. 3 : eaau9178 . 10.1126/scirobotics.aau9178 Pubmed Abstract CrossRef Google Scholar
 
+154
+
 Slavkov I. Carrillo-Zapata D. Carranza N. Diego X. Jansson F. Kaandorp J. et al ( 2018 ). Morphogenesis in robot swarms. Sci. Robot. 3 : eaau9178 . 10.1126/scirobotics.aau9178
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 155 Slusarczyk A. L. Lin A. Weiss R. ( 2012 ). Foundations for the design and implementation of synthetic genetic circuits. Nat. Rev. Genet. 13 406 – 420 . 10.1038/nrg3227 Pubmed Abstract CrossRef Google Scholar
 
+155
+
 Slusarczyk A. L. Lin A. Weiss R. ( 2012 ). Foundations for the design and implementation of synthetic genetic circuits. Nat. Rev. Genet. 13 406 – 420 . 10.1038/nrg3227
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 156 Solé R. V. Goodwin B. C. ( 2000 ). Signs of Life : How Complexity Pervades Biology. New York : Basic Books . Google Scholar
 
+156
+
 Solé R. V. Goodwin B. C. ( 2000 ). Signs of Life : How Complexity Pervades Biology. New York : Basic Books .
+
+- Google Scholar
 
 - 157 Sole R. Amor D. R. Duran-Nebreda S. Conde-Pueyo N. Carbonell-Ballestero M. Montanez R. ( 2016 ). Synthetic collective intelligence. Biosystems 148 47 – 61 . 10.1016/j.biosystems.2016.01.002 Pubmed Abstract CrossRef Google Scholar
 
+157
+
 Sole R. Amor D. R. Duran-Nebreda S. Conde-Pueyo N. Carbonell-Ballestero M. Montanez R. ( 2016 ). Synthetic collective intelligence. Biosystems 148 47 – 61 . 10.1016/j.biosystems.2016.01.002
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 158 Sporns O. Tononi G. Edelman G. M. ( 2000 ). Theoretical neuroanatomy: relating anatomical and functional connectivity in graphs and cortical connection matrices. Cereb Cortex 10 127 – 141 . 10.1093/cercor/10.2.127 Pubmed Abstract CrossRef Google Scholar
 
+158
+
 Sporns O. Tononi G. Edelman G. M. ( 2000 ). Theoretical neuroanatomy: relating anatomical and functional connectivity in graphs and cortical connection matrices. Cereb Cortex 10 127 – 141 . 10.1093/cercor/10.2.127
+
+- Pubmed Abstract
 
 - CrossRef
 
+- Google Scholar
+
 - 159 Suthana N. Haneef Z. Stern J. Mukamel R. Behnke E. Knowlton B. et al ( 2012 ). Memory enhancement and deep-brain stimulation of the entorhinal area. N. Engl. J. Med. 366 502 – 510 . Google Scholar
+
+159
 
 Suthana N. Haneef Z. Stern J. Mukamel R. Behnke E. Knowlton B. et al ( 2012 ). Memory enhancement and deep-brain stimulation of the entorhinal area. N. Engl. J. Med. 366 502 – 510 .
 
+- Google Scholar
+
 - 160 Swain D. T. Couzin I. D. Leonard N. E. ( 2012 ). Real-time feedback-controlled robotic fish for behavioral experiments with fish schools. Proc. IEEE 100 150 – 163 . 10.1109/JPROC.2011.2165449 CrossRef Google Scholar
+
+160
 
 Swain D. T. Couzin I. D. Leonard N. E. ( 2012 ). Real-time feedback-controlled robotic fish for behavioral experiments with fish schools. Proc. IEEE 100 150 – 163 . 10.1109/JPROC.2011.2165449
 
 - CrossRef
 
+- Google Scholar
+
 - 161 Thomson D. Zilkie A. Bowers J. E. Komljenovic T. Reed G. T. Vivien L. ( 2016 ). Roadmap on silicon photonics. J. Optics 18 : 073003 . Google Scholar
+
+161
 
 Thomson D. Zilkie A. Bowers J. E. Komljenovic T. Reed G. T. Vivien L. ( 2016 ). Roadmap on silicon photonics. J. Optics 18 : 073003 .
 
+- Google Scholar
+
 - 162 Thubagere A. J. Li W. Johnson R. F. Chen Z. Doroudi S. Lee Y. L. ( 2017 ). A cargo-sorting DNA robot. Science 357 : eaan6558 . Google Scholar
+
+162
 
 Thubagere A. J. Li W. Johnson R. F. Chen Z. Doroudi S. Lee Y. L. ( 2017 ). A cargo-sorting DNA robot. Science 357 : eaan6558 .
 
+- Google Scholar
+
 - 163 Trewavas A. ( 2009 ). What is plant behaviour? Plant Cell Environ. 32 606 – 616 . 10.1111/j.1365-3040.2009.01929.x Pubmed Abstract CrossRef Google Scholar
+
+163
 
 Trewavas A. ( 2009 ). What is plant behaviour? Plant Cell Environ. 32 606 – 616 . 10.1111/j.1365-3040.2009.01929.x
 
+- Pubmed Abstract
+
 - CrossRef
 
+- Google Scholar
+
 - 164 Turing A. M. ( 1950 ). Computing machinery and intelligence. Mind 59 433 – 460 . 10.1093/mind/LIX.236.433 CrossRef Google Scholar
+
+164
 
 Turing A. M. ( 1950 ). Computing machinery and intelligence. Mind 59 433 – 460 . 10.1093/mind/LIX.236.433
 
 - CrossRef
 
+- Google Scholar
+
 - 165 Valentini G. Moore D. G. Hanson J. R. Pavlic T. P. Pratt S. C. et al ( 2018 ). “ Transfer of information in collective decisions by artificial agents ,” in Proceedings of the 2018 Conference on Artificial Life , ( Cambridge, MA : MIT press ), 641 – 648 . Google Scholar
+
+165
 
 Valentini G. Moore D. G. Hanson J. R. Pavlic T. P. Pratt S. C. et al ( 2018 ). “ Transfer of information in collective decisions by artificial agents ,” in Proceedings of the 2018 Conference on Artificial Life , ( Cambridge, MA : MIT press ), 641 – 648 .
 
+- Google Scholar
+
 - 166 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. 241 863 – 878 . 10.1002/dvdy.23770 Pubmed Abstract CrossRef Google Scholar
+
+166
 
 Vandenberg L. N. Adams D. S. Levin M. ( 2012 ). Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev. Dyn. 241 863 – 878 . 10.1002/dvdy.23770
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 167 Varela F. G. Maturana H. R. Uribe R. ( 1974 ). Autopoiesis: the organization of living systems, its characterization and a model. Biosystem 5 187 – 196 . Google Scholar
 
+167
+
 Varela F. G. Maturana H. R. Uribe R. ( 1974 ). Autopoiesis: the organization of living systems, its characterization and a model. Biosystem 5 187 – 196 .
 
+- Google Scholar
+
 - 168 Varela F. Maturana H. ( 1972 ). Mechanism and biological explanation. Philos. Sci. 39 378 – 382 . 10.1086/288458 CrossRef Google Scholar
+
+168
 
 Varela F. Maturana H. ( 1972 ). Mechanism and biological explanation. Philos. Sci. 39 378 – 382 . 10.1086/288458
 
 - CrossRef
 
+- Google Scholar
+
 - 169 Vernon D. Lowe R. Thill S. Ziemke T. ( 2015 ). Embodied cognition and circular causality: on the role of constitutive autonomy in the reciprocal coupling of perception and action. Front. Psychol. 6 : 1660 . 10.3389/fpsyg.2015.01660 Pubmed Abstract CrossRef Google Scholar
+
+169
 
 Vernon D. Lowe R. Thill S. Ziemke T. ( 2015 ). Embodied cognition and circular causality: on the role of constitutive autonomy in the reciprocal coupling of perception and action. Front. Psychol. 6 : 1660 . 10.3389/fpsyg.2015.01660
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 170 Vetere G. Tran L. M. Moberg S. Steadman P. E. Restivo L. Morrison F. G. ( 2019 ). Memory formation in the absence of experience. Nat. Neurosci. 22 933 – 940 . Google Scholar
 
+170
+
 Vetere G. Tran L. M. Moberg S. Steadman P. E. Restivo L. Morrison F. G. ( 2019 ). Memory formation in the absence of experience. Nat. Neurosci. 22 933 – 940 .
 
+- Google Scholar
+
 - 171 von Mammen S. Hamann H. Heider M. ( 2016 ). “ Robot gardens: an augmented reality prototype for plant-robot biohybrid systems ,” in Proceedings of the 22nd ACM Conference on Virtual Reality Software and Technology , ed. Kruijff E. ( New York, NY : Association for Computing Machinery ), 139 – 142 . 10.1145/2993369.2993400 CrossRef Google Scholar
+
+171
 
 von Mammen S. Hamann H. Heider M. ( 2016 ). “ Robot gardens: an augmented reality prototype for plant-robot biohybrid systems ,” in Proceedings of the 22nd ACM Conference on Virtual Reality Software and Technology , ed. Kruijff E. ( New York, NY : Association for Computing Machinery ), 139 – 142 . 10.1145/2993369.2993400
 
 - CrossRef
 
+- Google Scholar
+
 - 172 von Neumann V. Burks A. W. ( 1966 ). Theory of Self-Reproducing Automata. Champaign, IL : University of Illinois Press . Google Scholar
+
+172
 
 von Neumann V. Burks A. W. ( 1966 ). Theory of Self-Reproducing Automata. Champaign, IL : University of Illinois Press .
 
+- Google Scholar
+
 - 173 Walker S. I. Davies P. C. ( 2013 ). The algorithmic origins of life. J. R. Soc. Interface 10 : 20120869 . Google Scholar
+
+173
 
 Walker S. I. Davies P. C. ( 2013 ). The algorithmic origins of life. J. R. Soc. Interface 10 : 20120869 .
 
+- Google Scholar
+
 - 174 Walter G. ( 1950 ). An imitation of life. Sci. Am. 182 . 10.1038/scientificamerican0550-42 CrossRef Google Scholar
+
+174
 
 Walter G. ( 1950 ). An imitation of life. Sci. Am. 182 . 10.1038/scientificamerican0550-42
 
 - CrossRef
 
+- Google Scholar
+
 - 175 Wang D. Gribskov M. ( 2005 ). Examining the architecture of cellular computing through a comparative study with a computer. J. R. Soc. Interface 2 187 – 195 . 10.1098/rsif.2005.0038 Pubmed Abstract CrossRef Google Scholar
+
+175
 
 Wang D. Gribskov M. ( 2005 ). Examining the architecture of cellular computing through a comparative study with a computer. J. R. Soc. Interface 2 187 – 195 . 10.1098/rsif.2005.0038
 
+- Pubmed Abstract
+
 - CrossRef
+
+- Google Scholar
 
 - 176 Wilson N. R. Schummers J. Runyan C. A. Yan S. X. Chen R. E. Deng Y. et al ( 2013 ). Two-way communication with neural networks in vivo using focused light. Nat. Protoc. 8 1184 – 1203 . Google Scholar
 
+176
+
 Wilson N. R. Schummers J. Runyan C. A. Yan S. X. Chen R. E. Deng Y. et al ( 2013 ). Two-way communication with neural networks in vivo using focused light. Nat. Protoc. 8 1184 – 1203 .
 
+- Google Scholar
+
 - 177 Yu X. Wang C. Yu D. ( 2019 ). Configuration optimization of the tandem cooling-compression system for a novel precooled hypersonic airbreathing engine. Energy Convers. Manag. 197 : 111827 . 10.1016/j.enconman.2019.111827 CrossRef Google Scholar
+
+177
 
 Yu X. Wang C. Yu D. ( 2019 ). Configuration optimization of the tandem cooling-compression system for a novel precooled hypersonic airbreathing engine. Energy Convers. Manag. 197 : 111827 . 10.1016/j.enconman.2019.111827
 
 - CrossRef
 
+- Google Scholar
+
 - 178 Zhang T. Liu Q. Dan Y. Yu S. Han X. Dai J. et al ( 2020 ). Machine learning and evolutionary algorithm studies of graphene metamaterials for optimized plasmon-induced transparency. Opt Express 28 18899 – 18916 . Google Scholar
+
+178
 
 Zhang T. Liu Q. Dan Y. Yu S. Han X. Dai J. et al ( 2020 ). Machine learning and evolutionary algorithm studies of graphene metamaterials for optimized plasmon-induced transparency. Opt Express 28 18899 – 18916 .
 
+- Google Scholar
+
 - 179 Zhou A. Ouyang J. Su J. Zhang S. Yan S. ( 2020 ). Multimodal optimisation design of product forms based on aesthetic evaluation. Int. J. Arts Technol. 12 128 – 154 . Google Scholar
 
+179
+
 Zhou A. Ouyang J. Su J. Zhang S. Yan S. ( 2020 ). Multimodal optimisation design of product forms based on aesthetic evaluation. Int. J. Arts Technol. 12 128 – 154 .
+
+- Google Scholar
 
 ## Summary
 
@@ -1192,140 +2103,3 @@ Share on WeChat
 Scan with WeChat to share this article
 
 ## Article metrics
-
-## Bibliography
-
-- {{cite key="Varela_and_Maturana_1972" text="Varela and Maturana, 1972"}}
-- {{cite key="Varela_et_al__1974" text="Varela et al., 1974"}}
-- {{cite key="Rosen_1985" text="Rosen, 1985"}}
-- {{cite key="Nicholson_2012" text="Nicholson, 2012"}}
-- {{cite key="Diaspro_2004" text="Diaspro, 2004"}}
-- {{cite key="Davidson_2012" text="Davidson, 2012"}}
-- {{cite key="Kamm_and_Bashir_2014" text="Kamm and Bashir, 2014"}}
-- {{cite key="Fields_and_Levin_2018" text="Fields and Levin, 2018"}}
-- {{cite key="Mariscal_and_Doolittle_2020" text="Mariscal and Doolittle, 2020"}}
-- {{cite key="Honeck_and_Hoffman_1980" text="Honeck and Hoffman, 1980"}}
-- {{cite key="Gurwitsch_1944" text="Gurwitsch, 1944"}}
-- {{cite key="Goodwin_1977" text="Goodwin, 1977"}}
-- {{cite key="Ho_and_Fox_1988" text="Ho and Fox, 1988"}}
-- {{cite key="Gilbert_and_Sarkar_2000" text="Gilbert and Sarkar, 2000"}}
-- {{cite key="Goodwin_2000" text="Goodwin, 2000"}}
-- {{cite key="Belousov_2008" text="Belousov, 2008"}}
-- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-- {{cite key="Manicka_and_Levin_2019" text="Manicka and Levin, 2019"}}
-- {{cite key="Levin_2020b" text="Levin, 2020b"}}
-- {{cite key="Turing_1950" text="Turing, 1950"}}
-- {{cite key="Arbib_1961" text="Arbib, 1961"}}
-- {{cite key="Lucas_1961" text="Lucas, 1961"}}
-- {{cite key="Conrad_1989" text="Conrad, 1989"}}
-- {{cite key="Sampaio_et_al__2001" text="Sampaio et al., 2001"}}
-- {{cite key="Danilov_and_Tyler_2005" text="Danilov and Tyler, 2005"}}
-- {{cite key="Shanechi_et_al__2014" text="Shanechi et al., 2014"}}
-- {{cite key="Alcala_Zermeno_et_al__2020" text="Alcala-Zermeno et al., 2020"}}
-- {{cite key="Suthana_et_al__2012" text="Suthana et al., 2012"}}
-- {{cite key="Salvi_et_al__2020" text="Salvi et al., 2020"}}
-- {{cite key="Lee_et_al__2019" text="Lee et al., 2019"}}
-- {{cite key="Shen_et_al__2019a" text="Shen et al., 2019a"}}
-- {{cite key="Vetere_et_al__2019" text="Vetere et al., 2019"}}
-- {{cite key="Green_and_Kalaska_2011" text="Green and Kalaska, 2011"}}
-- {{cite key="Wilson_et_al__2013" text="Wilson et al., 2013"}}
-- {{cite key="Pais_Vieira_et_al__2015" text="Pais-Vieira et al., 2015"}}
-- {{cite key="Kingma_and_Ba_2014" text="Kingma and Ba, 2014"}}
-- {{cite key="Walter_1950" text="Walter, 1950"}}
-- {{cite key="Braitenberg_1984" text="Braitenberg, 1984"}}
-- {{cite key="McLennan_Smith_et_al__2020" text="McLennan-Smith et al., 2020"}}
-- {{cite key="Lehman_et_al__2020" text="Lehman et al., 2020"}}
-- {{cite key="Beinhocker_2020" text="Beinhocker, 2020"}}
-- {{cite key="Yu_et_al__2019" text="Yu et al., 2019"}}
-- {{cite key="Zhang_et_al__2020" text="Zhang et al., 2020"}}
-- {{cite key="Zhou_et_al__2020" text="Zhou et al., 2020"}}
-- {{cite key="Brodbeck_et_al__2018" text="Brodbeck et al., 2018"}}
-- {{cite key="Shah_et_al__2020" text="Shah et al., 2020"}}
-- {{cite key="Kriegman_et_al__2020" text="Kriegman et al., 2020"}}
-- {{cite key="Lehman_and_Stanley_2011" text="Lehman and Stanley, 2011"}}
-- {{cite key="Neumann_and_Burks_1966" text="Neumann and Burks, 1966"}}
-- {{cite key="Jones_et_al__2011" text="Jones et al., 2011"}}
-- {{cite key="Sporns_et_al__2000" text="Sporns et al., 2000"}}
-- {{cite key="Vernon_et_al__2015" text="Vernon et al., 2015"}}
-- {{cite key="Schulkin_and_Sterling_2019" text="Schulkin and Sterling, 2019"}}
-- {{cite key="Semenov_2020" text="Semenov, 2020"}}
-- {{cite key="Chen_et_al__2017" text="Chen et al., 2017"}}
-- {{cite key="Nicola_et_al__2020" text="Nicola et al., 2020"}}
-- {{cite key="Clune_et_al__2013" text="Clune et al., 2013"}}
-- {{cite key="Bernatskiy_and_Bongard_2017" text="Bernatskiy and Bongard, 2017"}}
-- {{cite key="Calabretta_et_al__2000" text="Calabretta et al., 2000"}}
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Fields_and_Levin_2017" text="Fields and Levin, 2017"}}
-- {{cite key="Vandenberg_et_al__2012" text="Vandenberg et al., 2012"}}
-- {{cite key="Gawne_et_al__2020" text="Gawne et al., 2020"}}
-- {{cite key="Levin_2019" text="Levin, 2019"}}
-- {{cite key="Levin_2020a" text="Levin, 2020a"}}
-- {{cite key="Cruse_and_Schilling_2013" text="Cruse and Schilling, 2013"}}
-- {{cite key="Lyon_2006" text="Lyon, 2006"}}
-- {{cite key="Bronfman_et_al__2016" text="Bronfman et al., 2016"}}
-- {{cite key="Dennett_2017" text="Dennett, 2017"}}
-- {{cite key="Grosenick_et_al__2015" text="Grosenick et al., 2015"}}
-- {{cite key="Newman_et_al__2015" text="Newman et al., 2015"}}
-- {{cite key="Pashaie_et_al__2015" text="Pashaie et al., 2015"}}
-- {{cite key="Roy_et_al__2017" text="Roy et al., 2017"}}
-- {{cite key="Hoffmeyer_2000" text="Hoffmeyer, 2000"}}
-- {{cite key="Pattee_2001" text="Pattee, 2001"}}
-- {{cite key="Hiett_1999" text="Hiett, 1999"}}
-- {{cite key="Kauffman_and_Johnsen_1991" text="Kauffman and Johnsen, 1991"}}
-- {{cite key="Mora_and_Bialek_2011" text="Mora and Bialek, 2011"}}
-- {{cite key="Preskill_2018" text="Preskill, 2018"}}
-- {{cite key="Chatterjee_et_al__2017" text="Chatterjee et al., 2017"}}
-- {{cite key="Sejnowski_2020" text="Sejnowski, 2020"}}
-- {{cite key="Beer_2004" text="Beer, 2004"}}
-- {{cite key="Swain_et_al__2012" text="Swain et al., 2012"}}
-- {{cite key="Pavlic_and_Pratt_2013" text="Pavlic and Pratt, 2013"}}
-- {{cite key="Nitsch_and_Popp_2014" text="Nitsch and Popp, 2014"}}
-- {{cite key="Beer_and_Williams_2015" text="Beer and Williams, 2015"}}
-- {{cite key="Slavkov_et_al__2018" text="Slavkov et al., 2018"}}
-- {{cite key="Valentini_et_al__2018" text="Valentini et al., 2018"}}
-- {{cite key="Jonas_and_Kording_2016" text="Jonas and Kording, 2016"}}
-- {{cite key="Thubagere_et_al__2017" text="Thubagere et al., 2017"}}
-- {{cite key="Marr_1982" text="Marr, 1982"}}
-- {{cite key="Rahwan_et_al__2019" text="Rahwan et al., 2019"}}
-- {{cite key="Bolukbasi_et_al__2016" text="Bolukbasi et al., 2016"}}
-- {{cite key="Noble_2012" text="Noble, 2012"}}
-- {{cite key="Nicholson_2019" text="Nicholson, 2019"}}
-- {{cite key="Guidotti_et_al__2019" text="Guidotti et al., 2019"}}
-- {{cite key="Rudin_2019" text="Rudin, 2019"}}
-- {{cite key="Savva_et_al__2019" text="Savva et al., 2019"}}
-- {{cite key="Nakajima_et_al__2015" text="Nakajima et al., 2015"}}
-- {{cite key="Powers_et_al__2020" text="Powers et al., 2020"}}
-- {{cite key="Bongard_et_al__2006" text="Bongard et al., 2006"}}
-- {{cite key="Kwiatkowski_and_Lipson_2019" text="Kwiatkowski and Lipson, 2019"}}
-- {{cite key="Langton_1995" text="Langton, 1995"}}
-- {{cite key="Walker_and_Davies_2013" text="Walker and Davies, 2013"}}
-- {{cite key="Moore_and_Cao_2008" text="Moore and Cao, 2008"}}
-- {{cite key="Santello_et_al__2019" text="Santello et al., 2019"}}
-- {{cite key="Ma_et_al__2016" text="Ma et al., 2016"}}
-- {{cite key="Haensch_et_al__2018" text="Haensch et al., 2018"}}
-- {{cite key="Levin_et_al__2018" text="Levin et al., 2018"}}
-- {{cite key="Ramirez_et_al__2013" text="Ramirez et al., 2013"}}
-- {{cite key="Liu_et_al__2014" text="Liu et al., 2014"}}
-- {{cite key="Durant_et_al__2017" text="Durant et al., 2017"}}
-- {{cite key="Pfeifer_and_Bongard_2006" text="Pfeifer and Bongard, 2006"}}
-- {{cite key="Bertschinger_et_al__2008" text="Bertschinger et al., 2008"}}
-- {{cite key="Dennett_1987" text="Dennett, 1987"}}
-- {{cite key="Rosen_1974" text="Rosen, 1974"}}
-- {{cite key="Montevil_and_Mossio_2015" text="Montevil and Mossio, 2015"}}
-- {{cite key="Gromski_et_al__2020" text="Gromski et al., 2020"}}
-- {{cite key="Silva_et_al__2014" text="Silva et al., 2014"}}
-- {{cite key="Thomson_et_al__2016" text="Thomson et al., 2016"}}
-- {{cite key="Birnbaum_and_Alvarado_2008" text="Birnbaum and Alvarado, 2008"}}
-- {{cite key="Biswas_et_al__2021" text="Biswas et al., 2021"}}
-- {{cite key="Hawkes_et_al__2010" text="Hawkes et al., 2010"}}
-- {{cite key="Kriegman_et_al__2019" text="Kriegman et al., 2019"}}
-- {{cite key="Bach_y_Rita_1967" text="Bach-y-Rita, 1967"}}
-- {{cite key="Ptito_et_al__2005" text="Ptito et al., 2005"}}
-- {{cite key="Froese_et_al__2012" text="Froese et al., 2012"}}
-- {{cite key="Chamola_et_al__2020" text="Chamola et al., 2020"}}
-- {{cite key="Clark_and_Chalmers_1998" text="Clark and Chalmers, 1998"}}
-- {{cite key="Bozorgzadeh_et_al__2016" text="Bozorgzadeh et al., 2016"}}
-- {{cite key="Reger_et_al__2000" text="Reger et al., 2000"}}
-- {{cite key="DeMarse_and_Dockendorf_2005" text="DeMarse and Dockendorf, 2005"}}
-- {{cite key="Hamann_et_al__2015" text="Hamann et al., 2015"}}
-- {{cite key="Mammen_et_al__2016" text="Mammen et al., 2016"}}

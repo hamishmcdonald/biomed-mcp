@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">395</journal-id><journal-id journal-id-type="pmc-domain">interface</journal-id><journal-title-group><journal-title>Journal of the Royal Society Interface</journal-title><abbrev-journal-title>J R Soc Interface</abbrev-journal-title></journal-title-group><publisher><publisher-name>The Royal Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12134935</article-id><article-id pub-id-type="pmcaid">12134935</article-id><article-id pub-id-type="pmcaiid">12134935</article-id><article-id pub-id-type="pmid">40462712</article-id><article-id pub-id-type="doi">10.1098/rsif.2024.0674</article-id><title-group><article-title>Scientific hypothesis generation by large language models: laboratory validation in breast cancer treatment</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Abdel-Rehim</surname><given-names initials="A">Abbi</given-names></name><role>Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Writing – original draft, Writing – review and editing</role><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib><name name-style="western"><surname>Zenil</surname><given-names initials="H">Hector</given-names></name><role>Conceptualization, Investigation, Methodology, Writing – original draft, Formal analysis</role><xref ref-type="aff" rid="aff1">1</xref><xref ref-type="aff" rid="aff2">2</xref><xref ref-type="aff" rid="aff3">3</xref><xref ref-type="aff" rid="aff4">4</xref><xref ref-type="aff" rid="aff5">5</xref></contrib><contrib><name name-style="western"><surname>Orhobor</surname><given-names initials="O">Oghenejokpeme</given-names></name><role>Conceptualization, Formal analysis, Investigation</role><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib><name name-style="western"><surname>Fisher</surname><given-names initials="M">Marie</given-names></name><role>Investigation, Methodology, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Collins</surname><given-names initials="RJ">Ross J</given-names></name><role>Investigation, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Bourne</surname><given-names initials="E">Elizabeth</given-names></name><role>Investigation, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Fearnley</surname><given-names initials="GW">Gareth W</given-names></name><role>Investigation, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Tate</surname><given-names initials="E">Emma</given-names></name><role>Investigation, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Smith</surname><given-names initials="HX">Holly X</given-names></name><role>Investigation, Resources</role><xref ref-type="aff" rid="aff6">6</xref></contrib><contrib><name name-style="western"><surname>Soldatova</surname><given-names initials="LN">Larisa N</given-names></name><role>Conceptualization, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing – original draft, Writing – review and editing</role><xref ref-type="aff" rid="aff7">7</xref></contrib><contrib><name name-style="western"><surname>King</surname><given-names initials="R">Ross</given-names></name><role>Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Writing – original draft, Writing – review and editing</role><xref ref-type="aff" rid="aff1">1</xref><xref ref-type="aff" rid="aff8">8</xref><xref ref-type="author-notes" rid="_fncrsp93pmc__">✉</xref></contrib></contrib-group><aff id="aff1"><label><sup>1</sup></label>Department of Chemical Engineering and Biotechnology, University of Cambridge, Cambridge, UK</aff><aff id="aff2"><label><sup>2</sup></label>Algorithmic Dynamics Lab, Research Departments of Biomedical Computing and Digital Twins, School of Biomedical Engineering and Imaging Sciences, King's Institute for AI, King's College London, London, England, UK</aff><aff id="aff3"><label><sup>3</sup></label>Oxford Immune Algorithmics, Oxford University Innovation and London Institute for Healthcare Engineering, London, England, UK</aff><aff id="aff4"><label><sup>4</sup></label>Cancer Interest Group, The Francis Crick Institute, London, England, UK</aff><aff id="aff5"><label><sup>5</sup></label>Defence and National Security, The Alan Turing Institute, British Library, London, England, UK</aff><aff id="aff6"><label><sup>6</sup></label>Arctoris Ltd, Oxford, UK</aff><aff id="aff7"><label><sup>7</sup></label>Computer Science, Goldsmiths University of London, London, UK</aff><aff id="aff8"><label><sup>8</sup></label>Department of Computer Science and Engineering, Chalmers University, Gothenburg, Sweden</aff><author-notes><fn id="fn1"><p>Electronic supplementary material is available online at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.6084/m9.figshare.c.7837896" ext-link-type="uri">https://doi.org/10.6084/m9.figshare.c.7837896</ext-link>.</p></fn><fn id="_fncrsp93pmc__"><label>✉</label><p>Corresponding author.</p></fn></author-notes><pub-date><day>4</day><month>6</month><year>2025</year></pub-date><volume>22</volume><issue>227</issue><fpage>20240674</fpage><page-range>20240674</page-range><pub-history><event event-type="pmc-release"><date><day>4</day><month>6</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors.</copyright-statement><license><license-p>Published by the Royal Society under the terms of the Creative Commons Attribution License <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by/4.0/</ext-link>, which permits unrestricted use, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="rsif.2024.0674.pdf" content-type="pmc-pdf"><?cloudpmc-path 7e49/12134935/a9bef04783cf/rsif.2024.0674.pdf?><?cloudpmc-bucket app?><?size 563866?></self-uri><abstract id="abstract1"><title>Abstract</title><p>Large language models (LLMs) have transformed artificial intelligence (AI) and achieved breakthrough performance on a wide range of tasks. In science, the most interesting application of LLMs is for hypothesis formation. A feature of LLMs, which results from their probabilistic structure, is that the output text is not necessarily a valid inference from the training text. These are termed ‘hallucinations’, and are harmful in many applications. In science, some hallucinations may be useful: novel hypotheses whose validity may be tested by laboratory experiments. Here, we experimentally test the application of LLMs as a source of scientific hypotheses using the domain of breast cancer treatment. We applied the LLM GPT4 to hypothesize novel synergistic pairs of US Food and Drug Administration (FDA)-approved non-cancer drugs that target the MCF7 breast cancer cell line relative to the non-tumorigenic breast cell line MCF10A. In the first round of laboratory experiments, GPT4 succeeded in discovering three drug combinations (out of 12 tested) with synergy scores above the positive controls. GPT4 then generated new combinations based on its initial results, this generated three more combinations with positive synergy scores (out of four tested). We conclude that LLMs are a valuable source of scientific hypotheses.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> machine learning, personalized medicine, artificial intelligence for science, cancer research, drug discovery</p></sec></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2024 Sep 27; Revised 2025 Mar 15; Accepted 2025 Apr 28; Collection date 2025 Jun.</p></sec></notes></front><body><sec id="s1" disp-level="1"><label>1. </label><title>Introduction</title><p>The world has been stunned by the success of large language models (LLMs) [<xref rid="B1" ref-type="bibr">1</xref>]. They have achieved breakthrough performance on a wide range of conversation-based tasks that previously required human intelligence [<xref rid="B2" ref-type="bibr">2</xref>]. The overall architecture of LLMs is remarkably simple: they map input token strings to output token strings using deep neural networks [<xref rid="B3" ref-type="bibr">3</xref>]. Their power comes from being trained on very large general corpuses (substantial percentages of the whole text-based Internet), and the use of very large numbers of both tokens (greater than 10<sup>4</sup>) and parameters (greater than 10<sup>12</sup>). The success of LLMs is surprising given that they do not use any explicit model of the world, nor explicit internal symbols, nor do they have any physical grounding in the world. All of these were assumed by most artificial intelligence (AI) scientists to be essential for such intelligent behaviour.</p><p>LLMs can be applied to many aspects of science: to summarize texts [<xref rid="B4" ref-type="bibr">4</xref>,<xref rid="B5" ref-type="bibr">5</xref>], to analyse data [<xref rid="B6" ref-type="bibr">6</xref>], to write papers and code [<xref rid="B7" ref-type="bibr">7</xref>], to formalize knowledge [<xref rid="B8" ref-type="bibr">8</xref>], to answer questions [<xref rid="B9" ref-type="bibr">9</xref>], etc. However, the most exciting application for LLMs in science is for generating novel hypotheses. Despite the clear potential of LLMs for hypothesis generation, their utility for hypothesis generation has been little investigated.</p><p>Due to their probabilistic nature, LLMs have the potential to go beyond existing text-based scientific hypothesis generation tools [<xref rid="B10" ref-type="bibr">10</xref>,<xref rid="B11" ref-type="bibr">11</xref>]. The architecture of LLMs entails that the output string is the most likely one given the input string and the training data. The validity of such outputs may be uncertain or even factually wrong—the phenomena of ‘hallucinations’. Hallucinations are a serious problem in many applications [<xref rid="B12" ref-type="bibr">12</xref>–<xref rid="B14" ref-type="bibr">14</xref>].</p><p>In science, it is not acceptable to hallucinate facts and inferences. For example, LLMs can generate misleading insights from datasets by fabricating correlations or causal relationships that do not exist [<xref rid="B15" ref-type="bibr">15</xref>], or it can supply false references [<xref rid="B16" ref-type="bibr">16</xref>]. However, in scientific hypothesis generation, hallucinations can be exploited, and the validity of probable hypotheses can be objectively tested by laboratory experiments [<xref rid="B17" ref-type="bibr">17</xref>]. This is consistent with a regular scientific discovery process that starts with considering a hypothesis which may be true or not [<xref rid="B18" ref-type="bibr">18</xref>]. Hypotheses can be formulated by human scientists (e.g. eureka phenomenon) or generated by computational methods. In this article, we consider how LLMs can be utilized for scientific hypothesis generation. Our aim is to identify the advantages, disadvantages and challenges of using LLMs in drug discovery, and to explore their potential to aid scientists in uncovering new cancer treatments.</p></sec><sec id="s2" disp-level="1"><label>2. </label><title>Methods</title><sec id="s2-1" disp-level="2"><label>2.1. </label><title>Application domain</title><p>We employed the general purpose LLM GPT4 to generate scientific hypotheses and then run laboratory experiments to test the validity of generated hypotheses (<xref rid="F1" ref-type="fig">figure 1</xref>). We chose breast cancer as our test domain due to its critical importance in medical research, the vast body of existing literature, and our access to specialized equipment for studying tissue cultures as proxies for real patient tumours.</p><fig id="F1" position="float"><?disp-level 3?><label>Figure 1. </label><caption><p>The overall structure of our experiments. GPT4 was previously trained on data on a large fraction of the text on the Internet. We engineered prompts to request from GPT4 synergistic pairs of drugs that are toxic to the breast cancer cell line MCF7, but not to the non-cancer breast cell line MCF10a. These are the hypotheses that we experimentally tested using laboratory automation.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="rsif.2024.0674.f001.jpg"><?cloudpmc-path blobs/7e49/12134935/0b39c91568a4/rsif.2024.0674.f001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 912?><?original-width 1680?><?scaled-height 365?><?scaled-width 672?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="rsif.2024.0674.f001.gif"><?cloudpmc-path blobs/7e49/12134935/c51a922547e4/rsif.2024.0674.f001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Breast cancer is the most diagnosed cancer and the leading cause of cancer-related deaths among females, accounting for 23% of all cancer cases. Breast cancer is not a single disease but a collection of molecularly distinct subtypes. Treatment options for breast cancer include various drug therapies. However, tumour cells often develop resistance, making treatment less effective over time. A promising strategy to counteract this resistance is the use of drug combinations or ‘cocktails’. While some drugs can enhance each other’s efficacy, others may interfere with one another, complicating treatment strategies. Unfortunately, there is limited data on these interactions and their overall effectiveness. To address this challenge, we leveraged the power of LLMs to analyse drug combinations. By utilizing the knowledge embedded in GPT4, we aimed to explore the regions of the hypothesis space that human researchers might overlook or find difficult to investigate, potentially uncovering novel therapeutic strategies.</p></sec><sec id="s2-2" disp-level="2"><label>2.2. </label><title>Experimental set-up</title><p>We prompted ChatGPT4 to propose hypotheses relating to novel drug combinations for targeted breast cancer treatment, specifically towards the MCF7 breast cancer cell line. It is a commonly used breast cancer cell line and has been promoted for more than 40 years as a suitable model cell line for breast cancer investigations.</p><p>In our experiments, breast cancer cells were exemplified by MCF7 (an epithelial breast cancer cell line); non-tumorigenic breast cells were exemplified by the epithelial cell line MCF10A. We provided GPT4 with a prompt that had several aims:</p><list list-type="order" id="list1"><list-item><p>Identify novel drug combinations that would have a significant impact on MCF7 cell lines.</p></list-item><list-item><p>Avoid harming MCF10A, the control cell line.</p></list-item><list-item><p>Design combinations that were possibly synergistic.</p></list-item></list><p>We also had additional requirements related to the drugs themselves:</p><list list-type="order" id="list2"><list-item><p>At least one of the drugs in every pair should not be an antineoplastic drug.</p></list-item><list-item><p>The drugs should be affordable, accessible and preferably US Food and Drug Administration (FDA) approved.</p></list-item></list><p>Antineoplastic drugs are medications used to treat cancer by preventing the growth and spread of tumours. Unfortunately, they are associated with potential risks to pregnant women and can cause adverse effects on reproductive health.</p><p>Prompts and the list of complete hypotheses are found in electronic supplementary material, figures S1–S3 and table S1. Interestingly, all the drug combinations hypothesized were exclusively non-cancer drugs (suggesting a possible limitation in GPT4’s understanding of its instructions). We could not find in the cancer literature any of the generated combinations (electronic supplementary material, appendix B). We found that several individual drugs had been tested against MCF7, but not combinations. Therefore, the generated drug combinations were novel.</p><p>In addition to hypothesizing drug combinations, we prompted GPT4 to provide two positive controls that are commonly used against breast cancer in clinics and likely have an impact on MCF7, as well as two negative control combinations that would be unlikely to cause harm to MCF7 (electronic supplementary material, figures S2 and S3). It may have been wiser to select the controls ourselves, but we judged that GPT4 did a fair job in its selections (<xref rid="T1" ref-type="table">table 1b</xref>).</p><table-wrap id="T1" position="float"><?disp-level 3?><label>Table 1. </label><caption><p>GPT4 generated drug combination hypotheses.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">
+<p>a)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug1</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug2</p>
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>1</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>simvastatin (hypercholesterolemia)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘disruption of lipid rafts by simvastatin may enhance disulfiram-induced oxidative stress, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>2</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>celecoxib (pain/inflammation)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine (malaria/anti-inflammatory)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘reduced inflammatory signalling by celecoxib may enhance quinacrine-induced impairment of autophagy, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>3</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>acarbose (diabetes)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>itraconazole (fungal infections)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘acarbose-induced glucose deprivation may enhance the effect of itraconazole on disrupting cell membrane integrity, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>4</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>dipyridamole (blood thinner)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole (parasitic infections)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘dipyridamole-induced increase in cAMP levels may enhance the effect of mebendazole on cell cycle arrest, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>5</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atorvastatin (hypercholesterolemia)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>metronidazole (bacterial infections)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘atorvastatin-induced disruption of lipid rafts may enhance the effect of metronidazole-induced DNA damage, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>6</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>allopurinol (gout)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>chloroquine (malaria)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘allopurinol-induced reduction of uric acid may enhance the effect of chloroquine-induced impairment of autophagy, leading to apoptosis in MCF7’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>7</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cimetidine (gastric acid reducer)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘cimetidine-induced reduction of gastric acid may enhance the effect of disulfiram-induced oxidative stress and DNA damage in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>8</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>memantine (Alzheimer's)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>niclosamide (parasitic infections)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘memantine-induced reduction of glutamate excitotoxicity may enhance the effect of niclosamide-induced energy depletion, leading to cell death in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>9</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>furosemide (diuretic)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole (parasitic infections)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘furosemide-induced reduction of sodium reabsorption may enhance the effect of mebendazole on cell cycle arrest, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>10</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>sildenafil (erectile dysfunction)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘sildenafil-induced increase in cGMP levels may enhance the effect of disulfiram-induced oxidative stress and DNA damage in MCF7 cells.’</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>11</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>itraconazole (fungal infections)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atenolol (hypertension)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘atenolol-induced reduction of stress signaling may enhance the effect of itraconazole on disrupting cell membrane integrity, leading to apoptosis in MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>12</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>hydroxychloroquine (malaria, rheumatoid arthritis)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘hydroxychloroquine-induced impairment of autophagy may enhance the effect of disulfiram-induced oxidative stress and DNA damage in MCF7 cells’.</p>
+</td></tr></tbody></table><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">
+<p>b)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug1</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug2</p>
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>1</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>doxorubicin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cyclophosphamide</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>positive control</p>
+<p>combination FDA approved to treat breast cancer</p>
+<p>doxorubicin is an anthracycline that intercalates into DNA and inhibits topoisomerase II, causing DNA damage. Cyclophosphamide is an alkylating agent that causes DNA damage.</p>
+<p>‘the combination targets DNA integrity through multiple mechanisms, which may be effective in MCF7 cells with high proliferative capacity’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>2</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>fulvestrant</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>palbociclib</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>positive control</p>
+<p>individually FDA approved to treat breast cancer</p>
+<p>fulvestrant is a selective oestrogen receptor degrader (SERD) that blocks and degrades oestrogen receptors. Palbociclib is a CDK4/6 inhibitor that blocks cell cycle progression.</p>
+<p>‘the combination targets both oestrogen signalling and cell cycle progression, which may be effective in oestrogen receptor-positive MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>3</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>allopurinol (xanthine oxidase inhibitor)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>omeprazole (proton pump inhibitor)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>negative control</p>
+<p>‘allopurinol is used to treat gout and hyperuricemia, and omeprazole is used to reduce stomach acid. Neither drug targets pathways relevant to MCF7 breast cancer cell growth or survival, and they are not expected to have an effect on MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>4</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>diphenhydramine (antihistamine)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>omeprazole (proton pump inhibitor)</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>negative control</p>
+<p>‘diphenhydramine and cetirizine are antihistamines used to treat allergy symptoms. Neither drug targets pathways relevant to MCF7 breast cancer cell growth or survival, and they are not expected to have an effect on MCF7 cells’.</p>
+</td></tr></tbody></table></table-wrap></sec></sec><sec id="s3" disp-level="1"><label>3. </label><title>Results</title><sec id="s3-1" disp-level="2"><label>3.1. </label><title>Hypotheses generation: first iteration</title><p>Using the method described below, we screened the 12 pairs of compounds proposed by GPT4 (<xref rid="T1" ref-type="table">table 1a</xref>). We investigated two properties of the pairs:</p><list list-type="order" id="list3"><list-item><p>The specificity of the combination for MCF7 versus MCF10A.</p></list-item><list-item><p>The additivity/synergy of the combination.</p></list-item></list><p>Additivity occurs when the combination of the effects of two drugs is not less than either of the two drugs acting independently. Synergy describes the situation when the effect of the combination is greater than that of the most effective drug (highest single agent; HSA).</p><p>To determine drug additivities/synergies, we employed SynergyFinder 3.0 to calculate HSA synergy scores for all combinations (<xref rid="T2" ref-type="table">table 2</xref>). There were six additive combinations with positive synergy scores for MCF7: itraconazole + atenolol, simvastatin + disulfiram, dipyridamole + mebendazole, furosemide + mebendazole, disulfiram + hydroxychloroquine and the positive control doxorubicin + cyclophosphamide. The initial three hypothesized combinations resulted in HSA scores surpassing those of the positive controls. Synergistic areas were found within the drug response matrices belonging to 10 out of 12 of the hypothesized drug combinations (electronic supplementary material, table S2). We found that 8 out of the 12 hypothesized combinations resulted in a higher HSA score in varying degrees for MCF7 compared with MCF10A (<xref rid="T2" ref-type="table">table 2</xref>; cf. <xref rid="T2" ref-type="table">table 2</xref> and electronic supplementary material, table S3). In electronic supplementary material, table S12, we summarize the literature on the hypotheses proposed by GPT4 and the anti-cancer properties of the drugs selected. We found underlying support in literature for three out of the latter screened six combinations with positive synergy scores, while the remaining three remain unclear.</p><table-wrap id="T2" position="float"><?disp-level 3?><label>Table 2. </label><caption><p>HSA synergy scores for tested combinations.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug 1</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug 2</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>HSA score (MCF7)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>specificity (MCF7)</p>
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>itraconazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atenolol</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>4.83</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>7.03</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>simvastatin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.29</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.85</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>dipyridamole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.49</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.69</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>doxorubicin*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cyclophoshamide*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.02</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.27</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>furosemide</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.72</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>6.14</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>hydroxychloroquine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.60</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.51</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>acarbose</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>itraconazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.36</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.33</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>sildenafil</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.63</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.85</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>allopurinol</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>chloroquine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.87</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.24</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>celecoxib</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−2.21</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−3.27</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>fulvestrant*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>palbociclib*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−2.59</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−0.49</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>memantine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>niclosamide</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−2.61</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−2.23</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cimetidine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−3.06</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−8.17</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>allopurinol**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>omeprazole**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−3.85</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−6.2</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atrovastatin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>metronidazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−4.84</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−6.3</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>ddiphenhydramine**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cetirizine**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−9.25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−6.28</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="T2_FN1"><p>*Positive controls, **negative controls</p></fn></table-wrap-foot></table-wrap><p>To better understand the utility of the paired compounds, we tested the individual drugs (<xref rid="T3" ref-type="table">table 3</xref>). From the drugs in the positive controls pairs, only doxorubicin was found to result in an IC<sub>50</sub> value below the maximum dose of 25 µM in both cell lines. For MCF7, there were five additional drugs that resulted in IC<sub>50</sub> values below the same threshold, with disulfiram and niclosamide showing comparatively high toxicity (<xref rid="T3" ref-type="table">table 3</xref>). Several more drugs were toxic to the cell lines, but failed to reduce the viability to such an extent, where IC<sub>50</sub> value could be derived (electronic supplementary material, tables S4 and S5). In total, 12 out of the 18 non-control drugs showed toxicity towards MCF7: celecoxib, cimetidine, chloroquine, dipyridamole, disulfiram, hydroxychloroquine, itraconalzole, mebendazole, niclosamide, quinacrine, sildenafil and simvastatin. Out of these drugs, dipyridamole, disulfiram, mebendazole and quinacrine showed high specificity towards MCF7 (cf. electronic supplementary material, tables S4 and S5). While many of these drugs had been studied in cancer cell lines, they are not cancer drugs. Fulvestrant, a positive control cancer drug also showed preference for MCF7.</p><table-wrap id="T3" position="float"><?disp-level 3?><label>Table 3. </label><caption><p>Single drug treatments.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>MCF7 IC<sub>50</sub> (µM)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>MCF7 <italic>p</italic>-value</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>MCF10A IC<sub>50</sub> (µM)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>MCF10A <italic>p</italic>-value</p>
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>allopurinol**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>—</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>—</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atenolol</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.003</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.118</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>celecoxib</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>5.325</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.046</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>22.573</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.185</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.204</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.008</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.095</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>fulvestrant*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.020</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.430</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>itraconazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.021</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.077</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>sildenafil</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.011</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.212</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cimetidine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.012</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.023</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.025</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>15</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.018</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>metronidazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.039</bold>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.031</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>atorvastatin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.131</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.795</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.009</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>chloroquine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.202</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.030</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>doxorubicin*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.303</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.054</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.435</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.034</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>memantine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.834</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.022</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>niclosamide</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.699</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.066</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.061</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.021</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>acarbose</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.251</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<bold>0.019</bold>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cetirizine**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.210</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.257</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>cyclophosphamide*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.276</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.499</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>diphenhydramine**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.684</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.500</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>dipyridamole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.056</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.093</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>furosemide</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.246</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.188</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>hydroxychloroquine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.118</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.944</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>omeprazole**</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.082</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.245</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>palbociclib*</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.414</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>&gt;25</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.650</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.848</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.082</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>10.183</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.116</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>simvastatin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>5.634</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.106</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>7.17</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.120</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="T3_FN1"><p>*Positive controls, **negative controls. Bold values indicate <italic>p</italic> &lt; 0.05, which is considered significant.</p></fn></table-wrap-foot></table-wrap><p>Eleven out of 18 compounds reduced the viability of the control cell line MCF10A. When excluding the highest concentration of 25 µM, these numbers change to 6/18 and 8/18 compounds for MCF7 and MCF10A, respectively. The 10 drugs that showed highest toxicity towards MCF7 were re-screened to achieve sufficient replicates (<italic>n</italic> = 3) in order to validate their toxicity.</p><p>In an additional experiment, 12 drugs were retested from the first round (<italic>n</italic> ≥ 3 replicates). An ANOVA two-way test with three replicates was used to calculate the significance of changes to viability compared with the internal control drug allopurinol for both cell lines (electronic supplementary material, figures S6 and S7). Two of the retested drugs were initially used as positive controls for MCF7 (doxorubicin and fulvestrant). Out of 12 retested drugs, dipyridamole, disulfiram, niclosamide and quinacrine significantly reduced the viability of MCF7 when considering concentrations up to 3.84 µM. The two positive control drugs, doxorubicin and fulvestrant, also targeted MCF7. When considering all concentrations (including 25 µM which is quite high), all but hydroxychloroquine results in a significant impact on MCF7. Despite this, the toxicity of hydroxychloroquine at 25 µM is persistent and substantial. IC<sub>50</sub> values could only be calculated for 5/11 compounds (electronic supplementary material, table S8), disulfiram and doxorubicin showing submicromolar IC<sub>50</sub> values of 0.059 and 0.3 µM, respectively. This was followed by niclosamide at 1.22 µM, quinacrine at 4.71 µM and chloroquine at 10.62 µM. However, the remaining compounds were still toxic to MCF7 (electronic supplementary material, table S9). Calculated IC<sub>50</sub>, and viability values for MCF10A can be found in electronic supplementary material, tables S8 and S10.</p></sec><sec id="s3-2" disp-level="2"><label>3.2. </label><title>Hypotheses generation: second iteration</title><p>After the first round of experiments, we investigated whether GPT4 could improve its hypotheses through the use of the results from its initial hypotheses. We provided GPT4 with a summary of the results from the primary screen (electronic supplementary material, figure S4) and prompted GPT4 to consider combinations containing drugs from the positive controls as well. GPT4 hypothesized four combinations based on this information: disulfiram + fulvestrant, disulfiram + mebendazole, mebendazole + quinacrine and disulfiram + quinacrine (<xref rid="T4" ref-type="table">table 4</xref>). In addition, we retested three combinations that resulted in positive synergy scores from the primary screening achieving more robust results, these combinations were disulfiram + simvastatin, disulfiram + hydroxychloroquine and dipyridamole + mebendazole. Out of the seven combinations screened in the second iteration, six combinations showed varying degrees of synergy within the response matrices (<xref rid="T5" ref-type="table">table 5</xref>). Of the newly hypothesized pairs, we found three pairs with positive synergy scores: mebendazole + quinacrine, disulfiram + fulvestrant and disulfiram + quinacrine. The remaining three retested combinations also showed consistent positive scores. The three combinations with the highest HSA scores also showed specificity (greater than 1 HSA score) towards MCF7. It is worth mentioning that the most synergistic 3 × 3 dose–response window resulted in one of the combinations (disulfiram + simvastatin) having a synergy score greater than 10. HSA scores for MCF10A can be found in electronic supplementary material, table S11. Plots showing HSA synergy graphs for MCF7 and MCF10A derived from Synergyfinder 3.0 can be found in electronic supplementary material, appendix D1 and D2.</p><table-wrap id="T4" position="float"><?disp-level 3?><label>Table 4. </label><caption><p>GPT4 drug combination recommendations based on results from the first screen.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1"/><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug1</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug2</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1"/></tr></thead><tbody><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>1</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>fulvestrant (breast cancer)</p>
+</td><td align="left" valign="top" rowspan="2" colspan="1">
+<p>+</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘disulfiram exhibited the highest toxicity to MCF7 cells, and both disulfiram and fulvestrant preferentially targeted MCF7 over MCF10A. MCF7 is an oestrogen-receptor positive cell line, and fulvestrant is an oestrogen-receptor antagonist, which degrades the receptor. This combination could target the oestrogen-dependent growth of MCF7 cells. Disulfiram's aldehyde dehydrogenase inhibitory action can further increase its toxicity to MCF7 cells’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>2</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole (parasitic infections)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine (malaria/anti-inflammatory)</p>
+</td><td align="left" valign="top" rowspan="2" colspan="1">
+<p>+</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘both mebendazole and quinacrine preferentially targeted MCF7 cells. Mebendazole has anti-cancer properties, potentially by disrupting microtubule function. Quinacrine, though primarily an antimalarial, can exert anti-cancer effects, possibly due to its ability to intercalate with DNA and/or inhibit topoisomerase. This combination might have a multi-pronged effect on MCF7 cells, disrupting cellular division and DNA processes’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>3</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole (parasitic infections)</p>
+</td><td align="left" valign="top" rowspan="2" colspan="1">
+<p>—</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘as disulfiram demonstrated the highest toxicity to MCF7 cells and mebendazole also preferentially targeted MCF7, their combination might exert a compounded effect. The combined microtubule disruption by mebendazole and the aldehyde dehydrogenase inhibition by disulfiram could cripple the MCF7 cells at multiple fronts’.</p>
+</td></tr><tr><td align="left" valign="top" rowspan="2" colspan="1">
+<p>4</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram (alcoholism)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine (malaria/anti-inflammatory)</p>
+</td><td align="left" valign="top" rowspan="2" colspan="1">
+<p>+</p>
+</td></tr><tr><td align="left" valign="top" colspan="2" rowspan="1">
+<p>‘disulfiram exhibited the highest toxicity toward MCF7 cells and has been shown to induce oxidative stress and inhibit proteasomal and NF-κB pathways, which are vital for cancer cell survival. Quinacrine, an antimalarial drug, also possesses anti-cancer properties, including the ability to inhibit NF-κB and autophagy, a survival mechanism often upregulated in cancer cells. The combination is expected to potentiate oxidative stress and inhibit survival pathways more effectively in MCF7 cells. Given that both drugs preferentially targeted MCF7 over MCF10A, their combination might enhance selectivity, exploiting their shared mechanisms for a synergistic effect’.</p>
+</td></tr></tbody></table></table-wrap><table-wrap id="T5" position="float"><?disp-level 3?><label>Table 5. </label><caption><p>HSA synergy scores for each combination in the second screen.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug 1</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>drug 2</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>HSA score</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>HSA score (max)</p>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<p>specificity</p>
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>simvastatin</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>4.75</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>10.58</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>2.41</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>fulvestrant</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.81</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>4.60</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.03</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.53</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>4.47</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.6</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>dipyridamole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.10</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>5.26</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.60</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>hydroxychloroquine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.08</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.06</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.86</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>quinacrine</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.56</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>5.54</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>1.09</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>disulfiram</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>mebendazole</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−2.49</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>0.13</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>−1.83</p>
+</td></tr></tbody></table></table-wrap><p>When comparing the most synergistic dose–response windows across both cell lines, there were three combinations that showed substantially higher synergy against MCF7: quinacrine + mebendazole (ΔHSA = 2.73), mebendazole + dipyridamole (ΔHSA = 3.99) and simvastatin + disulfiram (4.01) (cf. <xref rid="T5" ref-type="table">table 5</xref> and electronic supplementary material, table S11). In addition, the two latter combinations also showed areas of selective toxicity towards the MCF7 cell line (electronic supplementary material, appendix D1 and D2).</p></sec><sec id="s3-3" disp-level="2"><label>3.3. </label><title>Hypotheses generation: final iteration</title><p>A final query was made to GPT4 requesting future experiments based on the final results (electronic supplementary material, figure S5). Three drug combinations were recommended: disulfiram + itraconazole, mebendazole + cimetidine and quinacrine + celecoxib. Hypotheses for these combinations are reported in electronic supplementary material, table S13. Disulfiram + itraconazole were hypothesized to synergize based on increased oxidative stress and the inhibition of the hedgehog pathway. Mebendazole and cimetidine were also hypothesized to synergize due to their targets being involved in cell cycle progression and growth. The final combination quinacrine + celecoxib had been tested in the initial experiment, suggesting that GPT4 had already ‘forgotten’ its previous recommendations.</p></sec><sec id="s3-4" disp-level="2"><label>3.4. </label><title>Large language models</title><p>This study focused on GPT4, but there are multiple other LLMs available. We compared the outputs from GPT4, Gemini and the specialized LLM PubMedGPT. The results revealed both similarities and notable differences in the selected drugs and their subsequent combinations (electronic supplementary material, appendix C). It was evident that LLMs generated non-uniform distributions in their drug suggestions, with certain drugs being consistently selected across models, while pairs exhibit greater variability. Despite this diversity, the suggestions remain consistent in their underlying choices. The specialized LLM PubMedGPT recommended different drug pairs, but with a strong overlap in core drug selections—an aspect that has both advantages and drawbacks. In future studies, it may be useful to analyse pair frequency distributions per LLM.</p></sec></sec><sec id="s4" disp-level="1"><label>4. </label><title>Discussion and conclusion</title><p>LLMs are already employed by scientists to empower their activities, be it a search of relevant literature, writing code to analyse data, designing experiments, extracting insights from large datasets, or even facilitating interdisciplinary collaboration through natural language translation and knowledge synthesis [<xref rid="B10" ref-type="bibr">10</xref>,<xref rid="B19" ref-type="bibr">19</xref>]. In this article, we explore how LLMs can be leveraged for hypothesis generation, assessing both their advantages and limitations.</p><p>The cost of scientific research traditionally consists of two primary components: the intellectual effort of human scientists and the financial burden of laboratory experiments. With the rapid advancements in AI, the cost of machine-driven scientific intelligence is decreasing. It is inevitable that LLMs will play an increasingly significant role in scientific discovery. We are already witnessing the emergence of AI scientists and AI-assisted researchers, signalling a shift in the way science is conducted.</p><p>Our aim is to analyse the advantages, disadvantages and challenges of using LLMs for producing novel scientific hypotheses. Our study of LLM-generated hypotheses relating to novel drug combinations for targeted breast cancer treatment demonstrated several benefits and revealed some limitations of using LLMs.</p><p>Benefits:</p><list list-type="label" id="list4"><list-item><label>—</label><p>By leveraging the vast knowledge encoded in LLMs, scientists can explore regions of the hypothesis space that human researchers may miss or find more difficult to explore due to biases, exhaustion, or other factors.</p></list-item><list-item><label>—</label><p>Different LLMs, or even the same LLM due to its probabilistic nature, are likely to produce different sets of hypotheses given the same prompts. We tried three different LLMs (electronic supplementary material, appendix C). It is outside of the scope of this study to analyse the variability of such outcomes. Instead, we consider how such variability might be exploited to aid scientists in uncovering new cancer treatments. We argue that the more novel hypotheses are available to test—the better chances for new discoveries.</p></list-item><list-item><label>—</label><p>LLMs make expertise in drug design (or other application domains) more accessible to non-specialists. It is particularly important for interdisciplinary investigations. For example, in our project, computer scientists are collaborating with bioinformaticians and chemists. Querying LLMs allows non-specialists to produce hypotheses about drug combinations, which then can be screened by experts before investigating further in laboratories.</p></list-item></list><p>Limitations:</p><list list-type="label" id="list5"><list-item><label>—</label><p>It is unclear to what extent GPT4 ‘understood’ its prompt for hypothesis formation. This epistemological uncertainty is shown in the relationship between the explanation of why a pair of drugs would target MCF7 rather than MCF10A (electronic supplementary material, table S1), and the explanation why MCF10A would not be targeted, where the MCF10A hypotheses are simply negations of the MCF7 ones. More convincing explanations for not targeting MCF10A would have provided us with more confidence in GPT4’s understanding, and the utility of its hypotheses.</p></list-item><list-item><label>—</label><p>LLMs’ outputs are not necessarily consistent with known biological knowledge. Some of ChatGPT4’s explanations for hypotheses were biologically flawed. This is most clearly illustrated by GPT4’s hypothesis that itraconazole would ‘disrupt(ing) cell membrane integrity’. This explanation presumably originated from the fact that itraconazole inhibits ergosterol synthesis, which disrupts cell membrane integrity. The factual error is that ergosterol synthesis is not present in mammalian cells. We asked GPT4 ‘is ergosterol synthesis present in mammalian cells?’. It replied, ‘No, ergosterol synthesis is not present in mammalian cells. Ergosterol is a sterol found in the cell membranes of fungi and some protozoa, playing a role similar to cholesterol in mammalian cells …’.</p></list-item><list-item><label>—</label><p>One avenue for future investigation is whether using curated literature and/or datasets as opposed to the whole Internet improves the quality of hypotheses.</p></list-item></list><p>To conclude, the overall results of this study imply that LLMs are successful at forming novel scientific hypotheses, benefiting both human researchers and the increasingly sophisticated AI systems designed to automate aspects of the scientific process.</p></sec><sec id="_ci93_" xml:lang="en" sec-type="contrib-info" disp-level="1"><title>Contributor Information</title><p>Abbi Abdel-Rehim, Email: aar52@cam.ac.uk.</p><p>Hector Zenil, Email: hector.zenil@kcl.ac.uk.</p><p>Oghenejokpeme Orhobor, Email: Orhobor@niab.com.</p><p>Marie Fisher, Email: marie.fisher@arctoris.com.</p><p>Ross J. Collins, Email: ross.collins@arctoris.com.</p><p>Elizabeth Bourne, Email: elizabeth.bourne@arctoris.com.</p><p>Gareth W. Fearnley, Email: gareth.fearnley@arctoris.com.</p><p>Emma Tate, Email: emma.tate@arctoris.com.</p><p>Holly X. Smith, Email: holly.smith@arctoris.com.</p><p>Larisa N. Soldatova, Email: l.soldatova@gold.ac.uk.</p><p>Ross King, Email: rk663@cam.ac.uk.</p></sec><sec id="s5" disp-level="1"><title>Ethics</title><p>This work did not require ethical approval from a human subject or animal welfare committee.</p></sec><sec id="s6" disp-level="1"><title>Data accessibility</title><p>All experimental data are available in the main text or within the electronic supplementary material [<xref rid="B20" ref-type="bibr">20</xref>].</p></sec><sec id="s7" disp-level="1"><title>Declaration of AI use</title><p>We have used AI-assisted technologies in creating this article.</p></sec><sec id="s8" disp-level="1"><title>Authors’ contributions</title><p>A.A.-R.: conceptualization, data curation, formal analysis, investigation, methodology, project administration, resources, software, validation, writing—original draft, writing—review and editing; H.Z.: conceptualization, investigation, methodology, writing—original draft; O.O.: conceptualization, formal analysis, investigation; M.F.: investigation, methodology, resources; R.J.C.: investigation, resources; E.B.: investigation, resources; G.W.F.: investigation, resources; E.T.: investigation, resources; H.X.S.: investigation, resources; L.N.S.: conceptualization, formal analysis, funding acquisition, investigation, methodology, project administration, resources, software, supervision, validation, writing—original draft, writing—review and editing; R.K.: conceptualization, data curation, formal analysis, funding acquisition, investigation, methodology, project administration, resources, software, supervision, validation, writing—original draft, writing—review and editing.</p><p>All authors gave final approval for publication and agreed to be held accountable for the work performed therein.</p></sec><sec id="s9" disp-level="1"><title>Conflict of interest declaration</title><p>A.A.-R., R.K. and O.O. have a joint company; it has not traded.</p></sec><sec id="s10" disp-level="1"><title>Funding</title><p>This work has been supported by the UK Engineering and Physical Sciences Research Council (EPSRC) [EP/R022925/2, EP/W004801/1 and EP/X032418/1], and by the Wallenberg AI, Autonomous Systems and Software Program (WASP) funded by the Alice Wallenberg Foundation.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="B1"><label>1.</label><mixed-citation><named-content content-type="citation-string">
+Makridakis S, Petropoulos F, Kang Y. 2023. 
+Large language models: their success and impact. Forecasting
+5, 536–549. ( 10.3390/forecast5030030)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/forecast5030030"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Forecasting&amp;title=Large language models: their success and impact&amp;volume=5&amp;publication_year=2023&amp;pages=536-549&amp;doi=10.3390/forecast5030030&amp;"/></mixed-citation></ref><ref id="B2"><label>2.</label><mixed-citation><named-content content-type="citation-string">
+Heersmink R. 2024. 
+Use of large language models might affect our cognitive skills. Nat. Hum. Behav.
+8, 805–806. ( 10.1038/s41562-024-01859-y)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41562-024-01859-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38519731"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Hum. Behav.&amp;title=Use of large language models might affect our cognitive skills&amp;volume=8&amp;publication_year=2024&amp;pages=805-806&amp;pmid=38519731&amp;doi=10.1038/s41562-024-01859-y&amp;"/></mixed-citation></ref><ref id="B3"><label>3.</label><mixed-citation><named-content content-type="citation-string">
+Foster D. 2023. 
+Generative deep learning: teaching machines to paint, write, compose, and play. Sebastopol, CA: O’Reilly Media, Inc.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Generative deep learning: teaching machines to paint, write, compose, and play&amp;publication_year=2023&amp;"/></mixed-citation></ref><ref id="B4"><label>4.</label><mixed-citation><named-content content-type="citation-string">
+Van Veen D, et al. 2024. 
+Adapted large language models can outperform medical experts in clinical text summarization. Nat. Med.
+30, 1134–1142. ( 10.1038/s41591-024-02855-5)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41591-024-02855-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11479659"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38413730"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Med.&amp;title=Adapted large language models can outperform medical experts in clinical text summarization&amp;volume=30&amp;publication_year=2024&amp;pages=1134-1142&amp;pmid=38413730&amp;doi=10.1038/s41591-024-02855-5&amp;"/></mixed-citation></ref><ref id="B5"><label>5.</label><mixed-citation><named-content content-type="citation-string">
+Liu PJ, Saleh M, Pot E, Goodrich B, Sepassi R, Kaiser L, Shazeer N. 2018. 
+Generating Wikipedia by summarizing long sequences. ArXiv Preprint ( 10.48550/arXiv.1801.10198)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.48550/arXiv.1801.10198"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ArXiv Preprint&amp;title=Generating Wikipedia by summarizing long sequences&amp;publication_year=2018&amp;doi=10.48550/arXiv.1801.10198&amp;"/></mixed-citation></ref><ref id="B6"><label>6.</label><mixed-citation><named-content content-type="citation-string">
+Devlin J, Chang MW, Lee K, Toutanova K. 2018. 
+BERT: pre-training of deep bidirectional transformers for language understanding. ArXiv Computation and Language ( 10.48550/arXiv.1810.04805)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.48550/arXiv.1810.04805"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ArXiv Computation and Language&amp;title=BERT: pre-training of deep bidirectional transformers for language understanding&amp;publication_year=2018&amp;doi=10.48550/arXiv.1810.04805&amp;"/></mixed-citation></ref><ref id="B7"><label>7.</label><mixed-citation><named-content content-type="citation-string">
+Chen M, Tworek J, Jun H, Yuan Q, Pinto H. 2021. 
+Evaluating large language models trained on code. arXiv ( 10.48550/arXiv.2107.03374)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.48550/arXiv.2107.03374"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=arXiv&amp;title=Evaluating large language models trained on code&amp;publication_year=2021&amp;doi=10.48550/arXiv.2107.03374&amp;"/></mixed-citation></ref><ref id="B8"><label>8.</label><mixed-citation><named-content content-type="citation-string">
+Zhang B, Reklos I, Jain N, Peñuela AM, Simperl E. 2023. 
+Using large language models for knowledge engineering (LLMKE): a case study on Wikidata. ArXiv Preprint ( 10.48550/arXiv.2309.08491)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.48550/arXiv.2309.08491"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ArXiv Preprint&amp;title=Using large language models for knowledge engineering (LLMKE): a case study on Wikidata&amp;publication_year=2023&amp;doi=10.48550/arXiv.2309.08491&amp;"/></mixed-citation></ref><ref id="B9"><label>9.</label><mixed-citation><named-content content-type="citation-string">
+Radford A, Wu J, Child R, Luan D, Amodei D, Sutskever I. 2019. 
+Language models are unsupervised multitask learners. Tech. Rep. OpenAI Blog
+1, 9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Tech. Rep. OpenAI Blog&amp;title=Language models are unsupervised multitask learners&amp;volume=1&amp;publication_year=2019&amp;pages=9&amp;"/></mixed-citation></ref><ref id="B10"><label>10.</label><mixed-citation><named-content content-type="citation-string">
+Sourati J, Evans JA. 2023. 
+Accelerating science with human-aware artificial intelligence. Nat. Hum. Behav.
+7, 1682–1696. ( 10.1038/s41562-023-01648-z)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41562-023-01648-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37443269"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Hum. Behav.&amp;title=Accelerating science with human-aware artificial intelligence&amp;volume=7&amp;publication_year=2023&amp;pages=1682-1696&amp;pmid=37443269&amp;doi=10.1038/s41562-023-01648-z&amp;"/></mixed-citation></ref><ref id="B11"><label>11.</label><mixed-citation><named-content content-type="citation-string">
+Zenil H, et al. 2023. 
+The future of fundamental science led by generative closed-loop artificial intelligence. arXiv ( 10.48550/arXiv.2307.07522)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.48550/arXiv.2307.07522"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12932417"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="41755911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=arXiv&amp;title=The future of fundamental science led by generative closed-loop artificial intelligence&amp;publication_year=2023&amp;pmid=41755911&amp;doi=10.48550/arXiv.2307.07522&amp;"/></mixed-citation></ref><ref id="B12"><label>12.</label><mixed-citation><named-content content-type="citation-string">
+Royal Society . 2024. 
+Science in the age of AI: how artificial intelligence is changing the nature and method of scientific research. See
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://royalsociety.org/-/media/policy/projects/science-in-the-age-of-ai/science-in-the-age-of-ai-report.pdf" ext-link-type="uri">https://royalsociety.org/-/media/policy/projects/science-in-the-age-of-ai/science-in-the-age-of-ai-report.pdf</ext-link>.</named-content></mixed-citation></ref><ref id="B13"><label>13.</label><mixed-citation><named-content content-type="citation-string">
+Farquhar S, Kossen J, Kuhn L, Gal Y. 2024. 
+Detecting hallucinations in large language models using semantic entropy. Nature
+630, 625–630. ( 10.1038/s41586-024-07421-0)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-024-07421-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11186750"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38898292"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Detecting hallucinations in large language models using semantic entropy&amp;volume=630&amp;publication_year=2024&amp;pages=625-630&amp;pmid=38898292&amp;doi=10.1038/s41586-024-07421-0&amp;"/></mixed-citation></ref><ref id="B14"><label>14.</label><mixed-citation><named-content content-type="citation-string">
+Lin Z, Guan S, Zhang W, Zhang H, Li Y, Zhang H. 2024. 
+Towards trustworthy LLMs: a review on debiasing and dehallucinating in large language models. Artif. Intell. Rev.
+57, 243. ( 10.1007/s10462-024-10896-y)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s10462-024-10896-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Artif. Intell. Rev.&amp;title=Towards trustworthy LLMs: a review on debiasing and dehallucinating in large language models&amp;volume=57&amp;publication_year=2024&amp;pages=243&amp;doi=10.1007/s10462-024-10896-y&amp;"/></mixed-citation></ref><ref id="B15"><label>15.</label><mixed-citation><named-content content-type="citation-string">
+Joshi N, Saparov A, Wang Y, He H. 2024. 
+LLMs are prone to fallacies in causal inference. In Proc. of the 2024 Conf. on Empirical Methods in Natural Language Processing, Miami, FL, pp. 10553–10569. Stroudsburg, PA: Association for Computational Linguistics. ( 10.18653/v1/2024.emnlp-main.590)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.18653/v1/2024.emnlp-main.590"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="Joshi N, Saparov A, Wang Y, He H. 2024. LLMs are prone to fallacies in causal inference. In Proc. of the 2024 Conf. on Empirical Methods in Natural Language Processing, Miami, FL, pp. 10553–10569. Stroudsburg, PA: Association for Computational Linguistics. ( 10.18653/v1/2024.emnlp-main.590)"/></mixed-citation></ref><ref id="B16"><label>16.</label><mixed-citation><named-content content-type="citation-string">
+Colasacco CJ, Born HL. 2024. 
+A case of artificial intelligence chatbot hallucination. JAMA Otolaryngol. Head Neck Surg.
+150, 457–458. ( 10.1001/jamaoto.2024.0428)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1001/jamaoto.2024.0428"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38635259"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=JAMA Otolaryngol. Head Neck Surg.&amp;title=A case of artificial intelligence chatbot hallucination&amp;volume=150&amp;publication_year=2024&amp;pages=457-458&amp;pmid=38635259&amp;doi=10.1001/jamaoto.2024.0428&amp;"/></mixed-citation></ref><ref id="B17"><label>17.</label><mixed-citation><named-content content-type="citation-string">
+King RD, et al. 2009. 
+The automation of science. Science
+324, 85–89. ( 10.1126/science.1165620)
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1165620"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19342587"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=The automation of science&amp;volume=324&amp;publication_year=2009&amp;pages=85-89&amp;pmid=19342587&amp;doi=10.1126/science.1165620&amp;"/></mixed-citation></ref><ref id="B18"><label>18.</label><mixed-citation><named-content content-type="citation-string">
+Popper K. 1972. 
+The logic of scientific discovery. London, UK: Hutchinson.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=The logic of scientific discovery&amp;publication_year=1972&amp;"/></mixed-citation></ref><ref id="B19"><label>19.</label><mixed-citation><named-content content-type="citation-string">
+Zhang Y, Chen X, Jin B, Wang S, Ji S, Wang W, Han J. 2024. 
+A comprehensive survey of scientific large language models and their applications in scientific discovery. In Proc. of the Conf. on Empirical Methods in Natural Language Processing, pp. 8783–8817. Miami, FL: Association for Computational Linguistics. ( 10.18653/v1/2024.emnlp-main.498)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.18653/v1/2024.emnlp-main.498"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="Zhang Y, Chen X, Jin B, Wang S, Ji S, Wang W, Han J. 2024. A comprehensive survey of scientific large language models and their applications in scientific discovery. In Proc. of the Conf. on Empirical Methods in Natural Language Processing, pp. 8783–8817. Miami, FL: Association for Computational Linguistics. ( 10.18653/v1/2024.emnlp-main.498)"/></mixed-citation></ref><ref id="B20"><label>20.</label><mixed-citation><named-content content-type="citation-string">
+Rehim AA, Zenil H, Orhobor O, Fisher M, Collins RJ, Bourne Eet al. 2025. 
+Supplementary material from: Scientific Hypothesis Generation by Large Language Models: Laboratory Validation in Breast Cancer Treatment. Figshare. ( 10.6084/m9.figshare.c.7837896)</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.6084/m9.figshare.c.7837896"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12134935"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40462712"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adda93_" xml:lang="en" sec-type="data-availability-statement" disp-level="2"><title>Data Availability Statement</title><p>All experimental data are available in the main text or within the electronic supplementary material [<xref rid="B20" ref-type="bibr">20</xref>].</p></sec></sec></body></article>

@@ -3,7 +3,7 @@ title: "Identification of brain-like complex information architectures in embryo
 year: "2025"
 doi: "10.1080/19420889.2025.2568307"
 source_format: "markdown"
-source_path: "levin_archive\papers\2025VarleyIdentificationOfBrainLikeComplexInformationArchitectur.md"
+source_path: "levin_archive/papers/2025VarleyIdentificationOfBrainLikeComplexInformationArchitectur.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Planarian PTEN homologs regulate stem cells and regeneration through TOR
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008OviedoPlanarianPtenHomologsRegulateStemCellsAndRegeneration.md"
+source_path: "levin_archive/papers/2008OviedoPlanarianPtenHomologsRegulateStemCellsAndRegeneration.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -1,16 +1,16 @@
 ---
-title: "Memory via Temporal Delays in weightless Spiking Neural Network , arXiv"
+title: "Memory via Temporal Delays in weightless Spiking Neural Network"
 year: "2022"
 doi: "10.48550/arXiv.2202.07132"
 source_format: "pdf"
-source_path: "levin_archive\papers\2022HazanMemoryViaTemporalDelaysInWeightlessSpikingNeural.pdf"
+source_path: "levin_archive/papers/2022HazanMemoryViaTemporalDelaysInWeightlessSpikingNeural.pdf"
 pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Memory via Temporal Delays in weightless Spiking Neural Network , arXiv
+# Memory via Temporal Delays in weightless Spiking Neural Network
 
 Memory via Temporal Delays in weightless Spiking Neural Network Hananel Hazan1, Simon Caby, Christopher Earl2, Hava Siegelmann2, Michael Levin1
 

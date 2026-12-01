@@ -3,7 +3,7 @@ title: "Inducing Vertebrate Limb Regeneration: A Review of Past Advances and Fut
 year: "2021"
 doi: "10.1101/cshperspect.a040782"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021DavidianInducingVertebrateLimbRegenerationAReviewOfPast.md"
+source_path: "levin_archive/papers/2021DavidianInducingVertebrateLimbRegenerationAReviewOfPast.md"
 quality: "ok"
 quality_reasons: ""
 ---

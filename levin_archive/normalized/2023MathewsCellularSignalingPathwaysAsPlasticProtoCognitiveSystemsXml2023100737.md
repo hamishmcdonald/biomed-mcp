@@ -3,7 +3,7 @@ title: "Cellular signaling pathways as plastic, proto-cognitive systems: Implica
 year: "2023"
 doi: "10.1016/j.patter.2023.100737"
 source_format: "xml"
-source_path: "levin_archive\papers\2023MathewsCellularSignalingPathwaysAsPlasticProtoCognitiveSyste.xml"
+source_path: "levin_archive/papers/2023MathewsCellularSignalingPathwaysAsPlasticProtoCognitiveSyste.xml"
 quality: "ok"
 quality_reasons: ""
 ---

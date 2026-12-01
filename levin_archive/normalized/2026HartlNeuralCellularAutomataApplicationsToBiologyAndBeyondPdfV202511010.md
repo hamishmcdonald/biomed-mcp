@@ -3,7 +3,7 @@ title: "Neural cellular automata: Applications to biology and beyond classical A
 year: "2026"
 doi: "10.1016/j.plrev.2025.11.010"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026HartlNeuralCellularAutomataApplicationsToBiologyAndBeyond.pdf"
+source_path: "levin_archive/papers/2026HartlNeuralCellularAutomataApplicationsToBiologyAndBeyond.pdf"
 pages: 25
 content_suspect: false
 quality: "ok"

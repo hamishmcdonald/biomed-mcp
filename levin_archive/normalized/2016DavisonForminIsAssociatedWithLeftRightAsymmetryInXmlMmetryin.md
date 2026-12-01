@@ -3,7 +3,7 @@ title: "Formin Is Associated with Left-Right Asymmetry in the Pond Snail and the
 year: "2016"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2016DavisonForminIsAssociatedWithLeftRightAsymmetryIn.xml"
+source_path: "levin_archive/papers/2016DavisonForminIsAssociatedWithLeftRightAsymmetryIn.xml"
 quality: "ok"
 quality_reasons: ""
 ---

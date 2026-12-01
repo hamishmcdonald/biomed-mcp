@@ -3,7 +3,7 @@ title: "First Considerations"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownFirstConsiderationsLatex"
+source_path: "levin_archive/papers/0000UnknownFirstConsiderationsLatex"
 quality: "ok"
 quality_reasons: ""
 ---

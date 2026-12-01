@@ -3,7 +3,7 @@ title: "Biology, Buddhism, and AI: Care as the Driver of Intelligence"
 year: "2022"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2022DoctorBiologyBuddhismAndAiCareAsTheDriver.xml"
+source_path: "levin_archive/papers/2022DoctorBiologyBuddhismAndAiCareAsTheDriver.xml"
 quality: "ok"
 quality_reasons: ""
 ---

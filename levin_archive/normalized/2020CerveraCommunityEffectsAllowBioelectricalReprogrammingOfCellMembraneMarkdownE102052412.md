@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2020CerveraCommunityEffectsAllowBioelectrical
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Community effects allow bioelectrical reprogramming of cell membrane potentials in multicellular aggregates: Model simulations
 
 Javier Cervera 1 , Patricio Ramirez 2 , Michael Levin 3 , and Salvador Mafe 1,*

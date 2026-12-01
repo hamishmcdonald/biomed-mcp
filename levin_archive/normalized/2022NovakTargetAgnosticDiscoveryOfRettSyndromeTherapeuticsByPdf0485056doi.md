@@ -3,7 +3,7 @@ title: "Target-agnostic discovery of Rett Syndrome therapeutics by coupling comp
 year: "2022"
 doi: "10.1101/2022.03.20.485056doi"
 source_format: "pdf"
-source_path: "levin_archive\papers\2022NovakTargetAgnosticDiscoveryOfRettSyndromeTherapeuticsBy.pdf"
+source_path: "levin_archive/papers/2022NovakTargetAgnosticDiscoveryOfRettSyndromeTherapeuticsBy.pdf"
 pages: 51
 content_suspect: false
 quality: "ok"

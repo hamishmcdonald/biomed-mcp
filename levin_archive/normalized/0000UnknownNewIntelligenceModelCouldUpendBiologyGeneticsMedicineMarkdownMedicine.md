@@ -3,7 +3,7 @@ title: "New intelligence model could upend biology, genetics, medicine and AI"
 year: ""
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\0000UnknownNewIntelligenceModelCouldUpendBiologyGeneticsMedicine.md"
+source_path: "levin_archive/papers/0000UnknownNewIntelligenceModelCouldUpendBiologyGeneticsMedicine.md"
 quality: "ok"
 quality_reasons: ""
 ---

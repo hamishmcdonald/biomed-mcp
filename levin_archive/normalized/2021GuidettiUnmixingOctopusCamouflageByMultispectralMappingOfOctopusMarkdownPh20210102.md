@@ -3,7 +3,7 @@ title: "Unmixing octopus camouflage by multispectral mapping of Octopus bimaculo
 year: "2021"
 doi: "10.1515/nanoph-2021-0102/"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021GuidettiUnmixingOctopusCamouflageByMultispectralMappingOfOcto.md"
+source_path: "levin_archive/papers/2021GuidettiUnmixingOctopusCamouflageByMultispectralMappingOfOcto.md"
 quality: "ok"
 quality_reasons: ""
 ---

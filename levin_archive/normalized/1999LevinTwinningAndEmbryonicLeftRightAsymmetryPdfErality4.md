@@ -3,7 +3,7 @@ title: "Twinning and embryonic left-right asymmetry"
 year: "1999"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1999LevinTwinningAndEmbryonicLeftRightAsymmetryLaterality4.pdf"
+source_path: "levin_archive/papers/1999LevinTwinningAndEmbryonicLeftRightAsymmetryLaterality4.pdf"
 pages: 18
 content_suspect: false
 quality: "ok"

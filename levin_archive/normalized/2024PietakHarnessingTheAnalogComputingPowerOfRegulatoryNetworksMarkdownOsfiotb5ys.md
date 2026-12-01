@@ -3,7 +3,7 @@ title: "Harnessing the analog computing power of regulatory networks with the Re
 year: "2024"
 doi: "10.31219/osf.io/tb5ys"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024PietakHarnessingTheAnalogComputingPowerOfRegulatoryNetworks.md"
+source_path: "levin_archive/papers/2024PietakHarnessingTheAnalogComputingPowerOfRegulatoryNetworks.md"
 quality: "ok"
 quality_reasons: ""
 ---

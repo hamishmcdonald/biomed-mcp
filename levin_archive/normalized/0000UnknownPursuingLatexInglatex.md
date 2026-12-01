@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\0000UnknownPursuingLatex"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # pursuing
 
 Comments on Thomason's paper on closed model structure on

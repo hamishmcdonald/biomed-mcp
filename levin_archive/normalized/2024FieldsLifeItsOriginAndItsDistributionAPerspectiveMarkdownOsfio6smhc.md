@@ -3,7 +3,7 @@ title: "Life, its origin, and its distribution: a perspective from the Conway-Ko
 year: "2024"
 doi: "10.31234/osf.io/6smhc"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024FieldsLifeItsOriginAndItsDistributionAPerspective.md"
+source_path: "levin_archive/papers/2024FieldsLifeItsOriginAndItsDistributionAPerspective.md"
 quality: "ok"
 quality_reasons: ""
 ---

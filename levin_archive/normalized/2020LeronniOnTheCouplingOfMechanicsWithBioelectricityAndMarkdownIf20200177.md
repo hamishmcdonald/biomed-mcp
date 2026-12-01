@@ -3,7 +3,7 @@ title: "On the coupling of mechanics with bioelectricity and its role in morphog
 year: "2020"
 doi: "10.1098/rsif.2020.0177"
 source_format: "markdown"
-source_path: "levin_archive\papers\2020LeronniOnTheCouplingOfMechanicsWithBioelectricityAnd.md"
+source_path: "levin_archive/papers/2020LeronniOnTheCouplingOfMechanicsWithBioelectricityAnd.md"
 quality: "ok"
 quality_reasons: ""
 ---

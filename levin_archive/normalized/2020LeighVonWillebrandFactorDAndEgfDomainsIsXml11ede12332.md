@@ -3,10 +3,11 @@ title: "von Willebrand factor D and EGF domains is an evolutionarily conserved a
 year: "2020"
 doi: "10.1111/ede.12332"
 source_format: "xml"
-source_path: "levin_archive\papers\2020LeighVonWillebrandFactorDAndEgfDomainsIs.xml"
+source_path: "levin_archive/papers/2020LeighVonWillebrandFactorDAndEgfDomainsIs.xml"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # von Willebrand factor D and EGF domains is an evolutionarily conserved and required feature of blastemas capable of multitissue appendage regeneration
 
 ## Abstract
@@ -72,7 +73,7 @@ Definitions for limbs after regeneration. Normal: All digits and carpals present
 
 ## Ortholog analysis
 
-The following proteomes were hiostoma floridae*, accessed May 27, 2019), chick (*Gallus gallus*, accessed August 27, 2019), sea squirt (*Ciona intestinalis*, accessed August 27, 2019), lamprey (*Petromyzon marinus*, accessed August 27, 2019), green anole (*Anolis carolinensis*, August 27, 2019), frog (*X. laevis*, UP000186698, accessed July 11, 2019), and frog (*Xenopus tropicalis*, UP000008143, accessed July 11, 2019). The South American lungfish transcriptome was can be found here: https://www.ncbi.nlm.nih.gov/bioproject/480698 and converted with TransDecoder as referenced above. The axolotl (*Ambystoma mexicanum*) predicted proteome was obtained from https://data.broadinstitute.org/Trinity/SalamanderWeb/Axolotl.Trinity.CellReports2017.transdecoder.pep.gz (Bryant et al., {{cite key="ede12332-bib-0006" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="ede12332-bib-0006"}}). Cloning of axolotl *vwde* revealed a sequencing error in the axolotl transcriptome which eliminated the first ~500 bp of the sequence. We manually changed the axolotl proteome to include this corrected version of *vwde* (Supporting Information File 1).
+The following proteomes were downloaded from uniprot.org, human (*Homo sapiens*, UP000005640, accessed May 18, 2019), zebrafish (*Danio rerio*, UP000000437, accessed May 18, 2019), mouse (*Mus musculus*, accessed May 18, 2019), amphioxus (*Branchiostoma floridae*, accessed May 27, 2019), chick (*Gallus gallus*, accessed August 27, 2019), sea squirt (*Ciona intestinalis*, accessed August 27, 2019), lamprey (*Petromyzon marinus*, accessed August 27, 2019), green anole (*Anolis carolinensis*, August 27, 2019), frog (*X. laevis*, UP000186698, accessed July 11, 2019), and frog (*Xenopus tropicalis*, UP000008143, accessed July 11, 2019). The South American lungfish transcriptome was downloaded from https://www.ncbi.nlm.nih.gov/Traces/wgs/?val=GEHZ01 and converted to a putative reference protein using TransDecoder (version 5.3.0) like so: “TransDecoder.LongOrfs ‐t.” The *Polpyterus* transcriptome can be found here: https://www.ncbi.nlm.nih.gov/bioproject/480698 and converted with TransDecoder as referenced above. The axolotl (*Ambystoma mexicanum*) predicted proteome was obtained from https://data.broadinstitute.org/Trinity/SalamanderWeb/Axolotl.Trinity.CellReports2017.transdecoder.pep.gz (Bryant et al., {{cite key="ede12332-bib-0006" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="ede12332-bib-0006"}}). Cloning of axolotl *vwde* revealed a sequencing error in the axolotl transcriptome which eliminated the first ~500 bp of the sequence. We manually changed the axolotl proteome to include this corrected version of *vwde* (Supporting Information File 1).
 
 To predict orthologs, we used OrthoFinder2.0 (version 2.3.3; Emms & Kelly, {{cite key="ede12332-bib-0014" doi="10.1186/s13059-019-1832-y" pmid="31727128" text="ede12332-bib-0014"}}). Orthofinder was implemented as follows:
 
@@ -128,6 +129,18 @@ N. D. L.: Wrote the paper, initiation/conception, animal experiments/in situ, or
 
 ## Supporting information
 
+Supporting information
+
+Click here for additional data file.
+
+Supporting information
+
+Click here for additional data file.
+
+Supporting information
+
+Click here for additional data file.
+
 ## ACKNOWLEDGMENTS
 
 This study was supported by the Eunice Kennedy Shriver National Institute of Child and Human Development (R03HD083434 and R01HD095494 to Jessica L. Whited) and the Office of the Director (DP2HD087953 to Jessica L. Whited) of the National Institutes of Health. Nicholas D. Leigh was supported by Award Number F32HD092120 from the Eunice Kennedy Shriver National Institute of Child and Human Development of the National Institutes of Health. This study was supported by the Allen Discovery Center program through The Paul G. Allen Frontiers Group (12171 to Michael Levin). Portions of this study were conducted on the O2 High Performance Compute Cluster, supported by the Research Computing Group, at Harvard Medical School. See http://rc.hms.harvard.edu for more information. Support for work on lungfish and *Polypterus* was provided by CNPq Universal Program (Grant 403248/2016‐7) and CAPES/DAAD PROBRAL (Grant 88881.198758/2018‐01) to Igor Schneider, and a postdoctoral fellowship from CNPq to Aline C. Dragalzew. We thank William Ye, Adam Gramy, Sarah Lemire, and Bonney Couper‐Kiablick for expert animal care and other members of the Whited lab for feedback and discussions. We also thank Dr. Mansi Srivastava and Dr. Ryan Walker for their insights on orthology and protein structure, Dr. Jenny Lanni for insightful input, and Dr. James Monaghan and Timothy Duerr for sharing information on whole mount in situ protocols.
@@ -136,77 +149,838 @@ Leigh ND, Sessa S, Dragalzew AC, et al. von Willebrand factor D and EGF domains 
 
 ## REFERENCES
 
-- Aztekin, C. , Hiscock, T. W. , Marioni, J. C. , Gurdon, J. B. , Simons, B. D. , & Jullien, J. (2019). Identification of a regeneration‐organizing cell in the xenopus tail.
-- Science, 364(6441), 653–658.Beck, C. W. , Christen, B. , & Slack, J. M. W. (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Developmental Cell, 5(3), 429–439.Boilly, B. , & Albert, P. (1990). In vitro control of blastema cell proliferation by extracts from epidermal cap and mesenchyme of regenerating limbs of axolotls. Roux's Archives of Developmental Biology, 198(8), 443–447.Brennan, P. (2018). drawProteins: A Bioconductor/R package for reproducible and programmatic generation of protein schematics. F1000Research, 7(July), 1105.Brockes, J. P. , & Kintner, C. R. (1986). Glial growth factor and nerve‐dependent proliferation in the regeneration blastema of urodele amphibians.
-- Cell, 45(2), 301–306.Bryant, D. M. , Johnson, K. , DiTommaso, T. , Tickle, T. , Couger, M. B. , Payzin‐Dogru, D. , … Lee, J. L. (2017). A tissue‐mapped axolotl de novo transcriptome enables identification of limb regeneration factors. Cell Reports, 18(3), 762–776.Calve, S. , Odelberg, S. J. , & Simon, H. G. (2010). A transitional extracellular matrix instructs cell behavior during muscle regeneration. Developmental Biology, 344(1), 259–271.Chiang, C. , Litingtung, Y. , Lee, E. , Youngt, K. E. , Cordent, J. L. , Westphal, H. , & Beachyt, P. A. (1996). Cyclopia and defective axial patterning in mice lacking sonic hedgehog gene function.
-- Nature, 383(6599), 407–413.Choi, H. M. T. , Calvert, C. R. , Husain, N. , Huss, D. , Barsi, J. C. , Deverman, B. E. , … Hunter, N. A. (2016). Mapping a multiplexed zoo of mRNA expression.
-- Development, 143(19), 3632–3637.Choi, H. M. T. , Schwarzkopf, M. , Fornace, M. E. , Acharya, A. , Artavanis, G. , Stegmaier, J. , … Pierce, N. A. (2018). Third‐generation in situ hybridization chain reaction: Multiplexed, quantitative, sensitive, versatile, robust.
-- Development, 145(12), dev165753. 10.1242/dev.165753Darnet, S. , Dragalzew, A. C. , Amaral, D. B. , Sousa, J. F. , Thompson, A. W. , Cass, A. N. , … Lorena, I. (2019). Deep evolutionary origin of limb and fin regeneration. Proceedings of the National Academy of Sciences of the United States of America, 116(30), 15106–15115.Debeer, P. , Schoenmakers, E. F. P. M. , Twal, W. O. , Argraves, W. S. , De Smet, L. , Fryns, J. P. , & Van De Ven, W. J. M. (2002). The fibulin‐1 gene (FBLN1) is disrupted in a t(12;22) associated with a complex type of synpolydactyly. Journal of Medical Genetics, 39(2), 98–104.Dent, J. N. (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. Journal of Morphology, 110(1), 61–77.Emms, D. M. , & Kelly, S. (2019). OrthoFinder: Phylogenetic orthology inference for comparative genomics. Genome Biology, 20(238), 10.1186/s13059-019-1832-yEndo, T. , Bryant, S. V. , & Gardiner, D. M. (2004). A stepwise model system for limb regeneration. Developmental Biology, 270(1), 135–145.Farkas, J. E. , Freitas, P. D. , Bryant, D. M. , Whited, J. L. , & Monaghan, J. R. (2016). Neuregulin‐1 signaling is essential for nerve‐dependent axolotl limb regeneration.
-- Development, 143(15), 2724–2731.Fresco, V. M. , Kern, C. B. , Mohammadi, M. , & Twal, W. O. (2016). Fibulin‐1 binds to fibroblast growth factor 8 with high affinity: Effects on embryo survival. The Journal of Biological Chemistry, 291(36), 18730–18739.Fröbisch, N. B. , Bickelmann, C. , Olori, J. C. , & Witzmann, F. (2015). Deep‐time evolution of regeneration and preaxial polarity in tetrapod limb development.
-- Nature, 527(7577), 231–234.Fröbisch, N. B. , Constanze, B. , & Florian, W. (2014). Early evolution of limb regeneration in tetrapods: Evidence from a 300‐million‐year‐old amphibian. Proceedings of the Royal Society B: Biological Sciences, 281(1794):20141550.Gerber, T. , Murawala, P. , Knapp, D. , Masselink, W. , Schuez, M. , Hermann, S. , … Gac‐Santel, B. (2018). Single‐cell analysis uncovers convergence of cell identities during axolotl limb regeneration.
-- Science, 362(6413), eaaq0681. 10.1126/science.aaq0681Godwin, J. W. , Pinto, A. R. , & Rosenthal, N. A. (2017). Chasing the recipe for a pro‐regenerative immune system. Seminars in Cell and Developmental Biology, 61(January), 71–79.Hirose, K. , Payumo, A. Y. , Cutie, S. , Hoang, A. , Zhang, H. , Guyot, R. , … Lunn, G. N. (2019). Evidence for hormonal control of heart regenerative capacity during endothermy acquisition.
-- Science, 364(6436), 184–188.Hunter, S. , Apweiler, R. , Attwood, T. K. , Bairoch, A. , Bateman, A. , Binns, D. , … Bork, C. (2009). InterPro: The integrative protein signature database. Nucleic Acids Research, 37(Database issue), D211–D215.Huson, D. H. , & Scornavacca, C. (2012). Dendroscope 3: An interactive tool for rooted phylogenetic trees and networks. Systematic Biology, 61(6), 1061–1067.Johnson, K. , Bateman, J. , DiTommaso, T. , Wong, A. Y. , & Whited, J. L. (2017). Systemic cell cycle activation is induced following complex tissue injury in axolotl. Developmental Biology, 433, 461–472. 10.1016/j.ydbio.2017.07.010Knapp, D. , Schulz, H. , Rascon, C. A. , Volkmer, M. , Scholz, J. , Nacu, E. , … Le, E. M. (2013). Comparative transcriptional profiling of the axolotl limb identifies a tripartite regeneration‐specific gene program. PLOS One, 8(5):e61352.Korotkova, D. D. , Lyubetsky, V. A. , Ivanova, A. S. , Rubanov, L. I. , Seliverstov, A. V. , Zverkov, O. A. , … Martynova, A. G. (2019). Bioinformatics screening of genes specific for well‐regenerating vertebrates reveals c‐answer, a regulator of brain development and regeneration. Cell Reports, 29(4), 1027–1040.e6.Leigh, N. D. , Dunlap, G. S. , Johnson, K. , Mariano, R. , Oshiro, R. , Wong, A. Y. , … Bryant, J. L. (2018). Transcriptomic landscape of the blastema niche in regenerating adult axolotl limbs at single‐cell resolution. Nature Communications, 9(1), 5153.Livak, K. J. , & Schmittgen, T. D. (2001). Analysis of relative gene expression data using real‐time quantitative pcr and the 2(‐delta delta C(T)) method.
-- Methods, 25(4), 402–408.MacArthur, D. G. , Balasubramanian, S. , Frankish, A. , Huang, N. , Morris, J. , Walter, K. , … Jostins, C. (2012). A systematic survey of loss‐of‐function variants in human protein‐coding genes.
-- Science, 335(6070), 823–828.Mariani, F. V. , Ahn, C. P. , & Martin, G. R. (2008). Genetic evidence that FGFs have an instructive role in limb proximal‐distal patterning.
-- Nature, 453(7193), 401–405.Matsuda, T. , & Cepko, C. L. (2004). Electroporation and RNA interference in the rodent retina in vivo and in vitro. Proceedings of the National Academy of Sciences of the United States of America, 101(1), 16–22.Mescher, A. L. , & Tassava, R. A. (1975). Denervation effects on DNA replication and mitosis during the initiation of limb regeneration in adult newts. Developmental Biology, 44(1), 187–197.Monaghan, J. R. , Athippozhy, A. , Seifert, A. W. , Putta, S. , Stromberg, A. J. , Maden, M. , … Voss, S. R. (2012). Gene expression patterns specific to the regenerating limb of the Mexican axolotl. Biology Open, 1(10), 937–948.Monaghan, J. R. , Epp, L. G. , Putta, S. , Page, R. B. , Walker, J. A. , Beachy, C. K. , … Zhu, S. R. (2009). Microarray and cDNA sequence analysis of transcription during nerve‐dependent limb regeneration. BMC Biology, 7, 1.Nacu, E. , Gromberg, E. , Oliveira, C. R. , Drechsel, D. , & Tanaka, E. M. (2016). FGF8 and SHH substitute for anterior‐posterior tissue interactions to induce limb regeneration.
-- Nature, 533(7603), 407–410.Nogueira, A. F. , Costa, C. M. , Lorena, J. , Moreira, R. N. , Frota‐Lima, G. N. , Furtado, C. , … Schneider, I. (2016). Tetrapod limb and sarcopterygian fin regeneration share a core genetic programme. Nature Communications, 7, 13364.Purushothaman, S. , Elewa, A. , & Seifert, A. W. (2019). Fgf‐signaling is compartmentalized within the mesenchyme and controls proliferation during salamander limb development. eLife, 8(e48507), 10.7554/eLife.48507Shubin, N. , Tabin, C. , & Carroll, S. (1997).
-- Fossils, genes and the evolution of animal limbs.
-- Nature, 388(6643), 639–648.Singh, A. B. , & Harris, R. C. (2005).
-- Autocrine, paracrine and juxtacrine signaling by EGFR ligands. Cellular Signalling, 17(10), 1183–1193.Early development of Xenopus Laevis by Hazel L Sive, Robert M Grainger | Waterstoneshttps://www.waterstones.com/book/early‐development‐of‐xenopus‐laevis/hazel‐l‐sive//9780879699420Stewart, R. , Rascón, C. A. , Tian, S. , Nie, J. , Barry, C. , Chu, L. F. , … Ardalani, C. N. (2013). Comparative RNA‐Seq analysis in the unsequenced axolotl: The oncogene burst highlights early gene expression in the blastema. PLOS Computational Biology, 9(3):e1002936.Sugiura, T. , Wang, H. , Barsacchi, R. , Simon, A. , & Tanaka, E. M. (2016). MARCKS‐like protein is an initiating molecule in axolotl appendage regeneration.
-- Nature, 531(7593), 237–240.UniProt Consortium . (2019). UniProt: A worldwide hub of protein knowledge. Nucleic Acids Research, 47(D1), D506–D515.Voss, S. R. , Palumbo, A. , Nagarajan, R. , Gardiner, D. M. , Muneoka, K. , Stromberg, A. J. , & Athippozhy, A. T. (2015). Gene Expression during the first 28 days of axolotl limb regeneration I: Experimental design and global analysis of gene expression.
-- Regeneration, 2(3), 120–136.Wang, L. , Marchionni, M. A. , & Tassava, R. A. (2000). Cloning and neuronal expression of a type III newt neuregulin and rescue of denervated, nerve‐dependent newt limb blastemas by rhGGF2. Journal of Neurobiology, 43(2), 150–158.Whited, J. L. , Lehoczky, J. A. , & Tabin, C. J. (2012). Inducible genetic system for the axolotl. Proceedings of the National Academy of Sciences of the United States of America, 109(34), 13662–13667.Wu, C. H. , Tsai, M. H. , Ho, C. C. , Chen, C. Y. , & Lee, H. S. (2013). De novo transcriptome sequencing of axolotl blastema for identification of differentially expressed genes during limb regeneration. BMC Genomics, 14, 434.
+Aztekin, C.
+, 
+Hiscock, T. W.
+, 
+Marioni, J. C.
+, 
+Gurdon, J. B.
+, 
+Simons, B. D.
+, & 
+Jullien, J.
+ (2019). Identification of a regeneration‐organizing cell in the xenopus tail. Science, 364(6441), 653–658.Beck, C. W.
+, 
+Christen, B.
+, & 
+Slack, J. M. W.
+ (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Developmental Cell, 5(3), 429–439.Boilly, B.
+, & 
+Albert, P.
+ (1990). In vitro control of blastema cell proliferation by extracts from epidermal cap and mesenchyme of regenerating limbs of axolotls. Roux's Archives of Developmental Biology, 198(8), 443–447.Brennan, P.
+ (2018). drawProteins: A Bioconductor/R package for reproducible and programmatic generation of protein schematics. F1000Research, 7(July), 1105.Brockes, J. P.
+, & 
+Kintner, C. R.
+ (1986). Glial growth factor and nerve‐dependent proliferation in the regeneration blastema of urodele amphibians. Cell, 45(2), 301–306.Bryant, D. M.
+, 
+Johnson, K.
+, 
+DiTommaso, T.
+, 
+Tickle, T.
+, 
+Couger, M. B.
+, 
+Payzin‐Dogru, D.
+, … 
+Lee, J. L.
+ (2017). A tissue‐mapped axolotl de novo transcriptome enables identification of limb regeneration factors. Cell Reports, 18(3), 762–776.Calve, S.
+, 
+Odelberg, S. J.
+, & 
+Simon, H. G.
+ (2010). A transitional extracellular matrix instructs cell behavior during muscle regeneration. Developmental Biology, 344(1), 259–271.Chiang, C.
+, 
+Litingtung, Y.
+, 
+Lee, E.
+, 
+Youngt, K. E.
+, 
+Cordent, J. L.
+, 
+Westphal, H.
+, & 
+Beachyt, P. A.
+ (1996). Cyclopia and defective axial patterning in mice lacking sonic hedgehog gene function. Nature, 383(6599), 407–413.Choi, H. M. T.
+, 
+Calvert, C. R.
+, 
+Husain, N.
+, 
+Huss, D.
+, 
+Barsi, J. C.
+, 
+Deverman, B. E.
+, … 
+Hunter, N. A.
+ (2016). Mapping a multiplexed zoo of mRNA expression. Development, 143(19), 3632–3637.Choi, H. M. T.
+, 
+Schwarzkopf, M.
+, 
+Fornace, M. E.
+, 
+Acharya, A.
+, 
+Artavanis, G.
+, 
+Stegmaier, J.
+, … 
+Pierce, N. A.
+ (2018). Third‐generation in situ hybridization chain reaction: Multiplexed, quantitative, sensitive, versatile, robust. Development, 145(12), dev165753. 10.1242/dev.165753Darnet, S.
+, 
+Dragalzew, A. C.
+, 
+Amaral, D. B.
+, 
+Sousa, J. F.
+, 
+Thompson, A. W.
+, 
+Cass, A. N.
+, … 
+Lorena, I.
+ (2019). Deep evolutionary origin of limb and fin regeneration. Proceedings of the National Academy of Sciences of the United States of America, 116(30), 15106–15115.Debeer, P.
+, 
+Schoenmakers, E. F. P. M.
+, 
+Twal, W. O.
+, 
+Argraves, W. S.
+, 
+De Smet, L.
+, 
+Fryns, J. P.
+, & 
+Van De Ven, W. J. M.
+ (2002). The fibulin‐1 gene (FBLN1) is disrupted in a t(12;22) associated with a complex type of synpolydactyly. Journal of Medical Genetics, 39(2), 98–104.Dent, J. N.
+ (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. Journal of Morphology, 110(1), 61–77.Emms, D. M.
+, & 
+Kelly, S.
+ (2019). OrthoFinder: Phylogenetic orthology inference for comparative genomics. Genome Biology, 20(238), 10.1186/s13059-019-1832-yEndo, T.
+, 
+Bryant, S. V.
+, & 
+Gardiner, D. M.
+ (2004). A stepwise model system for limb regeneration. Developmental Biology, 270(1), 135–145.Farkas, J. E.
+, 
+Freitas, P. D.
+, 
+Bryant, D. M.
+, 
+Whited, J. L.
+, & 
+Monaghan, J. R.
+ (2016). Neuregulin‐1 signaling is essential for nerve‐dependent axolotl limb regeneration. Development, 143(15), 2724–2731.Fresco, V. M.
+, 
+Kern, C. B.
+, 
+Mohammadi, M.
+, & 
+Twal, W. O.
+ (2016). Fibulin‐1 binds to fibroblast growth factor 8 with high affinity: Effects on embryo survival. The Journal of Biological Chemistry, 291(36), 18730–18739.Fröbisch, N. B.
+, 
+Bickelmann, C.
+, 
+Olori, J. C.
+, & 
+Witzmann, F.
+ (2015). Deep‐time evolution of regeneration and preaxial polarity in tetrapod limb development. Nature, 527(7577), 231–234.Fröbisch, N. B.
+, 
+Constanze, B.
+, & 
+Florian, W.
+ (2014). Early evolution of limb regeneration in tetrapods: Evidence from a 300‐million‐year‐old amphibian. Proceedings of the Royal Society B: Biological Sciences, 281(1794):20141550.Gerber, T.
+, 
+Murawala, P.
+, 
+Knapp, D.
+, 
+Masselink, W.
+, 
+Schuez, M.
+, 
+Hermann, S.
+, … 
+Gac‐Santel, B.
+ (2018). Single‐cell analysis uncovers convergence of cell identities during axolotl limb regeneration. Science, 362(6413), eaaq0681. 10.1126/science.aaq0681Godwin, J. W.
+, 
+Pinto, A. R.
+, & 
+Rosenthal, N. A.
+ (2017). Chasing the recipe for a pro‐regenerative immune system. Seminars in Cell and Developmental Biology, 61(January), 71–79.Hirose, K.
+, 
+Payumo, A. Y.
+, 
+Cutie, S.
+, 
+Hoang, A.
+, 
+Zhang, H.
+, 
+Guyot, R.
+, … 
+Lunn, G. N.
+ (2019). Evidence for hormonal control of heart regenerative capacity during endothermy acquisition. Science, 364(6436), 184–188.Hunter, S.
+, 
+Apweiler, R.
+, 
+Attwood, T. K.
+, 
+Bairoch, A.
+, 
+Bateman, A.
+, 
+Binns, D.
+, … 
+Bork, C.
+ (2009). InterPro: The integrative protein signature database. Nucleic Acids Research, 37(Database issue), D211–D215.Huson, D. H.
+, & 
+Scornavacca, C.
+ (2012). Dendroscope 3: An interactive tool for rooted phylogenetic trees and networks. Systematic Biology, 61(6), 1061–1067.Johnson, K.
+, 
+Bateman, J.
+, 
+DiTommaso, T.
+, 
+Wong, A. Y.
+, & 
+Whited, J. L.
+ (2017). Systemic cell cycle activation is induced following complex tissue injury in axolotl. Developmental Biology, 433, 461–472. 10.1016/j.ydbio.2017.07.010Knapp, D.
+, 
+Schulz, H.
+, 
+Rascon, C. A.
+, 
+Volkmer, M.
+, 
+Scholz, J.
+, 
+Nacu, E.
+, … 
+Le, E. M.
+ (2013). Comparative transcriptional profiling of the axolotl limb identifies a tripartite regeneration‐specific gene program. PLOS One, 8(5):e61352.Korotkova, D. D.
+, 
+Lyubetsky, V. A.
+, 
+Ivanova, A. S.
+, 
+Rubanov, L. I.
+, 
+Seliverstov, A. V.
+, 
+Zverkov, O. A.
+, … 
+Martynova, A. G.
+ (2019). Bioinformatics screening of genes specific for well‐regenerating vertebrates reveals c‐answer, a regulator of brain development and regeneration. Cell Reports, 29(4), 1027–1040.e6.Leigh, N. D.
+, 
+Dunlap, G. S.
+, 
+Johnson, K.
+, 
+Mariano, R.
+, 
+Oshiro, R.
+, 
+Wong, A. Y.
+, … 
+Bryant, J. L.
+ (2018). Transcriptomic landscape of the blastema niche in regenerating adult axolotl limbs at single‐cell resolution. Nature Communications, 9(1), 5153.Livak, K. J.
+, & 
+Schmittgen, T. D.
+ (2001). Analysis of relative gene expression data using real‐time quantitative pcr and the 2(‐delta delta C(T)) method. Methods, 25(4), 402–408.MacArthur, D. G.
+, 
+Balasubramanian, S.
+, 
+Frankish, A.
+, 
+Huang, N.
+, 
+Morris, J.
+, 
+Walter, K.
+, … 
+Jostins, C.
+ (2012). A systematic survey of loss‐of‐function variants in human protein‐coding genes. Science, 335(6070), 823–828.Mariani, F. V.
+, 
+Ahn, C. P.
+, & 
+Martin, G. R.
+ (2008). Genetic evidence that FGFs have an instructive role in limb proximal‐distal patterning. Nature, 453(7193), 401–405.Matsuda, T.
+, & 
+Cepko, C. L.
+ (2004). Electroporation and RNA interference in the rodent retina in vivo and in vitro. Proceedings of the National Academy of Sciences of the United States of America, 101(1), 16–22.Mescher, A. L.
+, & 
+Tassava, R. A.
+ (1975). Denervation effects on DNA replication and mitosis during the initiation of limb regeneration in adult newts. Developmental Biology, 44(1), 187–197.Monaghan, J. R.
+, 
+Athippozhy, A.
+, 
+Seifert, A. W.
+, 
+Putta, S.
+, 
+Stromberg, A. J.
+, 
+Maden, M.
+, … 
+Voss, S. R.
+ (2012). Gene expression patterns specific to the regenerating limb of the Mexican axolotl. Biology Open, 1(10), 937–948.Monaghan, J. R.
+, 
+Epp, L. G.
+, 
+Putta, S.
+, 
+Page, R. B.
+, 
+Walker, J. A.
+, 
+Beachy, C. K.
+, … 
+Zhu, S. R.
+ (2009). Microarray and cDNA sequence analysis of transcription during nerve‐dependent limb regeneration. BMC Biology, 7, 1.Nacu, E.
+, 
+Gromberg, E.
+, 
+Oliveira, C. R.
+, 
+Drechsel, D.
+, & 
+Tanaka, E. M.
+ (2016). FGF8 and SHH substitute for anterior‐posterior tissue interactions to induce limb regeneration. Nature, 533(7603), 407–410.Nogueira, A. F.
+, 
+Costa, C. M.
+, 
+Lorena, J.
+, 
+Moreira, R. N.
+, 
+Frota‐Lima, G. N.
+, 
+Furtado, C.
+, … 
+Schneider, I.
+ (2016). Tetrapod limb and sarcopterygian fin regeneration share a core genetic programme. Nature Communications, 7, 13364.Purushothaman, S.
+, 
+Elewa, A.
+, & 
+Seifert, A. W.
+ (2019). Fgf‐signaling is compartmentalized within the mesenchyme and controls proliferation during salamander limb development. eLife, 8(e48507), 10.7554/eLife.48507Shubin, N.
+, 
+Tabin, C.
+, & 
+Carroll, S.
+ (1997). Fossils, genes and the evolution of animal limbs. Nature, 388(6643), 639–648.Singh, A. B.
+, & 
+Harris, R. C.
+ (2005). Autocrine, paracrine and juxtacrine signaling by EGFR ligands. Cellular Signalling, 17(10), 1183–1193.Early development of Xenopus Laevis by Hazel L Sive, Robert M Grainger | Waterstoneshttps://www.waterstones.com/book/early‐development‐of‐xenopus‐laevis/hazel‐l‐sive//9780879699420Stewart, R.
+, 
+Rascón, C. A.
+, 
+Tian, S.
+, 
+Nie, J.
+, 
+Barry, C.
+, 
+Chu, L. F.
+, … 
+Ardalani, C. N.
+ (2013). Comparative RNA‐Seq analysis in the unsequenced axolotl: The oncogene burst highlights early gene expression in the blastema. PLOS Computational Biology, 9(3):e1002936.Sugiura, T.
+, 
+Wang, H.
+, 
+Barsacchi, R.
+, 
+Simon, A.
+, & 
+Tanaka, E. M.
+ (2016). MARCKS‐like protein is an initiating molecule in axolotl appendage regeneration. Nature, 531(7593), 237–240.UniProt Consortium
+. (2019). UniProt: A worldwide hub of protein knowledge. Nucleic Acids Research, 47(D1), D506–D515.Voss, S. R.
+, 
+Palumbo, A.
+, 
+Nagarajan, R.
+, 
+Gardiner, D. M.
+, 
+Muneoka, K.
+, 
+Stromberg, A. J.
+, & 
+Athippozhy, A. T.
+ (2015). Gene Expression during the first 28 days of axolotl limb regeneration I: Experimental design and global analysis of gene expression. Regeneration, 2(3), 120–136.Wang, L.
+, 
+Marchionni, M. A.
+, & 
+Tassava, R. A.
+ (2000). Cloning and neuronal expression of a type III newt neuregulin and rescue of denervated, nerve‐dependent newt limb blastemas by rhGGF2. Journal of Neurobiology, 43(2), 150–158.Whited, J. L.
+, 
+Lehoczky, J. A.
+, & 
+Tabin, C. J.
+ (2012). Inducible genetic system for the axolotl. Proceedings of the National Academy of Sciences of the United States of America, 109(34), 13662–13667.Wu, C. H.
+, 
+Tsai, M. H.
+, 
+Ho, C. C.
+, 
+Chen, C. Y.
+, & 
+Lee, H. S.
+ (2013). De novo transcriptome sequencing of axolotl blastema for identification of differentially expressed genes during limb regeneration. BMC Genomics, 14, 434.
 
 ## Associated Data
 
 ## Supplementary Materials
 
+Supporting information
+
+Click here for additional data file.
+
+Supporting information
+
+Click here for additional data file.
+
+Supporting information
+
+Click here for additional data file.
+
 ## Bibliography
 
-- {{cite key="ede12332-bib-0011" doi="10.1073/pnas.1900475116" pmid="31270239" text="ede12332-bib-0011"}}
-- {{cite key="ede12332-bib-0018" doi="10.1038/nature15397" pmid="26503047" text="ede12332-bib-0018"}}
-- {{cite key="ede12332-bib-0019" doi="10.1098/rspb.2014.1550" pmid="25253458" text="ede12332-bib-0019"}}
-- {{cite key="ede12332-bib-0037" doi="10.1038/ncomms13364" pmid="27804976" text="ede12332-bib-0037"}}
-- {{cite key="ede12332-bib-0006" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="ede12332-bib-0006"}}
-- {{cite key="ede12332-bib-0020" doi="10.1126/science.aaq0681" pmid="30262634" text="ede12332-bib-0020"}}
-- {{cite key="ede12332-bib-0026" doi="10.1371/journal.pone.0061352" pmid="23658691" text="ede12332-bib-0026"}}
-- {{cite key="ede12332-bib-0028" doi="10.1038/s41467-018-07604-0" pmid="30514844" text="ede12332-bib-0028"}}
-- {{cite key="ede12332-bib-0034" doi="10.1242/bio.20121594" pmid="23213371" text="ede12332-bib-0034"}}
-- {{cite key="ede12332-bib-0035" doi="10.1186/1741-7007-7-1" pmid="19144100" text="ede12332-bib-0035"}}
-- {{cite key="ede12332-bib-0042" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="ede12332-bib-0042"}}
-- {{cite key="ede12332-bib-0045" doi="10.1002/reg2.37" pmid="27168937" text="ede12332-bib-0045"}}
-- {{cite key="ede12332-bib-0048" doi="10.1186/1471-2164-14-434" pmid="23815514" text="ede12332-bib-0048"}}
-- {{cite key="ede12332-bib-0029" doi="10.1006/meth.2001.1262" pmid="11846609" text="ede12332-bib-0029"}}
-- {{cite key="ede12332-bib-0041" text="ede12332-bib-0041"}}
-- {{cite key="ede12332-bib-0009" doi="10.1242/dev.140137" pmid="27702788" text="ede12332-bib-0009"}}
-- {{cite key="ede12332-bib-0010" doi="10.1242/dev.165753" pmid="29945988" text="ede12332-bib-0010"}}
-- {{cite key="ede12332-bib-0047" doi="10.1073/pnas.1211816109" pmid="22869739" text="ede12332-bib-0047"}}
-- {{cite key="ede12332-bib-0014" doi="10.1186/s13059-019-1832-y" pmid="31727128" text="ede12332-bib-0014"}}
-- {{cite key="ede12332-bib-0024" doi="10.1093/sysbio/sys062" pmid="22780991" text="ede12332-bib-0024"}}
-- {{cite key="ede12332-bib-0004" doi="10.12688/f1000research.14541.1" pmid="30210791" text="ede12332-bib-0004"}}
-- {{cite key="ede12332-bib-0044" doi="10.1093/nar/gky1049" pmid="30395287" text="ede12332-bib-0044"}}
-- {{cite key="ede12332-bib-0023" doi="10.1093/nar/gkn785" pmid="18940856" text="ede12332-bib-0023"}}
-- {{cite key="ede12332-bib-0032" doi="10.1073/pnas.2235688100" pmid="14603031" text="ede12332-bib-0032"}}
-- {{cite key="ede12332-bib-0039" doi="10.1038/41710" pmid="9262397" text="ede12332-bib-0039"}}
-- {{cite key="ede12332-bib-0002" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" text="ede12332-bib-0002"}}
-- {{cite key="ede12332-bib-0001" doi="10.1126/science.aav9996" pmid="31097661" text="ede12332-bib-0001"}}
-- {{cite key="ede12332-bib-0031" doi="10.1038/nature06876" pmid="18449196" text="ede12332-bib-0031"}}
-- {{cite key="ede12332-bib-0008" doi="10.1038/383407a0" pmid="8837770" text="ede12332-bib-0008"}}
-- {{cite key="ede12332-bib-0013" doi="10.1002/jmor.1051100105" pmid="13885494" text="ede12332-bib-0013"}}
-- {{cite key="ede12332-bib-0025" doi="10.1016/j.ydbio.2017.07.010" pmid="29111100" text="ede12332-bib-0025"}}
-- {{cite key="ede12332-bib-0033" doi="10.1016/0012-1606(75)90386-3" pmid="1132586" text="ede12332-bib-0033"}}
-- {{cite key="ede12332-bib-0005" doi="10.1016/0092-8674(86)90394-6" pmid="3698099" text="ede12332-bib-0005"}}
-- {{cite key="ede12332-bib-0016" doi="10.1242/dev.133363" pmid="27317805" text="ede12332-bib-0016"}}
-- {{cite key="ede12332-bib-0043" doi="10.1038/nature16974" pmid="26934225" text="ede12332-bib-0043"}}
-- {{cite key="ede12332-bib-0015" doi="10.1016/j.ydbio.2004.02.016" pmid="15136146" text="ede12332-bib-0015"}}
-- {{cite key="ede12332-bib-0003" doi="10.1007/BF00399054" pmid="28305671" text="ede12332-bib-0003"}}
-- {{cite key="ede12332-bib-0017" doi="10.1074/jbc.M115.702761" pmid="27402846" text="ede12332-bib-0017"}}
-- {{cite key="ede12332-bib-0038" doi="10.7554/eLife.48507" pmid="31538936" text="ede12332-bib-0038"}}
-- {{cite key="ede12332-bib-0036" doi="10.1038/nature17972" pmid="27120163" text="ede12332-bib-0036"}}
-- {{cite key="ede12332-bib-0007" doi="10.1016/j.ydbio.2010.05.007" pmid="20478295" text="ede12332-bib-0007"}}
-- {{cite key="ede12332-bib-0012" doi="10.1136/jmg.39.2.98" pmid="11836357" text="ede12332-bib-0012"}}
-- {{cite key="ede12332-bib-0040" doi="10.1016/j.cellsig.2005.03.026" pmid="15982853" text="ede12332-bib-0040"}}
-- {{cite key="ede12332-bib-0046" doi="10.1002/(sici)1097-4695(200005)43:2<150::aid-neu5>3.0.co;2-g" pmid="10770844" text="ede12332-bib-0046"}}
-- {{cite key="ede12332-bib-0027" doi="10.1016/j.celrep.2019.09.038" pmid="31644900" text="ede12332-bib-0027"}}
-- {{cite key="ede12332-bib-0021" doi="10.1016/j.semcdb.2016.08.008" pmid="27521522" text="ede12332-bib-0021"}}
-- {{cite key="ede12332-bib-0022" doi="10.1126/science.aar2038" pmid="30846611" text="ede12332-bib-0022"}}
-- {{cite key="ede12332-bib-0030" doi="10.1126/science.1215040" pmid="22344438" text="ede12332-bib-0030"}}
+- {{cite key="ede12332-bib-0001" doi="10.1126/science.aav9996" pmid="31097661" text="ede12332-bib-0001"}}  (2019). Aztekin, C.
+, 
+Hiscock, T. W.
+, 
+Marioni, J. C.
+, 
+Gurdon, J. B.
+, 
+Simons, B. D.
+, & 
+Jullien, J.
+ (2019). Identification of a regeneration‐organizing cell in the xenopus tail. Science, 364(6441), 653–658.
+- {{cite key="ede12332-bib-0002" doi="10.1016/s1534-5807(03)00233-8" pmid="12967562" text="ede12332-bib-0002"}}  (2003). Beck, C. W.
+, 
+Christen, B.
+, & 
+Slack, J. M. W.
+ (2003). Molecular pathways needed for regeneration of spinal cord and muscle in a vertebrate. Developmental Cell, 5(3), 429–439.
+- {{cite key="ede12332-bib-0003" doi="10.1007/BF00399054" pmid="28305671" text="ede12332-bib-0003"}}  (1990). Boilly, B.
+, & 
+Albert, P.
+ (1990). In vitro control of blastema cell proliferation by extracts from epidermal cap and mesenchyme of regenerating limbs of axolotls. Roux's Archives of Developmental Biology, 198(8), 443–447.
+- {{cite key="ede12332-bib-0004" doi="10.12688/f1000research.14541.1" pmid="30210791" text="ede12332-bib-0004"}}  (2018). Brennan, P.
+ (2018). drawProteins: A Bioconductor/R package for reproducible and programmatic generation of protein schematics. F1000Research, 7(July), 1105.
+- {{cite key="ede12332-bib-0005" doi="10.1016/0092-8674(86)90394-6" pmid="3698099" text="ede12332-bib-0005"}}  (1986). Brockes, J. P.
+, & 
+Kintner, C. R.
+ (1986). Glial growth factor and nerve‐dependent proliferation in the regeneration blastema of urodele amphibians. Cell, 45(2), 301–306.
+- {{cite key="ede12332-bib-0006" doi="10.1016/j.celrep.2016.12.063" pmid="28099853" text="ede12332-bib-0006"}}  (2017). Bryant, D. M.
+, 
+Johnson, K.
+, 
+DiTommaso, T.
+, 
+Tickle, T.
+, 
+Couger, M. B.
+, 
+Payzin‐Dogru, D.
+, … 
+Lee, J. L.
+ (2017). A tissue‐mapped axolotl de novo transcriptome enables identification of limb regeneration factors. Cell Reports, 18(3)
+- {{cite key="ede12332-bib-0007" doi="10.1016/j.ydbio.2010.05.007" pmid="20478295" text="ede12332-bib-0007"}}  (2010). Calve, S.
+, 
+Odelberg, S. J.
+, & 
+Simon, H. G.
+ (2010). A transitional extracellular matrix instructs cell behavior during muscle regeneration. Developmental Biology, 344(1), 259–271.
+- {{cite key="ede12332-bib-0008" doi="10.1038/383407a0" pmid="8837770" text="ede12332-bib-0008"}}  (1996). Chiang, C.
+, 
+Litingtung, Y.
+, 
+Lee, E.
+, 
+Youngt, K. E.
+, 
+Cordent, J. L.
+, 
+Westphal, H.
+, & 
+Beachyt, P. A.
+ (1996). Cyclopia and defective axial patterning in mice lacking sonic hedgehog gene function. Nature, 383(6599), 407–413.
+- {{cite key="ede12332-bib-0009" doi="10.1242/dev.140137" pmid="27702788" text="ede12332-bib-0009"}}  (2016). Choi, H. M. T.
+, 
+Calvert, C. R.
+, 
+Husain, N.
+, 
+Huss, D.
+, 
+Barsi, J. C.
+, 
+Deverman, B. E.
+, … 
+Hunter, N. A.
+ (2016). Mapping a multiplexed zoo of mRNA expression. Development, 143(19), 3632–3637.
+- {{cite key="ede12332-bib-0010" doi="10.1242/dev.165753" pmid="29945988" text="ede12332-bib-0010"}}  (2018). Choi, H. M. T.
+, 
+Schwarzkopf, M.
+, 
+Fornace, M. E.
+, 
+Acharya, A.
+, 
+Artavanis, G.
+, 
+Stegmaier, J.
+, … 
+Pierce, N. A.
+ (2018). Third‐generation in situ hybridization chain reaction: Multiplexed, quantitative, sensitive, versatile, robust.
+- {{cite key="ede12332-bib-0011" doi="10.1073/pnas.1900475116" pmid="31270239" text="ede12332-bib-0011"}}  (2019). Darnet, S.
+, 
+Dragalzew, A. C.
+, 
+Amaral, D. B.
+, 
+Sousa, J. F.
+, 
+Thompson, A. W.
+, 
+Cass, A. N.
+, … 
+Lorena, I.
+ (2019). Deep evolutionary origin of limb and fin regeneration. Proceedings of the National Academy of Sciences of the United
+- {{cite key="ede12332-bib-0012" doi="10.1136/jmg.39.2.98" pmid="11836357" text="ede12332-bib-0012"}}  (2002). Debeer, P.
+, 
+Schoenmakers, E. F. P. M.
+, 
+Twal, W. O.
+, 
+Argraves, W. S.
+, 
+De Smet, L.
+, 
+Fryns, J. P.
+, & 
+Van De Ven, W. J. M.
+ (2002). The fibulin‐1 gene (FBLN1) is disrupted in a t(12;22) associated with a complex type of synpolydacty
+- {{cite key="ede12332-bib-0013" doi="10.1002/jmor.1051100105" pmid="13885494" text="ede12332-bib-0013"}}  (1962). Dent, J. N.
+ (1962). Limb regeneration in larvae and metamorphosing individuals of the South African clawed toad. Journal of Morphology, 110(1), 61–77.
+- {{cite key="ede12332-bib-0014" doi="10.1186/s13059-019-1832-y" pmid="31727128" text="ede12332-bib-0014"}}  (2019). Emms, D. M.
+, & 
+Kelly, S.
+ (2019). OrthoFinder: Phylogenetic orthology inference for comparative genomics. Genome Biology, 20(238), 10.1186/s13059-019-1832-y
+- {{cite key="ede12332-bib-0015" doi="10.1016/j.ydbio.2004.02.016" pmid="15136146" text="ede12332-bib-0015"}}  (2004). Endo, T.
+, 
+Bryant, S. V.
+, & 
+Gardiner, D. M.
+ (2004). A stepwise model system for limb regeneration. Developmental Biology, 270(1), 135–145.
+- {{cite key="ede12332-bib-0016" doi="10.1242/dev.133363" pmid="27317805" text="ede12332-bib-0016"}}  (2016). Farkas, J. E.
+, 
+Freitas, P. D.
+, 
+Bryant, D. M.
+, 
+Whited, J. L.
+, & 
+Monaghan, J. R.
+ (2016). Neuregulin‐1 signaling is essential for nerve‐dependent axolotl limb regeneration. Development, 143(15), 2724–2731.
+- {{cite key="ede12332-bib-0017" doi="10.1074/jbc.M115.702761" pmid="27402846" text="ede12332-bib-0017"}}  (2016). Fresco, V. M.
+, 
+Kern, C. B.
+, 
+Mohammadi, M.
+, & 
+Twal, W. O.
+ (2016). Fibulin‐1 binds to fibroblast growth factor 8 with high affinity: Effects on embryo survival. The Journal of Biological Chemistry, 291(36), 18730–18739.
+- {{cite key="ede12332-bib-0018" doi="10.1038/nature15397" pmid="26503047" text="ede12332-bib-0018"}}  (2015). Fröbisch, N. B.
+, 
+Bickelmann, C.
+, 
+Olori, J. C.
+, & 
+Witzmann, F.
+ (2015). Deep‐time evolution of regeneration and preaxial polarity in tetrapod limb development. Nature, 527(7577), 231–234.
+- {{cite key="ede12332-bib-0019" doi="10.1098/rspb.2014.1550" pmid="25253458" text="ede12332-bib-0019"}}  (2014). Fröbisch, N. B.
+, 
+Constanze, B.
+, & 
+Florian, W.
+ (2014). Early evolution of limb regeneration in tetrapods: Evidence from a 300‐million‐year‐old amphibian. Proceedings of the Royal Society B: Biological Sciences, 281(1794):20141550.
+- {{cite key="ede12332-bib-0020" doi="10.1126/science.aaq0681" pmid="30262634" text="ede12332-bib-0020"}}  (2018). Gerber, T.
+, 
+Murawala, P.
+, 
+Knapp, D.
+, 
+Masselink, W.
+, 
+Schuez, M.
+, 
+Hermann, S.
+, … 
+Gac‐Santel, B.
+ (2018). Single‐cell analysis uncovers convergence of cell identities during axolotl limb regeneration. Science, 362(6413), eaaq0681.
+- {{cite key="ede12332-bib-0021" doi="10.1016/j.semcdb.2016.08.008" pmid="27521522" text="ede12332-bib-0021"}}  (2017). Godwin, J. W.
+, 
+Pinto, A. R.
+, & 
+Rosenthal, N. A.
+ (2017). Chasing the recipe for a pro‐regenerative immune system. Seminars in Cell and Developmental Biology, 61(January), 71–79.
+- {{cite key="ede12332-bib-0022" doi="10.1126/science.aar2038" pmid="30846611" text="ede12332-bib-0022"}}  (2019). Hirose, K.
+, 
+Payumo, A. Y.
+, 
+Cutie, S.
+, 
+Hoang, A.
+, 
+Zhang, H.
+, 
+Guyot, R.
+, … 
+Lunn, G. N.
+ (2019). Evidence for hormonal control of heart regenerative capacity during endothermy acquisition. Science, 364(6436), 184–188.
+- {{cite key="ede12332-bib-0023" doi="10.1093/nar/gkn785" pmid="18940856" text="ede12332-bib-0023"}}  (2009). Hunter, S.
+, 
+Apweiler, R.
+, 
+Attwood, T. K.
+, 
+Bairoch, A.
+, 
+Bateman, A.
+, 
+Binns, D.
+, … 
+Bork, C.
+ (2009). InterPro: The integrative protein signature database. Nucleic Acids Research, 37(Database issue), D211–D215.
+- {{cite key="ede12332-bib-0024" doi="10.1093/sysbio/sys062" pmid="22780991" text="ede12332-bib-0024"}}  (2012). Huson, D. H.
+, & 
+Scornavacca, C.
+ (2012). Dendroscope 3: An interactive tool for rooted phylogenetic trees and networks. Systematic Biology, 61(6), 1061–1067.
+- {{cite key="ede12332-bib-0025" doi="10.1016/j.ydbio.2017.07.010" pmid="29111100" text="ede12332-bib-0025"}}  (2017). Johnson, K.
+, 
+Bateman, J.
+, 
+DiTommaso, T.
+, 
+Wong, A. Y.
+, & 
+Whited, J. L.
+ (2017). Systemic cell cycle activation is induced following complex tissue injury in axolotl. Developmental Biology, 433, 461–472. 10.1016/j.ydbio.2017.07.010
+- {{cite key="ede12332-bib-0026" doi="10.1371/journal.pone.0061352" pmid="23658691" text="ede12332-bib-0026"}}  (2013). Knapp, D.
+, 
+Schulz, H.
+, 
+Rascon, C. A.
+, 
+Volkmer, M.
+, 
+Scholz, J.
+, 
+Nacu, E.
+, … 
+Le, E. M.
+ (2013). Comparative transcriptional profiling of the axolotl limb identifies a tripartite regeneration‐specific gene program. PLOS One, 8(5):e
+- {{cite key="ede12332-bib-0027" doi="10.1016/j.celrep.2019.09.038" pmid="31644900" text="ede12332-bib-0027"}}  (2019). Korotkova, D. D.
+, 
+Lyubetsky, V. A.
+, 
+Ivanova, A. S.
+, 
+Rubanov, L. I.
+, 
+Seliverstov, A. V.
+, 
+Zverkov, O. A.
+, … 
+Martynova, A. G.
+ (2019). Bioinformatics screening of genes specific for well‐regenerating vertebrates reveals c‐answer, a
+- {{cite key="ede12332-bib-0028" doi="10.1038/s41467-018-07604-0" pmid="30514844" text="ede12332-bib-0028"}}  (2018). Leigh, N. D.
+, 
+Dunlap, G. S.
+, 
+Johnson, K.
+, 
+Mariano, R.
+, 
+Oshiro, R.
+, 
+Wong, A. Y.
+, … 
+Bryant, J. L.
+ (2018). Transcriptomic landscape of the blastema niche in regenerating adult axolotl limbs at single‐cell resolution. Nature Commun
+- {{cite key="ede12332-bib-0029" doi="10.1006/meth.2001.1262" pmid="11846609" text="ede12332-bib-0029"}}  (2001). Livak, K. J.
+, & 
+Schmittgen, T. D.
+ (2001). Analysis of relative gene expression data using real‐time quantitative pcr and the 2(‐delta delta C(T)) method. Methods, 25(4), 402–408.
+- {{cite key="ede12332-bib-0030" doi="10.1126/science.1215040" pmid="22344438" text="ede12332-bib-0030"}}  (2012). MacArthur, D. G.
+, 
+Balasubramanian, S.
+, 
+Frankish, A.
+, 
+Huang, N.
+, 
+Morris, J.
+, 
+Walter, K.
+, … 
+Jostins, C.
+ (2012). A systematic survey of loss‐of‐function variants in human protein‐coding genes. Science, 335(6070), 823–828.
+- {{cite key="ede12332-bib-0031" doi="10.1038/nature06876" pmid="18449196" text="ede12332-bib-0031"}}  (2008). Mariani, F. V.
+, 
+Ahn, C. P.
+, & 
+Martin, G. R.
+ (2008). Genetic evidence that FGFs have an instructive role in limb proximal‐distal patterning. Nature, 453(7193), 401–405.
+- {{cite key="ede12332-bib-0032" doi="10.1073/pnas.2235688100" pmid="14603031" text="ede12332-bib-0032"}}  (2004). Matsuda, T.
+, & 
+Cepko, C. L.
+ (2004). Electroporation and RNA interference in the rodent retina in vivo and in vitro. Proceedings of the National Academy of Sciences of the United States of America, 101(1), 16–22.
+- {{cite key="ede12332-bib-0033" doi="10.1016/0012-1606(75)90386-3" pmid="1132586" text="ede12332-bib-0033"}}  (1975). Mescher, A. L.
+, & 
+Tassava, R. A.
+ (1975). Denervation effects on DNA replication and mitosis during the initiation of limb regeneration in adult newts. Developmental Biology, 44(1), 187–197.
+- {{cite key="ede12332-bib-0034" doi="10.1242/bio.20121594" pmid="23213371" text="ede12332-bib-0034"}}  (2012). Monaghan, J. R.
+, 
+Athippozhy, A.
+, 
+Seifert, A. W.
+, 
+Putta, S.
+, 
+Stromberg, A. J.
+, 
+Maden, M.
+, … 
+Voss, S. R.
+ (2012). Gene expression patterns specific to the regenerating limb of the Mexican axolotl. Biology Open, 1(10), 937–948.
+- {{cite key="ede12332-bib-0035" doi="10.1186/1741-7007-7-1" pmid="19144100" text="ede12332-bib-0035"}}  (2009). Monaghan, J. R.
+, 
+Epp, L. G.
+, 
+Putta, S.
+, 
+Page, R. B.
+, 
+Walker, J. A.
+, 
+Beachy, C. K.
+, … 
+Zhu, S. R.
+ (2009). Microarray and cDNA sequence analysis of transcription during nerve‐dependent limb regeneration. BMC Biology, 7, 1.
+- {{cite key="ede12332-bib-0036" doi="10.1038/nature17972" pmid="27120163" text="ede12332-bib-0036"}}  (2016). Nacu, E.
+, 
+Gromberg, E.
+, 
+Oliveira, C. R.
+, 
+Drechsel, D.
+, & 
+Tanaka, E. M.
+ (2016). FGF8 and SHH substitute for anterior‐posterior tissue interactions to induce limb regeneration. Nature, 533(7603), 407–410.
+- {{cite key="ede12332-bib-0037" doi="10.1038/ncomms13364" pmid="27804976" text="ede12332-bib-0037"}}  (2016). Nogueira, A. F.
+, 
+Costa, C. M.
+, 
+Lorena, J.
+, 
+Moreira, R. N.
+, 
+Frota‐Lima, G. N.
+, 
+Furtado, C.
+, … 
+Schneider, I.
+ (2016). Tetrapod limb and sarcopterygian fin regeneration share a core genetic programme. Nature Communications, 7, 1336
+- {{cite key="ede12332-bib-0038" doi="10.7554/eLife.48507" pmid="31538936" text="ede12332-bib-0038"}}  (2019). Purushothaman, S.
+, 
+Elewa, A.
+, & 
+Seifert, A. W.
+ (2019). Fgf‐signaling is compartmentalized within the mesenchyme and controls proliferation during salamander limb development. eLife, 8(e48507), 10.7554/eLife.48507
+- {{cite key="ede12332-bib-0039" doi="10.1038/41710" pmid="9262397" text="ede12332-bib-0039"}}  (1997). Shubin, N.
+, 
+Tabin, C.
+, & 
+Carroll, S.
+ (1997). Fossils, genes and the evolution of animal limbs. Nature, 388(6643), 639–648.
+- {{cite key="ede12332-bib-0040" doi="10.1016/j.cellsig.2005.03.026" pmid="15982853" text="ede12332-bib-0040"}}  (2005). Singh, A. B.
+, & 
+Harris, R. C.
+ (2005). Autocrine, paracrine and juxtacrine signaling by EGFR ligands. Cellular Signalling, 17(10), 1183–1193.
+- {{cite key="ede12332-bib-0041" text="ede12332-bib-0041"}}  (2010). Sive, H. L.
+, 
+Grainger, R. M.
+, & 
+Harland, R. M.
+ (2010, March 8). Early development of Xenopus Laevis by Hazel L Sive, Robert M Grainger | Waterstones. Retrieved from https://www.waterstones.com/book/early‐development‐of‐xenopus‐laevis/h
+- {{cite key="ede12332-bib-0042" doi="10.1371/journal.pcbi.1002936" pmid="23505351" text="ede12332-bib-0042"}}  (2013). Stewart, R.
+, 
+Rascón, C. A.
+, 
+Tian, S.
+, 
+Nie, J.
+, 
+Barry, C.
+, 
+Chu, L. F.
+, … 
+Ardalani, C. N.
+ (2013). Comparative RNA‐Seq analysis in the unsequenced axolotl: The oncogene burst highlights early gene expression in the blastema. PLOS
+- {{cite key="ede12332-bib-0043" doi="10.1038/nature16974" pmid="26934225" text="ede12332-bib-0043"}}  (2016). Sugiura, T.
+, 
+Wang, H.
+, 
+Barsacchi, R.
+, 
+Simon, A.
+, & 
+Tanaka, E. M.
+ (2016). MARCKS‐like protein is an initiating molecule in axolotl appendage regeneration. Nature, 531(7593), 237–240.
+- {{cite key="ede12332-bib-0044" doi="10.1093/nar/gky1049" pmid="30395287" text="ede12332-bib-0044"}}  (2019). UniProt Consortium
+. (2019). UniProt: A worldwide hub of protein knowledge. Nucleic Acids Research, 47(D1), D506–D515.
+- {{cite key="ede12332-bib-0045" doi="10.1002/reg2.37" pmid="27168937" text="ede12332-bib-0045"}}  (2015). Voss, S. R.
+, 
+Palumbo, A.
+, 
+Nagarajan, R.
+, 
+Gardiner, D. M.
+, 
+Muneoka, K.
+, 
+Stromberg, A. J.
+, & 
+Athippozhy, A. T.
+ (2015). Gene Expression during the first 28 days of axolotl limb regeneration I: Experimental design and global analys
+- {{cite key="ede12332-bib-0046" doi="10.1002/(sici)1097-4695(200005)43:2<150::aid-neu5>3.0.co;2-g" pmid="10770844" text="ede12332-bib-0046"}}  (2000). Wang, L.
+, 
+Marchionni, M. A.
+, & 
+Tassava, R. A.
+ (2000). Cloning and neuronal expression of a type III newt neuregulin and rescue of denervated, nerve‐dependent newt limb blastemas by rhGGF2. Journal of Neurobiology, 43(2), 150–158.
+- {{cite key="ede12332-bib-0047" doi="10.1073/pnas.1211816109" pmid="22869739" text="ede12332-bib-0047"}}  (2012). Whited, J. L.
+, 
+Lehoczky, J. A.
+, & 
+Tabin, C. J.
+ (2012). Inducible genetic system for the axolotl. Proceedings of the National Academy of Sciences of the United States of America, 109(34), 13662–13667.
+- {{cite key="ede12332-bib-0048" doi="10.1186/1471-2164-14-434" pmid="23815514" text="ede12332-bib-0048"}}  (2013). Wu, C. H.
+, 
+Tsai, M. H.
+, 
+Ho, C. C.
+, 
+Chen, C. Y.
+, & 
+Lee, H. S.
+ (2013). De novo transcriptome sequencing of axolotl blastema for identification of differentially expressed genes during limb regeneration. BMC Genomics, 14, 434.

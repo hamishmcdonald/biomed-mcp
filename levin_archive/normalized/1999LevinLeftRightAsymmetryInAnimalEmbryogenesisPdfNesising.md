@@ -3,7 +3,7 @@ title: "Left-right asymmetry in animal embryogenesis"
 year: "1999"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1999LevinLeftRightAsymmetryInAnimalEmbryogenesisInG.pdf"
+source_path: "levin_archive/papers/1999LevinLeftRightAsymmetryInAnimalEmbryogenesisInG.pdf"
 pages: 18
 content_suspect: false
 quality: "ok"

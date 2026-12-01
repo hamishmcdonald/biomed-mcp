@@ -3,7 +3,7 @@ title: "Cerberus regulates left–right asymmetry of the embryonic head and hear
 year: "1999"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\1999ZhuCerberusRegulatesLeftRightAsymmetryOfTheEmbryonicHea.md"
+source_path: "levin_archive/papers/1999ZhuCerberusRegulatesLeftRightAsymmetryOfTheEmbryonicHea.md"
 quality: "ok"
 quality_reasons: ""
 ---

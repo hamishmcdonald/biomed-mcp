@@ -3,7 +3,7 @@ title: "Universal multilayer network embedding reveals a causal link between GAB
 year: "2024"
 doi: "10.31219/osf.io/d78wb"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024PioLopezUniversalMultilayerNetworkEmbeddingRevealsACausalLink.md"
+source_path: "levin_archive/papers/2024PioLopezUniversalMultilayerNetworkEmbeddingRevealsACausalLink.md"
 quality: "ok"
 quality_reasons: ""
 ---

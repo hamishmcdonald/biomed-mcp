@@ -3,7 +3,7 @@ title: "BioDome Regenerative Sleeve for Biochemical and Biophysical Stimulation 
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010HechavarriaBiodomeRegenerativeSleeveForBiochemicalAndBiophysical.md"
+source_path: "levin_archive/papers/2010HechavarriaBiodomeRegenerativeSleeveForBiochemicalAndBiophysical.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2023LevinBioelectricNetworksTheCognitiveGlueE
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind
 
 Received 2022 Nov 28; Revised 2023 Apr 12; Accepted 2023 Apr 24; Issue date 2023.

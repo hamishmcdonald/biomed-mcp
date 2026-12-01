@@ -1,16 +1,16 @@
 ---
-title: "BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control , arXiv"
+title: "BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control"
 year: "2026"
 doi: "10.48550/arXiv.2604.01932"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026PioLopezBraincaBrainInspiredNeuralCellularAutomataAndApplications.pdf"
+source_path: "levin_archive/papers/2026PioLopezBraincaBrainInspiredNeuralCellularAutomataAndApplications.pdf"
 pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control , arXiv
+# BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control
 
 BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control L´eo Pio-Lopez1, Benedikt Hartl1, Michael Levin1,2 1Allen Discovery Center at Tufts University, Medford, MA, USA 2Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, USA Corresponding Author: michael.levin@tufts.edu
 ## Abstract

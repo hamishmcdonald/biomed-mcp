@@ -3,7 +3,7 @@ title: "The Morphological, Behavioral, and Transcriptomic Life Cycle of Anthrobo
 year: "2024"
 doi: "10.31219/osf.io/whm5u"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifeCycleOf.md"
+source_path: "levin_archive/papers/2024GumuskayaTheMorphologicalBehavioralAndTranscriptomicLifeCycleOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

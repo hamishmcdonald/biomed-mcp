@@ -3,7 +3,7 @@ title: "AI-driven automated discovery tools reveal diverse behavioral competenci
 year: "2024"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehaviora.xml"
+source_path: "levin_archive/papers/2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehaviora.xml"
 quality: "ok"
 quality_reasons: ""
 ---

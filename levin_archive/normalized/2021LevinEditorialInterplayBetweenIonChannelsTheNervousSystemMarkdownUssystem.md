@@ -3,7 +3,7 @@ title: "Editorial: Interplay Between Ion Channels, the Nervous System, and Embry
 year: "2021"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2021LevinEditorialInterplayBetweenIonChannelsTheNervousSystem.md"
+source_path: "levin_archive/papers/2021LevinEditorialInterplayBetweenIonChannelsTheNervousSystem.md"
 quality: "ok"
 quality_reasons: ""
 ---

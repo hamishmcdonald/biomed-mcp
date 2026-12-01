@@ -3,7 +3,7 @@ title: "A Meta-Analysis of Bioelectric Data in Cancer, Embryogenesis, and Regene
 year: "2021"
 doi: "10.1089/bioe.2019.0034"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021SrivastavaAMetaAnalysisOfBioelectricDataInCancer.md"
+source_path: "levin_archive/papers/2021SrivastavaAMetaAnalysisOfBioelectricDataInCancer.md"
 quality: "ok"
 quality_reasons: ""
 ---

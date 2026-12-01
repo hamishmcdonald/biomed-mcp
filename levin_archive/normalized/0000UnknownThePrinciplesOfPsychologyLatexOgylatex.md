@@ -3,13 +3,12 @@ title: "Applying Quantum Principles to Psychology"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownThePrinciplesOfPsychologyLatex"
+source_path: "levin_archive/papers/0000UnknownThePrinciplesOfPsychologyLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Applying Quantum Principles to Psychology
-
 
 ## Abstract
 

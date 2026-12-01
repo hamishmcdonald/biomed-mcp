@@ -3,7 +3,7 @@ title: "Tracking transmembrane voltage using DiBAC4(3) fluorescent dye"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDye.pdf"
+source_path: "levin_archive/papers/0000UnknownTrackingTransmembraneVoltageUsingDibac43FluorescentDye.pdf"
 pages: 1
 content_suspect: false
 quality: "fail"

@@ -3,7 +3,7 @@ title: "The Informationally Integrated Alignment Hypothesis: Integrated Informat
 year: "2026"
 doi: "10.1162/ISAL.a.1048"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026PigozziTheInformationallyIntegratedAlignmentHypothesisIntegrat.pdf"
+source_path: "levin_archive/papers/2026PigozziTheInformationallyIntegratedAlignmentHypothesisIntegrat.pdf"
 pages: 10
 content_suspect: false
 quality: "ok"

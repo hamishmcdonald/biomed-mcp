@@ -3,7 +3,7 @@ title: "AI-enabled drug prediction and gene network analysis reveal therapeutic 
 year: "2025"
 doi: "10.1038/s43856-025-00975-8"
 source_format: "xml"
-source_path: "levin_archive\papers\2025NovakAiEnabledDrugPredictionAndGeneNetworkAnalysis.xml"
+source_path: "levin_archive/papers/2025NovakAiEnabledDrugPredictionAndGeneNetworkAnalysis.xml"
 quality: "ok"
 quality_reasons: ""
 ---

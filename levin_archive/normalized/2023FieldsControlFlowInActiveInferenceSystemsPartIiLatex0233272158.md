@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2023FieldsControlFlowInActiveInferenceSystems
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Control flow in active inference systems Part II: Tensor networks as general models of control flow
 
 ## Abstract

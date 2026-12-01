@@ -3,7 +3,7 @@ title: "The Bioelectricity Revolution: A Discussion Among the Founding Associate
 year: "2019"
 doi: "10.1089/bioe.2018.28999.rtl"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019AdamsTheBioelectricityRevolutionADiscussionAmongTheFounding.md"
+source_path: "levin_archive/papers/2019AdamsTheBioelectricityRevolutionADiscussionAmongTheFounding.md"
 quality: "ok"
 quality_reasons: ""
 ---

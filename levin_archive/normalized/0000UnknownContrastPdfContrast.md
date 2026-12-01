@@ -3,7 +3,7 @@ title: "contrast"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownContrast.pdf"
+source_path: "levin_archive/papers/0000UnknownContrast.pdf"
 pages: 14
 content_suspect: true
 quality: "fail"

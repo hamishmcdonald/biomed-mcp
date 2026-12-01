@@ -3,7 +3,7 @@ title: "Endogenous voltage gradients as mediators of cell-cell communication: st
 year: "2013"
 doi: "10.1007/s00441-012-1329-4/fulltext"
 source_format: "xml"
-source_path: "levin_archive\papers\2013AdamsEndogenousVoltageGradientsAsMediatorsOfCellCell.xml"
+source_path: "levin_archive/papers/2013AdamsEndogenousVoltageGradientsAsMediatorsOfCellCell.xml"
 quality: "ok"
 quality_reasons: ""
 ---

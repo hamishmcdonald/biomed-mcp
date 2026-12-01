@@ -3,7 +3,7 @@ title: "Consistent left-right asymmetry cannot be established by late organizers
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010VandenbergConsistentLeftRightAsymmetryCannotBeEstablishedBy.md"
+source_path: "levin_archive/papers/2010VandenbergConsistentLeftRightAsymmetryCannotBeEstablishedBy.md"
 quality: "ok"
 quality_reasons: ""
 ---

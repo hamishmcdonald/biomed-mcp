@@ -1,16 +1,16 @@
 ---
-title: "Cognitive Glues Are Shared Models of Relative Scarcities: The Economics of Collective Intelligence , OSF Preprints"
+title: "Cognitive glues are shared models of relative scarcities: the economics of collective intelligence"
 year: "2024"
 doi: "10.31219/osf.io/3fdya"
 source_format: "pdf"
-source_path: "levin_archive\papers\2024LyonsCognitiveGluesAreSharedModelsOfRelativeScarcities.pdf"
+source_path: "levin_archive/papers/2024LyonsCognitiveGluesAreSharedModelsOfRelativeScarcities.pdf"
 pages: 53
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Cognitive Glues Are Shared Models of Relative Scarcities: The Economics of Collective Intelligence , OSF Preprints
+# Cognitive glues are shared models of relative scarcities: the economics of collective intelligence
 
 Cognitive Glues Are Shared Models of Relative Scarcities: The Economics of Collective Intelligence
 

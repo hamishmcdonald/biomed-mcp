@@ -3,7 +3,7 @@ title: "Motor protein control of ion flux is an early step in embryonic left-rig
 year: "2003"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2003LevinMotorProteinControlOfIonFluxIsAn.pdf"
+source_path: "levin_archive/papers/2003LevinMotorProteinControlOfIonFluxIsAn.pdf"
 pages: 9
 content_suspect: false
 quality: "ok"

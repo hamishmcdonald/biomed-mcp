@@ -3,7 +3,7 @@ title: "Enhancers of host immune tolerance to bacterial infection discovered usi
 year: "2021"
 doi: "10.1101/2021.09.30.462576"
 source_format: "markdown"
-source_path: "levin_archive\papers\2021SperryEnhancersOfHostImmuneToleranceToBacterialInfection.md"
+source_path: "levin_archive/papers/2021SperryEnhancersOfHostImmuneToleranceToBacterialInfection.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
 ---

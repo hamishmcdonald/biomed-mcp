@@ -3,7 +3,7 @@ title: "What’s Left in Asymmetry?"
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008AwWhatSLeftInAsymmetryDevelopmentalDynamics237.md"
+source_path: "levin_archive/papers/2008AwWhatSLeftInAsymmetryDevelopmentalDynamics237.md"
 quality: "ok"
 quality_reasons: ""
 ---

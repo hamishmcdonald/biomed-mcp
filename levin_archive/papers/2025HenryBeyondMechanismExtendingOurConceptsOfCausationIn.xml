@@ -1,0 +1,1054 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ejn70064" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Eur J Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">Eur J Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8918110</journal-id><journal-id journal-id-type="publisher-id">EJN</journal-id><journal-title-group><journal-title>The European Journal of Neuroscience</journal-title></journal-title-group><issn pub-type="ppub">0953-816X</issn><issn pub-type="epub">1460-9568</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11903913</article-id><article-id pub-id-type="pmcid-ver">PMC11903913.1</article-id><article-id pub-id-type="pmcaid">11903913</article-id><article-id pub-id-type="pmcaiid">11903913</article-id><article-id pub-id-type="pmid">40075160</article-id><article-id pub-id-type="doi">10.1111/ejn.70064</article-id><article-id pub-id-type="publisher-id">EJN70064</article-id><article-id pub-id-type="other">EJN-2024-06-31785.R2</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Special Issue Article</subject></subj-group><subj-group subj-group-type="heading"><subject>SPECIAL ISSUE ARTICLE</subject><subj-group subj-group-type="heading"><subject>The Relevance of a Philosophical Toolkit to Advance Neuroscience</subject></subj-group></subj-group></article-categories><title-group><article-title>Beyond Mechanism—Extending Our Concepts of Causation in Neuroscience</article-title></title-group><contrib-group><contrib id="ejn70064-cr-0001" contrib-type="author"><name name-style="western"><surname>Potter</surname><given-names initials="H">Henry D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0765-5205</contrib-id><xref rid="ejn70064-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ejn70064-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Mitchell</surname><given-names initials="K">Kevin J.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3433-4530</contrib-id><xref rid="ejn70064-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>kevin.mitchell@tcd.ie</email></address></contrib></contrib-group><aff id="ejn70064-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Smurfit Institute of Genetics and Institute of Neuroscience</named-content>
+<institution>Trinity College Dublin</institution>
+<city>Dublin 2</city>
+<country country="IE">Ireland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Kevin J. Mitchell (<email>kevin.mitchell@tcd.ie</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>12</day><month>3</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>3</month><year>2025</year></pub-date><volume>61</volume><issue seq="309">5</issue><issue-id pub-id-type="pmc-issue-id">484122</issue-id><issue-id pub-id-type="doi">10.1111/ejn.v61.5</issue-id><elocation-id>e70064</elocation-id><history>
+<date date-type="rev-recd"><day>24</day><month>2</month><year>2025</year></date>
+<date date-type="received"><day>26</day><month>6</month><year>2024</year></date>
+<date date-type="accepted"><day>02</day><month>3</month><year>2025</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>13</day><month>03</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>14</day><month>03</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-13 14:58:37.990"><day>13</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">European Journal of Neuroscience</italic> published by Federation of European Neuroscience Societies and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="EJN-61-0.pdf"><?pdf-name EJN-61-0.pdf?><?pdf-size 1031247?><?pdf-md5 fa48775fa5a9e2d36a7a2edb91cbcc8c?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:5b12/11903913/fa48775fa5a9/EJN-61-0.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:EJN-61-0.pdf"/><abstract><title>ABSTRACT</title><p>In neuroscience, the search for the causes of behaviour is often just taken to be the search for neural mechanisms. This view typically involves three forms of causal reduction: first, from the ontological level of cognitive processes to that of neural mechanisms; second, from the activity of the whole brain to that of isolated parts; and third, from a consideration of temporally extended, historical processes to a focus on synchronic states. While modern neuroscience has made impressive progress in identifying synchronic neural mechanisms, providing unprecedented real‐time control of behaviour, we contend that this does not amount to a full causal explanation. In particular, there is an attendant danger of eliminating the cognitive from our explanatory framework, and even eliminating the organism itself. To fully understand the causes of behaviour, we need to understand not just what happens when different neurons are activated, but <italic toggle="yes">why those things happen</italic>. In this paper, we introduce a range of well‐developed, non‐reductive, and temporally extended notions of causality from philosophy, which neuroscientists may be able to draw on in order to build more complete causal explanations of behaviour. These include concepts of criterial causation, triggering versus structuring causes, constraints, macroscopic causation, historicity, and semantic causation—all of which, we argue, can be used to undergird a naturalistic understanding of mental causation and agent causation. These concepts can, collectively, help bring cognition and the organism itself back into the picture, as a causal agent unto itself, while still grounding causation in respectable scientific terms.</p></abstract><abstract abstract-type="graphical"><p>The search for neural mechanisms of behaviour often relies on a synchronic, driving view of causation, where neural activity drives more neural activity, which eventually drives behaviour. The real causes are seen as inhering at the level of isolatable neuronal firings, with mental goings‐on as epiphenomena. A diachronic, holistic view sees neurons interpreting their inputs based on criteria established through prior experience and top‐down constraints, grounding causally effective semantics.<boxed-text position="anchor" content-type="graphic" id="ejn70064-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="EJN-61-0-g005.jpg"><?image-name EJN-61-0-g005.jpg?><?image-size 17936?><?image-md5 6c3c0664b28d1e5105af0088d809715c?><?image-image-server-status NEVER_LOAD?><?image-original-height 183?><?image-original-width 250?><?image-scaled-height 183?><?image-scaled-width 250?><?image-cloudpmc-urn urn:cdn:blobs/5b12/11903913/6c3c0664b28d/EJN-61-0-g005.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="ejn70064-kwd-0001">agency</kwd><kwd id="ejn70064-kwd-0002">causal explanation</kwd><kwd id="ejn70064-kwd-0003">historicity</kwd><kwd id="ejn70064-kwd-0004">reductionism</kwd><kwd id="ejn70064-kwd-0005">top‐down causation</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Trinity College Dublin
+</institution><institution-id institution-id-type="doi">10.13039/501100001637</institution-id></institution-wrap></funding-source><award-id>Provost’s Fund grant (1481.9050961)</award-id><award-id>1481.9050961</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="0"/><page-count count="16"/><word-count count="14100"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:13.03.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="ejn70064-ntgp-0001"><fn fn-type="funding" id="ejn70064-note-0001"><p>
+<bold>Funding:</bold> HP was supported by a Provost's Fund grant (1481.9050961) from Trinity College Dublin.</p></fn><fn fn-type="associateEditor" id="ejn70064-note-0002"><p>
+<bold>Associate Editor:</bold> Igor Branchi</p></fn></fn-group></notes></front><body id="ejn70064-body-0001"><sec id="ejn70064-sec-0001"><label>1</label><title>Introduction</title><p>What causes a behaviour to occur? This is a central question at the heart of several major topics in philosophy, including the problems of free will and agency. It also represents one of the main explanatory objectives of the field of neuroscience: Modern neuroscience seeks to explain behavioural phenomena by developing an understanding of how the brain generates behaviour. This objective typically relies on three basic assumptions. First, that behaviour (and cognition) are underpinned in some way by neural activity. Second, that this ‘underpinning’ relationship is to be understood in causal terms. And, third, that to explain a phenomenon, such as the occurrence of a particular behaviour, is to identify and cite its causes—a view known in the philosophy of science as a causal theory of explanation (Woodward <xref rid="ejn70064-bib-0117" ref-type="bibr">2005</xref>).</p><p>Identifying reliable causal relationships both within the brain, and between brain and behaviour, is therefore often taken to be a central project of the field of neuroscience. In a recent article on the topic, Ross and Bassett state: ‘A central aim of neuroscientific research is to clarify the causal structure of the brain, be that at the lower scales of molecular and cellular interactions or the higher scales of neural circuitry, brain regions and macro‐scale networks’ (Ross and Bassett <xref rid="ejn70064-bib-0091" ref-type="bibr">2024</xref>, p. 82). Similarly, Barack and colleagues state: ‘In neuroscience, we are often interested in things like the events in the brain that “cause” behavior or the events in the brain that “cause” other brain events’ (Barack et al. <xref rid="ejn70064-bib-0005" ref-type="bibr">2022</xref>, p. 654), with the motivation being that identifying the relevant neural causes will enable us to then <italic toggle="yes">explain</italic> the occurrence of the neural or behavioural event in question.</p><p>The standard approach to understanding how the brain generates behaviour is therefore one of searching for the neural mechanisms of behaviour. As Ross and Bassett describe: ‘it is common to find claims that genuine explanations in neuroscience always require the elucidation of mechanistic information about the brain, where mechanistic information is understood as lower‐scale causal detail that produces the brain outcome of interest’ (2024, p. 82; see also Gomez‐Marin <xref rid="ejn70064-bib-0046" ref-type="bibr">2017</xref>). Under this view, understanding the causes of a behaviour just <italic toggle="yes">is</italic> elucidating the underlying mechanism(s) whereby the activity of single neurons, neural circuits, or neural populations <italic toggle="yes">causes</italic> or <italic toggle="yes">brings about</italic> the behavioural outcome of interest.</p><p>This approach is implicit in neuroimaging research, for example, where the aim is often to identify the neural <italic toggle="yes">correlates</italic> of specific behaviours or mental states in humans or other organisms. These are then commonly (if often tacitly) taken to be the candidate <italic toggle="yes">causes</italic> of the behaviour (or mental state) in question. Likewise, in lesion studies, the aim is often to provide complementary evidence to support this program of mechanistic localisation and decomposition (Silberstein and Chemero <xref rid="ejn70064-bib-0105" ref-type="bibr">2013</xref>; Silberstein <xref rid="ejn70064-bib-0104" ref-type="bibr">2021</xref>) by showing not only that some area is active during a behaviour (such as episodic memory or face detection or speech), but that the area is <italic toggle="yes">required</italic> for that behaviour to occur.</p><p>The search for the neural causes of behaviour received a major boost with the invention of optogenetic technologies in 2005 (Boyden et al. <xref rid="ejn70064-bib-0008" ref-type="bibr">2005</xref>). These technologies, alongside other experimental manipulation techniques (such as pharmacology and transcranial magnetic stimulation, for example), allow researchers to directly intervene on the activity of specific neural elements (be that individual neurons, neural pathways, circuits, or whole populations), in order to test whether changes in that neural element lead reliably to changes in a given behaviour or mental state (Kim et al. <xref rid="ejn70064-bib-0060" ref-type="bibr">2017</xref>).</p><p>This interventionist approach is seen as the gold standard for detecting genuine causality in the world (Pearl <xref rid="ejn70064-bib-0075" ref-type="bibr">2009</xref>; Woodward <xref rid="ejn70064-bib-0117" ref-type="bibr">2005</xref>), and it has led to some striking results in the study of organismal behaviour. Using these techniques, researchers have been able to identify neural states that appear both ‘necessary’ and ‘sufficient’ for a specific behaviour, such as an avoidance behaviour, to occur (e.g. Castaneda et al. <xref rid="ejn70064-bib-0014" ref-type="bibr">2024</xref>; Filipowicz et al. <xref rid="ejn70064-bib-0038" ref-type="bibr">2022</xref>; Siemian et al. <xref rid="ejn70064-bib-0103" ref-type="bibr">2021</xref>; cf. Yoshihara and Yoshihara <xref rid="ejn70064-bib-0118" ref-type="bibr">2018</xref>; Gomez‐Marin <xref rid="ejn70064-bib-0046" ref-type="bibr">2017</xref>). Sufficient in the sense that, when the neural state is optogenetically induced, it reliably results in the specific behaviour or change to cognitive operations, even in incongruent contexts. And necessary in the sense that, when the neural element is inhibited from firing, through inactivations or lesions, the behaviour seems to be impeded, thereby indicating that the neuron, circuit, or brain region is also <italic toggle="yes">required</italic> for the behaviour to occur (Kim et al. <xref rid="ejn70064-bib-0060" ref-type="bibr">2017</xref>). With this information, researchers have effectively been able to exert control over an animal's behaviour, simply by activating or inactivating the identified neural mechanism.</p><p>An additional inference is that when an animal is going about its normal business in the natural world, its behaviour is similarly <italic toggle="yes">being caused by</italic> the firing patterns of these neurons, in a way that allows us to not only successfully explain the occurrence of this type of behaviour under laboratory conditions, but also to explain its occurrence in more naturalistic settings. As articulated by Deisseroth and colleagues: ‘This integrated approach now supports optogenetic identification of the <italic toggle="yes">native</italic>, necessary and sufficient causal underpinnings of physiology and behavior on acute or chronic timescales and across cellular, circuit‐level or brain‐wide spatial scales’ (Kim et al. <xref rid="ejn70064-bib-0060" ref-type="bibr">2017</xref>, p. 222, our emphasis in bold).</p><p>The question for our purposes is: how should we interpret these findings? What do they tell us with regard to our original question of ‘what causes a behavior to occur?’ Faced with the evidence of optogenetic control over animal behaviour, it is hard to resist the rather stark impression that the manipulated neural variables are <italic toggle="yes">the</italic> explanatorily relevant causal elements of the behaviour in question—They are what is ‘responsible for’ or ‘in control of’ that effect. In particular, the capacity to exogenously <italic toggle="yes">control</italic> behaviour in real‐time, by activating some neurons or other, strongly creates the impression that one has successfully identified the primary <italic toggle="yes">causes</italic> of that behaviour. After all, if we understood how the brain generates a behaviour well enough to be able to control the behaviour through neural manipulations, one might wonder what else is there left to understand? (cf. Krakauer et al. <xref rid="ejn70064-bib-0063" ref-type="bibr">2017</xref>).</p><p>We call this view of causation within the brain, and between brain and behaviour, the ‘<italic toggle="yes">driving</italic>’ <italic toggle="yes">view of causation</italic>, as it is what is implied by the driving metaphor that is commonly used to describe the results of these optogenetic studies. Consider, for example, the recent discovery ‘that a subpopulation of LH [lateral hypothalamus] GABAergic neurons … specifically drives appetitive behaviors in mice’ (Siemian et al. <xref rid="ejn70064-bib-0103" ref-type="bibr">2021</xref>, p. 1). Or several recent studies that have impressively applied systematic optogenetic activation of individual neurons or sets of neurons across the nematode and fruitfly nervous systems to derive the map of responses that follow from each such activation. In the case of the nematode <styled-content style="fixed-case" toggle="no">C. elegans</styled-content>, for example, this work is presented as a ‘neural signal propagation atlas’ (Randi et al. <xref rid="ejn70064-bib-0085" ref-type="bibr">2023</xref>). The authors describe how ‘direct measures of signal propagation allow us to define mathematical relations that describe how the activity of an upstream neuron drives activity in a downstream neuron’ (p. 406), or, more broadly, ‘how a stimulus in one part of the network drives activity in another’ (p. 413).</p><p>Similarly, in the case of the fruit fly brain (Pospisil et al. <xref rid="ejn70064-bib-0081" ref-type="bibr">2024</xref>), the authors state that: ‘A long‐standing goal of neuroscience is to obtain a causal model of the nervous system. This would allow neuroscientists to explain animal behavior in terms of the dynamic interactions between neurons’. (p. 2). By systematically optogenetically stimulating different regions and recording the consequences, the authors claim to be able to move beyond the static connectome and model what they call the ‘effectome’, or ‘causal model of the fly brain’: a model of the activity that each node of the network <italic toggle="yes">drives</italic> into effect, when activated.</p><p>Using a driving metaphor to conceptualise neural activity in this way reflects a legacy of foundational work on simple reflex systems, which are both the origin of our initial insights into neural signalling (Sherrington <xref rid="ejn70064-bib-0100" ref-type="bibr">1910</xref>) and the entry point for many introductory neuroscience texts (as discussed by Brembs <xref rid="ejn70064-bib-0009" ref-type="bibr">2021</xref>; Buzsáki <xref rid="ejn70064-bib-0012" ref-type="bibr">2019</xref>; Cisek <xref rid="ejn70064-bib-0015" ref-type="bibr">1999</xref>; Cobb <xref rid="ejn70064-bib-0017" ref-type="bibr">2020</xref>; Dewey <xref rid="ejn70064-bib-0025" ref-type="bibr">1896</xref>). In these systems, a sensory signal is detected and a series of neural relays is initiated, with each element <italic toggle="yes">driving</italic> the activity of the succeeding one, like dominos in a chain, until a pre‐determined behaviour results.<xref rid="ejn70064-note-0003" ref-type="fn">
+<sup>1</sup>
+</xref> In seeking to apply this conceptual framework to other systems in the brain, there is perhaps a sense that the logic of these simple reflex circuits can simply be scaled up and complexified, to explain what goes on at the level of larger neural systems, or even the whole brain.</p><p>This entirely feedforward, driving view of causation was articulated as early as 1890, by William James, who wrote that ‘The whole neural organism, it will be remembered, is, physiologically considered, but a machine for converting stimuli into reactions’ (James <xref rid="ejn70064-bib-0056" ref-type="bibr">1890</xref>, pp. 372; as quoted by Brembs <xref rid="ejn70064-bib-0009" ref-type="bibr">2021</xref>). The suggestion is that, in almost every case, the appropriate way to understand a neuron's firing activity is as following inevitably or passively from the firing of a neuron upstream of it: The activity in upstream neurons drives or necessitates the activity we see in downstream neurons. And thus, ultimately, it drives and necessitates the eventual behaviour.</p><p>For our purposes, the crucial upshot of this ‘driving’ view of causation in the brain, within the context of neuroscience's search of neural mechanisms, is that it paints a picture of the causes of behaviour that is inherently reductive in three key ways (Figure <xref rid="ejn70064-fig-0001" ref-type="fig">1</xref>). First, it suggests a <italic toggle="yes">vertically reductive</italic> perspective in which, while one might conveniently and even effectively <italic toggle="yes">describe</italic> the processes of behavioural control in terms of mental states, like beliefs or desires, or cognitive operations or decisions, these are not seen as the right level for a truly <italic toggle="yes">causal</italic> explanation. Instead, it is the so‐called neural ‘vehicles’ of these states (i.e. the activity of neural <italic toggle="yes">mechanisms</italic>) that are taken to be doing the ‘real’ causal work in <italic toggle="yes">driving</italic> the downstream behavioural effect. From this perspective, mental and cognitive states are <italic toggle="yes">explained away</italic> as mere epiphenomena; there is simply no room left in the causal schema for anything like the agent's conscious deliberations, or even just its cognitive processes per se, to make any sort of difference to how it behaves.</p><fig position="float" fig-type="FIGURE" id="ejn70064-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Varieties of causal reduction. Taking neural mechanisms to be the explanatorily relevant causes of a behaviour entails a vertical reduction in ontological levels, from the cognitive to the neural, a horizontal reductionism, involving isolation and decomposition, and a temporal reduction, with an exclusive focus on synchronic states.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="EJN-61-0-g004.jpg"><?image-name EJN-61-0-g004.jpg?><?image-size 87024?><?image-md5 e8c15bf0216b263b52572bc57711c74f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 730?><?image-original-width 1064?><?image-scaled-height 486?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5b12/11903913/e8c15bf0216b/EJN-61-0-g004.jpg?><?thumb-name EJN-61-0-g004.gif?><?thumb-size 2481?><?thumb-md5 15771bb3a04f97b2f5ea4a483c8f5149?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 116?><?thumb-cloudpmc-urn urn:cdn:blobs/5b12/11903913/15771bb3a04f/EJN-61-0-g004.gif?></graphic></fig><p>Second, this approach entails a <italic toggle="yes">horizontally reductive</italic> perspective in that it assumes that we can decompose the nervous system into various neural parts and isolate the explanatorily relevant causes of any specific behaviour to the activity of <italic toggle="yes">just some of those parts</italic>, allowing us to effectively ignore its wider neural context. From this perspective, the organism itself—as a causal agent—recedes from view or even disappears entirely from causal explanations of its own behaviour (Franklin <xref rid="ejn70064-bib-0040" ref-type="bibr">2014</xref>; Potter and Mitchell <xref rid="ejn70064-bib-0082" ref-type="bibr">2022</xref>). Even when these explanations are couched at the level of extended circuits and larger systems, the sense remains that the behaviour of the organism at any moment is simply being controlled by a subset of its neural parts.</p><p>Lastly, and less obviously, such approaches also imply a view of behaviour that is <italic toggle="yes">temporally reductive</italic>. Viewing an organism's behaviour as being <italic toggle="yes">driven</italic> into action primarily by the activation of a specific neural mechanism strongly implies that all one needs to know about the causes of a given behaviour is the currently active patterns of neural activity. From this perspective, behaviour is depicted as the outcome of an entirely Markovian neural process. Neither the historical context that shaped these neural processes, nor the organism as a <italic toggle="yes">diachronic</italic> entity with extension and continuity in time, are considered relevant to the causal explanation of its behaviour.</p><p>In this paper, we argue that the reductive focus on synchronic neural mechanisms provides an incomplete and misleading way to think about the causes of behaviour because it relies on a needlessly narrow conception of causality. When we only have reductive, synchronic frameworks for thinking about causation, such as the driving metaphor, then it is inevitable that we will only see reductive, synchronic answers to our question of ‘what causes a behavior?’. These will necessarily be ones that tend to eliminate the organism itself from the causal picture. Crucially, such a view ignores the fact that the patterns of neural activity <italic toggle="yes">mean something</italic> to the organism and that the causality in the system depends on that meaning.</p><p>Here, we introduce a range of well developed, non‐reductive and temporally extended notions of causality from philosophy, which neuroscientists may be able to draw on in order to bring the organism back into the picture, as a causal agent unto itself, while still grounding causation in respectable scientific terms. In particular, we argue that a full understanding of causation in living organisms requires a diachronic view, extended through time, which centres the <italic toggle="yes">meaning</italic> of neural states. Such a view offers ways to understand the relationship between cognitive and neural processes without eliminating the former or reducing them to the latter.</p></sec><sec sec-type="opening-section" id="ejn70064-sec-0002"><label>2</label><title>Production and Dependence Causes</title><p>A common folk conception of causation simply equates causes with physical forces. On this view, a cause is an event that <italic toggle="yes">produces</italic> an outcome through a transfer of energy—what List and Menzies call some causal ‘oomph’, as in one billiard ball hitting another (List and Menzies <xref rid="ejn70064-bib-0065" ref-type="bibr">2017</xref>). This is known in the philosophical literature as a ‘producing’ <italic toggle="yes">notion of causation</italic> (Hall <xref rid="ejn70064-bib-0049" ref-type="bibr">2004</xref>) and we can see echoes of this view in the ‘driving’ language employed in the examples above (even though synaptic transmission does not in fact involve a transfer of energy, per se, or of any physical force).</p><p>An alternative conception of causation, popular in the philosophical literature, is a broader notion known as ‘difference‐making’ or ‘dependence’ causation (Hall <xref rid="ejn70064-bib-0049" ref-type="bibr">2004</xref>; Woodward <xref rid="ejn70064-bib-0117" ref-type="bibr">2005</xref>; Pearl <xref rid="ejn70064-bib-0075" ref-type="bibr">2009</xref>; List and Menzies <xref rid="ejn70064-bib-0065" ref-type="bibr">2017</xref>; Barack et al. <xref rid="ejn70064-bib-0005" ref-type="bibr">2022</xref>). Under this view, causes are thought of as counterfactual <italic toggle="yes">difference‐makers</italic>—that is, a cause is taken to be any variable that could have changed how some event unfolded, had it been different to how it actually was. This captures the intuition that when we think of A as a cause of B happening, we usually mean that if A had not been the case, B would not have occurred.</p><p>The difference‐making notion of causation clearly includes within its remit the producing (or ‘driving’) causes that supply some ‘oomph’ in bringing about an outcome, but it also makes room for a much wider range of conditions and factors to count as causal—those that <italic toggle="yes">also</italic> had to obtain in order for the producing cause to have the effect it did. Consider, for example, the event of a ball smashing a window. The movement of the ball is of course the producing cause of this event: The transfer of kinetic energy from the ball to the window imparts a physical force (an ‘oomph’) onto the bonds between the molecules of the glass, causing them to break and the window to shatter. However, there are many other <italic toggle="yes">dependence</italic> causes of the event which were also necessary for the producing cause to have the effect it does (e.g. the tensile strength of the window or the material of the ball). If these conditions were different in some specific way, then the smashing event would not have occurred.</p><p>Most physical events are like this, they are brought about by a combination of producing and dependence causes. However, when seeking to (causally) explain an event, we tend to ignore most of its dependence causes and focus primarily on the producing cause(s). That is because, for pragmatic reasons, we are usually interested in identifying only those difference‐makers that are most local to and <italic toggle="yes">most specific for</italic> the event in question. Most of the occurrent dependence conditions, such as the tensile strength of a window, are generic, inherent, and familiar properties of the system—and hence they lack sufficient ‘causal prominence’ (Tseng and Cheng <xref rid="ejn70064-bib-0113" ref-type="bibr">2024</xref>) to be of explanatory value or interest.</p><p>The ‘driving’, mechanistic view of causation in neuroscience assumes, similarly, that only the producing causes in the brain (i.e. the firings of neurons) are going to be explanatorily relevant or causally prominent in the generation of a behaviour. Yet, as we discuss in the next section, this assumption does not fit well with the neurobiology. In the case of the neural causes of behaviour, the dependence conditions in question are not ones that just <italic toggle="yes">happen</italic> to hold, as generic, fixed properties of the neurons involved. They are dynamical, contingent conditions that hold precisely because of the causal influence they exert over whether neurons fire or not; that is their function. Dependence causes in neuroscience are therefore not explanatorily eliminable in the way they often are in the non‐biological world. We consider below the many different kinds of dependence conditions that obtain in neural systems, how they come to be established, and how they ultimately support a kind of causal sensitivity in the brain that depends on meaning.</p></sec><sec id="ejn70064-sec-0003"><label>3</label><title>Criterial Causation</title><p>Conceptualising the workings of the brain through a driving metaphor that exclusively prioritises ‘producing’ causes creates the impression that causation between neurons and within neural circuits is fundamentally feedforward, sequential, and deterministic: Neurons get passively driven into action by their presynaptic inputs. But, as most neuroscientists are aware, and as explicitly articulated by Peter Ulric Tse, this is not a complete picture of how neuronal communication works (Tse <xref rid="ejn70064-bib-0112" ref-type="bibr">2013</xref>). Rather, how a neuron responds to incoming activity depends, in large part, on the configuration of its synaptic connections and on other biophysical parameters of the cell (like its current membrane potential). That is, the weights and nature of the synapses between neuron A and neuron B, taken within the context of all of B's other presynaptic inputs, and of the electrophysiological properties of B as a whole, collectively embody what Tse has termed <italic toggle="yes">the neuron's ‘</italic>criteria’ for <italic toggle="yes">firing</italic>—the conditions that must be met for a neuron to ‘release its effect’.</p><p>These criteria specify the <italic toggle="yes">types</italic> of presynaptic input the neuron would need to receive in order to produce an action potential (and, by extension, the <italic toggle="yes">types</italic> of input for which the neuron will remain inactive). These can include, for example, a threshold for firing based on number of action potentials arriving over a certain time window. More commonly, however, they specify complex spatiotemporal <italic toggle="yes">patterns</italic> of input to which the neuron is causally sensitive. For example, a neuron, due to its configuration of excitatory and inhibitory synapses, may require a particular <italic toggle="yes">spatial</italic> pattern of inputs for it to ‘release its effect’, such as those instantiating a logical AND/OR gate. Another neuron might be sensitive to a particular <italic toggle="yes">temporal</italic> pattern, such as a certain rate or timing of inputs.</p><p>A neuron's criteria for firing are therefore a type of dependence cause: By changing the criteria (e.g. by changing the weights of its incoming synapses), one can exert control over whether the neuron will fire or not, given the same set of presynaptic inputs. Tse labels this type of causation ‘criterial causation’.<xref rid="ejn70064-note-0004" ref-type="fn">
+<sup>2</sup>
+</xref>
+</p><p>Crucially, for our purposes, these criterial dependence causes are not explanatorily eliminable—in the way that dependence conditions in the non‐biological world often are—when it comes to understanding neuronal communication and, by extension, how the brain generates behaviour. That is because, first, these criteria are not generic, generalisable properties of neurons. They are contingent, and largely idiosyncratic, features of individual neurons given their specific synaptic configuration and intracellular state. One therefore cannot know whether a postsynaptic neuron will fire based solely on knowledge of its presynaptic action potentials. Second, the conditions placed on a neuron's inputs are dynamic. They are not fixed or static properties of the neuron; they are frequently changing as a result of regular synaptic reconfigurations and the cell's recent firing history. One therefore <italic toggle="yes">also</italic> cannot know whether a postsynaptic neuron will fire based solely on information about its presynaptic action potentials <italic toggle="yes">plus</italic> knowledge of its prior criterial configuration. Given this, some have suggested that ‘the state of a neural network might better be described by specifying the state of its synapses than the firing pattern of its neurons. We might even extend this viewpoint by stating that the role of synapses is to control neuronal firing within a neural circuit’ (Abbott and Regehr <xref rid="ejn70064-bib-0001" ref-type="bibr">2004</xref>, p.802)—which, we would suggest, is done by specifying the criteria to which neuronal firing is causally sensitive.</p><p>Indeed, as Tse has comprehensively argued (2013), and as we will show throughout the remainder of this paper, the ability to change a neuron's criteria through synaptic reconfiguration, sometimes in real time, is ultimately at the heart of how the brain generates behaviour. The configuration and weights of incoming synaptic connections onto any neuron are shaped by the long history of evolution, by learning from individual experience, and by the current state of the organism, including its current cognitive activities. It is these criteria that endow neurons with the functionalities and selective sensitivities that make them useful to the organism.</p><p>One might worry, however, that this concept of criterial causation really just refers to situations in which <italic toggle="yes">multiple</italic> different upstream causes are required to <italic toggle="yes">produce</italic> a single downstream effect—and, hence, that the situation is actually entirely compatible with a driving view of causation after all.<xref rid="ejn70064-note-0005" ref-type="fn">
+<sup>3</sup>
+</xref> There is, of course, some sense in which this is true. However, the value of the criterial causation concept is precisely in bringing into focus the role of the dependence relations that are implicitly underlying and, in fact, <italic toggle="yes">creating</italic> such ‘many‐cause’ situations. It draws our attention to the fact that how and why the system came to be configured in such a way that those particular upstream causes bring about that specific downstream effect is fundamental to explaining and understanding even basic neuron‐to‐neuron communication, let alone how the brain generates behaviour <italic toggle="yes">in toto</italic>.</p><p>The neurophysiology of neuronal communication therefore invites us to invert the driving view of causation, in which the activities of some neurons simply drive their downstream partners, given strong enough activation. And to, instead, incorporate the notion of criterial causation into our conceptual toolkit, wherein, due to their sensitivity to <italic toggle="yes">types</italic> of input, downstream neurons ought to be viewed as, in an important sense, <italic toggle="yes">interpreting</italic> the signals they receive (Figure <xref rid="ejn70064-fig-0002" ref-type="fig">2</xref>). That is, it forces us to consider how and why a neuron came to be configured such that it responds to its inputs in the way that it does.</p><fig position="float" fig-type="FIGURE" id="ejn70064-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Inverting the driving metaphor. The top row shows a driving relationship between neurons A and B, where B is effectively a passive element—activity in A <italic toggle="no">drives</italic> activity in B. The bottom row inverts this relationship, highlighting the active role that neuron B plays in <italic toggle="no">interpreting</italic> its inputs, according to the criteria embodied in its synaptic connections and cellular physiology.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="EJN-61-0-g001.jpg"><?image-name EJN-61-0-g001.jpg?><?image-size 75444?><?image-md5 cb67e63666f98268411a5e00091f3e9f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 599?><?image-original-width 1064?><?image-scaled-height 399?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5b12/11903913/cb67e63666f9/EJN-61-0-g001.jpg?><?thumb-name EJN-61-0-g001.gif?><?thumb-size 2992?><?thumb-md5 2454085b9516bd8b042544c1d373ff69?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 142?><?thumb-cloudpmc-urn urn:cdn:blobs/5b12/11903913/2454085b9516/EJN-61-0-g001.gif?></graphic></fig><p>Note that the presence of this sort of criterial causation within the brain immediately undercuts the intuition that an optogenetically identified neural variable—even when it gives us exogenous control over a given behaviour and is both necessary and sufficient for its occurrence—is <italic toggle="yes">the</italic> explanatorily relevant cause of that behaviour. On the contrary, embracing the concept of criterial causation allows us to see that the identified neural activity can only ever ‘drive’ a behavioural effect within the context of the rest of the nervous system.</p><p>A comprehensive answer to the question ‘what is causing this behavior to occur?’ must therefore also take into consideration the configuration of the rest of the system. Indeed, as we will discuss below, this concept of criterial causation lays the groundwork for us to see how the configuration of the system grounds the meaning of neural patterns, <italic toggle="yes">which is ultimately what underpins their causal efficacy</italic>. Manipulating these criteria also provides a means of top‐down causation by which organisms can alter neural sensitivities, in order to actively guide their own behaviour in real time. This requires a more expansive repertoire of causal concepts, harkening back to the sort of causal pluralism proposed by Aristotle.</p></sec><sec id="ejn70064-sec-0004"><label>4</label><title>Causal Pluralism</title><p>Embracing a plurality of causal concepts in neuroscience is therefore essential to developing a full understanding of the causes of behaviour. This is not a novel idea. Aristotle famously developed a scheme incorporating multiple kinds of causation of observed events or phenomena (Falcon <xref rid="ejn70064-bib-0035" ref-type="bibr">2023</xref>). These have been translated as the <italic toggle="yes">material</italic>, <italic toggle="yes">efficient</italic>, <italic toggle="yes">formal</italic>, and <italic toggle="yes">final</italic> causes. These concepts do not map comfortably into modern terms, but, very loosely, we can understand the <italic toggle="yes">material</italic> and <italic toggle="yes">efficient causes</italic> as referring to what a thing is made of and what kind of physical forces are acting on it. These concepts therefore roughly capture what might nowadays be called ‘mechanism’ in neuroscience, and could be seen as referring to the type of synchronic, producing causes that underlie the ‘driving’ metaphor (Gomez‐Marin <xref rid="ejn70064-bib-0046" ref-type="bibr">2017</xref>).</p><p>Aristotle's <italic toggle="yes">formal cause</italic> is a somewhat fuzzier concept but is generally taken as referring to the essence or set of properties that makes an object or system that kind of thing and no other; that is, the characteristic way in which the material is organised (its form). For our purposes, the important parallel would be with the <italic toggle="yes">configuration</italic> of the nervous system (including synaptic configurations) and the causal efficacy of the <italic toggle="yes">information</italic> (literally) that configuration represents or embodies (Farnsworth <xref rid="ejn70064-bib-0037" ref-type="bibr">2022</xref>).</p><p>Lastly, Aristotle's notion of a <italic toggle="yes">final cause</italic> asks the question: Why did something happen? For what purpose? It thus allows that <italic toggle="yes">having a purpose</italic> can, in its own right, be a cause of something happening. The concepts of formal and final causes are thus essentially diachronic—they reflect the way the system has come to be configured by past events, and the future‐directed functionalities that the system enables.</p><p>Aristotle therefore took a pluralistic approach to causation, seeing these various causes as complementary ways of explaining natural phenomena, based on different, equally valid perspectives or <italic toggle="yes">types</italic> of causation. Echoes of this way of thinking can also be found in Niko Tinbergen's principles of ethology (Tinbergen <xref rid="ejn70064-bib-0111" ref-type="bibr">1963</xref>), which encompassed four complementary questions, all of which need answering to fully explain a behaviour:
+<list list-type="order" id="ejn70064-list-0001"><list-item id="ejn70064-li-0001"><p>Function (or adaption): Why is the animal performing the behaviour?</p></list-item><list-item id="ejn70064-li-0002"><p>Evolution (or phylogeny): How did the behaviour evolve?</p></list-item><list-item id="ejn70064-li-0003"><p>Causation (or mechanism): What causes the behaviour to be performed?</p></list-item><list-item id="ejn70064-li-0004"><p>Development (or ontogeny): How has the behaviour developed during the lifetime of the individual?</p></list-item></list>
+</p><p>Regrettably, in the history of science, Aristotle's formal and final causes were explicitly rejected and talk of organisation or purpose being causally efficacious was largely omitted from polite scientific discourse. Francis Bacon, who was so influential in the 1600’s in codifying the scientific method and the <italic toggle="yes">scientific mindset</italic>, argued that science should be solely concerned with material and efficient causes—that is, with mechanism, or matter in motion—i.e. causation as production (Klein <xref rid="ejn70064-bib-0062" ref-type="bibr">2020</xref>). He consigned formal and final causes to metaphysics, or what he called ‘magic’.</p><p>Yet, as should be clear from the preceding discussion, formal causes—when conceptualised in more modern terms as configuration‐based dependence conditions (Farnsworth <xref rid="ejn70064-bib-0037" ref-type="bibr">2022</xref>)—are very much alive and well in systems where criterial causation is at play. One of the key insights from recognising that neurons are not just being passively driven by their presynaptic inputs, but are, in an important sense, <italic toggle="yes">actively</italic> sensing and interpreting these inputs, is that it becomes easy to see how <italic toggle="yes">efficient</italic>—or what we might now call <italic toggle="yes">producing</italic>—causes within the brain (i.e. neuronal firings) necessarily depend on the distribution, organisation, and thus configuration of a given neuron and the system surrounding it (Farnsworth <xref rid="ejn70064-bib-0036" ref-type="bibr">2018</xref>). As we have seen, the organisation of systems, on both a local and global scale, demonstrably helps to set the criteria by which individual neurons will ‘release their effect’, and is thus undoubtedly a causal factor in the generation of behaviour. Similarly, at a higher level, the criteria for whether a population of neurons will adopt one attractor state or another, given some pattern of inputs, are embodied in the synaptic connections from population A to population B, as well as the connections within population B (Deco and Rolls <xref rid="ejn70064-bib-0023" ref-type="bibr">2006</xref>; Semedo et al. <xref rid="ejn70064-bib-0098" ref-type="bibr">2019</xref>).</p><p>It is clear, therefore, that identifying a necessary and sufficient neural mechanism of a behaviour Y, using experimental manipulations, need not imply that one must adopt a horizontally or temporally reductive view with respect to the question of ‘what caused Y?’. Instead, our capacity to exogenously control the behaviour shows only that we have learned how to coax the system into behaving in a particular way, by giving it the sort of prompt, stimulus, or information <italic toggle="yes">that it tends to react to in that particular way</italic>. As Alex Gomez‐Marin puts it:</p><p>
+<disp-quote content-type="quotation" id="ejn70064-blkfxd-0002"><p>‘<italic toggle="yes">We say “circuit X is sufficient” for the cat to behave but what we really mean —and tragically omit — is that “it is sufficient for us to activate circuit X” in order to observe the cat's natural behavior</italic>’ (2017, p.6).</p></disp-quote>
+</p><p>In other words, successful optogenetic control requires us to understand only a small amount about <italic toggle="yes">how</italic> behaviour Y is actually being generated, causally speaking—specifically, it relies on knowing only the producing or efficient causes of that effect. For a more comprehensive understanding, we would (at least) need to understand the organisation or configuration of the rest of system, which enables the identified neural activity to have the effect it does.</p><p>One might wonder, however, how exactly it is that the system's organisation plays its pivotal causal role? We have argued that it does so by instantiating criterial dependence conditions at the neuronal level, but what exactly does this mean? How should we think of the nature of the causality at play here? This kind of contextual thinking, we suggest, can be understood in terms of the notion of <italic toggle="yes">causal constraints</italic>.</p></sec><sec id="ejn70064-sec-0005"><label>5</label><title>Constraints as Causes</title><p>‘Constraints are entities, processes, events, relations, or conditions that raise or lower barriers to energy flow without directly transferring kinetic energy’. (Juarrero <xref rid="ejn70064-bib-0058" ref-type="bibr">2023</xref>, p. 49). Consider, for example, a riverbank structuring the flow of water. Or, more relevantly, the configuration of synapses structuring the flow of neurotransmitters and ions between neurons.</p><p>The idea that such constraints can act as <italic toggle="yes">causes</italic> may seem controversial if one takes physical forces (i.e. efficient or production causes) to be the only <italic toggle="yes">real</italic> type of causation. However, as we already seen—and as forcefully argued by Alicia Juarrero (<xref rid="ejn70064-bib-0057" ref-type="bibr">1999</xref>, <xref rid="ejn70064-bib-0058" ref-type="bibr">2023</xref>), Lauren Ross (<xref rid="ejn70064-bib-0090" ref-type="bibr">2023</xref>), Terrance Deacon (<xref rid="ejn70064-bib-0022" ref-type="bibr">2011</xref>) and others—causation by constraint is ubiquitous and need not be considered metaphysically problematic: Any structure or process that ‘change[s] the dynamics of the underlying processes without being altered themselves (at least not at the same time scale)’ (Roli et al. <xref rid="ejn70064-bib-0088" ref-type="bibr">2022</xref>, p.4) can rightfully be thought of as a cause of downstream effects, even without <italic toggle="yes">itself</italic> imparting any ‘causal oomph’, in virtue of the fact that if one were to intervene on the constraining structure or process in a controlled way, it would lead reliably to changes in the downstream effect. This really is nothing more than saying that the way a system is configured—what physicists call the ‘initial conditions’ or ‘boundary conditions’—will constrain the distribution of physical forces and affect how they play out. And it is in this way, we suggest, that a neuron's ‘criteria’ for firing gets set: The configuration of the system embodies a set of constraints that structure the flow of energy into a postsynaptic neuron in such a way that sets conditions on the <italic toggle="yes">types</italic> or <italic toggle="yes">patterns</italic> of presynaptic actions potentials to which the postsynaptic neuron will be causally sensitive.</p><p>It might be assumed that constraints can only ever be ‘limiting’ factors: structural features of the system that merely <italic toggle="yes">restrict</italic> the way that energy (or information or causal influence) flows through it (Ross <xref rid="ejn70064-bib-0090" ref-type="bibr">2023</xref>), and therefore do not help to generate or bring about any interesting effects themselves. However, as Juarrero and others have argued, constraints at one level often act as ‘enabling’ factors, allowing the emergence of functionalities at higher levels (Hooker <xref rid="ejn70064-bib-0052" ref-type="bibr">2013</xref>; Juarrero <xref rid="ejn70064-bib-0057" ref-type="bibr">1999</xref>; Juarrero <xref rid="ejn70064-bib-0058" ref-type="bibr">2023</xref>; Raja and Anderson <xref rid="ejn70064-bib-0084" ref-type="bibr">2021</xref>; Ross et al. <xref rid="ejn70064-bib-0092" ref-type="bibr">2024</xref>; García‐Valdecasas and Deacon <xref rid="ejn70064-bib-0044" ref-type="bibr">2024</xref>). To see this, we have to go beyond a simple snapshot perspective on the system, and recognise that the way in which the organisation of a system constrains the possibility space of what happens within it actually <italic toggle="yes">enables</italic> certain phenomena to occur, certain tasks to be performed, and certain (emergent) global or macroscopic properties to obtain, that would otherwise be impossible. As described by Winning and Bechtel: ‘By restricting some degrees of freedom of its components and thereby enabling the whole mechanism to do things that would otherwise not be possible, <italic toggle="yes">constraints determine the causal powers of a machine or mechanism</italic>’ (Winning and Bechtel <xref rid="ejn70064-bib-0116" ref-type="bibr">2018</xref>, p. 307, our emphasis in bold).</p><p>This idea is commonplace in the design of our artefacts. A computer, for example, is designed in such a way as to constrain the flow of electrons within its circuits, to support some functionality. These design constraints do not violate any of the low‐level laws of physics—They simply add another level of causation, one that is every bit as important in determining how the system actually behaves. The same is true in living systems—The functionalities that interest biologists, from molecular and cellular to physiological levels, are embodied by sets of constraints (Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>).</p><p>These kinds of enabling constraints are ubiquitous in neural systems, where they affect the flow of information and causality, more than energy, per se (though they do have real physical effects on the flow of ions in and out of neurons, rather than directly between them). For example, in the Hodgkin‐Huxley model of neuronal conductances, global parameters such as voltage across the membrane affect local variables such as ion channel opening, in turn changing the global electrical field, which feeds back onto the channels, and so on (Hodgkin and Huxley <xref rid="ejn70064-bib-0050" ref-type="bibr">1952</xref>). And as we have seen above, variation in these parameters of cellular excitability, along with those of synaptic transmission, can set the criteria that determine whether or not a downstream neuron will ‘release its effect’ in response to any given pattern of incoming synaptic activity.</p><p>In populations of neurons, we also see <italic toggle="yes">global constraint regimes</italic>, which can generate self‐organising dynamics and emergent behaviour, often referred to as ‘<italic toggle="yes">whole‐part causation</italic>’. The central idea here is that local interactions among parts collectively generate global dynamical <italic toggle="yes">structures</italic> or <italic toggle="yes">fields</italic>, and the order parameters of these global structures can then influence and constrain how the parts behave (Ismael <xref rid="ejn70064-bib-0054" ref-type="bibr">2011</xref>; Juarrero <xref rid="ejn70064-bib-0058" ref-type="bibr">2023</xref>; Prigogine and Stengers <xref rid="ejn70064-bib-0083" ref-type="bibr">1984</xref>). In neural systems, there is good evidence, for example, that collective electrical fields (of the kinds we can detect as local field potentials or by EEG or MEG) can affect individual neuronal excitability. This kind of ephaptic coupling has been proposed as a global control mechanism that can help coordinate neuronal activity (Pinotsis et al. <xref rid="ejn70064-bib-0080" ref-type="bibr">2023</xref>; van Bree et al. <xref rid="ejn70064-bib-0115" ref-type="bibr">2024</xref>). Oscillations of electrical potential are thought to play a similar role, enabling selective communication across brain areas, allowing multiplexed signal transmission, and entraining the timing of neural firings with perceptual or behavioural variables of interest (Buzsáki <xref rid="ejn70064-bib-0010" ref-type="bibr">2006</xref>; Lee et al. <xref rid="ejn70064-bib-0064" ref-type="bibr">2024</xref>; van Bree et al. <xref rid="ejn70064-bib-0115" ref-type="bibr">2024</xref>).</p><p>Another kind of self‐organising dynamic is evident in the global states and trajectories of activity observed in neuronal populations. The network of excitatory and inhibitory interactions in any interconnected population will lead to the emergence of <italic toggle="yes">attractor states</italic>—i.e. patterns of activity that are more stable and in which the system spends more time (Durstewitz et al. <xref rid="ejn70064-bib-0028" ref-type="bibr">2023</xref>; Ebitz and Hayden <xref rid="ejn70064-bib-0029" ref-type="bibr">2021</xref>; Miller <xref rid="ejn70064-bib-0069" ref-type="bibr">2016</xref>). These states thus reflect the way in which the global <italic toggle="yes">constraint regime</italic>, embodied in the organisation of the network, can be said to be an enabling cause of phenomena such as low‐dimensional manifolds, in virtue of the way in which it constrains the possibility space of activity within the network (Silberstein and Chemero <xref rid="ejn70064-bib-0105" ref-type="bibr">2013</xref>; Ross et al. <xref rid="ejn70064-bib-0092" ref-type="bibr">2024</xref>).</p><p>In these systems, it should hopefully be clear that the arrow of causation is not exclusively bottom‐up: It is not just neuronal cause‐and‐effect ‘driving’ behavioural outcomes. The constraint regimes responsible for setting a neuron's criteria for firing, and for enacting different forms of whole‐part causation and attractor states, are <italic toggle="yes">also</italic> essential causal contributors to how the brain is generating behaviour. And thus are necessary to understand in order to <italic toggle="yes">explain</italic> behavioural phenomena (Durstewitz et al. <xref rid="ejn70064-bib-0028" ref-type="bibr">2023</xref>; Gallego et al. <xref rid="ejn70064-bib-0043" ref-type="bibr">2017</xref>; Robson and Li <xref rid="ejn70064-bib-0087" ref-type="bibr">2022</xref>).</p><p>We therefore argue that the organisation of the system and the dynamical constraint regime it embodies are a key part of the causal story of any given behaviour, and are therefore in need of explanation if we are to fully understand how behaviour is being generated. This means we have to look beyond mechanistic and synchronic ‘how’ questions and also ask diachronic ‘why’ questions to fully explain behaviour (Marr and Poggio <xref rid="ejn70064-bib-0066" ref-type="bibr">1976</xref>; Tinbergen <xref rid="ejn70064-bib-0111" ref-type="bibr">1963</xref>). First, ‘why’ in the sense of ‘how come?’—How did the system come to be organised in such a way that it embodies the particular constraint regime it does? And, second, ‘why’ in the sense of ‘what for?’—What is the reason for the system to be organised in this way rather than another way? Taking the ‘how come’ question first, philosopher Fred Dretske has argued that this speaks to another type of cause relevant to the question of ‘<italic toggle="yes">what causes a behavior to occur?</italic>’ He refers to this as a structuring cause.</p></sec><sec id="ejn70064-sec-0006"><label>6</label><title>Structuring Causes and Final Causes</title><p>In his account of mental causation, Dretske introduces a helpful distinction between <italic toggle="yes">triggering causes</italic> and <italic toggle="yes">structuring causes</italic> of behaviour (Dretske <xref rid="ejn70064-bib-0026" ref-type="bibr">1988</xref>). A triggering cause is an event, stimulus or condition that initiates the process that ultimately leads to the performance of, for example, a mouse's feeding behaviour. A triggering cause could therefore be the onset of a food stimulus. Similarly, the triggering cause of a car engine starting could be the turning of a key in the ignition.</p><p>A structuring cause, on the other hand, is an event that helps to create or shape <italic toggle="yes">the process</italic> itself; that is, the process that gets initiated by the triggering cause and that leads to the execution of the behaviour in question. A structuring cause could therefore be the wiring of a car or the event(s) that help to shape the neurophysiology of the mouse. As Dretske put it:</p><p>
+<disp-quote content-type="quotation" id="ejn70064-blkfxd-0003"><p>‘In looking for the cause of a process, we are sometimes looking for the triggering event: what caused the event C which caused the M [the behavioral phenomenon]. At other times we are looking for the events that shaped or structured the process: <italic toggle="yes">what caused C to cause M rather than something else</italic>. The first type of cause, the triggering cause, causes the process to occur now. The second type of cause, the structuring cause, is responsible for its being this process, one having M as its product, that occurs now’. (1988, pp. 42–45; our emphasis).</p></disp-quote>
+</p><p>Structuring causes are what enable the triggering cause to have the observable behavioural effect it does. In other words, structuring causes <italic toggle="yes">cause</italic> the constraint regime embodied in the system's organisation. These are distal (i.e. historical) events or conditions, over both evolutionary and individual timescales, that are thus every bit as much a part of the causation of a behaviour as the currently active neural states. This view aligns well with the perspectives of <italic toggle="yes">process philosophy</italic>, wherein living organisms are to be seen as temporally extended processes, rather than objects or substances whose existence can be captured in instantaneous states (Meincke <xref rid="ejn70064-bib-0067" ref-type="bibr">2019</xref>; Nicholson and Dupré <xref rid="ejn70064-bib-0074" ref-type="bibr">2018</xref>: Seibt <xref rid="ejn70064-bib-0096" ref-type="bibr">2016</xref>).</p><p>In addition to the ‘how come?’ question, we can also ask the ‘what for?’ question. The current organisational structure of any living system reflects the evolutionary history of the organism and is, thus, necessarily oriented towards a function or <italic toggle="yes">purpose</italic> to persist (Ellis <xref rid="ejn70064-bib-0032" ref-type="bibr">2012</xref>, <xref rid="ejn70064-bib-0033" ref-type="bibr">2016</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>)—in the sense that, in most cases, a system's macroscale organisation has been selected for <italic toggle="yes">because</italic> it helps to constrain microscale activity in a way that both enables and promotes survival‐enhancing behaviour. Indeed, this was Aristotle's insight with his fourth type of cause, the <italic toggle="yes">final cause</italic>. He thought that a defining characteristic of animal behaviour was its purposive and goal‐directed nature, and that this needed to be recognised in the causal schema one uses to understand and explain behaviour.</p><p>Talk of final causes and organismal purposiveness can appear somewhat vague a3nd perhaps even magical. However, we contend that Dretske's work on structuring causes helps to operationalise it in concrete terms. In particular, Dretske emphasises the role of learning and experience in shaping the neurophysiology of an organism. In the language of constraints, this means that the personal history of the organism causes changes to the global constraint regime, thereby acting as a structuring cause of its subsequent behaviours (for the reasons given above) in a way that is entirely natural and non‐mysterious. Likewise, the idea of a final cause, within this framework, does not need to entail some kind of retrocausality, with a future state reaching back in time to influence current behaviour; it is simply <italic toggle="yes">the current possession of a goal state</italic> (towards a desired future end) that has causal power in the system.</p><p>What this means is that one of the main causes of an organism's behaviour is quite literally its own historical interactions with the world and its past experiences. As we will argue in the coming sections, these interactions essentially build meaning and subjectivity into the causal architecture of the system, which is what ultimately guides its behaviour. If one buys this argument, then it becomes clear that if we want a full understanding of the causes of behaviour, we need to understand both the historical processes that allow organisms to acquire reasons and the current processes that enable them to act on the basis of those reasons.</p><p>As Michael Silberstein puts it: ‘For any particular synchronic‐frame or still‐shot of a biological system at a time t with some duration d, the determining features include diachronic multiscale interactions (context sensitivity) and global constraints outside the time‐slice in question’. He goes on to argue that: ‘when it comes to such complex biological systems one should take the word process very seriously and understand that such systems are spatially, temporally, functionally and in a thin sense teleologically extended’. (Silberstein <xref rid="ejn70064-bib-0104" ref-type="bibr">2021</xref>, pp. 370–371).</p></sec><sec id="ejn70064-sec-0007"><label>7</label><title>Macroscopic Causation and Informational Causation</title><p>Moving beyond a ‘driving’ conception of causation within the brain, and embracing criterial causation, creates the conceptual space necessary to see how macroscopic causes can exist within the brain. We have already seen how it enables global variables, dynamics, and constraints to be causally efficacious within living systems by virtue of setting (or <italic toggle="yes">structuring</italic>) the causal sensitivities of neurons and neural populations. However, it is also crucial to reiterate that, in most cases, this means that individual neurons or populations of neurons are tuned to respond to macroscopic <italic toggle="yes">patterns</italic> (i.e. spatiotemporally extended <italic toggle="yes">types</italic>) of incoming activity, rather than the specific details. This is true, for example, for neurons that respond to the <italic toggle="yes">rate</italic> of inputs over some time window, but which do not distinguish temporal patterns within such windows. And it is true for populations of neurons that are selectively responsive to low‐dimensional (macroscopic) patterns in their inputs, rather than the high‐dimensional (microscopic) details of each individual presynaptic neuron's firing (Ebitz and Hayden <xref rid="ejn70064-bib-0029" ref-type="bibr">2021</xref>; Gallego et al. <xref rid="ejn70064-bib-0043" ref-type="bibr">2017</xref>; Semedo et al. <xref rid="ejn70064-bib-0098" ref-type="bibr">2019</xref>). In the population‐coding paradigm, it is these higher‐order patterns that are thought to carry causal weight within the system (Barack and Krakauer <xref rid="ejn70064-bib-0004" ref-type="bibr">2021</xref>; Ebitz and Hayden <xref rid="ejn70064-bib-0029" ref-type="bibr">2021</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>, <xref rid="ejn70064-bib-0073" ref-type="bibr">2023b</xref>; Semedo et al. <xref rid="ejn70064-bib-0097" ref-type="bibr">2020</xref>). This also aligns with the important observation that the <italic toggle="yes">lack of firing</italic> of given neurons can be just as causally effective in the system as the firing of neurons (e.g. Pérez‐Ortega et al. <xref rid="ejn70064-bib-0076" ref-type="bibr">2024</xref>).</p><p>This kind of sensitivity to macroscopic patterns is observed empirically and is consistent with theoretical work demonstrating the efficacy of <italic toggle="yes">macroscopic causation</italic> (Comolatti and Hoel <xref rid="ejn70064-bib-0018" ref-type="bibr">2022</xref>; Ellis <xref rid="ejn70064-bib-0032" ref-type="bibr">2012</xref>; Flack <xref rid="ejn70064-bib-0039" ref-type="bibr">2017</xref>; Hoel et al. <xref rid="ejn70064-bib-0051" ref-type="bibr">2013</xref>; Rosas et al. <xref rid="ejn70064-bib-0089" ref-type="bibr">2024</xref>). In this view, what happens in the system is sensitive to the macrostates that subsystems within it occupy (and how they are interpreted by other subsystems), rather than the details of the microstates by which they are transiently realised. This is broadly akin to the way in which, in language, we are generally sensitive to the word that is being uttered, rather than to the specific acoustic and prosodic features of <italic toggle="yes">how</italic> it was uttered on that specific occasion.</p><p>Of course, any given macrostate must always be instantiated by some specific microstate at a given moment and one could argue that is where the real causation lies—at the lowest level of physical detail. However, two considerations argue against this interpretation.</p><p>First, due to the inherent noisiness of neuronal signalling and molecular and cellular processes in general (Faisal et al. <xref rid="ejn70064-bib-0034" ref-type="bibr">2005</xref>; Glimcher <xref rid="ejn70064-bib-0045" ref-type="bibr">2005</xref>; Rusakov et al. <xref rid="ejn70064-bib-0094" ref-type="bibr">2020</xref>; Sanborn et al. <xref rid="ejn70064-bib-0095" ref-type="bibr">2024</xref>), the microscale details of the system at any moment will not fully determine (in the sense of causally <italic toggle="yes">necessitating</italic>) what happens next (Tse <xref rid="ejn70064-bib-0112" ref-type="bibr">2013</xref>). This does not mean that the outcome will necessarily be settled by <italic toggle="yes">some particular</italic> random jigglings or jitterings at the molecular scale, however. What it does, in the words of physicist George Ellis, is introduce some <italic toggle="yes">causal slack</italic> into the system (Ellis <xref rid="ejn70064-bib-0030" ref-type="bibr">2008</xref>, <xref rid="ejn70064-bib-0032" ref-type="bibr">2012</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>). This means—as we have seen in Sections <xref rid="ejn70064-sec-0005" ref-type="sec">5</xref> and <xref rid="ejn70064-sec-0006" ref-type="sec">6</xref>—that the organisation of the system can come to embody some higher‐order constraints that really do have causal efficacy over how the system evolves (because the causation is not already exhausted by the lower‐level details (Kim <xref rid="ejn70064-bib-0061" ref-type="bibr">1993</xref>)).</p><p>Second, and as a result of this causal slack, these systems also come to be sensitive to higher‐order patterns, or macrostates that are <italic toggle="yes">multiply realisable</italic>—that is, where any given macrostate may be realised by many different microstates that are causally equivalent within the system (Figure <xref rid="ejn70064-fig-0003" ref-type="fig">3</xref>). If one understands causation in a <italic toggle="yes">counterfactual sense</italic> (List and Menzies <xref rid="ejn70064-bib-0065" ref-type="bibr">2017</xref>; Menzies and List <xref rid="ejn70064-bib-0068" ref-type="bibr">2010</xref>; Sinnott‐Armstrong <xref rid="ejn70064-bib-0106" ref-type="bibr">2019</xref>; Woodward <xref rid="ejn70064-bib-0117" ref-type="bibr">2005</xref>), then what this means is that the causal sensitivity of the system, in these cases, lies at the level of these coarse‐grained patterns, rather than the details of their neuronal instantiations (Albantakis et al. <xref rid="ejn70064-bib-0002" ref-type="bibr">2019</xref>; Semedo et al. <xref rid="ejn70064-bib-0098" ref-type="bibr">2019</xref>). That is, many changes to the microstate will <italic toggle="yes">not</italic> affect the outcome, unless they <italic toggle="yes">also</italic> change the coarse‐grained macrostate in a way that the downstream neurons are sensitive to. Crucially, because they average, spatially and temporally, over microscopic noise, the coarse‐grained macrostate patterns contain more <italic toggle="yes">effective information</italic> about the future (and past) states of the system than any given detailed and momentary microstate (Hoel et al. <xref rid="ejn70064-bib-0051" ref-type="bibr">2013</xref>; Rosas et al. <xref rid="ejn70064-bib-0089" ref-type="bibr">2024</xref>). Indeed, this must be the case for robust signalling in a network with noisy components (Deco et al. <xref rid="ejn70064-bib-0024" ref-type="bibr">2009</xref>; Tsimring <xref rid="ejn70064-bib-0114" ref-type="bibr">2014</xref>).</p><fig position="float" fig-type="FIGURE" id="ejn70064-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Multiple realisability and macroscopic causation. A given population of neurons (Population 1) will monitor its inputs, depending on the criteria embodied in its afferent and internal connectivity. These criteria will determine the causal sensitivity and response to incoming macroscopic patterns (A versus B), which are each realisable in multiple possible microstates (reprinted, with permission, from Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="EJN-61-0-g002.jpg"><?image-name EJN-61-0-g002.jpg?><?image-size 106486?><?image-md5 98cf5dc87e30eb35895b4d20dc685b6a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 827?><?image-original-width 1064?><?image-scaled-height 551?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5b12/11903913/98cf5dc87e30/EJN-61-0-g002.jpg?><?thumb-name EJN-61-0-g002.gif?><?thumb-size 2752?><?thumb-md5 ff06683da6a7b3ad37db85e69f98b9e4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 102?><?thumb-cloudpmc-urn urn:cdn:blobs/5b12/11903913/ff06683da6a7/EJN-61-0-g002.gif?></graphic></fig><p>In this sense, then, the system is causally sensitive to patterns or <italic toggle="yes">types</italic> of activity, constituted by <italic toggle="yes">equivalence classes</italic> of microscale details, <italic toggle="yes">which are established by</italic> the criterial configuration of downstream neuron(s) (Buzsáki <xref rid="ejn70064-bib-0011" ref-type="bibr">2010</xref>; Tse <xref rid="ejn70064-bib-0112" ref-type="bibr">2013</xref>). In other words, <italic toggle="yes">it is the configuration of the neurons interpreting the signals</italic> which generates the equivalence classes, by virtue of their sensitivity to patterns and insensitivity to details – effectively, a filtering or categorisation of their inputs. This is a form of, what we would call <italic toggle="yes">informational causation</italic>: The system becomes causally sensitive to information that is, to a large extent, <italic toggle="yes">created</italic> by the downstream neuron(s), not simply received or transmitted to them. The meaningful information in the system (i.e. what counts as ‘signal’/pattern) is not inherent in the presynaptic inputs themselves; it inheres in the active and selective <italic toggle="yes">interpretation</italic> of those inputs.</p><p>As we have seen, the way that these downstream neuron(s) come to interpret their inputs reflects, at least in part, the prior influences that have configured the system with the sensitivities it has. This raises the question: why do these prior influences affect the system in the way that they do? That is, why do the experiences of the system lead it to exhibit the sort of informational economy it does, and not a different sort of informational economy? The answer, we suggest, is that such historicity builds meaning and subjectivity into the causal architecture of the system by tuning neurons and neural populations to be sensitive to <italic toggle="yes">semantic information</italic>, making the macroscopic causation within the brain a form of <italic toggle="yes">meaningful causation</italic>.</p></sec><sec id="ejn70064-sec-0008"><label>8</label><title>Pragmatic and Semantic Meaning</title><p>We have already seen how the informational economy (embodied in the physical, dynamical configurations of the system, the constraint regime it enacts, and the neuronal ‘criteria’ this creates) is shaped by the system's historicity, such that it comes to reflect or instantiate the subjective perspective of the organism itself. In this section, we argue that this causally efficacious ‘subjective perspective of the organism’ should be viewed as a realisation of what is meaningful to the organism (Jaeger et al. <xref rid="ejn70064-bib-0055" ref-type="bibr">2024</xref>).</p><p>There are two senses in which patterns of neural activity can be meaningful for an organism: First, they may be <italic toggle="yes">about something</italic>. And second, they may be <italic toggle="yes">for something</italic>. The aboutness is most obvious for perceptual states, which typically reflect the presence of some stimulus in the environment at a current moment. More precisely, they represent an <italic toggle="yes">inference</italic> or belief about the existence of some objects out in the world that are the causes or sources of the incoming sensory data. An internal pattern can usefully represent such an object by virtue of ‘standing in exploitable relation to it’ (Shea <xref rid="ejn70064-bib-0099" ref-type="bibr">2018</xref>). That is, having such an internal representation allows the organism to take some action in relation to the object, which it could not do otherwise. This relates to the second criterion—that such internal representations be <italic toggle="yes">useful</italic> for something, where the usefulness depends on their ‘content’ (Millikan <xref rid="ejn70064-bib-0070" ref-type="bibr">1984</xref>, <xref rid="ejn70064-bib-0071" ref-type="bibr">1995</xref>). This links to the second sense of meaning, which is not just of aboutness, but salience or value to the organism. Such internal representations are not just <italic toggle="yes">referential</italic>, they are also, potentially at least, <italic toggle="yes">consequential</italic>.</p><p>In the simplest cases, the organism may have preconfigured control policies, which directly induce behavioural responses to particular stimuli. For example, lamprey will move away from a large, looming shadow (a potential predator), but towards a small, moving object (potential prey) in their visual field (Cisek <xref rid="ejn70064-bib-0016" ref-type="bibr">2019</xref>). Many species have similar prewired escape circuits and other innate approach/avoid preferences. We may say in these cases that the meaning is <italic toggle="yes">pragmatic</italic>—It is baked into the adaptiveness of the responses to the various stimuli (Mitchell <xref rid="ejn70064-bib-0073" ref-type="bibr">2023b</xref>). A purely synchronic explanation would locate the causation in the neural mechanisms of stimulus detection and linked action, but there is clearly also a kind of diachronic causation at play in the (evolutionary and developmental) <italic toggle="yes">structuring</italic> causes that led the system to be so configured.</p><p>In more complex cases, perceptual systems generate internal, genuinely <italic toggle="yes">semantic</italic> representations, which are decoupled from obligate action, and which are simply reported or made available to other parts of the nervous system (Mitchell <xref rid="ejn70064-bib-0073" ref-type="bibr">2023b</xref>). We call these semantic because they are <italic toggle="yes">indicative</italic>, rather than <italic toggle="yes">imperative</italic>. The meaning of these internal patterns of neural activity is grounded through the organism's individual history of sensorimotor exploration (Bahrick and Lickliter <xref rid="ejn70064-bib-0003" ref-type="bibr">2002</xref>; Barsalou <xref rid="ejn70064-bib-0006" ref-type="bibr">2008</xref>; Gopnik and Wellman <xref rid="ejn70064-bib-0048" ref-type="bibr">2012</xref>; Pezzulo and Castelfranchi <xref rid="ejn70064-bib-0078" ref-type="bibr">2007</xref>). This builds up a stored context of useful knowledge—about objects, their properties, their causal relations to other things, and their affordances for the organism.</p><p>The meaning of such states is thus not in the isolated, active states themselves, but is relational and distributed through the web of synaptic connections that embodies these kinds of knowledge (Barsalou <xref rid="ejn70064-bib-0006" ref-type="bibr">2008</xref>; Blouw et al. <xref rid="ejn70064-bib-0007" ref-type="bibr">2016</xref>). This kind of view can thus reconcile computational theories of mind (which involve operations over currently active states comprising ‘symbolic representations’) with connectionist theories (which supply the stable background context that grounds the meaning of the active states) (Mitchell <xref rid="ejn70064-bib-0073" ref-type="bibr">2023b</xref>; Piccinini <xref rid="ejn70064-bib-0079" ref-type="bibr">2022</xref>).</p><p>If we want to understand the causes of an organism's behaviour at any moment, we thus need to consider what its internal representations are and what those representations <italic toggle="yes">mean</italic> to the organism, based on its history, stored (distributed) knowledge, and prewired or learned control policies (embodying pragmatic or semantic meaning). Because of coarse graining and multiple realisability, the causation in this kind of system cannot be explicated entirely in terms of the active, synchronic neural mechanisms, the details of which are often arbitrary and incidental (Menzies and List <xref rid="ejn70064-bib-0068" ref-type="bibr">2010</xref>; Rosas et al. <xref rid="ejn70064-bib-0089" ref-type="bibr">2024</xref>) and which can even drift over time (Rule et al. <xref rid="ejn70064-bib-0093" ref-type="bibr">2019</xref>; Driscoll et al. <xref rid="ejn70064-bib-0027" ref-type="bibr">2022</xref>). Instead, it derives primarily from the <italic toggle="yes">meaning</italic> of these internal states—what the organism believes about the world and the threats and opportunities it presents—which results from its experiences through time.</p><p>This view was well articulated by Walter Freeman, who, several decades ago, anticipated the now‐popular ‘population doctrine’ of neural coding and the action‐oriented and affordance‐laden nature of neural representations: [These patterns of neural activity] ‘do not represent external objects; they embody and implement the meanings of objects for each individual, in terms of what they portend for the future of that individual, and what that individual should do with and about them’ (Freeman <xref rid="ejn70064-bib-0042" ref-type="bibr">2000</xref>, p.93). Modern systems neuroscience is now reinforcing this meaning‐laden view of the global patterns of neural dynamics (e.g. Thura et al. <xref rid="ejn70064-bib-0110" ref-type="bibr">2022</xref>; González‐Rueda et al. <xref rid="ejn70064-bib-0047" ref-type="bibr">2024</xref>; Khilkevich et al. <xref rid="ejn70064-bib-0059" ref-type="bibr">2024</xref>; Zutshi et al. <xref rid="ejn70064-bib-0119" ref-type="bibr">2024</xref>).</p><p>Of course, what an organism chooses to actually do in any given situation will also reflect its current internal states and motivational needs, as well as any ongoing goals or plans. The criteria for action are thus changing all the time and the system can be reconfigured on the fly to reflect this. A neuron or neural population's ‘criteria’ are therefore changeable, over slow timescales by learning, but also over very rapid timescales, in response to the very recent history of firing and incoming signals, including neuromodulators (Tse <xref rid="ejn70064-bib-0112" ref-type="bibr">2013</xref>). Synaptic weights between neurons are constantly being reconfigured on millisecond timescales, by contextual signals, which alter the gain and change the sensitivities to various incoming patterns. These can include effects of attention, arousal, oscillatory entrainment of the type described above, top‐down expectations, the selection of goals, and so on (Dayan <xref rid="ejn70064-bib-0021" ref-type="bibr">2012</xref>; Shine et al. <xref rid="ejn70064-bib-0102" ref-type="bibr">2021</xref>; Shine <xref rid="ejn70064-bib-0101" ref-type="bibr">2023</xref>; Taylor et al. <xref rid="ejn70064-bib-0108" ref-type="bibr">2024</xref>; Thiele and Bellgrove <xref rid="ejn70064-bib-0109" ref-type="bibr">2018</xref>).</p><p>These kinds of control mechanisms can be taken as examples of <italic toggle="yes">top‐down causation</italic> (Ellis <xref rid="ejn70064-bib-0031" ref-type="bibr">2009</xref>), in two senses. First, in a functional sense of information flowing from brain regions comprising higher levels of the functional hierarchy (concerned with the adoption and prioritisation of goals, for example) and constraining the dynamics of regions comprising lower levels (e.g. those concerned with shorter term action selection). And second, in a more controversial ontological sense of causation flowing from an emergent ‘mental’ (or even just cognitive) level to the neural levels ‘below’—i.e. in a way that depends on the meaning or content of mental states (discussed more below).</p></sec><sec id="ejn70064-sec-0009"><label>9</label><title>Summary</title><p>So where does this leave us with respect to our original problem of how to conceptualise the causes of a behaviour, especially in light of our newfound ability to exogenously control certain behaviours through direct manipulation of neuronal activity?</p><p>We suggest that, equipped with the full suite of more expansive causal concepts argued for above, it is clear that even ‘necessary and sufficient’ synchronic neural variables, which give us the capacity to exogenously control a particular behaviour, are only ever a very small part of the story of what causes a behaviour to occur. In particular, they are the ‘triggering cause’ of the behaviour. To fully understand, and thus explain, the occurrence of any given behaviour we <italic toggle="yes">also</italic> need to consider (i) the constraint regime that the neural mechanism is situated within, (ii) the nature of the informational economy that constraint regime enacts (i.e. the macroscopic <italic toggle="yes">pattern</italic> that downstream neurons are causally sensitive to, and that the identified neural variable forms a part of), and (iii) the structuring causes of all of this (i.e. the historicity of the system). Collectively, this would give us an insight into the organism's meaningful, subjective perspective, embodied within this informational economy.</p><p>Each of these types of non‐reductive, diachronic forms of causation is important to consider if one is to properly understand <italic toggle="yes">why</italic> manipulation of that neural mechanism enables control over the behaviour. Overall, this paints a very different picture to the horizontally, vertically, and temporally reductive view of causation implied by the dominant (if often implicit) ‘driving’ metaphor.</p></sec><sec sec-type="discussion" id="ejn70064-sec-0010"><label>10</label><title>Discussion</title><p>The foregoing discussion brings us to two categories of causation that have been deemed for centuries by many philosophers and scientists to be metaphysically problematic: mental causation and agent causation.</p><sec id="ejn70064-sec-0011"><label>10.1</label><title>Mental Causation</title><p>René Descartes famously proposed a distinction between physical stuff and mental stuff. This ‘substance dualism’ allowed him to privilege goings‐on in the mental realm and protect them from reduction to the merely physical (Robinson <xref rid="ejn70064-bib-0086" ref-type="bibr">2023</xref>). The problem with this scheme, as pointed out by his correspondent Elisabeth, Princess of Bohemia, is it left no way for mental goings‐on to influence things in the physical realm. How could the abstract content of an immaterial thought push physical things around in the brain in the way that it must in order to have any causal efficacy?</p><p>The discussion above, which extends views of causation beyond the synchronic and mechanistic, offers a way to reconceptualise this problem. Thoughts are not immaterial. They are <italic toggle="yes">patterns of meaningful neural activity</italic>. They can thus—unproblematically—have physical causal efficacy in the neural system in the normal way that patterns of activity do, but this will crucially be conditioned on what they mean. This meaning is grounded by experience and interpreted through the distributed network of synaptic connections embodying stored knowledge and control policies—i.e. the criteria described above (Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>) (Figure <xref rid="ejn70064-fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="FIGURE" id="ejn70064-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Mental causation. Under a dualistic viewpoint, thoughts are somehow non‐physical, making it a mystery how they could affect neural processes. Under reductive materialism, thoughts are epiphenomenal; all the causal work is done by their neural vehicles. Under what can be called ‘cognitive realism’ (Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>), thoughts are meaningful patterns of neural activity that have causal efficacy in the system based on their meaning (reprinted, with permission, from Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="EJN-61-0-g003.jpg"><?image-name EJN-61-0-g003.jpg?><?image-size 134638?><?image-md5 3cc1633affb5df9a7ad9c3095cd11b55?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 719?><?image-original-width 1064?><?image-scaled-height 479?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/5b12/11903913/3cc1633affb5/EJN-61-0-g003.jpg?><?thumb-name EJN-61-0-g003.gif?><?thumb-size 4498?><?thumb-md5 68a6bf54fe9e17d54796d7a5e604323a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 118?><?thumb-cloudpmc-urn urn:cdn:blobs/5b12/11903913/68a6bf54fe9e/EJN-61-0-g003.gif?></graphic></fig><p>The notion that abstract things, like concepts or ideas, could affect physical things, like neurons, or the flow of ions, has an obvious parallel in computing, where the concepts encoded in software constrain the physical workings of the computer (Ellis <xref rid="ejn70064-bib-0033" ref-type="bibr">2016</xref>; Rosas et al. <xref rid="ejn70064-bib-0089" ref-type="bibr">2024</xref>). Computer scientist Subrata Dasgupta has called this ‘liminal causation’—that is, causation that acts at the border of the abstract and the concrete (Dasgupta <xref rid="ejn70064-bib-0019" ref-type="bibr">2016</xref>). The steps of an algorithm—itself an abstract object that could be realised in many different physical systems—become realised in hardware through the actions of compilers, assemblers, and other elements of an operating system that ultimately constrain the flow of electrons through the transistors of the computer.</p><p>Similarly, the abstract content of our thoughts—percepts, beliefs, desires, intentions, and so on, that are about specific things—will have causal efficacy in the system depending on that content (Ellis <xref rid="ejn70064-bib-0033" ref-type="bibr">2016</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>). Organisms can figure out what to do, in a way that is genuinely causally based on the semantic content of their beliefs and desires, and not just on their neural vehicles.</p></sec><sec id="ejn70064-sec-0012"><label>10.2</label><title>Agent Causation</title><p>As neuroscience elucidates more and more details of the neural mechanisms underlying behaviour, we have at least two ways of interpreting these discoveries. We could see them as showing us <italic toggle="yes">the means by which organisms regulate their behaviour</italic>. Or we could see them as identifying <italic toggle="yes">the neural causes of behaviour</italic> (or, as Barack et al., say: <bold>‘</bold>the events in the brain that “cause” behavior’ (Barack et al. <xref rid="ejn70064-bib-0005" ref-type="bibr">2022</xref>)). Under the latter framing, the organism, as an agent, disappears from our explanations of its own behaviour (Franklin <xref rid="ejn70064-bib-0040" ref-type="bibr">2014</xref>). It is not really doing anything or deciding anything—It is not the cause of anything. It is just being pushed around by events that are happening within it.</p><p>This view—of <italic toggle="yes">event causation</italic>—has been popular in philosophy for some time (Davidson <xref rid="ejn70064-bib-0020" ref-type="bibr">1963</xref>; Franklin <xref rid="ejn70064-bib-0041" ref-type="bibr">2018</xref>), yet it relies on a reductive and synchronic perspective which, we argue, is not congruent with the true nature of living organisms. The importance of a temporally extended, diachronic view of causation has been emphasised above, as well as the dangers of ‘vertically’ reducing cognitive states and operations to their neural realisers, both of which serve to strip <italic toggle="yes">meaning</italic> out of the system. But there is also a danger of what we have called ‘horizontal reductionism’ or <italic toggle="yes">causal isolationism</italic>, which identifies the causes of behaviour with just some discrete and localisable subset of neural states within the whole nervous system (Potter and Mitchell <xref rid="ejn70064-bib-0082" ref-type="bibr">2022</xref>).</p><p>This horizontally reductive view comes naturally from the types of experiments that we perform. To generate robust paradigms of behaviour, we typically restrict the choices of the organism to binary options, control as many variables as we can, remove all possible contextual factors, exhaustively train the animal on the task, where it has nothing else it needs to care about, and then focus on some particular neural region where activity patterns or levels correlate with one outcome or the other. We then take activity in that region to be ‘the cause of the behavior’. This conclusion can be reinforced by experiments that strongly drive activity in that area using optogenetic techniques in a way that directly brings about the behaviour.</p><p>The problem, of course, is that no brain region or circuit does anything in isolation (Gomez‐Marin <xref rid="ejn70064-bib-0046" ref-type="bibr">2017</xref>; Pessoa <xref rid="ejn70064-bib-0077" ref-type="bibr">2022</xref>). Nor does nature present itself so obligingly to animals in the real world—one stimulus at a time, one task at a time. Living organisms—as agents—have to actively manage their own behaviour over nested timescales, balancing and prioritising multiple needs and goals, sustaining ongoing plans and activities, while adapting to changing circumstances and accommodating to new information, in order to navigate complex and dynamically varying environments, typically while coping with interference from other agents with their own varying goals. Making an all‐things‐considered judgement about what best to do in any given scenario requires input from subsystems <italic toggle="yes">across the whole brain</italic> (Ismael <xref rid="ejn70064-bib-0053" ref-type="bibr">2016</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>).</p><p>There will thus be a multiplicity of causal factors feeding into any behaviour, in a non‐decomposable way, through a web of contextual conditionalities. These are processed by distributed circuits and brain regions, but integrated for the purpose of holistic decision‐making. One way to think of this is as a collective, massively parallel optimisation problem, with each area trying to satisfy (or ‘satisfice’) its own constraints, based on the ‘criteria’ instantiated in its connections, and the current incoming data and modulatory influences from other areas (Pessoa <xref rid="ejn70064-bib-0077" ref-type="bibr">2022</xref>; Robson and Li <xref rid="ejn70064-bib-0087" ref-type="bibr">2022</xref>; Suzuki et al. <xref rid="ejn70064-bib-0107" ref-type="bibr">2023</xref>), until a global consensus (or lowest energy state) emerges.</p><p>We contend that this <italic toggle="yes">just is</italic> the agent deciding what to do, for its own, agent‐level reasons, as best it can with the information and neural resources and time that it has. There will of course be some particular neural mechanisms that an organism <italic toggle="yes">is using</italic> to carry out these operations, but, rather than identifying those mechanisms as <italic toggle="yes">the causes</italic> of the behaviour, it seems valid and appropriate, given the ineliminable contextual and historical dependencies at play, to say that a behaviour occurred because an organism decided to do it. From this perspective, we can see that the organism itself is the appropriate <italic toggle="yes">locus of causation</italic> of its behaviour, as a holistic entity with continuity through time (Potter and Mitchell <xref rid="ejn70064-bib-0082" ref-type="bibr">2022</xref>; Mitchell <xref rid="ejn70064-bib-0072" ref-type="bibr">2023a</xref>)—It is a causal agent unto itself. And our explanations ought to reflect that.</p></sec></sec><sec sec-type="conclusions" id="ejn70064-sec-0013"><label>11</label><title>Conclusion</title><p>The amazing progress of neuroscience in recent years is something of a double‐edged sword. On one hand, it offers unprecedented power to causally intervene in the system, activating neural mechanisms that appear to ‘drive’ all kinds of interesting and important behaviours. On the other hand, it threatens to reduce our understanding of behaviour and agency to <italic toggle="yes">nothing more than</italic> synchronic neural mechanisms.</p><p>We have argued that a full explanation of the nature of the causes of behaviour requires the dimension of time. A purely synchronic view of neural mechanisms misses out on the very property that defines living beings: <italic toggle="yes">historicity</italic>. Living beings are historical processes, with extension in time. They accumulate causal power by accumulating causal knowledge of the world, using it to guide and manage their behaviour in an integrative and holistic fashion. We have outlined here some of the philosophical resources that neuroscientists can draw on to enrich our notions of causation to reflect these diachronic and non‐reductive features of life.</p></sec><sec id="ejn70064-sec-0014"><title>Author Contributions</title><p>Both authors contributed equally to conceptualisation and writing.</p></sec><sec sec-type="COI-statement" id="ejn70064-sec-0016"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="ejn70064-sec-0017"><sec disp-level="2" id="ejn70064-sec-0019"><title>Peer Review</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.webofscience.com/api/gateway/wos/peer-review/10.1111/ejn.70064" ext-link-type="uri">https://www.webofscience.com/api/gateway/wos/peer‐review/10.1111/ejn.70064</ext-link>.</p></sec></sec></body><back><ack id="ejn70064-sec-0015"><title>Acknowledgements</title><p>HP was supported by a Provost's Fund grant (1481.9050961) from Trinity College Dublin.</p></ack><fn-group id="ejn70064-ntgp-0002"><title>Endnotes</title><fn id="ejn70064-note-0003"><label>
+<sup>1</sup>
+</label><p>According to the Cambridge dictionary (<xref rid="ejn70064-bib-0013" ref-type="bibr">n.d.</xref>), to ‘drive’ is ‘to force someone or something into a particular state’ or ‘to force someone or something to go somewhere or do something’.</p></fn><fn id="ejn70064-note-0004"><label>
+<sup>2</sup>
+</label><p>It should be noted that Tse (<xref rid="ejn70064-bib-0112" ref-type="bibr">2013</xref>) uses this term to refer, both, to the causal <italic toggle="yes">effects</italic> of a neuron's criteria (i.e. the criterial dependence cause) and to the <italic toggle="yes">causing</italic> of the criteria itself (i.e. the events that <italic toggle="yes">create</italic> the dependence conditions themselves). For parsimony reasons, we will use the term to refer to the former definition only.</p></fn><fn id="ejn70064-note-0005"><label>
+<sup>3</sup>
+</label><p>We thank an anonymous reviewer for pressing us to clarify this point.</p></fn></fn-group><sec sec-type="data-availability" id="ejn70064-sec-0018"><title>Data Availability Statement</title><p>We do not present any data.</p></sec><ref-list content-type="cited-references" id="ejn70064-bibl-0001"><title>References</title><ref id="ejn70064-bib-0001"><mixed-citation publication-type="journal" id="ejn70064-cit-0001">
+<string-name name-style="western">
+<surname>Abbott</surname>, <given-names>L. F.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Regehr</surname>
+</string-name>. <year>2004</year>. “<article-title>Synaptic Computation</article-title>.” <source>Nature</source>
+<volume>431</volume>, no. <issue>7010</issue>: <fpage>796</fpage>–<lpage>803</lpage>.<pub-id pub-id-type="pmid">15483601</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature03010</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0002"><mixed-citation publication-type="journal" id="ejn70064-cit-0002">
+<string-name name-style="western">
+<surname>Albantakis</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Marshall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hoel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tononi</surname>
+</string-name>. <year>2019</year>. “<article-title>What Caused What? A Quantitative Account of Actual Causation Using Dynamical Causal Networks</article-title>.” <source>Entropy</source>
+<volume>21</volume>, no. <issue>5</issue>: <fpage>459</fpage>.<pub-id pub-id-type="pmid">33267173</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/e21050459</pub-id><pub-id pub-id-type="pmcid">PMC7514949</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0003"><mixed-citation publication-type="journal" id="ejn70064-cit-0003">
+<string-name name-style="western">
+<surname>Bahrick</surname>, <given-names>L. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lickliter</surname>
+</string-name>. <year>2002</year>. “<article-title>Intersensory Redundancy Guides Early Perceptual and Cognitive Development</article-title>.” <source>Advances in Child Development and Behavior</source>
+<volume>30</volume>: <fpage>153</fpage>–<lpage>187</lpage>.<pub-id pub-id-type="pmid">12402674</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0065-2407(02)80041-6</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0004"><mixed-citation publication-type="journal" id="ejn70064-cit-0004">
+<string-name name-style="western">
+<surname>Barack</surname>, <given-names>D. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Krakauer</surname>
+</string-name>. <year>2021</year>. “<article-title>Two Views on the Cognitive Brain</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>22</volume>, no. <issue>6</issue>: <fpage>359</fpage>–<lpage>371</lpage>.<pub-id pub-id-type="pmid">33859408</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41583-021-00448-6</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0005"><mixed-citation publication-type="journal" id="ejn70064-cit-0005">
+<string-name name-style="western">
+<surname>Barack</surname>, <given-names>D. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Moore</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>A Call for More Clarity Around Causality in Neuroscience</article-title>.” <source>Trends in Neurosciences</source>
+<volume>45</volume>, no. <issue>9</issue>: <fpage>654</fpage>–<lpage>655</lpage>.<pub-id pub-id-type="pmid">35810023</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tins.2022.06.003</pub-id><pub-id pub-id-type="pmcid">PMC9996677</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0006"><mixed-citation publication-type="journal" id="ejn70064-cit-0006">
+<string-name name-style="western">
+<surname>Barsalou</surname>, <given-names>L. W.</given-names>
+</string-name>
+<year>2008</year>. “<article-title>Grounded Cognition</article-title>.” <source>Annual Review of Psychology</source>
+<volume>59</volume>: <fpage>617</fpage>–<lpage>645</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.psych.59.103006.093639</pub-id><pub-id pub-id-type="pmid">17705682</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0007"><mixed-citation publication-type="journal" id="ejn70064-cit-0007">
+<string-name name-style="western">
+<surname>Blouw</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Solodkin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Thagard</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Eliasmith</surname>
+</string-name>. <year>2016</year>. “<article-title>Concepts as Semantic Pointers: A Framework and Computational Model</article-title>.” <source>Cognitive Science</source>
+<volume>40</volume>, no. <issue>5</issue>: <fpage>1128</fpage>–<lpage>1162</lpage>.<pub-id pub-id-type="pmid">26235459</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cogs.12265</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0008"><mixed-citation publication-type="journal" id="ejn70064-cit-0008">
+<string-name name-style="western">
+<surname>Boyden</surname>, <given-names>E. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Bamberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Nagel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Deisseroth</surname>
+</string-name>. <year>2005</year>. “<article-title>Millisecond‐Timescale, Genetically Targeted Optical Control of Neural Activity</article-title>.” <source>Nature Neuroscience</source>
+<volume>8</volume>, no. <issue>9</issue>: <fpage>1263</fpage>–<lpage>1268</lpage>.<pub-id pub-id-type="pmid">16116447</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nn1525</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0009"><mixed-citation publication-type="journal" id="ejn70064-cit-0009">
+<string-name name-style="western">
+<surname>Brembs</surname>, <given-names>B.</given-names>
+</string-name>
+<year>2021</year>. “<article-title>The Brain as a Dynamically Active Organ</article-title>.” <source>Biochemical and Biophysical Research Communications</source>
+<volume>564</volume>: <fpage>55</fpage>–<lpage>69</lpage>.<pub-id pub-id-type="pmid">33317833</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbrc.2020.12.011</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0010"><mixed-citation publication-type="book" id="ejn70064-cit-0010">
+<string-name name-style="western">
+<surname>Buzsáki</surname>, <given-names>G.</given-names>
+</string-name>
+<year>2006</year>. <source>Rhythms of the Brain</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0011"><mixed-citation publication-type="journal" id="ejn70064-cit-0011">
+<string-name name-style="western">
+<surname>Buzsáki</surname>, <given-names>G.</given-names>
+</string-name>
+<year>2010</year>. “<article-title>Neural Syntax: Cell Assemblies, Synapsembles, and Readers</article-title>.” <source>Neuron</source>
+<volume>68</volume>: <fpage>362</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">21040841</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2010.09.023</pub-id><pub-id pub-id-type="pmcid">PMC3005627</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0012"><mixed-citation publication-type="book" id="ejn70064-cit-0012">
+<string-name name-style="western">
+<surname>Buzsáki</surname>, <given-names>G.</given-names>
+</string-name>
+<year>2019</year>. <source>The Brain From Inside Out</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0013"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0013">
+<collab collab-type="authors">Cambridge</collab>
+. n.d. “<article-title>Drive</article-title>.” In cambridge.org Dictionary. Retrieved November 21, 2024, from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://dictionary.cambridge.org/dictionary/english/drive" ext-link-type="uri">https://dictionary.cambridge.org/dictionary/english/drive</ext-link>.</mixed-citation></ref><ref id="ejn70064-bib-0014"><mixed-citation publication-type="journal" id="ejn70064-cit-0014">
+<string-name name-style="western">
+<surname>Castaneda</surname>, <given-names>A. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Huda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. B.</given-names>
+<surname>Whitaker</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Functional Labeling of Individualized Postsynaptic Neurons Using Optogenetics and Trans‐Tango in Drosophila (FLIPSOT)</article-title>.” <source>PLoS Genetics</source>
+<volume>20</volume>, no. <issue>3</issue>: <elocation-id>e1011190</elocation-id>.<pub-id pub-id-type="pmid">38483970</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1011190</pub-id><pub-id pub-id-type="pmcid">PMC10965055</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0015"><mixed-citation publication-type="journal" id="ejn70064-cit-0015">
+<string-name name-style="western">
+<surname>Cisek</surname>, <given-names>P.</given-names>
+</string-name>
+<year>1999</year>. “<article-title>Beyond the Computer Metaphor: Behaviour as Interaction</article-title>.” <source>Journal of Consciousness Studies</source>
+<volume>6</volume>, no. <issue>11–12</issue>: <fpage>125</fpage>–<lpage>142</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0016"><mixed-citation publication-type="journal" id="ejn70064-cit-0016">
+<string-name name-style="western">
+<surname>Cisek</surname>, <given-names>P.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Resynthesizing Behavior Through Phylogenetic Refinement</article-title>.” <source>Attention, Perception &amp; Psychophysics</source>
+<volume>81</volume>, no. <issue>7</issue>: <fpage>2265</fpage>–<lpage>2287</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3758/s13414-019-01760-1</pub-id><pub-id pub-id-type="pmcid">PMC6848052</pub-id><pub-id pub-id-type="pmid">31161495</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0017"><mixed-citation publication-type="book" id="ejn70064-cit-0017">
+<string-name name-style="western">
+<surname>Cobb</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2020</year>. <source>The Idea of the Brain: The Past and Future of Neuroscience</source>. <publisher-name>Hachette UK</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0018"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0018">
+<string-name name-style="western">
+<surname>Comolatti</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hoel</surname>
+</string-name>. <year>2022</year>. “<article-title>Causal Emergence Is Widespread Across Measures of Causation</article-title>.” arXiv preprint arXiv:2202.01854.</mixed-citation></ref><ref id="ejn70064-bib-0019"><mixed-citation publication-type="book" id="ejn70064-cit-0019">
+<string-name name-style="western">
+<surname>Dasgupta</surname>, <given-names>S.</given-names>
+</string-name>
+<year>2016</year>. <source>Computer Science: A Very Short Introduction</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0020"><mixed-citation publication-type="journal" id="ejn70064-cit-0020">
+<string-name name-style="western">
+<surname>Davidson</surname>, <given-names>D.</given-names>
+</string-name>
+<year>1963</year>. “<article-title>Actions, Reasons, and Causes</article-title>.” <source>Journal of Philosophy</source>
+<volume>60</volume>, no. <issue>23</issue>: <fpage>685</fpage>–<lpage>700</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0021"><mixed-citation publication-type="journal" id="ejn70064-cit-0021">
+<string-name name-style="western">
+<surname>Dayan</surname>, <given-names>P.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Twenty‐Five Lessons From Computational Neuromodulation</article-title>.” <source>Neuron</source>
+<volume>76</volume>, no. <issue>1</issue>: <fpage>240</fpage>–<lpage>256</lpage>.<pub-id pub-id-type="pmid">23040818</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2012.09.027</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0022"><mixed-citation publication-type="book" id="ejn70064-cit-0022">
+<string-name name-style="western">
+<surname>Deacon</surname>, <given-names>T. W.</given-names>
+</string-name>
+<year>2011</year>. <source>Incomplete Nature: How Mind Emerged From Matter</source>. <publisher-name>WW Norton &amp; Company</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0023"><mixed-citation publication-type="journal" id="ejn70064-cit-0023">
+<string-name name-style="western">
+<surname>Deco</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Rolls</surname>
+</string-name>. <year>2006</year>. “<article-title>Decision‐Making and Weber's Law: A Neurophysiological Model</article-title>.” <source>European Journal of Neuroscience</source>
+<volume>24</volume>: <fpage>901</fpage>–<lpage>916</lpage>.<pub-id pub-id-type="pmid">16930418</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9568.2006.04940.x</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0024"><mixed-citation publication-type="journal" id="ejn70064-cit-0024">
+<string-name name-style="western">
+<surname>Deco</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Rolls</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Romo</surname>
+</string-name>. <year>2009</year>. “<article-title>Stochastic Dynamics as a Principle of Brain Function</article-title>.” <source>Progress in Neurobiology</source>
+<volume>88</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>16</lpage>.<pub-id pub-id-type="pmid">19428958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pneurobio.2009.01.006</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0025"><mixed-citation publication-type="journal" id="ejn70064-cit-0025">
+<string-name name-style="western">
+<surname>Dewey</surname>, <given-names>J.</given-names>
+</string-name>
+<year>1896</year>. “<article-title>The Reflex arc Concept in Psychology</article-title>.” <source>Psychological Review</source>
+<volume>3</volume>, no. <issue>4</issue>: <fpage>357</fpage>–<lpage>370</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0026"><mixed-citation publication-type="book" id="ejn70064-cit-0026">
+<string-name name-style="western">
+<surname>Dretske</surname>, <given-names>F.</given-names>
+</string-name>
+<year>1988</year>. <source>Explaining Behavior: Reasons in a World of causes</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0027"><mixed-citation publication-type="journal" id="ejn70064-cit-0027">
+<string-name name-style="western">
+<surname>Driscoll</surname>, <given-names>L. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Duncker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Harvey</surname>
+</string-name>. <year>2022</year>. “<article-title>Representational Drift: Emerging Theories for Continual Learning and Experimental Future Directions</article-title>.” <source>Current Opinion in Neurobiology</source>
+<volume>76</volume>: <elocation-id>102609</elocation-id>.<pub-id pub-id-type="pmid">35939861</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2022.102609</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0028"><mixed-citation publication-type="journal" id="ejn70064-cit-0028">
+<string-name name-style="western">
+<surname>Durstewitz</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Koppe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Thurm</surname>
+</string-name>. <year>2023</year>. “<article-title>Reconstructing Computational System Dynamics From Neural Data With Recurrent Neural Networks</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>24</volume>, no. <issue>11</issue>: <fpage>693</fpage>–<lpage>710</lpage>.<pub-id pub-id-type="pmid">37794121</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41583-023-00740-7</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0029"><mixed-citation publication-type="journal" id="ejn70064-cit-0029">
+<string-name name-style="western">
+<surname>Ebitz</surname>, <given-names>R. B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>B. Y.</given-names>
+<surname>Hayden</surname>
+</string-name>. <year>2021</year>. “<article-title>The Population Doctrine in Cognitive Neuroscience</article-title>.” <source>Neuron</source>
+<volume>109</volume>, no. <issue>19</issue>: <fpage>3055</fpage>–<lpage>3068</lpage>.<pub-id pub-id-type="pmid">34416170</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2021.07.011</pub-id><pub-id pub-id-type="pmcid">PMC8725976</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0030"><mixed-citation publication-type="journal" id="ejn70064-cit-0030">
+<string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F.</given-names>
+</string-name>
+<year>2008</year>. “<article-title>On the Nature of Causation in Complex Systems</article-title>.” <source>Transactions of the Royal Society of South Africa</source>
+<volume>63</volume>, no. <issue>1</issue>: <fpage>69</fpage>–<lpage>84</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0031"><mixed-citation publication-type="book" id="ejn70064-cit-0031">
+<string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F.</given-names>
+</string-name>
+<year>2009</year>. “<part-title>Top‐Down Causation and the Human Brain</part-title>.” In <source>Downward Causation and the Neurobiology of Free Will</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Murphy</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ellis</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>O'Connor</surname>
+</string-name>
+</person-group>, <fpage>63</fpage>–<lpage>81</lpage>. <publisher-name>Springer</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0032"><mixed-citation publication-type="journal" id="ejn70064-cit-0032">
+<string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Top‐Down Causation and Emergence: Some Comments on Mechanisms</article-title>.” <source>Interface Focus</source>
+<volume>2</volume>, no. <issue>1</issue>: <fpage>126</fpage>–<lpage>140</lpage>.<pub-id pub-id-type="pmid">23386967</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rsfs.2011.0062</pub-id><pub-id pub-id-type="pmcid">PMC3262299</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0033"><mixed-citation publication-type="book" id="ejn70064-cit-0033">
+<string-name name-style="western">
+<surname>Ellis</surname>, <given-names>G. F.</given-names>
+</string-name>
+<year>2016</year>. <source>How can Physics Underlie the Mind?: Top‐Down Causation in the Human Context</source>. <publisher-name>Imprint, Springer</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0034"><mixed-citation publication-type="journal" id="ejn70064-cit-0034">
+<string-name name-style="western">
+<surname>Faisal</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>White</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Laughlin</surname>
+</string-name>. <year>2005</year>. “<article-title>Ion‐Channel Noise Places Limits on the Miniaturization of the Brain's Wiring</article-title>.” <source>Current Biology</source>
+<volume>15</volume>, no. <issue>12</issue>: <fpage>1143</fpage>–<lpage>1149</lpage>.<pub-id pub-id-type="pmid">15964281</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2005.05.056</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0035"><mixed-citation publication-type="book" id="ejn70064-cit-0035">
+<string-name name-style="western">
+<surname>Falcon</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2023</year>. “<part-title>Aristotle on Causality</part-title>.” In <source>The Stanford Encyclopedia of Philosophy (Spring 2023 Edition)</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Zalta</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Nodelman</surname>
+</string-name>
+</person-group>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://plato.stanford.edu/archives/spr2023/entries/aristotle-causality/" ext-link-type="uri">https://plato.stanford.edu/archives/spr2023/entries/aristotle‐causality/</ext-link>.</mixed-citation></ref><ref id="ejn70064-bib-0036"><mixed-citation publication-type="journal" id="ejn70064-cit-0036">
+<string-name name-style="western">
+<surname>Farnsworth</surname>, <given-names>K. D.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>How Organisms Gained Causal Independence and How It Might Be Quantified</article-title>.” <source>Biology</source>
+<volume>7</volume>, no. <issue>3</issue>: <fpage>38</fpage>.<pub-id pub-id-type="pmid">29966241</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/biology7030038</pub-id><pub-id pub-id-type="pmcid">PMC6163937</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0037"><mixed-citation publication-type="journal" id="ejn70064-cit-0037">
+<string-name name-style="western">
+<surname>Farnsworth</surname>, <given-names>K. D.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>How an Information Perspective Helps Overcome the Challenge of Biology to Physics</article-title>.” <source>Biosystems</source>
+<volume>217</volume>: <elocation-id>104683</elocation-id>.<pub-id pub-id-type="pmid">35460797</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.biosystems.2022.104683</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0038"><mixed-citation publication-type="journal" id="ejn70064-cit-0038">
+<string-name name-style="western">
+<surname>Filipowicz</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lalsiamthara</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Aballay</surname>
+</string-name>. <year>2022</year>. “<article-title>Dissection of a Sensorimotor Circuit Underlying Pathogen Aversion in C. Elegans</article-title>.” <source>BMC Biology</source>
+<volume>20</volume>, no. <issue>1</issue>: <fpage>229</fpage>.<pub-id pub-id-type="pmid">36209082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12915-022-01424-x</pub-id><pub-id pub-id-type="pmcid">PMC9548130</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0039"><mixed-citation publication-type="journal" id="ejn70064-cit-0039">
+<string-name name-style="western">
+<surname>Flack</surname>, <given-names>J. C.</given-names>
+</string-name>
+<year>2017</year>. “<article-title>Coarse‐Graining as a Downward Causation Mechanism</article-title>.” <source>Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences</source>
+<volume>375</volume>, no. <issue>2109</issue>: <elocation-id>20160338</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rsta.2016.0338</pub-id><pub-id pub-id-type="pmcid">PMC5686398</pub-id><pub-id pub-id-type="pmid">29133440</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0040"><mixed-citation publication-type="journal" id="ejn70064-cit-0040">
+<string-name name-style="western">
+<surname>Franklin</surname>, <given-names>C. E.</given-names>
+</string-name>
+<year>2014</year>. “<article-title>Event‐Causal Libertarianism, Functional Reduction, and the Disappearing Agent Argument</article-title>.” <source>Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition</source>
+<volume>170</volume>, no. <issue>3</issue>: <fpage>413</fpage>–<lpage>432</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0041"><mixed-citation publication-type="book" id="ejn70064-cit-0041">
+<string-name name-style="western">
+<surname>Franklin</surname>, <given-names>C. E.</given-names>
+</string-name>
+<year>2018</year>. <source>A Minimal Libertarianism: Free Will and the Promise of Reduction</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0042"><mixed-citation publication-type="journal" id="ejn70064-cit-0042">
+<string-name name-style="western">
+<surname>Freeman</surname>, <given-names>W. J.</given-names>
+</string-name>
+<year>2000</year>. “<article-title>A Neurobiological Interpretation of Semiotics: Meaning, Representation, and Information</article-title>.” <source>Information Sciences</source>
+<volume>124</volume>, no. <issue>1</issue>: <fpage>93</fpage>–<lpage>102</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0043"><mixed-citation publication-type="journal" id="ejn70064-cit-0043">
+<string-name name-style="western">
+<surname>Gallego</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Perich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Miller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Solla</surname>
+</string-name>. <year>2017</year>. “<article-title>Neural Manifolds for the Control of Movement</article-title>.” <source>Neuron</source>
+<volume>94</volume>, no. <issue>5</issue>: <fpage>978</fpage>–<lpage>984</lpage>.<pub-id pub-id-type="pmid">28595054</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2017.05.025</pub-id><pub-id pub-id-type="pmcid">PMC6122849</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0044"><mixed-citation publication-type="journal" id="ejn70064-cit-0044">
+<string-name name-style="western">
+<surname>García‐Valdecasas</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Deacon</surname>
+</string-name>. <year>2024</year>. “<article-title>Origins of Biological Teleology: How Constraints Represent Ends</article-title>.” <source>Synthese</source>
+<volume>204</volume>, no. <issue>2</issue>: <fpage>75</fpage>.</mixed-citation></ref><ref id="ejn70064-bib-0045"><mixed-citation publication-type="journal" id="ejn70064-cit-0045">
+<string-name name-style="western">
+<surname>Glimcher</surname>, <given-names>P. W.</given-names>
+</string-name>
+<year>2005</year>. “<article-title>Indeterminacy in Brain and Behavior</article-title>.” <source>Annual Review of Psychology</source>
+<volume>56</volume>: <fpage>25</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.psych.55.090902.141429</pub-id><pub-id pub-id-type="pmid">15709928</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0046"><mixed-citation publication-type="book" id="ejn70064-cit-0046">
+<string-name name-style="western">
+<surname>Gomez‐Marin</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2017</year>. “<part-title>Causal Circuit Explanations of Behavior: Are Necessity and Sufficiency Necessary and Sufficient?</part-title>” In <source>Decoding Neural Circuit Structure and Function: Cellular Dissection Using Genetic Model Organisms</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Çelik</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Wernet</surname>
+</string-name>
+</person-group>, <fpage>283</fpage>–<lpage>306</lpage>. <publisher-name>Springer International Publishing</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0047"><mixed-citation publication-type="journal" id="ejn70064-cit-0047">
+<string-name name-style="western">
+<surname>González‐Rueda</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jensen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Noormandipour</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Kinetic Features Dictate Sensorimotor Alignment in the Superior Colliculus</article-title>.” <source>Nature</source>
+<volume>631</volume>, no. <issue>8020</issue>: <fpage>378</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">38961292</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-024-07619-2</pub-id><pub-id pub-id-type="pmcid">PMC11236723</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0048"><mixed-citation publication-type="journal" id="ejn70064-cit-0048">
+<string-name name-style="western">
+<surname>Gopnik</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Wellman</surname>
+</string-name>. <year>2012</year>. “<article-title>Reconstructing Constructivism: Causal Models, Bayesian Learning Mechanisms, and the Theory Theory</article-title>.” <source>Psychological Bulletin</source>
+<volume>138</volume>, no. <issue>6</issue>: <fpage>1085</fpage>–<lpage>1108</lpage>.<pub-id pub-id-type="pmid">22582739</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1037/a0028044</pub-id><pub-id pub-id-type="pmcid">PMC3422420</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0049"><mixed-citation publication-type="book" id="ejn70064-cit-0049">
+<string-name name-style="western">
+<surname>Hall</surname>, <given-names>N.</given-names>
+</string-name>
+<year>2004</year>. “<part-title>Two Concepts of Causation</part-title>.” In <source>Causation and Counterfactuals</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Collins</surname>
+</string-name>
+</person-group> et al., <fpage>225</fpage>–<lpage>276</lpage>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0050"><mixed-citation publication-type="journal" id="ejn70064-cit-0050">
+<string-name name-style="western">
+<surname>Hodgkin</surname>, <given-names>A. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Huxley</surname>
+</string-name>. <year>1952</year>. “<article-title>A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve</article-title>.” <source>Journal of Physiology</source>
+<volume>117</volume>, no. <issue>4</issue>: <fpage>500</fpage>–<lpage>544</lpage>.<pub-id pub-id-type="pmid">12991237</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1952.sp004764</pub-id><pub-id pub-id-type="pmcid">PMC1392413</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0051"><mixed-citation publication-type="journal" id="ejn70064-cit-0051">
+<string-name name-style="western">
+<surname>Hoel</surname>, <given-names>E. P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Albantakis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tononi</surname>
+</string-name>. <year>2013</year>. “<article-title>Quantifying Causal Emergence Shows That Macro can Beat micro</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>110</volume>, no. <issue>49</issue>: <fpage>19790</fpage>–<lpage>19795</lpage>.<pub-id pub-id-type="pmid">24248356</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1314922110</pub-id><pub-id pub-id-type="pmcid">PMC3856819</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0052"><mixed-citation publication-type="journal" id="ejn70064-cit-0052">
+<string-name name-style="western">
+<surname>Hooker</surname>, <given-names>C.</given-names>
+</string-name>
+<year>2013</year>. “<article-title>On the Import of Constraints in Complex Dynamical Systems</article-title>.” <source>Foundations of Science</source>
+<volume>18</volume>: <fpage>757</fpage>–<lpage>780</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0053"><mixed-citation publication-type="book" id="ejn70064-cit-0053">
+<string-name name-style="western">
+<surname>Ismael</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2016</year>. <source>How Physics Makes Us Free</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0054"><mixed-citation publication-type="journal" id="ejn70064-cit-0054">
+<string-name name-style="western">
+<surname>Ismael</surname>, <given-names>J. T.</given-names>
+</string-name>
+<year>2011</year>. “<article-title>Self‐Organization and Self‐Governance</article-title>.” <source>Philosophy of the Social Sciences</source>
+<volume>41</volume>, no. <issue>3</issue>: <fpage>327</fpage>–<lpage>351</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0055"><mixed-citation publication-type="journal" id="ejn70064-cit-0055">
+<string-name name-style="western">
+<surname>Jaeger</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Riedl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Djedovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vervaeke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Walsh</surname>
+</string-name>. <year>2024</year>. “<article-title>Naturalizing Relevance Realization: Why Agency and Cognition Are Fundamentally Not Computational. Hypothesis and Theory</article-title>.” <source>Frontiers in Psychology</source>
+<volume>15</volume>: <elocation-id>1362658</elocation-id>.<pub-id pub-id-type="pmid">38984275</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpsyg.2024.1362658</pub-id><pub-id pub-id-type="pmcid">PMC11231436</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0056"><mixed-citation publication-type="book" id="ejn70064-cit-0056">
+<string-name name-style="western">
+<surname>James</surname>, <given-names>W.</given-names>
+</string-name>
+<year>1890</year>. <source>The Principles of Psychology</source>. Vol. <volume>1</volume>. <publisher-name>Henry Holt and Co</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0057"><mixed-citation publication-type="book" id="ejn70064-cit-0057">
+<string-name name-style="western">
+<surname>Juarrero</surname>, <given-names>A.</given-names>
+</string-name>
+<year>1999</year>. <source>Dynamics in Action: Intentional Behavior as a Complex System</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0058"><mixed-citation publication-type="book" id="ejn70064-cit-0058">
+<string-name name-style="western">
+<surname>Juarrero</surname>, <given-names>A.</given-names>
+</string-name>
+<year>2023</year>. <source>Context Changes Everything: How Constraints Create Coherence</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0059"><mixed-citation publication-type="journal" id="ejn70064-cit-0059">
+<string-name name-style="western">
+<surname>Khilkevich</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lohse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Low</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Brain‐Wide Dynamics Linking Sensation to Action During Decision‐Making</article-title>.” <source>Nature</source>
+<volume>634</volume>, no. <issue>8035</issue>: <fpage>890</fpage>–<lpage>900</lpage>.<pub-id pub-id-type="pmid">39261727</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-024-07908-w</pub-id><pub-id pub-id-type="pmcid">PMC11499283</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0060"><mixed-citation publication-type="journal" id="ejn70064-cit-0060">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>C. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Adhikari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Deisseroth</surname>
+</string-name>. <year>2017</year>. “<article-title>Integration of Optogenetics With Complementary Methodologies in Systems Neuroscience</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>18</volume>, no. <issue>4</issue>: <fpage>222</fpage>–<lpage>235</lpage>.<pub-id pub-id-type="pmid">28303019</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrn.2017.15</pub-id><pub-id pub-id-type="pmcid">PMC5708544</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0061"><mixed-citation publication-type="book" id="ejn70064-cit-0061">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>J.</given-names>
+</string-name>
+<year>1993</year>. “<part-title>The Myth of Nonreductive Materialism</part-title>.” In <source>Supervenience and Mind</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kim</surname>
+</string-name>
+</person-group>, <fpage>265</fpage>–<lpage>284</lpage>. <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0062"><mixed-citation publication-type="book" id="ejn70064-cit-0062">
+<string-name name-style="western">
+<surname>Klein</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2020</year>. “<part-title>Francis Bacon</part-title>.” In <source>The Stanford Encyclopedia of Philosophy (Fall 2020 Edition)</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Zalta</surname>
+</string-name>
+</person-group>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://plato.stanford.edu/archives/fall2020/entries/francis-bacon/" ext-link-type="uri">https://plato.stanford.edu/archives/fall2020/entries/francis‐bacon/</ext-link>.</mixed-citation></ref><ref id="ejn70064-bib-0063"><mixed-citation publication-type="journal" id="ejn70064-cit-0063">
+<string-name name-style="western">
+<surname>Krakauer</surname>, <given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Ghazanfar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gomez‐Marin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>MacIver</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Poeppel</surname>
+</string-name>. <year>2017</year>. “<article-title>Neuroscience Needs Behavior: Correcting a Reductionist Bias</article-title>.” <source>Neuron</source>
+<volume>93</volume>, no. <issue>3</issue>: <fpage>480</fpage>–<lpage>490</lpage>.<pub-id pub-id-type="pmid">28182904</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2016.12.041</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0064"><mixed-citation publication-type="journal" id="ejn70064-cit-0064">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>S. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kozalakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Baftizadeh</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Cell‐Class‐Specific Electric Field Entrainment of Neural Activity</article-title>.” <source>Neuron</source>
+<volume>112</volume>, no. <issue>15</issue>: <fpage>2614</fpage>–<lpage>2630.e5</lpage>.<pub-id pub-id-type="pmid">38838670</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2024.05.009</pub-id><pub-id pub-id-type="pmcid">PMC11309920</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0065"><mixed-citation publication-type="book" id="ejn70064-cit-0065">
+<string-name name-style="western">
+<surname>List</surname>, <given-names>C.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Menzies</surname>
+</string-name>. <year>2017</year>. “<part-title>My Brain Made me Do It: The Exclusion Argument Against Free Will, and What's Wrong With It</part-title>. In Beebee, Hitchcock &amp; Price.” In <source>Making a Difference: Essays on the Philosophy of Causation</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0066"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0066">
+<string-name name-style="western">
+<surname>Marr</surname>
+<given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Poggio</surname>
+</string-name>. <year>1976</year>. “<article-title>From Understanding Computation to Understanding Neural Circuitry</article-title>.” [AI Memo 357]. MIT Artificial Intelligence Laboratory.</mixed-citation></ref><ref id="ejn70064-bib-0067"><mixed-citation publication-type="journal" id="ejn70064-cit-0067">
+<string-name name-style="western">
+<surname>Meincke</surname>, <given-names>A. S.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Autopoiesis, Biological Autonomy and the Process View of Life</article-title>.” <source>European Journal for Philosophy of Science</source>
+<volume>9</volume>: <fpage>1</fpage>–<lpage>16</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0068"><mixed-citation publication-type="book" id="ejn70064-cit-0068">
+<string-name name-style="western">
+<surname>Menzies</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>List</surname>
+</string-name>. <year>2010</year>. “<part-title>The Causal Autonomy of the Special Sciences</part-title>.” In <source>Emergence in Mind</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Macdonald</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Macdonald</surname>
+</string-name>
+</person-group>, <fpage>108</fpage>–<lpage>129</lpage>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0069"><mixed-citation publication-type="journal" id="ejn70064-cit-0069">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>P.</given-names>
+</string-name>
+<year>2016</year>. “<article-title>Dynamical Systems, Attractors, and Neural Circuits</article-title>.” <source>F1000Research</source>
+<volume>5</volume>: <elocation-id>F1000 Faculty Rev‐992</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.12688/f1000research.7698.1</pub-id><pub-id pub-id-type="pmcid">PMC4930057</pub-id><pub-id pub-id-type="pmid">27408709</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0070"><mixed-citation publication-type="book" id="ejn70064-cit-0070">
+<string-name name-style="western">
+<surname>Millikan</surname>, <given-names>R. G.</given-names>
+</string-name>
+<year>1984</year>. <source>Language, Thought, and Other Biological Categories: New Foundations for Realism</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0071"><mixed-citation publication-type="journal" id="ejn70064-cit-0071">
+<string-name name-style="western">
+<surname>Millikan</surname>, <given-names>R. G.</given-names>
+</string-name>
+<year>1995</year>. “<article-title>Pushmi‐Pullyu Representations</article-title>.” <source>Philosophical Perspectives</source>
+<volume>9</volume>: <fpage>185</fpage>–<lpage>200</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0072"><mixed-citation publication-type="book" id="ejn70064-cit-0072">
+<string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>K. J.</given-names>
+</string-name>
+<year>2023a</year>. <source>Free Agents – How Evolution Gave Us Free Will</source>. <publisher-loc>Princeton</publisher-loc>: <publisher-name>Princeton University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0073"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0073">
+<string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>K. J.</given-names>
+</string-name>
+<year>2023b</year>. “<article-title>The Origins of Meaning – From Pragmatic Control Signals to Semantic Representations</article-title>.” <pub-id pub-id-type="doi">10.31234/osf.io/dfkrv</pub-id>.</mixed-citation></ref><ref id="ejn70064-bib-0074"><mixed-citation publication-type="book" id="ejn70064-cit-0074">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Nicholson</surname>, <given-names>D. J.</given-names>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dupré</surname>
+</string-name>
+</person-group>, eds. <year>2018</year>. <source>Everything Flows. Towards a Processual Philosophy of Biology</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0075"><mixed-citation publication-type="book" id="ejn70064-cit-0075">
+<string-name name-style="western">
+<surname>Pearl</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2009</year>. <source>Causality</source>. <publisher-name>Cambridge university press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0076"><mixed-citation publication-type="journal" id="ejn70064-cit-0076">
+<string-name name-style="western">
+<surname>Pérez‐Ortega</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Akrouh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Yuste</surname>
+</string-name>. <year>2024</year>. “<article-title>Stimulus Encoding by Specific Inactivation of Cortical Neurons</article-title>.” <source>Nature Communications</source>
+<volume>15</volume>, no. <issue>1</issue>: <fpage>3192</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-024-47515-x</pub-id><pub-id pub-id-type="pmcid">PMC11015011</pub-id><pub-id pub-id-type="pmid">38609354</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0077"><mixed-citation publication-type="book" id="ejn70064-cit-0077">
+<string-name name-style="western">
+<surname>Pessoa</surname>, <given-names>L.</given-names>
+</string-name>
+<year>2022</year>. <source>The Entangled Brain: How Perception, Cognition, and Emotion Are Woven Together</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0078"><mixed-citation publication-type="journal" id="ejn70064-cit-0078">
+<string-name name-style="western">
+<surname>Pezzulo</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Castelfranchi</surname>
+</string-name>. <year>2007</year>. “<article-title>The Symbol Detachment Problem</article-title>.” <source>Cognitive Processing</source>
+<volume>8</volume>, no. <issue>2</issue>: <fpage>115</fpage>–<lpage>131</lpage>.<pub-id pub-id-type="pmid">17406918</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10339-007-0164-0</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0079"><mixed-citation publication-type="journal" id="ejn70064-cit-0079">
+<string-name name-style="western">
+<surname>Piccinini</surname>, <given-names>G.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Situated Neural Representations: Solving the Problems of Content Hypothesis and Theory</article-title>.” <source>Frontiers in Neurorobotics</source>
+<volume>16</volume>: <elocation-id>846979</elocation-id>.<pub-id pub-id-type="pmid">35496901</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnbot.2022.846979</pub-id><pub-id pub-id-type="pmcid">PMC9049929</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0080"><mixed-citation publication-type="journal" id="ejn70064-cit-0080">
+<string-name name-style="western">
+<surname>Pinotsis</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Fridman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Miller</surname>
+</string-name>. <year>2023</year>. “<article-title>Cytoelectric Coupling: Electric Fields Sculpt Neural Activity and “Tune” the Brain's Infrastructure</article-title>.” <source>Progress in Neurobiology</source>
+<volume>226</volume>: <elocation-id>102465</elocation-id>.<pub-id pub-id-type="pmid">37210066</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pneurobio.2023.102465</pub-id><pub-id pub-id-type="pmcid">PMC12302380</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0081"><mixed-citation publication-type="journal" id="ejn70064-cit-0081">
+<string-name name-style="western">
+<surname>Pospisil</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Aragon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dorkenwald</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>The Fly Connectome Reveals a Path to the Effectome</article-title>.” <source>Nature</source>
+<volume>634</volume>, no. <issue>8032</issue>: <fpage>201</fpage>–<lpage>209</lpage>. <pub-id pub-id-type="doi">10.1101/2023.10.31.564922</pub-id>.<pub-id pub-id-type="pmid">39358526</pub-id>
+<pub-id pub-id-type="pmcid">PMC11446844</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0082"><mixed-citation publication-type="journal" id="ejn70064-cit-0082">
+<string-name name-style="western">
+<surname>Potter</surname>, <given-names>H. D.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Mitchell</surname>
+</string-name>. <year>2022</year>. “<article-title>Naturalising Agent Causation</article-title>.” <source>Entropy</source>
+<volume>24</volume>, no. <issue>4</issue>: <fpage>472</fpage>.<pub-id pub-id-type="pmid">35455135</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/e24040472</pub-id><pub-id pub-id-type="pmcid">PMC9030586</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0083"><mixed-citation publication-type="book" id="ejn70064-cit-0083">
+<string-name name-style="western">
+<surname>Prigogine</surname>, <given-names>I.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Stengers</surname>
+</string-name>. <year>1984</year>. <source>Order Out of Chaos: Man's New Dialogue With Nature</source>. <publisher-name>Bantam Books</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0084"><mixed-citation publication-type="book" id="ejn70064-cit-0084">
+<string-name name-style="western">
+<surname>Raja</surname>, <given-names>V.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Anderson</surname>
+</string-name>. <year>2021</year>. “<part-title>Behavior Considered as an Enabling Constraint</part-title>.” In <source>Neural Mechanisms: New Challenges in the Philosophy of Neuroscience</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Calzavarini</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Viola</surname>
+</string-name>
+</person-group>, <fpage>209</fpage>–<lpage>232</lpage>. <publisher-name>Springer Nature</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0085"><mixed-citation publication-type="journal" id="ejn70064-cit-0085">
+<string-name name-style="western">
+<surname>Randi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dvali</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Leifer</surname>
+</string-name>. <year>2023</year>. “<article-title>Neural Signal Propagation Atlas of Caenorhabditis Elegans</article-title>.” <source>Nature</source>
+<volume>623</volume>, no. <issue>7986</issue>: <fpage>406</fpage>–<lpage>414</lpage>.<pub-id pub-id-type="pmid">37914938</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-023-06683-4</pub-id><pub-id pub-id-type="pmcid">PMC10632145</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0086"><mixed-citation publication-type="book" id="ejn70064-cit-0086">
+<string-name name-style="western">
+<surname>Robinson</surname>, <given-names>H.</given-names>
+</string-name>
+<year>2023</year>. “<part-title>Dualism</part-title>.” In <source>The Stanford Encyclopedia of Philosophy (Spring 2023 Edition)</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Zalta</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Nodelman</surname>
+</string-name>
+</person-group>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://plato.stanford.edu/archives/spr2023/entries/dualism/" ext-link-type="uri">https://plato.stanford.edu/archives/spr2023/entries/dualism/</ext-link>.</mixed-citation></ref><ref id="ejn70064-bib-0087"><mixed-citation publication-type="journal" id="ejn70064-cit-0087">
+<string-name name-style="western">
+<surname>Robson</surname>, <given-names>D. N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Li</surname>
+</string-name>. <year>2022</year>. “<article-title>A Dynamical Systems View of Neuroethology: Uncovering Stateful Computation in Natural Behaviors</article-title>.” <source>Current Opinion in Neurobiology</source>
+<volume>73</volume>: <elocation-id>102517</elocation-id>.<pub-id pub-id-type="pmid">35217311</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2022.01.002</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0088"><mixed-citation publication-type="journal" id="ejn70064-cit-0088">
+<string-name name-style="western">
+<surname>Roli</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jaeger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Kauffman</surname>
+</string-name>. <year>2022</year>. “<article-title>How Organisms Come to Know the World: Fundamental Limits on Artificial General Intelligence</article-title>.” <source>Frontiers in Ecology and Evolution</source>
+<volume>9</volume>: <elocation-id>806283</elocation-id>.</mixed-citation></ref><ref id="ejn70064-bib-0089"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0089">
+<string-name name-style="western">
+<surname>Rosas</surname>, <given-names>F. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Geiger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. I.</given-names>
+<surname>Luppi</surname>
+</string-name>, et al., <year>2024</year>. “<article-title>Software in the Natural World: A Computational Approach to Emergence in Complex Multi‐Level Systems</article-title>.” arXiv Preprint arXiv:2402.09090.</mixed-citation></ref><ref id="ejn70064-bib-0090"><mixed-citation publication-type="journal" id="ejn70064-cit-0090">
+<string-name name-style="western">
+<surname>Ross</surname>, <given-names>L. N.</given-names>
+</string-name>
+<year>2023</year>. “<article-title>The Explanatory Nature of Constraints: Law‐Based, Mathematical, and Causal</article-title>.” <source>Synthese</source>
+<volume>202</volume>, no. <issue>2</issue>: <fpage>56</fpage>.</mixed-citation></ref><ref id="ejn70064-bib-0091"><mixed-citation publication-type="journal" id="ejn70064-cit-0091">
+<string-name name-style="western">
+<surname>Ross</surname>, <given-names>L. N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Bassett</surname>
+</string-name>. <year>2024</year>. “<article-title>Causation in Neuroscience: Keeping Mechanism Meaningful</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>25</volume>, no. <issue>2</issue>: <fpage>81</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="pmid">38212413</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41583-023-00778-7</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0092"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0092">
+<string-name name-style="western">
+<surname>Ross</surname>, <given-names>L. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Jirsa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>McIntosh</surname>
+</string-name>. <year>2024</year>. “<article-title>The Possibility Space Concept in Neuroscience: Possibilities, Constraints, and Explanation</article-title>.” [Preprint] accessed 2024‐10‐10. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://philsci-archive.pitt.edu/id/eprint/23682" ext-link-type="uri">https://philsci‐archive.pitt.edu/id/eprint/23682</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/ejn.70038</pub-id><pub-id pub-id-type="pmcid">PMC11903908</pub-id><pub-id pub-id-type="pmid">40075500</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0093"><mixed-citation publication-type="journal" id="ejn70064-cit-0093">
+<string-name name-style="western">
+<surname>Rule</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>O'Leary</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. D.</given-names>
+<surname>Harvey</surname>
+</string-name>. <year>2019</year>. “<article-title>Causes and Consequences of Representational Drift</article-title>.” <source>Current Opinion in Neurobiology</source>
+<volume>58</volume>: <fpage>141</fpage>–<lpage>147</lpage>.<pub-id pub-id-type="pmid">31569062</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2019.08.005</pub-id><pub-id pub-id-type="pmcid">PMC7385530</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0094"><mixed-citation publication-type="journal" id="ejn70064-cit-0094">
+<string-name name-style="western">
+<surname>Rusakov</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Savtchenko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. E.</given-names>
+<surname>Latham</surname>
+</string-name>. <year>2020</year>. “<article-title>Noisy Synaptic Conductance: Bug or a Feature?</article-title>” <source>Trends in Neurosciences</source>
+<volume>43</volume>, no. <issue>6</issue>: <fpage>363</fpage>–<lpage>372</lpage>.<pub-id pub-id-type="pmid">32459990</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tins.2020.03.009</pub-id><pub-id pub-id-type="pmcid">PMC7902755</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0095"><mixed-citation publication-type="journal" id="ejn70064-cit-0095">
+<string-name name-style="western">
+<surname>Sanborn</surname>, <given-names>A. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. Q.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Spicer</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Noise in Cognition: Bug or Feature?</article-title>” <source>Perspectives on Psychological Science</source> in press.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/17456916241258951</pub-id><pub-id pub-id-type="pmcid">PMC12065952</pub-id><pub-id pub-id-type="pmid">40035520</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0096"><mixed-citation publication-type="book" id="ejn70064-cit-0096">
+<string-name name-style="western">
+<surname>Seibt</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2016</year>. “<part-title>Process Philosophy</part-title>.” In <source>The Stanford Encyclopedia of Philosophy (Winter 2016 Edition)</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>E. N.</given-names>
+<surname>Zalta</surname>
+</string-name>
+</person-group>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://plato.stanford.edu/archives/win2016/entries/process-philosophy/" ext-link-type="uri">https://plato.stanford.edu/archives/win2016/entries/process‐philosophy/</ext-link>.</mixed-citation></ref><ref id="ejn70064-bib-0097"><mixed-citation publication-type="journal" id="ejn70064-cit-0097">
+<string-name name-style="western">
+<surname>Semedo</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Gokcen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Machens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kohn</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Yu</surname>
+</string-name>. <year>2020</year>. “<article-title>Statistical Methods for Dissecting Interactions Between Brain Areas</article-title>.” <source>Current Opinion in Neurobiology</source>
+<volume>65</volume>: <fpage>59</fpage>–<lpage>69</lpage>.<pub-id pub-id-type="pmid">33142111</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2020.09.009</pub-id><pub-id pub-id-type="pmcid">PMC7935404</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0098"><mixed-citation publication-type="journal" id="ejn70064-cit-0098">
+<string-name name-style="western">
+<surname>Semedo</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zandvakili</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Machens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. Y.</given-names>
+<surname>Byron</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kohn</surname>
+</string-name>. <year>2019</year>. “<article-title>Cortical Areas Interact Through a Communication Subspace</article-title>.” <source>Neuron</source>
+<volume>102</volume>, no. <issue>1</issue>: <fpage>249</fpage>–<lpage>259</lpage>.<pub-id pub-id-type="pmid">30770252</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2019.01.026</pub-id><pub-id pub-id-type="pmcid">PMC6449210</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0099"><mixed-citation publication-type="book" id="ejn70064-cit-0099">
+<string-name name-style="western">
+<surname>Shea</surname>, <given-names>N.</given-names>
+</string-name>
+<year>2018</year>. <source>Representation in Cognitive Science</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0100"><mixed-citation publication-type="journal" id="ejn70064-cit-0100">
+<string-name name-style="western">
+<surname>Sherrington</surname>, <given-names>C. S.</given-names>
+</string-name>
+<year>1910</year>. “<article-title>Flexion‐Reflex of the Limb, Crossed Extension‐Reflex, and reflex stepping and standing</article-title>.” <source>Journal of Physiology</source>
+<volume>40</volume>: <elocation-id>28e121</elocation-id>.<pub-id pub-id-type="pmid">16993027</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1910.sp001362</pub-id><pub-id pub-id-type="pmcid">PMC1533734</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0101"><mixed-citation publication-type="journal" id="ejn70064-cit-0101">
+<string-name name-style="western">
+<surname>Shine</surname>, <given-names>J. M.</given-names>
+</string-name>
+<year>2023</year>. “<article-title>Neuromodulatory Control of Complex Adaptive Dynamics in the Brain</article-title>.” <source>Interface Focus</source>
+<volume>13</volume>, no. <issue>3</issue>: <elocation-id>20220079</elocation-id>.<pub-id pub-id-type="pmid">37065268</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rsfs.2022.0079</pub-id><pub-id pub-id-type="pmcid">PMC10102735</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0102"><mixed-citation publication-type="journal" id="ejn70064-cit-0102">
+<string-name name-style="western">
+<surname>Shine</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Müller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Munn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cabral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Moran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Breakspear</surname>
+</string-name>. <year>2021</year>. “<article-title>Computational Models Link Cellular Mechanisms of Neuromodulation to Large‐Scale Neural Dynamics</article-title>.” <source>Nature Neuroscience</source>
+<volume>24</volume>, no. <issue>6</issue>: <fpage>765</fpage>–<lpage>776</lpage>.<pub-id pub-id-type="pmid">33958801</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41593-021-00824-6</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0103"><mixed-citation publication-type="journal" id="ejn70064-cit-0103">
+<string-name name-style="western">
+<surname>Siemian</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Arenivar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sarsfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Borja</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Russell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Aponte</surname>
+</string-name>. <year>2021</year>. “<article-title>Lateral Hypothalamic LEPR Neurons Drive Appetitive but Not Consummatory Behaviors</article-title>.” <source>Cell Reports</source>
+<volume>36</volume>, no. <issue>8</issue>: <elocation-id>109615</elocation-id>.<pub-id pub-id-type="pmid">34433027</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.celrep.2021.109615</pub-id><pub-id pub-id-type="pmcid">PMC8423025</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0104"><mixed-citation publication-type="book" id="ejn70064-cit-0104">
+<string-name name-style="western">
+<surname>Silberstein</surname>, <given-names>M.</given-names>
+</string-name>
+<year>2021</year>. “<part-title>Constraints on Localization and Decomposition as Explanatory Strategies in the Biological Sciences 2.0</part-title>.” In <source>Neural Mechanisms: New Challenges in the Philosophy of Neuroscience</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Calzavarini</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Viola</surname>
+</string-name>
+</person-group>, <fpage>363</fpage>–<lpage>393</lpage>. <publisher-name>Springer Nature</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0105"><mixed-citation publication-type="journal" id="ejn70064-cit-0105">
+<string-name name-style="western">
+<surname>Silberstein</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chemero</surname>
+</string-name>. <year>2013</year>. “<article-title>Constraints on Localization and Decomposition as Explanatory Strategies in the Biological Sciences</article-title>.” <source>Philosophy of Science</source>
+<volume>80</volume>, no. <issue>5</issue>: <fpage>958</fpage>–<lpage>970</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0106"><mixed-citation publication-type="journal" id="ejn70064-cit-0106">
+<string-name name-style="western">
+<surname>Sinnott‐Armstrong</surname>, <given-names>W.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Contrastive Mental causation</article-title>.” <source>Synthese</source>
+<volume>198</volume>, no. <issue>Suppl 3</issue>: <fpage>861</fpage>–<lpage>883</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0107"><mixed-citation publication-type="journal" id="ejn70064-cit-0107">
+<string-name name-style="western">
+<surname>Suzuki</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Pennartz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Aru</surname>
+</string-name>. <year>2023</year>. “<article-title>How Deep Is the Brain? The Shallow Brain Hypothesis</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>24</volume>, no. <issue>12</issue>: <fpage>778</fpage>–<lpage>791</lpage>.<pub-id pub-id-type="pmid">37891398</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41583-023-00756-z</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0108"><mixed-citation publication-type="journal" id="ejn70064-cit-0108">
+<string-name name-style="western">
+<surname>Taylor</surname>, <given-names>N. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Whyte</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. R.</given-names>
+<surname>Munn</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Causal Evidence for Cholinergic Stabilization of Attractor Landscape Dynamics</article-title>.” <source>Cell Reports</source>
+<volume>43</volume>, no. <issue>6</issue>: <elocation-id>114359</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.celrep.2024.114359</pub-id>.<pub-id pub-id-type="pmid">38870015</pub-id>
+<pub-id pub-id-type="pmcid">PMC11255396</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0109"><mixed-citation publication-type="journal" id="ejn70064-cit-0109">
+<string-name name-style="western">
+<surname>Thiele</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Bellgrove</surname>
+</string-name>. <year>2018</year>. “<article-title>Neuromodulation of Attention</article-title>.” <source>Neuron</source>
+<volume>97</volume>, no. <issue>4</issue>: <fpage>769</fpage>–<lpage>785</lpage>.<pub-id pub-id-type="pmid">29470969</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2018.01.008</pub-id><pub-id pub-id-type="pmcid">PMC6204752</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0110"><mixed-citation publication-type="journal" id="ejn70064-cit-0110">
+<string-name name-style="western">
+<surname>Thura</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Cabana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Feghaly</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Cisek</surname>
+</string-name>. <year>2022</year>. “<article-title>Integrated Neural Dynamics of Sensorimotor Decisions and Actions</article-title>.” <source>PLoS Biology</source>
+<volume>20</volume>, no. <issue>12</issue>: <elocation-id>e3001861</elocation-id>.<pub-id pub-id-type="pmid">36520685</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pbio.3001861</pub-id><pub-id pub-id-type="pmcid">PMC9754259</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0111"><mixed-citation publication-type="journal" id="ejn70064-cit-0111">
+<string-name name-style="western">
+<surname>Tinbergen</surname>, <given-names>N.</given-names>
+</string-name>
+<year>1963</year>. “<article-title>On Aims and Methods of Ethology</article-title>.” <source>Zeitschrift für Tierpsychologie</source>
+<volume>20</volume>: <fpage>410</fpage>–<lpage>433</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0112"><mixed-citation publication-type="book" id="ejn70064-cit-0112">
+<string-name name-style="western">
+<surname>Tse</surname>, <given-names>P. U.</given-names>
+</string-name>
+<year>2013</year>. <source>The Neural Basis of Free Will: Criterial Causation</source>. <publisher-name>MIT Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0113"><mixed-citation publication-type="journal" id="ejn70064-cit-0113">
+<string-name name-style="western">
+<surname>Tseng</surname>, <given-names>P.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Cheng</surname>
+</string-name>. <year>2024</year>. “<article-title>Causal Prominence for Neuroscience</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>25</volume>, no. <issue>8</issue>: <fpage>591</fpage>–<lpage>591</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41583-024-00838-6</pub-id><pub-id pub-id-type="pmid">38902513</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0114"><mixed-citation publication-type="journal" id="ejn70064-cit-0114">
+<string-name name-style="western">
+<surname>Tsimring</surname>, <given-names>L. S.</given-names>
+</string-name>
+<year>2014</year>. “<article-title>Noise in Biology</article-title>.” <source>Reports on Progress in Physics</source>
+<volume>77</volume>, no. <issue>2</issue>: <elocation-id>026601</elocation-id>.<pub-id pub-id-type="pmid">24444693</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1088/0034-4885/77/2/026601</pub-id><pub-id pub-id-type="pmcid">PMC4033672</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0115"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0115">
+<string-name name-style="western">
+<surname>van Bree</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Levenstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Krause</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Voytek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gao</surname>
+</string-name>. <year>2024</year>. “<article-title>Decoupling Measurements and Processes: On the Epiphenomenon Debate Surrounding Brain Oscillations in Field Potentials</article-title>.” <pub-id pub-id-type="doi">10.31234/osf.io/knjfw</pub-id>.</mixed-citation></ref><ref id="ejn70064-bib-0116"><mixed-citation publication-type="journal" id="ejn70064-cit-0116">
+<string-name name-style="western">
+<surname>Winning</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Bechtel</surname>
+</string-name>. <year>2018</year>. “<article-title>Rethinking Causality in Biological and Neural Mechanisms: Constraints and Control</article-title>.” <source>Minds and Machines</source>
+<volume>28</volume>: <fpage>287</fpage>–<lpage>310</lpage>.</mixed-citation></ref><ref id="ejn70064-bib-0117"><mixed-citation publication-type="book" id="ejn70064-cit-0117">
+<string-name name-style="western">
+<surname>Woodward</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2005</year>. <source>Making Things Happen: A Theory of Causal Explanation</source>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ejn70064-bib-0118"><mixed-citation publication-type="journal" id="ejn70064-cit-0118">
+<string-name name-style="western">
+<surname>Yoshihara</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yoshihara</surname>
+</string-name>. <year>2018</year>. “<article-title>‘Necessary and Sufficient’ in Biology Is Not Necessarily Necessary – Confusions and Erroneous Conclusions Resulting From Misapplied Logic in the Field of Biology, Especially Neuroscience</article-title>.” <source>Journal of Neurogenetics</source>
+<volume>32</volume>, no. <issue>2</issue>: <fpage>53</fpage>–<lpage>64</lpage>.<pub-id pub-id-type="pmid">29757057</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01677063.2018.1468443</pub-id><pub-id pub-id-type="pmcid">PMC6510664</pub-id></mixed-citation></ref><ref id="ejn70064-bib-0119"><mixed-citation publication-type="miscellaneous" id="ejn70064-cit-0119">
+<string-name name-style="western">
+<surname>Zutshi</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Apostolelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Yang</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Hippocampal Neuronal Activity Is Aligned With Action Plans</article-title>.” bioRxiv : The Preprint Server for Biology, 2024.09.05.611533. <pub-id pub-id-type="doi">10.1101/2024.09.05.611533</pub-id>.<pub-id pub-id-type="pmid">39779866</pub-id></mixed-citation></ref></ref-list></back></article>

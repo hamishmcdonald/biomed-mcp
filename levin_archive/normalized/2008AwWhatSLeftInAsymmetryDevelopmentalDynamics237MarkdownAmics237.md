@@ -3,7 +3,7 @@ title: "What's Left in Asymmetry? Developmental Dynamics , 237(12): 3453-3464"
 year: "2008"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2008AwWhatSLeftInAsymmetryDevelopmentalDynamics237.md"
+source_path: "levin_archive/papers/2008AwWhatSLeftInAsymmetryDevelopmentalDynamics237.md"
 quality: "ok"
 quality_reasons: ""
 ---

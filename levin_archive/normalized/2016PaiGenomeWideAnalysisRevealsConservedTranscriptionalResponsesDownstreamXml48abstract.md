@@ -3,7 +3,7 @@ title: "Genome‐wide analysis reveals conserved transcriptional responses downs
 year: "2016"
 doi: "10.1002/reg2.48/abstract"
 source_format: "xml"
-source_path: "levin_archive\papers\2016PaiGenomeWideAnalysisRevealsConservedTranscriptionalRespo.xml"
+source_path: "levin_archive/papers/2016PaiGenomeWideAnalysisRevealsConservedTranscriptionalRespo.xml"
 quality: "ok"
 quality_reasons: ""
 ---

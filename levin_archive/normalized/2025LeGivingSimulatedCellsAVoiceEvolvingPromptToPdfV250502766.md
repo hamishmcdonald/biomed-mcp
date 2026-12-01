@@ -1,16 +1,16 @@
 ---
-title: "Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control , arXiv"
+title: "Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control"
 year: "2025"
 doi: "10.48550/arXiv.2505.02766"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025LeGivingSimulatedCellsAVoiceEvolvingPromptTo.pdf"
+source_path: "levin_archive/papers/2025LeGivingSimulatedCellsAVoiceEvolvingPromptTo.pdf"
 pages: 14
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control , arXiv
+# Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control
 
 GIVING SIMULATED CELLS A VOICE: EVOLVING PROMPT-TO-INTERVENTION MODELS FOR CELLULAR CONTROL. Nam H. Le University of Vermont Vermont, USA namlehai90@gmail.com Patrick Erikson Tufts University Boston, USA Yanbo Zhang Tufts University Boston, USA Michael Levin Tufts University Boston, USA Josh Bongard University of Vermont Vermont, USA May 6, 2025
 ## Abstract

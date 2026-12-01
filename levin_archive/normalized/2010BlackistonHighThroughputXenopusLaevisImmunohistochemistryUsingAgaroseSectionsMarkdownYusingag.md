@@ -3,7 +3,7 @@ title: "High-throughput Xenopus laevis immunohistochemistry using agarose sectio
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010BlackistonHighThroughputXenopusLaevisImmunohistochemistryUsingAg.md"
+source_path: "levin_archive/papers/2010BlackistonHighThroughputXenopusLaevisImmunohistochemistryUsingAg.md"
 quality: "ok"
 quality_reasons: ""
 ---

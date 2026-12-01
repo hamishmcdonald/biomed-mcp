@@ -170,248 +170,248 @@ We received no funding for this study.
 
 ## References
 
-- 1. Lyon P. 2015. 
+- 1. Lyon P. 2015.
 The cognitive cell: bacterial behaviour reconsidered. Front. Microbiol.
 6, 264. 10.3389/fmicb.2015.00264 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 2. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Suel GM. 2015. 
+- 2. Prindle A, Liu J, Asally M, Ly S, Garcia-Ojalvo J, Suel GM. 2015.
 Ion channels enable electrical communication in bacterial communities. Nature
 527, 59-63. ( 10.1038/nature15709) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 3. Yang C-Y, Bialecka-Fornal M, Weatherwax C, Prindle A, Liu J, Garcia-Ojalvo J, Süel GM. 2020. 
+- 3. Yang C-Y, Bialecka-Fornal M, Weatherwax C, Prindle A, Liu J, Garcia-Ojalvo J, Süel GM. 2020.
 Encoding membrane-potential-based memory within a microbial community. Cell Syst.
 10, 417-423. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 4. Shapiro JA. 2020. 
+- 4. Shapiro JA. 2020.
 All living cells are cognitive. Biochem. Biophys. Res. Commun. 10.1016/j.bbrc.2020.08.120 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 5. Goo E, et al. 2012. 
+- 5. Goo E, et al. 2012.
 Bacterial quorum sensing, cooperativity, and anticipation of stationary-phase stress. Proc. Natl Acad. Sci. USA
 109, 19 775-19 780. ( 10.1073/pnas.1218092109) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 6. Lagage V, Uphoff S. 2020. 
+- 6. Lagage V, Uphoff S. 2020.
 Pulses and delays, anticipation and memory: seeing bacterial stress responses from a single-cell perspective. FEMS Microbiol. Rev.
 44, 565-571. ( 10.1093/femsre/fuaa022) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 7. Tagkopoulos I, Liu Y-C, Tavazoie S. 2008. 
+- 7. Tagkopoulos I, Liu Y-C, Tavazoie S. 2008.
 Predictive behavior within microbial genetic networks. Science
 320, 1313-1317. ( 10.1126/science.1154456) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
 - 8. Losick RM. 2020. Bacillus subtilis : a bacterium for all seasons. Curr. Biol.
 30, R1146-R1150. 10.1016/j.cub.2020.06.083 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 9. Bargmann CI, Marder E. 2013. 
+- 9. Bargmann CI, Marder E. 2013.
 From the connectome to brain function. Nat. Methods
 10, 483-490. ( 10.1038/nmeth.2451) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 10. Yuste R. 2017. 
+- 10. Yuste R. 2017.
 The origins of the BRAIN initiative: a personal journey. Cell
 171, 726-735. 10.1016/j.cell.2017.10.026 [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 11. Koshland DE. 1980. 
+- 11. Koshland DE. 1980.
 Bacterial chemotaxis in relation to neurobiology. Annu. Rev. Neurosci.
 3, 43-75. ( 10.1146/annurev.ne.03.030180.000355) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 12. Hodgkin AL, Huxley AF. 1952. 
+- 12. Hodgkin AL, Huxley AF. 1952.
 A quantitative description of membrane current and its application to conduction and excitation in nerve. J. Physiol.
 117, 500-544. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 13. MacKinnon R. 2004. 
+- 13. MacKinnon R. 2004.
 Potassium channels and the atomic basis of selective ion conduction. In The Nobel Prizes 2003 (ed. Frängsmyr T), pp. 214–235. Stockholm, Sweden: Nobel Foundation. See https://www.nobelprize.org/prizes/chemistry/2003/mackinnon/lecture/ . [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 14. Aguilar C, Vlamakis H, Losick R, Kolter R. 2007. 
+- 14. Aguilar C, Vlamakis H, Losick R, Kolter R. 2007.
 Thinking about Bacillus subtilis as a multicellular organism. Curr. Opin. Microbiol.
 10, 638-643. 10.1016/j.mib.2007.09.006 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 15. Liu J, et al. 
-2015. 
+- 15. Liu J, et al.
+
 Metabolic co-dependence gives rise to collective oscillations within biofilms. Nature
 523, 550-554. ( 10.1038/nature14660) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 16. Martinez-Corral R, Liu J, Süel GM, Garcia-Ojalvo J. 2018. 
+- 16. Martinez-Corral R, Liu J, Süel GM, Garcia-Ojalvo J. 2018.
 Bistable emergence of oscillations in growing Bacillus subtilis biofilms. Proc. Natl Acad. Sci. USA
 115, E8333-E8340. ( 10.1073/pnas.1805004115) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 17. Liu J, Martinez-Corral R, Prindle A, Lee D-YD, Larkin J, Gabalda-Sagarra M, Garcia-Ojalvo J, Süel GM. 2017. 
+- 17. Liu J, Martinez-Corral R, Prindle A, Lee D-YD, Larkin J, Gabalda-Sagarra M, Garcia-Ojalvo J, Süel GM. 2017.
 Coupling between distant biofilms and emergence of nutrient time-sharing. Science
 356, 638-642. ( 10.1126/science.aah4204) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 18. Martinez-Corral R, Liu J, Prindle A, Süel GM, Garcia-Ojalvo J. 2019. 
+- 18. Martinez-Corral R, Liu J, Prindle A, Süel GM, Garcia-Ojalvo J. 2019.
 Metabolic basis of brain-like electrical signalling in bacterial communities. Phil. Trans. R. Soc. B
 374, 20180382. 10.1098/rstb.2018.0382 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 19. Darwin CR. 1860. 
+- 19. Darwin CR. 1860.
 On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life, 2nd edn. London, UK: John Murray. [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 20. de Waal FBM. 2002. 
+- 20. de Waal FBM. 2002.
 Evolutionary psychology: the wheat and the chaff. Curr. Dir. Psychol. Sci.
 11, 187-191. ( 10.1111/1467-8721.00197) [ DOI ] [ Google Scholar ]
 
-- 21. Lyon P. 2020. 
+- 21. Lyon P. 2020.
 Of what is ‘minimal cognition’ the half-baked version?
 Adapt. Behav.
 28, 407-424. 10.1177/1059712319871360 [ DOI ] [ Google Scholar ]
 
-- 22. Verworn M. 1889. 
+- 22. Verworn M. 1889.
 Psycho-Physiologische protisten-studien: experimentelle Untersuchungen. Jena, Germany: Verlag von Gustav Fischer. [ Google Scholar ]
 
-- 23. Binet A. 1890. 
+- 23. Binet A. 1890.
 The psychic life of micro-organisms: a study in experimental psychology. by Alfred Binet. Translated from the French by Thomas McCormack. Chicago, 1889. J. Ment. Sci.
 36, 89-91. ( 10.1192/bjp.36.152.89) [ DOI ] [ Google Scholar ]
 
-- 24. Jennings HS. 1904. 
+- 24. Jennings HS. 1904.
 Contributions to the study of the behavior of the lower organisms. Washington, DC: Carnegie Institution of Washington. [ Google Scholar ]
 
-- 25. Washburn MF. 1936. 
+- 25. Washburn MF. 1936.
 The animal mind: A text-book of comparative psychology. New York, NY: The MacMillan Company. [ Google Scholar ]
 
-- 26. Monod J. 1972. 
+- 26. Monod J. 1972.
 Chance and necessity: An essay on the natural philosophy of modern biology. New York, NY: Vintage Books. [ Google Scholar ]
 
-- 27. Beer RD. 2020. 
+- 27. Beer RD. 2020.
 Some historical context for minimal cognition. Adapt. Behav.
 105971232093159. 10.1177/1059712320931595 [ DOI ] [ Google Scholar ]
 
-- 28. Beer RD. 1990. 
+- 28. Beer RD. 1990.
 Intelligence as adaptive behavior: An experiment in computational neuroethology. San Diego, CA: Academic Press. [ Google Scholar ]
 
-- 29. Brooks R. 1991. 
+- 29. Brooks R. 1991.
 Intelligence without representation. Artif. Intell.
 47, 139-159. [ Google Scholar ]
 
-- 30. Mineta K, Nakazawa M, Cebria F, Ikeo K, Agata K, Gojobori T. 2003. 
+- 30. Mineta K, Nakazawa M, Cebria F, Ikeo K, Agata K, Gojobori T. 2003.
 Origin and evolutionary process of the CNS elucidated by comparative genomics analysis of planarian ESTs. Proc. Natl Acad. Sci. USA
 100, 7666-7671. ( 10.1073/pnas.1332513100) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 31. Jékely G. 2021. 
+- 31. Jékely G. 2021.
 The chemical brain hypothesis for the origin of nervous systems. Phil. Trans. R. Soc. B
 376, 20190761. 10.1098/rstb.2019.0761 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 32. Moroz L, Romanova D, Kohn A. 2021. 
+- 32. Moroz L, Romanova D, Kohn A. 2021.
 Neural vs. alternative integrative systems: molecular insights into origins of neurotransmitters. Phil. Trans. R. Soc. B
 376, 20190762. 10.1098/rstb.2019.0762 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 33. Göhde R, Naumann B, Laundon D, Imig C, McDonald K, Cooper B, Varoqueaux F, Fasshauer D, Burkhardt P. 2021. 
+- 33. Göhde R, Naumann B, Laundon D, Imig C, McDonald K, Cooper B, Varoqueaux F, Fasshauer D, Burkhardt P. 2021.
 Choanoflagellates and the ancestry of neurosecretory vesicles. Phil. Trans. R. Soc. B
 376, 20190759. 10.1098/rstb.2019.0759 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 34. Zakirov B, Charalambous G, Thuret R, Aspalter I, Van-Vuuren K, Mead T, Harrington K, Regan E, Herbert S, Bentley K. 2021. 
+- 34. Zakirov B, Charalambous G, Thuret R, Aspalter I, Van-Vuuren K, Mead T, Harrington K, Regan E, Herbert S, Bentley K. 2021.
 Active perception during angiogenesis: filopodia speed up Notch selection of tip cells in silico and in vivo . Phil. Trans. R. Soc. B
 376, 20190753. 10.1098/rstb.2019.0753 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 35. Aristotle. 2001. 
+- 35. Aristotle. 2001.
 De Anima. In The basic works of Aristotle (ed. McKeon R), pp. 533-603. New York, NY: Modern Library Classics/Random House. [ Google Scholar ]
 
-- 36. Hall M. 2011. 
+- 36. Hall M. 2011.
 Plants as persons: A philosophical botany. Albany, NY: SUNY Press. [ Google Scholar ]
 
 - 37. Sterelny K, Griffiths PE. 1999 Sex and Death: An Introduction to the Philosophy of Biology . Chicago, IL: The University of Chicago Press. [ Google Scholar ]
 
-- 38. Rose S. 1998. 
+- 38. Rose S. 1998.
 The rise of neurogenetic determinism. In Consciousness and human identity (ed. Cornwell J), pp. 86-100. Oxford, NY: Oxford University Press. [ Google Scholar ]
 
-- 39. Allen C. 2017. 
+- 39. Allen C. 2017.
 On (not) defining cognition. Synthese
 194, 4233-4249. ( 10.1007/s11229-017-1454-4) [ DOI ] [ Google Scholar ]
 
-- 40. Keijzer F. 2020. 
+- 40. Keijzer F. 2020.
 Demarcating cognition: the cognitive life sciences. Synthese. ( 10.1007/s11229-020-02797-8) [ DOI ] [ Google Scholar ]
 
-- 41. Shettleworth SJ. 1998. 
+- 41. Shettleworth SJ. 1998.
 Cognition, evolution and behavior. Oxford, UK: Oxford University Press. [ Google Scholar ]
 
-- 42. Bechtel W. 2013. 
+- 42. Bechtel W. 2013.
 The endogenously active brain: the need for an alternative cognitive architecture. Phil. Sci.
 17, 3-30. ( 10.4000/philosophiascientiae.846) [ DOI ] [ Google Scholar ]
 
-- 43. Lyon P. 2006. 
+- 43. Lyon P. 2006.
 The biogenic approach to cognition. Cog. Proc.
 7, 11-29. ( 10.1007/s10339-005-0016-8) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 44. Miller MB, Bassler BL. 2001. 
+- 44. Miller MB, Bassler BL. 2001.
 Quorum sensing in bacteria. Annu. Rev. Microbiol.
 55, 165-199. ( 10.1146/annurev.micro.55.1.165) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 45. Shi W, Zusman DR. 1993. 
+- 45. Shi W, Zusman DR. 1993.
 Fatal attraction. Nature
 366, 414-415. ( 10.1038/366414a0) [ DOI ] [ PubMed ] [ Google Scholar ]
 
-- 46. Damasio AR. 1999. 
+- 46. Damasio AR. 1999.
 The feeling of what happens: body and emotion in the making of conscousness. New York, NY: Harcourt Brace & Company. [ Google Scholar ]
 
-- 47. Barrett LF. 2006. 
+- 47. Barrett LF. 2006.
 Valence is a basic building block of emotional life. J. Res. Pers.
 40, 35-55. 10.1016/j.jrp.2005.08.006 [ DOI ] [ Google Scholar ]
 
-- 48. Koshland DE Jr. 1980. 
+- 48. Koshland DE Jr. 1980.
 Bacterial chemotaxis as a model behavioral system. New York, NY: Raven Press. [ Google Scholar ]
 
-- 49. Ginsburg S, Jablonka E. 2021. 
+- 49. Ginsburg S, Jablonka E. 2021.
 Evolutionary transitions in Learning and cognition. Phil. Trans. R. Soc. B
 376, 20190766. 10.1098/rstb.2019.0766 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 50. Baluska F, Mancuso S. 2021. 
+- 50. Baluska F, Mancuso S. 2021.
 Individuality, self and sociality of vascular plants. Phil. Trans. R. Soc. B
 376, 20190760. 10.1098/rstb.2019.0760 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 51. Arendt D. 2021. 
+- 51. Arendt D. 2021.
 The elementary nervous system: expanded local reflex arc or whole-body integrative system?
 Phil. Trans. R. Soc. B
 376, 20200347. 10.1098/rstb.2020.0347 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 52. Pezzulo G, LaPalme J, Durant F, Levin M. 2021. 
+- 52. Pezzulo G, LaPalme J, Durant F, Levin M. 2021.
 Bistability of somatic pattern memories: stochastic outcomes in bioelectric circuits underlying regeneration. Phil. Trans. R. Soc. B
 376, 20190765. 10.1098/rstb.2019.0765 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 53. Manicka S, Levin M. 2019. 
+- 53. Manicka S, Levin M. 2019.
 The cognitive lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis. Phil. Trans. R. Soc. B
 374, 20180369. 10.1098/rstb.2018.0369 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 54. Pezzulo G, Levin M. 2015. 
+- 54. Pezzulo G, Levin M. 2015.
 Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs. Integr. Biol.
 7, 1487-1517. ( 10.1039/c5ib00221d) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 55. Bechtel W, Bich L. 2021. 
+- 55. Bechtel W, Bich L. 2021.
 Grounding cognition: heterarchical control mechanisms in biology. Phil. Trans. R. Soc. B
 376, 20190751. 10.1098/rstb.2019.0751 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 56. Crumley CL. 2008. 
+- 56. Crumley CL. 2008.
 Heterarchy and the analysis of complex societies. Archeol. Papers Am. Anthropol. Assoc.
 6, 1-5. 10.1525/ap3a.1995.6.1.1 [ DOI ] [ Google Scholar ]
 
-- 57. Lyon P, Kuchling F. 2021. 
+- 57. Lyon P, Kuchling F. 2021.
 Valuing what happens: a biogenic approach to valence and (potentially) affect. Phil. Trans. R. Soc. B
 376, 20190752. 10.1098/rstb.2019.0752 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 58. Dupre C, Yuste R. 2017. 
+- 58. Dupre C, Yuste R. 2017.
 Non-overlapping neural networks in Hydra vulgaris . Curr. Biol.
 27, 1085-1097. 10.1016/j.cub.2017.02.049 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 59. Hanson A. 2021. 
+- 59. Hanson A. 2021.
 Spontaneous electrical low-frequency oscillations: a possible role in Hydra and all living systems. Phil. Trans. R. Soc. B
 376, 20190763. 10.1098/rstb.2019.0763 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 60. Wan KY, Jékely G. 2021. 
+- 60. Wan KY, Jékely G. 2021.
 Origins of eukaryotic excitability. Phil. Trans. R. Soc. B
 376, 20190758. 10.1098/rstb.2019.0758 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 61. Barrios E. 2007. 
+- 61. Barrios E. 2007.
 Soil biota, ecosystem services and land productivity. Ecol. Econ.
 64, 269-285. 10.1016/j.ecolecon.2007.03.004 [ DOI ] [ Google Scholar ]
 
-- 62. Dinet C, Michelot A, Herrou J, Mignot T. 2021. 
+- 62. Dinet C, Michelot A, Herrou J, Mignot T. 2021.
 Linking single cell decisions to collective behaviours in social bacteria. Phil. Trans. R. Soc. B
 376, 20190755. 10.1098/rstb.2019.0755 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 63. Wu Y, Kaiser AD, Jiang Y, Alber MS. 2009. 
+- 63. Wu Y, Kaiser AD, Jiang Y, Alber MS. 2009.
 Periodic reversal of direction allows Myxobacteria to swarm. Proc. Natl Acad. Sci. USA
 106, 1222-1227. ( 10.1073/pnas.0811662106) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 64. Schaap P. 2021. 
+- 64. Schaap P. 2021.
 From environmental sensing to developmental control: cognitive evolution in dictyostelid social amoebas. Phil. Trans. R. Soc. B
 376, 20190756. 10.1098/rstb.2019.0756 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 65. Boussard A, Fessel A, Oettmeier C, Briard L, Döbereiner H-G, Dussutour A. 2021. 
+- 65. Boussard A, Fessel A, Oettmeier C, Briard L, Döbereiner H-G, Dussutour A. 2021.
 Adaptive behaviour and learning in slime moulds: the role of oscillations. Phil. Trans. R. Soc. B
 376, 20190757. 10.1098/rstb.2019.0757 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
@@ -420,3 +420,7 @@ Adaptive behaviour and learning in slime moulds: the role of oscillations. Phil.
 This section collects any data citations, data availability statements, or supplementary materials included in this article.
 
 This article has no additional data.
+
+## Bibliography
+
+- {{cite key="10.1371/journal.pcbi.1002715" doi="10.1371/journal.pcbi.1002715" text="10.1371/journal.pcbi.1002715"}}

@@ -3,7 +3,7 @@ title: "A scalable pipeline for designing reconfigurable organisms"
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020KriegmanAScalablePipelineForDesigningReconfigurableOrganismsP.xml"
+source_path: "levin_archive/papers/2020KriegmanAScalablePipelineForDesigningReconfigurableOrganismsP.xml"
 quality: "ok"
 quality_reasons: ""
 ---

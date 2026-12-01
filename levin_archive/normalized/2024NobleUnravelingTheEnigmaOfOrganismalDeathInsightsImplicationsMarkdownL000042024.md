@@ -3,7 +3,7 @@ title: "Unraveling the Enigma of Organismal Death: Insights, Implications, and U
 year: "2024"
 doi: "10.1152/physiol.00004.2024"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024NobleUnravelingTheEnigmaOfOrganismalDeathInsightsImplicati.md"
+source_path: "levin_archive/papers/2024NobleUnravelingTheEnigmaOfOrganismalDeathInsightsImplicati.md"
 quality: "ok"
 quality_reasons: ""
 ---

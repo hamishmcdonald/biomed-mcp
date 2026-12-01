@@ -9,6 +9,7 @@ content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Generalizing frameworks for sentience beyond natural species , Animal Sentience , 7(32): 15
 
 Levin, Michael (2022) Generalizing frameworks for sentience beyond natural species. Animal Sentience 32(15) DOI: {{cite key="10.51291/2377-7478.1733" doi="10.51291/2377-7478.1733" text="10.51291/2377-7478.1733"}} Date of submission: 2022-06-26 Date of acceptance: 2022-06-27 This article has appeared in the journal Animal Sentience, a peer-reviewed journal on animal cognition and feeling. It has been made open access, free for all, by WellBeing International and deposited in the WBI Studies Repository. For more information, please contact wbisr-info@wellbeingintl.org.

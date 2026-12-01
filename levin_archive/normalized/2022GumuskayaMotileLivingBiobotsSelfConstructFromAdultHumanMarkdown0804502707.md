@@ -70,7 +70,7 @@ quality_reasons: "stub_or_too_short"
 
 ↵ * These authors contributed equally.
 
-Supplementary Material
+## Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

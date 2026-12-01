@@ -3,7 +3,7 @@ title: "Bioelectrical control of positional information in development and regen
 year: "2018"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2018PietakBioelectricalControlOfPositionalInformationInDevelopme.md"
+source_path: "levin_archive/papers/2018PietakBioelectricalControlOfPositionalInformationInDevelopme.md"
 quality: "ok"
 quality_reasons: ""
 ---

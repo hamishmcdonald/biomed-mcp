@@ -3,7 +3,7 @@ title: "The compulsion of chirality: toward an understanding of left-right asymm
 year: "1998"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\1998LevinTheCompulsionOfChiralityTowardAnUnderstandingOf.md"
+source_path: "levin_archive/papers/1998LevinTheCompulsionOfChiralityTowardAnUnderstandingOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

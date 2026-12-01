@@ -3,13 +3,12 @@ title: "Metabolic limits on classical information processing by biological cells
 year: "2021"
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\2021FieldsMetabolicLimitsOnClassicalInformationProcessingByBiolLatex"
+source_path: "levin_archive/papers/2021FieldsMetabolicLimitsOnClassicalInformationProcessingByBiolLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Metabolic limits on classical information processing by biological cells
-
 
 ## Abstract
 

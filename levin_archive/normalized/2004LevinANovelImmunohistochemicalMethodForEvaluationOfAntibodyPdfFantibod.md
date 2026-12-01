@@ -3,7 +3,7 @@ title: "A novel immunohistochemical method for evaluation of antibody specificit
 year: "2004"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2004LevinANovelImmunohistochemicalMethodForEvaluationOfAntibod.pdf"
+source_path: "levin_archive/papers/2004LevinANovelImmunohistochemicalMethodForEvaluationOfAntibod.pdf"
 pages: 12
 content_suspect: false
 quality: "ok"

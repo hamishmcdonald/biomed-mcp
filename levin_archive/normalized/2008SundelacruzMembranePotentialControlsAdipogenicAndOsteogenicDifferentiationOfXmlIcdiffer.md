@@ -3,7 +3,7 @@ title: "Membrane Potential Controls Adipogenic and Osteogenic Differentiation of
 year: "2008"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2008SundelacruzMembranePotentialControlsAdipogenicAndOsteogenicDiffer.xml"
+source_path: "levin_archive/papers/2008SundelacruzMembranePotentialControlsAdipogenicAndOsteogenicDiffer.xml"
 quality: "ok"
 quality_reasons: ""
 ---

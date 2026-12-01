@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">3603</journal-id><journal-id journal-id-type="pmc-domain">aplbio</journal-id><journal-title-group><journal-title>APL Bioengineering</journal-title><abbrev-journal-title>APL Bioeng</abbrev-journal-title></journal-title-group><publisher><publisher-name>American Institute of Physics</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7064368</article-id><article-id pub-id-type="pmcaid">7064368</article-id><article-id pub-id-type="pmcaiid">7064368</article-id><article-id pub-id-type="pmid">32161837</article-id><article-id pub-id-type="doi">10.1063/1.5134477</article-id><title-group><article-title>Development of 3D neuromuscular bioactuators</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Aydin</surname><given-names initials="O">Onur</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib><name name-style="western"><surname>Passaro</surname><given-names initials="AP">Austin P</given-names></name><xref ref-type="aff" rid="a2">2,3</xref></contrib><contrib><name name-style="western"><surname>Elhebeary</surname><given-names initials="M">Mohamed</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib><name name-style="western"><surname>Pagan-Diaz</surname><given-names initials="GJ">Gelson J</given-names></name><xref ref-type="aff" rid="a4">4</xref></contrib><contrib><name name-style="western"><surname>Fan</surname><given-names initials="A">Anthony</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib><name name-style="western"><surname>Nuethong</surname><given-names initials="S">Sittinon</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib><name name-style="western"><surname>Bashir</surname><given-names initials="R">Rashid</given-names></name><xref ref-type="aff" rid="a4">4</xref></contrib><contrib><name name-style="western"><surname>Stice</surname><given-names initials="SL">Steven L</given-names></name><xref ref-type="aff" rid="a2">2,5</xref></contrib><contrib><name name-style="western"><surname>Saif</surname><given-names initials="MTA">M Taher A</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref rid="cor1" ref-type="author-notes">a)</xref></contrib></contrib-group><aff id="a1">
+<label>1</label>Department of Mechanical Science and Engineering, University
+of Illinois at Urbana-Champaign, Urbana, Illinois 61801,
+USA</aff><aff id="a2">
+<label>2</label>Regenerative Bioscience Center, University of
+Georgia, Athens, Georgia 30602, USA</aff><aff id="a3">
+<label>3</label>Biomedical and Health Sciences Institute, Division of
+Neuroscience, University of Georgia, Athens, Georgia 30602,
+USA</aff><aff id="a4">
+<label>4</label>Department of Bioengineering, University of Illinois at
+Urbana-Champaign, Urbana, Illinois 61801, USA</aff><aff id="a5">
+<label>5</label>College of Agricultural and Environmental Sciences,
+Department of Animal and Dairy Science, University of Georgia, Athens,
+Georgia 30602, USA</aff><author-notes><fn id="cor1"><label>a)</label><p><bold>Author to whom correspondence should be addressed:</bold><email>saif@illinois.edu</email>. <bold>Tel.:</bold> (217) 333–8552.</p></fn></author-notes><pub-date><day>10</day><month>3</month><year>2020</year></pub-date><volume>4</volume><issue>1</issue><fpage>016107</fpage><page-range>016107</page-range><pub-history><event event-type="pmc-release"><date><day>11</day><month>3</month><year>2020</year></date></event></pub-history><permissions><copyright-statement>© Author(s).</copyright-statement><license><license-p>2473-2877/2020/4(1)/016107/9</license-p></license><license><license-p>All article content, except where otherwise noted, is licensed under a Creative
+Commons Attribution (CC BY) license (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ABPID9-000004-016107_1.pdf" content-type="pmc-pdf"><?cloudpmc-path 1974/7064368/d47382ea40f0/ABPID9-000004-016107_1.pdf?><?cloudpmc-bucket app?><?size 2070577?></self-uri><abstract id="abstract1"><title>Abstract</title><p>Neuronal control of skeletal muscle bioactuators represents a critical milestone toward
+the realization of future biohybrid machines that may generate complex motor patterns and
+autonomously navigate through their environment. Animals achieve these feats using neural
+networks that generate robust firing patterns and coordinate muscle activity through
+neuromuscular units. Here, we designed a versatile 3D neuron-muscle co-culture platform to
+serve as a test-bed for neuromuscular bioactuators. We used our platform in conjunction
+with microelectrode array electrophysiology to study the roles of synergistic interactions
+in the co-development of neural networks and muscle tissues. Our platform design enables
+co-culture of a neuronal cluster with up to four target muscle actuators, as well as
+quantification of muscle contraction forces. Using engineered muscle tissue targets, we
+first demonstrated the formation of functional neuromuscular bioactuators. We then
+investigated possible roles of long-range interactions in neuronal outgrowth patterns and
+observed preferential outgrowth toward muscles compared to the acellular matrix or
+fibroblasts, indicating muscle-specific chemotactic cues acting on motor neurons. Next, we
+showed that co-cultured muscle strips exhibited significantly higher spontaneous
+contractility as well as improved sarcomere assembly compared to muscles cultured alone.
+Finally, we performed microelectrode array measurements on neuronal cultures, which
+revealed that muscle-conditioned medium enhances overall neural firing rates and the
+emergence of synchronous bursting patterns. Overall, our study illustrates the
+significance of neuron-muscle cross talk for the <italic>in vitro</italic> development of
+neuromuscular bioactuators.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2019 Nov 1; Accepted 2020 Feb 7; Collection date 2020 Mar.</p></sec></notes></front><body><sec id="s1" disp-level="1"><title>INTRODUCTION</title><p>Biohybrid machines that utilize muscle cells to actuate compliant artificial scaffolds are
+emerging as novel platforms for bioengineering and soft robotics applications (see the study
+by Ricotti <italic>et al.</italic><xref rid="c1" ref-type="bibr"><sup>1</sup></xref> for a
+recent review). Several biohybrid machines capable of untethered locomotion have been
+developed over the past decade, using cardiac<xref rid="c2" ref-type="bibr"><sup>2–6</sup></xref> or skeletal<xref rid="c7" ref-type="bibr"><sup>7–9</sup></xref> muscle cells. More recently, a biohybrid swimmer actuated by
+neuromuscular units has been demonstrated whereby contractions of an engineered skeletal
+muscle tissue were evoked by stimulation of co-cultured motor neurons (MNs) on a
+free-standing scaffold.<xref rid="c10" ref-type="bibr"><sup>10</sup></xref> Since animals
+use their nervous system to orchestrate complex motor patterns and adaptively respond to
+their environment, neuronal control of skeletal muscle bioactuators could potentially enable
+the development of future biohybrid machines capable of exhibiting the high-level locomotor
+behaviors observed in animals. Advances toward this goal currently require a deeper
+understanding of neuromuscular development.</p><p>A high degree of cross talk between neurons and muscles comes into play during the
+development of neuromuscular units.<xref rid="c11" ref-type="bibr"><sup>11–13</sup></xref> Such cross talk entails reciprocal biochemical and biophysical
+interactions, which can be dependent upon spontaneous activity or be mediated by soluble
+factors. These bidirectional interactions are thought to play key roles in attaining
+neuromuscular units with a proper form and function.<xref rid="c11" ref-type="bibr"><sup>11–16</sup></xref> Furthermore, in vertebrates, MNs in
+the spinal cord participate in neural networks<xref rid="c17" ref-type="bibr"><sup>17</sup></xref> where interactions among large populations of neurons lead to robust
+and coordinated firing activity typically in the form of synchronous bursting patterns.<xref rid="c18" ref-type="bibr"><sup>18,19</sup></xref> The design of next-generation
+neuromuscular bioactuators therefore warrants an investigation of how muscles and neural
+networks may co-develop in a biohybrid setting.</p><p>To address this question, we demonstrate here a 3D neuron-muscle co-culture platform to
+serve as a test-bed for neuromuscular bioactuator development. The platform architecture
+allows co-culture of a neuronal cluster with up to four separate target tissues. The targets
+comprise free-standing engineered tissue constructs that are anchored by compliant pillars,
+which allow the measurement of contraction forces. First, we co-cultured optogenetic mouse
+embryonic stem cell (mESC)-derived neurospheres containing MNs with skeletal muscle strips
+as target tissues and verified the formation of functional neuromuscular junctions (NMJs).
+We then demonstrated the effects of target-specific long-range interactions on neuronal
+outgrowth patterns by using muscles, fibroblasts, and acellular matrix as targets. Next, we
+showed that muscles co-cultured with neurons exhibit a significant increase in spontaneous
+contractility and a correspondingly higher degree of sarcomere assembly following NMJ
+formation compared to muscles in mono-culture. Finally, we performed a separate
+microelectrode array (MEA) electrophysiology assay to investigate neural network activity.
+We compared firing patterns of networks cultured in regular medium with those cultured in
+muscle conditioned medium (CM). Our results revealed that muscle CM significantly enhances
+the overall bursting rate as well as the emergence of synchronous bursting of neural
+networks. Taken together, our results illustrate improved functional outcomes of both
+muscles and neural networks as they co-develop, and our platform provides an avenue for
+further inquiry into the roles of synergistic interactions in neuromuscular bioactuator
+development.</p></sec><sec id="s2" disp-level="1"><title>RESULTS AND DISCUSSION</title><sec id="s2A" disp-level="2"><title>Multi-target 3D neuron-muscle co-culture platform</title><p>We designed and microfabricated a polydimethylsiloxane (PDMS) platform for multi-target
+neuron-muscle co-culture in a 3D and compartmentalized setting. The platform has a central
+compartment to host a neurosphere surrounded by four target compartments each containing a
+pair of T-shaped pillars to anchor the target tissues and measure contraction forces
+[<xref rid="f1" ref-type="fig">Fig. 1(a)</xref>]. All compartments have a nominal depth
+of 200 <italic>μ</italic>m, enabling 3D culture settings while still allowing
+visualization of tissues under a light microscope. Neuron-muscle co-culture is achieved in
+two stages [<xref rid="f1" ref-type="fig">Fig. 1(b)</xref>]: first, the target muscle
+tissues are formed by mixing skeletal myoblasts with an extracellular matrix (ECM)
+solution consisting of type I collagen and Matrigel and seeding the mixture directly into
+the target wells by the pipette. The muscle tissues are anchored by the two compliant
+pillars [<xref rid="f1" ref-type="fig">Fig. 1(c)</xref>], which allows us to quantify
+muscle contraction forces by optically measuring pillar deflections. In the second stage,
+a neurosphere containing motor neurons is seeded in the center and the entire platform is
+filled with ECM [<xref rid="f1" ref-type="fig">Fig. 1(d)</xref>].</p><fig id="f1" position="float"><?disp-level 3?><label>FIG. 1.</label><caption><p>3D co-culture in the engineered platform. (a) SEM images of (i) the full platform and
+(ii) one of the target wells showing the pillar profile. (b) Schematic of the tissue
+seeding process illustrating (i) target cell-ECM seeding, (ii) compacted target
+tissues, (iii) neurosphere seeding, and (iv) co-culture tissue. (c) Phase contrast
+images of a muscle strip from (i) top and (ii) side views. (d) Phase contrast image of
+the full platform after neurosphere seeding. Scale bars: [(a-i) and (d)]
+500 <italic>μ</italic>m and [(a-ii), (c-i), and (c-ii)] 200 <italic>μ</italic>m.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ABPID9-000004-016107_1-g001.jpg"><?cloudpmc-path blobs/1974/7064368/c4864ab41042/ABPID9-000004-016107_1-g001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 3309?><?original-width 2400?><?scaled-height 1088?><?scaled-width 789?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ABPID9-000004-016107_1-g001.gif"><?cloudpmc-path blobs/1974/7064368/644ad568d2a1/ABPID9-000004-016107_1-g001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The simple approach of seeding tissues directly by pipetting makes it possible to design
+a multi-target platform, which improves the experimental yield by increasing the number of
+target tissues per neuronal cluster. This multi-target architecture may also allow our
+platform to serve as a useful test-bed for modeling bioactuators that employ multiple
+muscle tissues such as the system recently demonstrated by Morimoto <italic>et
+al.</italic>, which involved a pair of antagonistic muscles on a compliant
+scaffold.<xref rid="c20" ref-type="bibr"><sup>20</sup></xref> Furthermore, the present
+platform design provides about 500 <italic>μ</italic>m separation between the neurosphere
+and target tissues [<xref rid="f1" ref-type="fig">Fig. 1(d)</xref>], thus allowing the use
+of the platform to investigate long-range interactions. This compartmentalization is
+enabled by the hydrophobicity of PDMS: In each target well, the side that faces the
+central compartment has three posts separated by small (120 <italic>μ</italic>m) gaps.
+When the liquid cell-ECM mixture is seeded only into the target wells, hydrophobicity of
+PDMS induces the formation of menisci between the posts,<xref rid="c21" ref-type="bibr"><sup>21</sup></xref> preventing the liquid cell-ECM mixture from leaking into the
+central compartment (Fig. S1). After the compaction of cell-laden ECM gels into tissues
+inside the four target wells, the neurosphere is then seeded in the center and all five
+compartments are filled with ECM, thereby creating a continuous yet compartmentalized
+co-culture. Moreover, the PDMS posts that surround the neurosphere and the muscle
+compartments may also help maintain compartmentalization throughout co-culture since
+confinement by PDMS posts has been shown to reduce the collective migration rates of 3D
+multicellular tissue constructs.<xref rid="c22" ref-type="bibr"><sup>22</sup></xref></p></sec><sec id="s2B" disp-level="2"><title>Characterization of neuromuscular bioactuators</title><p>We developed co-cultures in our platform using C2C12 mouse skeletal myoblasts to create
+target muscle strips and co-culture them with neurospheres that were obtained by directed
+differentiation of an optogenetic mESC line toward motor neurons (see Methods). After
+initiating co-culture, we observed neuronal outgrowth during the first 2–3 days. We then
+monitored co-cultures and performed optical stimulation to assess the formation of NMJs.
+In all optical stimulation assays, the entire field of view was illuminated with blue
+light for 1 s while continuously recording the video of the sample to capture muscle
+activity before, during, and after stimulation. To confirm that illuminating the entire
+sample does not lead to unintended stimulation of muscle strips, we prepared muscle-only
+control samples where muscle strips were formed and embedded in 3D ECM gel without a
+neurosphere. Muscle activity was quantified in terms of the contraction force produced by
+the muscle strips.</p><p>We began to observe muscle contractions in response to optical stimulation of MNs around
+day 4–5 of co-culture, corresponding to about 2 days after neurites reach the target
+muscle strips. In terms of the NMJ formation timeline, this is in agreement with the
+previously reported results using the same cell sources.<xref rid="c23" ref-type="bibr"><sup>23</sup></xref> Interestingly, in addition to contractions evoked by stimulation
+of MNs, some muscle strips also developed rhythmic spontaneous contraction patterns that
+were present before neuronal stimulation (Movie S1). By day 7, we identified three
+different muscle behaviors in response to optical stimulation of neurons [<xref rid="f2" ref-type="fig">Fig. 2(a-i)</xref>]: no change in the contraction pattern (21/88
+muscle strips), evoked contractions in muscles that were quiescent before stimulation
+(19/88 muscle strips), and evoked as well as spontaneous contractions (48/88 muscle
+strips). The presence of evoked muscle contractions in the latter two groups suggests the
+formation of functional NMJs, and these groups comprised 76% of the muscle strips. For
+further analysis, we refer to muscles that are quiescent before stimulation as group 1 and
+muscles spontaneously contracting before stimulation as group 2 [<xref rid="f2" ref-type="fig">Fig. 2(a-ii)</xref>].</p><fig id="f2" position="float"><?disp-level 3?><label>FIG. 2.</label><caption><p>Formation of functional neuromuscular junctions. (a) (i) Muscle strips categorized by
+their contraction pattern in response to optical stimulation of neurons. (ii)
+Force-time traces of representative samples from groups 1 and 2. The blue rectangle
+indicates the optical stimulation. (iii) Definitions of contraction force and period.
+(iv) and (v) Comparison of spontaneous and evoked contraction forces in groups 1 and
+2. (vi) Comparison of spontaneous and evoked contraction rates in group 2. The values
+in panels iv, v, and vi are averaged over the ten contractions immediately preceding
+and following optical stimulation for spontaneous and evoked contractions,
+respectively. Box plots represent the 25th, 50th, and 75th percentiles with whiskers
+representing 1.5×IQR, n = 19 muscle strips for group 1, n = 48 muscle strips for group
+2, and <sup>**</sup>p &lt; 0.005 (student's t-test). (b) (i) Brightfield image of a
+muscle strip and (ii) confocal image of the region outlined in (i) illustrating muscle
+fibers. (iii) Zoomed views of the region outlined in (ii) showing a muscle fiber with
+cross-striations. (c) (i) Confocal images illustrating a neurite (β-tubulin III,
+green) extending toward and making connections with post-synaptic receptor clusters on
+the muscle (AChR, red). (ii) and (iii) Orthogonal views of the regions indicated by
+the arrowheads in the rightmost panel in (c-i). Scale bars: (b-i)
+100 <italic>μ</italic>m and [(b-ii) and (c)] 10 <italic>μ</italic>m.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ABPID9-000004-016107_1-g002.jpg"><?cloudpmc-path blobs/1974/7064368/b815d3cb45e1/ABPID9-000004-016107_1-g002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 770?><?original-width 924?><?scaled-height 385?><?scaled-width 462?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ABPID9-000004-016107_1-g002.gif"><?cloudpmc-path blobs/1974/7064368/b3db61ee62c1/ABPID9-000004-016107_1-g002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>To quantify the effect of optical stimulation, we analyzed the muscle contraction
+dynamics. For each muscle strip, we computed the force and contraction rate averaged over
+the ten contractions immediately before and the ten immediately after stimulation. Here,
+we define the contraction rate as 1/τ, where τ is the contraction period measured as the
+time between two consecutive contractions [<xref rid="f2" ref-type="fig">Fig.
+2(a-iii)</xref>]. In group 1, the effect of neuronal stimulation is self-evident since
+muscle strips are quiescent before stimulation and produce contractions with a force of
+39.0 ± 34.4 <italic>μ</italic>N upon neuronal stimulation [<xref rid="f2" ref-type="fig">Fig.2(a-iv)</xref>]. In group 2, there was no significant difference in contraction
+force before and after stimulation. There was also no significant difference in the
+strength of evoked contractions in groups 1 and 2 [<xref rid="f2" ref-type="fig">Fig.
+2(a-v)</xref>]. However, the evoked contractions in group 2 can be quantitatively
+distinguished from spontaneous contractions by their significantly higher rate [<xref rid="f2" ref-type="fig">Fig. 2(a-vi)</xref>]. In addition, we observed no effect of
+light on the contraction dynamics in muscle-only control samples, indicating that
+contractions evoked by optical stimulation in co-culture samples are due to the formation
+of NMJs between muscle strips and MNs.</p><p>Furthermore, we performed immunofluorescence assay to confirm the morphology of
+neuromuscular units. The C2C12 myoblasts embedded in 3D ECM had differentiated to form
+multinucleated muscle fibers with cross-striations [<xref rid="f2" ref-type="fig">Fig.
+2(b)</xref>], and neurites extended toward the fibers and made physical connections with
+post-synaptic acetylcholine receptor clusters [<xref rid="f2" ref-type="fig">Fig.
+2(c)</xref>]. Taken together, these results illustrate the formation of optically
+excitable functional NMJs between MNs in stem cell-derived neurospheres and engineered
+skeletal muscle tissue constructs in our co-culture platform.</p></sec><sec id="s2C" disp-level="2"><title>Neuronal outgrowth toward different targets</title><p>In the formation of neuromuscular units discussed above, we observed neuronal outgrowth
+toward the muscle tissues during the first 2–3 days of co-culture. There has been
+experimental evidence suggesting that soluble factors secreted by muscles promote neuronal
+outgrowth from MNs in both isolated cultures<xref rid="c24" ref-type="bibr"><sup>24</sup></xref> and co-cultures.<xref rid="c25" ref-type="bibr"><sup>25</sup></xref> To investigate if such an effect is present in our co-culture
+platform, we capitalized on the multi-target and compartmentalized design of the platform
+and cultured neurospheres with different targets. We performed two sets of experiments
+where the targets were muscle tissues and acellular ECM in case 1 [<xref rid="f3" ref-type="fig">Fig. 3(a)</xref>] and muscle tissues and fibroblast tissues in case 2 [<xref rid="f3" ref-type="fig">Fig. 3(b)</xref>]. We allowed the co-cultures 3 days and then
+took fluorescence microscopy images of Hb9-GFP<sup>+</sup> MNs to visualize outgrowth. To
+compare outgrowth toward different targets, we draw an annulus centered around the
+neurosphere, divide it into four sectors corresponding to the regions between the
+neurosphere and each target, and for each sector quantify the ratio of total fluorescence
+light intensity in that sector to the total intensity in the entire annulus as a measure
+of the relative degree of outgrowth toward that target [<xref rid="f3" ref-type="fig">Fig.
+3(c-i)</xref>].</p><fig id="f3" position="float"><?disp-level 3?><label>FIG. 3.</label><caption><p>Neuronal outgrowth toward different targets. Brightfield and corresponding confocal
+images of representative samples from (a) case 1 and (b) case 2. (c) (i) Confocal
+image of motor neurons with the outlines in dashed lines illustrating the four
+different sectors that correspond to the regions between the neurosphere and the
+different targets and the definition of % outgrowth where “I” refers to the total
+fluorescence light intensity. (ii) Comparison of relative outgrowth toward the
+different targets in cases 1 and 2. Values are % outgrowth toward each type of target,
+and box plots represent the 25th, 50th, and 75th percentiles with whiskers
+representing 1.5×IQR, n = 5 co-culture samples each for cases 1 and 2,
+<sup>**</sup>p &lt; 0.005, and <sup>**</sup>p &lt; 0.0005 (student's t-test). All
+scale bars: 500 <italic>μ</italic>m.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ABPID9-000004-016107_1-g003.jpg"><?cloudpmc-path blobs/1974/7064368/0a8ba1842c85/ABPID9-000004-016107_1-g003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 3576?><?original-width 2400?><?scaled-height 1176?><?scaled-width 789?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ABPID9-000004-016107_1-g003.gif"><?cloudpmc-path blobs/1974/7064368/7e42fb52c139/ABPID9-000004-016107_1-g003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In case 1, we observed significantly more outgrowth toward muscle tissues compared to
+acellular ECM. While this result does support the idea that the presence of muscles can
+enhance neuronal outgrowth, the mechanism of interaction is ambiguous in this case: As
+engineered tissue constructs form, due to compaction and remodeling of the ECM, their
+rigidity increases from initial levels comparable to that of acellular ECM to as much as
+an order of magnitude higher values.<xref rid="c26" ref-type="bibr"><sup>26</sup></xref>
+This can lead to muscle strips and acellular ECM, providing different mechanical cues, and
+therefore makes it difficult to ascertain whether the biased outgrowth is due to
+mechanical or biochemical signals. To resolve this issue, we performed the experiments in
+case 2 where the alternate targets were fibroblast tissues. Fibroblasts embedded in ECM
+generate compaction and remodeling of the ECM,<xref rid="c27" ref-type="bibr"><sup>27</sup></xref> the same as muscles, thus eliminating the asymmetry in
+mechanical cues. Analysis of the case 2 samples also revealed biased outgrowth toward
+muscles [<xref rid="f3" ref-type="fig">Fig. 3(c-ii)</xref>], suggesting that neuronal
+outgrowth toward muscles may indeed be enhanced due to muscle-specific soluble
+factors.</p></sec><sec id="s2D" disp-level="2"><title>Co-development of muscle tissues and neural networks through bi-directional
+interactions</title><p>During the development of neuromuscular units in our platform, we observed an emergence
+of spontaneous contraction patterns in a majority of samples [see <xref rid="f2" ref-type="fig">Figs. 2(a-i)</xref> and <xref rid="f2" ref-type="fig">2(a-ii)</xref>].
+Developing skeletal muscle fibers can exhibit spontaneous action potentials and
+corresponding contractions even in the absence of neurons<xref rid="c28" ref-type="bibr"><sup>28</sup></xref> possibly due to self-activation of acetylcholine receptors
+(AChRs) by endogenous secretion of acetylcholine (ACh).<xref rid="c29" ref-type="bibr"><sup>29</sup></xref> However, the abundance of spontaneous contractions in our
+co-cultures prompted us to ask whether they may also be neural induced. To investigate, we
+monitored the spontaneous contractions of muscle strips cultured alone and those
+co-cultured with neurospheres in our platform. Activity of muscles from both groups was
+recorded at days 3, 5, and 7 without external stimulation. In co-cultures, the relative
+number of muscle strips that exhibited spontaneous contractions (i.e., active muscle
+strips) began to increase at day 5, reaching 67% at day 7 [<xref rid="f4" ref-type="fig">Fig. 4(a-i)</xref>], whereas in the muscle only group, the relative number of active
+muscle strips remained below 30% [<xref rid="f4" ref-type="fig">Fig. 4(a-ii)</xref>].</p><fig id="f4" position="float"><?disp-level 3?><label>FIG. 4.</label><caption><p>Bidirectional cross talk in developing co-cultures. (a) Representative brightfield
+images and overall time course of the ratio of active vs quiescent muscle strips in
+(i) co-cultures and (ii) muscle-only cultures. (b) Spontaneous contraction forces in
+muscle-only and co-culture samples at days 3, 5, and 7. Values are spontaneous
+contraction force averaged over a 30 s recording per muscle strip at each day, and box
+plots represent the 25th, 50th, and 75th percentiles with whiskers representing
+1.5×IQR, n = 27 muscle strips for co-culture, n = 20 muscle strips for muscle-only at
+each day, <sup>*</sup>p &lt; 0.05, and <sup>**</sup>p &lt; 0.005 (Mann Whitney U
+test). (c) Comparison of the percentage of cross-striated muscle fibers between
+muscle-only and co-culture groups. Bars represent mean ± SD, n = 6 muscle strips for
+each group, and <sup>**</sup>p &lt; 0.005 (Mann Whitney U test). Confocal images at
+the right show sample muscle fibers with and without cross-striations. (d) MEA raster
+plots of representative samples from (i) control and (ii) CM groups at day 9. Black
+dashed lines represent the individual spikes, blue dashed lines represent the bursts,
+and pink boxes outline the synchronous bursts. (e) Time evolution of the MEA burst
+rate of neurons in control and muscle CM groups. Box plots represent the 25th, 50th,
+and 75th percentiles with whiskers representing 1.5×IQR, the values are average burst
+rates per electrode over 10 min recording from the entire well, n = 12 wells each for
+control and CM at each day, <sup>**</sup>p &lt; 0.005, and <sup>***</sup>p &lt; 0.0005
+(student's t-test). (f) Conceptual illustration of bidirectional cross talk and its
+functional outcomes. Scale bars: (a) 500 <italic>μ</italic>m and (c)
+10 <italic>μ</italic>m.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="ABPID9-000004-016107_1-g004.jpg"><?cloudpmc-path blobs/1974/7064368/c9dcfeaf3c94/ABPID9-000004-016107_1-g004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 816?><?original-width 832?><?scaled-height 408?><?scaled-width 416?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ABPID9-000004-016107_1-g004.gif"><?cloudpmc-path blobs/1974/7064368/a3b134830d3b/ABPID9-000004-016107_1-g004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In addition to overall contractile activity, we measured and compared the force magnitude
+of spontaneous contractions [<xref rid="f4" ref-type="fig">Fig. 4(b)</xref>]. At day 3,
+muscles in both groups either were quiescent or had relatively weak spontaneous
+contractions with no significant difference in magnitude between muscle-only and
+co-culture samples. However, starting at day 5, the co-cultured muscle strips had
+significantly higher spontaneous contraction force compared to the muscle-only group. By
+day 7, spontaneous contraction forces as high as 102 <italic>μ</italic>N were recorded in
+co-culture, whereas the maximum spontaneous contraction force in the muscle-only group was
+18.8 <italic>μ</italic>N [<xref rid="f4" ref-type="fig">Fig. 4(b)</xref> and Movie S2].
+Given this significantly higher spontaneous contraction force in co-cultured muscle
+strips, we performed immunofluorescence staining of sarcomeric α-actinin on muscle strips
+from both groups at day 7. In each muscle strip, we observed cross-striated muscle fibers
+as well as fibers without cross-striations. The relative number of cross-striated muscle
+fibers was significantly higher in co-cultured muscle strips (70 ± 8%, n = 6 muscle
+strips) compared to muscle-only (41 ± 6%, n = 6 muscle strips) [<xref rid="f4" ref-type="fig">Fig. 4(c)</xref>], indicating that muscles in co-culture had a relatively high
+degree of contractile apparatus assembly. This offers a possible explanation for the
+measurement of higher spontaneous contraction force in co-cultures.</p><p>These results prompt the question of how co-culture with neurons could induce higher
+levels of spontaneous muscle contractility. Previous <italic>in vivo</italic> and
+<italic>ex vivo</italic> studies on neuromuscular units have shown that MNs
+spontaneously secrete ACh during development,<xref rid="c30" ref-type="bibr"><sup>30–32</sup></xref> that there is a marked increase in spontaneous neural
+activity shortly after neurons come into contact with muscles,<xref rid="c33" ref-type="bibr"><sup>33</sup></xref> and that this activity can induce contractions in the
+innervated muscle.<xref rid="c34" ref-type="bibr"><sup>34</sup></xref> Furthermore, recent
+<italic>in vivo</italic> work has demonstrated that spontaneous muscle contractions
+precede and contribute to sarcomere assembly.<xref rid="c35" ref-type="bibr"><sup>35</sup></xref> Spontaneous firing of neurons and corresponding synaptic
+transmission is therefore a likely explanation of how the muscles in co-culture in our
+platform develop more and stronger spontaneous contractions and the associated increase in
+contractile apparatus assembly. This is further supported by the observation that in our
+platform, the effect of NMJ formation (i.e., muscle contractions in response to optical
+stimulation of MNs) begins to appear around day 4–5 of co-culture and that the significant
+increase in spontaneous muscle contractility also begins at day 5.</p><p>To test if our stem cell-derived neurons can develop spontaneous firing patterns, we used
+microelectrode arrays (MEAs). In MEA electrophysiology of developing neural cultures, the
+following spontaneous activity pattern can typically be observed: First, cells begin
+firing randomly, with spikes corresponding to single action potentials observed scattered
+throughout the MEA. Cells then begin firing in bursts or trains of spikes. Finally, as
+neural connectivity increases, the neural networks begin to fire in synchronized
+bursts.<xref rid="c36" ref-type="bibr"><sup>36–38</sup></xref> We dissociated
+our neurospheres at the last day of neural differentiation (corresponding to day 0 of
+co-culture in the 3D NMJ platform), plated them on MEAs at high cell density, and recorded
+electrical activity over time. After 9 days in culture, we observed spiking and bursting
+activity in a few electrodes, indicating spontaneous neural activity, but the activity
+level across the entire culture was relatively low as most electrodes were quiescent
+[<xref rid="f4" ref-type="fig">Fig. 4(d-i)</xref>]. This is not surprising since it has
+been shown that with stem cell-derived neurons, the development of robust bursting
+activity can take several weeks.<xref rid="c39" ref-type="bibr"><sup>39,40</sup></xref></p><p>However, considering the fact that spontaneous neural activity during <italic>in
+vivo</italic> NMJ development increases markedly shortly after neurons come into contact
+with muscles,<xref rid="c33" ref-type="bibr"><sup>33</sup></xref> we postulated that
+muscle-secreted factors may enhance neural firing. To test this, we cultured neurons on
+MEAs in muscle-conditioned medium (CM, collected from separate C2C12 cultures) to emulate
+the postulated soluble factor-mediated retrograde signaling. Strikingly, neurons cultured
+in muscle CM had substantially improved spontaneous activity [<xref rid="f4" ref-type="fig">Fig. 4(d-ii)</xref>], with robust synchronous busts appearing as early as day 7
+in culture (Fig. S2). Quantitatively, the effect of muscle CM corresponded to increased
+bursting rates with the difference to the control group becoming significant starting at
+day 5 [<xref rid="f4" ref-type="fig">Fig. 4(e)</xref>]. In terms of the timeline, this
+matches closely with the increase in muscle contractility that we observed in co-cultures
+starting around day 5.</p></sec></sec><sec id="s3" disp-level="1"><title>CONCLUSION</title><p>We have developed a relatively simple yet versatile 3D co-culture platform as a test-bed
+for neuromuscular bioactuator development. Using our platform in conjunction with MEA
+electrophysiology, we investigated the roles of activity-dependent and soluble
+factor-mediated reciprocal interactions in the co-development of muscle tissues and neural
+networks. Taken together, our results illustrate synergistic outcomes of neuron-muscle
+interactions during <italic>in vitro</italic> neuromuscular development [<xref rid="f4" ref-type="fig">Fig. 4(f)</xref>]: muscles secrete soluble factors that enhance
+spontaneous neural firing and the development of neural networks with synchronous bursting
+patterns. Neural firing in turn facilitates muscle contractility and the corresponding
+maturation of contractile apparatus. Our findings illustrate the potential value of
+identifying mechanisms for modulating these reciprocal interactions for the development of
+future neuromuscular bioactuators that can achieve predictable and tunable motor
+patterns.</p></sec><sec id="s4" disp-level="1"><title>METHODS</title><sec id="s4A" disp-level="2"><title>Cell culture</title><p>C2C12 skeletal myoblasts and NIH/3T3 fibroblasts (both from ATCC) were maintained below
+70% confluency in growth medium consisting of high-glucose Dulbecco's modified Eagle's
+medium (DMEM), 10% v/v fetal bovine serum (FBS), and 2 mM L-glutamine. To facilitate
+myotube formation by C2C12, they were cultured in muscle differentiation medium consisting
+of high-glucose DMEM, 10% v/v horse serum, and 2 mM L-glutamine (all reagents from Gibco).
+All C2C12 and NIH/3T3 cells were used at passage number 5. The optogenetic mouse ESC line
+ChR2<sup>H134R</sup>-HBG3 Hb9-GFP,<xref rid="c23" ref-type="bibr"><sup>23</sup></xref> a
+generous gift from Professor Roger Kamm's lab, Massachusetts Institute of Technology, MA,
+was maintained in an undifferentiated state on a feeder layer of CF-1 mouse embryonic
+fibroblasts (Applied Stem Cell) in growth medium consisting of EmbryoMax DMEM (EMD
+Millipore), 15% v/v ESC-qualified FBS (Gibco), 1X Nonessential Amino Acids (Gibco), 1X
+EmbryoMax nucleosides (EMD Millipore), 2 mM L-glutamine (Gibco), 0.1 mM β-mercaptoethanol
+(Gibco), and 10<sup>3</sup> units/ml leukemia inhibitory factor (EMD Millipore).
+Neurospheres with MNs were obtained by differentiating ESCs using an established
+protocol.<xref rid="c41" ref-type="bibr"><sup>41</sup></xref> On day −6
+(i.e<italic>.,</italic> 6 days before initiation of co-culture), ESCs were plated in a
+tissue culture dish in neural differentiation medium (NDM) consisting of Advanced
+DMEM/F-12 and Neurobasal medium at a volume ratio of 1:1, 10% v/v KnockOut serum
+replacement, 2 mM L-glutamine, and 0.1 mM β-mercaptoethanol (all from Gibco). Cells were
+allowed to aggregate into embryoid bodies (EBs) in NDM for 2 days. On day -4, floating
+aggregates were collected and plated in a new dish in NDM supplemented with
+1 <italic>μ</italic>M retinoic acid (RA) (Sigma) and 1 <italic>μ</italic>M sonic
+hedgehog agonist purmorphamine (PM) (EMD Millipore) to direct differentiation to MNs.
+Cells were allowed to differentiate for 3 days. On day −1, EBs were collected and
+re-plated in NDM supplemented with fresh 1 <italic>μ</italic>M RA and
+1 <italic>μ</italic>M PM, as well as 10 ng/ml glial derived neurotrophic factor (GDNF)
+(Neuromics) and 10 ng/ml ciliary neurotrophic factor (CNTF) (Sigma). On day 0, EBs
+(neurospheres) were collected and seeded either into the PDMS platform for co-culture or
+dissociated and seeded onto MEAs for electrical recordings in NDM supplemented with GDNF
+and CNTF at 10 ng/ml each. The work presented here was based on the use of mouse cell
+lines mentioned above and did not involve any human subjects, human materials, or live
+animals. Therefore, there was no requirement for institutional ethics approval for this
+study.</p></sec><sec id="s4B" disp-level="2"><title>PDMS platform fabrication</title><p>PDMS platforms were fabricated using microfabricated silicon molds and manual
+post-processing (Fig. S3). Silicon wafers were patterned by photolithography, etched using
+the Bosch process, and subsequently coated with polytetrafluoroethylene to facilitate
+removal of PDMS from the mold. PDMS (Sylgard 184) base and cross-linker were mixed at a
+ratio of 10:1 by weight, poured onto the silicon molds, and degassed using a vacuum
+desiccator. Samples were cured at 60 °C for 12 h and peeled off the silicon mold. To
+achieve the T-shape of the pillars, which is necessary to anchor muscle strips, we
+attached caps onto the pillars, using a process adapted from previously published
+studies.<xref rid="c23" ref-type="bibr"><sup>23,42</sup></xref> Approximately
+200 × 150 <italic>μ</italic>m pieces were cut from spin-coated PDMS films of
+30 <italic>μ</italic>m nominal thickness using a razor blade mounted on an xyz stage.
+These caps were then manually glued onto the pillars using uncured PDMS.</p></sec><sec id="s4C" disp-level="2"><title>Tissue seeding in PDMS platforms</title><p>Prior to tissue seeding, platforms were cleaned by first sonicating in ethanol for 20 min
+and then autoclaving at 121 °C for 45 min while immersed in DI water. Platforms were then
+blow dried and sterilized by autoclaving at 121 °C for another 45 min with a drying time
+of 30 min. For all tissue seeding procedures, ECM solution was prepared on ice by first
+neutralizing type I collagen from the rat tail (Corning) with 1 N sodium hydroxide, 10×
+phosphate buffered saline (PBS), and molecular biology grade water and then mixing
+neutralized collagen thoroughly with growth factor reduced Matrigel (Corning). Collagen
+and Matrigel were used at final concentrations of 2 mg/ml each. To form muscle or
+fibroblast strips, C2C12 or NIH/3T3 were suspended in ECM solution at a density of
+2.5 × 106 cells/ml. Approximately 0.2 <italic>μ</italic>l of cell-ECM mixture was pipetted
+into each target well and polymerized at room temperature for 30 min. Samples were then
+inundated in growth medium and incubated for 1 day, while they compacted the ECM gel and
+formed a strip. After 1 day, culture medium was switched to muscle differentiation medium
+to facilitate myotube formation in muscle strips. Samples were kept in muscle
+differentiation medium for 6 days with daily medium replacements. To initiate
+neuron-muscle co-culture, medium was aspirated, the entire platform was filled with a
+fresh ECM solution, and a neurosphere with a diameter of 300–400 <italic>μ</italic>m was
+manually pipetted into the central well. ECM solution was then allowed to polymerize at
+room temperature for 30 min. Samples were incubated in NDM with GDNF and CNTF at 10 ng/ml
+each, with daily medium replacements until experiments were terminated.</p></sec><sec id="s4D" disp-level="2"><title>Image acquisition and optical stimulation</title><p>All live imaging was performed on an Olympus IX81 inverted microscope (Olympus America)
+with a digital CMOS camera (Hamamatsu), mounted on a vibration isolation table. The
+microscope was equipped with an environmental chamber to maintain samples at 37 °C and 5%
+CO<sub>2</sub> during imaging. For muscle contraction assays, phase contrast images were
+taken at 100 fps using a 4× air objective to have the entire sample in the field of view.
+For optical stimulation, a GFP filter coupled to an X-Cite 120PC Q widefield fluorescent
+light source (Excelitas Technologies) was used to deliver blue light with a wavelength of
+470 nm at 3.9 mW/mm<sup>2</sup> as measured using a power meter at the sample plane.
+Samples were stimulated with a 1-second-long bout of light by controlling the motorized
+shutter of the fluorescent light source.</p></sec><sec id="s4E" disp-level="2"><title>Muscle strip force measurement</title><p>Pillar deflections caused by muscle contractions were measured from video recordings
+using the image analysis software Tracker (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://physlets.org/tracker" ext-link-type="uri">http://physlets.org/tracker</ext-link>). To
+compute contraction force, the measured deflections were multiplied by pillar stiffness.
+Pillar stiffness was estimated using a finite element model of the PDMS pillar created in
+Comsol Multiphysics (Fig. S4). The elastic modulus of PDMS was measured by
+nano-indentation to be 1.72 ± 0.14 MPa (mean ±SD, n = 6). The pillar width, thickness,
+height, and cap height were measured by optical microscopy to be
+128.9 ± 1.1 <italic>μ</italic>m, 90.0 ± 1.2 <italic>μ</italic>m,
+192.7 ± 5.1 <italic>μ</italic>m, and 26.6 ± 2.1 <italic>μ</italic>m, respectively (mean
+± SD, n = 30). A linear elastic constitutive model was used with an elastic modulus of
+1.72 MPa and Poisson's ratio of 0.5. Side views of the muscle strips show that muscles
+wraparound the pillar caps. Thus, to approximate experimental loading conditions in the
+finite element model, force was applied to the pillar cap [Fig. S4(b)]. The fixed boundary
+condition (zero displacement) was prescribed at the bottom surface of the pillar. Pillar
+geometry was meshed using tetrahedral elements. Forces ranging from 0 to
+200 <italic>μ</italic>N were applied, and pillar deformation was monitored. The slope of
+the force-displacement curve, i.e., pillar stiffness, was found to be
+4.0 <italic>μ</italic>N/<italic>μ</italic>m.</p></sec><sec id="s4F" disp-level="2"><title>Immunofluorescence</title><p>To visualize muscle fibers and cross-striations, samples were fixed in 4% v/v
+paraformaldehyde in PBS for 4 h at 4 °C, permeabilized with 0.2% v/v Triton X-100 for
+30 min at room temperature (RT), and then incubated in blocking buffer consisting of 5%
+v/v goat serum, 1% w/v bovine serum albumin, and 0.05% v/v Tween-20 in PBS (all reagents
+from Sigma) for 2 h at RT. Samples were then incubated overnight at 4 °C in rabbit
+anti-α-actinin (1:250, Abcam) primary antibody diluted in blocking buffer, followed by 2 h
+at RT in Alexa Fluor 488 goat-anti-rabbit IgG H&amp;L (1:1000, Abcam) secondary antibody
+diluted in blocking buffer. Nuclei were stained with DAPI (5 <italic>μ</italic>g/ml,
+Invitrogen) for 30 min at RT. To visualize neuromuscular units, AChRs were labeled with
+Alexa Fluor 647-conjugated α-bungarotoxin (2 <italic>μ</italic>g/ml, Invitrogen) for 1 h
+at 37 °C, and samples were fixed, permeabilized, and blocked as before. Samples were then
+incubated overnight at 4 °C in rabbit anti-β-tubulin III (1:1000, Synaptic Systems)
+primary antibody diluted in blocking buffer, followed by 2 h at RT in Alexa Fluor 488
+goat-anti-rabbit IgG H&amp;L (1:1000, Abcam) secondary antibody diluted in blocking
+buffer. In all experiments, samples were rinsed 3 × 5 min with PBS between each
+incubation. Samples were embedded in ProLong Glass Antifade mountant (Invitrogen), covered
+with a glass coverslip, allowed 24 h at RT for the mountant to cure, and then imaged on a
+Zeiss LSM 710 confocal microscope.</p></sec><sec id="s4G" disp-level="2"><title>Conditioned medium</title><p>C2C12 was plated in tissue culture flasks, allowed to reach full confluency, and then
+cultured in muscle differentiation medium for 6 days with daily medium replacements. On
+day 6, muscle differentiation medium was aspirated, and cells were rinsed with PBS and
+incubated in 0.1 ml/cm<sup>2</sup> of Advanced DMEM/F-12 and Neurobasal medium at a volume
+ratio of 1:1 supplemented with 2 mM L-glutamine (all from Gibco). After 24 h, this basal
+CM was collected, filtered using syringe filters with a pore size of
+0.22 <italic>μ</italic>m, and neutralized to pH 7–7.4 using 1N sodium hydroxide. The
+full CM consists of basal CM, Advanced DMEM/F-12, and Neurobasal medium at a volume ratio
+of 2:1:1, with 10% v/v KnockOut serum replacement, 2 mM L-glutamine, 0.1 mM
+β-mercaptoethanol, and GDNF and CNTF at 10 ng/ml each. NDM with 10 ng/ml each of GDNF and
+CNTF was used as control.</p></sec><sec id="s4H" disp-level="2"><title>MEA preparation, recording, and data analysis</title><p>12-well MEA plates (Axion BioSystems) contained 64 embedded
+30 <italic>μ</italic>m-diameter gold microelectrodes per well, spaced
+200 <italic>μ</italic>m apart. Plates were prepared for cell seeding according to the
+manufacturer's protocols. Wells were coated with 0.1% polyethyleneimine for 1 h at 37 °C,
+then rinsed 3 times with PBS, and allowed to air dry in a biosafety cabinet overnight. The
+following day, wells were coated with 20 <italic>μ</italic>g/ml of laminin (Sigma) for 2 h
+at 37 °C before cell seeding. Neurospheres were dissociated in 0.05% w/v trypsin at 37 °C
+for ∼5 min and passed through a 40 <italic>μ</italic>m strainer to obtain a cell
+suspension. Dissociated cells were suspended in a 1:1 mixture of 20 <italic>μ</italic>g/ml
+laminin and NDM supplemented with 10 ng/ml GDNF and 10 ng/ml CNTF and seeded on MEA plates
+as a droplet centered over the electrode grid, at a density of 80 000 cells/well. Cells
+were incubated for 2 h at 37 °C to allow for attachment and then inundated in NDM
+supplemented with 10 ng/ml GDNF and 10 ng/ml CNTF. Plates received medium changes every
+other day. Electrical activity on the MEAs was recorded using the Maestro system and AxIS
+software (both from Axion BioSystems), using the following settings: bandpass filter
+(Butterworth, 300–5000 Hz), spike detector (adaptive threshold crossing, 8×SD of RMS
+noise), and burst detector (100 ms maximum inter-spike interval, five spikes minimum, ten
+spikes minimum for network bursts, and tens mean firing rate detection window). Recordings
+were performed daily for 15 min at 37 °C. Raw files were processed offline, skipping the
+first 5 min of each recording as an acclimation period. Raster plots were generated using
+the Neural Metric tool (Axion BioSystems).</p></sec></sec><sec id="s5" disp-level="1"><title>SUPPLEMENTARY MATERIAL</title><supplementary-material id="supplementary-material1" position="float"><caption><p>See the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1063/1.5134477#suppl" ext-link-type="uri">supplementary
+material</ext-link> for supplementary figures illustrating separate
+muscle tissue seeding (Fig. S1), time evolution of neural activity on MEAs (Fig. S2),
+schematic of the PDMS platform fabrication process (Fig. S3), and pillar stiffness
+calculation (Fig. S4) and supplementary movies showing muscle contractions of a co-culture
+sample (Movie S1) and spontaneous contractions of muscle strips from co-culture and
+muscle-only groups.</p></caption></supplementary-material></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>ACKNOWLEDGMENTS</title><p>We are grateful to Professor Roger Kamm for the gift of the ChR2<sup>H134R</sup>-HBG3 ESC
+line. We would like to thank Professor Rhanor Gillette, Professor Justin Rhoades, Dr.
+Sebastien Uzel, Dr. Raymond Swetenburg, and Dr. Caroline Cvetkovic for insightful
+discussions. This work was funded by the National Science Foundation Science and Technology
+Center for Emergent Behaviors of Integrated Cellular Systems, Grant No. 0939511.</p><p>The authors declare no conflict of interest.</p></sec><sec id="fn-group1" sec-type="fn-group" disp-level="1"><fn-group><fn id="fn1"><p><bold>Note:</bold> This paper is part of the special issue on Biohybrid Machines.</p></fn></fn-group></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="c1"><label>1.</label><mixed-citation><named-content content-type="citation-string">
+Ricotti L., Dario P., Menciassi A., Trimmer B., Feinberg A. W., Raman R., Parker K. K., Bashir R., Sitti M., and Martel S., Sci. Rob.
+2, eaaq0495 (2017). 10.1126/scirobotics.aaq0495</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/scirobotics.aaq0495"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33157905"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rob.&amp;author=L. Ricotti&amp;author=P. Dario&amp;author=A. Menciassi&amp;author=B. Trimmer&amp;author=A. W. Feinberg&amp;volume=2&amp;publication_year=2017&amp;pages=eaaq0495&amp;pmid=33157905&amp;doi=10.1126/scirobotics.aaq0495&amp;"/></mixed-citation></ref><ref id="c2"><label>2.</label><mixed-citation><named-content content-type="citation-string">
+Feinberg A. W., Feigel A., Shevkoplyas S., Sheehy S., George M., and Parker K. K., Science
+317, 1366 (2007). 10.1126/science.1146885</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.1146885"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17823347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;author=A. W. Feinberg&amp;author=A. Feigel&amp;author=S. Shevkoplyas&amp;author=S. Sheehy&amp;author=M. George&amp;volume=317&amp;publication_year=2007&amp;pages=1366&amp;pmid=17823347&amp;doi=10.1126/science.1146885&amp;"/></mixed-citation></ref><ref id="c3"><label>3.</label><mixed-citation><named-content content-type="citation-string">
+Nawroth J. C., Lee H., Feinberg A. W., Ripplinger C. M., McCain M. L., Grosberg A., Dabiri J. O., and Parker K. K., Nat. Biotechnol.
+30, 792 (2012). 10.1038/nbt.2269</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nbt.2269"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4026938"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22820316"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Biotechnol.&amp;author=J. C. Nawroth&amp;author=H. Lee&amp;author=A. W. Feinberg&amp;author=C. M. Ripplinger&amp;author=M. L. McCain&amp;volume=30&amp;publication_year=2012&amp;pages=792&amp;pmid=22820316&amp;doi=10.1038/nbt.2269&amp;"/></mixed-citation></ref><ref id="c4"><label>4.</label><mixed-citation><named-content content-type="citation-string">
+Chan V., Park K., Collens M. B., Kong H., Saif T. A., and Bashir R., Sci. Rep.
+2, 857 (2012). 10.1038/srep00857</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep00857"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3498929"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23155480"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;author=V. Chan&amp;author=K. Park&amp;author=M. B. Collens&amp;author=H. Kong&amp;author=T. A. Saif&amp;volume=2&amp;publication_year=2012&amp;pages=857&amp;pmid=23155480&amp;doi=10.1038/srep00857&amp;"/></mixed-citation></ref><ref id="c5"><label>5.</label><mixed-citation><named-content content-type="citation-string">
+Williams B. J., Anand S. V., Rajagopalan J., and Saif M. T. A., Nat. Commun.
+5, 3081 (2014). 10.1038/ncomms4081</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms4081"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24435099"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;author=B. J. Williams&amp;author=S. V. Anand&amp;author=J. Rajagopalan&amp;author=M. T. A. Saif&amp;volume=5&amp;publication_year=2014&amp;pages=3081&amp;pmid=24435099&amp;doi=10.1038/ncomms4081&amp;"/></mixed-citation></ref><ref id="c6"><label>6.</label><mixed-citation><named-content content-type="citation-string">
+Park S.-J., Gazzola M., Park K. S., Park S., Di Santo V., Blevins E. L., Lind J. U., Campbell P. H., Dauth S., Capulli A. K., Pasqualini F. S., Ahn S., Cho A., Yuan H., Maoz B. M., Vijaykumar R., Choi J.-W., Deisseroth K., Lauder G. V., Mahadevan L., and Parker K. K., Science
+353, 158 (2016). 10.1126/science.aaf4292</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.aaf4292"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5526330"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27387948"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;author=S.-J. Park&amp;author=M. Gazzola&amp;author=K. S. Park&amp;author=S. Park&amp;author=V. Di Santo&amp;volume=353&amp;publication_year=2016&amp;pages=158&amp;pmid=27387948&amp;doi=10.1126/science.aaf4292&amp;"/></mixed-citation></ref><ref id="c7"><label>7.</label><mixed-citation><named-content content-type="citation-string">
+Cvetkovic C., Raman R., Chan V., Williams B. J., Tolish M., Bajaj P., Sakar M. S., Asada H. H., Saif M. T. A., and Bashir R., Proc. Natl. Acad. Sci. U. S. A.
+111, 10125 (2014). 10.1073/pnas.1401577111</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1401577111"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4104884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24982152"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=C. Cvetkovic&amp;author=R. Raman&amp;author=V. Chan&amp;author=B. J. Williams&amp;author=M. Tolish&amp;volume=111&amp;publication_year=2014&amp;pages=10125&amp;pmid=24982152&amp;doi=10.1073/pnas.1401577111&amp;"/></mixed-citation></ref><ref id="c8"><label>8.</label><mixed-citation><named-content content-type="citation-string">
+Raman R., Cvetkovic C., Uzel S. G. M., Platt R. J., Sengupta P., Kamm R. D., and Bashir R., Proc. Natl. Acad. Sci. U. S. A.
+113, 3497 (2016). 10.1073/pnas.1516139113</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1516139113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4822586"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26976577"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=R. Raman&amp;author=C. Cvetkovic&amp;author=S. G. M. Uzel&amp;author=R. J. Platt&amp;author=P. Sengupta&amp;volume=113&amp;publication_year=2016&amp;pages=3497&amp;pmid=26976577&amp;doi=10.1073/pnas.1516139113&amp;"/></mixed-citation></ref><ref id="c9"><label>9.</label><mixed-citation><named-content content-type="citation-string">
+Pagan-Diaz G. J., Zhang X., Grant L., Kim Y., Aydin O., Cvetkovic C., Ko E., Solomon E., Hollis J., Kong H., Saif T., Gazzola M., and Bashir R., Adv. Funct. Mater.
+28, 1804580 (2018). 10.1002/adfm.201804580</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adfm.201804580"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Funct. Mater.&amp;author=G. J. Pagan-Diaz&amp;author=X. Zhang&amp;author=L. Grant&amp;author=Y. Kim&amp;author=O. Aydin&amp;volume=28&amp;publication_year=2018&amp;pages=1804580&amp;doi=10.1002/adfm.201804580&amp;"/></mixed-citation></ref><ref id="c10"><label>10.</label><mixed-citation><named-content content-type="citation-string">
+Aydin O., Zhang X., Nuethong S., Pagan-Diaz G. J., Bashir R., Gazzola M., and Saif M. T. A., Proc. Natl. Acad. Sci. U. S. A.
+116, 19841 (2019). 10.1073/pnas.1907051116</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1907051116"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6778261"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31527266"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=O. Aydin&amp;author=X. Zhang&amp;author=S. Nuethong&amp;author=G. J. Pagan-Diaz&amp;author=R. Bashir&amp;volume=116&amp;publication_year=2019&amp;pages=19841&amp;pmid=31527266&amp;doi=10.1073/pnas.1907051116&amp;"/></mixed-citation></ref><ref id="c11"><label>11.</label><mixed-citation><named-content content-type="citation-string">
+Knipper M. and Rylett R. J., Neurochem. Int.
+31, 659 (1997). 10.1016/S0197-0186(97)00009-0</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0197-0186(97)00009-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9364452"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neurochem. Int.&amp;author=M. Knipper&amp;author=R. J. Rylett&amp;volume=31&amp;publication_year=1997&amp;pages=659&amp;pmid=9364452&amp;doi=10.1016/S0197-0186(97)00009-0&amp;"/></mixed-citation></ref><ref id="c12"><label>12.</label><mixed-citation><named-content content-type="citation-string">
+Wu H., Xiong W. C., and Mei L., Development
+137, 1017 (2010). 10.1242/dev.038711</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.038711"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2835321"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20215342"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;author=H. Wu&amp;author=W. C. Xiong&amp;author=L. Mei&amp;volume=137&amp;publication_year=2010&amp;pages=1017&amp;pmid=20215342&amp;doi=10.1242/dev.038711&amp;"/></mixed-citation></ref><ref id="c13"><label>13.</label><mixed-citation><named-content content-type="citation-string">
+Hall Z. W. and Sanes J. R., Cell
+72, 99 (1993). 10.1016/S0092-8674(05)80031-5</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0092-8674(05)80031-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8428377"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;author=Z. W. Hall&amp;author=J. R. Sanes&amp;volume=72&amp;publication_year=1993&amp;pages=99&amp;pmid=8428377&amp;doi=10.1016/S0092-8674(05)80031-5&amp;"/></mixed-citation></ref><ref id="c14"><label>14.</label><mixed-citation><named-content content-type="citation-string">
+Tabti N. and Poo M., Prog. Brain Res.
+84, 63 (1990). 10.1016/S0079-6123(08)60889-4</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0079-6123(08)60889-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1980021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Prog. Brain Res.&amp;author=N. Tabti&amp;author=M. Poo&amp;volume=84&amp;publication_year=1990&amp;pages=63&amp;pmid=1980021&amp;doi=10.1016/S0079-6123(08)60889-4&amp;"/></mixed-citation></ref><ref id="c15"><label>15.</label><mixed-citation><named-content content-type="citation-string">
+Harish O. E. and Poo M., Neuron
+9, 1201 (1992). 10.1016/0896-6273(92)90077-Q</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0896-6273(92)90077-Q"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1334421"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;author=O. E. Harish&amp;author=M. Poo&amp;volume=9&amp;publication_year=1992&amp;pages=1201&amp;pmid=1334421&amp;doi=10.1016/0896-6273(92)90077-Q&amp;"/></mixed-citation></ref><ref id="c16"><label>16.</label><mixed-citation><named-content content-type="citation-string">
+Fox M. A., Sanes J. R., Borza D.-B., Eswarakumar V. P., Fässler R., Hudson B. G., John S. W. M., Ninomiya Y., Pedchenko V., Pfaff S. L., Rheault M. N., Sado Y., Segal Y., Werle M. J., and Umemori H., Cell
+129, 179 (2007). 10.1016/j.cell.2007.02.035</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cell.2007.02.035"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17418794"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;author=M. A. Fox&amp;author=J. R. Sanes&amp;author=D.-B. Borza&amp;author=V. P. Eswarakumar&amp;author=R. Fässler&amp;volume=129&amp;publication_year=2007&amp;pages=179&amp;pmid=17418794&amp;doi=10.1016/j.cell.2007.02.035&amp;"/></mixed-citation></ref><ref id="c17"><label>17.</label><mixed-citation><named-content content-type="citation-string">
+Grillner S., Nat. Rev. Neurosci.
+4, 573 (2003). 10.1038/nrn1137</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nrn1137"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12838332"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Neurosci.&amp;author=S. Grillner&amp;volume=4&amp;publication_year=2003&amp;pages=573&amp;pmid=12838332&amp;doi=10.1038/nrn1137&amp;"/></mixed-citation></ref><ref id="c18"><label>18.</label><mixed-citation><named-content content-type="citation-string">
+Grillner S., Neuron
+52, 751 (2006). 10.1016/j.neuron.2006.11.008</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuron.2006.11.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17145498"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;author=S. Grillner&amp;volume=52&amp;publication_year=2006&amp;pages=751&amp;pmid=17145498&amp;doi=10.1016/j.neuron.2006.11.008&amp;"/></mixed-citation></ref><ref id="c19"><label>19.</label><mixed-citation><named-content content-type="citation-string">
+Tresch M. C. and Kiehn O., Nat. Neurosci.
+3, 593 (2000). 10.1038/75768</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/75768"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10816316"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Neurosci.&amp;author=M. C. Tresch&amp;author=O. Kiehn&amp;volume=3&amp;publication_year=2000&amp;pages=593&amp;pmid=10816316&amp;doi=10.1038/75768&amp;"/></mixed-citation></ref><ref id="c20"><label>20.</label><mixed-citation><named-content content-type="citation-string">
+Morimoto Y., Onoe H., and Takeuchi S., Adv. Rob.
+33, 208 (2019). 10.1080/01691864.2019.1567382</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/01691864.2019.1567382"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Rob.&amp;author=Y. Morimoto&amp;author=H. Onoe&amp;author=S. Takeuchi&amp;volume=33&amp;publication_year=2019&amp;pages=208&amp;doi=10.1080/01691864.2019.1567382&amp;"/></mixed-citation></ref><ref id="c21"><label>21.</label><mixed-citation><named-content content-type="citation-string">
+Shin Y., Han S., Jeon J. S., Yamamoto K., Zervantonakis I. K., Sudo R., Kamm R. D., and Chung S., Nat. Protoc.
+7, 1247 (2012). 10.1038/nprot.2012.051</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nprot.2012.051"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4035049"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22678430"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Protoc.&amp;author=Y. Shin&amp;author=S. Han&amp;author=J. S. Jeon&amp;author=K. Yamamoto&amp;author=I. K. Zervantonakis&amp;volume=7&amp;publication_year=2012&amp;pages=1247&amp;pmid=22678430&amp;doi=10.1038/nprot.2012.051&amp;"/></mixed-citation></ref><ref id="c22"><label>22.</label><mixed-citation><named-content content-type="citation-string">
+Song J., Shawky J. H., Kim Y. T., Hazar M., LeDuc P. R., Sitti M., and Davidson L. A., Biomaterials
+58, 1 (2015). 10.1016/j.biomaterials.2015.04.021</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.biomaterials.2015.04.021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4437865"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25933063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biomaterials&amp;author=J. Song&amp;author=J. H. Shawky&amp;author=Y. T. Kim&amp;author=M. Hazar&amp;author=P. R. LeDuc&amp;volume=58&amp;publication_year=2015&amp;pages=1&amp;pmid=25933063&amp;doi=10.1016/j.biomaterials.2015.04.021&amp;"/></mixed-citation></ref><ref id="c23"><label>23.</label><mixed-citation><named-content content-type="citation-string">
+Uzel S. G. M., Platt R. J., Subramanian V., Pearl T. M., Rowlands C. J., Chan V., Boyer L. A., So P. T. C., and Kamm R. D., Sci. Adv.
+2, e1501429 (2016). 10.1126/sciadv.1501429</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/sciadv.1501429"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4972469"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27493991"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Adv.&amp;author=S. G. M. Uzel&amp;author=R. J. Platt&amp;author=V. Subramanian&amp;author=T. M. Pearl&amp;author=C. J. Rowlands&amp;volume=2&amp;publication_year=2016&amp;pages=e1501429&amp;pmid=27493991&amp;doi=10.1126/sciadv.1501429&amp;"/></mixed-citation></ref><ref id="c24"><label>24.</label><mixed-citation><named-content content-type="citation-string">
+Henderson C. E., Huchet M., and Changeux J.-P., Proc. Natl. Acad. Sci. U. S. A.
+78, 2625 (1981). 10.1073/pnas.78.4.2625</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.78.4.2625"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC319402"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6941315"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=C. E. Henderson&amp;author=M. Huchet&amp;author=J.-P. Changeux&amp;volume=78&amp;publication_year=1981&amp;pages=2625&amp;pmid=6941315&amp;doi=10.1073/pnas.78.4.2625&amp;"/></mixed-citation></ref><ref id="c25"><label>25.</label><mixed-citation><named-content content-type="citation-string">
+Zahavi E. E., Ionescu A., Gluska S., Gradus T., Ben-Yaakov K., and Perlson E., J. Cell Sci.
+128, 1241 (2015). 10.1242/jcs.167544</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.167544"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4359927"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25632161"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Sci.&amp;author=E. E. Zahavi&amp;author=A. Ionescu&amp;author=S. Gluska&amp;author=T. Gradus&amp;author=K. Ben-Yaakov&amp;volume=128&amp;publication_year=2015&amp;pages=1241&amp;pmid=25632161&amp;doi=10.1242/jcs.167544&amp;"/></mixed-citation></ref><ref id="c26"><label>26.</label><mixed-citation><named-content content-type="citation-string">
+Chiron S., Tomczak C., Duperray A., Lainé J., Bonne G., Eder A., Hansen A., Eschenhagen T., Verdier C., and Coirault C., PLoS One
+7, e36173 (2012). 10.1371/journal.pone.0036173</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0036173"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3338613"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22558372"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;author=S. Chiron&amp;author=C. Tomczak&amp;author=A. Duperray&amp;author=J. Lainé&amp;author=G. Bonne&amp;volume=7&amp;publication_year=2012&amp;pages=e36173&amp;pmid=22558372&amp;doi=10.1371/journal.pone.0036173&amp;"/></mixed-citation></ref><ref id="c27"><label>27.</label><mixed-citation><named-content content-type="citation-string">
+Legant W. R., Pathak A., Yang M. T., Deshpande V. S., McMeeking R. M., and Chen C. S., Proc. Natl. Acad. Sci. U. S. A.
+106, 10097 (2009). 10.1073/pnas.0900174106</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.0900174106"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2700905"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19541627"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=W. R. Legant&amp;author=A. Pathak&amp;author=M. T. Yang&amp;author=V. S. Deshpande&amp;author=R. M. McMeeking&amp;volume=106&amp;publication_year=2009&amp;pages=10097&amp;pmid=19541627&amp;doi=10.1073/pnas.0900174106&amp;"/></mixed-citation></ref><ref id="c28"><label>28.</label><mixed-citation><named-content content-type="citation-string">
+Rabieh N., Ojovan S. M., Shmoel N., Erez H., Maydan E., and Spira M. E., Sci. Rep.
+6, 36498 (2016). 10.1038/srep36498</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep36498"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5095645"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27812002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;author=N. Rabieh&amp;author=S. M. Ojovan&amp;author=N. Shmoel&amp;author=H. Erez&amp;author=E. Maydan&amp;volume=6&amp;publication_year=2016&amp;pages=36498&amp;pmid=27812002&amp;doi=10.1038/srep36498&amp;"/></mixed-citation></ref><ref id="c29"><label>29.</label><mixed-citation><named-content content-type="citation-string">
+Bandi E., Bernareggi A., Grandolfo M., Mozzetta C., Augusti-Tocco G., Ruzzier F., and Lorenzon P., J. Physiol.
+568, 171 (2005). 10.1113/jphysiol.2005.091439</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1113/jphysiol.2005.091439"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1474771"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16037088"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Physiol.&amp;author=E. Bandi&amp;author=A. Bernareggi&amp;author=M. Grandolfo&amp;author=C. Mozzetta&amp;author=G. Augusti-Tocco&amp;volume=568&amp;publication_year=2005&amp;pages=171&amp;pmid=16037088&amp;doi=10.1113/jphysiol.2005.091439&amp;"/></mixed-citation></ref><ref id="c30"><label>30.</label><mixed-citation><named-content content-type="citation-string">
+Thesleff S., Int. Rev. Neurobiol.
+28, 59 (1986). 10.1016/S0074-7742(08)60106-3</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0074-7742(08)60106-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3026985"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. Rev. Neurobiol.&amp;author=S. Thesleff&amp;volume=28&amp;publication_year=1986&amp;pages=59&amp;pmid=3026985&amp;doi=10.1016/S0074-7742(08)60106-3&amp;"/></mixed-citation></ref><ref id="c31"><label>31.</label><mixed-citation><named-content content-type="citation-string">
+Thesleff S., Prog. Brain Res.
+84, 93 (1990). 10.1016/S0079-6123(08)60892-4</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0079-6123(08)60892-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="2267320"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Prog. Brain Res.&amp;author=S. Thesleff&amp;volume=84&amp;publication_year=1990&amp;pages=93&amp;pmid=2267320&amp;doi=10.1016/S0079-6123(08)60892-4&amp;"/></mixed-citation></ref><ref id="c32"><label>32.</label><mixed-citation><named-content content-type="citation-string">
+Kim Y. I., Lomo T., Lupa M. T., and Thesleff S., J. Physiol.
+356, 587 (1984). 10.1113/jphysiol.1984.sp015484</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1113/jphysiol.1984.sp015484"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1193183"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6520797"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Physiol.&amp;author=Y. I. Kim&amp;author=T. Lomo&amp;author=M. T. Lupa&amp;author=S. Thesleff&amp;volume=356&amp;publication_year=1984&amp;pages=587&amp;pmid=6520797&amp;doi=10.1113/jphysiol.1984.sp015484&amp;"/></mixed-citation></ref><ref id="c33"><label>33.</label><mixed-citation><named-content content-type="citation-string">
+Xie Z.-P. and Poo M.-M., Proc. Natl. Acad. Sci. U. S. A.
+83, 7069 (1986). 10.1073/pnas.83.18.7069</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.83.18.7069"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC386654"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3462745"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=Z.-P. Xie&amp;author=M.-M. Poo&amp;volume=83&amp;publication_year=1986&amp;pages=7069&amp;pmid=3462745&amp;doi=10.1073/pnas.83.18.7069&amp;"/></mixed-citation></ref><ref id="c34"><label>34.</label><mixed-citation><named-content content-type="citation-string">
+Kidokoro Y. and Saito M., Proc. Natl. Acad. Sci. U. S. A.
+85, 1978 (1988). 10.1073/pnas.85.6.1978</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.85.6.1978"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC279905"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="3279423"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;author=Y. Kidokoro&amp;author=M. Saito&amp;volume=85&amp;publication_year=1988&amp;pages=1978&amp;pmid=3279423&amp;doi=10.1073/pnas.85.6.1978&amp;"/></mixed-citation></ref><ref id="c35"><label>35.</label><mixed-citation><named-content content-type="citation-string">
+Weitkunat M., Brasse M., Bausch A. R., and Schnorrer F., Development
+144, 1261 (2017). 10.1242/dev.140723</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.140723"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5399620"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28174246"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;author=M. Weitkunat&amp;author=M. Brasse&amp;author=A. R. Bausch&amp;author=F. Schnorrer&amp;volume=144&amp;publication_year=2017&amp;pages=1261&amp;pmid=28174246&amp;doi=10.1242/dev.140723&amp;"/></mixed-citation></ref><ref id="c36"><label>36.</label><mixed-citation><named-content content-type="citation-string">
+Johnstone A. F. M., Gross G. W., Weiss D. G., Schroeder O. H. U., Gramowski A., and Shafer T. J., Neurotoxicology
+31, 331 (2010). 10.1016/j.neuro.2010.04.001</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuro.2010.04.001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20399226"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neurotoxicology&amp;author=A. F. M. Johnstone&amp;author=G. W. Gross&amp;author=D. G. Weiss&amp;author=O. H. U. Schroeder&amp;author=A. Gramowski&amp;volume=31&amp;publication_year=2010&amp;pages=331&amp;pmid=20399226&amp;doi=10.1016/j.neuro.2010.04.001&amp;"/></mixed-citation></ref><ref id="c37"><label>37.</label><mixed-citation><named-content content-type="citation-string">
+Biffi E., Regalia G., Menegon A., Ferrigno G., and Pedrocchi A., PLoS One
+8, e83899 (2013). 10.1371/journal.pone.0083899</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0083899"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3873984"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24386305"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;author=E. Biffi&amp;author=G. Regalia&amp;author=A. Menegon&amp;author=G. Ferrigno&amp;author=A. Pedrocchi&amp;volume=8&amp;publication_year=2013&amp;pages=e83899&amp;pmid=24386305&amp;doi=10.1371/journal.pone.0083899&amp;"/></mixed-citation></ref><ref id="c38"><label>38.</label><mixed-citation><named-content content-type="citation-string">
+Wagenaar D. A., Pine J., and Potter S. M., BMC Neurosci.
+7, 11 (2006). 10.1186/1471-2202-7-11</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/1471-2202-7-11"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1420316"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16464257"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=BMC Neurosci.&amp;author=D. A. Wagenaar&amp;author=J. Pine&amp;author=S. M. Potter&amp;volume=7&amp;publication_year=2006&amp;pages=11&amp;pmid=16464257&amp;doi=10.1186/1471-2202-7-11&amp;"/></mixed-citation></ref><ref id="c39"><label>39.</label><mixed-citation><named-content content-type="citation-string">
+Illes S., Fleischer W., Siebler M., Hartung H. P., and Dihné M., Exp. Neurol.
+207, 171 (2007). 10.1016/j.expneurol.2007.05.020</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.expneurol.2007.05.020"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17644089"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Exp. Neurol.&amp;author=S. Illes&amp;author=W. Fleischer&amp;author=M. Siebler&amp;author=H. P. Hartung&amp;author=M. Dihné&amp;volume=207&amp;publication_year=2007&amp;pages=171&amp;pmid=17644089&amp;doi=10.1016/j.expneurol.2007.05.020&amp;"/></mixed-citation></ref><ref id="c40"><label>40.</label><mixed-citation><named-content content-type="citation-string">
+Heikkilä T. J., Ylä-Outinen L., Tanskanen J. M. A., Lappalainen R. S., Skottman H., Suuronen R., Mikkonen J. E., Hyttinen J. A. K., and Narkilahti S., Exp. Neurol.
+218, 109 (2009). 10.1016/j.expneurol.2009.04.011</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.expneurol.2009.04.011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19393237"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Exp. Neurol.&amp;author=T. J. Heikkilä&amp;author=L. Ylä-Outinen&amp;author=J. M. A. Tanskanen&amp;author=R. S. Lappalainen&amp;author=H. Skottman&amp;volume=218&amp;publication_year=2009&amp;pages=109&amp;pmid=19393237&amp;doi=10.1016/j.expneurol.2009.04.011&amp;"/></mixed-citation></ref><ref id="c41"><label>41.</label><mixed-citation><named-content content-type="citation-string">
+Wichterle H. and Peljto M., Curr. Protoc. Stem Cell Biol.
+5, 1H.1.1
+(2008).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/9780470151808.sc01h01s5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18770634"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Protoc. Stem Cell Biol.&amp;author=H. Wichterle&amp;author=M. Peljto&amp;volume=5&amp;publication_year=2008&amp;pages=1H.1.1&amp;pmid=18770634&amp;doi=10.1002/9780470151808.sc01h01s5&amp;"/></mixed-citation></ref><ref id="c42"><label>42.</label><mixed-citation><named-content content-type="citation-string">
+Osaki T., Uzel S. G. M., and Kamm R. D., Nat. Protoc.
+15, 421 (2020). 10.1038/s41596-019-0248-1</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41596-019-0248-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31932771"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Protoc.&amp;author=T. Osaki&amp;author=S. G. M. Uzel&amp;author=R. D. Kamm&amp;volume=15&amp;publication_year=2020&amp;pages=421&amp;pmid=31932771&amp;doi=10.1038/s41596-019-0248-1&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><caption><p>See the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1063/1.5134477#suppl" ext-link-type="uri">supplementary
+material</ext-link> for supplementary figures illustrating separate
+muscle tissue seeding (Fig. S1), time evolution of neural activity on MEAs (Fig. S2),
+schematic of the PDMS platform fabrication process (Fig. S3), and pillar stiffness
+calculation (Fig. S4) and supplementary movies showing muscle contractions of a co-culture
+sample (Movie S1) and spontaneous contractions of muscle strips from co-culture and
+muscle-only groups.</p></caption></supplementary-material></sec></sec></body></article>

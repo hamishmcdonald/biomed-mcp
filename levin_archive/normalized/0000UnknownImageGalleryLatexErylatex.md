@@ -3,7 +3,7 @@ title: "Efficient Image Gallery Representations at Scale Through Multi-Task Lear
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownImageGalleryLatex"
+source_path: "levin_archive/papers/0000UnknownImageGalleryLatex"
 quality: "ok"
 quality_reasons: ""
 ---

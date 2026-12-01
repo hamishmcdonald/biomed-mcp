@@ -3,7 +3,7 @@ title: "Optogenetic Control of Apoptosis in Targeted Tissues of Xenopus laevis E
 year: "2014"
 doi: "10.4137/JCD.S18368"
 source_format: "xml"
-source_path: "levin_archive\papers\2014JewhurstOptogeneticControlOfApoptosisInTargetedTissuesOf.xml"
+source_path: "levin_archive/papers/2014JewhurstOptogeneticControlOfApoptosisInTargetedTissuesOf.xml"
 quality: "ok"
 quality_reasons: ""
 ---

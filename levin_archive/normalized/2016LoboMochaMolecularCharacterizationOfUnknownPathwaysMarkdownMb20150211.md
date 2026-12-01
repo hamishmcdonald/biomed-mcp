@@ -3,7 +3,7 @@ title: "MoCha: Molecular Characterization of Unknown Pathways"
 year: "2016"
 doi: "10.1089/cmb.2015.0211"
 source_format: "markdown"
-source_path: "levin_archive\papers\2016LoboMochaMolecularCharacterizationOfUnknownPathwaysJournal.md"
+source_path: "levin_archive/papers/2016LoboMochaMolecularCharacterizationOfUnknownPathwaysJournal.md"
 quality: "ok"
 quality_reasons: ""
 ---

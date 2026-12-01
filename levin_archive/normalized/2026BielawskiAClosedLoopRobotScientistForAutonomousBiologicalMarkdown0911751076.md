@@ -3,7 +3,7 @@ title: "A Closed-Loop Robot Scientist for Autonomous Biological Discovery"
 year: "2026"
 doi: "10.64898/2026.09.11.751076"
 source_format: "markdown"
-source_path: "levin_archive\papers\2026BielawskiAClosedLoopRobotScientistForAutonomousBiological.md"
+source_path: "levin_archive/papers/2026BielawskiAClosedLoopRobotScientistForAutonomousBiological.md"
 quality: "ok"
 quality_reasons: ""
 ---

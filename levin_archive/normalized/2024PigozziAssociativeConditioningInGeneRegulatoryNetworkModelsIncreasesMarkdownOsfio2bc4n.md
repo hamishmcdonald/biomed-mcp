@@ -3,7 +3,7 @@ title: "Associative conditioning in gene regulatory network models increases int
 year: "2024"
 doi: "10.31219/osf.io/2bc4n"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024PigozziAssociativeConditioningInGeneRegulatoryNetworkModelsIncrease.md"
+source_path: "levin_archive/papers/2024PigozziAssociativeConditioningInGeneRegulatoryNetworkModelsIncrease.md"
 quality: "ok"
 quality_reasons: ""
 ---

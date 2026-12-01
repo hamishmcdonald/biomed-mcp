@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>ACS Nano</journal-title><abbrev-journal-title>ACS Nano</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10569099</article-id><article-id pub-id-type="pmcaid">10569099</article-id><article-id pub-id-type="pmcaiid">10569099</article-id><article-id pub-id-type="pmid">37721359</article-id><article-id pub-id-type="doi">10.1021/acsnano.3c05377</article-id><title-group><article-title>Aptamer Conformational
+Dynamics Modulate Neurotransmitter
+Sensing in Nanopores</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Stuber</surname><given-names initials="A">Annina</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Douaki</surname><given-names initials="A">Ali</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Hengsteler</surname><given-names initials="J">Julian</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Buckingham</surname><given-names initials="D">Denis</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Momotenko</surname><given-names initials="D">Dmitry</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Garoli</surname><given-names initials="D">Denis</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Nakatsuka</surname><given-names initials="N">Nako</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Laboratory
+of Biosensors and Bioelectronics, Institute for Biomedical Engineering, ETH Zürich, Zürich CH-8092, Switzerland</aff><aff id="aff2"><label>‡</label>Instituto
+Italiano di Tecnologia, Via Morego 30, 16163 Genova, Italy</aff><aff id="aff3"><label>§</label>Department
+of Chemistry, Carl von Ossietzky University
+of Oldenburg, Oldenburg D-26129, Germany</aff><author-notes><fn id="cor1"><label>*</label><p>D.G.:
+email, <email>denis.garoli@iit.it</email>.</p></fn><fn id="cor2"><label>*</label><p>N.N.: email, <email>nakatsuka@biomed.ee.ethz.ch</email>.</p></fn></author-notes><pub-date><day>18</day><month>9</month><year>2023</year></pub-date><volume>17</volume><issue>19</issue><fpage>19168</fpage><page-range>19168–19179</page-range><pub-history><event event-type="pmc-release"><date><day>13</day><month>10</month><year>2023</year></date></event></pub-history><permissions><copyright-statement>© 2023 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nn3c05377.pdf" content-type="pmc-pdf"><?cloudpmc-path 45bc/10569099/931cf23351fd/nn3c05377.pdf?><?cloudpmc-bucket app?><?size 7516152?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="nn3c05377_0006.jpg"><?cloudpmc-path blobs/45bc/10569099/3d059ad55cc2/nn3c05377_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 539?><?original-width 1000?><?scaled-height 359?><?scaled-width 666?></graphic><p>Aptamers that undergo conformational changes upon small-molecule
+recognition have been shown to gate the ionic flux through nanopores
+by rearranging the charge density within the aptamer-occluded orifice.
+However, mechanistic insight into such systems where biomolecular
+interactions are confined in nanoscale spaces is limited. To understand
+the fundamental mechanisms that facilitate the detection of small-molecule
+analytes inside structure-switching aptamer-modified nanopores, we
+correlated experimental observations to theoretical models. We developed
+a dopamine aptamer-functionalized nanopore sensor with femtomolar
+detection limits and compared the sensing behavior with that of a
+serotonin sensor fabricated with the same methodology. When these
+two neurotransmitters with comparable mass and equal charge were detected,
+the sensors showed an opposite electronic behavior. This distinctive
+phenomenon was extensively studied using complementary experimental
+techniques such as quartz crystal microbalance with dissipation monitoring,
+in combination with theoretical assessment by the finite element method
+and molecular dynamic simulations. Taken together, our studies demonstrate
+that the sensing behavior of aptamer-modified nanopores in detecting
+specific small-molecule analytes correlates with the structure-switching
+mechanisms of individual aptamers. We believe that such investigations
+not only improve our understanding of the complex interactions occurring
+in confined nanoscale environments but will also drive further innovations
+in biomimetic nanopore technologies.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> biosensors, DNA, solid-state nanopore, nanopipette, molecular dynamics simulation, dopamine, serotonin</p></sec></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2023 Jun 14; Accepted 2023 Sep 8; Collection date 2023 Oct 10.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>Aptamer-integrated solid-state nanopores
+can serve as biomimetic
+systems that simulate how protein channels control ionic transport
+selectively in response to small-molecule binding. Aptamers are artificial,
+single-stranded oligonucleotides isolated through an iterative evolutionary
+method to interact specifically with analytes of interest.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref2" ref-type="bibr">2</xref></sup> Advances in selection methodologies have enabled the discovery of
+aptamers targeting small molecules,<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref3" ref-type="bibr">3</xref></sup> which are conventionally
+difficult targets with minimal available functional groups for recognition.<sup><xref rid="ref4" ref-type="bibr">4</xref>−<xref rid="ref6" ref-type="bibr">6</xref></sup> Coupling such selective bioreceptors inside nanoscale pores with
+geometries that complement and confine the aptamer–target interactions
+enables measurements that approach single-molecule sensitivities.<sup><xref rid="ref7" ref-type="bibr">7</xref>−<xref rid="ref9" ref-type="bibr">9</xref></sup> Nanoscale pores can be prepared using different strategies.<sup><xref rid="ref10" ref-type="bibr">10</xref>−<xref rid="ref13" ref-type="bibr">13</xref></sup> In particular, glass nanopipettes are one of the most convenient
+nanopore platforms due to the ease of fabrication via laser pulling,
+which can yield pore sizes ranging from a few to tens of nanometers
+with high reproducibility.<sup><xref rid="ref14" ref-type="bibr">14</xref>,<xref rid="ref15" ref-type="bibr">15</xref></sup></p><p>Herein, we have
+developed a specific and selective dopamine aptamer-modified
+nanopipette sensor with a nanoscale sensing area (10 nm nanopore)
+and femtomolar detection limits. Such nanoscale sensors for neurotransmitter
+detection approach synaptic dimensions, facilitating localized measurements
+with nanoscale spatial resolution. Implantable aptamer-based neural
+probes, while comparably sensitive and selective, are on the microscale.<sup><xref rid="ref16" ref-type="bibr">16</xref>,<xref rid="ref17" ref-type="bibr">17</xref></sup> Similarly, other conventional methods such as microdialysis or fast
+scan cyclic voltammetry (FSCV) are limited in probe dimensions: the
+smallest probes to date are in the range of 100 μm <sup><xref rid="ref18" ref-type="bibr">18</xref></sup> to hundreds of nm <sup><xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref20" ref-type="bibr">20</xref></sup> in diameter. Further, existing implantable neural probes or FSCV
+electrodes have exposed surfaces, which are prone to biofouling in
+biological environments.<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> By confining
+the sensing area within an aptamer-filled nanopore that occludes nonspecific
+binders, we minimized surface biofouling and demonstrated the potential
+to measure dopamine in undiluted biofluids such as human serum.</p><p>Beyond developing highly sensitive nanoscale dopamine biosensors
+for neuroscience, our goal was to glean mechanistic insight into the
+function of small-molecule nanopore sensors driven by structure-switching.
+Detection of comparably sized and equally charged small molecules
+(dopamine and serotonin both carry a single positive charge per molecule
+under physiological conditions) using identical nanopore dimensions,
+allowed investigations into the influence of target-specific aptamer
+conformational dynamics on the measured sensor response. We observed
+a contrasting phenomenon when comparing the dopamine and serotonin
+nanopipette sensors using the same measurement system. The ionic current
+changed in opposite directions: a <italic>decrease</italic> was observed
+upon dopamine detection while an <italic>increase</italic> was recorded
+for serotonin sensing. While prior works implicated structure-switching
+aptamers to modulate the opening and closing of aptamer-modified nanopores,<sup><xref rid="ref22" ref-type="bibr">22</xref>−<xref rid="ref27" ref-type="bibr">27</xref></sup> in-depth characterization of analyte-specific aptamer structural
+rearrangement in the context of nanopores has been lacking.</p><p>Thus, to understand the driving mechanisms for signal transduction
+in aptamer-modified nanopores, the conformational dynamics of the
+dopamine and serotonin aptamers were studied and compared experimentally
+and theoretically. The divergent directionality of structure switching
+for the two neurochemical aptamers on surfaces was corroborated by
+quartz
+crystal microbalance with dissipation monitoring (QCM-D). Further,
+molecular dynamics (MD) simulations, previously shown to predict oligonucleotide
+tertiary structures accurately,<sup><xref rid="ref28" ref-type="bibr">28</xref>−<xref rid="ref32" ref-type="bibr">32</xref></sup> were performed to simulate the aptamers in their free vs target-bound
+states, enabling visualization of the conformational dynamics of the
+serotonin and dopamine aptamers upon capturing their respective targets.
+Correlations between experimental and theoretical findings demonstrate
+the potential of MD simulations as an <italic>in silico</italic> tool
+to predict aptamer structure-switching mechanisms. Further, values
+of aptamer height change extracted from the simulations enabled calculations
+via the finite element method to correlate the electrochemical behavior
+of the sensor to aptamer-specific conformational dynamics inside the
+nanopore.</p></sec><sec id="sec2" disp-level="1"><title>Results and Discussion</title><sec id="sec2.1" disp-level="2"><title>Specific Dopamine Sensing via Aptamer-Modified Nanopipettes</title><p>The current flux through the nanopore is measured upon application
+of a bias between two Ag/AgCl quasi-reference electrodes: one inside
+the nanopipette and one in the bulk solution (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a). Dopamine-specific DNA aptamers were functionalized
+using sequential surface chemistry on the inner wall of quartz capillaries
+with ∼10 nm orifices. The nanopore opening size was previously
+visualized using transmission electron microscopy.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> Further, finite element method simulations of the ionic
+flow through the nanopore corroborated this pore size; the experimental
+electrical resistance value of 367 MΩ suggests an opening of
+9.2 nm (for details on the simulations, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information</ext-link>).</p><fig id="fig1" position="float"><?disp-level 3?><label>Figure 1</label><caption><p>Monitoring the surface chemistry of dopamine aptamer-modified
+nanopipette
+sensors. (a) Sensing schematic and functionalization protocol of
+dopamine biosensors. (b) The rectification coefficient was calculated
+to obtain numerical values for the surface charge at each step of
+the functionalization protocol and to demonstrate aptamer assembly.
+(c) Dopamine aptamers functionalized through sequential surface chemistry
+can be tracked using the ion current rectification (ICR) effect manifested
+as asymmetric current vs voltage curves. Negative charges on bare
+quartz nanopipettes (<italic>N</italic> = 5) are inverted to positive
+upon assembly of aminosilanes (<italic>N</italic> = 5). Coupling of
+negatively charged aptamers leads to higher rectification behavior
+(<italic>N</italic> = 8). The solid line represents the average, and
+the shaded area represents the standard error of the mean.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="nn3c05377_0001.jpg"><?cloudpmc-path blobs/45bc/10569099/1f41ee31db3b/nn3c05377_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1139?><?original-width 2092?><?scaled-height 379?><?scaled-width 697?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nn3c05377_0001.gif"><?cloudpmc-path blobs/45bc/10569099/46809eb95d27/nn3c05377_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Ion transport through nanopipettes shows non-Ohmic
+behavior, where
+ionic current in one direction is favored due to the influence of
+an asymmetric electrical double layer in a confined area.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> This nonlinear, diode-like effect observed in
+the current–voltage curves is called ion current rectification
+(ICR), which is influenced by the surface charge inside the nanopore
+when the pore size and geometry are kept constant.<sup><xref rid="ref34" ref-type="bibr">34</xref>−<xref rid="ref36" ref-type="bibr">36</xref></sup> The rectification
+coefficient (<italic>r</italic>) can be extracted from the ICR by
+taking the logarithm of the ratio of the absolute values of the current
+measured at a positively applied voltage, by the current at the corresponding
+negative voltage:</p><disp-formula id="ueq1"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="nn3c05377_m001.jpg"><?cloudpmc-path blobs/45bc/10569099/5863a5a47d04/nn3c05377_m001.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 16?><?original-width 101?><?scaled-height 16?><?scaled-width 101?></graphic></disp-formula><p>The <italic>r</italic> value changed from
+−0.2 ± 0.03 for bare quartz surfaces due to deprotonated
+hydroxyl groups to +0.3 ± 0.02 upon assembly of positively charged
+aminosilanes (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b). Upon covalent attachment of the dopamine aptamer, a higher negative
+charge (−0.5 ± 0.03) compared to the bare quartz surface
+was observed due to the phosphate backbone of the DNA.</p><p>The ICR
+effect manifested as nonlinear curvature in the current–voltage
+characteristics, enabling tracking of each step during the sequential
+surface chemistry for aptamer immobilization inside the nanopipette
+(<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>c). The negative
+ICR of a bare quartz surface implies that ionic transport is favored
+at negative applied potentials. Upon aminosilane assembly, the curvature
+is inverted, implying favorable transport at positive applied potentials.
+Coupling of aptamers returns the ICR to a distinctly curved negative
+rectification. Tracking the ICR and <italic>r</italic> value is a
+route to ensure optimal starting nanopore sizes post fabrication and
+effective surface modification in subsequent steps to increase functional
+sensor yield.</p><p>Upon exposure of dopamine aptamer-modified nanopipettes
+to increasing
+concentrations of dopamine (with 10 wt % ascorbic acid to prevent
+dopamine oxidation) in undiluted (1×) PBS, the sensor showed
+a decrease in the current response from baseline (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a). Alternatively, nanopipettes
+modified with control sequences designed to have the same number and
+type of nucleotides as the specific aptamer but in a scrambled order
+to hinder dopamine recognition showed minimal response to high dopamine
+concentrations in PBS (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b). The lack of response of the control sensor in the presence
+of dopamine and ascorbic acid demonstrates that the ascorbic acid
+neither alters the ionic milieu nor binds to DNA nonspecifically.
+Sequence specificity was further demonstrated in the calibration curve,
+where high amounts of dopamine resulted in negligible responses for
+the control sensor, while dopamine sensors showed a concentration-dependent
+response (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c).
+The dopamine aptamer-modified nanopipettes were sensitive to dopamine
+amounts in the fM to pM concentration range with a limit of detection
+of 1 fM and saturation at 1 nM.</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Demonstrating dopamine aptamer-modified
+nanopipette specificity,
+sensitivity, and selectivity in buffer and complex biofluids. (a)
+Concentration-specific response of dopamine sensors in 1× phosphate
+buffered silane (PBS) with increasing dopamine amounts observed in
+cyclic voltammograms (CV). (b) The control sensor functionalized with
+scrambled DNA responded negligibly to high dopamine amounts (1 μM).
+(c) Values extracted at +0.5 V from dopamine-specific CVs were used
+to plot the calibration curves. Dopamine was detected in the 1 fM
+to 100 pM range by specific sensors (blue circles), while scrambled
+control sensors showed negligible responses (purple triangles). Each
+point is an average of <italic>N</italic> = 5 CVs and for <italic>N</italic> = 5 independent sensors. The blue dotted line is drawn
+to guide the eye but does not represent classical equilibrium binding.
+The limit of detection (signal at zero analyte concentration plus
+3 times its standard deviation) is shown by the gray dotted line.
+(d) Comparable current decreases upon dopamine detection were observed
+in undiluted human serum. (e) Despite the increased complexity, the
+control sensor showed negligible changes upon dopamine exposure (1
+μM). (f) Calibration curves were constructed for both the specific
+(<italic>N</italic> = 3) and control (<italic>N</italic> = 2) sensors.
+As measurements were conducted in human serum that may already have
+basal levels of dopamine, the detection limit was not determined.
+(g) Dopamine sensors (13.3 ± 1.2% sensor response) demonstrate
+selectivity in neurobasal medium by differentiating structurally similar
+molecules such as norepinephrine (NE, 1.8 ± 0.2%) and <sc>l</sc>-3,4-dihydroxyphenylalanine (<italic>L</italic>-DOPA, 1.7 ±
+0.2%) as well as analogously charged serotonin (0.3 ± 0.05%)
+with statistical significance for <italic>N</italic> ≥ 10 sensors
+[one-way ANOVA: <italic>F</italic>(3,37) = 107.7, <italic>p</italic> &lt; 0.0001]. (h) Real-time recording of the dopamine sensor in
+1× PBS exposed to 100 μM dopamine showed a current <italic>decrease</italic>, while (i) serotonin aptamer-modified nanopipettes
+exposed to 100 μM serotonin showed an <italic>increase</italic> in sensor response. Measured currents were normalized to baseline
+recordings in 1× PBS for comparative purposes.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="nn3c05377_0002.jpg"><?cloudpmc-path blobs/45bc/10569099/a569dce04d03/nn3c05377_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1616?><?original-width 2089?><?scaled-height 538?><?scaled-width 696?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nn3c05377_0002.gif"><?cloudpmc-path blobs/45bc/10569099/cfa2ef9b80ba/nn3c05377_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The dopamine aptamer binding affinity (<italic>K</italic><sub>d</sub>) has been reported as 150 nM.<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> The observed
+nonlinear behavior and detection limit orders of magnitude below the <italic>K</italic><sub>d</sub> suggest that aptamer-modified nanopipettes
+are nonequilibrium sensors. Shift from conventional equilibrium behavior
+may arise from the conical geometry and nanoconfinement of the sensors.
+The frequency of target rebinding events may be higher at the most
+confined tip region compared to the unbinding and release of targets
+occurring more prominently further away from the tip that tapers to
+larger volumes. Single molecules captured from a larger volume and
+concentrated at the nanopipette tip have been shown to enable fM detection
+limits.<sup><xref rid="ref38" ref-type="bibr">38</xref></sup> Inducing mass transport of charged
+molecules like dopamine through the nanopore by applied voltages drives
+the analyte trajectory through an aptamer-filled column, thus augmenting
+molecular interactions. Macromolecular crowding has been shown to
+enhance the sensitivity through cooperative effects between electrolytes
+and polymers.<sup><xref rid="ref39" ref-type="bibr">39</xref>,<xref rid="ref40" ref-type="bibr">40</xref></sup></p><p>The orifice dimension and
+the resulting tightly packed aptamers
+occluding the nanopore are critical for sensitive biosensing. Dopamine
+could not be detected when the nanopore diameter was doubled to 20
+nm (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S1</ext-link>), aligning with finite element
+models that correlate nanopore size with optimized sensor response
+(see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information</ext-link>). Limiting
+the size of the nanopore and ensuring aptamer confinement have further
+advantages for biosensing in complex biological media. The DNA aptamers
+preclog the pore to prevent nonspecific molecules from entering, which
+enabled measurements in undiluted human serum. Dopamine detection
+in human serum has important implications in neurodegenerative disorders
+such as Parkinson’s disease and Alzheimer’s disease.<sup><xref rid="ref41" ref-type="bibr">41</xref></sup> A current decrease of comparable magnitude to
+measurements in 1× PBS was observed for dopamine aptamer-modified
+nanopipette sensors with increasing amounts of dopamine in human serum
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>d). Alternatively,
+control sensors with scrambled DNA showed negligible changes in ionic
+behavior in serum (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>e). Control sensors with comparable chemical signatures to
+aptamer sensors serve as ideal references by differentiating signal
+changes due to the presence of dopamine vs environmental perturbations
+or nonspecific binding. Such differential measurements are especially
+important in complex biological environments.<sup><xref rid="ref42" ref-type="bibr">42</xref></sup> The dopamine aptamer-modified nanopipettes detected dopamine in
+a concentration-dependent manner in human serum, while the control
+sensor showed negligible changes (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>f).</p><p>As the human serum may have basal
+dopamine present, the detection
+limit was not determined, but rather, the feasibility of sensing in
+complex environments was demonstrated. The quantification of unknown
+dopamine levels in clinical samples will necessitate standard addition
+measurements, a technique that introduces known analyte amounts to
+diluted samples to mitigate matrix effects. Implementation of differential
+measurements where the specific sensor is deployed in parallel to
+a control sensor will further account for matrix-related effects.
+Herein, to demonstrate the viability of our sensor application in
+undiluted complex media, selectivity tests were conducted in neurobasal
+medium. This biofluid is devoid of basal dopamine while containing
+various nonspecific amino acids and proteins that support neural cultures <italic>in vitro</italic>. Dopamine sensors differentiated structurally similar
+molecules including norepinephrine (NE) and <sc>l</sc>-3,4-dihydroxyphenylalanine
+(<italic>L</italic>-DOPA) as well as serotonin with statistical significance
+in this complex medium (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>g). Such selectivity in the presence of interferents renders
+aptamer-based sensors advantageous compared to antibody-based methods
+that suffer from cross reactivity and voltammetric methods that have
+challenges in distinguishing dopamine analogs with overlapping oxidation
+signals.<sup><xref rid="ref43" ref-type="bibr">43</xref></sup></p><p>Translational strategies
+for these sensors are contingent on the
+specific deployment environment. Concentration ranges for basal and
+stimulation-evoked dopamine in the brain range from low nanomolar
+to micromolar levels,<sup><xref rid="ref44" ref-type="bibr">44</xref>−<xref rid="ref46" ref-type="bibr">46</xref></sup> while serum dopamine levels have been reported in
+the picomolar to high nanomolar levels.<sup><xref rid="ref47" ref-type="bibr">47</xref>−<xref rid="ref49" ref-type="bibr">49</xref></sup> Consequently, calibration
+of the sensing regime is critical for use in specific applications.
+Sensor sensitivity can be tuned from lower to higher concentrations
+by modifying aptamer sequences<sup><xref rid="ref50" ref-type="bibr">50</xref>−<xref rid="ref52" ref-type="bibr">52</xref></sup> or by adjusting the aptamer density
+on sensor surfaces.<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> Therefore, a sensor
+capable of detecting femtomolar concentrations of dopamine in PBS
+offers flexibility in adjusting the detection range according to 
+translational needs.</p><p>However, to modulate sensor characteristics
+effectively, an understanding
+of the detection mechanism is critical. For the dopamine aptamer-modified
+nanopipettes, a consistent <italic>decrease</italic> in the current
+response from baseline was observed upon specific recognition of dopamine
+in undiluted PBS, serum, and neurobasal medium. In contrast, prior
+investigations with serotonin aptamer-modified nanopipettes demonstrated
+an <italic>increase</italic> in the current response from baseline
+with higher amounts of serotonin in the same environments.<sup><xref rid="ref27" ref-type="bibr">27</xref>,<xref rid="ref53" ref-type="bibr">53</xref></sup> We show a side-by-side comparison of the real-time response from
+dopamine (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>h) and serotonin aptamer-modified nanopipettes (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>i) in PBS upon exposure to
+their respective targets to highlight this divergent current response.</p><p>We hypothesized that the opposite directionality observed in the
+nanopipette sensors is driven by the divergent structure-switching
+of aptamers inside the confined nanopore. The <italic>r</italic> values
+for the two sensors were extracted to enable direct comparisons of
+the surface charge at the walls of the nanopipette in an aptamer-specific
+manner (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S2</ext-link>).<sup><xref rid="ref54" ref-type="bibr">54</xref></sup> For the dopamine aptamer-modified sensor, the <italic>r</italic> value becomes increasingly negative, while the <italic>r</italic> value of the serotonin aptamer-modified sensor increases in value
+upon serotonin capture. These results indicate that dopamine vs serotonin
+aptamers alter the surface charge density in opposite directions upon
+target recognition within the nanopore.</p></sec><sec id="sec2.2" disp-level="2"><title>Tracking Aptamer Conformations via Quartz Crystal Microbalance</title><p>To corroborate our findings concerning the directionality of current
+change upon target recognition with a complementary methodology, QCM-D
+was employed. While measuring the binding of molecules with low molecular
+weights directly using QCM-D is challenging,<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> aptamer conformational dynamics that modify the hydration layer
+at the surface of the sensor can be harnessed to amplify the signal
+of small-molecule binding.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> The QCM-D
+provides qualitative insight into both the directionality and magnitude
+of conformational change for aptamers tethered to surfaces with restricted
+degrees of freedom, thereby mimicking the dynamics inside the nanopore
+sensors. Dopamine aptamer assembly on the QCM-D substrate was confirmed
+by a decrease in frequency of 23.7 Hz (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a) and an increase in dissipation of 0.9
+× 10<sup>–6</sup> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S3a</ext-link>) indicative of an assembled rigid monolayer with a height of 4.1
+nm, calculated via the Sauerbrey equation (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>b).<sup><xref rid="ref56" ref-type="bibr">56</xref>,<xref rid="ref57" ref-type="bibr">57</xref></sup> Rinsing the surface
+post assembly resulted in negligible changes in frequency, confirming
+the covalent assembly of thiolated aptamers on the surface of gold
+QCM chips. Upon exposure to dopamine, a frequency increase of ∼3
+Hz was observed (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>c). This frequency increase translates to a decrease in aptamer height
+of ∼0.6 nm (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>d), which is indicative of the aptamers adopting more compact
+secondary structures upon dopamine binding, leading to loss of water
+molecules from the aptamer monolayer.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> The return to original baseline upon rinsing with buffer demonstrates
+the reversible unbinding of captured dopamine.</p><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>Tracking dopamine aptamer
+assembly and conformational changes using
+quartz crystal microbalance with dissipation monitoring. (a) Dopamine
+aptamer assembly in phosphate buffered saline (PBS) resulted in a
+frequency decrease of 23.7 Hz. (b) The Sauerbrey equation calculated
+an assembled aptamer monolayer of 4.1 nm. (c) Exposure of aptamer-modified
+substrates to 100 μM dopamine led to a reversible increase in
+frequency of 3.3 Hz. (d) This frequency change translates to a 0.6
+nm compression in the aptamer layer upon dopamine recognition based
+on the Sauerbrey equation. (e) Neither injection of PBS nor 100 μM
+of nonspecific molecules (<sc>l</sc>-3,4-dihydroxyphenylalanine L-DOPA)
+and norepinephrine (NE)) showed baseline changes, while subsequent
+addition of dopamine exhibited the characteristic increase in frequency.
+(f) Despite prior exposure to nonspecific molecules, the dopamine
+aptamer compressed upon target recognition.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="nn3c05377_0003.jpg"><?cloudpmc-path blobs/45bc/10569099/dc295baabd25/nn3c05377_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1359?><?original-width 2050?><?scaled-height 453?><?scaled-width 683?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nn3c05377_0003.gif"><?cloudpmc-path blobs/45bc/10569099/c058df2aa7ce/nn3c05377_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>We demonstrated the reproducibility of this binding
+and unbinding
+behavior three repeated times on a single QCM-D sensor (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S3b</ext-link>) and over <italic>N</italic> = 6 measurements
+conducted with three different chips (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S3c</ext-link>). When this procedure was repeated on a chip functionalized with
+the scrambled control DNA, negligible change in frequency was observed
+upon exposure to equal amounts of dopamine, indicating target-specific
+structural rearrangement (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S3d</ext-link>).
+Further, injection of the PBS buffer as well as incubation of structurally
+similar molecules (<italic>L</italic>-DOPA and norepinephrine) resulted
+in a stable baseline (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>e,f). The subsequent incubation of dopamine resulted in a
+frequency increase of comparable magnitude when the aptamer-modified
+chip was tested solely with dopamine. These experiments are indicative
+of negligible interference from exposure to nonspecific molecules;
+structure switching of the dopamine aptamer occurs only in the presence
+of the specific target.</p><p>The compression of the dopamine aptamer
+layer upon target recognition
+observed at the surface of the QCM-D sensor is in the opposite direction
+to what was observed for the serotonin aptamers upon binding serotonin
+(1.2 nm elongation of aptamer backbone upon target capture).<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> These surface-based experimental results supported
+our hypothesis that the distinctive conformational dynamics of individual
+small-molecule aptamers influence the direction and magnitude of the
+measured current through the nanopore. While dopamine concentration-dependent
+frequency changes were observed (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figures S4e,f</ext-link>), QCM-D is an ensemble method that monitors the dynamics of aptamer
+monolayers, which may not represent the behavior of individual aptamers
+within the nanoscale tip. To interrogate single molecule aptamer structure-switching
+mechanisms, MD simulations were conducted.</p></sec><sec id="sec2.3" disp-level="2"><title>Simulating Target-Specific Aptamer Conformational Changes</title><p>The structure-switching dynamics of the dopamine and serotonin
+aptamers upon interactions with respective targets were conducted
+with a constraint on the 5′ end (typically modified with thiol
+groups for surface attachment to sensors) to mimic covalently tethered
+states with reduced degrees of molecular freedom. The conformational
+stability of the aptamers can be determined by the deviations in the
+root-mean-square deviation (RMSD) within the simulation time interval;
+smaller deviations indicate higher structural stability. The conformation
+dynamics were simulated for an interval of 100 ns, which guaranteed
+observation of the system in a stable state based on monitoring the
+RMSD (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S4</ext-link>).</p><p>The binding of
+the aptamer to a specific neurotransmitter target was monitored by
+MD simulations over the same time interval. Analysis of the aptamer
+binding phenomena elucidates the interaction of individual nucleobases
+involved in target recognition and the resulting intermolecular interactions.
+Analysis revealed that the dopamine aptamer–target complex
+was maintained via four stable hydrogen bonds, electrostatic interactions
+(π–anion, π–π T-shaped, salt-bridge),
+and hydrophobic interactions (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S5a</ext-link>). Specifically, hydrogen bonds formed between the hydrogens of dopamine
+and the aptamer nucleobases A28, A30, and G33 at distances of 3.12
+4.42, and 3.08 Å, respectively, constitute the binding pocket
+(<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a). Moreover,
+the primary amine (protonated at physiological pH) of the dopamine
+interacted electrostatically with the nucleobases G33 (π–cation),
+A35 (salt-bridge), and A27 (π–anion) (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b). Further, hydrophobic π–π
+T-shaped interactions between G29 and the aromatic moiety of dopamine
+can be observed.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>Visualizing dopamine and serotonin aptamer-target interactions
+using molecular dynamic (MD) simulations (a) Hydrogen bonding and
+(b) interpolated charge interactions between the dopamine aptamer
+and dopamine molecule that constitutes the binding pocket. (c) Extracted
+3D conformations of the dopamine aptamer in the absence (left) and
+presence (right) of dopamine obtained from 100 ns MD simulations.
+(d) The hydrogen bonding and (e) interpolated charges between the
+serotonin aptamer and serotonin molecule. (f) 3D structure of serotonin
+aptamer in the absence (left) and presence (right) of serotonin obtained
+from 100 ns simulations. In both bound-states for the dopamine and
+serotonin aptamers, an arrow is added as a guide to the eye to visualize
+the binding location of the respective analyte. All aptamer sequences
+were confined at the 5′ end to mimic surface tethering. To
+improve the visibility, all water molecules and ions inside the simulation
+box were removed.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="nn3c05377_0004.jpg"><?cloudpmc-path blobs/45bc/10569099/8c83902db191/nn3c05377_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1153?><?original-width 2092?><?scaled-height 384?><?scaled-width 697?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nn3c05377_0004.gif"><?cloudpmc-path blobs/45bc/10569099/00a03832fc42/nn3c05377_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>From these intermolecular interactions, where the
+bases A28, A30,
+G33, A35, A27, and G29 interact strongly with the dopamine molecule,
+it can be inferred that the binding takes place inside the asymmetric
+interior loop of the dopamine aptamer. The 3D structure of the dopamine
+aptamer in the absence and presence of dopamine was extracted at the
+end of the MD simulation (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c). According to this visualization, the dopamine binding
+site is located at the distal stem-loop (or hairpin loop). Dopamine
+binding led to a conformational change where the aptamer–target
+complex compresses by 0.6 nm, comparable
+to the findings in QCM-D (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>d).</p><p>Target-specific interactions for the serotonin
+aptamer were also
+investigated via MD simulation to interrogate the opposite behaviors
+observed in the serotonin vs dopamine sensors. The aptamer–serotonin
+complex consists of four stable hydrogen bonds and electrostatic interactions
+(π–anion, favorable acceptor–acceptor, and van
+der Waals) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Figure S5b</ext-link>). Explicitly, the
+binding pocket was composed of hydrogen bonds formed between the hydrogens
+of the serotonin and the G19, G20, T26, and G27 aptamer nucleotides
+with distances of 2.12 2.59, 1.89, and 2.79 Å, respectively (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>d). Moreover, electrostatic
+interactions between the nucleotide A17 and the six-membered ring
+of the serotonin and between the nucleotide G18 and the primary amine
+of serotonin were observed (<xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref>e and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">S6b</ext-link>). The 3D structures
+of the free serotonin aptamer and the target-bound state with the
+serotonin molecule in the distal stem loop were extracted (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>f). The simulation
+indicates that the serotonin aptamer backbone elongates upon serotonin
+binding, in agreement with previous experimental analyses.<sup><xref rid="ref37" ref-type="bibr">37</xref></sup></p><p>The MD simulations enabled the visualization
+of the 3D structures
+of individual dopamine and serotonin aptamers. Further, the binding
+pockets to respective targets were identified based on the energetics
+of intermolecular interactions. While methods such as circular dichroism
+spectroscopy and Förster resonance energy transfer (FRET) enable
+tracking aptamer structural rearrangements upon target binding,<sup><xref rid="ref6" ref-type="bibr">6</xref></sup> such ensemble measurements are limited. Circular
+dichroism can infer the formation of specific structural motifs but
+cannot indicate the location of rearrangement. The change in distance
+of certain bases in the aptamer backbone can be monitored locally
+via FRET. However, mapping the entire structural dynamics from FRET
+is challenging; the attachment of fluorophores in certain locations
+of the DNA backbone can interfere with structure switching and target
+recognition. To this point, MD simulations of aptamers and their respective
+targets contribute structural information at the single molecule level.</p></sec><sec id="sec2.4" disp-level="2"><title>Modeling Aptamer Conformational Changes in Nanopores</title><p>Experimental results by QCM-D and theoretical analysis by MD simulations
+both indicated that the conformational changes of aptamer molecules
+modulate the measured ion current changes in nanopipette sensors.
+To connect our findings on the aptamer structure-switching dynamics
+to the ionic current modulation through nanopores, a finite element
+model was designed. The model consisted of a solid nanopore sensor
+(geometry determined from electron microscopy images) modified with
+an ion-permeable charged layer with a variable thickness, representing
+the aptamers. We aimed to interrogate the effect of altering the aptamer
+layer charge density on the rectifying behavior of the nanopore sensors.
+We expected the signal transduction through the nanopore to be determined
+by two phenomena: (i) variation of the stored charge density in the
+layer of the aptamer molecules at the nanopore walls and (ii) changes
+in the aptamer layer permeability for ions carrying the current. The
+former occurs as the expansion/contraction of the aptamer layer can
+cause a proportional decrease/increase in the number of charges per
+unit volume, respectively, even when assuming no overall change in
+the total number of charges.</p><p>Both the QCM-D and MD simulations
+indicated that the dopamine aptamer layer compresses upon target recognition.
+The values extracted from the simulation for the free aptamer (5.5
+nm) and dopamine-bound aptamer (4.9 nm) were used to approximate the
+change in the charge density in the dopamine aptamer layer. An increase
+in the charge density by ∼11% (proportional to the layer thickness
+change) was used as a parameter in the finite element model (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information section SI-5</ext-link>). The simulation
+for the dopamine aptamer-modified nanopipettes indicated that the
+contraction of the charged aptamer layer on nanopore walls resulted
+in stronger rectification and a slight decrease of the ionic current
+at positive voltages. This trend matches what was observed in the
+experiments upon sensor exposure to dopamine.</p><p>However, the charge
+density variation alone did not account for
+the experimentally observed changes in the current magnitude. For
+the dopamine sensors, we hypothesize that the contraction of the dopamine
+aptamer layer leads to a more compact and hence less permeable medium,
+through which ions are transported with a smaller diffusion constant.<sup><xref rid="ref58" ref-type="bibr">58</xref></sup> When a proportional reduction of the diffusion
+coefficient of ions is introduced to the charged layer of aptamers
+in the model, a further reduction of the ion current through the nanopipette
+is observed (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information section SI-5</ext-link>). In this case, the total change of the ionic current for the free
+dopamine aptamer vs dopamine aptamer–target complex approaches
+the experimentally observed 11% current decrease for 1 nM analyte.
+However, the difference in curve shapes observed in the model compared
+to the experimental <italic>I</italic>–<italic>V</italic> characteristics
+suggests a qualitative agreement rather than quantitative comparison.</p><p>The finite element model appears to be generalizable for different
+aptamers when the sequence-specific conformational dynamics is well
+understood. While the behavior and the measured signals follow an
+opposing trend for the dopamine vs serotonin aptamers, the mechanism
+behind the signal transduction bears close similarities. Conformational
+change upon analyte binding appears to cause a contraction (dopamine)
+or expansion (serotonin) of the charged aptamer layer accompanied
+by a change in mass transport (altered diffusion constant) through
+this medium. Interestingly, these factors are most pronounced only
+on the positive side of the <italic>I</italic>–<italic>V</italic> curve for the negatively charged aptamers (regardless of sequence).
+Alternatively, at negative biases, the effect of changing the thickness
+of the charged layer and the influence of altering the ion diffusivity
+tend to cancel each other out, resulting in a lack of observable trend
+for sensing.</p><p>When taking these effects into account, the model
+also enables
+determination of the optimal aptamer/pore configuration for sensing
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information section SI-5</ext-link>).
+Two factors play major roles: (i) the initial thickness of the aptamer
+layer (before addition of target analyte) and (ii) the total change
+of the aptamer layer height upon target addition. According to these
+calculations, the optimal initial aptamer layer should be around 5
+nm (for a nanopore with 9.2 nm opening). Our dopamine aptamer layer
+thickness of ∼5.5 nm determined through MD simulations (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c) is nearly fully
+optimal for sensing with our ∼10 nm nanopores. Concerning the
+conformational change upon target recognition, the nanopore is highly
+sensitive to the 3D change in the aptamer geometry, suggesting that
+the larger the aptamer structure switching (i.e., change in layer
+thickness), the more pronounced the influence on the ionic current
+through the nanopore. Such a model enables predictions of optimal
+aptamer-nanopore confinement parameters based on magnitude of structure
+switching vs nanopore size.</p><p>In addition to finite element modeling,
+we calculated the Dukhin
+number (<italic>Du</italic>), which identifies the ratio of the surface
+vs bulk conductivity occurring within the aptamer-modified nanopore.<sup><xref rid="ref59" ref-type="bibr">59</xref></sup> The approximated <italic>Du</italic> value of
+8.4 and 4.0 for the dopamine and serotonin aptamer-functionalized
+nanopores, respectively (calculations can be found in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information, section SI-7</ext-link>), implies
+that surface conductivity dominates vs the bulk conductivity (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). The measured current
+through the nanopore is primarily driven by the ionic flux that resides
+within the Debye layer at the walls of the nanopore (corresponding
+to ∼0.7 nm in 1× PBS).<sup><xref rid="ref59" ref-type="bibr">59</xref></sup> Thus,
+when the dopamine aptamers contract upon target recognition, this
+conformational change will influence the ionic conductance along the
+nanopore walls (represented by the blue arrows in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>), while the bulk ionic flux
+through the nanopore remains unchanged (black arrows in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). Moreover, the mobility of
+solution ions within the DNA layer is contingent on the conformational
+state of the aptamers. Tighter bundles of DNA reduce ionic permeability.<sup><xref rid="ref58" ref-type="bibr">58</xref>,<xref rid="ref60" ref-type="bibr">60</xref></sup> Thus, a contracted layer of dopamine aptamers will lead to decreased
+ionic flux and <italic>vice versa</italic> for the serotonin aptamers
+that expand upon target capture.</p><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p>Schematic representation of ionic flux
+through dopamine and serotonin
+aptamer-functionalized nanopipettes. (a) Dopamine and (b) serotonin
+aptamers are shown as immobilized on the walls of the nanopipette
+from a side-view (top) or when looking inside the 10 nm orifice (bottom).
+The maximal number of aptamers bound at the tip was estimated by using
+the minimal surface corresponding to the bottom rectangle extracted
+from the molecular dynamics simulation of the free aptamer. The unbound
+aptamer state is shown on the left, and the target-bound state is
+shown on the right. The respective targets trigger conformational
+changes, altering the charge density and DNA layer thickness inside
+of the pore. The blue arrows represent the cationic flux along the
+walls of the nanopipettes, while the black arrows represent the cationic
+flux of the bulk of the nanopipette. The width of the arrows is used
+to represent the magnitude of the flux under the different DNA conformations.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="nn3c05377_0005.jpg"><?cloudpmc-path blobs/45bc/10569099/ccdb898d1214/nn3c05377_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1018?><?original-width 1000?><?scaled-height 678?><?scaled-width 666?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nn3c05377_0005.gif"><?cloudpmc-path blobs/45bc/10569099/1c7e17847028/nn3c05377_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>An alternative way to interrogate the influence
+of the aptamer
+conformational dynamics on the ionic flux through the nanopore is
+by calculating the different factors that contribute toward the change
+in current. The specific conformation of the aptamers influences the
+charge density of mobile counterions in the nanopores that neutralize
+the negative DNA backbone. Thus, the experimentally measured current
+response has contributions from the current excluded by the volume
+of the 3D DNA (<italic>I</italic><sub>excluded</sub>) and the current
+that flows through the assembled aptamer layer (<italic>I</italic><sub>aptamer</sub>). These calculations support our experimental
+and theoretical findings (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information section SI-8</ext-link>).<sup><xref rid="ref60" ref-type="bibr">60</xref></sup> By interrogating
+aptamer structure-switching dynamics extensively through different
+models and connecting these findings to the observed sensor response,
+we have improved our understanding of the distinctive behavior of
+aptamer-modified nanopore sensors.</p></sec></sec><sec id="sec3" disp-level="1"><title>Conclusions</title><p>In this work, we characterized a nanoscale
+dopamine sensor with
+femtomolar detection limits in buffer conditions, which retained functionality
+in complex biofluids such as human serum and neurobasal medium. The
+integration of nanopipette sensors as probes in various established
+platforms such as patch clamp setups and scanning probe systems holds
+the promise for fast adaptation in diverse applications at the intersection
+of biological systems such as cell and tissue cultures. Moreover,
+we anticipate advancing small-molecule sensing in clinical samples
+by leveraging the advantages of cost-effective fabrication (&lt;$1
+per aptamer-modified nanopipette sensor) and real-time sensing capabilities.
+Our approach represents an advancement over existing detection systems,
+which require analyte separation and sample pretreatment. However,
+it is important to note that for clinical assessments, benchmarking
+against established gold standard methods will be imperative.</p><p>In parallel with the development of nanoscale dopamine sensors,
+we investigated the fundamental mechanisms governing the modulation
+of ionic flux through nanopores. In particular, our goal was to understand
+the opposite directionality of the measured current when comparing
+aptamer-modified nanopipette sensors targeting two neurotransmitters
+of comparable mass and equal charge: dopamine and serotonin. Through
+QCM-D, a complementary surface-based piezoelectric sensor, we confirmed
+divergent aptamer conformational dynamics upon target binding.</p><p>To corroborate ensemble measurements from QCM-D with computational
+analyses at the single molecule level, MD simulations were performed.
+Correlations between the theoretical and experimental findings validated
+the MD simulation as a potential layer of control for establishing
+design rules for aptamer-based nanopore sensors. For example, visualization
+of the aptamer–target interactions may provide insight into
+how to optimize aptamer surface densities to minimize steric hindrance
+or what size nanopores to employ based on the magnitude of structure
+switching. We envision that integration of MD simulation within the
+aptamer selection process could create an intermediate feedback loop
+to generate aptamers endowed with optimal structure-switching capabilities,
+which would accelerate the development of next-generation aptamer-modified
+sensors. Further, values extracted from the simulations can be incorporated
+into finite element models to understand the combined influence of
+changes in the charge density and ion permeability of the aptamer
+layer. Such investigations improve our understanding of complex interactions
+occurring in confined nanoscale environments.</p><p>The central role
+of aptamer conformational change within nanoscale
+confinement as the driving mechanism for small-molecule target detection
+endows the sensors with inherent selectivity. The structure-switching
+response is target specific, resulting in minimal effects from nonspecific
+molecules on the measured current response. Gaining insights into
+the fundamental mechanisms underpinning aptamer-modified nanopore
+biosensors expands the versatility of this technology for detecting
+small molecules. Beyond the development of innovative nanotools that
+bring us closer to unraveling the complexity of brain chemistry, our
+findings will drive further innovations in biomimetic nanopore technologies.</p></sec><sec id="sec4" disp-level="1"><title>Experimental Section</title><sec id="sec4.1" disp-level="2"><title>Materials</title><p>Sigma-Aldrich Chemie GmbH (Buchs, Switzerland)
+was the main supplier for the chemicals used in this work unless otherwise
+noted. All measurements utilized phosphate buffer saline (PBS) at
+1× concentration (137 mM NaCl, 2.7 mM KCl, 10 mM Na<sub>2</sub>HPO<sub>4</sub>, 1.8 mM KH<sub>2</sub>PO<sub>4</sub>) and pH 7.4
+(ThermoFisher Scientific AG, Reinach, Switzerland) or in human serum
+(Sigma-Aldrich) as received. Deionized water (resistivity 18.2 MΩ
+cm<sup>–1</sup> at 25 °C produced by a Milli-Q system
+Millipore, Billerica, MA) was used for the preparation of all solutions.
+All aptamers were purchased and HPLC-purified by Microsynth AG (Balgach,
+Switzerland). Aptamer stock solutions of 100 μM were aliquoted
+and stored at −20 °C until use.</p><p>The following thiolated
+single-stranded DNA sequences were used in this work. <italic>Dopamine
+aptamer</italic>:<sup><xref rid="ref6" ref-type="bibr">6</xref></sup> 5′/thiol/CGA
+CGC CAG TTT GAA GGT TCG TTC GCA GGT GTG GAG TGA CGT CG/3′ with
+molecular weight 13 871.8 g/mol and melting point of 73.7 °C. <italic>Scrambled sequence</italic>: 5′/thiol/AGT ACG TCG ATG CTC
+GAT CAG TGG GCT AGG TGC GTA GCG GTC TG/3′ with molecular weight
+13 871.8 g/mol and melting point of 71.4 °C. <italic>Serotonin
+aptamer</italic>:<sup><xref rid="ref6" ref-type="bibr">6</xref></sup> 5′/thiol/CGA
+CTG GTA GGC AGA TAG GGG AAG CTG ATT CGA TGC GTG GGT CG/3′ with
+molecular weight 13 969.8 g/mol and melting point of 74 °C.
+The melting temperatures were provided by Microsynth who supplied
+the DNA sequences.</p><p>Dopamine solutions were prepared by mixing
+dopamine hydrochloride
+in PBS or in human serum with 10 wt % <sc>l</sc>-ascorbic acid and
+then serially diluted for the desired concentration. Ascorbic acid
+was added to decelerate the oxidation of dopamine.<sup><xref rid="ref61" ref-type="bibr">61</xref>,<xref rid="ref62" ref-type="bibr">62</xref></sup></p></sec><sec id="sec4.2" disp-level="2"><title>Nanopipette Fabrication and Characterization</title><p>Nanopipettes
+were fabricated from quartz capillaries with filament (o.d. 1 mm,
+inner diameter 0.5 mm, 10 cm length, World Precision Instruments QF100-50-10).
+The capillaries were transformed into nanopipettes using a laser puller
+(P2000, Sutter Instruments). For reproducible nanopipettes, the laser
+puller was preheated for at least 1 h prior to use, and a pull was
+activated without fastening a capillary prior to nanopipette fabrication.
+To achieve ∼10 nm diameter orifices, the following parameters
+were used: (line 1) heat 750, filament 4, velocity 40, delay 150,
+and pull 80; (line 2) heat 700, filament 3, velocity 60, delay 135,
+pull 180. We note that these parameters may vary from instrument to
+instrument<sup><xref rid="ref63" ref-type="bibr">63</xref>,<xref rid="ref64" ref-type="bibr">64</xref></sup> and requires fine-tuning and
+characterization with microscopy to confirm nanopore sizes.</p></sec><sec id="sec4.3" disp-level="2"><title>Aptamer Functionalization</title><p>DNA sequences were functionalized
+on the inside of the quartz nanopipette using a previously reported
+protocol.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> Briefly, vapor phase deposition
+was conducted under vacuum at 40 °C for 1 h to assemble monolayers
+of (3-aminopropyl)trimethoxysilane (APTMS) on the nanopipette
+surfaces. Maintaining ambient humidity below 40% is crucial for monolayer
+assembly, and silane clogging has been observed if this parameter
+was disregarded. To increase the yield of functional sensors, silanized
+nanopipettes were first characterized in 1× PBS to ensure proper
+surface assembly prior to subsequent steps. Then, nanopipettes were
+filled for 1 h with 1 mM solutions of 3-maleimidobenzoic acid <italic>N</italic>-hydroxysuccinimide ester (MBS) dissolved in a 1:9 (v/v)
+mixture of dimethyl sulfoxide and PBS. Aptamer disulfide bonds were
+reduced for 1 h at room temperature using a 50-fold excess of tris(2-carboxyethyl)phosphine
+(TCEP) relative to DNA aptamer concentration. The DNA solution was
+diluted to 5 μM in 1× PBS and cleaned to remove unreacted
+TCEP and cleaved protective groups using Zeba spin desalting columns
+(7K MWCO, 0.5 mL, ThermoFisher Scientific AG, Reinach, Switzerland).
+The purified DNA solution was then heated up to 95 °C for 5 min
+and then renatured by cooling to room temperature to ensure unhybridized
+sequences in optimal conformations for surface assembly. The MBS solution
+was removed from the nanopipettes, and the sensors were rinsed with
+1× PBS. Then, the prepared aptamer solution was incubated for
+a minimum of 2 h to ensure functionalization to the nanopipette surface.
+Prior to storage or experimental use, the aptamer solution was removed
+and the sensors were rinsed 3-fold with PBS. Nanopipettes were stored
+filled with Milli-Q water to reduce etching of the quartz<sup><xref rid="ref65" ref-type="bibr">65</xref></sup> and were stored at 4 °C in high humidity
+environments to prevent solution evaporation, which may lead to nanoscale
+tip breakage upon salt crystal formation. Filling and emptying of
+the nanopipettes were enabled by MicroFil syringe tips (World Precision
+Instruments, Sarasota, FL).</p></sec><sec id="sec4.4" disp-level="2"><title>Sensing Measurements via Aptamer-Modified Nanopipettes</title><p>Current measurement was enabled by two Ag/AgCl quasi-reference counter
+electrodes fabricated in house. One electrode was positioned inside
+the nanopipette and another in the bulk solution. The current was
+measured via a custom-built high gain current amplifier, and the data
+were recorded using a custom written LabVIEW interface (2017, National
+Instruments), based on WEC-SPM package provided by Warwick Electrochemistry
+and Interfaces Group. Data were collected using an FPGA card PCIe-7852R
+(National Instruments). The current magnitudes and potentials reported
+in the paper are denoted with respect to the electrode in the bulk
+solution. Cyclic voltammograms were acquired by sweeping voltage at
+0.2 V s<sup>–1</sup> voltage sweep rate.</p></sec><sec id="sec4.5" disp-level="2"><title>Quartz Crystal Microbalance with Dissipation Monitoring (QCM-D)</title><p>The QSense E4 (Biolin Scientific) was used for QCM-D measurements,
+and thiolated aptamers were assembled on QSense gold chips (QSX 301).
+The chips underwent a rigorous cleaning procedure consisting of 2
+min sonication cycles in the following solutions chronologically:
+2-propanol, acetone, and Milli-Q water. The chips were dried using
+pressurized nitrogen and then ozone-cleaned for 30 min. The QCM-D
+chip was then sandwiched between two electrodes that apply a voltage
+to excite the piezoelectric material at its resonance frequency. A
+winding channel at the flow cell inlet ensures a stable liquid temperature
+of 24 °C upon contact with the chip surface. The signal from
+the third harmonic is shown in all graphs. Further details of the
+measurement protocols and mathematical calculations for extracting
+the change in monolayer height from the Δ<italic>F</italic> are
+available in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information</ext-link>.</p></sec><sec id="sec4.6" disp-level="2"><title>Molecular Dynamics Simulations of Aptamer Structures</title><p>The single-stranded dopamine and serotonin DNA aptamers were first
+modeled with the MacroMoleculeBuilder command line tool v2.17.<sup><xref rid="ref66" ref-type="bibr">66</xref></sup> The final state of these resulting structures
+was used as a starting point for the MD simulations. The simulation
+of the dopamine and serotonin aptamers and their interactions with
+their respective targets was performed in Gromacs using the AMBER99SB-ildn
+force field. The aptamers were placed in the center of a water box
+with suitable dimensions according to the size of the different aptamers.
+Then, the respective analyte, dopamine or serotonin, was inserted
+into the box with a 1 Å distance between the box surface and
+the aptamer. Afterward, ions and water molecules represented using
+the transferable intermolecular potential with 3 points (TIP3P) model
+were inserted into the box.</p><p>AmberTools in Gromacs was used to
+generate the analyte topology files. By application of the steepest
+descent algorithm and considering periodic boundary conditions (PBC)
+in all directions, energy minimization was performed. The systems
+were equilibrated in <italic>NVT</italic> (constant number (<italic>N</italic>), volume (<italic>V</italic>), and temperature (<italic>T</italic>), respectively) and <italic>NPT</italic> (constant number
+(<italic>N</italic>), pressure (<italic>P</italic>), and temperature
+(<italic>T</italic>), respectively) and assembled with a time step
+of 2 fs for 100 ps. Finally, the simulation was performed at room
+temperature and pressure, 294 K and 1.01 atm, for 200 ns. The MD simulations
+were performed using high performance computing (CINECA). Gromacs
+tools were used to analyze the trajectories of conformational change
+(e.g., radius of gyration, RMSD) of the MD simulation. Further details
+of the RMSD calculations and intermolecular interactions between the
+aptamer and analyte can be found in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information</ext-link>.</p></sec><sec id="sec4.7" disp-level="2"><title>Finite Element Method Simulations</title><p>Rectifying behavior
+of the ionic current through nanopipettes was modeled using the finite
+element method software package Comsol Multiphysics (version 6.0)
+with Transport of Diluted Species and Electrostatics modules. Further
+details of the model geometry, equation formulation, mesh, etc. are
+available in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">Supporting Information</ext-link>.</p></sec><sec id="sec4.8" disp-level="2"><title>Statistics</title><p>All statistics were carried out using GraphPad
+Prism 9 (GraphPad Software Inc., San Diego). Data are reported as
+mean values ± standard errors of the mean values with probabilities <italic>P</italic> &lt; 0.05 considered statistically significant. Comparative
+data were evaluated by one-way analysis of variance followed by Tukey’s
+multiple group comparisons.</p></sec></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>The authors thank Prof. Janos Vörös
+for helpful
+discussions. A.S. and N.N. thank ETH Zürich for Research Grant
+ETH-13 21-2, and A.D. and D.G. thank the European Union under the
+Horizon 2020 Program, FET-Open: DNA-FAIRYLIGHTS, Grant Agreement 964995.
+A.D. also thanks Walter Rocchia for the access to the computation
+facility. D.M. acknowledges the financial support from the European
+Research Council (ERC) under the European Union’s Horizon 2020
+research and innovation program (Grant Agreement 948238).</p></sec><sec id="notes-2" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acsnano.3c05377?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acsnano.3c05377</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>20 nm nanopipette characterization (Figure S1); rectification
+coefficient during sensing (Figure S2); quartz crystal microbalance
+with dissipation monitoring: protocol, reproducibility, and calculation
+of monolayer height (Figure S3); root-mean square deviation of molecular
+dynamic simulations (Figure S4); intermolecular interactions of aptamer
+binding pocket (Figure S5); finite element modeling of nanopipette
+sensors (Figures S6–S11, Table 1) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsnano.3c05377/suppl_file/nn3c05377_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes-1" disp-level="1"><title>Author Contributions</title><p><sup>∥</sup> Annina Stuber and Ali Douaki contributed equally to this work.</p></sec><sec id="NOTES-d14e867-autogenerated" disp-level="1"><p>This manuscript has been previously
+submitted to a preprint server: Annina Stuber, Ali Douaki, Julian Hengsteler, Denis Buckingham, Dmitry
+Momotenko, Denis Garoli, Nako Nakatsuka. 2023, BioRxiv. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.biorxiv.org/content/10.1101/2023.03.10.532011v1" ext-link-type="uri">https://www.biorxiv.org/content/10.1101/2023.03.10.532011v1</ext-link> (August 31, 2023).</p></sec><sec id="NOTES-d14e865-autogenerated" disp-level="1"><p>The
+authors declare no
+competing financial interest.</p></sec><sec id="sec17" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nn3c05377_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 45bc/10569099/401be910f02e/nn3c05377_si_001.pdf?><?cloudpmc-bucket app?><?size 2617222?><caption><p>nn3c05377_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Ni S.; Zhuo Z.; Pan Y.; Yu Y.; Li F.; Liu J.; Wang L.; Wu X.; Li D.; Wan Y.; et al. Recent Progress in Aptamer Discoveries and Modifications for Therapeutic
+pplications. ACS Appl. Mater. Interfaces
+2021, 13, 9500–9519. 10.1021/acsami.0c05750.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.0c05750"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32603135"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Recent Progress in Aptamer Discoveries and Modifications for Therapeutic pplications&amp;author=S. Ni&amp;author=Z. Zhuo&amp;author=Y. Pan&amp;author=Y. Yu&amp;author=F. Li&amp;volume=13&amp;publication_year=2021&amp;pages=9500-9519&amp;pmid=32603135&amp;doi=10.1021/acsami.0c05750&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Yu H.; Alkhamis O.; Canoura J.; Liu Y.; Xiao Y.
+Advances and
+Challenges in Small-Molecule DNA Aptamer Isolation, Characterization,
+and Sensor Development. Angew. Chem.
+2021, 133, 16938–16961. 10.1002/ange.202008663.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/ange.202008663"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8292151"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33559947"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Angew. Chem.&amp;title=Advances and Challenges in Small-Molecule DNA Aptamer Isolation, Characterization, and Sensor Development&amp;author=H. Yu&amp;author=O. Alkhamis&amp;author=J. Canoura&amp;author=Y. Liu&amp;author=Y. Xiao&amp;volume=133&amp;publication_year=2021&amp;pages=16938-16961&amp;pmid=33559947&amp;doi=10.1002/ange.202008663&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Wang Z.-J.; Chen E.-N.; Yang G.; Zhao X.-Y.; Qu F.
+Research Advances
+of Aptamers Selection for Small Molecule Targets. Chin. J. Anal. Chem.
+2020, 48, 573–582. 10.1016/S1872-2040(20)60013-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S1872-2040(20)60013-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chin. J. Anal. Chem.&amp;title=Research Advances of Aptamers Selection for Small Molecule Targets&amp;author=Z.-J. Wang&amp;author=E.-N. Chen&amp;author=G. Yang&amp;author=X.-Y. Zhao&amp;author=F. Qu&amp;volume=48&amp;publication_year=2020&amp;pages=573-582&amp;doi=10.1016/S1872-2040(20)60013-5&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Ruscito A.; DeRosa M. C.
+Small-Molecule Binding Aptamers:
+Selection Strategies,
+Characterization, and Applications. Front. Chem.
+2016, 4, 1–14. 10.3389/fchem.2016.00014.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fchem.2016.00014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4861895"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27242994"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Chem.&amp;title=Small-Molecule Binding Aptamers: Selection Strategies, Characterization, and Applications&amp;author=A. Ruscito&amp;author=M. C. DeRosa&amp;volume=4&amp;publication_year=2016&amp;pages=1-14&amp;pmid=27242994&amp;doi=10.3389/fchem.2016.00014&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">McKeague M.; DeRosa M. C.
+Challenges and Opportunities
+for Small Molecule Aptamer
+Development. J. Nucleic Acids
+2012, 2012, 1–20. 10.1155/2012/748913.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1155/2012/748913"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3488411"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23150810"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Nucleic Acids&amp;title=Challenges and Opportunities for Small Molecule Aptamer Development&amp;author=M. McKeague&amp;author=M. C. DeRosa&amp;volume=2012&amp;publication_year=2012&amp;pages=1-20&amp;pmid=23150810&amp;doi=10.1155/2012/748913&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Nakatsuka N.; Cao H. H.; Deshayes S.; Melkonian A. L.; Kasko A. M.; Weiss P. S.; Andrews A. M.
+Aptamer
+Recognition
+of Multiplexed Small-Molecule-Functionalized Substrates. ACS Appl. Mater. Interfaces
+2018, 10, 23490–23500. 10.1021/acsami.8b02837.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.8b02837"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6087467"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29851335"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Aptamer Recognition of Multiplexed Small-Molecule-Functionalized Substrates&amp;author=N. Nakatsuka&amp;author=H. H. Cao&amp;author=S. Deshayes&amp;author=A. L. Melkonian&amp;author=A. M. Kasko&amp;volume=10&amp;publication_year=2018&amp;pages=23490-23500&amp;pmid=29851335&amp;doi=10.1021/acsami.8b02837&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Iqbal S. M.; Akin D.; Bashir R.
+Solid-State
+Nanopore Channels with
+DNA Selectivity. Nat. Nanotechnol.
+2007, 2, 243–248. 10.1038/nnano.2007.78.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2007.78"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18654270"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Solid-State Nanopore Channels with DNA Selectivity&amp;author=S. M. Iqbal&amp;author=D. Akin&amp;author=R. Bashir&amp;volume=2&amp;publication_year=2007&amp;pages=243-248&amp;pmid=18654270&amp;doi=10.1038/nnano.2007.78&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Ding S.; Gao C.; Gu L.-Q.
+Capturing
+Single Molecules of Immunoglobulin and Ricin
+with an Aptamer-Encoded Glass Nanopore. Anal.
+Chem.
+2009, 81, 6649–6655. 10.1021/ac9006705.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ac9006705"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3009471"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19627120"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Capturing Single Molecules of Immunoglobulin and Ricin with an Aptamer-Encoded Glass Nanopore&amp;author=S. Ding&amp;author=C. Gao&amp;author=L.-Q. Gu&amp;volume=81&amp;publication_year=2009&amp;pages=6649-6655&amp;pmid=19627120&amp;doi=10.1021/ac9006705&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Cai S.; Sze J. Y.; Ivanov A. P.; Edel J. B.
+Small Molecule Electro-Optical
+Binding Assay Using Nanopores. Nat. Commun.
+2019, 10, 1797. 10.1038/s41467-019-09476-4.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-019-09476-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6470146"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30996223"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Small Molecule Electro-Optical Binding Assay Using Nanopores&amp;author=S. Cai&amp;author=J. Y. Sze&amp;author=A. P. Ivanov&amp;author=J. B. Edel&amp;volume=10&amp;publication_year=2019&amp;pages=1797&amp;pmid=30996223&amp;doi=10.1038/s41467-019-09476-4&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Waugh M.; Briggs K.; Gunn D.; Gibeault M.; King S.; Ingram Q.; Jimenez A. M.; Berryman S.; Lomovtsev D.; Andrzejewski L.; et al. Solid-State Nanopore Fabrication by Automated
+Controlled Breakdown. Nat. Protoc.
+2020, 15, 122–143. 10.1038/s41596-019-0255-2.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41596-019-0255-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31836867"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Protoc.&amp;title=Solid-State Nanopore Fabrication by Automated Controlled Breakdown&amp;author=M. Waugh&amp;author=K. Briggs&amp;author=D. Gunn&amp;author=M. Gibeault&amp;author=S. King&amp;volume=15&amp;publication_year=2020&amp;pages=122-143&amp;pmid=31836867&amp;doi=10.1038/s41596-019-0255-2&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Fried J. P.; Swett J. L.; Nadappuram B. P.; Mol J. A.; Edel J. B.; Ivanov A. P.; Yates J. R.
+In Situ
+Solid-State Nanopore Fabrication. Chem. Soc.
+Rev.
+2021, 50, 4974–4992. 10.1039/D0CS00924E.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D0CS00924E"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33623941"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=In Situ Solid-State Nanopore Fabrication&amp;author=J. P. Fried&amp;author=J. L. Swett&amp;author=B. P. Nadappuram&amp;author=J. A. Mol&amp;author=J. B. Edel&amp;volume=50&amp;publication_year=2021&amp;pages=4974-4992&amp;pmid=33623941&amp;doi=10.1039/D0CS00924E&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Xue L.; Yamazaki H.; Ren R.; Wanunu M.; Ivanov A. P.; Edel J. B.
+Solid-State Nanopore
+Sensors. Nat. Rev. Mater.
+2020, 5, 931–951. 10.1038/s41578-020-0229-6.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41578-020-0229-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Mater.&amp;title=Solid-State Nanopore Sensors&amp;author=L. Xue&amp;author=H. Yamazaki&amp;author=R. Ren&amp;author=M. Wanunu&amp;author=A. P. Ivanov&amp;volume=5&amp;publication_year=2020&amp;pages=931-951&amp;doi=10.1038/s41578-020-0229-6&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Storm A.; Chen J.; Ling X.; Zandbergen H.; Dekker C.
+Fabrication of Solid-State Nanopores
+with Single-Nanometre
+Precision. Nat. Mater.
+2003, 2, 537–540. 10.1038/nmat941.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nmat941"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12858166"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Mater.&amp;title=Fabrication of Solid-State Nanopores with Single-Nanometre Precision&amp;author=A. Storm&amp;author=J. Chen&amp;author=X. Ling&amp;author=H. Zandbergen&amp;author=C. Dekker&amp;volume=2&amp;publication_year=2003&amp;pages=537-540&amp;pmid=12858166&amp;doi=10.1038/nmat941&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Shao Y.; Mirkin M. V.; Fish G.; Kokotov S.; Palanker D.; Lewis A.
+Nanometer-Sized Electrochemical
+ensors. Anal.
+Chem.
+1997, 69, 1627–1634. 10.1021/ac960887a.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ac960887a"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Nanometer-Sized Electrochemical ensors&amp;author=Y. Shao&amp;author=M. V. Mirkin&amp;author=G. Fish&amp;author=S. Kokotov&amp;author=D. Palanker&amp;volume=69&amp;publication_year=1997&amp;pages=1627-1634&amp;doi=10.1021/ac960887a&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Hengsteler J.; Mandal B.; van Nisselroy C.; Lau G. P.; Schlotter T.; Zambelli T.; Momotenko D.
+Bringing Electrochemical Three-Dimensional
+Printing to the Nanoscale. Nano Lett.
+2021, 21, 9093–9101. 10.1021/acs.nanolett.1c02847.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.1c02847"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8587881"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34699726"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Bringing Electrochemical Three-Dimensional Printing to the Nanoscale&amp;author=J. Hengsteler&amp;author=B. Mandal&amp;author=C. van Nisselroy&amp;author=G. P. Lau&amp;author=T. Schlotter&amp;volume=21&amp;publication_year=2021&amp;pages=9093-9101&amp;pmid=34699726&amp;doi=10.1021/acs.nanolett.1c02847&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Wu G.; et al. Implantable Aptamer-Graphene
+Microtransistors for Real-Time Monitoring
+of Neurochemical Release in Vivo. Nano Lett.
+2022, 22, 3668–3677. 10.1021/acs.nanolett.2c00289.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.2c00289"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9420334"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35439419"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Implantable Aptamer-Graphene Microtransistors for Real-Time Monitoring of Neurochemical Release in Vivo&amp;author=G. Wu&amp;volume=22&amp;publication_year=2022&amp;pages=3668-3677&amp;pmid=35439419&amp;doi=10.1021/acs.nanolett.2c00289&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Zhao C.; Cheung K. M.; Huang I.-W.; Yang H.; Nakatsuka N.; Liu W.; Cao Y.; Man T.; Weiss P. S.; Monbouquette H. G.; Andrews A. M.
+Implantable Aptamer-Field
+Effect Transistor Neuroprobes
+for In Vivo Neurotransmitter Monitoring. Sci.
+Adv.
+2021, 7, 1-10. 10.1126/sciadv.abj7422.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/sciadv.abj7422"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8612678"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34818033"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Adv.&amp;title=Implantable Aptamer-Field Effect Transistor Neuroprobes for In Vivo Neurotransmitter Monitoring&amp;author=C. Zhao&amp;author=K. M. Cheung&amp;author=I.-W. Huang&amp;author=H. Yang&amp;author=N. Nakatsuka&amp;volume=7&amp;publication_year=2021&amp;pages=1-10&amp;pmid=34818033&amp;doi=10.1126/sciadv.abj7422&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Wu Z.; Lin D.; Li Y.
+Pushing the
+Frontiers: Tools for Monitoring Neurotransmitters
+and Neuromodulators. Nat. Rev. Neurosci
+2022, 23, 257–274. 10.1038/s41583-022-00577-6.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41583-022-00577-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11163306"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35361961"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Neurosci&amp;title=Pushing the Frontiers: Tools for Monitoring Neurotransmitters and Neuromodulators&amp;author=Z. Wu&amp;author=D. Lin&amp;author=Y. Li&amp;volume=23&amp;publication_year=2022&amp;pages=257-274&amp;pmid=35361961&amp;doi=10.1038/s41583-022-00577-6&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Cao Q.; Shin M.; Lavrik N. V.; Venton B. J.
+3D-Printed Carbon
+Nanoelectrodes for In Vivo Neurotransmitter Sensing. Nano Lett.
+2020, 20, 6831–6836. 10.1021/acs.nanolett.0c02844.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.0c02844"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7484348"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32813535"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=3D-Printed Carbon Nanoelectrodes for In Vivo Neurotransmitter Sensing&amp;author=Q. Cao&amp;author=M. Shin&amp;author=N. V. Lavrik&amp;author=B. J. Venton&amp;volume=20&amp;publication_year=2020&amp;pages=6831-6836&amp;pmid=32813535&amp;doi=10.1021/acs.nanolett.0c02844&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Roberts J. G.; Mitchell E. C.; Dunaway L. E.; McCarty G. S.; Sombers L. A.
+Carbon-Fiber
+Nanoelectrodes for Real-Time Discrimination of Vesicle Cargo in the
+Native Cellular Environment. ACS Nano
+2020, 14, 2917–2926. 10.1021/acsnano.9b07318.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.9b07318"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7336535"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32058693"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Carbon-Fiber Nanoelectrodes for Real-Time Discrimination of Vesicle Cargo in the Native Cellular Environment&amp;author=J. G. Roberts&amp;author=E. C. Mitchell&amp;author=L. E. Dunaway&amp;author=G. S. McCarty&amp;author=L. A. Sombers&amp;volume=14&amp;publication_year=2020&amp;pages=2917-2926&amp;pmid=32058693&amp;doi=10.1021/acsnano.9b07318&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Seaton B. T.; Hill D. F.; Cowen S. L.; Heien M. L.
+Mitigating the Effects
+of Electrode Biofouling-Induced Impedance for Improved Long-Term Electrochemical
+Measurements In Vivo. Anal. Chem.
+2020, 92, 6334–6340. 10.1021/acs.analchem.9b05194.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.9b05194"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8281608"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32298105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Mitigating the Effects of Electrode Biofouling-Induced Impedance for Improved Long-Term Electrochemical Measurements In Vivo&amp;author=B. T. Seaton&amp;author=D. F. Hill&amp;author=S. L. Cowen&amp;author=M. L. Heien&amp;volume=92&amp;publication_year=2020&amp;pages=6334-6340&amp;pmid=32298105&amp;doi=10.1021/acs.analchem.9b05194&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Yang K.-A.; Chun H.; Zhang Y.; Pecic S.; Nakatsuka N.; Andrews A. M.; Worgall T. S.; Stojanovic M. N.
+High-Affinity
+Nucleic-Acid-Based Receptors for Steroids. ACS
+Chem. Biol.
+2017, 12, 3103–3112. 10.1021/acschembio.7b00634.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acschembio.7b00634"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6737899"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29083858"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Chem. Biol.&amp;title=High-Affinity Nucleic-Acid-Based Receptors for Steroids&amp;author=K.-A. Yang&amp;author=H. Chun&amp;author=Y. Zhang&amp;author=S. Pecic&amp;author=N. Nakatsuka&amp;volume=12&amp;publication_year=2017&amp;pages=3103-3112&amp;pmid=29083858&amp;doi=10.1021/acschembio.7b00634&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Sanford A. A.; Rangel A. E.; Feagin T. A.; Lowery R. G.; Argueta-Gonzalez H. S.; Heemstra J. M.
+RE-SELEX: Restriction Enzyme-Based Evolution of Structure-Switching
+Aptamer Biosensors. Chem. Sci.
+2021, 12, 11692–11702. 10.1039/D1SC02715H.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D1SC02715H"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8442683"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34659704"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Sci.&amp;title=RE-SELEX: Restriction Enzyme-Based Evolution of Structure-Switching Aptamer Biosensors&amp;author=A. A. Sanford&amp;author=A. E. Rangel&amp;author=T. A. Feagin&amp;author=R. G. Lowery&amp;author=H. S. Argueta-Gonzalez&amp;volume=12&amp;publication_year=2021&amp;pages=11692-11702&amp;pmid=34659704&amp;doi=10.1039/D1SC02715H&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Feagin T. A.; Maganzini N.; Soh H. T.
+Strategies for Creating Structure-Switching
+Aptamers. ACS Sens.
+2018, 3, 1611–1615. 10.1021/acssensors.8b00516.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acssensors.8b00516"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30156834"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Sens.&amp;title=Strategies for Creating Structure-Switching Aptamers&amp;author=T. A. Feagin&amp;author=N. Maganzini&amp;author=H. T. Soh&amp;volume=3&amp;publication_year=2018&amp;pages=1611-1615&amp;pmid=30156834&amp;doi=10.1021/acssensors.8b00516&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Abelow A. E.; Schepelina O.; White R. J.; Vallée-Bélisle A.; Plaxco K. W.; Zharov I.
+Biomimetic Glass Nanopores Employing
+Aptamer Gates Responsive to a Small Molecule. Chem. Commun.
+2010, 46, 7984–7986. 10.1039/c0cc02649b.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c0cc02649b"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3073859"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20865192"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Commun.&amp;title=Biomimetic Glass Nanopores Employing Aptamer Gates Responsive to a Small Molecule&amp;author=A. E. Abelow&amp;author=O. Schepelina&amp;author=R. J. White&amp;author=A. Vallée-Bélisle&amp;author=K. W. Plaxco&amp;volume=46&amp;publication_year=2010&amp;pages=7984-7986&amp;pmid=20865192&amp;doi=10.1039/c0cc02649b&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Cai S.-L.; Zheng Y.-B.; Cao S.-H.; Cai X.-H.; Li Y.-Q.
+A Conformation
+and Charge Co-Modulated Ultrasensitive Biomimetic Ion Channel. Chem. Commun.
+2016, 52, 12450–12453. 10.1039/C6CC04899D.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C6CC04899D"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27709163"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Commun.&amp;title=A Conformation and Charge Co-Modulated Ultrasensitive Biomimetic Ion Channel&amp;author=S.-L. Cai&amp;author=Y.-B. Zheng&amp;author=S.-H. Cao&amp;author=X.-H. Cai&amp;author=Y.-Q. Li&amp;volume=52&amp;publication_year=2016&amp;pages=12450-12453&amp;pmid=27709163&amp;doi=10.1039/C6CC04899D&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Nakatsuka N.; Faillétaz A.; Eggemann D.; Forró C.; Vörös J.; Momotenko D.
+Aptamer Conformational Change Enables
+Serotonin Biosensing with Nanopipettes. Anal.
+Chem.
+2021, 93, 4033–4041. 10.1021/acs.analchem.0c05038.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.0c05038"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33596063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Aptamer Conformational Change Enables Serotonin Biosensing with Nanopipettes&amp;author=N. Nakatsuka&amp;author=A. Faillétaz&amp;author=D. Eggemann&amp;author=C. Forró&amp;author=J. Vörös&amp;volume=93&amp;publication_year=2021&amp;pages=4033-4041&amp;pmid=33596063&amp;doi=10.1021/acs.analchem.0c05038&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Douaki A.; Garoli D.; Inam A. S.; Costa Angeli M. A.; Cantarella G.; Rocchia W.; Wang J.; Petti L. P.; Lugli P.
+Smart Approach for the Design of Highly Selective Aptamer-Based Biosensors. Biosensors
+2022, 12, 574. 10.3390/bios12080574.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/bios12080574"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9405846"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36004970"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biosensors&amp;title=Smart Approach for the Design of Highly Selective Aptamer-Based Biosensors&amp;author=A. Douaki&amp;author=D. Garoli&amp;author=A. S. Inam&amp;author=M. A. Costa Angeli&amp;author=G. Cantarella&amp;volume=12&amp;publication_year=2022&amp;pages=574&amp;pmid=36004970&amp;doi=10.3390/bios12080574&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Xie Y.-c.; Eriksson L. A.; Zhang R.-b
+Molecular
+Dynamics Study of the
+Recognition of ATP by Nucleic Acid Aptamers. Nucleic Acids Res.
+2020, 48, 6471–6480. 10.1093/nar/gkaa428.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1093/nar/gkaa428"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7337527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32442296"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nucleic Acids Res.&amp;title=Molecular Dynamics Study of the Recognition of ATP by Nucleic Acid Aptamers&amp;author=Y.-c. Xie&amp;author=L. A. Eriksson&amp;author=R.-b Zhang&amp;volume=48&amp;publication_year=2020&amp;pages=6471-6480&amp;pmid=32442296&amp;doi=10.1093/nar/gkaa428&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Xiao J.; Salsbury F. R.
+Molecular Dynamics Simulations of Aptamer-Binding Reveal
+Generalized Allostery in Thrombin. J. Biomol.
+Struct. Dyn.
+2017, 35, 3354–3369. 10.1080/07391102.2016.1254682.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/07391102.2016.1254682"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6876308"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27794633"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Biomol. Struct. Dyn.&amp;title=Molecular Dynamics Simulations of Aptamer-Binding Reveal Generalized Allostery in Thrombin&amp;author=J. Xiao&amp;author=F. R. Salsbury&amp;volume=35&amp;publication_year=2017&amp;pages=3354-3369&amp;pmid=27794633&amp;doi=10.1080/07391102.2016.1254682&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Yan S.; Peck J. M.; Ilgu M.; Nilsen-Hamilton M.; Lamm M. H.
+Sampling Performance
+of Multiple Independent Molecular
+Dynamics Simulations of an RNA Aptamer. ACS
+Omega
+2020, 5, 20187–20201. 10.1021/acsomega.0c01867.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsomega.0c01867"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7439393"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32832772"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Omega&amp;title=Sampling Performance of Multiple Independent Molecular Dynamics Simulations of an RNA Aptamer&amp;author=S. Yan&amp;author=J. M. Peck&amp;author=M. Ilgu&amp;author=M. Nilsen-Hamilton&amp;author=M. H. Lamm&amp;volume=5&amp;publication_year=2020&amp;pages=20187-20201&amp;pmid=32832772&amp;doi=10.1021/acsomega.0c01867&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Torabi R.; Bagherzadeh K.; Ghourchian H.; Amanlou M.
+An Investigation on
+the Interaction Modes of a Single-Strand DNA Aptamer and RBP4 Protein:
+a Molecular Dynamic Simulations Approach. Org.
+Biomol. Chem.
+2016, 14, 8141–8153. 10.1039/C6OB01094F.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C6OB01094F"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27511589"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Org. Biomol. Chem.&amp;title=An Investigation on the Interaction Modes of a Single-Strand DNA Aptamer and RBP4 Protein: a Molecular Dynamic Simulations Approach&amp;author=R. Torabi&amp;author=K. Bagherzadeh&amp;author=H. Ghourchian&amp;author=M. Amanlou&amp;volume=14&amp;publication_year=2016&amp;pages=8141-8153&amp;pmid=27511589&amp;doi=10.1039/C6OB01094F&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Wei C.; Bard A. J.; Feldberg S. W.
+Current
+Rectification at Quartz Nanopipet
+Electrodes. Anal. Chem.
+1997, 69, 4627–4633. 10.1021/ac970551g.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ac970551g"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Current Rectification at Quartz Nanopipet Electrodes&amp;author=C. Wei&amp;author=A. J. Bard&amp;author=S. W. Feldberg&amp;volume=69&amp;publication_year=1997&amp;pages=4627-4633&amp;doi=10.1021/ac970551g&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Kubeil C.; Bund A.
+The Role of Nanopore
+Geometry for the Rectification of Ionic Currents. J. Phys. Chem. C
+2011, 115, 7866–7873. 10.1021/jp111377h.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jp111377h"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=The Role of Nanopore Geometry for the Rectification of Ionic Currents&amp;author=C. Kubeil&amp;author=A. Bund&amp;volume=115&amp;publication_year=2011&amp;pages=7866-7873&amp;doi=10.1021/jp111377h&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Siwy Z.
+Ion-Current
+Rectification in Nanopores and Nanotubes with Broken Symmetry. Adv. Funct. Mater.
+2006, 16, 735–746. 10.1002/adfm.200500471.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adfm.200500471"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Funct. Mater.&amp;title=Ion-Current Rectification in Nanopores and Nanotubes with Broken Symmetry&amp;author=Z. Siwy&amp;volume=16&amp;publication_year=2006&amp;pages=735-746&amp;doi=10.1002/adfm.200500471&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Powell M. R.; Cleary L.; Davenport M.; Shea K. J.; Siwy Z. S.
+Electric-Field-Induced
+Wetting and Dewetting in Single Hydrophobic Nanopores. Nat. Nanotechnol.
+2011, 6, 798–802. 10.1038/nnano.2011.189.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2011.189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22036811"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Electric-Field-Induced Wetting and Dewetting in Single Hydrophobic Nanopores&amp;author=M. R. Powell&amp;author=L. Cleary&amp;author=M. Davenport&amp;author=K. J. Shea&amp;author=Z. S. Siwy&amp;volume=6&amp;publication_year=2011&amp;pages=798-802&amp;pmid=22036811&amp;doi=10.1038/nnano.2011.189&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Nakatsuka N.; Yang K.-A.; Abendroth J. M.; Cheung K. M.; Xu X.; Yang H.; Zhao C.; Zhu B.; Rim Y. S.; Yang Y.; Weiss P. S.; Stojanović M. N.; Andrews A. M.
+Aptamer–Field-Effect Transistors Overcome Debye
+Length Limitations for Small-Molecule Sensing. Science
+2018, 362, 319–324. 10.1126/science.aao6750.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.aao6750"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6663484"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30190311"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Aptamer–Field-Effect Transistors Overcome Debye Length Limitations for Small-Molecule Sensing&amp;author=N. Nakatsuka&amp;author=K.-A. Yang&amp;author=J. M. Abendroth&amp;author=K. M. Cheung&amp;author=X. Xu&amp;volume=362&amp;publication_year=2018&amp;pages=319-324&amp;pmid=30190311&amp;doi=10.1126/science.aao6750&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Freedman K. J.; Otto L. M.; Ivanov A. P.; Barik A.; Oh S.-H.; Edel J. B.
+Nanopore Sensing at Ultra-Low Concentrations Using
+Single-Molecule Dielectrophoretic Trapping. Nat. Commun.
+2016, 7, 10217. 10.1038/ncomms10217.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms10217"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4729827"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26732171"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Nanopore Sensing at Ultra-Low Concentrations Using Single-Molecule Dielectrophoretic Trapping&amp;author=K. J. Freedman&amp;author=L. M. Otto&amp;author=A. P. Ivanov&amp;author=A. Barik&amp;author=S.-H. Oh&amp;volume=7&amp;publication_year=2016&amp;pages=10217&amp;pmid=26732171&amp;doi=10.1038/ncomms10217&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Chau C. C.; Radford S. E.; Hewitt E. W.; Actis P.
+Macromolecular Crowding
+Enhances the Detection of DNA and Proteins by a Solid-State Nanopore. Nano Lett.
+2020, 20, 5553–5561. 10.1021/acs.nanolett.0c02246.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.0c02246"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7357865"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32559088"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Macromolecular Crowding Enhances the Detection of DNA and Proteins by a Solid-State Nanopore&amp;author=C. C. Chau&amp;author=S. E. Radford&amp;author=E. W. Hewitt&amp;author=P. Actis&amp;volume=20&amp;publication_year=2020&amp;pages=5553-5561&amp;pmid=32559088&amp;doi=10.1021/acs.nanolett.0c02246&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Chau C.; Marcuccio F.; Soulias D.; Edwards M. A.; Tuplin A.; Radford S. E.; Hewitt E.; Actis P.
+Probing RNA
+Conformations
+Using a Polymer–Electrolyte Solid-State Nanopore. ACS Nano
+2022, 16, 20075. 10.1021/acsnano.2c08312.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.2c08312"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9798860"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36279181"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Probing RNA Conformations Using a Polymer–Electrolyte Solid-State Nanopore&amp;author=C. Chau&amp;author=F. Marcuccio&amp;author=D. Soulias&amp;author=M. A. Edwards&amp;author=A. Tuplin&amp;volume=16&amp;publication_year=2022&amp;pages=20075&amp;pmid=36279181&amp;doi=10.1021/acsnano.2c08312&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Piggott M. A.; Marshall E. F.; Thomas N.; Lloyd S.; Court J. A.; Jaros E.; Burn D.; Johnson M.; Perry R. H.; McKeith I. G.; Ballard C.; Perry E. K.
+Striatal Dopaminergic
+Markers in Dementia with Lewy Bodies, Alzheimer’s and Parkinson’s
+Diseases: Rostrocaudal Distribution. Brain
+1999, 122, 1449–1468. 10.1093/brain/122.8.1449.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1093/brain/122.8.1449"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10430831"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Brain&amp;title=Striatal Dopaminergic Markers in Dementia with Lewy Bodies, Alzheimer’s and Parkinson’s Diseases: Rostrocaudal Distribution&amp;author=M. A. Piggott&amp;author=E. F. Marshall&amp;author=N. Thomas&amp;author=S. Lloyd&amp;author=J. A. Court&amp;volume=122&amp;publication_year=1999&amp;pages=1449-1468&amp;pmid=10430831&amp;doi=10.1093/brain/122.8.1449&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Frutiger A.; Tanno A.; Hwu S.; Tiefenauer R. F.; Vörös J.; Nakatsuka N.
+Nonspecific
+Binding—Fundamental
+Concepts and Consequences for Biosensing Applications. Chem. Rev.
+2021, 121, 8095–8160. 10.1021/acs.chemrev.1c00044.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.chemrev.1c00044"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34105942"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Rev.&amp;title=Nonspecific Binding—Fundamental Concepts and Consequences for Biosensing Applications&amp;author=A. Frutiger&amp;author=A. Tanno&amp;author=S. Hwu&amp;author=R. F. Tiefenauer&amp;author=J. Vörös&amp;volume=121&amp;publication_year=2021&amp;pages=8095-8160&amp;pmid=34105942&amp;doi=10.1021/acs.chemrev.1c00044&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Liu X.; Liu J.
+Biosensors and Sensors for Dopamine Detection. View
+2021, 2, 20200102. 10.1002/VIW.20200102.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/VIW.20200102"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=View&amp;title=Biosensors and Sensors for Dopamine Detection&amp;author=X. Liu&amp;author=J. Liu&amp;volume=2&amp;publication_year=2021&amp;pages=20200102&amp;doi=10.1002/VIW.20200102&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Parsons L.; Justice J. Jr
+Extracellular Concentration and In
+Vivo Recovery of Dopamine in the Nucleus Accumbens Using Microdialysis. J. Neurochem.
+1992, 58, 212–218. 10.1111/j.1471-4159.1992.tb09298.x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1471-4159.1992.tb09298.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="1727431"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Neurochem.&amp;title=Extracellular Concentration and In Vivo Recovery of Dopamine in the Nucleus Accumbens Using Microdialysis&amp;author=L. Parsons&amp;author=J. Justice&amp;volume=58&amp;publication_year=1992&amp;pages=212-218&amp;pmid=1727431&amp;doi=10.1111/j.1471-4159.1992.tb09298.x&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Venton B. J.; Seipel A. T.; Phillips P. E.; Wetsel W. C.; Gitler D.; Greengard P.; Augustine G. J.; Wightman R. M.
+Cocaine Increases
+Dopamine Release by Mobilization of a Synapsin-Dependent Reserve Pool. J. Neurosci.
+2006, 26, 3206–3209. 10.1523/JNEUROSCI.4901-04.2006.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1523/JNEUROSCI.4901-04.2006"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6674099"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16554471"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Neurosci.&amp;title=Cocaine Increases Dopamine Release by Mobilization of a Synapsin-Dependent Reserve Pool&amp;author=B. J. Venton&amp;author=A. T. Seipel&amp;author=P. E. Phillips&amp;author=W. C. Wetsel&amp;author=D. Gitler&amp;volume=26&amp;publication_year=2006&amp;pages=3206-3209&amp;pmid=16554471&amp;doi=10.1523/JNEUROSCI.4901-04.2006&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Vreeland R. F.; Atcherley C. W.; Russell W. S.; Xie J. Y.; Lu D.; Laude N. D.; Porreca F.; Heien M. L.
+Biocompatible PEDOT:
+Nafion Composite Electrode Coatings for Selective Detection of Neurotransmitters
+In ivo. Anal. Chem.
+2015, 87, 2600–2607. 10.1021/ac502165f.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ac502165f"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4902006"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25692657"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Biocompatible PEDOT: Nafion Composite Electrode Coatings for Selective Detection of Neurotransmitters In ivo&amp;author=R. F. Vreeland&amp;author=C. W. Atcherley&amp;author=W. S. Russell&amp;author=J. Y. Xie&amp;author=D. Lu&amp;volume=87&amp;publication_year=2015&amp;pages=2600-2607&amp;pmid=25692657&amp;doi=10.1021/ac502165f&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Wishart D. S.; Guo A.; Oler E.; Wang F.; Anjum A.; Peters H.; Dizon R.; Sayeeda Z.; Tian S.; Lee B. L.; et al. HMDB
+5.0: The Human Metabolome Database for 2022. Nucleic Acids Res.
+2022, 50, D622–D631. 10.1093/nar/gkab1062.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1093/nar/gkab1062"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8728138"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34986597"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nucleic Acids Res.&amp;title=HMDB 5.0: The Human Metabolome Database for 2022&amp;author=D. S. Wishart&amp;author=A. Guo&amp;author=E. Oler&amp;author=F. Wang&amp;author=A. Anjum&amp;volume=50&amp;publication_year=2022&amp;pages=D622-D631&amp;pmid=34986597&amp;doi=10.1093/nar/gkab1062&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Peaston R. T.; Weinkove C.
+Measurement of Catecholamines and their Metabolites. Ann. Clin Biochem
+2004, 41, 17–38. 10.1258/000456304322664663.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1258/000456304322664663"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14713382"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Ann. Clin Biochem&amp;title=Measurement of Catecholamines and their Metabolites&amp;author=R. T. Peaston&amp;author=C. Weinkove&amp;volume=41&amp;publication_year=2004&amp;pages=17-38&amp;pmid=14713382&amp;doi=10.1258/000456304322664663&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Hashizume K.; Yamatodani A.; Ogihara T.
+Free and Total Dopamine
+in Human
+Plasma: Effects of Posture, Age and some Pathophysiological Conditions. Hypertens. Res.
+1995, 18, S205–S207. 10.1291/hypres.18.SupplementI_S205.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1291/hypres.18.SupplementI_S205"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8529064"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Hypertens. Res.&amp;title=Free and Total Dopamine in Human Plasma: Effects of Posture, Age and some Pathophysiological Conditions&amp;author=K. Hashizume&amp;author=A. Yamatodani&amp;author=T. Ogihara&amp;volume=18&amp;publication_year=1995&amp;pages=S205-S207&amp;pmid=8529064&amp;doi=10.1291/hypres.18.SupplementI_S205&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Porchetta A.; Vallée-Bélisle A.; Plaxco K. W.; Ricci F.
+Using Distal-Site
+Mutations and Allosteric Inhibition to Tune, Extend, and Narrow the
+Useful Dynamic Range of Aptamer-Based Sensors. J. Am. Chem. Soc.
+2012, 134, 20601–20604. 10.1021/ja310585e.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ja310585e"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3866043"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23215257"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Using Distal-Site Mutations and Allosteric Inhibition to Tune, Extend, and Narrow the Useful Dynamic Range of Aptamer-Based Sensors&amp;author=A. Porchetta&amp;author=A. Vallée-Bélisle&amp;author=K. W. Plaxco&amp;author=F. Ricci&amp;volume=134&amp;publication_year=2012&amp;pages=20601-20604&amp;pmid=23215257&amp;doi=10.1021/ja310585e&amp;"/></mixed-citation></ref><ref id="ref51"><mixed-citation id="cit51"><named-content content-type="citation-string">Wilson B. D.; Hariri A. A.; Thompson I. A.; Eisenstein M.; Soh H. T.
+Independent Control of the Thermodynamic and Kinetic
+Properties of Aptamer Switches. Nat. Commun.
+2019, 10, 5079. 10.1038/s41467-019-13137-x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-019-13137-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6838323"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31699984"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Independent Control of the Thermodynamic and Kinetic Properties of Aptamer Switches&amp;author=B. D. Wilson&amp;author=A. A. Hariri&amp;author=I. A. Thompson&amp;author=M. Eisenstein&amp;author=H. T. Soh&amp;volume=10&amp;publication_year=2019&amp;pages=5079&amp;pmid=31699984&amp;doi=10.1038/s41467-019-13137-x&amp;"/></mixed-citation></ref><ref id="ref52"><mixed-citation id="cit52"><named-content content-type="citation-string">Tan Z.; Feagin T. A.; Heemstra J. M.
+Temporal
+Control of Aptamer Biosensors
+Using Covalent Self-Caging to Shift Equilibrium. J. Am. Chem. Soc.
+2016, 138, 6328–6331. 10.1021/jacs.6b00934.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jacs.6b00934"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27159220"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Temporal Control of Aptamer Biosensors Using Covalent Self-Caging to Shift Equilibrium&amp;author=Z. Tan&amp;author=T. A. Feagin&amp;author=J. M. Heemstra&amp;volume=138&amp;publication_year=2016&amp;pages=6328-6331&amp;pmid=27159220&amp;doi=10.1021/jacs.6b00934&amp;"/></mixed-citation></ref><ref id="ref53"><mixed-citation id="cit53"><named-content content-type="citation-string">Nakatsuka N.; Heard K. J.; Faillétaz A.; Momotenko D.; Vörös J.; Gage F. H.; Vadodaria K. C.
+Sensing
+Serotonin Secreted from Human Serotonergic Neurons Using Aptamer-Modified
+Nanopipettes. Mol. Psychiatry
+2021, 26, 2753–2763. 10.1038/s41380-021-01066-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41380-021-01066-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9997689"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33767349"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Psychiatry&amp;title=Sensing Serotonin Secreted from Human Serotonergic Neurons Using Aptamer-Modified Nanopipettes&amp;author=N. Nakatsuka&amp;author=K. J. Heard&amp;author=A. Faillétaz&amp;author=D. Momotenko&amp;author=J. Vörös&amp;volume=26&amp;publication_year=2021&amp;pages=2753-2763&amp;pmid=33767349&amp;doi=10.1038/s41380-021-01066-5&amp;"/></mixed-citation></ref><ref id="ref54"><mixed-citation id="cit54"><named-content content-type="citation-string">Wang Y.; Wang D.; Mirkin M. V.
+Resistive-Pulse
+and Rectification
+Sensing with Glass and Carbon Nanopipettes. Proc. Math. Phys. Eng. Sci.
+2017, 473, 20160931. 10.1098/rspa.2016.0931.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1098/rspa.2016.0931"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5378252"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28413354"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Math. Phys. Eng. Sci.&amp;title=Resistive-Pulse and Rectification Sensing with Glass and Carbon Nanopipettes&amp;author=Y. Wang&amp;author=D. Wang&amp;author=M. V. Mirkin&amp;volume=473&amp;publication_year=2017&amp;pages=20160931&amp;pmid=28413354&amp;doi=10.1098/rspa.2016.0931&amp;"/></mixed-citation></ref><ref id="ref55"><mixed-citation id="cit55"><named-content content-type="citation-string">Osypova A.; Thakar D.; Dejeu J.; Bonnet H.; Van der
+Heyden A.; Dubacheva G. V.; Richter R. P.; Defrancq E.; Spinelli N.; Coche-Guérente L.; Labbé P.
+Sensor Based
+on Aptamer Folding to Detect Low-Molecular Weight Analytes. Anal. Chem.
+2015, 87, 7566–7574. 10.1021/acs.analchem.5b01736.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.5b01736"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26122480"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Sensor Based on Aptamer Folding to Detect Low-Molecular Weight Analytes&amp;author=A. Osypova&amp;author=D. Thakar&amp;author=J. Dejeu&amp;author=H. Bonnet&amp;author=A. Van der Heyden&amp;volume=87&amp;publication_year=2015&amp;pages=7566-7574&amp;pmid=26122480&amp;doi=10.1021/acs.analchem.5b01736&amp;"/></mixed-citation></ref><ref id="ref56"><mixed-citation id="cit56"><named-content content-type="citation-string">Sauerbrey G.
+Verwendung
+von Schwingquarzen zur Wägung dünner Schichten und zur
+Mikrowägung. Z. Physik
+1959, 155, 206–222. 10.1007/BF01337937.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/BF01337937"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Z. Physik&amp;title=Verwendung von Schwingquarzen zur Wägung dünner Schichten und zur Mikrowägung&amp;author=G. Sauerbrey&amp;volume=155&amp;publication_year=1959&amp;pages=206-222&amp;doi=10.1007/BF01337937&amp;"/></mixed-citation></ref><ref id="ref57"><mixed-citation id="cit57"><named-content content-type="citation-string">Vogt B. D.; Soles C. L.; Lee H.-J.; Lin E. K.; Wu W.-l.
+Moisture
+Absorption and Absorption Kinetics in Polyelectrolyte Films: Influence
+of Film Thickness. Langmuir
+2004, 20, 1453–1458. 10.1021/la035239i.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/la035239i"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15803734"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Langmuir&amp;title=Moisture Absorption and Absorption Kinetics in Polyelectrolyte Films: Influence of Film Thickness&amp;author=B. D. Vogt&amp;author=C. L. Soles&amp;author=H.-J. Lee&amp;author=E. K. Lin&amp;author=W.-l. Wu&amp;volume=20&amp;publication_year=2004&amp;pages=1453-1458&amp;pmid=15803734&amp;doi=10.1021/la035239i&amp;"/></mixed-citation></ref><ref id="ref58"><mixed-citation id="cit58"><named-content content-type="citation-string">Kesselheim S.; Müller W.; Holm C.
+Origin of Current Blockades in Nanopore
+Translocation Experiments. Phys. Rev. Lett.
+2014, 112, 018101. 10.1103/PhysRevLett.112.018101.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/PhysRevLett.112.018101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24483933"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. Lett.&amp;title=Origin of Current Blockades in Nanopore Translocation Experiments&amp;author=S. Kesselheim&amp;author=W. Müller&amp;author=C. Holm&amp;volume=112&amp;publication_year=2014&amp;pages=018101&amp;pmid=24483933&amp;doi=10.1103/PhysRevLett.112.018101&amp;"/></mixed-citation></ref><ref id="ref59"><mixed-citation id="cit59"><named-content content-type="citation-string">Poggioli A. R.; Siria A.; Bocquet L.
+Beyond the
+Tradeoff: Dynamic Selectivity
+in Ionic Transport and Current Rectification. J. Phys. Chem. B
+2019, 123, 1171–1185. 10.1021/acs.jpcb.8b11202.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcb.8b11202"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30628453"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. B&amp;title=Beyond the Tradeoff: Dynamic Selectivity in Ionic Transport and Current Rectification&amp;author=A. R. Poggioli&amp;author=A. Siria&amp;author=L. Bocquet&amp;volume=123&amp;publication_year=2019&amp;pages=1171-1185&amp;pmid=30628453&amp;doi=10.1021/acs.jpcb.8b11202&amp;"/></mixed-citation></ref><ref id="ref60"><mixed-citation id="cit60"><named-content content-type="citation-string">Wang V.; Ermann N.; Keyser U. F.
+Current Enhancement
+in Solid-State
+Nanopores Depends on Three-Dimensional DNA Structure. Nano Lett.
+2019, 19, 5661–5666. 10.1021/acs.nanolett.9b02219.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.9b02219"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31313927"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Current Enhancement in Solid-State Nanopores Depends on Three-Dimensional DNA Structure&amp;author=V. Wang&amp;author=N. Ermann&amp;author=U. F. Keyser&amp;volume=19&amp;publication_year=2019&amp;pages=5661-5666&amp;pmid=31313927&amp;doi=10.1021/acs.nanolett.9b02219&amp;"/></mixed-citation></ref><ref id="ref61"><mixed-citation id="cit61"><named-content content-type="citation-string">Du X.; Li L.; Behboodi-Sadabad F.; Welle A.; Li J.; Heissler S.; Zhang H.; Plumeré N.; Levkin P. A.
+Bio-Inspired Strategy for Controlled Dopamine Polymerization
+in Basic Solutions. Polym. Chem.
+2017, 8, 2145–2151. 10.1039/C7PY00051K.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C7PY00051K"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Polym. Chem.&amp;title=Bio-Inspired Strategy for Controlled Dopamine Polymerization in Basic Solutions&amp;author=X. Du&amp;author=L. Li&amp;author=F. Behboodi-Sadabad&amp;author=A. Welle&amp;author=J. Li&amp;volume=8&amp;publication_year=2017&amp;pages=2145-2151&amp;doi=10.1039/C7PY00051K&amp;"/></mixed-citation></ref><ref id="ref62"><mixed-citation id="cit62"><named-content content-type="citation-string">Bagga V.; Dunnett S. B.; Fricker-Gates R. A.
+Ascorbic
+Acid Increases the Number
+of Dopamine Neurons In Vitro and in Transplants to the 6-OHDA-Lesioned
+Rat Brain. Cell Transplant
+2008, 17, 763–773. 10.3727/096368908786516774.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3727/096368908786516774"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19044203"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Transplant&amp;title=Ascorbic Acid Increases the Number of Dopamine Neurons In Vitro and in Transplants to the 6-OHDA-Lesioned Rat Brain&amp;author=V. Bagga&amp;author=S. B. Dunnett&amp;author=R. A. Fricker-Gates&amp;volume=17&amp;publication_year=2008&amp;pages=763-773&amp;pmid=19044203&amp;doi=10.3727/096368908786516774&amp;"/></mixed-citation></ref><ref id="ref63"><mixed-citation id="cit63"><named-content content-type="citation-string">Chau C.; Marcuccio F.; Soulias D.; Edwards M. A.; Tuplin A.; Radford S. E.; Hewitt E.; Actis P.
+Probing RNA Conformations
+Using a Polymer–Electrolyte Solid-State Nanopore. ACS Nano
+2022, 16, 20075. 10.1021/acsnano.2c08312.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.2c08312"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9798860"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36279181"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Probing RNA Conformations Using a Polymer–Electrolyte Solid-State Nanopore&amp;author=C. Chau&amp;author=F. Marcuccio&amp;author=D. Soulias&amp;author=M. A. Edwards&amp;author=A. Tuplin&amp;volume=16&amp;publication_year=2022&amp;pages=20075&amp;pmid=36279181&amp;doi=10.1021/acsnano.2c08312&amp;"/></mixed-citation></ref><ref id="ref64"><mixed-citation id="cit64"><named-content content-type="citation-string">Ren R.; Sun M.; Goel P.; Cai S.; Kotov N. A.; Kuang H.; Xu C.; Ivanov A. P.; Edel J. B.
+Single-Molecule Binding Assay Using
+Nanopores and Dimeric NP Conjugates. Adv. Mater.
+2021, 33, 2103067. 10.1002/adma.202103067.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adma.202103067"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11469134"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34323323"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Mater.&amp;title=Single-Molecule Binding Assay Using Nanopores and Dimeric NP Conjugates&amp;author=R. Ren&amp;author=M. Sun&amp;author=P. Goel&amp;author=S. Cai&amp;author=N. A. Kotov&amp;volume=33&amp;publication_year=2021&amp;pages=2103067&amp;pmid=34323323&amp;doi=10.1002/adma.202103067&amp;"/></mixed-citation></ref><ref id="ref65"><mixed-citation id="cit65"><named-content content-type="citation-string">Alawami M. F.; Bošković F.; Zhu J.; Chen K.; Sandler S. E.; Keyser U. F.
+Lifetime of Glass
+Nanopores in a
+PDMS Chip for Single-Molecule Sensing. iScience
+2022, 25, 104191. 10.1016/j.isci.2022.104191.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.isci.2022.104191"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9036133"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35479403"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=iScience&amp;title=Lifetime of Glass Nanopores in a PDMS Chip for Single-Molecule Sensing&amp;author=M. F. Alawami&amp;author=F. Bošković&amp;author=J. Zhu&amp;author=K. Chen&amp;author=S. E. Sandler&amp;volume=25&amp;publication_year=2022&amp;pages=104191&amp;pmid=35479403&amp;doi=10.1016/j.isci.2022.104191&amp;"/></mixed-citation></ref><ref id="ref66"><mixed-citation id="cit66"><named-content content-type="citation-string">Flores S. C.; Sherman M.; Bruns C. M.; Eastman P.; Altman R. B.
+Fast Flexible
+Modeling of RNA Structure Using Internal Coordinates. IEEE/ACM Trans. Comput. Biol. Bioinform.
+2011, 8, 1247–1257. 10.1109/TCBB.2010.104.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1109/TCBB.2010.104"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4428339"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21778523"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=IEEE/ACM Trans. Comput. Biol. Bioinform.&amp;title=Fast Flexible Modeling of RNA Structure Using Internal Coordinates&amp;author=S. C. Flores&amp;author=M. Sherman&amp;author=C. M. Bruns&amp;author=P. Eastman&amp;author=R. B. Altman&amp;volume=8&amp;publication_year=2011&amp;pages=1247-1257&amp;pmid=21778523&amp;doi=10.1109/TCBB.2010.104&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nn3c05377_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 45bc/10569099/401be910f02e/nn3c05377_si_001.pdf?><?cloudpmc-bucket app?><?size 2617222?><caption><p>nn3c05377_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

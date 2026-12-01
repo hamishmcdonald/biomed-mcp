@@ -11,5 +11,3 @@ quality_reasons: "stub_or_too_short"
 ---
 
 # The Nervous Mechanism of Plants
-
-

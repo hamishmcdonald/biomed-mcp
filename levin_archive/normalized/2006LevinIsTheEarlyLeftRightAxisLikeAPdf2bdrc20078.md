@@ -1,16 +1,16 @@
 ---
-title: "Is the Early Left-Right Axis like a Plant, a Kidney, or a Neuron? The Integration of Physiological Signals in Left-Right Asymmetry , Birth Defects Research (Part C) , 78(3): 191-223"
+title: "Is the early left‐right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry"
 year: "2006"
 doi: "10.1002/bdrc.20078"
 source_format: "pdf"
-source_path: "levin_archive\papers\2006LevinIsTheEarlyLeftRightAxisLikeA.pdf"
+source_path: "levin_archive/papers/2006LevinIsTheEarlyLeftRightAxisLikeA.pdf"
 pages: 33
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Is the Early Left-Right Axis like a Plant, a Kidney, or a Neuron? The Integration of Physiological Signals in Left-Right Asymmetry , Birth Defects Research (Part C) , 78(3): 191-223
+# Is the early left‐right axis like a plant, a kidney, or a neuron? The integration of physiological signals in embryonic asymmetry
 
 Is the Early Left-Right Axis like a Plant, a Kidney, or a Neuron? The Integration of Physiological Signals in Embryonic Asymmetry Michael Levin* Embryonic morphogenesis occurs along three orthogonal axes. While the patterning of the anterior-posterior and dorsal-ventral axes has been increasingly well-characterized, the left-right (LR) axis has only relatively recently begun to be understood at the molecular level. The mechanisms that ensure invariant LR asymmetry of the heart, viscera, and brain involve fundamental aspects of cell biology, biophysics, and evolutionary biology, and are important not only for basic science but also for the biomedicine of a wide range of birth defects and human genetic syndromes. The LR axis links biomolecular chirality to embryonic development and ultimately to behavior and cognition, revealing feedback loops and conserved functional modules occurring as widely as plants and mammals. This review focuses on the unique and fascinating physiological aspects of LR patterning in a number of vertebrate and invertebrate species, discusses several profound mechanistic analogies between biological regulation in diverse systems (specifically proposing a nonciliary parallel between kidney cells and the LR axis based on subcellular regulation of ion transporter targeting), highlights the possible importance of early, highly-conserved intracellular events that are magnified to embryo-wide scales, and lays out the most important open questions about the function, evolutionary origin, and conservation of mechanisms underlying embryonic asymmetry. Birth Defects Research (Part C) 78:191–223, 2006. V C 2006 Wiley-Liss, Inc. Key words: embryogenesis; left-right asymmetry; physiology; modeling
 ## Introduction

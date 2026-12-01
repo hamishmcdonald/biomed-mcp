@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-title-group><journal-title>ACS Omega</journal-title><abbrev-journal-title>ACS Omega</abbrev-journal-title></journal-title-group><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6217649</article-id><article-id pub-id-type="pmcaid">6217649</article-id><article-id pub-id-type="pmcaiid">6646583</article-id><article-id pub-id-type="pmid">30411043</article-id><article-id pub-id-type="doi">10.1021/acsomega.8b01514</article-id><title-group><article-title>Intercellular Connectivity and Multicellular Bioelectric
+Oscillations in Nonexcitable Cells: A Biophysical Model</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Cervera</surname><given-names initials="J">Javier</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Meseguer</surname><given-names initials="S">Salvador</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Mafe</surname><given-names initials="S">Salvador</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Departamento
+de Termodinàmica, Facultat de Física,
+Universitat de València, E-46100 Burjassot, Spain</aff><aff id="aff2"><label>‡</label>Laboratory
+of RNA Modification and Mitochondrial Diseases, Centro de Investigación Príncipe Felipe, 46012 Valencia, Spain</aff><author-notes><fn id="cor1"><label>*</label><p>E-mail: <email>Javier.Cervera@uv.es</email>. Phone: +34-96-3543926 (J.C.).</p></fn></author-notes><pub-date><day>19</day><month>10</month><year>2018</year></pub-date><volume>3</volume><issue>10</issue><fpage>13567</fpage><page-range>13567–13575</page-range><pub-history><event event-type="pmc-release"><date><day>6</day><month>11</month><year>2018</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2018 American Chemical Society</copyright-statement><license><license-p>This is an open access article published under an ACS AuthorChoice <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/page/policy/authorchoice_termsofuse.html" ext-link-type="uri">License</ext-link>, which permits copying and redistribution of the article or any adaptations for non-commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao8b01514.pdf" content-type="pmc-pdf"><?cloudpmc-path 5dbb/6646583/d3d83db3ff6c/ao8b01514.pdf?><?cloudpmc-bucket app?><?size 1620666?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="ao-2018-015143_0006.jpg"><?cloudpmc-path blobs/5dbb/6646583/ab9ae78d5a73/ao-2018-015143_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 562?><?original-width 788?><?scaled-height 562?><?scaled-width 788?></graphic><p>Bioelectricity
+is emerging as a crucial mechanism for signal transmission
+and processing from the single-cell level to multicellular domains.
+We explore theoretically the oscillatory dynamics that result from
+the coupling between the genetic and bioelectric descriptions of nonexcitable
+cells in multicellular ensembles, connecting the genetic prepatterns
+defined over the ensemble with the resulting spatio-temporal map of
+cell potentials. These prepatterns assume the existence of a small
+patch in the ensemble with locally low values of the genetic rate
+constants that produce a specific ion channel protein whose conductance
+promotes the cell-polarized state (<italic>inward-rectifying</italic> channel). In this way, the short-range interactions of the cells
+within the patch favor the depolarized membrane potential state, whereas
+the long-range interaction of the patch with the rest of the ensemble
+promotes the polarized state. The coupling between the local and long-range
+bioelectric signals allows a binary control of the patch membrane
+potentials, and alternating cell polarization and depolarization states
+can be maintained for optimal windows of the number of cells and the
+intercellular connectivity in the patch. The oscillatory phenomena
+emerge when the feedback between the single-cell bioelectric and genetic
+dynamics is coupled at the multicellular level. In this way, the intercellular
+connectivity acts as a regulatory mechanism for the bioelectrical
+oscillations. The simulation results are qualitatively discussed in
+the context of recent experimental studies.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2018 Jul 2; Accepted 2018 Oct 8; Collection date 2018 Oct 31.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>The
+spatio-temporal coordination of biological processes requires
+signal transmission and processing across a wide range of scales from
+the single-cell to the multicellular level. In the case of ensembles
+of non-neural cells, simple diffusion alone does not allow a rapid
+and efficient propagation of signals without significant distortion,
+and bioelectricity is emerging as a complementary mechanism because
+of some essential characteristics:<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref8" ref-type="bibr">8</xref></sup> (i) bioelectrical signals can act in concert with biochemical and
+biomechanical signals to orchestrate large-scale outcomes; (ii) electrical
+potential and current are especially suited for information processing
+because they can modulate the single-cell state via the membrane ion
+channels and the multicellular connectivity via the intercellular
+gap junctions; and (iii) using modern experimental techniques, it
+is currently possible to associate <italic>bioelectrical</italic> magnitudes
+such as cell membrane potentials <italic>V</italic> with <italic>molecular
+biology</italic> components such as the specific ion channel proteins
+that regulate <italic>V</italic>. Remarkably, the above experimental
+facts are common not only to networks of excitable cells in the brain
+but also to nonexcitable cellular ensembles in tissues.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref></sup></p><p>Signaling ions and charged molecules such as calcium and serotonin
+can influence transcriptional, translational, and post-translational
+processes. Therefore, genetic and bioelectric networks should be interrelated
+because the local concentrations of these signaling ions and molecules
+over multicellular ensembles depend on the spatio-temporal map of
+cell electric potentials.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref></sup> Increasing experimental evidence
+shows a complex feedback between multicellular bioelectrical states
+and gene expression patterns in embryogenesis, regeneration, and tumorigenesis.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref3" ref-type="bibr">3</xref>−<xref rid="ref8" ref-type="bibr">8</xref></sup> Hence, a better understanding of bioelectrical magnitudes should
+allow complementing the currently dominant <italic>bottom-up</italic> molecular approaches with <italic>top-down</italic> descriptions
+based on macroscopic concepts that may be useful for tissue engineering
+and regenerative medicine.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref3" ref-type="bibr">3</xref>−<xref rid="ref5" ref-type="bibr">5</xref>,<xref rid="ref8" ref-type="bibr">8</xref>,<xref rid="ref9" ref-type="bibr">9</xref></sup></p><p>Experimentally, the dynamic monitoring and spatio-temporal control
+of bioelectrical states described by cell potentials could be based
+on electrical double-layer-gated field-effect transistor biosensors,<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> the binding of nanoparticles to the cell membrane,<sup><xref rid="ref11" ref-type="bibr">11</xref>,<xref rid="ref12" ref-type="bibr">12</xref></sup> the external application of electric fields<sup><xref rid="ref5" ref-type="bibr">5</xref></sup> and voltage pulses,<sup><xref rid="ref13" ref-type="bibr">13</xref></sup> and the induction
+of polarized/depolarized cell states by means of pharmacological,
+optogenetic, and molecular genetic techniques including the local
+injection of mRNAs that encode specific ion channels.<sup><xref rid="ref14" ref-type="bibr">14</xref>−<xref rid="ref16" ref-type="bibr">16</xref></sup> Theoretically, the biophysical description of the above processes
+requires <italic>new conceptual schemes</italic>(<xref rid="ref17" ref-type="bibr">17</xref>−<xref rid="ref19" ref-type="bibr">19</xref>) that incorporate
+not only the single-cell characteristics but also the intercellular
+connectivity because the control of large-scale multicellular ensembles
+can constitute a convenient alternative to acting on individual cells.</p><p>The question of how biological systems process information constitutes
+one of the current problems in modern biophysical chemistry. It has
+been shown that multicellular aggregates of nonexcitable cells can
+store bioelectrical memories in the form of spatio-temporal patterns
+that encode information for specific biological outcomes.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> In particular, Levin and co-workers
+have emphasized that these patterns act as a <italic>software</italic> that allows the communication among cells using both biochemical
+and bioelectrical signals.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref14" ref-type="bibr">14</xref>,<xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> In a similar way, synaptic transmission in excitable cells also
+involves chemical and electrical signals, and these two forms of neuronal
+communication are crucial for brain development and function.<sup><xref rid="ref20" ref-type="bibr">20</xref></sup></p><p>Following an admittedly simplistic but
+vivid analogy,<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> the
+genome would encode the <italic>hardware</italic>—for example,
+the ion channel proteins that
+regulate cell membrane potentials and intercellular connectivity—but
+a better knowledge of the <italic>software</italic>—for example,
+the spatio-temporal maps of cell electric potentials and signaling
+molecules—might allow the control of biological outcomes at
+a different level than that of single-cell molecular genetics. Experimentally,
+this bioelectrical control has been studied in the regulation of cell
+proliferation and differentiation,<sup><xref rid="ref6" ref-type="bibr">6</xref></sup> the
+plasticity of predifferentiated mesenchymal stem cells,<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> and the differentiation of the mammalian lens.<sup><xref rid="ref5" ref-type="bibr">5</xref></sup> Interestingly, it has also been shown that the
+same body with the same genome can store different bioelectrical patterns
+acting as distinct memories for regeneration in flatworms,<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> which suggests the different roles of biological <italic>hardware</italic> and <italic>software</italic> in this model system.</p><p>Oscillatory phenomena are central to biology, and it has been demonstrated
+that information processing in non-neuronal cells and bacterial communities
+makes use of oscillatory biochemical and bioelectrical patterns. For
+instance, low-frequency current noise and membrane potential oscillations
+have been detected in glioma cells where specific K<sup>+</sup>- and
+Na<sup>+</sup>-ion channels coordinate electric responses throughout
+large cell populations.<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> Cell electric
+potentials and metabolic oscillations are closely connected in bacterial
+communities where the intercellular bioelectrical communication at
+the long-range level is also based on K<sup>+</sup>-ion channels and
+extracellular concentrations.<sup><xref rid="ref22" ref-type="bibr">22</xref></sup> In particular,
+two biofilm communities undergoing metabolic oscillations can be coupled
+through electrical signaling in order to synchronize their growth
+dynamics.<sup><xref rid="ref23" ref-type="bibr">23</xref></sup> Other experimental examples
+concern the gap junction-mediated electrical coupling characteristic
+of the electrical oscillations in the heart<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> and the metabolic oscillations in pancreatic islets.<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> Remarkably, oscillations between polarized and
+depolarized cell potentials can also be coupled with genetic pathways,
+as observed in the development of the two sides of an embryo.<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> In single-neuron models, bistability and oscillatory
+phenomena have been shown to arise from the coupling between voltage
+pulses and gene expression.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup></p><p>It
+is important to note the central role played by the ion channel
+proteins in the above experimental systems, although the specific
+function of a particular channel is often difficult to ascertain because
+of the complex nonlinear interactions between the different channels
+involved in each particular case. In the case of neurons, for instance,
+it has been experimentally demonstrated that a balance between outward
+and inward-rectifying channels is required for generating slow oscillatory
+activity.<sup><xref rid="ref28" ref-type="bibr">28</xref></sup> Recently, a synthetic excitable
+tissue composed of a small number of functional ion channels and pumps
+has been described.<sup><xref rid="ref29" ref-type="bibr">29</xref></sup> The system of optically
+reconfigurable bioelectric oscillators can perform information processing
+tasks via propagation of electrical waves based on cell potentials.<sup><xref rid="ref29" ref-type="bibr">29</xref></sup><italic>Could bioelectrical oscillations allow
+the coordination of spatially separated cells across long distances?</italic></p><p>We attempt to model the oscillations arising from the feedback
+between the genetic and bioelectric descriptions in a multicellular
+ensemble of coupled nonexcitable cells where the individual cell properties
+are regulated by ensemble-averaged magnitudes such as electric potentials.
+Because ion channels and membrane potentials are significant to organism
+morphology and tumor initiation,<sup><xref rid="ref6" ref-type="bibr">6</xref>−<xref rid="ref8" ref-type="bibr">8</xref>,<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref30" ref-type="bibr">30</xref>,<xref rid="ref31" ref-type="bibr">31</xref></sup> we focus on
+the transcription and translation rates of an ion channel protein
+that regulates the single-cell membrane potential.<sup><xref rid="ref32" ref-type="bibr">32</xref></sup> We assume that these rates can be spatially heterogeneous
+and study the bioelectrical consequences of this assumption. Our previous
+work concerns the theoretical description of the coupling between
+the bioelectrical and genetic descriptions<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> and the simulation of abnormal depolarization processes in model
+multicellular ensembles.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> In the latter
+case, a first attempt to establish the conditions needed for oscillations
+was made. However, we did not carry out a complete study of the optimal
+windows allowing oscillatory signals nor systematically simulated
+the effects of intercellular connectivity and protein transcription
+constants on bioelectrical patterning. We connect here the genetic
+spatial prepatterns with the resulting map of cell potentials, describe
+the long-range effect caused by the polarized membrane potentials
+of distant cells on locally depolarized cell potentials, show that
+oscillatory signals alternating polarized and depolarized cell potentials
+can be maintained for optimal windows of the intercellular connectivity,
+and suggest that remodeling this connectivity can act as a regulatory
+mechanism for the multicellular ensemble.</p></sec><sec id="sec2" disp-level="1"><title>Model Genetic and Bioelectric
+Networks</title><p>Biological systems show often a <italic>multilayer
+network</italic> structure; in the brain, individual neurons are coupled
+through
+gap junctions both via chemical synapses and via electrical synapses.<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> The collective patterns emerging from the dynamical
+processes that occur in multilayer networks are much richer than those
+corresponding to single-layer networks.<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> In our case, the intercellular coupling is regulated by the feedback
+between the <italic>genetic</italic> and the <italic>bioelectric layers</italic>.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref33" ref-type="bibr">33</xref></sup> On the basis of previous and emerging experimental
+data (see, e.g., refs<sup><xref rid="ref2" ref-type="bibr">2</xref>−<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref7" ref-type="bibr">7</xref></sup> and references therein), we assume that the central
+biological parameter connecting these layers is the transmembrane
+potential.<sup><xref rid="ref19" ref-type="bibr">19</xref></sup> This bioelectrical magnitude
+is defined as the electrical potential difference <italic>V</italic> &lt; 0 between the cell cytoplasm and the extracellular environment.
+Under conditions of zero total current, <italic>V</italic> is usually
+termed the resting membrane potential.<sup><xref rid="ref35" ref-type="bibr">35</xref></sup> The potential difference <italic>V</italic> is regulated by the
+extracellular and intracellular ionic concentrations together with
+the conductances of specific ion channels inserted in the cell membrane.<sup><xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref30" ref-type="bibr">30</xref>,<xref rid="ref36" ref-type="bibr">36</xref>−<xref rid="ref39" ref-type="bibr">39</xref></sup> This potential constitutes a
+significant readout of the cell bioelectrical state.<sup><xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref8" ref-type="bibr">8</xref>,<xref rid="ref30" ref-type="bibr">30</xref></sup> For instance, proliferating cancerous
+cells show that abnormally low values of |<italic>V</italic>| and
+high values of |<italic>V</italic>| are characteristic of differentiated
+cells,<sup><xref rid="ref6" ref-type="bibr">6</xref>,<xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref30" ref-type="bibr">30</xref></sup> though the
+particular role of |<italic>V</italic>| in tumorigenesis is still
+under discussion.<sup><xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref8" ref-type="bibr">8</xref></sup> It has been shown experimentally
+and theoretically that a simplistic but qualitatively useful description
+of <italic>V</italic> can be obtained using a minimal model with two
+voltage-gated channels <italic>pol</italic> and <italic>dep</italic>, one regulating the current around the polarized (<italic>pol</italic>) potential and the other regulating the current around the depolarized
+(<italic>dep</italic>) potential.<sup><xref rid="ref35" ref-type="bibr">35</xref>−<xref rid="ref38" ref-type="bibr">38</xref></sup></p><p>The kinetic equations that
+describe the intracellular mRNA (<italic>m</italic>) and protein (<italic>p</italic>) concentrations of one
+of the ion channels are coupled with the cell potential because the
+spatial distribution of the signaling ions and molecules that regulate
+the genetic transcriptional and translational networks depends on
+the local values of <italic>V</italic>.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref></sup> In this way, the role of a particular
+ion channel is sensitive to the other functional channels that may
+upregulate or downregulate its expression via the cell electrical
+activity. This feedback mechanism between different channels has been
+experimentally confirmed.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref40" ref-type="bibr">40</xref></sup> Note that, in addition to acting
+on ion channel expression, the cell potential <italic>V</italic> can
+also act post-translationally, for example, by driving the blocking
+of a particular channel with specific ions and molecules and by changing
+the conductance of voltage-gated channels.<sup><xref rid="ref32" ref-type="bibr">32</xref>,<xref rid="ref41" ref-type="bibr">41</xref>,<xref rid="ref42" ref-type="bibr">42</xref></sup></p><p>The model of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> has been described in detail previously<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> and assumes that the concentration <italic>p</italic> of the protein
+that forms the voltage-gated channel which is open around the polarized
+(<italic>pol</italic>) potential is influenced by the cell potential <italic>V</italic>. Molecular diffusion in the cell can be ignored as a first
+approximation because it is usually fast compared with genetic processes.<sup><xref rid="ref43" ref-type="bibr">43</xref></sup> The rate constants for mRNA transcription (<italic>r</italic><sub>m</sub><sup arrange="stack">o</sup>) and protein translation (<italic>r</italic><sub>p</sub>) and the
+respective degradation rate constants (<italic>d</italic><sub>m</sub> and <italic>d</italic><sub>p</sub>) may depend on multiple kinetic
+steps.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref27" ref-type="bibr">27</xref>,<xref rid="ref44" ref-type="bibr">44</xref>,<xref rid="ref45" ref-type="bibr">45</xref></sup> The cell potential-dependent concentration <italic>S</italic> of a specific signaling ion or molecule is assumed to
+influence the effective potential-dependent protein transcription
+rate <italic>r</italic><sub>m</sub>(<italic>V</italic>) (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, bottom).
+For the dependence of the channel conductance on the protein intracellular
+concentration <italic>p</italic>, we consider the Hill kinetics <italic>G</italic><sub>pol</sub> = <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup>[<italic>p</italic>/(<italic>p</italic><sub>0</sub> + <italic>p</italic>)], where <italic>p</italic><sub>0</sub> = 60 corresponds to <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup>/2 and <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup> is the maximum
+conductance (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, top). The cell potential <italic>V</italic> is regulated
+by the conductances <italic>G</italic><sub>pol</sub> and <italic>G</italic><sub>dep</sub>, with <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup>/<italic>G</italic><sub>dep</sub> = 1.5,
+together with the equilibrium potentials <italic>E</italic><sub>pol</sub> and <italic>E</italic><sub>dep</sub> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, top). The values <italic>E</italic><sub>pol</sub> = −60 mV and <italic>E</italic><sub>dep</sub> = 0 mV assumed here do not change with time provided that the intracellular
+and extracellular ionic concentrations are approximately constant.<sup><xref rid="ref46" ref-type="bibr">46</xref>,<xref rid="ref47" ref-type="bibr">47</xref></sup></p><fig id="fig1" position="float"><?disp-level 2?><label>Figure 1</label><caption><p>Genetic
+and bioelectrical feedback at the single-cell level is
+shown for the case of a channel protein (<italic>pol</italic>) whose
+transcription and translation kinetic equations are based on the central
+dogma (<italic>left</italic>, <italic>bottom</italic>) for the information
+flow from DNA to mRNA (transcription) to protein (translation). A
+specific mRNA of concentration <italic>m</italic> regulates the channel
+protein concentration <italic>p</italic>, where <italic>m</italic> and <italic>p</italic> are relative values that depend on the biochemical
+system considered.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> (Adapted from <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref> and <xref rid="fig2" ref-type="fig">2</xref> of ref (<xref rid="ref33" ref-type="bibr">33</xref>), published by the PCCP Owner Societies <italic>Royal Society of
+Chemistry</italic>.)</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="ao-2018-015143_0001.jpg"><?cloudpmc-path blobs/5dbb/6646583/b704c384bb5e/ao-2018-015143_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 540?><?original-width 1006?><?scaled-height 270?><?scaled-width 503?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2018-015143_0001.gif"><?cloudpmc-path blobs/5dbb/6646583/a909af8239cd/ao-2018-015143_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The interplay between the bioelectric and genetic descriptions
+is extended from the single-cell to the multicellular ensemble by
+the intercellular gap junctions of effective conductance <italic>G</italic><sub><italic>ij</italic></sub> coupling the cells <italic>i</italic> and <italic>j</italic> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right, bottom). Remarkably, the electrical synapses
+and the channels that join plant cells have some qualitative similarities
+to gap junctions concerning the transfer of intercellular information.
+In <italic>nonexcitable</italic> cells, which is the case studied
+here, these intercellular connections are found in a multitude of
+animal cells. Experimentally, <italic>G</italic><sub><italic>ij</italic></sub> is a bell-shaped function of the potential difference <italic>V</italic><sub><italic>j</italic></sub> – <italic>V</italic><sub><italic>i</italic></sub> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right, top), where <italic>G</italic><sup>o</sup> is the maximum conductance of the junction and the potential <italic>V</italic><sub>0</sub> = 18 mV gives the width of the experimental
+distribution of conductances.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref46" ref-type="bibr">46</xref>,<xref rid="ref48" ref-type="bibr">48</xref></sup> In this way, the cell potential <italic>V</italic><sub><italic>i</italic></sub> evolves with time <italic>t</italic> because of the single-cell
+currents <italic>I</italic><sub>pol,<italic>i</italic></sub> and <italic>I</italic><sub>dep,<italic>i</italic></sub> and the intercellular
+current regulated by <italic>G</italic><sub><italic>ij</italic></sub> and <italic>V</italic><sub><italic>j</italic></sub> – <italic>V</italic><sub><italic>i</italic></sub>. The sum over <italic>j</italic> ∈ nn considers only the nearest-neighbor (nn) cells around
+the central cell <italic>i</italic>.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup></p><p>As mentioned previously, the experimental basis of the model of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> is that the electric
+potential influences the local concentration <italic>S</italic> of
+a signaling ion (e.g., calcium) or molecule (e.g., serotonin) that
+regulates in turn the transcription rate constant <italic>r</italic>(<italic>V</italic>) of the channel (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, bottom). Certainly, the model is
+an oversimplification of real biological problems, but it provides
+a simple description of the bioelectrical and genetic feedback in
+terms of a reduced number of concepts that can be extended to more
+complex cases.<sup><xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref49" ref-type="bibr">49</xref></sup> The input parameters for the model of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> are chosen within a range of biologically
+relevant values that were previously justified.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref33" ref-type="bibr">33</xref></sup></p><p>Note that for the particular case of zero current <italic>I</italic><sub>pol</sub> + <italic>I</italic><sub>dep</sub> = 0 between
+the
+external microenvironment and the cell cytoplasm of an isolated cell,
+the transmembrane potential <italic>V</italic> of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (left) reduces to the single-cell
+resting potential.<sup><xref rid="ref35" ref-type="bibr">35</xref></sup> The equations for
+the currents <italic>I</italic><sub>pol</sub> and <italic>I</italic><sub>dep</sub> qualitatively describe the observed experimental trends
+in terms of a small number of phenomenological parameters: the effective
+charge <italic>z</italic> = 3 for channel gating and the threshold
+potentials <italic>V</italic><sub>th,pol</sub> = <italic>V</italic><sub>th,dep</sub> = −<italic>V</italic><sub>T</sub>, with <italic>V</italic><sub>T</sub> = <italic>RT</italic>/<italic>F</italic> =
+27 mV for the thermal potential, where <italic>R</italic> is the gas
+constant, <italic>T</italic> is the temperature, and <italic>F</italic> is the Faraday constant.<sup><xref rid="ref32" ref-type="bibr">32</xref>,<xref rid="ref35" ref-type="bibr">35</xref></sup> Note that the conductances <italic>G</italic><sub>pol</sub> and <italic>G</italic><sub>dep</sub> contribute
+differently to the total membrane conductance. In particular, when
+the conductance ratio <italic>G</italic><sub>pol</sub>/<italic>G</italic><sub>dep</sub> takes low values, <italic>V</italic><sub>mem</sub> is decoupled from the normal polarized value <italic>E</italic><sub>pol</sub> and <italic>V</italic><sub>mem</sub> assumes depolarized
+potentials close to <italic>E</italic><sub>dep</sub>.<sup><xref rid="ref35" ref-type="bibr">35</xref>,<xref rid="ref38" ref-type="bibr">38</xref></sup></p><p>Experimentally, the concentration <italic>S</italic> of a
+signaling
+ion regulating the genetic rates can change with the cell potential <italic>V</italic><sub>mem</sub>.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref50" ref-type="bibr">50</xref>−<xref rid="ref52" ref-type="bibr">52</xref></sup> The model of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (left, bottom) considers the Hill kinetics <italic>r</italic><sub>m</sub> = <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup>/[1 + (<italic>S</italic>/<italic>S</italic><sub>0</sub>)] = <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup>/(1 + e<sup>|<italic>V</italic>|/<italic>V</italic><sub>T</sub></sup>) for the protein transcription rate,<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> where <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> is the maximum transcription
+rate that is attained in the absence of a specific signaling ion, <italic>S</italic> = 0, and <italic>S</italic><sub>0</sub> is a reference
+concentration. This equation shows a potential-dependent <italic>negative</italic> regulation of the protein because an increase in |<italic>V</italic>| decreases the production rates of mRNA.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> Note that the bioelectric and genetic descriptions of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> are strongly coupled: the
+potential |<italic>V</italic>| characteristic
+of the cell regulates the concentration <italic>p</italic> of the
+channel protein that gives the conductance <italic>G</italic><sub>pol</sub> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, bottom); in turn, <italic>G</italic><sub>pol</sub> modulates
+the total membrane conductance that gives the potential <italic>V</italic> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left,
+top). Recent experimental and theoretical results strongly suggest
+that there is a significant feedback between bioelectric and biochemical
+networks (see, e.g., ref (<xref rid="ref19" ref-type="bibr">19</xref>) and references therein).</p><p>Interestingly, the <italic>single-cell state</italic> described
+by <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> can be
+modulated at the <italic>ensemble level</italic> because of the coupling
+of the central cell with the neighboring cells.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref35" ref-type="bibr">35</xref></sup> This coupling is allowed by the intercellular
+gap junctions that permit the transference of electric currents<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref></sup> and signaling molecules<sup><xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref49" ref-type="bibr">49</xref></sup> between two adjacent
+cells (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right,
+bottom). In particular, every central cell <italic>i</italic> experiences
+the <italic>average electric potential</italic> because of its nearest-neighbor
+cells, as shown explicitly by the sum ∑<sub><italic>j</italic>∈nn</sub><italic>G</italic><sub><italic>ij</italic></sub>·(<italic>V</italic><sub><italic>j</italic></sub> – <italic>V</italic><sub><italic>i</italic></sub>) (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right, bottom), where the contribution
+of the neighbor cell potential <italic>j</italic> is weighted by its
+junction conductance <italic>G</italic><sub><italic>ij</italic></sub>. The intercellular coupling is described by the conductance ratios <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> and <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup>/<italic>G</italic><sub>dep</sub> for the relative contributions
+of the intercellular (<italic>G</italic><sup>o</sup>) and single-cell
+(<italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup>) effective conductances with respect to the common reference
+value <italic>G</italic><sub>dep</sub>. In this way, <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> constitutes a measure
+of the intercellular connectivity degree: large values of <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> should give
+isopotential multicellular regions, whereas low values of <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> should give
+isolated cells with no bioelectrical communication. Abnormal intercellular
+communication resulting in largely autonomous cells appears to be
+involved in the initial states of some cancerous processes.<sup><xref rid="ref48" ref-type="bibr">48</xref>,<xref rid="ref53" ref-type="bibr">53</xref>,<xref rid="ref54" ref-type="bibr">54</xref></sup></p><p>The numerical algorithm
+used to solve the system of coupled equations
+of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> has been
+described in detail previously; see, in particular, the Methods section
+of ref (<xref rid="ref35" ref-type="bibr">35</xref>) together
+with ref (<xref rid="ref33" ref-type="bibr">33</xref>) for additional
+explanations. The cells in the multicellular ensemble are assumed
+to form an elliptic monolayer<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> initially
+at the same potential <italic>V</italic><sub><italic>i</italic></sub>(<italic>t</italic> = 0), with <italic>i</italic> = 1, ..., <italic>N</italic>, with <italic>N</italic> = 304 cells. The initial concentrations
+of mRNA and protein are obtained by solving the respective equations
+of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> under steady-state
+conditions.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> The evolution of the system
+for times <italic>t</italic> &gt; 0 is given by the <italic>N</italic> equations for the cell potentials <italic>V</italic><sub><italic>i</italic></sub>(<italic>t</italic>) of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (right, bottom). The characteristic time <italic>C</italic><sub><italic>i</italic></sub>/<italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup> gives an electrical
+response lower than 1 s for capacitances and conductances within the
+ranges <italic>C</italic><sub><italic>i</italic></sub> = 10–100
+pF and <italic>G</italic><sub>pol</sub><sup arrange="stack">o</sup> = 0.1–1 nS,<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref46" ref-type="bibr">46</xref></sup> respectively. On the contrary, the genetic
+processes in the cell are relatively slow because transcription and
+translation rate constants (<italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> and <italic>r</italic><sub>p</sub>) within the range 0.1–1 min<sup>–1</sup> give times
+between 1 and 10 min, whereas degradation rate constants (<italic>d</italic><sub>m</sub> and <italic>d</italic><sub>p</sub>) within
+the range 0.003–0.1 min<sup>–1</sup> give times between
+0.1 and 5 h.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref45" ref-type="bibr">45</xref>,<xref rid="ref49" ref-type="bibr">49</xref></sup></p></sec><sec id="sec3" disp-level="1"><title>Results and Discussion</title><p>The results shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a–d are obtained by
+assuming different values for the
+genetic rates <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> and <italic>r</italic><sub>p</sub> of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> in the small patch
+and the rest of the multicellular domain (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a). The cells outside the patch have <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> = 1 min<sup>–1</sup> and <italic>r</italic><sub>p</sub> =
+1 min<sup>–1</sup>, while these rates are decreased to <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> = 0.25 min<sup>–1</sup> and <italic>r</italic><sub>p</sub> = 0.25 min<sup>–1</sup> for those cells in the patch. According
+to the model of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, this decrease in the rates would give a reduced expression of the
+ion channel protein of conductance <italic>G</italic><sub>pol</sub> at the patch and then a local depolarization<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> with respect to the rest of the domain.</p><fig id="fig2" position="float"><?disp-level 2?><label>Figure 2</label><caption><p>(a) Potential <italic>V</italic> for a central cell in the patch
+as a function of the number of cells in the patch, <italic>N</italic><sub>p</sub>, at fixed intercellular connectivity <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5. The genetic
+network of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> operates with a spatial heterogeneity in the rate constants: the
+cells outside the patch have <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> = 1 min<sup>–1</sup> and <italic>r</italic><sub>p</sub> = 1 min<sup>–1</sup>, while these rates
+are decreased to <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> = 0.25 min<sup>–1</sup> and <italic>r</italic><sub>p</sub> = 0.25 min<sup>–1</sup> for those cells
+in the patch. The degradation rate constants are <italic>d</italic><sub>m</sub> = 0.025 min<sup>–1</sup> and <italic>d</italic><sub>p</sub> = 0.025 min<sup>–1</sup> in both regions. The
+intermediate cases correspond to the oscillatory behavior. (b) Time-dependent
+cell potential <italic>V</italic> for the values of <italic>N</italic><sub>p</sub> indicated in the curves at fixed <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5. (c) Potential <italic>V</italic> for a central cell in the patch as a function of <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> at fixed <italic>N</italic><sub>p</sub> = 55. (d) Time-dependent cell potential <italic>V</italic> for the values of <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> indicated in the curves at fixed <italic>N</italic><sub>p</sub> = 55. Note that the finite number of cells
+in the patch together with the intermediate values of the intercellular
+conductance used prevents the patch to achieve the limiting polarized
+and depolarized potentials characteristic of the oscillatory region.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="ao-2018-015143_0002.jpg"><?cloudpmc-path blobs/5dbb/6646583/308e9411f9c0/ao-2018-015143_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1636?><?original-width 2400?><?scaled-height 563?><?scaled-width 825?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2018-015143_0002.gif"><?cloudpmc-path blobs/5dbb/6646583/ba0abfab86fb/ao-2018-015143_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The initial (<italic>t</italic> = 0) conditions used in the multicellular
+ensemble correspond to the steady-state solution for the dominant
+polarized state of the cells outside the patch. However, the spatial
+differences assumed for the genetic rates tend to produce a regionalization
+of the domain polarization in the long term: the decrease of the <italic>pol</italic> channel protein production acts to depolarize (low |<italic>V</italic>|) the patch cells with respect to the rest of the polarized
+(high |<italic>V</italic>|) domain. The small size of the patch, however,
+makes it difficult to keep its depolarized state against the dominant
+polarized state in the rest of the domain except for the cases of
+high number of patch cells (<italic>N</italic><sub>p</sub>; <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a) and low intercellular
+connectivity (<italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub>; <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c) of the patch with the rest of the domain.</p><p>At intermediate
+values of <italic>N</italic><sub>p</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b) and <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>d), oscillatory cell potentials are obtained.
+To better understand these bioelectrical oscillations, it should be
+noted that when the <italic>pol</italic> ion channel protein transcription
+and translation rate constants rates are sufficiently low there is
+only one stable (<italic>depolarized</italic>) potential, which is
+the case of the cells in the patch.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> On
+the contrary, when these rate constants take high values, there is
+only one stable (<italic>polarized</italic>) potential, which is the
+case of the cells outside the patch.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> Thus,
+the stable bioelectrical states for the cells in the patch and the
+rest of the domain are unique and opposite. Initially, all cells in
+the domain are assumed to have the same <italic>polarized</italic> potential that characterizes the <italic>normal</italic> cell state
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b,d). However,
+this polarized potential is not stable for the cells in the patch,
+which have relatively low rates <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> and <italic>r</italic><sub>p</sub> with respect to the rest of the domain. These low protein production
+rates eventually give low values of the channel conductance <italic>G</italic><sub>pol</sub> for the cells in the patch. Therefore, these
+cells tend to reach the stable <italic>depolarized</italic> potential
+consistent with the locally low rates assumed. In the <italic>long
+range</italic>, however, the cells in the rest of the <italic>polarized</italic> domain act as a <italic>bioelectrical buffer</italic> forcing the
+repolarization of the patch for low <italic>N</italic><sub>p</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a) and high <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c). For intermediate
+cases, bioelectrical oscillations in the patch can be sustained (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b,d) because of the
+interplay between the genetic (protein concentration in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, bottom) and electric
+(cell potential in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left, top) mechanisms.</p><p>We establish now the experimental
+window where bioelectrical oscillations
+would be possible. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> shows the phase diagram obtained for the cell potentials
+in the patch as a function of <italic>N</italic><sub>p</sub> and <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub>. This diagram
+can be constructed for each biological system at fixed values of the
+genetic rate constants of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> and graphically describes the different cell bioelectrical
+states (<italic>depolarized–oscillatory–polarized</italic>) described by <italic>V</italic> as a function of the number of
+cells and the degree of intercellular connectivity. In this way, the
+long-range effects on the small patch to be expected in each experimental
+case can be predicted and optimal windows for the patch size and intercellular
+coupling can be established. In particular, the different regions
+of <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> clearly
+suggest that (i) the patch size is critical for bioelectrical oscillations
+to occur and (ii) <italic>remodeling the intercellular connectivity</italic> constitutes a <italic>regulatory mechanism</italic> for establishing
+spatio-temporal bioelectrical patterns. Both theoretical predictions
+are in qualitative agreement with experiments conducted on model systems.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref26" ref-type="bibr">26</xref>,<xref rid="ref36" ref-type="bibr">36</xref>,<xref rid="ref55" ref-type="bibr">55</xref></sup></p><fig id="fig3" position="float"><?disp-level 2?><label>Figure 3</label><caption><p>Phase diagram
+for the cell states in the patch as a function of
+number of cells, <italic>N</italic><sub>p</sub>, and the degree of
+intercellular connectivity, <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub>. The <italic>insets</italic> schematically
+show the different time evolutions of the cell potentials for three
+bioelectrical states of the patch. The central region shows that oscillatory
+phenomena can occur within a window of intercellular connectivities
+for an intermediate number of cells in the patch. The points correspond
+to the simulations carried out along the transition region between
+oscillatory and nonoscillatory cell states. This transition shows
+some sharpness because of the finite number of cells and the variable
+contour of the patch used in the simulations.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="ao-2018-015143_0003.jpg"><?cloudpmc-path blobs/5dbb/6646583/359d6b591d21/ao-2018-015143_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1700?><?original-width 2400?><?scaled-height 553?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2018-015143_0003.gif"><?cloudpmc-path blobs/5dbb/6646583/c3c1e0cb8b3f/ao-2018-015143_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The simulation results of <xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref> and <xref rid="fig3" ref-type="fig">3</xref> suggest that
+modifying
+the coupling degree provided by the gap junctions of <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (right) allows the <italic>flexible topology</italic>, which is needed to establish or abolish
+single-cell bioelectrical oscillations between the depolarized and
+polarized single-cell states. In the limits of weak and strong coupling
+represented by low and high values of the intercellular connectivity,
+the cells in the patch exhibit only <italic>one dynamical solution</italic> which corresponds to the depolarized or polarized state, respectively.
+However, <italic>other dynamical solutions</italic> including oscillatory
+states emerge at intermediate intercellular coupling values.</p><p>The extensions of the <italic>depolarized</italic> and <italic>polarized</italic> regions of <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> also suggest that the regimes of <italic>weak</italic> and <italic>strong</italic> intercellular coupling where no oscillation
+is possible should be robust. In the first case, the cells in the
+patch are essentially isolated from the rest of the domain and remain
+thus in the depolarized state because of their low <italic>pol</italic> channel protein transcription rates. In the second case, these cells
+can shift to the opposite polarized state because of the <italic>coupling</italic> with the surrounding polarized cells in the rest of the domain in
+spite of the locally low rate constants in the patch favoring depolarization.</p><p>Experimentally, weakly connected multicellular ensembles show spatial
+heterogeneities of the cell polarization that are crucial in embryogenesis
+where the local expression of ion channels and pumps usually gives
+bioelectrical regionalization.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref14" ref-type="bibr">14</xref>,<xref rid="ref41" ref-type="bibr">41</xref></sup> On the contrary, strongly connected ensembles should give isopotential
+ensembles where no patterning information can be stored.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> In this case, the strong coupling of the patch
+with the majority of cells in the rest of the domain would provide
+bioelectrical stabilization against any spatial fluctuation of the
+genetic rates favoring the patch abnormal depolarization. Note that
+this long-range stabilization could be useful to avoid the autonomous
+behavior of the patch cells promoted by abnormally low local genetic
+rates.<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref33" ref-type="bibr">33</xref></sup></p><p>It has been reported that endogenous
+bioelectric gradients act
+as instructive factors for morphogenetic processes and that the intercellular
+connectivity experiences dynamic changes during embryonic development.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref></sup> Rather surprisingly, the electric potentials of distant cells can
+reverse local biological processes by long-distance signaling.<sup><xref rid="ref26" ref-type="bibr">26</xref>,<xref rid="ref55" ref-type="bibr">55</xref></sup> Indeed, it has been experimentally observed that <italic>opposite
+local</italic> and <italic>distant</italic> bioelectric signals can
+counterbalance crucial cellular process such as proliferation and
+apoptosis.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> In developing embryos, for
+instance, the brain development that was disrupted by the local perturbation
+of cell potentials could be reversed by long-distance electrical signals.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> As it could be expected, the efficient transduction
+of these distant bioelectric signals requires the presence of active
+gap junctions:<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> the disruption of the
+gap junction-based intercellular communication on one side of the
+embryo can affect electrically driven physiological changes on the
+other side<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> and influence apoptosis in
+the developing brain.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> In the above processes,
+the <italic>dynamic nature</italic> of the intercellular gap junctions
+appears to be crucial.</p><p><xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> provides
+some qualitative insights relevant to these experimental observations.<sup><xref rid="ref26" ref-type="bibr">26</xref>,<xref rid="ref55" ref-type="bibr">55</xref></sup> In particular, we illustrate how dynamic, time-dependent gap junction
+conductances allow the transitions between the cell membrane potentials
+in the small patch. Initially (<italic>t</italic> = 0), the cells
+in the patch are assumed to be in the polarized (red) state. However,
+the low intercellular connectivity <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.4 considered initially in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> cannot allow the distant normally
+polarized cells to enforce this state for a long time because the
+local genetic prepattern in the patch favors the <italic>opposite</italic> abnormally depolarized (blue) state. In this case and because of
+the patch isolation, the genetically favored depolarized state is
+eventually reached (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). At intermediate times, the increase assumed for the intercellular
+coupling (<italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5) allows the distant cells to start influencing the patch cells
+and thus oscillatory potentials are obtained. Finally, at long times,
+a further increase of the intercellular connectivity to <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.6 can allow the
+distant polarized cells to reverse the local electric potentials of
+the depolarized cells in the small patch (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>).</p><fig id="fig4" position="float"><?disp-level 2?><label>Figure 4</label><caption><p>Remodeling the intercellular connectivity emerges
+as a regulatory
+mechanism. The cells in the small patch have locally low values of
+the protein rate constants <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> and <italic>r</italic><sub>p</sub>. The snapshots correspond to the different multicellular bioelectrical
+states obtained when the dynamic intercellular conductance follows
+the time sequence <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.4, <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5, and <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.6 schematically shown by the abrupt
+conductance steps. The spatio-temporal maps of potentials are obtained
+for a fixed number of cells <italic>N</italic><sub>p</sub> = 55 in
+the patch and a total number of cells <italic>N</italic> = 304 in
+the multicellular domain. Other conditions and parameters are the
+same as that of <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="ao-2018-015143_0004.jpg"><?cloudpmc-path blobs/5dbb/6646583/1f78a291329b/ao-2018-015143_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 2421?><?original-width 2400?><?scaled-height 780?><?scaled-width 773?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2018-015143_0004.gif"><?cloudpmc-path blobs/5dbb/6646583/3963ee62f673/ao-2018-015143_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p><xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> is obtained
+at the intermediate intercellular conductance <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5, and the protein transcription
+rate <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> is changed. As in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>, the cells in the patch that were polarized at <italic>t</italic> = 0 could depolarize with time because of the low values
+initially assumed for the <italic>pol</italic> channel protein transcription
+rate. However, these cells become polarized when this rate is increased,
+assisted also by the long-range action exerted by the polarized cells
+outside the patch. In between these cases, an oscillatory regime emerges,
+which is determined by the number of cells in the patch and the intercellular
+coupling (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>).</p><fig id="fig5" position="float"><?disp-level 2?><label>Figure 5</label><caption><p>Dynamic
+changes in the single-cell balance between the <italic>dep</italic> and <italic>pol</italic> channels caused by an increase
+in the transcription rate constant <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> of the <italic>pol</italic> channel protein at fixed intercellular conductance.
+Initially (<italic>t</italic> = 0), the cells in the small patch are
+assumed to be in a polarized state that is not stable because of the
+locally low values of the transcription rate <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> corresponding
+to the <italic>pol</italic> channel protein. The subsequent snapshots
+correspond to the different multicellular bioelectrical states obtained
+when the patch rate <italic>r</italic><sub>m</sub><sup arrange="stack">o</sup> is increased from 0.1 to 0.5 min<sup>–1</sup>, with <italic>r</italic><sub>p</sub> = 0.2 min<sup>–1</sup> and a fixed intercellular conductance <italic>G</italic><sup>o</sup>/<italic>G</italic><sub>dep</sub> = 0.5 in the whole
+ensemble. The spatio-temporal maps of potentials are obtained for
+a fixed number of cells <italic>N</italic><sub>p</sub> = 55 in the
+patch and a total number of cells <italic>N</italic> = 304 in the
+multicellular domain. Other conditions and parameters are the same
+as those of <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="ao-2018-015143_0005.jpg"><?cloudpmc-path blobs/5dbb/6646583/f053d374ad4a/ao-2018-015143_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 2289?><?original-width 2400?><?scaled-height 740?><?scaled-width 776?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao-2018-015143_0005.gif"><?cloudpmc-path blobs/5dbb/6646583/845904f0fcf4/ao-2018-015143_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Taking together, the simulation
+results of <xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref> and <xref rid="fig5" ref-type="fig">5</xref> show the counterbalancing
+effect caused by the <italic>stable polarized</italic> membrane potentials
+of the distant cells on the <italic>stable depolarized</italic> potentials
+of those cells localized in the patch, suggesting a binary <italic>short-/long-range control</italic> of the patch membrane potentials
+that can be regulated by the intercellular connectivity. Therefore,
+the long-distance transduction of electrical signals through <italic>dynamic gap junctions</italic> shows that the bioelectrical state
+of individual cells within a small group can be influenced at the <italic>ensemble level</italic> by a majority of surrounding cells.<sup><xref rid="ref35" ref-type="bibr">35</xref></sup></p><p>It must be mentioned that in real cases,
+the long-distance regulatory
+mechanisms also typically involve the spatio-temporal distribution
+of signaling ions and molecules such as calcium, butyrate, and serotonin.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> This effect is not explicitly
+accounted for in the model, but the fact is that the local concentrations
+of these ions and molecules are influenced by time-dependent maps
+of electric potentials similar to those described here.<sup><xref rid="ref19" ref-type="bibr">19</xref></sup> For instance, the membrane potentials of <italic>Xenopus</italic> embryos hyperpolarized cells have been found
+to influence a distant tumorigenic site with oncogene-expressing cells.<sup><xref rid="ref56" ref-type="bibr">56</xref></sup> In this case, the butyrate influx into these
+cells and subsequent inhibition of histone deacetylase resulted in
+tumor cell proliferation arrest and the reduction of tumorlike structures.<sup><xref rid="ref56" ref-type="bibr">56</xref></sup> Although these fluxes are not explicitly accounted
+for in the model, we believe that the results of <xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref>–<xref rid="fig5" ref-type="fig">5</xref> should be of biological significance because of the following facts:</p><list list-type="label" id="list1"><list-item><label>(i)</label><p><italic>Biological clocks</italic> are involved in processes such as development
+and homeostasis. In
+particular, oscillations with a periodicity shorter than 24 h are
+emerging as biophysical mechanisms that can coordinate cellular responses
+and cell fate decisions.<sup><xref rid="ref57" ref-type="bibr">57</xref></sup> At the multicellular
+level, however, the above processes must be coordinated efficiently
+across large distances, which is difficult to achieve by simple molecular
+diffusion. Our simulations explore the spatio-temporal consequences
+of coupling together biochemical and bioelectrical cell characteristics
+over multicellular ensembles, complementing thus the biochemical traveling
+wave approach previously proposed for the dynamics of different signaling
+pathways.<sup><xref rid="ref58" ref-type="bibr">58</xref></sup></p></list-item><list-item><label>(ii)</label><p><italic>Oscillatory bioelectric signals</italic> alternating
+polarization and depolarization in the patch can be
+maintained only for optimal values of the intercellular coupling.
+Therefore, the cross talk between the patch and the rest of the domain
+leading to the oscillations may be abolished by taking the cellular
+connectivity outside the oscillatory region of <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>. Experimentally, this can be achieved, for
+example, by external blocking agents<sup><xref rid="ref41" ref-type="bibr">41</xref></sup> or
+by genetic disruption<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> of the gap junction
+communication.</p></list-item><list-item><label>(iii)</label><p>Ion
+channels have traditionally
+been regarded as information processing units at the <italic>single-cell
+level</italic> only. However, the bioelectrical oscillations described
+here emerge as collective phenomena because of the coupling between
+the single-cell (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, left) bioelectric and genetic descriptions at the <italic>multicellular
+level</italic> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right). Note that we have not assumed here any periodic variation
+for the biological magnitudes characteristic of the single cell. It
+is the <italic>average electric potential</italic> resulting from
+the intercellular coupling that makes the cells to act as an oscillating
+multicellular patch in the model. This fact is evident from the significant
+role played by the number of interacting cells (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a) and the intercellular coupling degree
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c) in the
+patch.</p></list-item><list-item><label>(iv)</label><p>The collective
+nature of our simulation
+results immediately suggests that the combination of <italic>local
+genetic prepatterns</italic> with <italic>dynamic gap junctions</italic> may allow implementing <italic>distributed biological memories</italic> via <italic>spatio-temporal maps of cell potentials</italic>, a
+question of experimental significance.<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> Note in this context that the local position of the cells within
+the patch is <italic>not sufficient</italic> to establish their bioelectrical
+state in <xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref> and <xref rid="fig5" ref-type="fig">5</xref>, rather it is the long-range communication with
+the remaining outer cells that determines the patch multicellular
+outcome (<italic>depolarized–oscillatory–polarized</italic>). In <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>, it
+is the dynamic evolution of the gap junctions that allows implementing <italic>different</italic> bioelectrical patterns with the <italic>same</italic> genetic prepattern, which suggests that different spatio-temporal
+maps can be dynamically established and maintained by modulating the
+intercellular coupling.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref26" ref-type="bibr">26</xref></sup></p></list-item></list></sec><sec id="sec4" disp-level="1"><title>Conclusions</title><p>There are clear experimental
+motivations for the model simulations
+described here. For instance, bioelectrical oscillations modulated
+by different ion channels are observed in glioma cells,<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> β-cells in pancreatic islets,<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> bacterial communities,<sup><xref rid="ref22" ref-type="bibr">22</xref>,<xref rid="ref23" ref-type="bibr">23</xref></sup> and multicellular domains in the heart.<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> In the latter case, bioelectrical signals can influence cardiac
+function and modify the gene expression of extracellular matrix components.<sup><xref rid="ref59" ref-type="bibr">59</xref></sup> Experimentally, spatio-temporal bioelectric
+patterns can be monitored, for example, by a protein whose fluorescence
+intensity varies with the electric potential across the membrane.<sup><xref rid="ref29" ref-type="bibr">29</xref>,<xref rid="ref60" ref-type="bibr">60</xref></sup> In particular, fluorescent membrane-potential indicators show the
+significance of bioelectric patterning during oogenesis in <italic>Drosophila</italic> ovarian follicles.<sup><xref rid="ref61" ref-type="bibr">61</xref></sup> Also, the central role played by particular channels can be demonstrated
+by effectively abolishing their electrical activity using specific
+pharmacological inhibitors.<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> In general,
+the bioelectrical control of multicellular ensembles can be attempted
+by targeting specific ion channel and gap junction proteins at the
+transcriptional and post-translational levels.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref5" ref-type="bibr">5</xref>,<xref rid="ref9" ref-type="bibr">9</xref>,<xref rid="ref14" ref-type="bibr">14</xref>−<xref rid="ref16" ref-type="bibr">16</xref>,<xref rid="ref26" ref-type="bibr">26</xref>,<xref rid="ref36" ref-type="bibr">36</xref>,<xref rid="ref41" ref-type="bibr">41</xref></sup> Although different
+drugs targeting ion channels have been approved for human use, a serious
+limitation is that externally modifying the membrane potential could
+have unexpected effects on the cellular microenvironment.<sup><xref rid="ref8" ref-type="bibr">8</xref></sup></p><p>The simulations presented here show that
+a small number of cells
+within a multicellular domain can act as a single oscillatory population
+for optimal levels of intercellular coupling, suggesting <italic>collective
+regulatory mechanisms</italic> of single-cell polarization states.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> The physical basis for this regulation
+is the <italic>system-level bioelectrical response to local genetic
+changes</italic>: the oscillations in the patch arise because every
+single-cell state is determined not only by the individual potential <italic>V</italic><sub><italic>i</italic></sub> but also by the potential
+difference <italic>V</italic><sub><italic>j</italic></sub> – <italic>V</italic><sub><italic>i</italic></sub> relative to the neighboring
+cells <italic>j</italic> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, right). This theoretical prediction has an experimental
+basis<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref26" ref-type="bibr">26</xref></sup> and suggests that some bioelectrical control of multicellular
+patches should be possible, as opposed to the need of acting on each
+cell individually. In this context, we must note that biomechanical
+oscillations in cell monolayers can also show a collective dynamics
+regulation.<sup><xref rid="ref62" ref-type="bibr">62</xref></sup> In our case, the external
+regulation and collective control of depolarized/polarized cell states
+should be of biological significance because of the instructive role
+of membrane potentials in cell proliferation and differentiation,<sup><xref rid="ref6" ref-type="bibr">6</xref>−<xref rid="ref8" ref-type="bibr">8</xref></sup> the plasticity of predifferentiated mesenchymal stem cells,<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> and regeneration processes.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup></p><p>Recent experiments on model animals have also related
+bioelectrical
+oscillations with long-range information processing in nonexcitable
+cells,<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> showing that the electric potentials
+of distant cells can reverse local processes by long-distance signaling.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> Unfortunately, the oversimplified model used
+here does not allow a direct comparison with real biological systems.
+However, the simulations suggest that genetic prepatterns, established,
+for example, by the distribution of signaling molecules over the ensemble,
+acting in concert with intercellular connectivity can produce maps
+of electric potentials that can be useful as information processing
+mechanisms for multicellular outcomes.</p><p>Note finally that the
+model implicitly assumes that the electrical
+potential maps may influence the single-cell transcription processes
+because of the feedback between the genetic and the bioelectrical
+levels of description (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). In this way, individual cells could display different memories
+stored in the form of distinct bioelectrical states (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>) that could be retrieved by
+appropriate changes in the spatial distribution of the signaling molecules
+that regulate specific rate constants (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>) and the intercellular communication (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Future work currently
+in progress will explore the interplay between <italic>genetic prepatterns
+of ion channel expression</italic> and the <italic>remodeling of the
+intercellular connectivity</italic> as possible mechanisms for establishing <italic>distributed memories</italic> in ensembles of non-neural cells.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>We acknowledge the financial
+support of the Spanish
+Ministry of Economic Affairs and Competitiveness and European Regional
+Development Funds (FEDER) within the <italic>Programa Estatal de Fomento
+de la Investigación Científica y Técnica de Excelencia</italic>, project reference MAT2015-65011-P.</p></sec><sec id="notes1" disp-level="1"><title>Author Contributions</title><p>The manuscript
+was written through contributions of all authors. All authors have
+given approval to the final version of the manuscript.</p></sec><sec id="notes2" disp-level="1"><p>The authors
+declare no competing financial interest.</p></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Levin M.
+Endogenous
+bioelectrical networks store non-genetic patterning information during
+development and regeneration. J. Physiol.
+2014, 592, 2295–2305. 10.1113/jphysiol.2014.271940.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1113/jphysiol.2014.271940"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4048089"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24882814"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Physiol.&amp;title=Endogenous bioelectrical networks store non-genetic patterning information during development and regeneration&amp;author=M. Levin&amp;volume=592&amp;publication_year=2014&amp;pages=2295-2305&amp;pmid=24882814&amp;doi=10.1113/jphysiol.2014.271940&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Mathews J.; Levin M.
+Gap junctional signaling
+in pattern regulation: Physiological network
+connectivity instructs growth and form. Dev.
+Neurobiol.
+2017, 77, 643–673. 10.1002/dneu.22405.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/dneu.22405"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10478170"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27265625"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dev. Neurobiol.&amp;title=Gap junctional signaling in pattern regulation: Physiological network connectivity instructs growth and form&amp;author=J. Mathews&amp;author=M. Levin&amp;volume=77&amp;publication_year=2017&amp;pages=643-673&amp;pmid=27265625&amp;doi=10.1002/dneu.22405&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Levin M.; Pezzulo G.; Finkelstein J. M.
+Endogenous
+Bioelectric Signaling
+Networks: Exploiting Voltage Gradients for Control of Growth and Form. Annu. Rev. Biomed. Eng.
+2017, 19, 353–387. 10.1146/annurev-bioeng-071114-040647.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1146/annurev-bioeng-071114-040647"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10478168"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28633567"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Annu. Rev. Biomed. Eng.&amp;title=Endogenous Bioelectric Signaling Networks: Exploiting Voltage Gradients for Control of Growth and Form&amp;author=M. Levin&amp;author=G. Pezzulo&amp;author=J. M. Finkelstein&amp;volume=19&amp;publication_year=2017&amp;pages=353-387&amp;pmid=28633567&amp;doi=10.1146/annurev-bioeng-071114-040647&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Durant F.; Morokuma J.; Fields C.; Williams K.; Adams D. S.; Levin M.
+Long-Term, Stochastic
+Editing of Regenerative Anatomy via Targeting
+Endogenous Bioelectric Gradients. Biophys. J.
+2017, 112, 2231–2243. 10.1016/j.bpj.2017.04.011.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bpj.2017.04.011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5443973"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28538159"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients&amp;author=F. Durant&amp;author=J. Morokuma&amp;author=C. Fields&amp;author=K. Williams&amp;author=D. S. Adams&amp;volume=112&amp;publication_year=2017&amp;pages=2231-2243&amp;pmid=28538159&amp;doi=10.1016/j.bpj.2017.04.011&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Cao L.; Liu J.; Pu J.; Collinson J. M.; Forrester J. V.; McCaig C. D.
+Endogenous bioelectric
+currents promote differentiation
+of the mammalian lens. J. Cell. Physiol.
+2018, 233, 2202–2212. 10.1002/jcp.26074.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/jcp.26074"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5724684"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28661005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell. Physiol.&amp;title=Endogenous bioelectric currents promote differentiation of the mammalian lens&amp;author=L. Cao&amp;author=J. Liu&amp;author=J. Pu&amp;author=J. M. Collinson&amp;author=J. V. Forrester&amp;volume=233&amp;publication_year=2018&amp;pages=2202-2212&amp;pmid=28661005&amp;doi=10.1002/jcp.26074&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Sundelacruz S.; Levin M.; Kaplan D. L.
+Role of membrane potential in the
+regulation of cell proliferation and differentiation. Stem Cell Rev. Rep.
+2009, 5, 231–246. 10.1007/s12015-009-9080-2.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s12015-009-9080-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10467564"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19562527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Stem Cell Rev. Rep.&amp;title=Role of membrane potential in the regulation of cell proliferation and differentiation&amp;author=S. Sundelacruz&amp;author=M. Levin&amp;author=D. L. Kaplan&amp;volume=5&amp;publication_year=2009&amp;pages=231-246&amp;pmid=19562527&amp;doi=10.1007/s12015-009-9080-2&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Yang M.; Brackenbury W. J.
+Membrane
+potential and cancer progression. Front. Physiol.
+2013, 4, 185. 10.3389/fphys.2013.00185.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphys.2013.00185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3713347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23882223"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Physiol.&amp;title=Membrane potential and cancer progression&amp;author=M. Yang&amp;author=W. J. Brackenbury&amp;volume=4&amp;publication_year=2013&amp;pages=185&amp;pmid=23882223&amp;doi=10.3389/fphys.2013.00185&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Silver B. B.; Nelson C. M.
+The Bioelectric Code: Reprogramming
+Cancer and Aging
+From the Interface of Mechanical and Chemical Microenvironments. Front. Cell Dev. Biol.
+2018, 6, 21. 10.3389/fcell.2018.00021.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fcell.2018.00021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5845671"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29560350"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Cell Dev. Biol.&amp;title=The Bioelectric Code: Reprogramming Cancer and Aging From the Interface of Mechanical and Chemical Microenvironments&amp;author=B. B. Silver&amp;author=C. M. Nelson&amp;volume=6&amp;publication_year=2018&amp;pages=21&amp;pmid=29560350&amp;doi=10.3389/fcell.2018.00021&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Sundelacruz S.; Levin M.; Kaplan D. L.
+Depolarization
+alters phenotype,
+maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng., Part A
+2013, 19, 1889–1908. 10.1089/ten.tea.2012.0425.rev.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1089/ten.tea.2012.0425.rev"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3726227"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23738690"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Tissue Eng., Part A&amp;title=Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells&amp;author=S. Sundelacruz&amp;author=M. Levin&amp;author=D. L. Kaplan&amp;volume=19&amp;publication_year=2013&amp;pages=1889-1908&amp;pmid=23738690&amp;doi=10.1089/ten.tea.2012.0425.rev&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Pulikkathodi A. K.; Sarangadharan I.; Chen Y.-H.; Lee G.-Y.; Chyi J.-I.; Lee G.-B.; Wang Y. L.
+Dynamic monitoring of transmembrane
+potential changes: a study of ion channels using an electrical double
+layer-gated FET biosensor. Lab Chip
+2018, 18, 1047–1056. 10.1039/c7lc01305a.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c7lc01305a"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29488525"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Lab Chip&amp;title=Dynamic monitoring of transmembrane potential changes: a study of ion channels using an electrical double layer-gated FET biosensor&amp;author=A. K. Pulikkathodi&amp;author=I. Sarangadharan&amp;author=Y.-H. Chen&amp;author=G.-Y. Lee&amp;author=J.-I. Chyi&amp;volume=18&amp;publication_year=2018&amp;pages=1047-1056&amp;pmid=29488525&amp;doi=10.1039/c7lc01305a&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Warren E. A. K.; Payne C. K.
+Cellular binding of nanoparticles disrupts the membrane
+potential. RSC Adv.
+2015, 5, 13660–13666. 10.1039/c4ra15727c.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c4ra15727c"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4326017"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25685328"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=RSC Adv.&amp;title=Cellular binding of nanoparticles disrupts the membrane potential&amp;author=E. A. K. Warren&amp;author=C. K. Payne&amp;volume=5&amp;publication_year=2015&amp;pages=13660-13666&amp;pmid=25685328&amp;doi=10.1039/c4ra15727c&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Shin E. H.; Li Y.; Kumar U.; Sureka H. V.; Zhang X.; Payne C. K.
+Membrane
+potential mediates the cellular binding of nanoparticles. Nanoscale
+2013, 5, 5879–5886. 10.1039/c3nr01667f.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c3nr01667f"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3713847"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23698734"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale&amp;title=Membrane potential mediates the cellular binding of nanoparticles&amp;author=E. H. Shin&amp;author=Y. Li&amp;author=U. Kumar&amp;author=H. V. Sureka&amp;author=X. Zhang&amp;volume=5&amp;publication_year=2013&amp;pages=5879-5886&amp;pmid=23698734&amp;doi=10.1039/c3nr01667f&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Jayaram D. T.; Luo Q.; Thourson S. B.; Finlay A. H.; Payne C. K.
+Controlling the
+Resting Membrane Potential of Cells with Conducting Polymer Microwires. Small
+2017, 13, 1700789. 10.1002/smll.201700789.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smll.201700789"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5560653"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28556571"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small&amp;title=Controlling the Resting Membrane Potential of Cells with Conducting Polymer Microwires&amp;author=D. T. Jayaram&amp;author=Q. Luo&amp;author=S. B. Thourson&amp;author=A. H. Finlay&amp;author=C. K. Payne&amp;volume=13&amp;publication_year=2017&amp;pages=1700789&amp;pmid=28556571&amp;doi=10.1002/smll.201700789&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Levin M.
+Reprogramming
+cells and tissue patterning via bioelectrical pathways: molecular
+mechanisms and biomedical opportunities. Wiley
+Interdiscip. Rev.: Syst. Biol. Med.
+2013, 5, 657–676. 10.1002/wsbm.1236.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/wsbm.1236"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3841289"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23897652"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Wiley Interdiscip. Rev.: Syst. Biol. Med.&amp;title=Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities&amp;author=M. Levin&amp;volume=5&amp;publication_year=2013&amp;pages=657-676&amp;pmid=23897652&amp;doi=10.1002/wsbm.1236&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Paré J.-F.; Martyniuk C. J.; Levin M.
+Bioelectric regulation of innate
+immune system function in regenerating and intact Xenopus laevis. Regener. Med.
+2017, 2, 15. 10.1038/s41536-017-0019-y.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41536-017-0019-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5677984"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29302351"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Regener. Med.&amp;title=Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis&amp;author=J.-F. Paré&amp;author=C. J. Martyniuk&amp;author=M. Levin&amp;volume=2&amp;publication_year=2017&amp;pages=15&amp;pmid=29302351&amp;doi=10.1038/s41536-017-0019-y&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Chernet B. T.; Adams D. S.; Lobikin M.; Levin M.
+Use of genetically
+encoded, light gated ion translocators to control tumorigenesis. Oncotarget
+2016, 7, 19575–19588. 10.18632/oncotarget.8036.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.18632/oncotarget.8036"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4991402"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26988909"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Oncotarget&amp;title=Use of genetically encoded, light gated ion translocators to control tumorigenesis&amp;author=B. T. Chernet&amp;author=D. S. Adams&amp;author=M. Lobikin&amp;author=M. Levin&amp;volume=7&amp;publication_year=2016&amp;pages=19575-19588&amp;pmid=26988909&amp;doi=10.18632/oncotarget.8036&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Cervera J.; Meseguer S.; Mafe S.
+The interplay
+between genetic and
+bioelectrical signaling permits a spatial regionalisation of membrane
+potentials in model multicellular ensembles. Sci. Rep.
+2016, 6, 35201. 10.1038/srep35201.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep35201"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5059667"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27731412"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=The interplay between genetic and bioelectrical signaling permits a spatial regionalisation of membrane potentials in model multicellular ensembles&amp;author=J. Cervera&amp;author=S. Meseguer&amp;author=S. Mafe&amp;volume=6&amp;publication_year=2016&amp;pages=35201&amp;pmid=27731412&amp;doi=10.1038/srep35201&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Pietak A.; Levin M.
+Bioelectric gene and reaction networks: computational modelling of
+genetic, biochemical and bioelectrical dynamics in pattern regulation. J. R. Soc., Interface
+2017, 14, 20170425. 10.1098/rsif.2017.0425.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1098/rsif.2017.0425"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5636277"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28954851"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. R. Soc., Interface&amp;title=Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation&amp;author=A. Pietak&amp;author=M. Levin&amp;volume=14&amp;publication_year=2017&amp;pages=20170425&amp;pmid=28954851&amp;doi=10.1098/rsif.2017.0425&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Cervera J.; Pietak A.; Levin M.; Mafe S.
+Bioelectrical coupling
+in multicellular domains regulated by gap junctions: a conceptual
+approach. Bioelectrochemistry
+2018, 123, 45–61. 10.1016/j.bioelechem.2018.04.013.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bioelechem.2018.04.013"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29723806"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bioelectrochemistry&amp;title=Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach&amp;author=J. Cervera&amp;author=A. Pietak&amp;author=M. Levin&amp;author=S. Mafe&amp;volume=123&amp;publication_year=2018&amp;pages=45-61&amp;pmid=29723806&amp;doi=10.1016/j.bioelechem.2018.04.013&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Pereda A. E.
+Electrical
+synapses and their functional interactions with chemical synapses. Nat. Rev. Neurosci.
+2014, 15, 250–263. 10.1038/nrn3708.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nrn3708"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4091911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24619342"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Neurosci.&amp;title=Electrical synapses and their functional interactions with chemical synapses&amp;author=A. E. Pereda&amp;volume=15&amp;publication_year=2014&amp;pages=250-263&amp;pmid=24619342&amp;doi=10.1038/nrn3708&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Rocha P. R. F.; Schlett P.; Schneider L.; Dröge M.; Mailänder V.; Gomes H. L.; Blom P. W. M.; de
+Leeuw D. M.
+Low frequency electric current noise in glioma cell
+populations. J. Mater. Chem. B
+2015, 3, 5035–5039. 10.1039/c5tb00144g.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c5tb00144g"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32262456"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Mater. Chem. B&amp;title=Low frequency electric current noise in glioma cell populations&amp;author=P. R. F. Rocha&amp;author=P. Schlett&amp;author=L. Schneider&amp;author=M. Dröge&amp;author=V. Mailänder&amp;volume=3&amp;publication_year=2015&amp;pages=5035-5039&amp;pmid=32262456&amp;doi=10.1039/c5tb00144g&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Prindle A.; Liu J.; Asally M.; Ly S.; Garcia-Ojalvo J.; Süel G. M.
+Ion channels enable electrical communication in bacterial
+communities. Nature
+2015, 527, 59–63. 10.1038/nature15709.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature15709"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4890463"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26503040"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Ion channels enable electrical communication in bacterial communities&amp;author=A. Prindle&amp;author=J. Liu&amp;author=M. Asally&amp;author=S. Ly&amp;author=J. Garcia-Ojalvo&amp;volume=527&amp;publication_year=2015&amp;pages=59-63&amp;pmid=26503040&amp;doi=10.1038/nature15709&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Liu J.; Martinez-Corral R.; Prindle A.; Lee D.-y. D.; Larkin J.; Gabalda-Sagarra M.; Garcia-Ojalvo J.; Süel G. M.
+Coupling
+between distant biofilms and emergence of nutrient time-sharing. Science
+2017, 356, 638–642. 10.1126/science.aah4204.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.aah4204"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5645014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28386026"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Coupling between distant biofilms and emergence of nutrient time-sharing&amp;author=J. Liu&amp;author=R. Martinez-Corral&amp;author=A. Prindle&amp;author=D.-y. D. Lee&amp;author=J. Larkin&amp;volume=356&amp;publication_year=2017&amp;pages=638-642&amp;pmid=28386026&amp;doi=10.1126/science.aah4204&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Fahrenbach J. P.; Mejia-Alvarez R.; Banach K.
+The relevance of non-excitable cells
+for cardiac pacemaker function. J. Physiol.
+2007, 585, 565–578. 10.1113/jphysiol.2007.144121.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1113/jphysiol.2007.144121"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2375482"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17932143"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Physiol.&amp;title=The relevance of non-excitable cells for cardiac pacemaker function&amp;author=J. P. Fahrenbach&amp;author=R. Mejia-Alvarez&amp;author=K. Banach&amp;volume=585&amp;publication_year=2007&amp;pages=565-578&amp;pmid=17932143&amp;doi=10.1113/jphysiol.2007.144121&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Hraha T. H.; Westacott M. J.; Pozzoli M.; Notary A. M.; McClatchey P. M.; Benninger R. K. P.
+Phase Transitions in the Multi-cellular Regulatory
+Behavior of Pancreatic Islet Excitability. PLoS
+Comput. Biol.
+2014, 10, e1003819. 10.1371/journal.pcbi.1003819.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pcbi.1003819"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4154652"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25188228"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS Comput. Biol.&amp;title=Phase Transitions in the Multi-cellular Regulatory Behavior of Pancreatic Islet Excitability&amp;author=T. H. Hraha&amp;author=M. J. Westacott&amp;author=M. Pozzoli&amp;author=A. M. Notary&amp;author=P. M. McClatchey&amp;volume=10&amp;publication_year=2014&amp;pages=e1003819&amp;pmid=25188228&amp;doi=10.1371/journal.pcbi.1003819&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Chernet B. T.; Fields C.; Levin M.
+Long-range
+gap junctional signaling
+controls oncogene-mediated tumorigenesis in <italic>Xenopus
+laevis</italic> embryos. Front. Physiol.
+2015, 5, 519. 10.3389/fphys.2014.00519.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphys.2014.00519"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4298169"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25646081"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Physiol.&amp;title=Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos&amp;author=B. T. Chernet&amp;author=C. Fields&amp;author=M. Levin&amp;volume=5&amp;publication_year=2015&amp;pages=519&amp;pmid=25646081&amp;doi=10.3389/fphys.2014.00519&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Zhdanov V. P.
+Three generic
+bistable scenarios of the interplay of voltage pulses and gene expression
+in neurons. Neural Network.
+2013, 44, 51–63. 10.1016/j.neunet.2013.02.004.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neunet.2013.02.004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23567542"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neural Network.&amp;title=Three generic bistable scenarios of the interplay of voltage pulses and gene expression in neurons&amp;author=V. P. Zhdanov&amp;volume=44&amp;publication_year=2013&amp;pages=51-63&amp;pmid=23567542&amp;doi=10.1016/j.neunet.2013.02.004&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Golowasch J.; Bose A.; Guan Y.; Salloum D.; Roeser A.; Nadim F.
+A balance of outward and linear inward
+ionic currents is required
+for generation of slow-wave oscillations. J.
+Neurophysiol.
+2017, 118, 1092–1104. 10.1152/jn.00240.2017.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/jn.00240.2017"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5547251"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28539398"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Neurophysiol.&amp;title=A balance of outward and linear inward ionic currents is required for generation of slow-wave oscillations&amp;author=J. Golowasch&amp;author=A. Bose&amp;author=Y. Guan&amp;author=D. Salloum&amp;author=A. Roeser&amp;volume=118&amp;publication_year=2017&amp;pages=1092-1104&amp;pmid=28539398&amp;doi=10.1152/jn.00240.2017&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">McNamara H. M.; Zhang H.; Werley C. A.; Cohen A. E.
+Optically Controlled
+Oscillators in an Engineered Bioelectric Tissue. Phys. Rev. X
+2016, 6, 031001. 10.1103/physrevx.6.031001.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1103/physrevx.6.031001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rev. X&amp;title=Optically Controlled Oscillators in an Engineered Bioelectric Tissue&amp;author=H. M. McNamara&amp;author=H. Zhang&amp;author=C. A. Werley&amp;author=A. E. Cohen&amp;volume=6&amp;publication_year=2016&amp;pages=031001&amp;doi=10.1103/physrevx.6.031001&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Chernet B. T.; Levin M.
+Transmembrane voltage
+potential is an essential cellular parameter
+for the detection and control of tumor development in a Xenopus model. Dis. Models Mech.
+2013, 6, 595–607. 10.1242/dmm.010835.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dmm.010835"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3634644"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23471912"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Dis. Models Mech.&amp;title=Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model&amp;author=B. T. Chernet&amp;author=M. Levin&amp;volume=6&amp;publication_year=2013&amp;pages=595-607&amp;pmid=23471912&amp;doi=10.1242/dmm.010835&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Bates E.
+Ion channels
+in development and cancer. Annu. Rev. Cell Dev.
+Biol.
+2015, 31, 231–247. 10.1146/annurev-cellbio-100814-125338.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1146/annurev-cellbio-100814-125338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26566112"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Annu. Rev. Cell Dev. Biol.&amp;title=Ion channels in development and cancer&amp;author=E. Bates&amp;volume=31&amp;publication_year=2015&amp;pages=231-247&amp;pmid=26566112&amp;doi=10.1146/annurev-cellbio-100814-125338&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Hille B.Ion Channels of Excitable
+Membranes, 3rd ed.; Sinauer
+Associates: Sunderland, 1992; pp 7–37.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Ion Channels of Excitable Membranes&amp;publication_year=1992&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Cervera J.; Manzanares J. A.; Mafe S.
+Cell-cell bioelectrical interactions
+and local heterogeneities in genetic networks: a model for the stabilization
+of single-cell states and multicellular oscillations. Phys. Chem. Chem. Phys.
+2018, 20, 9343–9354. 10.1039/c8cp00648b.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c8cp00648b"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29564429"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Chem. Chem. Phys.&amp;title=Cell-cell bioelectrical interactions and local heterogeneities in genetic networks: a model for the stabilization of single-cell states and multicellular oscillations&amp;author=J. Cervera&amp;author=J. A. Manzanares&amp;author=S. Mafe&amp;volume=20&amp;publication_year=2018&amp;pages=9343-9354&amp;pmid=29564429&amp;doi=10.1039/c8cp00648b&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Jalili M.
+Network biology:
+Describing biological systems by complex networks. Phys. Life Rev.
+2018, 24, 159–161. 10.1016/j.plrev.2017.12.003.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.plrev.2017.12.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29276144"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Life Rev.&amp;title=Network biology: Describing biological systems by complex networks&amp;author=M. Jalili&amp;volume=24&amp;publication_year=2018&amp;pages=159-161&amp;pmid=29276144&amp;doi=10.1016/j.plrev.2017.12.003&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Cervera J.; Alcaraz A.; Mafe S.
+Bioelectrical
+signals and ion channels
+in the modeling of multicellular patterns and cancer biophysics. Sci. Rep.
+2016, 6, 20403. 10.1038/srep20403.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep20403"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4740742"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26841954"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=Bioelectrical signals and ion channels in the modeling of multicellular patterns and cancer biophysics&amp;author=J. Cervera&amp;author=A. Alcaraz&amp;author=S. Mafe&amp;volume=6&amp;publication_year=2016&amp;pages=20403&amp;pmid=26841954&amp;doi=10.1038/srep20403&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Kirkton R. D.; Bursac N.
+Engineering biosynthetic
+excitable tissues from unexcitable
+cells for electrophysiological and cell therapy studies. Nat. Commun.
+2011, 2, 300. 10.1038/ncomms1302.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms1302"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3388000"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21556054"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Engineering biosynthetic excitable tissues from unexcitable cells for electrophysiological and cell therapy studies&amp;author=R. D. Kirkton&amp;author=N. Bursac&amp;volume=2&amp;publication_year=2011&amp;pages=300&amp;pmid=21556054&amp;doi=10.1038/ncomms1302&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Djamgoz M. B. A.
+Biophysics
+of cancer: cellular excitability “CELEX” hypothesis
+of metastasis. J. Clin. Exp. Oncol.
+2014, 3, 005. 10.4172/2324-9110.s1-005.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.4172/2324-9110.s1-005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Clin. Exp. Oncol.&amp;title=Biophysics of cancer: cellular excitability “CELEX” hypothesis of metastasis&amp;author=M. B. A. Djamgoz&amp;volume=3&amp;publication_year=2014&amp;pages=005&amp;doi=10.4172/2324-9110.s1-005&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Cervera J.; Alcaraz A.; Mafe S.
+Membrane Potential
+Bistability in
+Nonexcitable Cells as Described by Inward and Outward Voltage-Gated
+Ion Channels. J. Phys. Chem. B
+2014, 118, 12444–12450. 10.1021/jp508304h.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jp508304h"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25286866"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. B&amp;title=Membrane Potential Bistability in Nonexcitable Cells as Described by Inward and Outward Voltage-Gated Ion Channels&amp;author=J. Cervera&amp;author=A. Alcaraz&amp;author=S. Mafe&amp;volume=118&amp;publication_year=2014&amp;pages=12444-12450&amp;pmid=25286866&amp;doi=10.1021/jp508304h&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Law R.; Levin M.
+Bioelectric memory: modeling resting potential bistability in amphibian
+embryos and mammalian cells. Theor. Biol. Med.
+Modell.
+2015, 12, 22. 10.1186/s12976-015-0019-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12976-015-0019-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4608135"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26472354"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Theor. Biol. Med. Modell.&amp;title=Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells&amp;author=R. Law&amp;author=M. Levin&amp;volume=12&amp;publication_year=2015&amp;pages=22&amp;pmid=26472354&amp;doi=10.1186/s12976-015-0019-9&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Linsdell P.; Moody W. J.
+Na+ channel mis-expression
+accelerates K+ channel development
+in embryonic Xenopus laevis skeletal muscle. J. Physiol.
+1994, 480, 405–410. 10.1113/jphysiol.1994.sp020370.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1113/jphysiol.1994.sp020370"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC1155815"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7869255"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Physiol.&amp;title=Na+ channel mis-expression accelerates K+ channel development in embryonic Xenopus laevis skeletal muscle&amp;author=P. Linsdell&amp;author=W. J. Moody&amp;volume=480&amp;publication_year=1994&amp;pages=405-410&amp;pmid=7869255&amp;doi=10.1113/jphysiol.1994.sp020370&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Emmons-Bell M.; Durant F.; Hammelman J.; Bessonov N.; Volpert V.; Morokuma J.; Pinet K.; Adams D.; Pietak A.; Lobo D.; Levin M.
+Gap junctional
+blockade stochastically
+induces different species-specific head anatomies in genetically wild-type
+Girardia dorotocephala flatworms. Int. J. Mol.
+Sci.
+2015, 16, 27865–27896. 10.3390/ijms161126065.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/ijms161126065"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4661923"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26610482"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Mol. Sci.&amp;title=Gap junctional blockade stochastically induces different species-specific head anatomies in genetically wild-type Girardia dorotocephala flatworms&amp;author=M. Emmons-Bell&amp;author=F. Durant&amp;author=J. Hammelman&amp;author=N. Bessonov&amp;author=V. Volpert&amp;volume=16&amp;publication_year=2015&amp;pages=27865-27896&amp;pmid=26610482&amp;doi=10.3390/ijms161126065&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Verdiá-Báguena C.; Queralt-Martín M.; Aguilella V. M.; Alcaraz A.
+Protein Ion Channels as Molecular Ratchets. Switchable
+Current Modulation in Outer Membrane Protein F Porin Induced by Millimolar
+La3+ Ions. J. Phys. Chem. C
+2012, 116, 6537–6542. 10.1021/jp210790r.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jp210790r"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=Protein Ion Channels as Molecular Ratchets. Switchable Current Modulation in Outer Membrane Protein F Porin Induced by Millimolar La3+ Ions&amp;author=C. Verdiá-Báguena&amp;author=M. Queralt-Martín&amp;author=V. M. Aguilella&amp;author=A. Alcaraz&amp;volume=116&amp;publication_year=2012&amp;pages=6537-6542&amp;doi=10.1021/jp210790r&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Tiana G.; Krishna S.; Pigolotti S.; Jensen M. H.; Sneppen K.
+Oscillations
+and temporal signalling in cells. Phys. Biol.
+2007, 4, R1–R17. 10.1088/1478-3975/4/2/r01.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/1478-3975/4/2/r01"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17664651"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Biol.&amp;title=Oscillations and temporal signalling in cells&amp;author=G. Tiana&amp;author=S. Krishna&amp;author=S. Pigolotti&amp;author=M. H. Jensen&amp;author=K. Sneppen&amp;volume=4&amp;publication_year=2007&amp;pages=R1-R17&amp;pmid=17664651&amp;doi=10.1088/1478-3975/4/2/r01&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Bolouri H.; Davidson E. H.
+Modeling transcriptional
+regulatory networks. BioEssays
+2002, 24, 1118–1129. 10.1002/bies.10189.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/bies.10189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12447977"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=BioEssays&amp;title=Modeling transcriptional regulatory networks&amp;author=H. Bolouri&amp;author=E. H. Davidson&amp;volume=24&amp;publication_year=2002&amp;pages=1118-1129&amp;pmid=12447977&amp;doi=10.1002/bies.10189&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Zhdanov V. P.
+Kinetic
+models of gene expression including non-coding RNAs. Phys. Rep.
+2011, 500, 1–42. 10.1016/j.physrep.2010.12.002.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.physrep.2010.12.002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Phys. Rep.&amp;title=Kinetic models of gene expression including non-coding RNAs&amp;author=V. P. Zhdanov&amp;volume=500&amp;publication_year=2011&amp;pages=1-42&amp;doi=10.1016/j.physrep.2010.12.002&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Baigent S.; Stark J.; Warner A.
+Modelling
+the effect of gap junction
+nonlinearities in systems of coupled cells. J. Theor. Biol.
+1997, 186, 223–239. 10.1006/jtbi.1996.0351.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/jtbi.1996.0351"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Theor. Biol.&amp;title=Modelling the effect of gap junction nonlinearities in systems of coupled cells&amp;author=S. Baigent&amp;author=J. Stark&amp;author=A. Warner&amp;volume=186&amp;publication_year=1997&amp;pages=223-239&amp;doi=10.1006/jtbi.1996.0351&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Alberts B., Johnson A., Lewis J., Raff M., Roberts K., Walter P.. Molecular
+Biology of the Cell, 4th ed.; Garland Science: New York, 2002; pp 633–635.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Molecular Biology of the Cell&amp;publication_year=2002&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Mesnil M.; Crespin S.; Avanzo J.-L.; Zaidan-Dagli M.-L.
+Defective
+gap junctional intercellular communication in the carcinogenic process. Biochim. Biophys. Acta
+2005, 1719, 125–145. 10.1016/j.bbamem.2005.11.004.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bbamem.2005.11.004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16359943"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochim. Biophys. Acta&amp;title=Defective gap junctional intercellular communication in the carcinogenic process&amp;author=M. Mesnil&amp;author=S. Crespin&amp;author=J.-L. Avanzo&amp;author=M.-L. Zaidan-Dagli&amp;volume=1719&amp;publication_year=2005&amp;pages=125-145&amp;pmid=16359943&amp;doi=10.1016/j.bbamem.2005.11.004&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Cervera J.; Meseguer S.; Mafe S.
+MicroRNA Intercellular
+Transfer and
+Bioelectrical Regulation of Model Multicellular Ensembles by the Gap
+Junction Connectivity. J. Phys. Chem. B
+2017, 121, 7602–7613. 10.1021/acs.jpcb.7b04774.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcb.7b04774"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28714698"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. B&amp;title=MicroRNA Intercellular Transfer and Bioelectrical Regulation of Model Multicellular Ensembles by the Gap Junction Connectivity&amp;author=J. Cervera&amp;author=S. Meseguer&amp;author=S. Mafe&amp;volume=121&amp;publication_year=2017&amp;pages=7602-7613&amp;pmid=28714698&amp;doi=10.1021/acs.jpcb.7b04774&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Huang X.; Jan L. Y.
+Targeting potassium channels in cancer. J. Cell Biol.
+2014, 206, 151–162. 10.1083/jcb.201404136.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1083/jcb.201404136"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4107787"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25049269"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Biol.&amp;title=Targeting potassium channels in cancer&amp;author=X. Huang&amp;author=L. Y. Jan&amp;volume=206&amp;publication_year=2014&amp;pages=151-162&amp;pmid=25049269&amp;doi=10.1083/jcb.201404136&amp;"/></mixed-citation></ref><ref id="ref51"><mixed-citation id="cit51"><named-content content-type="citation-string">O’Leary T.; Williams A. H.; Franci A.; Marder E.
+Cell types, network
+homeostasis, and pathological compensation from a biologically plausible
+ion channel expression model. Neuron
+2014, 82, 809–821. 10.1016/j.neuron.2014.04.002.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuron.2014.04.002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4109293"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24853940"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;title=Cell types, network homeostasis, and pathological compensation from a biologically plausible ion channel expression model&amp;author=T. O’Leary&amp;author=A. H. Williams&amp;author=A. Franci&amp;author=E. Marder&amp;volume=82&amp;publication_year=2014&amp;pages=809-821&amp;pmid=24853940&amp;doi=10.1016/j.neuron.2014.04.002&amp;"/></mixed-citation></ref><ref id="ref52"><mixed-citation id="cit52"><named-content content-type="citation-string">Calabrese R. L.
+Channeling
+the central dogma. Neuron
+2014, 82, 725–727. 10.1016/j.neuron.2014.05.008.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.neuron.2014.05.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4085788"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24853932"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Neuron&amp;title=Channeling the central dogma&amp;author=R. L. Calabrese&amp;volume=82&amp;publication_year=2014&amp;pages=725-727&amp;pmid=24853932&amp;doi=10.1016/j.neuron.2014.05.008&amp;"/></mixed-citation></ref><ref id="ref53"><mixed-citation id="cit53"><named-content content-type="citation-string">Soto A. M.; Sonnenschein C.
+The tissue organization field theory
+of cancer: A testable
+replacement for the somatic mutation theory. Bioessays
+2011, 33, 332–340. 10.1002/bies.201100025.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/bies.201100025"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3933226"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21503935"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bioessays&amp;title=The tissue organization field theory of cancer: A testable replacement for the somatic mutation theory&amp;author=A. M. Soto&amp;author=C. Sonnenschein&amp;volume=33&amp;publication_year=2011&amp;pages=332-340&amp;pmid=21503935&amp;doi=10.1002/bies.201100025&amp;"/></mixed-citation></ref><ref id="ref54"><mixed-citation id="cit54"><named-content content-type="citation-string">Banerjee D.
+Connexin’s
+connection in breast cancer growth and progression. Int. J. Cell Biol.
+2016, 2016, 9025905. 10.1155/2016/9025905.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1155/2016/9025905"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5011527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27642298"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Cell Biol.&amp;title=Connexin’s connection in breast cancer growth and progression&amp;author=D. Banerjee&amp;volume=2016&amp;publication_year=2016&amp;pages=9025905&amp;pmid=27642298&amp;doi=10.1155/2016/9025905&amp;"/></mixed-citation></ref><ref id="ref55"><mixed-citation id="cit55"><named-content content-type="citation-string">Pai V. P.; Lemire J. M.; Chen Y.; Lin G.; Levin M.
+Local and
+long-range endogenous resting potential gradients antagonistically
+regulate apoptosis and proliferation in the embryonic CNS. Int. J. Dev. Biol.
+2015, 59, 327–340. 10.1387/ijdb.150197ml.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1387/ijdb.150197ml"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10505512"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26198142"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Dev. Biol.&amp;title=Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS&amp;author=V. P. Pai&amp;author=J. M. Lemire&amp;author=Y. Chen&amp;author=G. Lin&amp;author=M. Levin&amp;volume=59&amp;publication_year=2015&amp;pages=327-340&amp;pmid=26198142&amp;doi=10.1387/ijdb.150197ml&amp;"/></mixed-citation></ref><ref id="ref56"><mixed-citation id="cit56"><named-content content-type="citation-string">Chernet B. T.; Levin M.
+Transmembrane voltage
+potential of somatic cells controls oncogene-mediated
+tumorigenesis at long-range. Oncotarget
+2014, 5, 3287–3306. 10.18632/oncotarget.1935.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.18632/oncotarget.1935"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4102810"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24830454"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Oncotarget&amp;title=Transmembrane voltage potential of somatic cells controls oncogene-mediated tumorigenesis at long-range&amp;author=B. T. Chernet&amp;author=M. Levin&amp;volume=5&amp;publication_year=2014&amp;pages=3287-3306&amp;pmid=24830454&amp;doi=10.18632/oncotarget.1935&amp;"/></mixed-citation></ref><ref id="ref57"><mixed-citation id="cit57"><named-content content-type="citation-string">Isomura A.; Kageyama R.
+Ultradian oscillations and pulses:
+coordinating cellular
+responses and cell fate decisions. Development
+2014, 141, 3627–3636. 10.1242/dev.104497.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/dev.104497"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4197574"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25249457"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Development&amp;title=Ultradian oscillations and pulses: coordinating cellular responses and cell fate decisions&amp;author=A. Isomura&amp;author=R. Kageyama&amp;volume=141&amp;publication_year=2014&amp;pages=3627-3636&amp;pmid=25249457&amp;doi=10.1242/dev.104497&amp;"/></mixed-citation></ref><ref id="ref58"><mixed-citation id="cit58"><named-content content-type="citation-string">Deneke V. E.; Di Talia S.
+Chemical waves in cell and developmental biology. J. Cell Biol.
+2018, 217, 1193–1204. 10.1083/jcb.201701158.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1083/jcb.201701158"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5881492"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29317529"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Biol.&amp;title=Chemical waves in cell and developmental biology&amp;author=V. E. Deneke&amp;author=S. Di Talia&amp;volume=217&amp;publication_year=2018&amp;pages=1193-1204&amp;pmid=29317529&amp;doi=10.1083/jcb.201701158&amp;"/></mixed-citation></ref><ref id="ref59"><mixed-citation id="cit59"><named-content content-type="citation-string">Macfelda K.; Kapeller B.; Holly A.; Podesser B. K.; Losert U.; Brandes K.; Goettel P.; Mueller J.
+Bioelectrical signals
+improve cardiac function and modify gene expression of extracellular
+matrix components. ESC Heart Fail.
+2017, 4, 291–300. 10.1002/ehf2.12169.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/ehf2.12169"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5542736"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28772035"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ESC Heart Fail.&amp;title=Bioelectrical signals improve cardiac function and modify gene expression of extracellular matrix components&amp;author=K. Macfelda&amp;author=B. Kapeller&amp;author=A. Holly&amp;author=B. K. Podesser&amp;author=U. Losert&amp;volume=4&amp;publication_year=2017&amp;pages=291-300&amp;pmid=28772035&amp;doi=10.1002/ehf2.12169&amp;"/></mixed-citation></ref><ref id="ref60"><mixed-citation id="cit60"><named-content content-type="citation-string">Miller E. W.
+Small molecule
+fluorescent voltage indicators for studying membrane potential. Curr. Opin. Chem. Biol.
+2016, 33, 74–80. 10.1016/j.cbpa.2016.06.003.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cbpa.2016.06.003"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5018425"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27318561"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Chem. Biol.&amp;title=Small molecule fluorescent voltage indicators for studying membrane potential&amp;author=E. W. Miller&amp;volume=33&amp;publication_year=2016&amp;pages=74-80&amp;pmid=27318561&amp;doi=10.1016/j.cbpa.2016.06.003&amp;"/></mixed-citation></ref><ref id="ref61"><mixed-citation id="cit61"><named-content content-type="citation-string">Krüger J.; Bohrmann J.
+Bioelectric patterning
+during oogenesis: stage-specific
+distribution of membrane potentials, intracellular pH and ion-transport
+mechanisms in Drosophila ovarian follicles. BMC Dev. Biol.
+2015, 15, 1. 10.1186/s12861-015-0051-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12861-015-0051-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4302609"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25591552"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=BMC Dev. Biol.&amp;title=Bioelectric patterning during oogenesis: stage-specific distribution of membrane potentials, intracellular pH and ion-transport mechanisms in Drosophila ovarian follicles&amp;author=J. Krüger&amp;author=J. Bohrmann&amp;volume=15&amp;publication_year=2015&amp;pages=1&amp;pmid=25591552&amp;doi=10.1186/s12861-015-0051-3&amp;"/></mixed-citation></ref><ref id="ref62"><mixed-citation id="cit62"><named-content content-type="citation-string">Lin S.-Z.; Li B.; Lan G.; Feng X.-Q.
+Activation and synchronization of
+the oscillatory morphodynamics in multicellular monolayer. Proc. Natl. Acad. Sci. U.S.A.
+2017, 114, 8157–8162. 10.1073/pnas.1705492114.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1705492114"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5547635"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28716911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U.S.A.&amp;title=Activation and synchronization of the oscillatory morphodynamics in multicellular monolayer&amp;author=S.-Z. Lin&amp;author=B. Li&amp;author=G. Lan&amp;author=X.-Q. Feng&amp;volume=114&amp;publication_year=2017&amp;pages=8157-8162&amp;pmid=28716911&amp;doi=10.1073/pnas.1705492114&amp;"/></mixed-citation></ref></ref-list></sec></sec></body></article>

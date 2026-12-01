@@ -1,16 +1,16 @@
 ---
-title: "Snakes and ladders in the evolution of language , Physics of Life Reviews"
+title: "Snakes and ladders in the evolution of language"
 year: "2024"
 doi: "10.1016/j.plrev.2024.04.007"
 source_format: "pdf"
-source_path: "levin_archive\papers\2024FieldsSnakesAndLaddersInTheEvolutionOfLanguage.pdf"
+source_path: "levin_archive/papers/2024FieldsSnakesAndLaddersInTheEvolutionOfLanguage.pdf"
 pages: 4
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Snakes and ladders in the evolution of language , Physics of Life Reviews
+# Snakes and ladders in the evolution of language
 
 Snakes and ladders in the evolution of language A comment on “`Snakes and ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago” by H. M. Manrique, K. J. Friston and M. J. Walker Chris Fields and Michael Levin Allen Discovery Center, Tufts University, Medford, MA 02155 USA CF: 0000-0002-4812-0744; fieldsres@gmail.com ML: 0000-0001-7292-8084; michael.levin@tufts.edu Manrique, Friston, and Walker [1] point out that it is not enough to invent a handaxe. It is also not enough to invent a handaxe, notice its utility, and employ this new knowledge to update one’s neurocognitive model of chopping things. It is not even enough to do all that, and also remember the kinds of motions needed to make the handaxe, be able to replicate them, infer that a new handaxe is needed when overuse renders the original one dull, and be motivated to make another one when these new circumstances arise. For handaxe making and use to “stick” in the anthropological record, the companions of the inventor also need to notice and incorporate this information, updating their models not just of chopping, but of the affordances of particular kinds of stones. As with mates for “hopeful monsters” [2], this is never assured. As Manrique, Friston, and Walker put it, the handaxe inventor “might discover novel ways of attaining predictable (unsurprising) outcomes, though her behavior, and its outcome, may well have been disregarded by her companions, who learnt nothing from it, much less foresaw potential uses for the novelty” (p. 9). The deep history of handaxes, as Manrique, Friston, and Walker explain it, tells us two things about the Free Energy Principle (FEP; [3,4]) and its manifestation in active inference. First, while the FEP is, in an important sense, “just physics” [5,6,7,8], it is the physics of very complicated, multicomponent systems. Whether individual cells or complex multicellulars like humans, these comprise not just hierarchically mechanistic control systems or “minds” [9], but also hierarchically mechanistic bodies that are capable of some force-delivering motions but not others. Second, the “system of interest” in virtually any biological setting – including any human setting – is not an individual organism but a group. Inference with sticking power is federated inference [10]. Hence while we know that not just ancestral hominins but animals of many species are capable of tool use, what counts is the emergence of tool cultures that standardize and preserve this capability over the long term [11,12,13]. To work in a setting in which snakes – moving parts, potential points of failure – always outnumber ladders, the physics expressed by the FEP must be very robust. One source of robustness is ubiquitous redundancy and hence error-correction capacity. Manrique, Friston, and Walker point out that redundancy can also be a snake: a plurality, at least, of redundant components must be convinced for an innovation to be preserved. One solution is to copy redundant components from a single source, e.g. proteins from DNA, but this just hides the problem under a different shell – mechanisms like gene duplication inject redundancy into “memory” structures, and the community-agreement game must be played again in this new setting.
 

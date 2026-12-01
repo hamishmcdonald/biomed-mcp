@@ -72,7 +72,18 @@ def main() -> None:
     (ARCHIVE / "author_document_pdfs.json").write_text(json.dumps(links, indent=2, ensure_ascii=False), encoding="utf-8")
 
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    paywalled = [e for e in manifest["entries"] if e.get("status") == "paywalled" and e.get("category") == "papers"]
+    # Manifest uses content categories (peer_reviewed, preprint, …), not "papers".
+    wanted = {"peer_reviewed", "preprint", "research", "editorial", "science_for_public"}
+    paywalled = []
+    for e in manifest["entries"]:
+        if e.get("status") != "paywalled":
+            continue
+        depth = e.get("citation_depth")
+        if isinstance(depth, int) and depth > 0:
+            continue
+        cat = (e.get("category") or e.get("content_type") or "").strip().lower()
+        if cat in wanted:
+            paywalled.append(e)
 
     recovered = 0
     for e in paywalled:

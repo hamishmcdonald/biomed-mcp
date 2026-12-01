@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2021LevinTechnologicalApproachToMindEverywher
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds
 
 - M L Michael Levin 1,2 *

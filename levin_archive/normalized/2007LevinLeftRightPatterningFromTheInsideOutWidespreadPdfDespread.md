@@ -3,7 +3,7 @@ title: "Left-right patterning from the inside out: widespread evidence for intra
 year: "2007"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2007LevinLeftRightPatterningFromTheInsideOutWidespread.pdf"
+source_path: "levin_archive/papers/2007LevinLeftRightPatterningFromTheInsideOutWidespread.pdf"
 pages: 17
 content_suspect: false
 quality: "ok"

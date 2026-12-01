@@ -3,7 +3,7 @@ title: "Towards an Ethics of Autopoietic Technology: Stress, Care, and Intellige
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023WitkowskiTowardsAnEthicsOfAutopoieticTechnologyStressCare.pdf"
+source_path: "levin_archive/papers/2023WitkowskiTowardsAnEthicsOfAutopoieticTechnologyStressCare.pdf"
 pages: 13
 content_suspect: false
 quality: "ok"

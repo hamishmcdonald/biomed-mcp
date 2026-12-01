@@ -3,7 +3,7 @@ title: "Bioelectric signalling via potassium channels: a mechanism for craniofac
 year: "2016"
 doi: "10.1113/JP271930/full"
 source_format: "markdown"
-source_path: "levin_archive\papers\2016AdamsBioelectricSignalingViaPotassiumChannelsAMechanismFor.md"
+source_path: "levin_archive/papers/2016AdamsBioelectricSignalingViaPotassiumChannelsAMechanismFor.md"
 quality: "ok"
 quality_reasons: ""
 ---

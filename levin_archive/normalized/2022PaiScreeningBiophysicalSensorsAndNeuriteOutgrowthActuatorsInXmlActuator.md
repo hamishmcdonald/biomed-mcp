@@ -3,7 +3,7 @@ title: "Screening Biophysical Sensors and Neurite Outgrowth Actuators in Human I
 year: "2022"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2022PaiScreeningBiophysicalSensorsAndNeuriteOutgrowthActuator.xml"
+source_path: "levin_archive/papers/2022PaiScreeningBiophysicalSensorsAndNeuriteOutgrowthActuator.xml"
 quality: "ok"
 quality_reasons: ""
 ---

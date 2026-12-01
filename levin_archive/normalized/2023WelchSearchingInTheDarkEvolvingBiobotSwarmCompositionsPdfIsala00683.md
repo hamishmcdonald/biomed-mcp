@@ -3,7 +3,7 @@ title: "Searching in the Dark: Evolving Biobot Swarm Compositions to Efficiently
 year: "2023"
 doi: "10.1162/isal_a_00683"
 source_format: "pdf"
-source_path: "levin_archive\papers\2023WelchSearchingInTheDarkEvolvingBiobotSwarmCompositions.pdf"
+source_path: "levin_archive/papers/2023WelchSearchingInTheDarkEvolvingBiobotSwarmCompositions.pdf"
 pages: 9
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Selective Serotonin Reuptake Inhibitor Use During Pregnancy and Major Ma
 year: "2019"
 doi: "10.1089/bioe.2018.0003"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019BerardSelectiveSerotoninReuptakeInhibitorUseDuringPregnancy.md"
+source_path: "levin_archive/papers/2019BerardSelectiveSerotoninReuptakeInhibitorUseDuringPregnancy.md"
 quality: "ok"
 quality_reasons: ""
 ---

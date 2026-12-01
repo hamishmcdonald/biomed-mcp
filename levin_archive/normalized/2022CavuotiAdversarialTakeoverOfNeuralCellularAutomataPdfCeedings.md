@@ -3,7 +3,7 @@ title: "Adversarial Takeover of Neural Cellular Automata"
 year: "2022"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2022CavuotiAdversarialTakeoverOfNeuralCellularAutomataProceedings.pdf"
+source_path: "levin_archive/papers/2022CavuotiAdversarialTakeoverOfNeuralCellularAutomataProceedings.pdf"
 pages: 8
 content_suspect: false
 quality: "ok"

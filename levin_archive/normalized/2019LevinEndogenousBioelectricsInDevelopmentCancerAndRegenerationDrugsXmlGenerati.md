@@ -3,7 +3,7 @@ title: "Endogenous Bioelectrics in Development, Cancer, and Regeneration: Drugs 
 year: "2019"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2019LevinEndogenousBioelectricsInDevelopmentCancerAndRegenerati.xml"
+source_path: "levin_archive/papers/2019LevinEndogenousBioelectricsInDevelopmentCancerAndRegenerati.xml"
 quality: "ok"
 quality_reasons: ""
 ---

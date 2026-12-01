@@ -3,7 +3,7 @@ title: "Morphogenetic fields in embryogenesis, regeneration, and cancer: Non-loc
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012LevinMorphogeneticFieldsInEmbryogenesisRegenerationAndCance.md"
+source_path: "levin_archive/papers/2012LevinMorphogeneticFieldsInEmbryogenesisRegenerationAndCance.md"
 quality: "ok"
 quality_reasons: ""
 ---

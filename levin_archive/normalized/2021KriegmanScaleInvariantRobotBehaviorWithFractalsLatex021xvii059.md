@@ -3,7 +3,7 @@ title: "Scale invariant robot behavior with fractals"
 year: "2021"
 doi: "10.15607/RSS.2021.XVII.059"
 source_format: "latex"
-source_path: "levin_archive\papers\2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsSciencLatex"
+source_path: "levin_archive/papers/2021KriegmanScaleInvariantRobotBehaviorWithFractalsRoboticsSciencLatex"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
 ---

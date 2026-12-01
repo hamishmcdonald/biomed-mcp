@@ -125,6 +125,12 @@ def doi_key(doi: str) -> str:
     return (doi or "").strip().lower().rstrip("/")
 
 
+def resolve_local(rel: str) -> Path:
+    """Manifest paths are often Windows-style (levin_archive\\papers\\...)."""
+    rel = (rel or "").replace("\\", "/").lstrip("./")
+    return ROOT / rel
+
+
 def main() -> None:
     m = json.loads(MANIFEST.read_text(encoding="utf-8"))
     obtained = []
@@ -133,11 +139,13 @@ def main() -> None:
         if st not in FORMAT_RANK:
             continue
         rel = e.get("local_path") or ""
-        path = ROOT / rel
+        path = resolve_local(rel)
         if not rel or not path.exists():
             continue
         e = dict(e)
         e["_manifest_index"] = idx
+        # Keep a slash-normalized path for downstream tools on Linux.
+        e["local_path"] = str(path.relative_to(ROOT)).replace("\\", "/")
         obtained.append(e)
 
     # Group by DOI when present; else by year+normalized title
@@ -163,7 +171,7 @@ def main() -> None:
         for e in items_sorted:
             fmt = e["status"]
             rel = e["local_path"]
-            path = ROOT / rel
+            path = resolve_local(rel)
             size = source_size(path, fmt)
             reason = None
 

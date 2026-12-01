@@ -3,7 +3,7 @@ title: "Endogenous bioelectrical networks store non-genetic patterning informati
 year: "2014"
 doi: "10.1113/jphysiol.2014.271940"
 source_format: "markdown"
-source_path: "levin_archive\papers\2014LevinEndogenousBioelectricalNetworksStoreNonGeneticPatterni.md"
+source_path: "levin_archive/papers/2014LevinEndogenousBioelectricalNetworksStoreNonGeneticPatterni.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "A platform for automated training of mammalian cell physiology"
 year: "2026"
 doi: "10.64898/2026.08.13.744473"
 source_format: "markdown"
-source_path: "levin_archive\papers\2026EricksonAPlatformForAutomatedTrainingOfMammalianCell.md"
+source_path: "levin_archive/papers/2026EricksonAPlatformForAutomatedTrainingOfMammalianCell.md"
 quality: "ok"
 quality_reasons: ""
 ---

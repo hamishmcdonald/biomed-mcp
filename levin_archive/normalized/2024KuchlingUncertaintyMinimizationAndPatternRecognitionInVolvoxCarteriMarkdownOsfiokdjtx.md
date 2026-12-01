@@ -3,7 +3,7 @@ title: "Uncertainty minimization and pattern recognition in Volvox carteri and V
 year: "2024"
 doi: "10.31219/osf.io/kdjtx"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxCarteri.md"
+source_path: "levin_archive/papers/2024KuchlingUncertaintyMinimizationAndPatternRecognitionInVolvoxCarteri.md"
 quality: "ok"
 quality_reasons: ""
 ---

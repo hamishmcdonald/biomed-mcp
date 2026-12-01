@@ -3,7 +3,7 @@ title: "There’s Plenty of Room Right Here: Biological Systems as Evolved, Over
 year: "2023"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2023BongardThereSPlentyOfRoomRightHereBiological.xml"
+source_path: "levin_archive/papers/2023BongardThereSPlentyOfRoomRightHereBiological.xml"
 quality: "ok"
 quality_reasons: ""
 ---

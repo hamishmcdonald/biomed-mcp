@@ -675,3 +675,20 @@ Description of Additional Supplementary Files
 RNA-sequencing data generated during the study are available in the NCBI GEO public repository with accession no. GSE245782 . Source data are provided in this paper.
 
 The code used in this study is deposited at GitHub found at https://github.com/wesleypclawson/CEMA_Model .
+
+## Bibliography
+
+- {{cite key="Press_2020" text="Press, 2020"}}
+- {{cite key="Press_2019" text="Press, 2019"}}
+- {{cite key="Springer_2013" text="Springer, 2013"}}
+- {{cite key="AAAI_2006" text="AAAI, 2006"}}
+- {{cite key="Press_2010" text="Press, 2010"}}
+- {{cite key="Press_1999" text="Press, 1999"}}
+- {{cite key="Springer_2015" text="Springer, 2015"}}
+- {{cite key="Press_2004" text="Press, 2004"}}
+- {{cite key="Saunders_2008" text="Saunders, 2008"}}
+- {{cite key="Press_2009" text="Press, 2009"}}
+- {{cite key="Routledge_1998" text="Routledge, 1998"}}
+- {{cite key="Press_2006" text="Press, 2006"}}
+- {{cite key="Press_2000" text="Press, 2000"}}
+- {{cite key="Science_1967" text="Science, 1967"}}

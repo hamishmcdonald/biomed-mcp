@@ -3,7 +3,7 @@ title: "Top-down models in biology: explanation and control of complex living sy
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016PezzuloTopDownModelsInBiologyExplanationAndControl.md"
+source_path: "levin_archive/papers/2016PezzuloTopDownModelsInBiologyExplanationAndControl.md"
 quality: "ok"
 quality_reasons: ""
 ---

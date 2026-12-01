@@ -3,7 +3,7 @@ title: "Optimization of Oligomer Stamping Technique for Normally Closed Elastome
 year: "2023"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2023DunganOptimizationOfOligomerStampingTechniqueForNormallyClo.xml"
+source_path: "levin_archive/papers/2023DunganOptimizationOfOligomerStampingTechniqueForNormallyClo.xml"
 quality: "ok"
 quality_reasons: ""
 ---

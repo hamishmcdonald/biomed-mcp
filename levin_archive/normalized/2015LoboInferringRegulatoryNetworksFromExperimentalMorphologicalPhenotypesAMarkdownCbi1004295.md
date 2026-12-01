@@ -1,13 +1,14 @@
 ---
-title: "Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration , PLoS Computational Biology , 11(6): e1004295"
+title: "Inferring Regulatory Networks from Experimental Morphological Phenotypes: A Computational Method Reverse-Engineers Planarian Regeneration"
 year: "2015"
 doi: "10.1371/journal.pcbi.1004295"
 source_format: "markdown"
-source_path: "levin_archive\papers\2015LoboInferringRegulatoryNetworksFromExperimentalMorphologica.md"
+source_path: "levin_archive/papers/2015LoboInferringRegulatoryNetworksFromExperimentalMorphologica.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Inferring regulatory networks from experimental morphological phenotypes: a computational method reverse-engineers planarian regeneration , PLoS Computational Biology , 11(6): e1004295
+
+# Inferring Regulatory Networks from Experimental Morphological Phenotypes: A Computational Method Reverse-Engineers Planarian Regeneration
 
 ## Abstract
 
@@ -19,7 +20,7 @@ Developmental and regenerative biology experiments are producing a huge number o
 
 Citation: Lobo D, Levin M 2015 Inferring Regulatory Networks from Experimental Morphological Phenotypes: A Computational Method Reverse-Engineers Planarian Regeneration. PLoS Comput Biol 11(6):
  e1004295.
-
+ 
  {{cite key="10.1371/journal.pcbi.1004295" doi="10.1371/journal.pcbi.1004295" text="10.1371/journal.pcbi.1004295"}}
 
 Editor: Jeffrey J. Saucerman, University of Virginia, UNITED STATES
@@ -48,6 +49,10 @@ No tools yet exist for mining the published datasets of experimental morphologic
 
 We present here an automated method for the discovery of regulatory networks explaining the morphological patterning results from surgical, genetic, and pharmacological perturbation experiments ( Fig 1 ). Our system integrates a formalization of the published results in planarian regeneration, a versatile in silico simulator in which the patterning properties of any regulatory network can be quantitatively tested in a regeneration assay, and a machine learning module that evolves networks whose patterning behavior optimally matches the dataset of planarian results. We demonstrate that regulatory networks comprising specific biological products can be automatically inferred from phenotypic morphological data resulting from functional experiments by an evolutionary computation process. The formalized experimental descriptions of surgical manipulations, genetic and pharmacologic treatments, and resultant phenotypes are used to infer the necessary and sufficient molecular products, their interactions, and the spatial and temporal dynamics of a regulatory network explaining the given set of phenotypic experiments.
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) Surgical, genetic, and pharmacological experiments result in a set of patterning phenotypes. ( B ) Using a mathematical functional ontology, the experimental manipulations and the resultant phenotypes are formalized in a database. ( C ) Without any further knowledge beyond that dataset, the algorithm automatically infers a regulatory network that, when quantitatively modeled in a simulator, explains all the resultant phenotypes in the experiments. Discovered regulatory networks comprise specific genetic products ( β-catenin , notum , wnt1 ), phenotypic products (head, trunk, tail, wound signal), and yet-unidentified products (labeled with single letters, e.g. ‘a’). Products can travel intercellularly (dashed border) or be intracellularly confined (solid border). Regulatory interactions can activate (blue lines) or repress (red lines) a product and these can be combined in a necessary (dashed lines) or sufficient (solid lines) fashion.
 
 ( A ) Surgical, genetic, and pharmacological experiments result in a set of patterning phenotypes. ( B ) Using a mathematical functional ontology, the experimental manipulations and the resultant phenotypes are formalized in a database. ( C ) Without any further knowledge beyond that dataset, the algorithm automatically infers a regulatory network that, when quantitatively modeled in a simulator, explains all the resultant phenotypes in the experiments. Discovered regulatory networks comprise specific genetic products ( β-catenin , notum , wnt1 ), phenotypic products (head, trunk, tail, wound signal), and yet-unidentified products (labeled with single letters, e.g. ‘a’). Products can travel intercellularly (dashed border) or be intracellularly confined (solid border). Regulatory interactions can activate (blue lines) or repress (red lines) a product and these can be combined in a necessary (dashed lines) or sufficient (solid lines) fashion.
@@ -61,6 +66,10 @@ In inferring regulatory networks from phenotypic experimental data, unambiguous 
 ### Method to infer regulatory networks from morphological outcomes
 
 We developed a generalized method to infer regulatory networks from a set of formalized, morphology-based experiments ( Fig 2 ). Focusing on the planarian regeneration data [ 68 ] for the first proof-of-principle, our goal was to identify a regulatory network that could be executed on every cell in a virtual worm such that the patterning outcomes of simulated experiments would match the published data. Based on evolutionary computation principles [ 69 ], the algorithm maintains an evolving population of candidate regulatory networks for searching the space of possible networks. The algorithm searches simultaneously for the necessary products, topology, specific regulatory interactions, and parameters of the regulatory networks, which are implemented as a non-linear system of partial differential equations. Nodes in the regulatory network can represent either signaling products or special products with a phenotypic meaning specific to the dataset (head, trunk, and tail regions in the worm).
+
+- PNG larger image
+
+- TIFF original image
 
 Taking a dataset of formalized experiments as input, the algorithm cyclically generates candidate regulatory networks, simulates the experimental manipulations, and discards the networks with the highest errors (lowest predictive power); this process is repeated until a network with zero error is found.
 
@@ -76,6 +85,10 @@ Thus, each candidate network model is tested in a virtual worm, under simulated 
 
 Using this algorithmic approach, we inferred novel regulatory networks ( Fig 3 and S1 – S6 Movies) explaining the experimental data presented in a selection of key papers [ 72 – 79 ] studying the head-versus-tail regeneration decision making in the planarian flatworms S . mediterranea and D . japonica . First, we formalized datasets containing the surgical manipulations, pharmacological and genetic treatments, and their resultant experimental phenotypes for each of the selected papers. We next applied the method individually to each dataset to infer the subjacent regulatory networks explaining the experimental data presented on each of the papers. For each dataset, the algorithm found a complete system of differential equations ( S1 File ) that represent a regulatory network explaining the dynamical regeneration of the correct position, 2D shape, and proportions of the head, trunk, and tail regions of all the experimental phenotypes in each dataset.
 
+- PNG larger image
+
+- TIFF original image
+
 The algorithm infers both the parameters and topology of the regulatory networks containing specific experimentally-perturbed products when available and unknown products when necessary, and explaining the regeneration dynamics of the correct position, shape, and proportions of the head, trunk, and tail regions of the worm for all the experiments in each dataset. ( A ) β-catenin / APC knock-down experiments. ( B ) wnt1 / wnt11-5 knock-down experiments [ 75 ]. ( C) β-catenin / notum / wnt1 knock-down experiments [ 76 ]; ( D ) β-catenin / hh / wnt1 / ptc knock-down experiments [ 77 ]; ( E ) Gap junction communication blockage with octanol [ 78 ]; ( F ) Classical trunk/anterior/posterior fragment cuts [ 79 ].
 
 The algorithm infers both the parameters and topology of the regulatory networks containing specific experimentally-perturbed products when available and unknown products when necessary, and explaining the regeneration dynamics of the correct position, shape, and proportions of the head, trunk, and tail regions of the worm for all the experiments in each dataset. ( A ) β-catenin / APC knock-down experiments. ( B ) wnt1 / wnt11-5 knock-down experiments [ 75 ]. ( C) β-catenin / notum / wnt1 knock-down experiments [ 76 ]; ( D ) β-catenin / hh / wnt1 / ptc knock-down experiments [ 77 ]; ( E ) Gap junction communication blockage with octanol [ 78 ]; ( F ) Classical trunk/anterior/posterior fragment cuts [ 79 ].
@@ -86,6 +99,10 @@ Remarkably, without any prior knowledge of genetic expression patterns or regula
 
 Fig 4 shows two experiments performed in silico using the regulatory network discovered from the search of the model in Fig 3A . The concentration dynamics during both experiments are shown for a selection of locations in the virtual worm. In the control experiment ( Fig 4B ), no genetic or pharmacological perturbation was applied to the worm, resulting in the regeneration of the correct head-trunk-tail pattern. However, when β-catenin is blocked in the second experiment ( Fig 4C ), the same regulatory network predicts the regeneration of a double-head worm, which is the exact phenotype resulting from the experiments in vivo . The discovered regulatory network also predicted the known role of APC inhibiting β-catenin , which explains the resultant double-tail phenotype after APC (RNAi) ( Fig 3A ).
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) Regulatory network used in the experiment, corresponding to the inferred network shown in Fig 3A . ( B ) An experiment is performed by loading and initializing the product concentrations according to the wild-type morphology, integrating the network equations, performing the manipulation specified in the experiment, and integrating for a second time the network equations. The product concentrations over time from a selection of locations in the worm are shown. Graph colors correspond to product colors in panel A. ( C ) Knock-down of β-catenin (RNAi) is simulated by setting its production constant to zero, which alters the dynamics of the network and results in the regeneration of a double-head morphology.
 
 ( A ) Regulatory network used in the experiment, corresponding to the inferred network shown in Fig 3A . ( B ) An experiment is performed by loading and initializing the product concentrations according to the wild-type morphology, integrating the network equations, performing the manipulation specified in the experiment, and integrating for a second time the network equations. The product concentrations over time from a selection of locations in the worm are shown. Graph colors correspond to product colors in panel A. ( C ) Knock-down of β-catenin (RNAi) is simulated by setting its production constant to zero, which alters the dynamics of the network and results in the regeneration of a double-head morphology.
@@ -93,6 +110,10 @@ Fig 4 shows two experiments performed in silico using the regulatory network dis
 {{cite key="10.1371/journal.pcbi.1004295.g004" doi="10.1371/journal.pcbi.1004295.g004" text="10.1371/journal.pcbi.1004295.g004"}}
 
 Multiple knock-downs in the wnt1/wnt11-5 regulatory pathway are necessary to perturb the resultant phenotype from a trunk fragment [ 75 ] ( wnt1 and wnt11-5 were known as wntP-1 and wntP-2 , respectively [ 80 ]). When we applied the automated method to this dataset, the resultant model found consisted in a redundant modular network ( Fig 3B ). Fig 5 illustrates the experiments in this dataset performed in silico with the network automatically discovered. The regulatory network presents both wnt1 and wnt11-5 activating the regeneration of tail and inhibiting the regeneration of head, and both of them activated by an unknown common product. Due to this redundancy in the network design, the knock-down of either wnt1 or wnt11-5 results in the same phenotype than the control: the correct head-trunk-tail pattern. However, when both wnt1 and wnt11-5 are simultaneously knocked down, the regenerated phenotype is then a double-head worm, similarly to the phenotypes obtained in vivo .
+
+- PNG larger image
+
+- TIFF original image
 
 ( A ) Regulatory network used in the experiments, corresponding to the inferred network shown in Fig 3B . ( B ) First stage of the simulation, where the wild-type morphology is loaded, and the regulatory network is numerically simulated for a constant amount of time, converging to a stable state. The product concentrations of the anterior-posterior middle line are shown during different time steps. ( C-F ) Second stage of the simulation of a set of knock-down experiments. Starting with the resultant stable state in the first stage, the manipulations are performed, and the regulatory network is numerically simulated for a constant amount of time, converging to a stable state. The simulation shows how a simple cut or a single knock-down of either wnt1 or wnt11-5 results in the wild-type morphology, but a double knock-down of both wnt1 and wnt11-5 results in a double-head morphology.
 
@@ -102,6 +123,10 @@ Multiple knock-downs in the wnt1/wnt11-5 regulatory pathway are necessary to per
 
 The inferring method iteratively produces regulatory networks that better predict the experiments in the dataset. Fig 6 shows a selection of candidate regulatory networks generated during the search of the model in Fig 3C (see S1 File for the system of equations for each regulatory network). The initial random regulatory networks (generation 0) usually cannot reproduce any of the resultant phenotypes in the dataset, neither maintain the wild type morphology pattern. New candidate regulatory networks are generated by randomly combining previous networks and performing random changes, additions, and deletions, including nodes representing knocked-down genes in the experiments or unknown nodes found de novo . Incrementally, the new candidate networks can explain a higher number of experiments, and the final regulatory network can correctly explain all the experiments in the dataset.
 
+- PNG larger image
+
+- TIFF original image
+
 Networks early in the search have low complexity and a limited capacity to explain the experiments in the dataset. The algorithm produces new networks by adding, deleting, and modifying products and regulations, until a network perfectly explaining all the experiments is found. The networks shown are a selection from the search of the model presented in Fig 3C .
 
 Networks early in the search have low complexity and a limited capacity to explain the experiments in the dataset. The algorithm produces new networks by adding, deleting, and modifying products and regulations, until a network perfectly explaining all the experiments is found. The networks shown are a selection from the search of the model presented in Fig 3C .
@@ -109,6 +134,10 @@ Networks early in the search have low complexity and a limited capacity to expla
 {{cite key="10.1371/journal.pcbi.1004295.g006" doi="10.1371/journal.pcbi.1004295.g006" text="10.1371/journal.pcbi.1004295.g006"}}
 
 The time to converge to a satisfactory regulatory network depends on the complexity and quantity of the experiments included in the input dataset ( Fig 7 ). The inferring algorithm is intrinsically parallel, since the simulation and evaluation of a population of candidate regulatory networks can be done independently. Using a parallel implementation of the algorithm in a computer cluster, the time to find a regulatory network from knock-down experiments ranged from an average of one hour for four-experiment datasets to seven hours for eight-experiment datasets. Datasets with experiments blocking the diffusion of a product averaged four hours. The dataset with three classical cut experiments averaged a time to find of 21 hours, suggesting a higher difficulty in inferring de novo all the unknown components in the regulatory network.
+
+- PNG larger image
+
+- TIFF original image
 
 The computation time increases with the number of experiments in the dataset and their complexity. Knock-down experiments (RNAi) are faster to process than diffusion blocking experiments (GJC), with surgical cut experiments being the most difficult to infer. Letters refer to panels in Fig 3 . Error bars denote the standard deviation.
 
@@ -120,6 +149,10 @@ We can visualize the evolution of regulatory networks during a search process by
 
 We next applied the algorithm to a combined experimental dataset comprising all the selected head-versus-tail planarian regeneration papers to determine whether our approach could identify a comprehensive regulatory network of planarian regeneration ( Fig 8 and S7 Movie ). Remarkably, after 42 hours, the algorithm returned the discovered system of equations ( S1 File ) representing a regulatory network that correctly predicts all 16 experiments included in the dataset. The network comprises seven known regulatory molecules inferred from knock-down experiments, one unknown gap junction-permeable diffusible product inferred from a gap junction blockage experiment, and two unknown general regulatory products. This automatically inferred regulatory network represents the most comprehensive model of planarian regeneration found to date, the only known model that mechanistically explains anterior-posterior polarity determination in planaria under many different functional experiments, and the first patterning model discovered from morphological outcomes by an automated method—a new successful application towards the augmenting of scientific discovery with artificial intelligence [ 81 – 83 ].
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) Regulatory network found by the automated system, which explains the combined phenotypic experimental data of the key publications of head-trunk-tail planarian regeneration. ( B ) Simulation of the 16 experiments comprising the dataset, resulting in the same reported experimental phenotypes. ( C ) Evolution of the error and complexity (number of products and regulations) of the best regulatory network in the population over time during the algorithm search.
 
 ( A ) Regulatory network found by the automated system, which explains the combined phenotypic experimental data of the key publications of head-trunk-tail planarian regeneration. ( B ) Simulation of the 16 experiments comprising the dataset, resulting in the same reported experimental phenotypes. ( C ) Evolution of the error and complexity (number of products and regulations) of the best regulatory network in the population over time during the algorithm search.
@@ -130,6 +163,10 @@ In order to characterize the two unknown regulatory products identified by the a
 
 We next tested whether some regulatory pathways were robustly found by the search method—consistently discovered by independent evolutionary searches. To this end, we performed multiple runs of the method with the same comprehensive set of experiments. These searches resulted in three different regulatory networks that can correctly reproduce the complete set of experiments (Fig 9A – 9C ; A being the most parsimonious network that was presented in Fig 8 ). All the regulations shared by these three networks are seen together in a common subnetwork ( Fig 9D ). Remarkably, 14 regulatory interactions were consistently found by the search method, suggesting that these relationships are the most important interactions explaining the comprehensive dataset of experiments.
 
+- PNG larger image
+
+- TIFF original image
+
 ( A-C ) Regulatory networks found by the automated system during three different searches with the same 16 experiments of head-trunk-tail planarian regeneration as the input dataset. The three found networks can correctly explain all the experiments in the comprehensive dataset. ( D ) Common regulatory interactions present in the three found networks. These regulations consistently found by the automated method represent the most robust interactions that can be extracted from the comprehensive dataset.
 
 ( A-C ) Regulatory networks found by the automated system during three different searches with the same 16 experiments of head-trunk-tail planarian regeneration as the input dataset. The three found networks can correctly explain all the experiments in the comprehensive dataset. ( D ) Common regulatory interactions present in the three found networks. These regulations consistently found by the automated method represent the most robust interactions that can be extracted from the comprehensive dataset.
@@ -137,6 +174,10 @@ We next tested whether some regulatory pathways were robustly found by the searc
 {{cite key="10.1371/journal.pcbi.1004295.g009" doi="10.1371/journal.pcbi.1004295.g009" text="10.1371/journal.pcbi.1004295.g009"}}
 
 Finally, we tested the robustness and predictive ability of the regulatory networks found by our automated method in an experiment designed to test the predictive value of the discovered models for data they had never seen (not included in the search process). We omitted three key experiments from the comprehensive dataset, and used the automated method to find a regulatory network that could correctly reproduce this reduced (partial) dataset (Fig 10A and 10B ). Crucially, the found regulatory network correctly predicted the outcomes of these three novel experiments—the model correctly explained the outcomes that were not known to it during the search ( Fig 10C ). These results validate the ability of the automated search method to find regulatory networks capable of not only explaining the resultant phenotypes from the experiments performed in vivo included in the learning dataset, but also of predicting the resultant phenotypes from novel experiments. We conclude that the networks uncovered by this system have predictive value for novel results, in addition to helping to understand existing data from which they were extracted.
+
+- PNG larger image
+
+- TIFF original image
 
 ( A ) Regulatory network found by the automated system from a reduced comprehensive dataset excluding three experiments. ( B ) Simulations of the reduced dataset of experiments used during the search with the found network result in the regeneration of the correct phenotypes. ( C ) Simulations of the three novel experiments not included during the search with the found network result in the exact correct phenotypes obtained in vivo .
 
@@ -284,217 +325,827 @@ Conceived and designed the experiments: DL ML. Performed the experiments: DL. An
 
 - 1. Lobo D, Beane WS, Levin M. Modeling planarian regeneration: a primer for reverse-engineering the worm. PLoS Comp Biol. 2012;8(4):e1002481. pmid:22570595 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 2. Brockes JP, Kumar A. Appendage regeneration in adult vertebrates and implications for regenerative medicine. Science. 2005;310(5756):1919–23. Epub 2005/12/24. pmid:16373567. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 3. Farinella-Ferruzza N. The transformation of a tail into a limb after xenoplastic transformation. Experientia. 1956;15:304–5. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 4. Guyenot E, Schotte OE. Greffe de regenerat et differenciation induite. Comptes Rendus de Societe de Phys His Nat Geneve. 1927;44:21–3. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 5. Vandenberg LN, Adams DS, Levin M. Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology. Dev Dyn. 2012;241(5):863–78. pmid:ISI:000302861200004. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 6. Reddien PW, Sánchez Alvarado A. Fundamentals of planarian regeneration. Annu Rev Cell Dev Biol. 2004;20:725–57. pmid:15473858 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 7. Buetow KH. Cyberinfrastructure: Empowering a "Third Way" in biomedical research. Science. 2005;308(5723):821–4. pmid:15879210 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 8. Oates AC, Gorfinkiel N, Gonzalez-Gaitan M, Heisenberg CP. Quantitative approaches in developmental biology. Nature reviews Genetics. 2009;10(8):517–30. Epub 2009/07/09. pmid:19584811. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 9. Dowell RD, Ryan O, Jansen A, Cheung D, Agarwala S, Danford T, et al. Genotype to phenotype: A complex problem. Science. 2010;328(5977):469-. pmid:WOS:000276952400033. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 10. Kicheva A, Cohen M, Briscoe J. Developmental pattern formation: insights from physics and biology. Science. 2012;338(6104):210–2. Epub 2012/10/16. pmid:23066071. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 11. Barkai N, Ben-Zvi D. 'Big frog, small frog'—maintaining proportions in embryonic development. Febs J. 2009;276(5):1196–207. pmid:19175672. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 12. Niehrs C. On growth and form: a Cartesian coordinate system of Wnt and BMP signaling specifies bilaterian body axes. Development. 2010;137(6):845–57. pmid:ISI:000274887300001. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 13. Economou AD, Green JB. Thick and thin fingers point out Turing waves. Genome biology. 2013;14(1):101. Epub 2013/01/26. pmid:23347888. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 14. Winkler DA, Burden FR, Halley JD. Predictive mesoscale network model of cell fate decisions during C . elegans embryogenesis. Artif Life. 2009;15(4):411–21. pmid:19463059. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 15. Pohl C, Bao Z. Chiral forces organize left-right patterning in C . elegans by uncoupling midline and anteroposterior axis. Dev Cell. 2010;19(3):402–12. Epub 2010/09/14. S1534-5807(10)00389-8 [pii] pmid:20833362. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 16. Fisher J, Piterman N, Hajnal A, Henzinger TA. Predictive Modeling of Signaling Crosstalk during C. elegans Vulval Development. PLoS computational biology. 2007;3(5):e92. pmid:17511512 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 17. Kim KJ. Ingeneue: a software tool to simulate and explore genetic regulatory networks. Methods Mol Biol. 2009;500:169–200. Epub 2009/04/29. pmid:19399429. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 18. Salazar-Ciudad I, Jernvall J. A gene network model accounting for development and evolution of mammalian teeth. Proc Natl Acad Sci USA. 2002;99(12):8116–20. Epub 2002/06/06. pmid:12048258; PubMed Central PMCID: PMC123030. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 19. Salazar-Ciudad I, Jernvall J. A computational model of teeth and the developmental origins of morphological variation. Nature. 2010;464(7288):583–6. Epub 2010/03/12. pmid:20220757. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 20. Bodnar J, Bradley M. Programming the Drosophila embryo 2. Cell Biochem Biophys. 2001;34(2):153–90. pmid:11898863 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 21. Bodnar JW. Programming the Drosophila embryo. J Theor Biol. 1997;188(4):391–445. Epub 1998/02/21. S0022-5193(96)90328-8 [pii] pmid:9367733. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 22. Slack JM. A serial threshold theory of regeneration. J Theor Biol. 1980;82(1):105–40. pmid:7401653. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 23. Meinhardt H. Beta-catenin and axis formation in planarians. Bioessays. 2009;31(1):5–9. pmid:19154002 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 24. Meinhardt H. Models of biological pattern formation: from elementary steps to the organization of embryonic axes. Current topics in developmental biology. 2008;81:1–63. Epub 2007/11/21. pmid:18023723. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 25. Moustakas-Verho JE, Zimm R, Cebra-Thomas J, Lempiäinen NK, Kallonen A, Mitchell KL, et al. The origin and loss of periodic patterning in the turtle shell. Development. 2014;141(15):3033–9. pmid:25053434 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 26. Hoyos E, Kim K, Milloz J, Barkoulas M, Pénigault J-B, Munro E, et al. Quantitative Variation in Autocrine Signaling and Pathway Crosstalk in the Caenorhabditis Vulval Network. Curr Biol. 21(7):527–38. pmid:21458263 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 27. von Dassow G, Meir E, Munro E, Odell G. The segment polarity network is a robust developmental module. Nature. 2000;406(6792):188–92. pmid:10910359 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 28. Sheth R, Marcon L, Bastida MF, Junco M, Quintana L, Dahn R, et al. Hox genes regulate digit patterning by controlling the wavelength of a Turing-type mechanism. Science. 2012;338(6113):1476–80. Epub 2012/12/15. pmid:23239739. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 29. Raspopovic J, Marcon L, Russo L, Sharpe J. Digit patterning is controlled by a Bmp-Sox9-Wnt Turing network modulated by morphogen gradients. Science. 2014;345(6196):566–70. pmid:25082703 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 30. Lobo D, Solano M, Bubenik GA, Levin M. A linear-encoding model explains the variability of the target morphology in regeneration. J R Soc Interface. 2014;11(92). View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 31. Yeung MKS, Tegnér J, Collins JJ. Reverse engineering gene networks using singular value decomposition and robust regression. Proceedings of the National Academy of Sciences. 2002;99(9):6163–8. pmid:11983907 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 32. Tegner J, Yeung MK, Hasty J, Collins JJ. Reverse engineering gene networks: integrating genetic perturbations with dynamical modeling. Proc Natl Acad Sci USA. 2003;100(10):5944–9. Epub 2003/05/06. pmid:12730377; PubMed Central PMCID: PMC156306. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 33. Gardner TS, di Bernardo D, Lorenz D, Collins JJ. Inferring genetic networks and identifying compound mode of action via expression profiling. Science. 2003;301(5629):102–5. pmid:ISI:000183914700043. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 34. Basso K, Margolin AA, Stolovitzky G, Klein U, Dalla-Favera R, Califano A. Reverse engineering of regulatory networks in human B cells. Nat Genet. 2005;37(4):382–90. pmid:15778709. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 35. Bonneau R, Reiss DJ, Shannon P, Facciotti M, Hood L, Baliga NS, et al. The Inferelator: an algorithm for learning parsimonious regulatory networks from systems-biology data sets de novo. Genome Biol. 2006;7(5). Artn R36 pmid:ISI:000238712900011. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 36. Margolin AA, Nemenman I, Basso K, Wiggins C, Stolovitzky G, Dalla Favera R, et al. ARACNE: an algorithm for the reconstruction of gene regulatory networks in a mammalian cellular context. BMC Bioinformatics. 2006;7 Suppl 1:S7. pmid:16723010; PubMed Central PMCID: PMC1810318. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 37. Bonneau R, Facciotti MT, Reiss DJ, Schmid AK, Pan M, Kaur A, et al. A predictive model for transcriptional control of physiology in a free living cell. Cell. 2007;131(7):1354–65. pmid:WOS:000252217200023. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 38. Faith JJ, Hayete B, Thaden JT, Mogno I, Wierzbowski J, Cottarel G, et al. Large-Scale Mapping and Validation of Escherichia coli Transcriptional Regulation from a Compendium of Expression Profiles. PLoS Biol. 2007;5(1):e8. pmid:17214507 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 39. Cantone I, Marucci L, Iorio F, Ricci MA, Belcastro V, Bansal M, et al. A Yeast Synthetic Network for In Vivo Assessment of Reverse-Engineering and Modeling Approaches. Cell. 2009;137(1):172–81. pmid:WOS:000264813300023. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 40. Hecker M, Lambeck S, Toepfer S, Van Someren E, Guthke R. Gene regulatory network inference: data integration in dynamic models—a review. BioSyst. 2009;96(1):86–103. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 41. Molinelli EJ, Korkut A, Wang W, Miller ML, Gauthier NP, Jing X, et al. Perturbation Biology: Inferring Signaling Networks in Cellular Systems. PLoS Comp Biol. 2013;9(12):e1003290. pmid:24367245 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 42. Sirbu A, Ruskin H, Crane M. Comparison of evolutionary algorithms in gene regulatory network model inference. BMC Bioinformatics. 2010;11(1):59. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 43. Botman D, Röttinger E, Martindale MQ, de Jong J, Kaandorp JA. A Computational Approach towards a Gene Regulatory Network for the Developing Nematostella vectensis Gut. PLoS One. 2014;9(7):e103341. pmid:25076223 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 44. Edwards JS, Palsson BO. The Escherichia coli MG1655 in silico metabolic genotype: Its definition, characteristics, and capabilities. Proc Natl Acad Sci USA. 2000;97(10):5528–33. pmid:WOS:000086998500094. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 45. Patil KR, Nielsen J. Uncovering transcriptional regulation of metabolism by using metabolic network topology. Proc Natl Acad Sci USA. 2005;102(8):2685–9. pmid:WOS:000227232400006. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 46. Schmidt MD, Vallabhajosyula RR, Jenkins JW, Hood JE, Soni AS, Wikswo JP, et al. Automated refinement and inference of analytical models for metabolic networks. Phys Biol. 2011;8(5):055011. Artn 055011 pmid:ISI:000294604000012; PubMed Central PMCID: PMC4109817. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 47. Lobo D, Malone TJ, Levin M. Towards a bioinformatics of patterning: a computational approach to understanding regulative morphogenesis. Biology Open. 2013;2(2):156–69. pmid:23429669 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 48. Kondo S, Miura T. Reaction-Diffusion Model as a Framework for Understanding Biological Pattern Formation. Science. 2010;329(5999):1616–20. pmid:WOS:000282098100031. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 49. Francois P, Hakim V. Design of genetic networks with specified functions by evolution in silico. Proc Natl Acad Sci USA. 2004;101(2):580–5. pmid:ISI:000188210400031. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 50. Bongard J, Lipson H. Automated reverse engineering of nonlinear dynamical systems. Proc Natl Acad Sci USA. 2007;104(24):9943–8. pmid:ISI:000247363000007. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 51. Reinitz J, Sharp DH. Mechanism of Eve Stripe Formation. Mech Dev. 1995;49(1–2):133–58. pmid:ISI:A1995QF46700013. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 52. Reinitz J, Mjolsness E, Sharp DH. Model for Cooperative Control of Positional Information in Drosophila by Bicoid and Maternal Hunchback. J Exp Zool. 1995;271(1):47–56. pmid:WOS:A1995QH42800005. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 53. Reinitz J, Kosman D, Vanario-Alonso CE, Sharp DH. Stripe forming architecture of the gap gene system. Dev Genet. 1998;23(1):11–27. pmid:WOS:000075132000002. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 54. Jaeger J, Blagov M, Kosman D, Kozlov KN, Manu , Myasnikova E, et al. Dynamical analysis of regulatory interactions in the gap gene system of Drosophila melanogaster. Genetics. 2004;167(4):1721–37. pmid:WOS:000223720300017. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 55. Jaeger J, Surkova S, Blagov M, Janssens H, Kosman D, Kozlov KN, et al. Dynamic control of positional information in the early Drosophila embryo. Nature. 2004;430(6997):368–71. pmid:ISI:000222631200045. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 56. Perkins TJ, Jaeger J, Reinitz J, Glass L. Reverse engineering the gap gene network of Drosophila melanogaster. PLoS Comp Biol. 2006;2(5):417–28. ARTN e51 pmid:ISI:000239493900010. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 57. Manu , Surkova S, Spirov AV, Gursky VV, Janssens H, Kim AR, et al. Canalization of gene expression and domain shifts in the Drosophila blastoderm by dynamical attractors. PLoS Comp Biol. 2009;5(3):e1000303. Epub 2009/03/14. pmid:19282965; PubMed Central PMCID: PMC2646127. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 58. Manu , Surkova S, Spirov AV, Gursky VV, Janssens H, Kim AR, et al. Canalization of Gene Expression in the Drosophila Blastoderm by Gap Gene Cross Regulation. PLoS Biol. 2009;7(3):591–603. ARTN e1000049 pmid:WOS:000265412600016. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 59. Gursky VV, Panok L, Myasnikova EM, Manu , Samsonova MG, Reinitz J, et al. Mechanisms of gap gene expression canalization in the Drosophila blastoderm. BMC Syst Biol. 2011;5:118. Epub 2011/07/29. pmid:21794172; PubMed Central PMCID: PMC3398401. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 60. Crombach A, Wotton KR, Cicin-Sain D, Ashyraliyev M, Jaeger J. Efficient reverse-engineering of a developmental gene regulatory network. PLoS Comp Biol. 2012;8(7):e1002589. Epub 2012/07/19. pmid:22807664; PubMed Central PMCID: PMC3395622. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 61. Becker K, Balsa-Canto E, Cicin-Sain D, Hoermann A, Janssens H, Banga JR, et al. Reverse-Engineering Post-Transcriptional Regulation of Gap Genes in Drosophila melanogaster. PLoS Comp Biol. 2013;9(10):e1003281. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 62. Fomekong-Nanfack Y, Kaandorp JA, Blom J. Efficient parameter estimation for spatio-temporal models of pattern formation: case study of Drosophila melanogaster. Bioinformatics. 2007;23(24):3356–63. pmid:17893088 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 63. Ilsley GR, Fisher J, Apweiler R, DePace AH, Luscombe NM. Cellular resolution models for even skipped regulation in the entire Drosophila embryo. Guigo R, editor2013 2013-8-6 13:57–58. pmid:23930223 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 64. Meinhardt H. Models for the generation and interpretation of gradients. Cold Spring Harb Perspect Biol. 2009;1(4). pmid:ISI:000279879500006. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 65. Wagner DE, Wang IE, Reddien PW. Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration. Science. 2011;332(6031):811–6. Epub 2011/05/14. pmid:21566185; PubMed Central PMCID: PMC3338249. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 66. Reddien PW, Oviedo NJ, Jennings JR, Jenkin JC, Sanchez Alvarado A. SMEDWI-2 is a PIWI-like protein that regulates planarian stem cells. Science. 2005;310(5752):1327–30. pmid:16311336. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 67. Oviedo NJ, Morokuma J, Walentek P, Kema IP, Gu MB, Ahn JM, et al. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol. 2010;339(1):188–99. Epub 2009/12/23. S0012-1606(09)01402-X [pii] pmid:20026026; PubMed Central PMCID: PMC2823934. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 68. Saló E, Abril JF, Adell T, Cebrià F, Eckelt K, Fernandez-Taboada E, et al. Planarian regeneration: achievements and future directions after 20 years of research. Int J Dev Biol. 2009;53(8–10):1317–27. pmid:19598128 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 69. Holland JH. Adaptation in natural and artificial systems: an introductory analysis with applications to biology, control, and artificial intelligence. Ann Arbor, MI: Michigan Univ. Press; 1975.
 
 - 70. Lobo D, Malone TJ, Levin M. Planform: an application and database of graph-encoded planarian regenerative experiments. Bioinformatics. 2013;29(8):1098–100. pmid:23426257 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 71. Budnikova M, Habig J, Lobo D, Cornia N, Levin M, Andersen T. Design of a flexible component gathering algorithm for converting cell-based models to graph representations for use in evolutionary search. BMC Bioinformatics. 2014;15(1):178. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 72. Gurley KA, Rink JC, Sánchez Alvarado A. β-Catenin defines head versus tail identity during planarian regeneration and homeostasis. Science. 2008;319(5861):323–7. pmid:18063757 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 73. Petersen CP, Reddien PW. Smed-βcatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science. 2008;319(5861):327–30. pmid:18063755 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 74. Iglesias M, Gomez-Skarmeta JL, Saló E, Adell T. Silencing of Smed-βcatenin1 generates radial-like hypercephalized planarians. Development. 2008;135(7):1215–21. pmid:18287199 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 75. Petersen CP, Reddien PW. A wound-induced Wnt expression program controls planarian regeneration polarity. Proc Natl Acad Sci USA. 2009;106(40):17061–6. pmid:ISI:000270537500037. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 76. Petersen CP, Reddien PW. Polarized notum activation at wounds inhibits Wnt function to promote planarian head regeneration. Science. 2011;332(6031):852–5. {{cite key="10.1126/science.1202143" doi="10.1126/science.1202143" text="10.1126/science.1202143"}} . pmid:21566195 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 77. Rink JC, Gurley KA, Elliott SA, Sánchez Alvarado A. Planarian Hh signaling regulates regeneration polarity and links Hh pathway evolution to cilia. Science. 2009;326(5958):1406–10. pmid:19933103 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 78. Oviedo NJ, Morokuma J, Walentek P, Kema I, Gu MB, Ahn J-M, et al. Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol. 2010;339(1):188–99. pmid:20026026 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 79. Morgan TH. Regeneration in planarians. Arch Entwicklung Org. 1900;10(1):58–119. pmid:ISI:000201430300003. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 80. Gurley KA, Elliott SA, Simakov O, Schmidt HA, Holstein TW, Sanchez Alvarado A. Expression of secreted Wnt pathway components reveals unexpected complexity of the planarian amputation response. Dev Biol. 2010;347(1):24–39. Epub 2010/08/17. pmid:20707997; PubMed Central PMCID: PMC2966944. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 81. King RD, Rowland J, Oliver SG, Young M, Aubrey W, Byrne E, et al. The automation of science. Science. 2009;324(5923):85–9. pmid:ISI:000264802100037. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 82. Sparkes A, Aubrey W, Byrne E, Clare A, Khan MN, Liakata M, et al. Towards Robot Scientists for autonomous scientific discovery. Autom Exp. 2010;2:1. Epub 2010/02/02. pmid:20119518; PubMed Central PMCID: PMC2813846. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 83. Gil Y, Greaves M, Hendler J, Hirsh H. Amplify scientific discovery with artificial intelligence. Science. 2014;346(6206):171–2. pmid:25301606 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 84. Tarcea VG, Weymouth T, Ade A, Bookvich A, Gao J, Mahavisno V, et al. Michigan molecular interactions r2: from interacting proteins to pathways. Nucleic Acids Res. 2009;37(suppl 1):D642–D6. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 85. Jayapandian M, Chapman A, Tarcea VG, Yu C, Elkiss A, Ianni A, et al. Michigan Molecular Interactions (MiMI): putting the jigsaw puzzle together. Nucleic Acids Res. 2007;35:D566–D71. pmid:WOS:000243494600114. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 86. Wagner DE, Wang IE, Reddien PW. Clonogenic Neoblasts Are Pluripotent Adult Stem Cells That Underlie Planarian Regeneration. Science. 2011;332(6031):811–6. pmid:21566185 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 87. Franceschini A, Szklarczyk D, Frankild S, Kuhn M, Simonovic M, Roth A, et al. STRING v9.1: protein-protein interaction networks, with increased coverage and integration. Nucleic Acids Res. 2013;41(D1):D808–D15. pmid:WOS:000312893300114. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 88. de Jong H. Modeling and simulation of genetic regulatory systems: a literature review. J Comput Biol. 2002;9(1):67–103. pmid:11911796 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 89. Davidson EH, Rast JP, Oliveri P, Ransick A, Calestani C, Yuh CH, et al. A genomic regulatory network for development. Science. 2002;295(5560):1669–78. pmid:11872831. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 90. Di Ventura B, Lemerle C, Michalodimitrakis K, Serrano L. From in vivo to in silico biology and back. Nature. 2006;443(7111):527–33. pmid:ISI:000240988200034. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 91. Iber D, Zeller R. Making sense—data-based simulations of vertebrate limb development. Curr Opin Genet Dev. 2012;22(6):570–7. {{cite key="10.1016/j.gde.2012.11.005" doi="10.1016/j.gde.2012.11.005" text="10.1016/j.gde.2012.11.005"}} . pmid:23266216 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 92. Umesono Y, Tasaki J, Nishimura Y, Hrouda M, Kawaguchi E, Yazawa S, et al. The molecular logic for planarian regeneration along the anterior-posterior axis. Nature. 2013;advance online publication. http://www.nature.com/nature/journal/vaop/ncurrent/abs/nature12359.html#supplementary-information . View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 93. Rink JC. Stem cell systems and regeneration in planaria. Dev Genes Evol. 2013;223(1–2):67–84. Epub 2012/11/10. pmid:23138344; PubMed Central PMCID: PMC3552358. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 94. King RS, Newmark PA. The cell biology of regeneration. The Journal of cell biology. 2012;196(5):553–62. Epub 2012/03/07. pmid:22391035; PubMed Central PMCID: PMC3307701. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 95. Adell T, Cebrià F, Saló E. Gradients in planarian regeneration and homeostasis. Cold Spring Harb Perspect Biol. 2010;2(1):a000505. pmid:20182600 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 96. Brockes JR, Kumar A. Comparative aspects of animal regeneration. Annu Rev Cell Dev Biol. 2008;24:525–49. pmid:ISI:000260851500022. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 97. Meinhardt H. Models of Biological Pattern Formation: Academic Press; 1982.
 
 - 98. Meinhardt H. Different strategies for midline formation in bilaterians. Nat Rev Neurosci. 2004;5(6):502–10. pmid:15152200 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 99. Kakugawa S, Langton PF, Zebisch M, Howell SA, Chang T-H, Liu Y, et al. Notum deacylates Wnt proteins to suppress signalling activity. Nature. 2015;519(7542):187–92. pmid:25731175 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 100. Molina MD, Saló E, Cebrià F. The BMP pathway is essential for re-specification and maintenance of the dorsoventral axis in regenerating and intact planarians. Dev Biol. 2007;311(1):79–94. {{cite key="10.1016/j.ydbio.2007.08.019" doi="10.1016/j.ydbio.2007.08.019" text="10.1016/j.ydbio.2007.08.019"}} . pmid:17905225 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 101. Orii H, Watanabe K. Bone morphogenetic protein is required for dorso-ventral patterning in the planarian Dugesia japonica. Dev Growth Differ. 2007;49(4):345–9. Epub 2007/05/16. pmid:17501910. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 102. Gaviño MA, Reddien PW. A Bmp/Admp regulatory circuit controls maintenance and regeneration of dorsal-ventral polarity in planarians. Curr Biol. 2011;21(4):294–9. Epub 2011/02/08. pmid:21295483; PubMed Central PMCID: PMC3079492. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 103. Molina MD, Neto A, Maeso I, Gomez-Skarmeta JL, Saló E, Cebrià F. Noggin and noggin-like genes control dorsoventral axis regeneration in planarians. Curr Biol. 2011;21(4):300–5. Epub 2011/02/08. pmid:21295481. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 104. Lobo D, Feldman EB, Shah M, Malone TJ, Levin M. A bioinformatics expert system linking functional data to anatomical outcomes in limb regeneration. Regeneration. 2014;1(2):37–56. pmid:25729585 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 105. Lobo D, Feldman EB, Shah M, Malone TJ, Levin M. Limbform: a functional ontology-based database of limb regeneration experiments. Bioinformatics. 2014;30(24):3598–600. pmid:25170026; PubMed Central PMCID: PMC4253831. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 106. Mustard J, Levin M. Bioelectrical Mechanisms for Programming Growth and Form: Taming Physiological Networks for Soft Body Robotics. Soft Robotics. 2014;1(3):169–91. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 107. Doursat R, Sayama H, Michel O. A review of morphogenetic engineering. Nat Comput. 2013;12(4):517–35. pmid:ISI:000328125300007. View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 108. Lobo D, Fernández JD, Vico FJ. Behavior-Finding: Morphogenetic Designs Shaped by Function. In: Doursat R, Sayama H, Michel O, editors. Morphogenetic Engineering. Understanding Complex Systems: Springer Berlin Heidelberg; 2013. p. 441–72.
 
@@ -504,41 +1155,42 @@ Conceived and designed the experiments: DL ML. Performed the experiments: DL. An
 
 - 111. Legewie S, Bluthgen N, Herzel H. Quantitative analysis of ultrasensitive responses. FEBS J. 2005;272(16):4071–9. pmid:ISI:000231021400006. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 112. Press WH, Flannery BP, Teukolsky SA, Vetterling WT. Numerical recipes. New York: Cambridge University Press; 1986.
 
 - 113. Oviedo NJ, Newmark PA, Sánchez Alvarado A. Allometric scaling and proportion regulation in the freshwater planarian Schmidtea mediterranea. Dev Dyn. 2003;226(2):326–33. pmid:12557210 View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 114. Forrest S. Genetic algorithms: principles of natural selection applied to computation. Science. 1993;261(5123):872–8. pmid:8346439 View Article PubMed/NCBI Google Scholar
+
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
 
 - 115. Luke S, Partait L. A comparison of bloat control methods for genetic programming. Evol Comput. 2006;14(3):309–44. pmid:ISI:000240667000004. View Article PubMed/NCBI Google Scholar
 
+- View Article
+
+- PubMed/NCBI
+
+- Google Scholar
+
 - 116. Whitley D, Rana S, Heckendorn RB. The island model genetic algorithm: On separability, population size and convergence. Journal of Computing and Information Technology. 1999;7:33–48. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 117. Mahfoud SW. Crowding and preselection revisited. In: Manner R, Manderick B, editors. Parallel Problem Solving from Nature 2. New York: Elsevier; 1992. p. 27–36.
-
-## Bibliography
-
-- {{cite key="10.1371/journal.pcbi.1004295" doi="10.1371/journal.pcbi.1004295" text="10.1371/journal.pcbi.1004295"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g001" doi="10.1371/journal.pcbi.1004295.g001" text="10.1371/journal.pcbi.1004295.g001"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g002" doi="10.1371/journal.pcbi.1004295.g002" text="10.1371/journal.pcbi.1004295.g002"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g003" doi="10.1371/journal.pcbi.1004295.g003" text="10.1371/journal.pcbi.1004295.g003"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g004" doi="10.1371/journal.pcbi.1004295.g004" text="10.1371/journal.pcbi.1004295.g004"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g005" doi="10.1371/journal.pcbi.1004295.g005" text="10.1371/journal.pcbi.1004295.g005"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g006" doi="10.1371/journal.pcbi.1004295.g006" text="10.1371/journal.pcbi.1004295.g006"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g007" doi="10.1371/journal.pcbi.1004295.g007" text="10.1371/journal.pcbi.1004295.g007"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g008" doi="10.1371/journal.pcbi.1004295.g008" text="10.1371/journal.pcbi.1004295.g008"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g009" doi="10.1371/journal.pcbi.1004295.g009" text="10.1371/journal.pcbi.1004295.g009"}}
-- {{cite key="10.1371/journal.pcbi.1004295.g010" doi="10.1371/journal.pcbi.1004295.g010" text="10.1371/journal.pcbi.1004295.g010"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s001" doi="10.1371/journal.pcbi.1004295.s001" text="10.1371/journal.pcbi.1004295.s001"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s002" doi="10.1371/journal.pcbi.1004295.s002" text="10.1371/journal.pcbi.1004295.s002"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s003" doi="10.1371/journal.pcbi.1004295.s003" text="10.1371/journal.pcbi.1004295.s003"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s004" doi="10.1371/journal.pcbi.1004295.s004" text="10.1371/journal.pcbi.1004295.s004"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s005" doi="10.1371/journal.pcbi.1004295.s005" text="10.1371/journal.pcbi.1004295.s005"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s006" doi="10.1371/journal.pcbi.1004295.s006" text="10.1371/journal.pcbi.1004295.s006"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s007" doi="10.1371/journal.pcbi.1004295.s007" text="10.1371/journal.pcbi.1004295.s007"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s008" doi="10.1371/journal.pcbi.1004295.s008" text="10.1371/journal.pcbi.1004295.s008"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s009" doi="10.1371/journal.pcbi.1004295.s009" text="10.1371/journal.pcbi.1004295.s009"}}
-- {{cite key="10.1371/journal.pcbi.1004295.s010" doi="10.1371/journal.pcbi.1004295.s010" text="10.1371/journal.pcbi.1004295.s010"}}
-- {{cite key="10.1126/science.1202143" doi="10.1126/science.1202143" text="10.1126/science.1202143"}}
-- {{cite key="10.1016/j.gde.2012.11.005" doi="10.1016/j.gde.2012.11.005" text="10.1016/j.gde.2012.11.005"}}
-- {{cite key="10.1016/j.ydbio.2007.08.019" doi="10.1016/j.ydbio.2007.08.019" text="10.1016/j.ydbio.2007.08.019"}}

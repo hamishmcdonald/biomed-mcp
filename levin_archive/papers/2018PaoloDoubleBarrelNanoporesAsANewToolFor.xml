@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="rapid-communication"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>Nano Letters</journal-title><abbrev-journal-title>Nano Lett</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5969804</article-id><article-id pub-id-type="pmcaid">5969804</article-id><article-id pub-id-type="pmcaiid">5969804</article-id><article-id pub-id-type="pmid">29569930</article-id><article-id pub-id-type="doi">10.1021/acs.nanolett.8b00860</article-id><title-group><article-title>Double Barrel Nanopores as a New Tool for Controlling
+Single-Molecule Transport</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Cadinu</surname><given-names initials="P">Paolo</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Campolo</surname><given-names initials="G">Giulia</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Pud</surname><given-names initials="S">Sergii</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Yang</surname><given-names initials="W">Wayne</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Edel</surname><given-names initials="JB">Joshua B</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor3" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Dekker</surname><given-names initials="C">Cees</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Ivanov</surname><given-names initials="AP">Aleksandar P</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Department
+of Chemistry, Imperial College London, Exhibition Road, SW7 2AZ London, United Kingdom</aff><aff id="aff2"><label>‡</label>Department
+of Bionanoscience, Kavli Institute of Nanoscience Delft, Delft University of Technology, Van der Maasweg 9, 2629 HZ Delft, The Netherlands</aff><author-notes><fn id="cor1"><label>*</label><p>E-mail: <email>c.dekker@tudelft.nl</email>. Phone: +31 152789352.</p></fn><fn id="cor2"><label>*</label><p>E-mail: <email>alex.ivanov@imperial.ac.uk</email>. Phone: +44 2075943156.</p></fn><fn id="cor3"><label>*</label><p>E-mail: <email>joshua.edel@imperial.ac.uk</email>. Phone: +44 2075940754.</p></fn></author-notes><pub-date><day>23</day><month>3</month><year>2018</year></pub-date><volume>18</volume><issue>4</issue><fpage>2738</fpage><page-range>2738–2745</page-range><pub-history><event event-type="pmc-release"><date><day>27</day><month>5</month><year>2018</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2018 American Chemical Society</copyright-statement><license><license-p>This is an open access article published under a Creative Commons Attribution (CC-BY) <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/page/policy/authorchoice_ccby_termsofuse.html" ext-link-type="uri">License</ext-link>, which permits unrestricted use, distribution and reproduction in any medium, provided the author and source are cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl8b00860.pdf" content-type="pmc-pdf"><?cloudpmc-path 6e05/5969804/d7f9396ecf26/nl8b00860.pdf?><?cloudpmc-bucket app?><?size 3566536?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="nl-2018-00860m_0006.jpg"><?cloudpmc-path blobs/6e05/5969804/b52af121cbe8/nl-2018-00860m_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 436?><?original-width 831?><?scaled-height 291?><?scaled-width 554?></graphic><p>The ability to control
+the motion of single biomolecules is key
+to improving a wide range of biophysical and diagnostic applications.
+Solid-state nanopores are a promising tool capable of solving this
+task. However, molecular control and the possibility of slow readouts
+of long polymer molecules are still limited due to fast analyte transport
+and low signal-to-noise ratios. Here, we report on a novel approach
+of actively controlling analyte transport by using a double-nanopore
+architecture where two nanopores are separated by only a ∼
+20 nm gap. The nanopores can be addressed individually, allowing for
+two unique modes of operation: (i) pore-to-pore transfer, which can
+be controlled at near 100% efficiency, and (ii) DNA molecules bridging
+between the two nanopores, which enables detection with an enhanced
+temporal resolution (e.g., an increase of more than 2 orders of magnitude
+in the dwell time) without compromising the signal quality. The simplicity
+of fabrication and operation of the double-barrel architecture opens
+a wide range of applications for high-resolution readout of biological
+molecules.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> Single-molecule sensing, double nanopore
+architecture, biophysics</p></sec></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2018 Mar 1; Revised 2018 Mar 23; Issue date 2018 Apr 11.</p></sec></notes></front><body><p id="sec1">Nanopores
+have emerged as versatile
+biophysical tools capable of probing molecules one at a time.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref></sup> Nowadays, nanopore applications widely range from DNA/RNA sequencing
+to unraveling the underlying mechanisms of biological processes.<sup><xref rid="ref4" ref-type="bibr">4</xref>−<xref rid="ref6" ref-type="bibr">6</xref></sup> The appeal of nanopore sensing stems partly from the beautiful simplicity
+of its operating principle: modulations in ionic current reflect the
+passage of single biomolecules through a nanometric aperture.<sup><xref rid="ref7" ref-type="bibr">7</xref></sup> Despite the significant contributions that nanopore
+sensing has made to date,<sup><xref rid="ref8" ref-type="bibr">8</xref></sup> high-resolution
+readouts are still limited by fast analyte transport<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> and low signal-to-noise ratios (SNR).<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> The ability to slow down and control the motion of biomolecules
+would pave the way for a broader range of biophysical and diagnostic
+applications including protein sequencing and studying DNA–protein
+interaction and manipulation.<sup><xref rid="ref11" ref-type="bibr">11</xref>−<xref rid="ref14" ref-type="bibr">14</xref></sup> Since the inception of solid-state nanopores,<sup><xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref16" ref-type="bibr">16</xref></sup> researchers have proposed many solutions aimed toward addressing
+these limitations: tuning the nanopore shape and geometry,<sup><xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref></sup> use of two-dimensional materials,<sup><xref rid="ref19" ref-type="bibr">19</xref></sup> tuning
+the physicochemical parameters of the electrolyte solutions (e.g.,
+viscosity, temperature, pH, ionic strength gradients, physical-confinement),<sup><xref rid="ref20" ref-type="bibr">20</xref>−<xref rid="ref26" ref-type="bibr">26</xref></sup> chemically modifying the pore surface,<sup><xref rid="ref27" ref-type="bibr">27</xref>−<xref rid="ref29" ref-type="bibr">29</xref></sup> and more.<sup><xref rid="ref30" ref-type="bibr">30</xref>−<xref rid="ref34" ref-type="bibr">34</xref></sup></p><p>Recently, a promising new strategy based upon solid-state
+multinanopore
+architectures was introduced to control molecular transport. These
+architectures bear some similarity to two-pore channels protein complexes
+found in eukaryotic cells, where a subset of voltage- and ligand-gated
+cation channels consist of subunits that give rise to multiple adjacent
+pores.<sup><xref rid="ref35" ref-type="bibr">35</xref>,<xref rid="ref36" ref-type="bibr">36</xref></sup> For instance, Pud et al.<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> proposed a double-nanopore system fabricated in a Si/SiN
+membrane in which a single dsDNA molecule could be engaged in a “tug-of-war”
+between the nanopores, resolving into a temporary stall of the analyte
+across the pores. Furthermore, Cadinu et al.<sup><xref rid="ref38" ref-type="bibr">38</xref></sup> successfully slowed down both DNA and small proteins using a zeptolitre
+“nanobridge”. While these new approaches are innovative,
+their potential is somewhat limited, as they rely on passive mechanisms
+of slowing down the analyte and the nanopores could not be electrically
+addressed independently.</p><p>Here we report on a new strategy, double
+barrel nanopores, which
+enables novel modes of single-molecule manipulation and allows for
+actively controlling the molecular transport. This device consists
+of two independently addressable nanopores that are located at the
+tip of a double barrel quartz nanopipette and separated by a gap of
+approximately 20 nm. The approach introduces a novel nanopore sensing
+platform in which the forces applied to the different ends of a single
+molecule can be tuned in real time. We demonstrate that this double
+barrel nanopore platform is capable of actively controlling DNA transport
+and efficiently bridging molecules between two pores (where up to
+60% of all translocations can be bridged, compared to 0.8% reported
+previously).<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> DNA molecules suspended
+between the two apertures can be sensed with an enhanced temporal
+resolution (viz., an increase of at least 2 orders of magnitude in
+the dwell time) with the possibility of complete trapping of the molecules
+without affecting the SNR and capture rate.</p><p>Double barrel nanopores
+were fabricated by laser-assisted pulling<sup><xref rid="ref38" ref-type="bibr">38</xref>−<xref rid="ref40" ref-type="bibr">40</xref></sup> of double-barrel
+quartz capillaries, resulting in a nanopipette
+with two adjacent nanopores at the tip, as shown in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>. Both barrels had comparable
+internal diameters of 23 ± 9 nm and were separated by a 20 ±
+2 nm gap, as measured by scanning electron microscope (SEM) and transmission
+electron microscope (TEM), <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b,c, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 1. An electrolyte
+solution of 2 M LiCl was used to fill both barrels, yielding an average
+pore conductance of 33 ± 4 nS (<italic>n</italic> = 20, <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>d). In all experiments,
+each barrel contained an independent working electrode, corresponding
+to an independent detection channel, and the common ground/reference
+electrode was introduced in the bath along with DNA. The ability to
+individually modulate the bias in the two detection channels enhanced
+the molecular control on DNA translocation, allowing either to capture
+a single DNA molecule into both pores leading to a “tug-of-war”
+between the two nanopores or to transport the analyte from one barrel
+to the other. We define this distinct modus operandi as “competition”
+and “transfer” mode, respectively (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a).</p><fig id="fig1" position="float"><?disp-level 1?><label>Figure 1</label><caption><p>Experimental setup and
+characterization of the double nanopore
+platform. (a) Schematic representation of the experimental setup showing
+a double barrel nanopore. In all experiments, the ground electrode
+was placed in the bath along with the DNA, while each barrel contained
+an independent working electrode, allowing each nanopore to be addressed
+individually. Depending on the polarity of the bias applied to the
+channels, two modes of operation are possible: competition and transfer
+mode. In the competition mode, where a positive bias is applied to
+both barrels, DNA molecules are attracted toward the two pores and
+can result in a single molecule being trapped between them. In the
+transfer mode, the pores are biased with voltages of opposite polarity
+enabling DNA molecules to be ejected from one pore and immediately
+threaded into the second one. (b,c) TEM and SEM images of the double
+barrel quartz nanopipette, respectively, showing pore diameters of
+approximately 23 ± 9 nm (<italic>n</italic> = 4 devices) separated
+by ≃20 nm gap and a cone angle of ∼0.11 radians. (d)
+Current–voltage characteristics of the two barrels measured
+in 2 M LiCl buffered in TE at pH 8 showing comparable a pore size.
+Errors denote one standard deviation. Insets show conductance histograms
+of the two pores.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="nl-2018-00860m_0001.jpg"><?cloudpmc-path blobs/6e05/5969804/80ce77581864/nl-2018-00860m_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1260?><?original-width 1500?><?scaled-height 630?><?scaled-width 750?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl-2018-00860m_0001.gif"><?cloudpmc-path blobs/6e05/5969804/b5202f4bbd84/nl-2018-00860m_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>In competition mode,
+the same positive bias is applied to both
+channels (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a).
+The negatively charged DNA is therefore attracted from the bath toward
+the tip of the pipet. Whereas the DNA can independently thread through
+each of the apertures, a significant fraction (from 6% to 62% depending
+on DNA size and potentials applied) ends up captured in both pores,
+leading to a molecule that temporarily gets stretched across the two
+pores. This results in opposing forces being exerted on the two ends
+of the molecule, significantly prolonging its residence time in the
+detection area. Eventually, in most cases the DNA slides out from
+one of the two pores (iv) and completes the translocation through
+the second nanopore (v). We refer to these types of translocations
+as “double pore events” as the same DNA molecule is
+being detected in the ionic current traces of both nanopores (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b).</p><fig id="fig2" position="float"><?disp-level 1?><label>Figure 2</label><caption><p>DNA translocations in
+competition mode. (a) Schematic of a DNA
+molecule being trapped between the two pores in competition mode.
+A positive bias is applied to each of the barrels, causing a DNA molecule
+to move from the bath toward the tip of the nanopipette (i). Subsequently,
+the molecule starts threading into one of the pores (ii) inducing
+a sharp drop in the ionic current of the corresponding channel. Given
+the proximity of the two apertures, the nontranslocated part of the
+molecule can get captured by the second pore (iii) resulting in a
+double pore event. Competing forces are exerted on the DNA by each
+of the nanopores, leading to a prolonged residence time across the
+pores. Eventually, the molecule slips out of the channel exerting
+the weakest force on the DNA sharply ending the current blockade of
+its recording (iv), and escapes through the other nanopore (v). Notably,
+when the DNA completes its translocation into the second nanopore,
+the corresponding ionic current recording returns to baseline following
+an exponential profile. (b) Current–time traces of the two
+detection channels acquired for 300 pM 10 kbp DNA molecules in 2 M
+LiCl at 400 mV bias applied to both barrels. At the bottom of the
+panel, two examples of double pore event current traces are shown.
+The exit channel recording (Ch.1 top current trace in both examples)
+of the double pore events shows the characteristic monoexponential
+profile with time-constant τ. (c) A histogram of τ revealed
+a peak maximum of ∼100 μs. (d) Histograms of the time
+offset at the start (δ<sub>1</sub>) and end (δ<sub>2</sub>) of double pore events.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="nl-2018-00860m_0002.jpg"><?cloudpmc-path blobs/6e05/5969804/33c53a861150/nl-2018-00860m_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1106?><?original-width 1679?><?scaled-height 442?><?scaled-width 671?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl-2018-00860m_0002.gif"><?cloudpmc-path blobs/6e05/5969804/aca2d5d67d23/nl-2018-00860m_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Interestingly, the signal shapes of the ionic current blockades
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a,b) allow
+one to distinguish in which pore the DNA molecule enters first and
+in which nanopore it completes its translocation. When DNA translocates
+from the outside bath to the inside of the pipette (out-to-in), events
+are characterized by a sharp onset of the current blockade and a monoexponential
+return to the baseline at the beginning and the end of the event respectively
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 2). This shape can be explained
+by considering the varying electrical resistance along the conical
+nanopipette tip, as the DNA is quickly transported from the opening
+of the nanopore, a region of high local resistance, to the inside
+of the conical nanopipette tip, a region governed by access resistance.
+Conversely, pipet-to-bath (in-to-out) events follow the opposite trend,
+where a monoexponential current blockade is followed by a sharp return
+to baseline (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 3). These profiles
+are in good agreement with Bell et al.<sup><xref rid="ref41" ref-type="bibr">41</xref></sup> for single pore DNA translocation in 2 M LiCl. For our double pore
+events, the barrel in which the molecule concludes the translocation
+can thus be identified from the ionic current trace, as it contains
+the characteristic exponential profile at the end of the current blockade
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b). For 10
+kbp DNA, the double pore event profiles were fitted using a monoexponential
+function with a time constant τ, yielding to a τ distribution
+which peaks at ∼100 μs (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c) and is consistent with the values measured
+in the single barrel recordings (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figures
+2 and 3). It should be noted that τ is instrumentation independent,
+and it has a value larger than the rise/fall times of the amplifiers
+used (35 μs at the 10 kHz cutoff frequency used). The signal
+shapes also allowed to discriminate double pore events from the (rare,
+&lt;0.2%, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 4) events in which
+two different DNA molecules simultaneously thread through each of
+the pores.</p><p>Double pore events start with a single DNA molecule
+entering one
+of the nanopores, followed by insertion of the second part of the
+molecule into the other nanopore after a time offset δ<sub>1</sub>. Selecting one of the pores as a fixed reference, δ<sub>1</sub> can be either positive or negative depending on the nanopore in
+which the DNA molecule enters first. For equal bias applied, the δ<sub>1</sub> distribution spreads symmetrically around 0 (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>d), showing that molecules
+have no preferential entrance pore. Notably, a preference for the
+pore of entrance can be tuned by inducing an imbalance between the
+forces that the nanopores exert on the DNA in the access region. This
+can be achieved either by using nanopores of different sizes (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 5) or by biasing them with different
+voltages (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figures 6 and 7). The ending
+of a double pore event is characterized by δ<sub>2</sub>, the
+time offset between the moment that the DNA molecule is released from
+the first pore and its escape through the second pore. This δ<sub>2</sub> represents the (very short) time that the DNA takes to travel
+the ∼20 nm gap. The measured δ<sub>2</sub> distribution
+exhibited a much narrower range than δ<sub>1</sub>. This can
+be understood by considering the different nature of δ<sub>1</sub> and δ<sub>2</sub> offset times. Right after the start of the
+event, the second part of the DNA polymer requires time to find the
+second pore, a time which will depend on the polymer configuration
+and its position with respect to the pores. On the other hand, at
+the end of the event, the time of passage between the two channels
+is very well-defined by the distance between the nanopores and the
+translocation speed of the linearly stretched DNA.</p><p>A significant
+benefit of operating in competition mode is the long
+translocation time of double pore events. When both channels were
+held at an equal potential, 10 kbp DNA translocations events were
+recorded with dwell times up to 100 ms (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a,b). This value is more than 2 orders of
+magnitude higher than the dwell times of single pore events, <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>c, and the more conventional
+single barrel experiments (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 8).
+Importantly, the magnitude of the peak currents was comparable for
+double pore, and single-pore events at all biases applied (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>d, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figure 9). With increasing applied voltage, the distributions
+of δ<sub>1</sub> narrowed considerably, indicating that at higher
+fields, the DNA takes less time to find the second pore (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>e,f).</p><fig id="fig3" position="float"><?disp-level 1?><label>Figure 3</label><caption><p>Voltage dependence analysis
+of DNA translocations in competition
+mode. Equal voltages ranging from 400 to 1000 mV were applied to both
+nanopores. Detection was carried out using 300 pM 10 kbp DNA in 2
+M LiCl. (a) Representative current–time traces measured at
+the two detection channels at the different voltages. (b) Scatter
+plots of dwell times of double pore events plotted for channel 2 versus
+channel 1. Distributions are symmetric with respect to the diagonal
+of the plot (dotted line) meaning that the recorded dwell times are
+comparable for both channels. (c,d) Voltage dependence of dwell time
+and peak current for double pore (dark blue) and single pore (light
+blue) events. Double pore events experience a significant increase
+in dwell times, compared to single pore events. Both double pore and
+single pore events show peak currents increasing and dwell times decreasing
+with increasing voltages. (e,f) Distribution of start (δ<sub>1</sub>) and end (δ<sub>2</sub>) offsets for the different
+voltages. The width of the distributions narrows as voltages increase,
+with δ<sub>1</sub>,δ<sub>2</sub> &lt; |1| ms at 400 mV
+and δ<sub>1</sub>,δ<sub>2</sub> &lt; |0.5| ms at 1000
+mV.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="nl-2018-00860m_0003.jpg"><?cloudpmc-path blobs/6e05/5969804/60a46a24429a/nl-2018-00860m_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1295?><?original-width 1579?><?scaled-height 647?><?scaled-width 789?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl-2018-00860m_0003.gif"><?cloudpmc-path blobs/6e05/5969804/972bb56b66d4/nl-2018-00860m_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The percentage of double pore
+events was vastly higher than the
+0.8% value reported previously.<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> For instance,
+at all voltages applied double pore events constituted 13% of all
+events recorded for 10 kbp DNA and even 62% for 48.5 kbp DNA (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Such a high bridging
+probability likely originates from the DNA radius of gyration being
+significantly greater than the tip dimensions. In some cases, the
+molecule was permanently trapped across the two pores, likely because
+the net force exerted in the two channels canceled out (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b). Such permanently trapped
+molecules could only be released by reversing the voltage applied
+to one of the channels.</p><fig id="fig4" position="float"><?disp-level 1?><label>Figure 4</label><caption><p>DNA size dependence in competition mode. (a)
+Ionic current traces
+recorded in competition mode for 50 pM 48.5 kbp DNA (red), 150 pM
+20 kbp DNA (yellow), and 300 pM 10 kbp DNA (green) when 400 mV is
+applied to both nanopores (the color code for different DNA length
+is maintained throughout the whole figure). (b) Representative examples
+of 48.5 kbp DNA molecule trapped between the pores when 200 mV was
+applied to both nanopores. The molecule could only be released after
+reversing the potential in one of the channels. (c) Double pore event
+rate versus voltage for 10, 20, and 48.5 kbp DNA (2 M LiCl in TE buffered
+at pH 8.0). The rates show a strong dependence on the DNA size and
+a moderate dependence on the voltage applied. (d) Comparison between
+the probability density function of dwell times for double pore and
+single pore events recorded at 400 mV. (e,f) Scatter plots of the
+dwell times and peak current of double pore events. (g) Start (δ<sub>1</sub>) and end (δ<sub>2</sub>) offset distributions. For
+all DNA lengths, double pore events show longer start offsets compared
+to end offsets with the majority of the double pore translocations
+of 48.5 kbp molecules having δ<sub>1</sub> &lt; |5 ms| and δ<sub>2</sub> &lt; |1 ms|. The width of both distributions decreases with
+decreasing DNA length: the time constant of the exponential fittings
+for the start offset was calculated to be 0.93 ± 0.14, 0.43 ±
+0.07, and 0.32 ± 0.01 ms for 48.5, 20, and 10 kbp DNA respectively.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="nl-2018-00860m_0004.jpg"><?cloudpmc-path blobs/6e05/5969804/eddc286258f2/nl-2018-00860m_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1640?><?original-width 1516?><?scaled-height 820?><?scaled-width 758?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl-2018-00860m_0004.gif"><?cloudpmc-path blobs/6e05/5969804/6e8617510339/nl-2018-00860m_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The double pore event rate was
+only moderately influenced by the
+applied voltages (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c), but quite strongly dependent on DNA size. Longer molecules
+experienced longer dwell times in the nanopore, thus providing more
+time for the second end of the DNA to find the second pore and hence
+increasing the likelihood of a double pore event. The behavior of
+the δ<sub>1</sub> offset distribution for different DNA sizes
+also confirms this, as δ<sub>1</sub> is distributed over a broader
+range for longer DNA molecules (e.g., up to 3 ms for λ-DNA, <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>g). The longer DNA
+molecules also showed longer double pore translocation times (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>d,e). For 48.5 kbp
+and 10 kb DNA, the maximum dwell times for double pore events were
+measured to be as long as 1.8 s and 55 ms at 400 mV, respectively.</p><p>An alternative method to control the DNA transport was also explored,
+which we dub transfer mode; in this mode of operation, a single molecule
+can be efficiently transferred from one barrel to the other (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). In these experiments,
+molecules are initially loaded electrokinetically into the pipette
+from the bath. The transfer is realized by holding one of the barrels
+at negative bias while keeping the other at positive bias with respect
+to the grounded bath. DNA molecules are thus ejected from the channel
+held at negative bias (panel (i) in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a), then attracted to (ii) and threaded into
+the other channel (iii,iv). Because of the symmetrical geometry of
+the double-barrel nanopipettes, the delivery and recipient nanopore
+can be chosen at will by the experimenter. As for competition mode,
+the shape of the ionic current blockade is different for the delivery
+and the recipient nanopore (see <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b) thus enabling to discriminate between single pore
+events and double pore events. Much like in competition mode, the
+event profile was fit using a monoexponential function with time constant
+τ (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>c)
+with values again being consistent with single barrel recordings (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link> Figures 2 and 3). By tuning the voltages of
+the two channels, we found that it is possible to drive all molecules
+from the delivery to the receiving nanopore with near 100% efficiency
+(<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>e, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">SI</ext-link>, Figures 10–12).</p><fig id="fig5" position="float"><?disp-level 1?><label>Figure 5</label><caption><p>DNA translocations in
+transfer mode. (a) Schematic of a pore-to-pore
+translocation in transfer mode. Voltages of opposite polarity are
+applied to both detection channels. The exit of a DNA molecule from
+the nanopore held at negative bias can be observed as an exponential
+rise being recorded on the current time trace of Channel 1 which is
+defined as the delivery detection channel (dark blue) (i). Before
+being fully released into the bath, the molecule is attracted toward
+the second nanopore (recipient detection channel), inducing a sharp
+blockade onset in the current trace (light blue) (ii). The DNA then
+exits the delivery nanopore (iii) and translocates through the recipient
+nanopore (iv), resulting in an gradual rise in the ionic current of
+the recipient channel. (b) Current–time traces of the two channels
+acquired for 300 pM 10 kbp DNA in 2 M LiCl when a −400 mV (Ch.
+1) and 400 mV (Ch. 2) are applied. At the bottom of the panel examples
+of double pore transfer events are shown. representative profiles
+of individual translocation event measured in the delivery (dark blue)
+and the recipient (blue) channel. Monoexponential fits are highlighted
+with red and black dashed fitting lines, respectively. (c) Histograms
+of exponential decay fittings of double pore transfer events recorded
+for both delivery (τ<sub>1</sub>) and transfer (τ<sub>2</sub>). (d) Distributions of start (δ<sub>1</sub>) and end
+(δ<sub>2</sub>) offsets of the transfer events. Transfer events
+show faster end offsets than beginning offsets, with δ<sub>1</sub> &lt; |1.5| ms and δ<sub>2</sub> &lt; |0.5| ms.(e) Transfer
+efficiency as a function of the bias applied to the recipient nanopore
+for voltages of −200, −400, and −600 mV, applied
+at the delivery channel.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="nl-2018-00860m_0005.jpg"><?cloudpmc-path blobs/6e05/5969804/b3763e2d7f7e/nl-2018-00860m_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1388?><?original-width 1608?><?scaled-height 555?><?scaled-width 643?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="nl-2018-00860m_0005.gif"><?cloudpmc-path blobs/6e05/5969804/527ab7c4296b/nl-2018-00860m_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>To summarize, we presented two novel double-nanopore sensing
+configurations
+for active control of single-molecule transport in solid-state nanopores.
+By using a double-barrel nanopipette, it is possible to obtain a three-terminal
+architecture where the electric field in each of the nanopores can
+be adjusted individually. We showed that DNA molecules could be efficiently
+confined and trapped between the two pores leading to a molecular
+tug-of-war which slows down the translocation process by several orders
+of magnitude. The yield of these double pore events ranged between
+13% and 60% depending on the DNA length and only moderately on the
+applied voltages. Furthermore, we demonstrated that DNA molecules
+could be loaded from the bath to the barrel and then either released
+back or transferred to the other barrel. By tuning the voltages applied,
+we could obtain near 100% pore-to-pore transfer efficiency.</p><p>The strength and reliability of the platform open a plethora of
+possible applications. For example, implementation of a feedback control
+mechanism on the system would increase the degrees of freedom in manipulating
+the DNA. Such a mechanism could be used to perform multiple subsequent
+readings of the same DNA molecule, yielding more accurate information
+about proteins bound along the DNA strand or alternatively to study
+changes in DNA conformations induced by small molecules by performing
+multiple readings of the same DNA molecule.</p><sec id="sec2" disp-level="1"><title>Materials and Methods</title><sec id="sec2.1" disp-level="2"><title>Double
+Barrel Nanopore Fabrication</title><p>Nanopipettes were
+fabricated using a P-2000 laser puller (Sutter Instrument Co, U.S.A.)
+from quartz theta capillaries (QF120-90-7.5; Sutter Instrument Co,
+U.S.A.) with an outer diameter of 1.2 mm and length of 7.5 cm. Prior
+laser-pulling, nanopipettes were oxygen plasma cleaned for 15 min
+to remove organic contaminants. Nanopipettes were fabricated according
+to the following settings: (1) HEAT, 850; FIL, 4; VEL, 30; DEL, 160;
+PUL, 100 followed by (2) HEAT, 860; FIL, 3; VEL, 20; DEL, 140; PUL,
+160. The final nanopipettes had pore diameters of 23 ± 9 nm (calculated
+as the average between the major and minor elliptical axes) and cone
+semiangles of about 0.11 radians, as measured by scanning electron
+microscope (SEM) and transmission electron microscope (TEM), (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b,c). Pulling resulted
+in two symmetrical pores with a conductance of 35 ± 4 nS for
+the larger aperture and 32 ± 4 nS for the smaller one (<italic>n</italic> = 20, measured in 2 M LiCl). It is noteworthy that the
+pulling parameters are instrument specific and will vary from a puller
+to puller. For the fabrication of symmetric nanopores, we found out
+that the septum separating the two barrels has to be aligned parallel
+to the incident laser. Under these conditions, ∼75% of all
+pulled pippetes resulted in symmetric (conductance variation within
+10%), and functional nanopores, if the pipettes are filled with the
+solution immediately after pulling. After the solution is filled,
+the pipettes were subjected to negative (back) pressure to ensure
+that there are no air bubbles left in the solution or the pipette
+tips. The nanopipettes underwent a silanization process to avoid crosstalk
+and current leakages between barrels. The back end of the nanopipette
+was exposed to vapors of Trichloro(1H,1H,2H,2H-perfluorooctyl)silane
+(product number 448931-10G, Sigma-Aldrich) for no more than 10 s.
+If after pulling the pipettes are stored in air for long periods of
+time (i.e., &gt;1 day), we found that these devices are difficult
+to
+fill with solution and require oxygen plasma cleaning.</p></sec><sec id="sec2.2" disp-level="2"><title>Ionic Current
+Recordings</title><p>The ionic current recordings
+were performed with a Multiclamp 700B low-noise current amplifier
+(Molecular Devices, U.S.A.) in voltage clamp mode. The recorded analog
+signal was low-pass filtered using a built-in four-pole Bessel filter
+with a cutoff frequency of 10 kHz. All signals were acquired at 100
+kHz using Digidata 1550B data-acquisition module (Molecular Devices,
+U.S.A.). The two nanopore channels were voltage-addressed with two
+separate headstages which were connected to Ag/AgCl electrodes. The
+two patch electrodes were connected in the barrels of the nanopipette
+while the ground electrode was placed in the bath. In all experiments,
+the DNA sample was first introduced in the bath. All data was postprocessed
+using custom-written Matlab scripts.</p></sec><sec id="sec2.3" disp-level="2"><title>Solution and Reagents</title><p>The 48.5 kbp DNA and 10 kbp DNA
+were purchased from New England Biolabs, U.K. (stock concentration
+of 500 μg/mL). Twenty kilo-base pair NoLimits DNA fragment with
+a stock concentration of 500 μg/mL was purchased from ThermoFisher
+Scientific. All DNA solutions were prepared in 2 M LiCl, 10 mM Tris,
+1 mM EDTA at pH 8.0 (product number T9285) using ultrapure DI water
+(18 MΩ) via serial dilutions. Before use, 48.5 kbp DNA was treated
+at 65 °C for 4 min to linearize it and then slowly cooled down
+to room temperature.</p></sec><sec id="sec2.4" disp-level="2"><title>TEM and SEM Imaging</title><p>The pipette
+tips were imaged using
+a JEOL JEM-1400 transmission electron microscope with an acceleration
+voltage of 120 keV. The pipette tips were glued onto TEM-grid-sized
+copper windows using epoxy resin and then cut off from the pipette
+body. Prior to imaging, 5 nm of carbon was sputtered onto the pipette
+tips in a 208C High Vacuum Turbo Carbon Coater (Cressington Scientific
+Instruments, U.K.). The tip of the pipette was perpendicular to the
+direction of sputtering. SEM imaging of the pipette tips was carried
+out with a FEI NovaNano SEM. Prior to imaging, 7 nm of Pt was sputtered
+onto the pipette to prevent drifts caused by charging. During sputtering
+the pipette was positioned with the tip facing the sputtering source
+in Leica ACE200.</p></sec></sec><sec id="notes-3" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge on the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org" ext-link-type="uri">ACS Publications website</ext-link> at DOI: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/abs/10.1021/acs.nanolett.8b00860" ext-link-type="uri">10.1021/acs.nanolett.8b00860</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>TEM images of
+the nanopores, experimental data on transfer
+and completion modes, control experiments using a conventional nanopore
+configuration (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acs.nanolett.8b00860/suppl_file/nl8b00860_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes-1" disp-level="1"><title>Author Contributions</title><p><sup>§</sup> P.C., G.C.,
+and S.P. contributed equally.</p></sec><sec id="notes-2" disp-level="1"><p>J.B.E. has been
+funded in part by an ERC starting (NanoP), proof of concept (NanoPP),
+and consolidator (NanoPD) grants. C.D. was funded in part by an ERC
+advanced grant SynDiv (nr 669598) and The Netherlands Organization
+for Scientific Research (NWO/OCW) as part of the Frontiers of Nanoscience
+program. A.P.I. and J.B.E. acknowledge support from EPSRC Grant EP/P011985/1.
+A.P.I. acknowledges the support of the IC Research Fellowship, G.C.
+acknowledges the support of the ICB Studentship.</p></sec><sec id="NOTES-d52e673-autogenerated" disp-level="1"><p>The authors
+declare no
+competing financial interest.</p></sec><sec id="sec6" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl8b00860_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 6e05/5969804/fb9dc8788888/nl8b00860_si_001.pdf?><?cloudpmc-bucket app?><?size 4021206?><caption><p>nl8b00860_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Dekker C.
+Solid-State
+Nanopores. Nat. Nanotechnol.
+2007, 2, 209–215. 10.1038/nnano.2007.27.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2007.27"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18654264"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Solid-State Nanopores&amp;author=C. Dekker&amp;volume=2&amp;publication_year=2007&amp;pages=209-215&amp;pmid=18654264&amp;doi=10.1038/nnano.2007.27&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Miles B. N.; Ivanov A. P.; Wilson K.; Doğan F.; Japrung D.; Edel J. B.
+Single Molecule
+Sensing with Solid-State
+Nanopores: Novel Materials, Methods, and Applications. Chem. Soc. Rev.
+2013, 42, 15–28. 10.1039/C2CS35286A.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C2CS35286A"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22990878"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=Single Molecule Sensing with Solid-State Nanopores: Novel Materials, Methods, and Applications&amp;author=B. N. Miles&amp;author=A. P. Ivanov&amp;author=K. Wilson&amp;author=F. Doğan&amp;author=D. Japrung&amp;volume=42&amp;publication_year=2013&amp;pages=15-28&amp;pmid=22990878&amp;doi=10.1039/C2CS35286A&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Siwy Z. S.; Howorka S.
+Engineered Voltage-Responsive Nanopores. Chem. Soc. Rev.
+2010, 39, 1115–1132. 10.1039/B909105J.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/B909105J"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20179828"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=Engineered Voltage-Responsive Nanopores&amp;author=Z. S. Siwy&amp;author=S. Howorka&amp;volume=39&amp;publication_year=2010&amp;pages=1115-1132&amp;pmid=20179828&amp;doi=10.1039/B909105J&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Clarke J.; Wu H.; Jayasinghe L.; Patel A.; Reid S.; Bayley H.
+Continuous
+Base Identification for Single-Molecule Nanopore DNA Sequencing. Nat. Nanotechnol.
+2009, 4, 265–270. 10.1038/nnano.2009.12.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2009.12"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19350039"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Continuous Base Identification for Single-Molecule Nanopore DNA Sequencing&amp;author=J. Clarke&amp;author=H. Wu&amp;author=L. Jayasinghe&amp;author=A. Patel&amp;author=S. Reid&amp;volume=4&amp;publication_year=2009&amp;pages=265-270&amp;pmid=19350039&amp;doi=10.1038/nnano.2009.12&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Greninger A. L.; Naccache S. N.; Federman S.; Yu G.; Mbala P.; Bres V.; Stryke D.; Bouquet J.; Somasekar S.; Linnen J. M.
+Rapid Metagenomic Identification of Viral Pathogens
+in Clinical Samples by Real-Time Nanopore Sequencing Analysis. Genome Med.
+2015, 7, 99. 10.1186/s13073-015-0220-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s13073-015-0220-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4587849"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26416663"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Genome Med.&amp;title=Rapid Metagenomic Identification of Viral Pathogens in Clinical Samples by Real-Time Nanopore Sequencing Analysis&amp;author=A. L. Greninger&amp;author=S. N. Naccache&amp;author=S. Federman&amp;author=G. Yu&amp;author=P. Mbala&amp;volume=7&amp;publication_year=2015&amp;pages=99&amp;pmid=26416663&amp;doi=10.1186/s13073-015-0220-9&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Wang Y.; Zheng D.; Tan Q.; Wang M. X.; Gu L.-Q.
+Nanopore-Based
+Detection of Circulating microRNAs in Lung Cancer Patients. Nat. Nanotechnol.
+2011, 6, 668–674. 10.1038/nnano.2011.147.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2011.147"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3189330"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21892163"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Nanopore-Based Detection of Circulating microRNAs in Lung Cancer Patients&amp;author=Y. Wang&amp;author=D. Zheng&amp;author=Q. Tan&amp;author=M. X. Wang&amp;author=L.-Q. Gu&amp;volume=6&amp;publication_year=2011&amp;pages=668-674&amp;pmid=21892163&amp;doi=10.1038/nnano.2011.147&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Kasianowicz J. J.; Brandin E.; Branton D.; Deamer D. W.
+Characterization
+of Individual Polynucleotide Molecules Using a Membrane Channel. Proc. Natl. Acad. Sci. U. S. A.
+1996, 93, 13770–13773. 10.1073/pnas.93.24.13770.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.93.24.13770"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC19421"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="8943010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=Characterization of Individual Polynucleotide Molecules Using a Membrane Channel&amp;author=J. J. Kasianowicz&amp;author=E. Brandin&amp;author=D. Branton&amp;author=D. W. Deamer&amp;volume=93&amp;publication_year=1996&amp;pages=13770-13773&amp;pmid=8943010&amp;doi=10.1073/pnas.93.24.13770&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Shi W.; Friedman A. K.; Baker L. A.
+Nanopore
+Sensing. Anal. Chem.
+2017, 89, 157–188. 10.1021/acs.analchem.6b04260.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.6b04260"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5316487"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28105845"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Nanopore Sensing&amp;author=W. Shi&amp;author=A. K. Friedman&amp;author=L. A. Baker&amp;volume=89&amp;publication_year=2017&amp;pages=157-188&amp;pmid=28105845&amp;doi=10.1021/acs.analchem.6b04260&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Plesa C.; van Loo N.; Ketterer P.; Dietz H.; Dekker C.
+Velocity of
+DNA during Translocation through a Solid-State Nanopore. Nano Lett.
+2015, 15, 732–737. 10.1021/nl504375c.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl504375c"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25496458"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Velocity of DNA during Translocation through a Solid-State Nanopore&amp;author=C. Plesa&amp;author=N. van Loo&amp;author=P. Ketterer&amp;author=H. Dietz&amp;author=C. Dekker&amp;volume=15&amp;publication_year=2015&amp;pages=732-737&amp;pmid=25496458&amp;doi=10.1021/nl504375c&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Smeets R. M. M.; Keyser U. F.; Dekker N. H.; Dekker C.
+Noise in Solid-State
+Nanopores. Proc. Natl. Acad. Sci. U. S. A.
+2008, 105, 417–421. 10.1073/pnas.0705349105.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.0705349105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2206550"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18184817"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Proc. Natl. Acad. Sci. U. S. A.&amp;title=Noise in Solid-State Nanopores&amp;author=R. M. M. Smeets&amp;author=U. F. Keyser&amp;author=N. H. Dekker&amp;author=C. Dekker&amp;volume=105&amp;publication_year=2008&amp;pages=417-421&amp;pmid=18184817&amp;doi=10.1073/pnas.0705349105&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Sze J. Y. Y.; Ivanov A. P.; Cass A. E. G.; Edel J. B.
+Single Molecule
+Multiplexed Nanopore Protein Screening in Human Serum Using Aptamer
+Modified DNA Carriers. Nat. Commun.
+2017, 8, 1552. 10.1038/s41467-017-01584-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-017-01584-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5691071"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29146902"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Single Molecule Multiplexed Nanopore Protein Screening in Human Serum Using Aptamer Modified DNA Carriers&amp;author=J. Y. Y. Sze&amp;author=A. P. Ivanov&amp;author=A. E. G. Cass&amp;author=J. B. Edel&amp;volume=8&amp;publication_year=2017&amp;pages=1552&amp;pmid=29146902&amp;doi=10.1038/s41467-017-01584-3&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Bell N. A. W.; Keyser U. F.
+Specific Protein
+Detection Using Designed DNA Carriers
+and Nanopores. J. Am. Chem. Soc.
+2015, 137, 2035–2041. 10.1021/ja512521w.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ja512521w"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4353036"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25621373"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Specific Protein Detection Using Designed DNA Carriers and Nanopores&amp;author=N. A. W. Bell&amp;author=U. F. Keyser&amp;volume=137&amp;publication_year=2015&amp;pages=2035-2041&amp;pmid=25621373&amp;doi=10.1021/ja512521w&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Ivanov A. P.; Actis P.; Jönsson P.; Klenerman D.; Korchev Y.; Edel J. B.
+On-Demand Delivery
+of Single DNA
+Molecules Using Nanopipets. ACS Nano
+2015, 9, 3587–3594. 10.1021/acsnano.5b00911.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.5b00911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25794527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=On-Demand Delivery of Single DNA Molecules Using Nanopipets&amp;author=A. P. Ivanov&amp;author=P. Actis&amp;author=P. Jönsson&amp;author=D. Klenerman&amp;author=Y. Korchev&amp;volume=9&amp;publication_year=2015&amp;pages=3587-3594&amp;pmid=25794527&amp;doi=10.1021/acsnano.5b00911&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Yusko E. C.; Bruhn B. R.; Eggenberger O. M.; Houghtaling J.; Rollings R. C.; Walsh N. C.; Nandivada S.; Pindrus M.; Hall A. R.; Sept D.
+Real-Time Shape Approximation
+and Fingerprinting of Single Proteins Using a Nanopore. Nat. Nanotechnol.
+2017, 12, 360–367. 10.1038/nnano.2016.267.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2016.267"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27992411"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Real-Time Shape Approximation and Fingerprinting of Single Proteins Using a Nanopore&amp;author=E. C. Yusko&amp;author=B. R. Bruhn&amp;author=O. M. Eggenberger&amp;author=J. Houghtaling&amp;author=R. C. Rollings&amp;volume=12&amp;publication_year=2017&amp;pages=360-367&amp;pmid=27992411&amp;doi=10.1038/nnano.2016.267&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Li J.; Stein D.; McMullan C.; Branton D.; Aziz M. J.; Golovchenko J. a.
+Ion-Beam Sculpting at Nanometre Length Scales. Nature
+2001, 412, 166–169. 10.1038/35084037.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/35084037"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="11449268"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Ion-Beam Sculpting at Nanometre Length Scales&amp;author=J. Li&amp;author=D. Stein&amp;author=C. McMullan&amp;author=D. Branton&amp;author=M. J. Aziz&amp;volume=412&amp;publication_year=2001&amp;pages=166-169&amp;pmid=11449268&amp;doi=10.1038/35084037&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Storm A. J.; Chen J. H.; Ling X. S.; Zandbergen H. W.; Dekker C.
+Fabrication of Solid-State Nanopores with Single-Nanometre
+Precision. Nat. Mater.
+2003, 2, 537–540. 10.1038/nmat941.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nmat941"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12858166"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Mater.&amp;title=Fabrication of Solid-State Nanopores with Single-Nanometre Precision&amp;author=A. J. Storm&amp;author=J. H. Chen&amp;author=X. S. Ling&amp;author=H. W. Zandbergen&amp;author=C. Dekker&amp;volume=2&amp;publication_year=2003&amp;pages=537-540&amp;pmid=12858166&amp;doi=10.1038/nmat941&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Wanunu M.; Sutin J.; McNally B.; Chow A.; Meller A.
+DNA Translocation
+Governed by Interactions with Solid-State Nanopores. Biophys. J.
+2008, 95, 4716–4725. 10.1529/biophysj.108.140475.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1529/biophysj.108.140475"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2576395"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18708467"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biophys. J.&amp;title=DNA Translocation Governed by Interactions with Solid-State Nanopores&amp;author=M. Wanunu&amp;author=J. Sutin&amp;author=B. McNally&amp;author=A. Chow&amp;author=A. Meller&amp;volume=95&amp;publication_year=2008&amp;pages=4716-4725&amp;pmid=18708467&amp;doi=10.1529/biophysj.108.140475&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Banerjee S.; Wilson J.; Shim J.; Shankla M.; Corbin E. A.; Aksimentiev A.; Bashir R.
+Slowing DNA Transport
+Using Graphene-DNA
+Interactions. Adv. Funct. Mater.
+2015, 25, 936–946. 10.1002/adfm.201403719.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adfm.201403719"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4497588"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26167144"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Funct. Mater.&amp;title=Slowing DNA Transport Using Graphene-DNA Interactions&amp;author=S. Banerjee&amp;author=J. Wilson&amp;author=J. Shim&amp;author=M. Shankla&amp;author=E. A. Corbin&amp;volume=25&amp;publication_year=2015&amp;pages=936-946&amp;pmid=26167144&amp;doi=10.1002/adfm.201403719&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Arjmandi-Tash H.; Belyaeva L. A.; Schneider G. F.
+Single
+Molecule Detection with Graphene
+and Other Two-Dimensional Materials: Nanopores and beyond. Chem. Soc. Rev.
+2016, 45, 476–493. 10.1039/C5CS00512D.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C5CS00512D"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4766581"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26612268"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=Single Molecule Detection with Graphene and Other Two-Dimensional Materials: Nanopores and beyond&amp;author=H. Arjmandi-Tash&amp;author=L. A. Belyaeva&amp;author=G. F. Schneider&amp;volume=45&amp;publication_year=2016&amp;pages=476-493&amp;pmid=26612268&amp;doi=10.1039/C5CS00512D&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Kowalczyk S. W.; Wells D. B.; Aksimentiev A.; Dekker C.
+Slowing down DNA Translocation
+through a Nanopore in Lithium Chloride. Nano
+Lett.
+2012, 12, 1038–1044. 10.1021/nl204273h.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl204273h"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3349906"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22229707"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Slowing down DNA Translocation through a Nanopore in Lithium Chloride&amp;author=S. W. Kowalczyk&amp;author=D. B. Wells&amp;author=A. Aksimentiev&amp;author=C. Dekker&amp;volume=12&amp;publication_year=2012&amp;pages=1038-1044&amp;pmid=22229707&amp;doi=10.1021/nl204273h&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Wanunu M.; Morrison W.; Rabin Y.; Grosberg A. Y.; Meller A.
+Electrostatic
+Focusing of Unlabelled DNA into Nanoscale Pores Using a Salt Gradient. Nat. Nanotechnol.
+2010, 5, 160–165. 10.1038/nnano.2009.379.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2009.379"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2849735"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20023645"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Electrostatic Focusing of Unlabelled DNA into Nanoscale Pores Using a Salt Gradient&amp;author=M. Wanunu&amp;author=W. Morrison&amp;author=Y. Rabin&amp;author=A. Y. Grosberg&amp;author=A. Meller&amp;volume=5&amp;publication_year=2010&amp;pages=160-165&amp;pmid=20023645&amp;doi=10.1038/nnano.2009.379&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Feng J.; Liu K.; Bulushev R. D.; Khlybov S.; Dumcenco D.; Kis A.; Radenovic A.
+Identification of Single Nucleotides in MoS2 Nanopores. Nat. Nanotechnol.
+2015, 10, 1070–1076. 10.1038/nnano.2015.219.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nnano.2015.219"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26389660"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Identification of Single Nucleotides in MoS2 Nanopores&amp;author=J. Feng&amp;author=K. Liu&amp;author=R. D. Bulushev&amp;author=S. Khlybov&amp;author=D. Dumcenco&amp;volume=10&amp;publication_year=2015&amp;pages=1070-1076&amp;pmid=26389660&amp;doi=10.1038/nnano.2015.219&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Lu B.; Hoogerheide D. P.; Zhao Q.; Zhang H.; Tang Z.; Yu D.; Golovchenko J. A.
+Pressure-Controlled Motion of Single
+Polymers through Solid- State Nanopores. Nano
+Lett.
+2013, 13, 3048–3052. 10.1021/nl402052v.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl402052v"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3864131"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23802688"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Pressure-Controlled Motion of Single Polymers through Solid- State Nanopores&amp;author=B. Lu&amp;author=D. P. Hoogerheide&amp;author=Q. Zhao&amp;author=H. Zhang&amp;author=Z. Tang&amp;volume=13&amp;publication_year=2013&amp;pages=3048-3052&amp;pmid=23802688&amp;doi=10.1021/nl402052v&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Pedone D.; Langecker M.; Abstreiter G.; Rant U.
+A Pore-Cavity-Pore
+Device to Trap and Investigate Single Nanoparticles and DNA Molecules
+in a Femtoliter Compartment: Confined Diffusion and Narrow Escape. Nano Lett.
+2011, 11, 1561–1567. 10.1021/nl104359c.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/nl104359c"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21388205"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=A Pore-Cavity-Pore Device to Trap and Investigate Single Nanoparticles and DNA Molecules in a Femtoliter Compartment: Confined Diffusion and Narrow Escape&amp;author=D. Pedone&amp;author=M. Langecker&amp;author=G. Abstreiter&amp;author=U. Rant&amp;volume=11&amp;publication_year=2011&amp;pages=1561-1567&amp;pmid=21388205&amp;doi=10.1021/nl104359c&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Liu X.; Mihovilovic Skanata M.; Stein D.
+Entropic Cages for Trapping DNA near
+a Nanopore. Nat. Commun.
+2015, 6, 6222. 10.1038/ncomms7222.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms7222"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25648853"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Entropic Cages for Trapping DNA near a Nanopore&amp;author=X. Liu&amp;author=M. Mihovilovic Skanata&amp;author=D. Stein&amp;volume=6&amp;publication_year=2015&amp;pages=6222&amp;pmid=25648853&amp;doi=10.1038/ncomms7222&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Briggs K.; Madejski G.; Magill M.; Kastritis K.; de Haan H. W.; McGrath J. L.; Tabard-Cossa V.
+DNA Translocations
+through Nanopores under Nanoscale Preconfinement. Nano Lett.
+2018, 18, 660–668. 10.1021/acs.nanolett.7b03987.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.7b03987"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5814347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29087723"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=DNA Translocations through Nanopores under Nanoscale Preconfinement&amp;author=K. Briggs&amp;author=G. Madejski&amp;author=M. Magill&amp;author=K. Kastritis&amp;author=H. W. de Haan&amp;volume=18&amp;publication_year=2018&amp;pages=660-668&amp;pmid=29087723&amp;doi=10.1021/acs.nanolett.7b03987&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Hou X.; Guo W.; Jiang L.
+Biomimetic Smart Nanopores and Nanochannels. Chem. Soc. Rev.
+2011, 40, 2385. 10.1039/c0cs00053a.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c0cs00053a"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21308139"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Soc. Rev.&amp;title=Biomimetic Smart Nanopores and Nanochannels&amp;author=X. Hou&amp;author=W. Guo&amp;author=L. Jiang&amp;volume=40&amp;publication_year=2011&amp;pages=2385&amp;pmid=21308139&amp;doi=10.1039/c0cs00053a&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Ren R.; Zhang Y.; Nadappuram B. P.; Akpinar B.; Klenerman D.; Ivanov A. P.; Edel J. B.; Korchev Y.
+Nanopore Extended Field-Effect
+Transistor for Selective Single-Molecule Biosensing. Nat. Commun.
+2017, 8, 586. 10.1038/s41467-017-00549-w.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-017-00549-w"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5605549"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28928405"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Nanopore Extended Field-Effect Transistor for Selective Single-Molecule Biosensing&amp;author=R. Ren&amp;author=Y. Zhang&amp;author=B. P. Nadappuram&amp;author=B. Akpinar&amp;author=D. Klenerman&amp;volume=8&amp;publication_year=2017&amp;pages=586&amp;pmid=28928405&amp;doi=10.1038/s41467-017-00549-w&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Lin X.; Ivanov A. P.; Edel J. B.
+Selective
+Single Molecule Nanopore
+Sensing of Proteins Using DNA Aptamer-Functionalised Gold Nanoparticles. Chem. Sci.
+2017, 8, 3905–3912. 10.1039/C7SC00415J.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C7SC00415J"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5465561"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28626560"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Sci.&amp;title=Selective Single Molecule Nanopore Sensing of Proteins Using DNA Aptamer-Functionalised Gold Nanoparticles&amp;author=X. Lin&amp;author=A. P. Ivanov&amp;author=J. B. Edel&amp;volume=8&amp;publication_year=2017&amp;pages=3905-3912&amp;pmid=28626560&amp;doi=10.1039/C7SC00415J&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Peng H.; Ling X. S.
+Reverse DNA Translocation through a Solid-State Nanopore
+by Magnetic Tweezers. Nanotechnology
+2009, 20, 185101. 10.1088/0957-4484/20/18/185101.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/0957-4484/20/18/185101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2716733"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19420602"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanotechnology&amp;title=Reverse DNA Translocation through a Solid-State Nanopore by Magnetic Tweezers&amp;author=H. Peng&amp;author=X. S. Ling&amp;volume=20&amp;publication_year=2009&amp;pages=185101&amp;pmid=19420602&amp;doi=10.1088/0957-4484/20/18/185101&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Tanaka S.; Tsutsui M.; Theodore H.; Yuhui H.; Arima A.; Tsuji T.; Doi K.; Kawano S.; Taniguchi M.; Kawai T.
+Tailoring Particle
+Translocation via Dielectrophoresis in Pore Channels. Sci. Rep.
+2016, 6, 31670. 10.1038/srep31670.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/srep31670"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4985646"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27527126"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=Tailoring Particle Translocation via Dielectrophoresis in Pore Channels&amp;author=S. Tanaka&amp;author=M. Tsutsui&amp;author=H. Theodore&amp;author=H. Yuhui&amp;author=A. Arima&amp;volume=6&amp;publication_year=2016&amp;pages=31670&amp;pmid=27527126&amp;doi=10.1038/srep31670&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Yameen B.; Ali M.; Neumann R.; Ensinger W.; Knoll W.; Azzaroni O.
+Ionic Transport
+Through Single Solid-State Nanopores Controlled with Thermally Nanoactuated
+Macromolecular Gates. Small
+2009, 5, 1287–1291. 10.1002/smll.200801318.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/smll.200801318"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19296567"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Small&amp;title=Ionic Transport Through Single Solid-State Nanopores Controlled with Thermally Nanoactuated Macromolecular Gates&amp;author=B. Yameen&amp;author=M. Ali&amp;author=R. Neumann&amp;author=W. Ensinger&amp;author=W. Knoll&amp;volume=5&amp;publication_year=2009&amp;pages=1287-1291&amp;pmid=19296567&amp;doi=10.1002/smll.200801318&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Luan B.; Stolovitzky G.; Martyna G.
+Slowing and Controlling the Translocation
+of DNA in a Solid-State Nanopore. Nanoscale
+2012, 4, 1068–1077. 10.1039/C1NR11201E.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C1NR11201E"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3543692"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22081018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanoscale&amp;title=Slowing and Controlling the Translocation of DNA in a Solid-State Nanopore&amp;author=B. Luan&amp;author=G. Stolovitzky&amp;author=G. Martyna&amp;volume=4&amp;publication_year=2012&amp;pages=1068-1077&amp;pmid=22081018&amp;doi=10.1039/C1NR11201E&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Liu Y.; Yobas L.
+Slowing DNA Translocation
+in a Nanofluidic Field-Effect Transistor. ACS
+Nano
+2016, 10, 3985–3994. 10.1021/acsnano.6b00610.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.6b00610"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27019102"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Slowing DNA Translocation in a Nanofluidic Field-Effect Transistor&amp;author=Y. Liu&amp;author=L. Yobas&amp;volume=10&amp;publication_year=2016&amp;pages=3985-3994&amp;pmid=27019102&amp;doi=10.1021/acsnano.6b00610&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Patel S.
+Function and
+Dysfunction of Two-Pore Channels. Sci. Signaling
+2015, 8, re7. 10.1126/scisignal.aab3314.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/scisignal.aab3314"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26152696"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Signaling&amp;title=Function and Dysfunction of Two-Pore Channels&amp;author=S. Patel&amp;volume=8&amp;publication_year=2015&amp;pages=re7&amp;pmid=26152696&amp;doi=10.1126/scisignal.aab3314&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Kintzer A. F.; Stroud R. M.
+Structure, Inhibition
+and Regulation of Two-Pore Channel
+TPC1 from Arabidopsis Thaliana. Nature
+2016, 531, 258–264. 10.1038/nature17194.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature17194"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4863712"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26961658"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Structure, Inhibition and Regulation of Two-Pore Channel TPC1 from Arabidopsis Thaliana&amp;author=A. F. Kintzer&amp;author=R. M. Stroud&amp;volume=531&amp;publication_year=2016&amp;pages=258-264&amp;pmid=26961658&amp;doi=10.1038/nature17194&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Pud S.; Chao S.-H.; Belkin M.; Verschueren D.; Huijben T.; van Engelenburg C.; Dekker C.; Aksimentiev A.
+Mechanical
+Trapping of DNA in a Double-Nanopore System. Nano Lett.
+2016, 16, 8021–8028. 10.1021/acs.nanolett.6b04642.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.6b04642"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5523128"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27960493"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Mechanical Trapping of DNA in a Double-Nanopore System&amp;author=S. Pud&amp;author=S.-H. Chao&amp;author=M. Belkin&amp;author=D. Verschueren&amp;author=T. Huijben&amp;volume=16&amp;publication_year=2016&amp;pages=8021-8028&amp;pmid=27960493&amp;doi=10.1021/acs.nanolett.6b04642&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Cadinu P.; Paulose Nadappuram B.; Lee D. J.; Sze J. Y. Y.; Campolo G.; Zhang Y.; Shevchuk A.; Ladame S.; Albrecht T.; Korchev Y.
+Single Molecule Trapping and Sensing Using Dual Nanopores
+Separated by a Zeptoliter Nanobridge. Nano Lett.
+2017, 17, 6376–6384. 10.1021/acs.nanolett.7b03196.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.nanolett.7b03196"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5662926"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28862004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nano Lett.&amp;title=Single Molecule Trapping and Sensing Using Dual Nanopores Separated by a Zeptoliter Nanobridge&amp;author=P. Cadinu&amp;author=B. Paulose Nadappuram&amp;author=D. J. Lee&amp;author=J. Y. Y. Sze&amp;author=G. Campolo&amp;volume=17&amp;publication_year=2017&amp;pages=6376-6384&amp;pmid=28862004&amp;doi=10.1021/acs.nanolett.7b03196&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Rodolfa K. T.; Bruckbauer A.; Zhou D.; Korchev Y. E.; Klenerman D.
+Two-Component
+Graded Deposition of Biomolecules with a Double-Barreled Nanopipette. Angew. Chem., Int. Ed.
+2005, 44, 6854–6859. 10.1002/anie.200502338.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/anie.200502338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16249993"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Angew. Chem., Int. Ed.&amp;title=Two-Component Graded Deposition of Biomolecules with a Double-Barreled Nanopipette&amp;author=K. T. Rodolfa&amp;author=A. Bruckbauer&amp;author=D. Zhou&amp;author=Y. E. Korchev&amp;author=D. Klenerman&amp;volume=44&amp;publication_year=2005&amp;pages=6854-6859&amp;pmid=16249993&amp;doi=10.1002/anie.200502338&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">Perry D.; Momotenko D.; Lazenby R. A.; Kang M.; Unwin P. R.
+Characterization
+of Nanopipettes. Anal. Chem.
+2016, 88, 5523–5530. 10.1021/acs.analchem.6b01095.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.analchem.6b01095"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27108872"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chem.&amp;title=Characterization of Nanopipettes&amp;author=D. Perry&amp;author=D. Momotenko&amp;author=R. A. Lazenby&amp;author=M. Kang&amp;author=P. R. Unwin&amp;volume=88&amp;publication_year=2016&amp;pages=5523-5530&amp;pmid=27108872&amp;doi=10.1021/acs.analchem.6b01095&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Bell N. A. W.; Chen K.; Ghosal S.; Ricci M.; Keyser U. F.
+Asymmetric
+Dynamics of DNA Entering and Exiting a Strongly Confining Nanopore. Nat. Commun.
+2017, 8, 1–8. 10.1038/s41467-017-00423-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-017-00423-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5577289"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28855527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Asymmetric Dynamics of DNA Entering and Exiting a Strongly Confining Nanopore&amp;author=N. A. W. Bell&amp;author=K. Chen&amp;author=S. Ghosal&amp;author=M. Ricci&amp;author=U. F. Keyser&amp;volume=8&amp;publication_year=2017&amp;pages=1-8&amp;pmid=28855527&amp;doi=10.1038/s41467-017-00423-9&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nl8b00860_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 6e05/5969804/fb9dc8788888/nl8b00860_si_001.pdf?><?cloudpmc-bucket app?><?size 4021206?><caption><p>nl8b00860_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

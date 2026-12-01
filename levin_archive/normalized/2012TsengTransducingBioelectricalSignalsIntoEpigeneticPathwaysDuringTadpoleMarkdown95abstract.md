@@ -3,7 +3,7 @@ title: "TRANSDUCING BIOELECTRIC SIGNALS INTO EPIGENETIC PATHWAYS DURING TADPOLE 
 year: "2012"
 doi: "10.1002/ar.22495/abstract"
 source_format: "markdown"
-source_path: "levin_archive\papers\2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysD.md"
+source_path: "levin_archive/papers/2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysD.md"
 quality: "ok"
 quality_reasons: ""
 ---

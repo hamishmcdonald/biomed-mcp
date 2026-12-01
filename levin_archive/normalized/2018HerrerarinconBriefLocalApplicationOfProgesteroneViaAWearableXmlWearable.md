@@ -3,7 +3,7 @@ title: "Brief Local Application of Progesterone via a Wearable Bioreactor Induce
 year: "2018"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2018HerreraRinconBriefLocalApplicationOfProgesteroneViaAWearable.xml"
+source_path: "levin_archive/papers/2018HerreraRinconBriefLocalApplicationOfProgesteroneViaAWearable.xml"
 quality: "ok"
 quality_reasons: ""
 ---

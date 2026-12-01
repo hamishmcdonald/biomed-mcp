@@ -3,7 +3,7 @@ title: "Long-range Neural and Gap Junction Protein-mediated Cues Control Polarit
 year: "2010"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2010OviedoLongRangeNeuralAndGapJunctionProteinMediated.md"
+source_path: "levin_archive/papers/2010OviedoLongRangeNeuralAndGapJunctionProteinMediated.md"
 quality: "ok"
 quality_reasons: ""
 ---

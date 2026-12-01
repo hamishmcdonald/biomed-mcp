@@ -1,16 +1,16 @@
 ---
-title: "Biological Robots: Perspectives on an Emerging Interdisciplinary Field , arXiv"
+title: "Biological Robots: Perspectives on an Emerging Interdisciplinary Field"
 year: "2022"
 doi: "10.48550/arXiv.2207.00880"
 source_format: "pdf"
-source_path: "levin_archive\papers\2022BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplinaryFie.pdf"
+source_path: "levin_archive/papers/2022BlackistonBiologicalRobotsPerspectivesOnAnEmergingInterdisciplinaryFie.pdf"
 pages: 21
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Biological Robots: Perspectives on an Emerging Interdisciplinary Field , arXiv
+# Biological Robots: Perspectives on an Emerging Interdisciplinary Field
 
 Biological Robots: Perspectives on an Emerging Interdisciplinary Field
 

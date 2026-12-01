@@ -3,7 +3,7 @@ title: "Bioelectric Signaling in Regeneration: Mechanisms of Ionic Controls of G
 year: "2017"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2017MclaughlinBioelectricSignalingInRegenerationMechanismsOfIonicCo.md"
+source_path: "levin_archive/papers/2017MclaughlinBioelectricSignalingInRegenerationMechanismsOfIonicCo.md"
 quality: "ok"
 quality_reasons: ""
 ---

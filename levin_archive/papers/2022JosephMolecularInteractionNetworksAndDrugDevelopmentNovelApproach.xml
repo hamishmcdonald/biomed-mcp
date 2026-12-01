@@ -1,0 +1,489 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="fsb222660" xml:lang="en" article-type="other" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">FASEB J</journal-id><journal-id journal-id-type="iso-abbrev">FASEB J</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8804484</journal-id><journal-id journal-id-type="publisher-id">FSB2</journal-id><journal-title-group><journal-title>The FASEB Journal</journal-title></journal-title-group><issn pub-type="ppub">0892-6638</issn><issn pub-type="epub">1530-6860</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10107166</article-id><article-id pub-id-type="pmcid-ver">PMC10107166.1</article-id><article-id pub-id-type="pmcaid">10107166</article-id><article-id pub-id-type="pmcaiid">10107166</article-id><article-id pub-id-type="pmid">36468661</article-id><article-id pub-id-type="doi">10.1096/fj.202201683R</article-id><article-id pub-id-type="publisher-id">FSB222660</article-id><article-id pub-id-type="other">202201683R</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Perspective</subject></subj-group><subj-group subj-group-type="heading"><subject>Perspective</subject></subj-group></article-categories><title-group><article-title>Molecular interaction networks and drug development: Novel approach to drug target identification and drug repositioning</article-title><alt-title alt-title-type="left-running-head">Loscalzo</alt-title></title-group><contrib-group><contrib id="fsb222660-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Loscalzo</surname><given-names initials="J">Joseph</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1153-8047</contrib-id><xref rid="fsb222660-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>jloscalzo@rics.bwh.harvard.edu</email></address></contrib></contrib-group><aff id="fsb222660-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Brigham and Women's Hospital</named-content>
+<institution>Harvard Medical School</institution>
+<city>Boston</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Joseph Loscalzo, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, 75 Francis Street, Boston, MA 02030, USA.<break/>
+Email: <email>jloscalzo@rics.bwh.harvard.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>12</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2023</year></pub-date><volume>37</volume><issue seq="30">1</issue><issue-id pub-id-type="pmc-issue-id">433603</issue-id><issue-id pub-id-type="doi">10.1096/fsb2.v37.1</issue-id><elocation-id>e22660</elocation-id><history>
+<date date-type="rev-recd"><day>27</day><month>10</month><year>2022</year></date>
+<date date-type="received"><day>14</day><month>10</month><year>2022</year></date>
+<date date-type="accepted"><day>07</day><month>11</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>17</day><month>04</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>18</day><month>04</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-07-01 02:25:17.907"><day>01</day><month>07</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Author. <italic toggle="yes">The FASEB Journal</italic> published by Wiley Periodicals LLC on behalf of Federation of American Societies for Experimental Biology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="FSB2-37-e22660.pdf"><?pdf-name FSB2-37-e22660.pdf?><?pdf-size 5542814?><?pdf-md5 e2b6791ae7a0f1e54fcecc084f9f95c2?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:0045/10107166/e2b6791ae7a0/FSB2-37-e22660.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:FSB2-37-e22660.pdf"/><abstract><title>Abstract</title><p>Conventional drug discovery requires identifying a protein target believed to be important for disease mechanism and screening compounds for those that beneficially alter the target's function. While this approach has been an effective one for decades, recent data suggest that its continued success is limited largely owing to the highly prevalent irreducibility of biologically complex systems that govern disease phenotype to a single primary disease driver. Network medicine, a new discipline that applies network science and systems biology to the analysis of complex biological systems and disease, offers a novel approach to overcoming these limitations of conventional drug discovery. Using the comprehensive protein–protein interaction network (interactome) as the template through which subnetworks that govern specific diseases are identified, potential disease drivers are unveiled and the effect of novel or repurposed drugs, used alone or in combination, is studied. This approach to drug discovery offers new and exciting unbiased possibilities for advancing our knowledge of disease mechanisms and precision therapeutics.</p></abstract><kwd-group><kwd id="fsb222660-kwd-0001">ligand</kwd><kwd id="fsb222660-kwd-0002">pathway</kwd><kwd id="fsb222660-kwd-0003">pharmacology</kwd><kwd id="fsb222660-kwd-0004">therapy</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>American Heart Association (AHA)</institution><institution-id institution-id-type="doi">10.13039/100000968</institution-id></institution-wrap>
+</funding-source><award-id>D700382</award-id><award-id>AHA957729</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>HHS | NIH | National Heart, Lung, and Blood Institute (NHLBI)</institution></institution-wrap>
+</funding-source><award-id>HL1550107</award-id><award-id>HL155096</award-id><award-id>HG007692</award-id><award-id>HL119145</award-id></award-group></funding-group><counts><fig-count count="12"/><table-count count="0"/><page-count count="14"/><word-count count="6154"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.0 mode:remove_FC converted:19.06.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="fsb222660-body-0001"><def-list list-content="abbreviations" id="fsb222660-dl-0001"><title>Abbreviations</title><def-item><term>ACE2</term><def><p>Angiotensin converting enzyme 2</p></def></def-item><def-item><term>ALDO</term><def><p>Aldosterone</p></def></def-item><def-item><term>BC</term><def><p>Betweenness centrality</p></def></def-item><def-item><term>BRAF<sup>V600E</sup>
+</term><def><p>BRAF (gene) mutation</p></def></def-item><def-item><term>CAD</term><def><p>Coronary artery disease</p></def></def-item><def-item><term>CRBN</term><def><p>Cereblon</p></def></def-item><def-item><term>CM</term><def><p>Conditioned media</p></def></def-item><def-item><term>DNGR</term><def><p>Deep neural networks for graph representation</p></def></def-item><def-item><term>DTD</term><def><p>Drug‐target‐disease</p></def></def-item><def-item><term>Ev</term><def><p>Everolimus</p></def></def-item><def-item><term>GPSnet</term><def><p>Global positioning system network</p></def></def-item><def-item><term>HCM</term><def><p>Hypertrophic cardiomyopathy</p></def></def-item><def-item><term>JAK2‐STAT3‐COL4A2</term><def><p>Janus kinase‐2‐signal transducer and activator of transcription 3‐collagen 4A2</p></def></def-item><def-item><term>KCNH2</term><def><p>potassium voltage‐gated channel, subfamily H (eag‐related) member 2</p></def></def-item><def-item><term>MEK1<sup>C121S</sup>
+</term><def><p>Mitogen‐activated protein kinase gene</p></def></def-item><def-item><term>MI</term><def><p>Myocardial infarction</p></def></def-item><def-item><term>MNM</term><def><p>Molecular network model</p></def></def-item><def-item><term>mTor</term><def><p>Mechanistic target of rapamycin</p></def></def-item><def-item><term>NEDD9</term><def><p>Neural precursor cell expressed developmentally down‐regulated protein 9</p></def></def-item><def-item><term>NKX2</term><def><p>Nk2 homeobox 5</p></def></def-item><def-item><term>Tem</term><def><p>Temsirolimus</p></def></def-item><def-item><term>TGF‐β</term><def><p>transforming growth factor‐beta</p></def></def-item><def-item><term>TNF‐α</term><def><p>Tumor necrosis factor‐alpha</p></def></def-item><def-item><term>PAH</term><def><p>Pulmonary arterial hypertension</p></def></def-item><def-item><term>PBMCs</term><def><p>Peripheral blood mononuclear cells</p></def></def-item><def-item><term>PDGFB</term><def><p>Platelet‐derived growth factor B</p></def></def-item><def-item><term>PGTS2</term><def><p>Prostaglandin endoperoxide synthase 2</p></def></def-item><def-item><term>PLX4032</term><def><p>Vemurafenib (PLX4032)</p></def></def-item><def-item><term>Pom</term><def><p>Pomalidomide</p></def></def-item><def-item><term>ROR‐ɤt</term><def><p>Receptor‐related orphan receptor‐gamma‐T</p></def></def-item><def-item><term>SARS</term><def><p>Severe acute respiratory syndrome</p></def></def-item><def-item><term>scRNA‐seq</term><def><p>Single‐cell RNA sequencing</p></def></def-item><def-item><term>SMAD3</term><def><p>Small mothers against decapentaplegic 3</p></def></def-item></def-list><sec id="fsb222660-sec-0001"><label>1</label><title>CONTEMPORARY DRUG DEVELOPMENT AND ITS LIMITATIONS</title><p>It is widely recognized that the pharmaceutical industry has been central to the success of the biomedical enterprise in reducing morbidity and mortality of many diseases. Drug discovery has followed a well‐choreographed strategy derived from the early work of Ehrlich<xref rid="fsb222660-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>: A specific protein target is identified, and small‐molecule or biological therapeutics are developed that modify that target's function to prevent or attenuate manifestations of the underlying disease mechanism. While this approach has been successful for over a century, the drug development process has witnessed declining success over the last several decades with some analysts declaring that the industry is in the midst of an innovation crisis.<xref rid="fsb222660-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> That crisis is reflected in a decrease in the overall success rate of pharmaceutical agents, with an increase in the attrition rate for drugs in development, as well as an increase in the mean development time and the cost per new drug ultimately approved for use. Importantly, this crisis has occurred in the setting of increasing investment in research and development and, in particular, in new, cutting‐edge methods and technologies that would logically be expected to enhance the yield of approved drugs.</p><p>What accounts for this dichotomy between increasing investment in drug research and development and declining success? One possibility is an emphasis on seeking ‘blockbuster’ drugs that can be used for the broadest possible indication in the most inclusive population of patients with highly prevalent diseases. While this approach makes raw economic sense, it suffers from excessive risk and development costs, as most of these common diseases have many therapeutic options necessitating large clinical trials of new entities on a background of existing therapies. In addition, this development strategy represents the antithesis of more personalized, precision medicine. Schork highlighted this shortcoming by emphasizing that the top‐ten grossing drugs in the US only help between 4% and 25% of the patients treated with them,<xref rid="fsb222660-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> illustrating what he termed ‘imprecision medicine.’</p><p>Another, and perhaps more critical, possibility is the continued adherence to the Ehrlichian search for a single drug target for each disease. Despite increasing recognition of the complexity of biological systems in health and disease, this driving principle remains central to the pharmaceutical industry and its regulatory agencies. Adverse off‐target effects, only some of which are routinely assessed during the drug screening process, are undoubtedly a consequence of the fallacy of the ‘magic bullet’ hypothesis of Ehrlich. While pharmacologists have long‐recognized that drugs are promiscuous in their interactions with protein targets, the magnitude of that promiscuity has only recently been assessed by Chartier and colleagues.<xref rid="fsb222660-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> These investigators analyzed the extent to which the binding sites for 400 drugs are recapitulated in 14 082 binding pockets contained within 7895 different proteins with known tertiary structures. On average, they found 25 targets per drug, with 24 drugs having between 100–800 targets. This value represents a minimum, given that the set of tertiary structures of all human proteins is incomplete, and that other post‐translational (covalent) modifications of amino acid side chains are not considered. Clearly, this rich trove of drug targets offers an opportunity to explore both adverse off‐target effects, as well, and perhaps more important, as the therapeutic potential of (repositioning or repurposing) drugs for diseases for which they were not originally developed.</p><p>With this background, one can, for example, assess the consequences of repurposing drugs on the size of the effective drug space. Recent estimates suggest that there are ~3 × 10<sup>9</sup> possible compounds comprising (organic) chemical space, among which ~3 × 10<sup>7</sup> have been characterized from which ~1400 drugs have been developed.<xref rid="fsb222660-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> These estimates indicate that only ~0.9% of all possible drugs (~1.5 × 10<sup>5</sup>) have been identified. Alternatively, if each drug has, on average, ~25 targets, the yield of the existing pool of approved drugs can be expanded to cover ~22% of potentially actionable drug targets in the human proteome, greatly reducing the de novo medicinal chemistry or chemical biology required for future drug discovery. To achieve this goal of improved, broadened drug use requires knowledge of all possible drug‐target interactions and their potential consequences for disease phenotypes, therapeutic mechanisms, and toxicities (which themselves are a consequence of undesirable drug‐target interactions), about which more will be discussed below.</p></sec><sec id="fsb222660-sec-0002"><label>2</label><title>NETWORK MEDICINE AND DISEASE MODULES</title><p>The field of network medicine is well‐poised as a discipline to address the often misleading excessive reductionism that underpins biomedical research and its associated drug discovery process. Network medicine was developed to provide a strategy for uncovering comprehensive mechanisms of disease and potential drug targets that modulate disease phenotype. This new field represents the integration of network science and systems biology as applied to biological systems in health and disease. In a concept paper in 2011, we proposed that within the universe of all physical protein–protein interactions (the interactome) in a cell, there exist subnetworks specific to each disease, so‐called disease modules<xref rid="fsb222660-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> (Figure <xref rid="fsb222660-fig-0001" ref-type="fig">1</xref>). This concept is predicated on four related hypotheses and organizing principles that link the interactome to human disease: (i) proteins involved in the same disease tend to interact, (ii) proteins involved in the same disease tend to cluster in connected subnetworks or disease modules, (iii) proteins in a disease module are often involved in the same biological process, and (iv) related diseases are located in the same neighborhood within the interactome from which unrelated diseases are excluded.<xref rid="fsb222660-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Subsequent studies by us<xref rid="fsb222660-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> and others confirmed the correctness of this hypothesis, and have led to many fruitful efforts at identifying novel disease mechanisms by exploration of the unique, discrete disease modules in disorders ranging from preeclampsia<xref rid="fsb222660-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> to asthma<xref rid="fsb222660-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> to pulmonary arterial hypertension,<xref rid="fsb222660-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> among many others.</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Network medicine disease module hypothesis. The protein–protein interaction network (‘interactome’) is depicted on the left within which are subnetworks for specific diseases, denoted disease modules.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="FSB2-37-e22660-g004.jpg"><?image-name FSB2-37-e22660-g004.jpg?><?image-size 58345?><?image-md5 541f9bbb02185803c1bc433e251b010a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 720?><?image-original-width 1004?><?image-scaled-height 480?><?image-scaled-width 669?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/541f9bbb0218/FSB2-37-e22660-g004.jpg?><?thumb-name FSB2-37-e22660-g004.gif?><?thumb-size 4561?><?thumb-md5 b9424b142de526b81278628214045be9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 111?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/b9424b142de5/FSB2-37-e22660-g004.gif?></graphic></fig><p>Using cerebrovascular disease as an example,<xref rid="fsb222660-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> Figure <xref rid="fsb222660-fig-0002" ref-type="fig">2</xref> depicts its disease module, which was derived from the interactome in the following way. We began by ascertaining the disease network ‘seed’ proteins, either from unbiased gene or protein expression screens or from the curated reductionist literature. We next mapped these proteins to the latest version of the comprehensive interactome, then applied a seed connector algorithm<xref rid="fsb222660-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> to determine whether or not the seed proteins form a discrete subnetwork in comparison to a randomly selected pool of proteins of similar number. In this case (as is the case in ~85% of all diseases studied to date), we found that the cerebrovascular disease module formed a distinct subnetwork in which the seed proteins were linked by not more than one additional connector protein in the interactome infrastructure. In effect, the interactome provides the missing protein links that facilitate the clustering of the seed proteins and define the disease module. Filling in these missing links, then, offers the opportunity to define pathways and interactions among potential disease proteins that were not previously recognized.</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Disease module construction. Disease module for cerebrovascular disease with blue nodes denoting seed (disease) proteins and gray nodes denoting connector proteins not more than one edge removed from another seed protein. [Reproduced with permission from Ref. <xref rid="fsb222660-bib-0012" ref-type="bibr">12</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="FSB2-37-e22660-g006.jpg"><?image-name FSB2-37-e22660-g006.jpg?><?image-size 138139?><?image-md5 372b4f416145311c70723ad84f6144bc?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1023?><?image-original-width 1064?><?image-scaled-height 682?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/372b4f416145/FSB2-37-e22660-g006.jpg?><?thumb-name FSB2-37-e22660-g006.gif?><?thumb-size 3816?><?thumb-md5 1b6210238ff6a66e5e64dc8b4863a731?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 96?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/1b6210238ff6/FSB2-37-e22660-g006.gif?></graphic></fig><p>Defining specific disease modules in this way provides insight into disease mechanisms and, for the purpose of this perspective, novel drug targets and drug repurposing opportunities.<xref rid="fsb222660-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> As an example of disease module‐based insight into disease mechanism, consider pulmonary arterial hypertension (PAH), a convergent phenotype that can be caused by several genetic and environmental factors. One of the key pathological features of PAH is perivascular fibrosis, which attenuates pulmonary vascular compliance, increases pulmonary vascular resistance, and thereby promotes increases in pulmonary arterial pressure, the phenotypic hallmark of the disease. As early as 2007, we proposed that disease could be classified based on the propensity of an individual to manifest pathological endophenotypes common to most diseases, including inflammation, thrombosis, fibrosis, and calcification.<xref rid="fsb222660-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Several years later, we demonstrated that in addition to disease modules in the interactome, there are also endophenotype modules each of which overlap with many specific disease modules.<xref rid="fsb222660-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> In view of these findings, we explored the fibrosis module in PAH and defined interactome‐based determinants of adaptive (normal reparative) and pathological fibrosis. One protein common to both sub‐modules having high betweenness‐centrality, a network graph term used to define the importance of the node for the flow of information through the network, is the protein neutral precursor cell expressed developmentally downregulated 9 (NEDD9). NEDD9 interacts with small mothers against decapentaplegic 3 (SMAD3), which, in turn, is important for transforming growth factor‐beta (TGF‐β) signaling, mutations in the axis of which can cause PAH. We found that oxidation of <sup>18</sup>Cys of NEDD9 (by aldosterone, levels of which are elevated in most individuals with PAH) impairs the SMAD3‐NEDD9 interaction, leading to increased NEDD9 binding to Nk2 homeobox 5 (NKX2‐5) with consequent increased NKX2‐5 binding to <italic toggle="yes">COL3A1</italic>, increased collagen III expression (Figure <xref rid="fsb222660-fig-0003" ref-type="fig">3</xref>), and perivascular pulmonary fibrosis. Thus, the insight provided by the interactome‐based network analysis revealed a previously undisclosed critical determinant of the pathobiology of perivascular fibrosis in PAH.</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Novel drug target identification. (A) TGFβ‐dependent signaling pathway leading to perivascular fibrosis in pulmonary arterial hypertension, illustrating the role of aldosterone in promoting oxidation of NEDD9 (Ox‐NEDD9), thereby activating <italic toggle="yes">COL3A1</italic> transcription and collagen III synthesis. (B) Proteins associated with adaptive fibrosis (blue), pathogenic fibrosis (red), or both (blue with red border) mapped to the consolidated interactome, defining the endophenotype module, the fibrosome. (C) Betweenness centrality (BC), a measure of importance of a particular protein (node) on information flow across a network and based on shortest path analysis, was calculated to identify NEDD9 as a critical node in the transition of endophenotype from adaptive fibrosis to pathogenic fibrosis. [Reproduced, in part, with permission from Ref. <xref rid="fsb222660-bib-0011" ref-type="bibr">11</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="FSB2-37-e22660-g005.jpg"><?image-name FSB2-37-e22660-g005.jpg?><?image-size 151328?><?image-md5 76866fbc0281ef31130eb42c38c7b0f2?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 782?><?image-original-width 1064?><?image-scaled-height 521?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/76866fbc0281/FSB2-37-e22660-g005.jpg?><?thumb-name FSB2-37-e22660-g005.gif?><?thumb-size 4578?><?thumb-md5 4ad8b82e6cefcd5cdb517da0b8f27738?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 108?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/4ad8b82e6cef/FSB2-37-e22660-g005.gif?></graphic></fig></sec><sec id="fsb222660-sec-0003"><label>3</label><title>NETWORK MEDICINE AND DRUG TARGET IDENTIFICATION</title><p>Network‐based identification of novel disease drivers within disease modules leads naturally to consideration of these drivers as potential drug targets. Validation of this approach can also be assessed by determining the proximity of known drug targets to the relevant disease module. In a interactome network study of acute myocardial infarction,<xref rid="fsb222660-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> we incorporated drugs used to treat acute myocardial infarction (MI drugs); drugs that interact with MI drugs via common targets, transforming enzymes, and transporters (MI drug interactors and their MI‐related drug targets); drug targets (for the MI drugs and the MI drug interactors); and MI disease genes into the interactome, and demonstrated that MI drug targets are significantly proximate to the MI disease proteins comprising the MI disease module (Figure <xref rid="fsb222660-fig-0004" ref-type="fig">4</xref>). Based on this outcome, we next constructed a bipartite network of MI‐related drug targets (targets of MI drugs and of MI drug interactors) and MI disease proteins, and identified 12 drug‐target‐disease (DTD) modules within which drugs used for other diseases are shown to affect targets that are near to the MI disease module, raising the possibility of their repurposing for acute MI (e.g., disulfiram, minocycline, and methimazole).</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Drug repurposing in myocardial infarction. The proximity relationships between myocardial infarction (MI)‐related drug targets and MI disease proteins in the interactome. (A) MI‐related drugs, drug targets, and MI disease proteins are mapped to the interactome. (B) Construction of a bipartite network of MI‐related drug targets and MI disease proteins, defining drug‐target‐disease modules. (C) Venn diagram illustrating overlap of MI‐related drug targets and MI disease proteins. (D) MI‐related drug targets and MI disease proteins have a significantly greater number of interactions (‘observed value’) than expected by chance. [Reproduced, in part, with permission from Ref. <xref rid="fsb222660-bib-0016" ref-type="bibr">16</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="FSB2-37-e22660-g011.jpg"><?image-name FSB2-37-e22660-g011.jpg?><?image-size 124019?><?image-md5 90b57c81621fd67892bca73feb511a89?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 909?><?image-original-width 1064?><?image-scaled-height 606?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/90b57c81621f/FSB2-37-e22660-g011.jpg?><?thumb-name FSB2-37-e22660-g011.gif?><?thumb-size 3322?><?thumb-md5 119f8c5f059ec80a73415aae40cf9c5e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 85?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/119f8c5f059e/FSB2-37-e22660-g011.gif?></graphic></fig><p>We next turned to a population database‐centered approach to identifying potentially repurposable drugs for coronary artery disease (CAD), again using the interactome network as the basis for drug selection.<xref rid="fsb222660-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Using large healthcare databases that include over 220 million patients, we chose pairs of drugs used to treat diseases other than CAD; for each pair, one had a drug target within or near the CAD disease module, while the other did not. In the databases, we ascertained the incidence of CAD events over the course of one year. Comparing the anti‐epileptic agents carbamazepine and levetiracetam, after propensity matching and multiple adjustments to limit confounding, we found that carbamazepine, whose target is within the CAD module, is associated with an approximate 1.5‐fold increased risk of CAD compared with levetiracetam, whose target is distant from the CAD module. By contrast, comparing the immunomodulators hydroxychloroquine and leflunomide, we found that hydroxychloroquine, whose targets are within the CAD module, is associated with an approximate 0.75‐fold decreased risk of CAD compared with leflunomide. Experimental in vitro studies demonstrated that one mechanism by which hydroxychloroquine may provide this protective benefit is by suppressing inflammatory responses in the endothelial cell via its interaction with the toll‐like receptors, TLR7 and TLR9.<xref rid="fsb222660-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>Drugs can also be repurposed to modulate pathological endophenotypes, as demonstrated for vascular calcification (Figure <xref rid="fsb222660-fig-0005" ref-type="fig">5</xref>). In this example, we generated the vascular calcification module, or ‘calcificasome’, using the methods described above, then created a bipartite graph of drugs approved for other purposes and their known drug targets within the calcificasome. We identified everolimus and temsirolimus as drugs that target the mechanistic target of rapamycin kinase (mTOR), which resides within the calcificasome, as well as pomalidomide as a drug whose targets, tumor necrosis factor‐α (TNF), prostaglandin endoperoxide synthase 2 (PGTS2), and cereblon (CRBN), also reside or operate within the calcificasome. Experimental studies of vascular smooth muscle cell calcification then demonstrated that these three agents could suppress calcification significantly, again validating this interactome network‐based strategy for drug repositioning.<xref rid="fsb222660-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Drug repurposing in vascular calcification. (A) The vascular calcification endophenotype module (‘calcificasome’), with node size correlating with degree or number of proteins to which a protein is bound, and node color indicating betweenness centrality (pink→purple, low→high). (B) Drug targets for everolimus/temsirolimus (upper) and pomalidomide (lower). (C) Human coronary artery smooth muscle cells were treated with everolimus (Ev), temsirolimus (Tem), or pomalidomide (Pom) in conditioned media (CM) for 10 days, and calcification assessed using Alizarin red staining (upper), semiquantitatively reported (lower). [Reproduced, in part, with permission from Ref. <xref rid="fsb222660-bib-0018" ref-type="bibr">18</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="FSB2-37-e22660-g003.jpg"><?image-name FSB2-37-e22660-g003.jpg?><?image-size 117490?><?image-md5 2877683367e0b7a2d034f9813094b4e8?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 491?><?image-original-width 1064?><?image-scaled-height 327?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/2877683367e0/FSB2-37-e22660-g003.jpg?><?thumb-name FSB2-37-e22660-g003.gif?><?thumb-size 7675?><?thumb-md5 171470c9dcb5e30e48eb696b1af08571?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 173?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/171470c9dcb5/FSB2-37-e22660-g003.gif?></graphic></fig><p>Repurposing drugs for cancers represents yet another application of this drug development approach, and is based on two key elements of oncogenesis: the polygenic mutational basis for most malignancies, and the ready development of resistance to single drug therapies, including specific, targeted therapies. The former illustrates the complex genomic context within which cancers evolve, making them rife for a network medicine‐based analysis, while the latter demonstrates the futility of focusing on the conventional single drug target approach to cancer therapy, including personalized, targeted therapies. An early example of this limitation is shown in Figure <xref rid="fsb222660-fig-0006" ref-type="fig">6</xref>, in a patient treated with the mutant v‐raf murine sarcoma viral oncogene homolog B1 (BRAF<sup>V600E</sup>) inhibitor vemurafenib (PLX4032) to which the patient developed resistance as a result of a mutation in the downstream mitogen activated protein kinase kinase (MEK1<sup>C121S</sup>) gene.<xref rid="fsb222660-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> As a result of this mutation, this oncogenic pathway was reactivated and the tumor recurred. Recognizing this mechanism of resistance, Larkin and colleagues subsequently conducted a clinical trial using a combination of vemurafenib and the MEK inhibitor cobimetinib in previously untreated and unresectable melanoma patients, and demonstrated a clear survival benefit compared with the use of vemurafenib alone.<xref rid="fsb222660-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> This is but one of many examples of tumor relapse caused by selective pressure induced by a specific inhibitor in a key oncogenic pathway, limiting the longer‐term successes of many precise chemotherapies, and indicative of a need for rational combination therapies applied prior to the development of resistance. Network interactome‐based approaches offer an opportunity for identifying these rational combinations, rather than applying the usual semi‐empiric approaches, which are time‐consuming, may be associated with significant co‐morbidities, and are costly. To overcome some of these limitations of the conventional approach to cancer therapies, and to apply repurposing strategies effectively, we developed a genome‐wide positioning systems network (GPSnet) algorithm for drug repositioning by targeting disease modules based on the patient's individual sequencing and expression profiles, which are mapped to the interactome.<xref rid="fsb222660-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> In this study, we analyzed whole‐exome sequencing and transcriptomes from 15 types of cancer in approximately 5000 patients. We were able to demonstrate that these disease modules reflecting differential gene expression can predict drug responses, and were also able to show the potential repurposing of 140 drugs approved for other purposes in some of these cancers, including, for example, niclosamide in the treatment of adenocarcinoma of the lung.</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Limitations of single drug target‐based therapy in cancer. A 38 year‐old man with mutant <italic toggle="yes">BRAF</italic> (V600E) melanoma is shown with extensive subcutaneous metastases (A) before treatment, (B) after 15 weeks of therapy with the mutant BRAF inhibitor vemurafenib, and (C) 23 weeks after treatment showing relapse, biopsy of which demonstrated a new mutation in the downstream kinase <italic toggle="yes">MEK1</italic> (C121S) that sustained tumor recurrence. [Reproduced with permission from Ref. <xref rid="fsb222660-bib-0019" ref-type="bibr">19</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="FSB2-37-e22660-g007.jpg"><?image-name FSB2-37-e22660-g007.jpg?><?image-size 88891?><?image-md5 f895ec6cd2c64158709bdc480a4abae6?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 777?><?image-original-width 1064?><?image-scaled-height 518?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/f895ec6cd2c6/FSB2-37-e22660-g007.jpg?><?thumb-name FSB2-37-e22660-g007.gif?><?thumb-size 7655?><?thumb-md5 4fd0d31282f5751c50e9e21d52fb5414?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 109?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/4fd0d31282f5/FSB2-37-e22660-g007.gif?></graphic></fig><p>Interactome network‐based drug repurposing for SARS‐CoV‐2 has also yielded promising results. In this case, the complexity of the interactome is further complicated by the interactions of the viral proteins with their human protein targets. As illustrated schematically in Figure <xref rid="fsb222660-fig-0007" ref-type="fig">7</xref>, 26 of the SARS‐CoV‐2 proteins interact with 332 human proteins, of which 208 form a distinct disease module, the ‘covidome’, which can then be used to assess the proximity of approved drug targets to the covidome‐based disease drivers. To create a drug‐ranking algorithm, we used a combination of analytical approaches, including network proximity of drug targets to the covidome, network diffusion as a similarity metric for the effect of pairs of nodes on the network (including drug targets), and a graph convolutional network methodology. These three methods gave complementary information that greatly enhanced the predictive accuracy of the algorithm, which was assessed in a high‐throughput assay of viricidal activity and cytotoxicity using human (pulmonary or intestinal) epithelial cells and live SARS‐CoV‐2 virus.<xref rid="fsb222660-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Figure <xref rid="fsb222660-fig-0008" ref-type="fig">8</xref> demonstrates the results of this analysis, and illustrates the relationship between drug target proximity to the covidome and viricidal efficacy (strong, weak, or no effect). In addition, the results of a typical high‐throughput assay are shown, which indicates the ability of the algorithm to predict strongly antiviral drugs (compared with remdesivir as a positive control). A highly ranked drug in this screen, obatoclax (a BCL2 inhibitor), was then used in an in vivo assay in mice expressing human angiotensin‐converting enzyme 2 (ACE2) in epithelial cells (K18‐hACE2 trangenics), the receptor for the viral spike protein, showing significant suppression of PCR‐detectable viral titer in mouse lung.<xref rid="fsb222660-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Covidome. Schematic illustration of relationships among the SARS‐CoV‐2 viral proteins and their human (host) protein binding targets, which comprise a discrete subnetwork or Covid19 disease module, denoted the ‘covidome’, and the latter's interactome‐based relationship to drug targets whose drugs may be repositioned for treatment of Covid19 based on proximity calculations. [Adapted from Ref. <xref rid="fsb222660-bib-0022" ref-type="bibr">22</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="FSB2-37-e22660-g009.jpg"><?image-name FSB2-37-e22660-g009.jpg?><?image-size 80972?><?image-md5 493f9a0c93e5fa08ef9dab8bf188faef?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 726?><?image-original-width 1064?><?image-scaled-height 484?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/493f9a0c93e5/FSB2-37-e22660-g009.jpg?><?thumb-name FSB2-37-e22660-g009.gif?><?thumb-size 3858?><?thumb-md5 18ffa63ae0863d6492e61b0e243ec571?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 117?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/18ffa63ae086/FSB2-37-e22660-g009.gif?></graphic></fig><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0008" orientation="portrait"><label>FIGURE 8</label><caption><p>The subnetwork formed by the drug targets of strong and weak drugs based on high‐throughput screening of those drugs in a dose‐dependent SARS‐CoV‐2 infectivity assay using human VeroE6 cells. Of the 77 total drugs that had strong or weak effects out of 918 (the remainder of which had no effect), purple denotes proteins targeted by strong drugs only; orange by weak drugs only, and pie charts illustrate proteins targeted by strong and weak drugs in which the chart‐based distribution reflects the proportional number of drugs in each category. (B) Drugs with no effect have a positive proximity <italic toggle="yes">z</italic>‐score to the covidome, which is interpreted as their being farther from the module than expected by chance, while strong and weak drugs have negative <italic toggle="yes">z</italic>‐scores, which is interpreted as their being closer to the module than expected by chance. (C) Viricidal effect of lead candidates predicted from <italic toggle="yes">in silico</italic> interactome‐based analysis on SARS‐CoV‐2 infection in primary human intestinal epithelial cells. After 3 days of incubation with virus and drug, cells were stained with viral N‐protein with a specific antibody (red) and host cell nuclei with Hoechst 33342 (blue). Bar graph illustrates viral staining relative to dimethylsulfoxide (DMSO) control. [Reproduced with permission from Refs. <xref rid="fsb222660-bib-0022" ref-type="bibr">22</xref>, <xref rid="fsb222660-bib-0023" ref-type="bibr">23</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="FSB2-37-e22660-g002.jpg"><?image-name FSB2-37-e22660-g002.jpg?><?image-size 201266?><?image-md5 14fd8b4c21d369889261a36edff101e7?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1427?><?image-original-width 1064?><?image-scaled-height 951?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/14fd8b4c21d3/FSB2-37-e22660-g002.jpg?><?thumb-name FSB2-37-e22660-g002.gif?><?thumb-size 5527?><?thumb-md5 418ef0089a5bafd75948b7135e78e4a5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 134?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/418ef0089a5b/FSB2-37-e22660-g002.gif?></graphic></fig><p>The predictive yield of our network‐based algorithmic approach to drug repurposing is a marked improvement over conventional approaches. As a stochastic frame of reference, note that the standard ‘brute‐force’ screening method of 12 000 compounds proposed for drug repurposing for SARS‐CoV‐2 yielded positive results in 0.8%.<xref rid="fsb222660-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> By contrast, the network‐based algorithms applied here increased the yield in high‐throughput experimental screens ~ten‐fold, to 7.3%; with pharmacological curation (eliminating compounds with obvious toxicity, or with solubility or pharmacokinetic limitations), this predictive accuracy increased to 28%.<xref rid="fsb222660-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Notwithstanding this success, we must be mindful of the caveats of our analysis. First, we cannot determine a priori whether or not a computationally selected drug will improve or worsen the disease: in vitro testing remains essential to address this issue. Second, while repurposing drugs is assumed to be safe as these compounds have already passed toxicity assessment and population‐based clinical trial evaluation, new toxicities may emerge when treating a disease for which the drug was not originally developed (drug‐by‐disease interactions) (see below).</p><p>Deep learning approaches to network analysis represent yet another computational strategy that can be applied to drug target identification and drug repurposing. As an example, we have developed deepDTnet, a deep neural network model for graph representations (DNGR) as applied to heterogeneous drug‐gene‐disease networks embedding 15 types of chemical, genomic, phenotypic, and cellular network profiles.<xref rid="fsb222660-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> The workflow of deepDTnet and the network embedding and performance are shown in Figure <xref rid="fsb222660-fig-0009" ref-type="fig">9</xref>. This algorithm was trained on 732 FDA‐approved small molecule drugs, and shows high predictive accuracy (AUC = 0.963) in identifying novel targets for approved drugs. As one example, deepDTnet predicted that topotecan, an approved topoisomerase inhibitor, can also inhibit the human retinoic acid receptor‐related orphan receptor‐gamma t (ROR‐γt), targeting of which showed potential therapeutic benefit in a mouse model of multiple sclerosis.<xref rid="fsb222660-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> As yet another computational approach that exploits multicellular network models with time‐dependent single‐cell RNAseq analysis following a perturbation, one can apply the notion of medical digital twins. Medical digital twins are computational disease models for drug discovery and treatment. Recently, we used this approach in the analysis of drivers of seasonal allergic rhinitis in individual subjects.<xref rid="fsb222660-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Upstream drivers of the disease phenotype are assessed over time in peripheral blood mononuclear cells, giving insight into the patient‐specific disease determinants for more precise, targeted therapies. The strategy for this type of study is illustrated in Figure <xref rid="fsb222660-fig-0010" ref-type="fig">10</xref>.<xref rid="fsb222660-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0009" orientation="portrait"><label>FIGURE 9</label><caption><p>Deep neural network algorithm for drug target identification, deepDTnet. In this schematic illustration of the workflow of deepDTnet, 15 types of chemical, genomic, phenotypic, and cellular networks are embedded in order for the neural net to learn a low‐dimensional vector representation of the features for each node. The resulting feature matrices X and Y for drugs and drug targets, respectively, are then subjected to Pugh (PU)‐matrix completion by deepDTnet in order to define the best projection from the drug space onto the drug target space that optimizes the geometric proximity of the projected feature vectors of drugs to the feature vectors of their drug targets. DeepDTnet then infers new targest for a drug by virtue of its ranking by geometric proximity to the projected feature vector of the drug in the projected space (for details, see Ref. <xref rid="fsb222660-bib-0025" ref-type="bibr">25</xref>). [Reproduced with permission from Ref. <xref rid="fsb222660-bib-0025" ref-type="bibr">25</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="FSB2-37-e22660-g001.jpg"><?image-name FSB2-37-e22660-g001.jpg?><?image-size 113384?><?image-md5 0d3c716fbfc0a059336df626ea92d58d?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1221?><?image-original-width 1064?><?image-scaled-height 814?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/0d3c716fbfc0/FSB2-37-e22660-g001.jpg?><?thumb-name FSB2-37-e22660-g001.gif?><?thumb-size 4972?><?thumb-md5 0cca55b0c0dfdd7da9aaed0f011667a0?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 115?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/0cca55b0c0df/FSB2-37-e22660-g001.gif?></graphic></fig><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0010" orientation="portrait"><label>FIGURE 10</label><caption><p>Medical digital twins and drug target prioritization. (A) Peripheral blood mononuclear cells (PBMCs) from subjects with seasonal allergic rhinitis (SAR) (red) and non‐allergic controls (green) were stimulated with allergen (ragweed) or diluent control. (B) Major allergy‐related Th1/Th2 cytokines (INF‐γ, IL‐4, IL‐5, and IL‐13) were measured in the cell supernatants from SAR subjects (yellow) or non‐allergic controls (blue) over time of incubation. (C)<xref rid="fsb222660-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Time‐dependent changes in single cell RNA‐seq (scRNA‐seq) of PBMCs following exposure to allergen.<xref rid="fsb222660-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Multicellular network model (MNM) construction demonstrating predicted molecular interactions between cell types at each time point.<xref rid="fsb222660-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Ranking of upstream regulators by the number of cell types each is predicted to regulate at each time point.<xref rid="fsb222660-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Top‐ranking upstream regulator prioritization for those mediators that regulate the greatest number of cell types over the greatest number of time points, which is platelet‐derived growth factor B (<italic toggle="yes">PDGFB</italic>) in these experiments.<xref rid="fsb222660-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Experimental validation of two upstream regulators, <italic toggle="yes">IL4</italic> and <italic toggle="yes">PDGFB</italic>, whose gene products were blocked by specific antibodies. For details, see Ref. <xref rid="fsb222660-bib-0026" ref-type="bibr">26</xref>. [Reproduced with permission from Ref. <xref rid="fsb222660-bib-0026" ref-type="bibr">26</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="FSB2-37-e22660-g010.jpg"><?image-name FSB2-37-e22660-g010.jpg?><?image-size 149279?><?image-md5 9ff2d419fa209c874fc7a8428a175819?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1450?><?image-original-width 1064?><?image-scaled-height 966?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/9ff2d419fa20/FSB2-37-e22660-g010.jpg?><?thumb-name FSB2-37-e22660-g010.gif?><?thumb-size 7152?><?thumb-md5 06ecb563f2f084bd746917ee03453408?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 136?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/06ecb563f2f0/FSB2-37-e22660-g010.gif?></graphic></fig><p>Drug toxicities can also be predicted using interactome‐based strategies. Just as disease modules connote a subnetwork of proteins and pathways that govern disease phenotype, drug toxicity modules provide the same kind of mechanistic insight into pathways that govern adverse drug effects. As shown in a recent study,<xref rid="fsb222660-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> constructing drug toxicity modules and assessing their proximity to the disease modules for which a repurposed drug is being considered offer the opportunity to distinguish between those drugs whose therapeutic‐toxic ratio is acceptable versus those in which it may be adversely consequential and for which reason the drug should be avoided. For example, as shown in Figure <xref rid="fsb222660-fig-0011" ref-type="fig">11</xref>, pitolisant, a drug approved for use in narcolepsy, has a drug target, the voltage‐activated potassium channel or hERG channel (KCNH2), which is contained within both the non‐ischemic cardiomyopathy disease module but also in the QT prolongation toxicity module. This shared target for (and implied proximity of) these modules would limit the likelihood that the drug could be repurposed for non‐ischemic cardiomyopathy.<xref rid="fsb222660-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0011" orientation="portrait"><label>FIGURE 11</label><caption><p>Interactome‐based drug toxicity analysis. Schematic illustration of the localization of a target for the narcolepsy drug pitolisant, potassium voltage‐gated channel, subfamily H (eag‐related) member 2 (KCNH2), in both the (nonischemic) cardiomyopathy disease module and the long QT syndrome adverse effect module.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="FSB2-37-e22660-g012.jpg"><?image-name FSB2-37-e22660-g012.jpg?><?image-size 129541?><?image-md5 14b8563d6e65cd5431c11c7b2e9cd937?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 655?><?image-original-width 1064?><?image-scaled-height 436?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/14b8563d6e65/FSB2-37-e22660-g012.jpg?><?thumb-name FSB2-37-e22660-g012.gif?><?thumb-size 7444?><?thumb-md5 795a2c3802ea07574c81b7e35827099c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 129?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/795a2c3802ea/FSB2-37-e22660-g012.gif?></graphic></fig><p>One final note relates to identifying individual variations in disease modules that can inform more precise drug target identification. We addressed this issue in detail in a study of hypertrophic cardiomyopathy (HCM) patients.<xref rid="fsb222660-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> Using a combination of differential gene expression comparing myocardial tissue excised at septal myectomy with normal myocardial tissue and interactome mapping of these differentially expressed genes within the HCM disease module, we were able to identify a wide variation of reticulotypes, or individual disease modules, that reflect different pathways that contribute to the this common, or convergent, phenotype (Figure <xref rid="fsb222660-fig-0012" ref-type="fig">12</xref>). An analysis of these individual reticulotypes showed that among 18 patients analyzed in this way, extreme myocardial fibrosis in 2 appeared to be driven by the Janus kinase‐2‐signal transducer and activator of transcription 3‐collagen 4A2 (JAK2‐STAT3‐COL4A2) pathway, suggesting the potential for a specific therapy (JAK2 inhibition) in these patients.</p><fig position="float" fig-type="FIGURE" id="fsb222660-fig-0012" orientation="portrait"><label>FIGURE 12</label><caption><p>Patient‐specific interactomes (reticulotypes) in hypertrophic cardiomypathy (HCM). (A) Left ventricular (LV) myocardial biopsy specimens were obtained from rejected cardiac explants as healthy controls (<italic toggle="yes">N</italic> = 5) (C<sub>1</sub>–C<sub>5</sub>) and analyzed using RNA‐Seq, after which the Pearson correlation coefficient (<italic toggle="yes">r</italic>) was calculated for all gene (g) pairs. <italic toggle="yes">n</italic>, total combinations of pairwise correlations; m, total number of genes. (B) (Anterior) septal myectomy specimens were obtained from patients with HCM undergoing septal reduction surgery and analyzed using RNA‐Seq. The transcriptomic profile of an individual HCM patient was next added to the control gene expression matrix, and a new Pearson correlation coefficient (<italic toggle="yes">r</italic>′) was calculated for each gene pair. The HCM patient transcriptome was then removed from the matrix and the process repeated <italic toggle="yes">ad seriatim</italic> for the other HCM patients (<italic toggle="yes">n</italic> = 18). (C) (Step 1) Statistically significant differences in <italic toggle="yes">r</italic> and <italic toggle="yes">r</italic>′ coefficients were collated, and (Step 2) those significant gene pairs (g<sub>1</sub>–g<sub>2</sub>) were mapped to the interactome (Step 3). (Step 4) Gene pairs for which an interactome‐based interaction was identified were used to generate individual‐patient HCM interactomes (reticulotypes), examples of which from 5 patients are shown in (D). [Reproduced with permission from Ref. <xref rid="fsb222660-bib-0028" ref-type="bibr">28</xref>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-23" orientation="portrait" xlink:href="FSB2-37-e22660-g008.jpg"><?image-name FSB2-37-e22660-g008.jpg?><?image-size 131608?><?image-md5 0ffcb17b932fb61d374b624a70df5a37?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 852?><?image-original-width 1064?><?image-scaled-height 568?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/0045/10107166/0ffcb17b932f/FSB2-37-e22660-g008.jpg?><?thumb-name FSB2-37-e22660-g008.gif?><?thumb-size 3771?><?thumb-md5 4cfa6c6198496ef1ab200be4d7525ebc?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/0045/10107166/4cfa6c619849/FSB2-37-e22660-g008.gif?></graphic></fig></sec><sec sec-type="conclusions" id="fsb222660-sec-0004"><label>4</label><title>CONCLUSIONS</title><p>Network medicine‐based approaches to drug target identification and drug development offer avenues for advancing therapeutics in the current era of big biological data. Drug target identification has only recently been viewed as a true systems‐based problem that warrants systems‐based solutions.<xref rid="fsb222660-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The strategies I review here exploits the complexity of (macro)molecular interactions networks to provide those solutions. Doing so successfully requires the evolution of increasingly precise and sensitive tools to identify specific protein–protein interactions, such as cross‐linking mass spectrometry, cryo‐electron tomgraphy,<xref rid="fsb222660-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="fsb222660-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="fsb222660-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> and proximity labeling.<xref rid="fsb222660-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Coupled with the growing compendium of detailed protein data (e.g., the Human Protein Atlas) and deep learning‐based predictive algorithms of protein tertiary structure from primary sequence (e.g., AlphaFold), we are increasingly poised to explore the proteome for all possible protein–protein interactions in an unbiased and comprehensive way. Armed with these tools, the resulting molecular interaction network strategies reviewed here provide a means to address biological complexity, to understand disease mechanisms holistically, and, thereby, to identify potential drivers of disease phenotype that warrant consideration as drug targets. Furthermore, using the interactome template as a guide, rational repurposing of drugs, used alone or in combination, can be developed for optimal therapeutic efficacy. Coupled with increasingly precise delineations of individual disease networks or reticulotypes, precision therapeutics will become a growing reality.</p></sec><sec id="fsb222660-sec-0006"><title>DISCLOSURES</title><p>J.L. is scientific co‐founder and on BOD of Scipher‐Network Medicine Co., which uses network medicine analyses to identify disease biomarkers and potential therapies; consultant for Naring Health, its primary interest is biotech; and is on SAB for Applied BioMath, whose primary business is consulting.</p></sec></body><back><ack id="fsb222660-sec-0005"><title>ACKNOWLEDGMENTS</title><p>This work was supported by NIH grants HL155107, HL155096, HG007692, and HL119145; by AHA grants D700382 and AHA957729; and by EU grant 101057619. The author wishes to thank Stephanie Tribuna for expert secretarial assistance and Ruisheng Wang for technical assistance.</p></ack><sec sec-type="data-availability" id="fsb222660-sec-0008"><title>DATA AVAILABILITY STATEMENT</title><p>Not applicable, as this is a review, rather than original article.</p></sec><ref-list content-type="cited-references" id="fsb222660-bibl-0001"><title>REFERENCES</title><ref id="fsb222660-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="fsb222660-cit-0001">
+<string-name name-style="western">
+<surname>Ehrlich</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Die Behandlung der Syphilis mit dem Ehrlichschen Präparat 606</article-title>. <source>Deutsche Med Wochenschr</source>. <year>1910</year>;<volume>41</volume>:<fpage>1893</fpage>‐<lpage>1896</lpage>.</mixed-citation></ref><ref id="fsb222660-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="fsb222660-cit-0002">
+<string-name name-style="western">
+<surname>Laermann‐Nguyen</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Backfisch</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Innovation crisis in the pharmaceutical industry? A survey</article-title>. <source>SN Bus Econ</source>. <year>2021</year>;<volume>1</volume>:<fpage>164</fpage>.</mixed-citation></ref><ref id="fsb222660-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="fsb222660-cit-0003">
+<string-name name-style="western">
+<surname>Schork</surname>
+<given-names>NJ</given-names>
+</string-name>. <article-title>Time for one‐person trials</article-title>. <source>Nature</source>. <year>2015</year>;<volume>520</volume>:<fpage>609</fpage>‐<lpage>611</lpage>.<pub-id pub-id-type="pmid">25925459</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/520609a</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="fsb222660-cit-0004">
+<string-name name-style="western">
+<surname>Chartier</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morency</surname>
+<given-names>L‐P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zylber</surname>
+<given-names>MI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Najmanovich</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>Large‐scale detection of drug off‐targets: hyopotheses for drug repurposing and understanding side‐effects</article-title>. <source>BMC Pharmacol Toxicol</source>. <year>2017</year>;<volume>18</volume>:<fpage>18</fpage>.<pub-id pub-id-type="pmid">28449705</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40360-017-0128-7</pub-id><pub-id pub-id-type="pmcid">PMC5408384</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="fsb222660-cit-0005">
+<string-name name-style="western">
+<surname>Drew</surname>
+<given-names>KLM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baiman</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khwanounjoo</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reynisson</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Size estimation of chemical space: how big is it?</article-title>
+<source>J Pharm Pharmacol</source>. <year>2012</year>;<volume>64</volume>:<fpage>490</fpage>‐<lpage>495</lpage>.<pub-id pub-id-type="pmid">22420655</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.2042-7158.2011.01424.x</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="fsb222660-cit-0006">
+<string-name name-style="western">
+<surname>Barabasi</surname>
+<given-names>A‐L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gulbahce</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Network medicine: a network‐based approach to human disease</article-title>. <source>Nat Rev Genet</source>. <year>2011</year>;<volume>12</volume>:<fpage>56</fpage>‐<lpage>68</lpage>.<pub-id pub-id-type="pmid">21164525</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrg2918</pub-id><pub-id pub-id-type="pmcid">PMC3140052</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="fsb222660-cit-0007">
+<string-name name-style="western">
+<surname>Paci</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fiscon</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conte</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farina</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Gene co‐expression in the interactome: moving from correlation toward causation via an integrated approach to disease module discovery</article-title>. <source>NPJ Syst Biol Appl</source>. <year>2021</year>;<volume>7</volume>:<fpage>3</fpage>.<pub-id pub-id-type="pmid">33479222</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41540-020-00168-0</pub-id><pub-id pub-id-type="pmcid">PMC7819998</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="fsb222660-cit-0008">
+<string-name name-style="western">
+<surname>Menche</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitsak</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Disease networks. Uncovering disease‐disease relationships through the incomplete interactome</article-title>. <source>Science</source>. <year>2015</year>;<volume>347</volume>:<elocation-id>1257601</elocation-id>.<pub-id pub-id-type="pmid">25700523</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1257601</pub-id><pub-id pub-id-type="pmcid">PMC4435741</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="fsb222660-cit-0009">
+<string-name name-style="western">
+<surname>Mirzakhani</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Litonjua</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McElrath</surname>
+<given-names>TF</given-names>
+</string-name>, et al. <article-title>Early pregnancy vitamin D status and risk of preeclampsia</article-title>. <source>J Clin Invest</source>. <year>2016</year>;<volume>126</volume>:<fpage>4702</fpage>‐<lpage>4715</lpage>.<pub-id pub-id-type="pmid">27841759</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1172/JCI89031</pub-id><pub-id pub-id-type="pmcid">PMC5127689</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="fsb222660-cit-0010">
+<string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menche</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>CC</given-names>
+</string-name>, et al. <article-title>A disease module in the interactome explains disease heterogeneity, drug response and captures novel pathways and genes in asthma</article-title>. <source>Hum Mol Genet</source>. <year>2015</year>;<volume>24</volume>:<fpage>3005</fpage>‐<lpage>3020</lpage>.<pub-id pub-id-type="pmid">25586491</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddv001</pub-id><pub-id pub-id-type="pmcid">PMC4447811</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="fsb222660-cit-0011">
+<string-name name-style="western">
+<surname>Samokhin</surname>
+<given-names>AO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stephens</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wertheim</surname>
+<given-names>BM</given-names>
+</string-name>, et al. <article-title>NEDD9 targets <italic toggle="yes">COL3A1</italic> to promote endothelial fibrosis and pulmonary arterial hypertension</article-title>. <source>Sci Transl Med</source>. <year>2018</year>;<volume>10</volume>:<elocation-id>eaap7294</elocation-id>.<pub-id pub-id-type="pmid">29899023</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/scitranslmed.aap7294</pub-id><pub-id pub-id-type="pmcid">PMC6223025</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="fsb222660-cit-0012">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Network‐based disease module discovery by a novel seed connector algorithm with pathobiological implications</article-title>. <source>J Mol Biol</source>. <year>2018</year>;<volume>430</volume>:<fpage>2939</fpage>‐<lpage>2950</lpage>.<pub-id pub-id-type="pmid">29791871</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2018.05.016</pub-id><pub-id pub-id-type="pmcid">PMC6097931</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="fsb222660-cit-0013">
+<string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Personalized cardiovascular medicine and drug development: time for a new paradigm</article-title>. <source>Circulation</source>. <year>2012</year>;<volume>125</volume>:<fpage>638</fpage>‐<lpage>645</lpage>.<pub-id pub-id-type="pmid">22294708</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCULATIONAHA.111.089243</pub-id><pub-id pub-id-type="pmcid">PMC3273851</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="fsb222660-cit-0014">
+<string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kohane</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barabasi</surname>
+<given-names>A‐L</given-names>
+</string-name>. <article-title>Human disease classification in the post‐genomic era: a complex systems approach to human pathobiology</article-title>. <source>Mol Syst Biol</source>. <year>2007</year>;<volume>3</volume>:<fpage>124</fpage>.<pub-id pub-id-type="pmid">17625512</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/msb4100163</pub-id><pub-id pub-id-type="pmcid">PMC1948102</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="fsb222660-cit-0015">
+<string-name name-style="western">
+<surname>Ghiassian</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menche</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chasman</surname>
+<given-names>DI</given-names>
+</string-name>, et al. <article-title>Endophenotype network models: common core of complex diseases</article-title>. <source>Sci Rep</source>. <year>2016</year>;<volume>6</volume>:<elocation-id>27414</elocation-id>.<pub-id pub-id-type="pmid">27278246</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep27414</pub-id><pub-id pub-id-type="pmcid">PMC4899691</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="fsb222660-cit-0016">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Illuminating drug action by network integration of disease genes: a case study of myocardial infarction</article-title>. <source>Mol Biosyst</source>. <year>2016</year>;<volume>12</volume>:<fpage>1653</fpage>‐<lpage>1666</lpage>.<pub-id pub-id-type="pmid">27004607</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c6mb00052e</pub-id><pub-id pub-id-type="pmcid">PMC4846559</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="fsb222660-cit-0017">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Desai</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Handy</surname>
+<given-names>DE</given-names>
+</string-name>, et al. <article-title>Network‐based approach to prediction and population‐based validation of in silico drug repurposing</article-title>. <source>Nat Commun</source>. <year>2018</year>;<volume>9</volume>:<fpage>2691</fpage>.<pub-id pub-id-type="pmid">30002366</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-05116-5</pub-id><pub-id pub-id-type="pmcid">PMC6043492</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="fsb222660-cit-0018">
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>J‐S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leopold</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loscalzo</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Network determinants of cardiovascular calcification and repositioned drug treatments</article-title>. <source>FASEB J</source>. <year>2020</year>;<volume>34</volume>:<fpage>11087</fpage>‐<lpage>11100</lpage>.<pub-id pub-id-type="pmid">32638415</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.202001062R</pub-id><pub-id pub-id-type="pmcid">PMC7497212</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="fsb222660-cit-0019">
+<string-name name-style="western">
+<surname>Wagle</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emery</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berger</surname>
+<given-names>MF</given-names>
+</string-name>, et al. <article-title>Dissecting therapeutic resistance to RAF inhibition in melanoma by tumor genomic profiling</article-title>. <source>J Clin Oncol</source>. <year>2011</year>;<volume>28</volume>:<fpage>3085</fpage>‐<lpage>3095</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1200/JCO.2010.33.2312</pub-id><pub-id pub-id-type="pmcid">PMC3157968</pub-id><pub-id pub-id-type="pmid">21383288</pub-id><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="expression-of-concern" ext-link-type="pubmed" xlink:href="38394605"/></mixed-citation></ref><ref id="fsb222660-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="fsb222660-cit-0020">
+<string-name name-style="western">
+<surname>Larkin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ascierto</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dreno</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Combined vemurafenib and cobimetinib in BRAF‐mutated melanoma</article-title>. <source>N Engl J Med</source>. <year>2014</year>;<volume>371</volume>:<fpage>1867</fpage>‐<lpage>1876</lpage>.<pub-id pub-id-type="pmid">25265494</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1408868</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="fsb222660-cit-0021">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>A genome‐wide positioning systems network algorithm for in silico drug repurposing</article-title>. <source>Nat Commun</source>. <year>2019</year>;<volume>10</volume>:<fpage>3476</fpage>.<pub-id pub-id-type="pmid">31375661</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-019-10744-6</pub-id><pub-id pub-id-type="pmcid">PMC6677722</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="fsb222660-cit-0022">
+<string-name name-style="western">
+<surname>Morselli Gysi</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>do Valle</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zitnik</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Network medicine framework for identifying drug‐repurposing opportunities for COVID‐19</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2021</year>;<volume>118</volume>:<elocation-id>e2025581118</elocation-id>.<pub-id pub-id-type="pmid">33906951</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2025581118</pub-id><pub-id pub-id-type="pmcid">PMC8126852</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="fsb222660-cit-0023">
+<string-name name-style="western">
+<surname>Patten</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keiser</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gysi</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Identification of druggable host targets needed for SARS‐CoV‐2 infection by combined pharmacological evaluation and cellular network directed prioritization both in vitro and in vivo</article-title>. <source>iScience</source>. <year>2022</year>;<volume>25</volume>:<elocation-id>104925</elocation-id>.<pub-id pub-id-type="pmid">35992305</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.isci.2022.104925</pub-id><pub-id pub-id-type="pmcid">PMC9374494</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="fsb222660-cit-0024">
+<string-name name-style="western">
+<surname>Riva</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>
+<given-names>X</given-names>
+</string-name>, et al. <article-title>Discovery of SARS‐CoV‐2 antiviral drugs through large‐scale compound repurposing</article-title>. <source>Nature</source>. <year>2020</year>;<volume>586</volume>:<fpage>113</fpage>‐<lpage>119</lpage>.<pub-id pub-id-type="pmid">32707573</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-020-2577-1</pub-id><pub-id pub-id-type="pmcid">PMC7603405</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="fsb222660-cit-0025">
+<string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>Target identification among known drugs by deep learning from heterogeneous networks</article-title>. <source>Chem Sci</source>. <year>2020</year>;<volume>11</volume>:<fpage>1775</fpage>‐<lpage>1797</lpage>.<pub-id pub-id-type="pmid">34123272</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c9sc04336e</pub-id><pub-id pub-id-type="pmcid">PMC8150105</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="fsb222660-cit-0026">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lilja</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>A dynamic single cell‐based framework for digital twins to prioritize disease genes and drug targets</article-title>. <source>Genome Med</source>. <year>2022</year>;<volume>14</volume>:<fpage>48</fpage>.<pub-id pub-id-type="pmid">35513850</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13073-022-01048-4</pub-id><pub-id pub-id-type="pmcid">PMC9074288</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="fsb222660-cit-0027">
+<string-name name-style="western">
+<surname>Paci</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fiscon</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conte</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Comprehensive network medicine‐based drug repositioning via integration of therapeutic efficacy and side effects</article-title>. <source>NPJ Syst Biol Appl</source>. <year>2022</year>;<volume>8</volume>:<fpage>12</fpage>.<pub-id pub-id-type="pmid">35443763</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41540-022-00221-0</pub-id><pub-id pub-id-type="pmcid">PMC9021283</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="fsb222660-cit-0028">
+<string-name name-style="western">
+<surname>Maron</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shevtsov</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Individualized interactomes for network‐based precision medicine in hypertrophic cardiomyopathy with implications for other clinical pathophenotypes</article-title>. <source>Nat Commun</source>. 2021;<volume>12</volume>:<fpage>873</fpage>.<pub-id pub-id-type="pmid">33558530</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-021-21146-y</pub-id><pub-id pub-id-type="pmcid">PMC7870822</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="fsb222660-cit-0029">
+<string-name name-style="western">
+<surname>Hood</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perlmutter</surname>
+<given-names>RN</given-names>
+</string-name>. <article-title>The impact of systems approaches on biological problems in drug discovery</article-title>. <source>Nat Biotechnol</source>. <year>2004</year>;<volume>22</volume>:<fpage>1215</fpage>‐<lpage>1217</lpage>.<pub-id pub-id-type="pmid">15470453</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nbt1004-1215</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="fsb222660-cit-0030">
+<string-name name-style="western">
+<surname>Auclair</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Somasundaran</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>KM</given-names>
+</string-name>, et al. <article-title>Mass spectrometry tools for analysis of intermolecular interations</article-title>. <source>Methods Mol Biol</source>. <year>2012</year>;<volume>896</volume>:<fpage>387</fpage>‐<lpage>398</lpage>.<pub-id pub-id-type="pmid">22821539</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-1-4614-3704-8_26</pub-id><pub-id pub-id-type="pmcid">PMC4638115</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="fsb222660-cit-0031">
+<string-name name-style="western">
+<surname>Dai</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Darst</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunham</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Landick</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petsko</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weixlbaumer</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Seeing gene expression in cells: the future of structural biology</article-title>. <source>Fac Rev</source>. <year>2021</year>;<volume>10</volume>:<fpage>79</fpage>.<pub-id pub-id-type="pmid">35146496</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.12703/r-01-000004</pub-id><pub-id pub-id-type="pmcid">PMC8803345</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="fsb222660-cit-0032">
+<string-name name-style="western">
+<surname>Hur</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meier</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baskin</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Crosslinking studies of protein‐protein interactions in nonribosomal peptide biosynthesis</article-title>. <source>Chem Biol</source>. <year>2009</year>;<volume>16</volume>:<fpage>372</fpage>‐<lpage>381</lpage>.<pub-id pub-id-type="pmid">19345117</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chembiol.2009.02.009</pub-id><pub-id pub-id-type="pmcid">PMC2743379</pub-id></mixed-citation></ref><ref id="fsb222660-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="fsb222660-cit-0033">
+<string-name name-style="western">
+<surname>Qin</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cho</surname>
+<given-names>KF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavanagh</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ting</surname>
+<given-names>AY</given-names>
+</string-name>. <article-title>Deciphering molecular interactions by proximity labeling</article-title>. <source>Nat Methods</source>. <year>2021</year>;<volume>18</volume>:<fpage>133</fpage>‐<lpage>143</lpage>.<pub-id pub-id-type="pmid">33432242</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41592-020-01010-5</pub-id><pub-id pub-id-type="pmcid">PMC10548357</pub-id></mixed-citation></ref></ref-list></back></article>

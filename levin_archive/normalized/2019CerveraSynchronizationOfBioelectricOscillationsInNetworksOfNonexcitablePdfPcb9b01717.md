@@ -3,7 +3,7 @@ title: "Synchronization of Bioelectric Oscillations in Networks of Nonexcitable 
 year: "2019"
 doi: "10.1021/acs.jpcb.9b01717"
 source_format: "pdf"
-source_path: "levin_archive\papers\2019CerveraSynchronizationOfBioelectricOscillationsInNetworksOfN.pdf"
+source_path: "levin_archive/papers/2019CerveraSynchronizationOfBioelectricOscillationsInNetworksOfN.pdf"
 pages: 39
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Limbform: a functional ontology-based database of limb regeneration expe
 year: "2014"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2014LoboLimbformAFunctionalOntologyBasedDatabaseOfLimb.md"
+source_path: "levin_archive/papers/2014LoboLimbformAFunctionalOntologyBasedDatabaseOfLimb.md"
 quality: "ok"
 quality_reasons: ""
 ---

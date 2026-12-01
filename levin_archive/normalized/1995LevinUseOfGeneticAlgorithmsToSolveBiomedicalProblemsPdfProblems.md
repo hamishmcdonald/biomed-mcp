@@ -3,7 +3,7 @@ title: "Use of Genetic Algorithms to Solve Biomedical Problems"
 year: "1995"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\1995LevinUseOfGeneticAlgorithmsToSolveBiomedicalProblems.pdf"
+source_path: "levin_archive/papers/1995LevinUseOfGeneticAlgorithmsToSolveBiomedicalProblems.pdf"
 pages: 22
 content_suspect: false
 quality: "ok"

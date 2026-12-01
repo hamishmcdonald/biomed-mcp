@@ -3,7 +3,7 @@ title: "Cellular signaling pathways as plastic, proto-cognitive systems: Implica
 year: "2022"
 doi: "10.31219/osf.io/c6n9r"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022MathewsCellularSignalingPathwaysAsPlasticProtoCognitiveSystems.md"
+source_path: "levin_archive/papers/2022MathewsCellularSignalingPathwaysAsPlasticProtoCognitiveSystems.md"
 quality: "ok"
 quality_reasons: ""
 ---

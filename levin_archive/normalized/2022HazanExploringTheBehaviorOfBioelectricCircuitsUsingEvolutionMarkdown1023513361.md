@@ -30,7 +30,7 @@ Characteristic spatial differences of cellular resting potential across tissues 
 
 M.L. is a co-founder of Morphoceuticals Inc., a company doing research in the application of developmental bioelectricity approaches to injury repair.
 
-Supplementary Material
+## Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

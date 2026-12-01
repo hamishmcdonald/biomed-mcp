@@ -1,16 +1,16 @@
 ---
-title: "Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity , Evolutionary Biology , 45(3): 237-247"
+title: "Are Planaria Individuals? What Regenerative Biology is Telling Us About the Nature of Multicellularity"
 year: "2018"
 doi: "10.1007/s11692-018-9448-9"
 source_format: "pdf"
-source_path: "levin_archive\papers\2018FieldsArePlanariaIndividualsWhatRegenerativeBiologyIsTellin.pdf"
+source_path: "levin_archive/papers/2018FieldsArePlanariaIndividualsWhatRegenerativeBiologyIsTellin.pdf"
 pages: 18
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity , Evolutionary Biology , 45(3): 237-247
+# Are Planaria Individuals? What Regenerative Biology is Telling Us About the Nature of Multicellularity
 
 1 of 18 Evolutionary Biology (accepted) Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity Chris Fields1 and Michael Levin2 123 Rue des Lavandières, 11160 Caunes Minervois, France fieldsres@gmail.com ORCID: 0000-0002-4812-0744 2Allen Discovery Center at Tufts University, Medford, MA 02155 USA Michael.Levin@tufts.edu ORCID: 0000-0001-7292-8084 Running Title: Are planaria individuals?
 ## Abstract

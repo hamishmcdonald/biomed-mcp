@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2017LoboDiscoveringNovelPhenotypesWithAutomat
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Discovering novel phenotypes with automatically inferred dynamic models: partial melanocyte conversion in Xenopus , Scientific Reports , 7: 41339
 
 ## Abstract

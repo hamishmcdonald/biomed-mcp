@@ -3,7 +3,7 @@ title: "Polarity proteins are required for left-right axis orientation and twin-
 year: "2012"
 doi: "10.1002/dvg.20825/abstract"
 source_format: "xml"
-source_path: "levin_archive\papers\2012VandenbergPolarityProteinsAreRequiredForLeftRightAxis.xml"
+source_path: "levin_archive/papers/2012VandenbergPolarityProteinsAreRequiredForLeftRightAxis.xml"
 quality: "ok"
 quality_reasons: ""
 ---

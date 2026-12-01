@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2024SoleOpenProblemsInSyntheticMulticellulari
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Open Problems in Synthetic Multicellularity , Preprints
 
 ## Abstract

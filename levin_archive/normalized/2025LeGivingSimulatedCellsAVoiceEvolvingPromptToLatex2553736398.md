@@ -3,13 +3,12 @@ title: "Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models f
 year: "2025"
 doi: "10.1145/3712255.3736398"
 source_format: "latex"
-source_path: "levin_archive\papers\2025LeGivingSimulatedCellsAVoiceEvolvingPromptToLatex"
+source_path: "levin_archive/papers/2025LeGivingSimulatedCellsAVoiceEvolvingPromptToLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # Giving Simulated Cells a Voice: Evolving Prompt-to-Intervention Models for Cellular Control.
-
 
 ## Abstract
 

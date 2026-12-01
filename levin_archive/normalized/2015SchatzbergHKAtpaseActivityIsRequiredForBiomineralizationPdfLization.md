@@ -3,7 +3,7 @@ title: "H+/K+-ATPase activity is required for biomineralization in sea urchin em
 year: "2015"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2015SchatzbergHKAtpaseActivityIsRequiredForBiomineralization.pdf"
+source_path: "levin_archive/papers/2015SchatzbergHKAtpaseActivityIsRequiredForBiomineralization.pdf"
 pages: 12
 content_suspect: false
 quality: "ok"

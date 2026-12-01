@@ -3,7 +3,7 @@ title: "Neurons as hierarchies of quantum reference frames"
 year: "2022"
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\2022FieldsNeuronsAsHierarchiesOfQuantumReferenceFramesBiosystemLatex"
+source_path: "levin_archive/papers/2022FieldsNeuronsAsHierarchiesOfQuantumReferenceFramesBiosystemLatex"
 quality: "ok"
 quality_reasons: ""
 ---

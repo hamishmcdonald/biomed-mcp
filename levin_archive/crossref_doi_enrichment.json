@@ -1,0 +1,561 @@
+{
+  "doi_found": 57,
+  "recovered": 1,
+  "attempted": 69,
+  "results": [
+    {
+      "i": 1,
+      "title": "Cancer’s unique bioelectric properties: from cells to body-wide networks, Comment on: “The distingui",
+      "year": "2023",
+      "doi": "10.1016/j.plrev.2022.09.003",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 2,
+      "title": ", Correcting instructive electric potential patterns in multicellular systems: External actions and ",
+      "year": "2023",
+      "doi": "10.1016/j.bbagen.2023.130440",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 3,
+      "title": ", Transplantation of fragments from different planaria: a bioelectrical model for head regeneration ",
+      "year": "2023",
+      "doi": "10.1016/j.jtbi.2022.111356",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 4,
+      "title": ", Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary algo",
+      "year": "2022",
+      "doi": "10.1016/j.biosystems.2022.104762",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 5,
+      "title": ", Multi-scale Chimerism: an experimental window on the algorithms of anatomical control , Cells and ",
+      "year": "2022",
+      "doi": "10.1016/j.cdev.2021.203764",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 6,
+      "title": ", Bioelectrical approaches to cancer as a problem of the scaling of the cellular self , Progress in ",
+      "year": "2021",
+      "doi": "10.1016/j.pbiomolbio.2021.04.007",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 7,
+      "title": ", Morphology changes induced by intercellular gap junction blocking: a reaction-diffusion mechanism ",
+      "year": "2021",
+      "doi": "10.1016/j.biosystems.2021.104511",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 8,
+      "title": ", Life, death, and self: Fundamental questions of primitive cognition viewed through the lens of bod",
+      "year": "2021",
+      "doi": "10.1016/j.bbrc.2020.10.077",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 9,
+      "title": ", Rewiring Endogenous Bioelectric Circuits in the Xenopus laevis Embryo Model , in M",
+      "year": "2021",
+      "doi": "10.1007/978-1-0716-1174-6_7",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 10,
+      "title": ", Integrating Variational Approaches to Pattern Formation into a Deeper Physics: Reply to comments o",
+      "year": "2020",
+      "doi": "10.1016/j.plrev.2020.07.001",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 11,
+      "title": ", Regulation of axial and head patterning during planarian regeneration by a commensal bacterium , M",
+      "year": "2020",
+      "doi": "10.1016/j.mod.2020.103614",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 12,
+      "title": ", From non-excitable single-cell to multicellular bioelectrical states supported by ion channels and",
+      "year": "2019",
+      "doi": "10.1016/j.pbiomolbio.2019.06.004",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 13,
+      "title": ", Embodying Markov blankets",
+      "year": "2018",
+      "doi": "10.1016/j.plrev.2017.11.020",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 14,
+      "title": ", Bioelectrical coupling in multicellular domains regulated by gap junctions: a conceptual approach ",
+      "year": "2018",
+      "doi": "10.1016/j.bioelechem.2018.04.013",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 15,
+      "title": ", Inverse Drug Screening of Bioelectric Signaling and Neurotransmitter Roles: Illustrated Using a Xe",
+      "year": "2018",
+      "doi": "10.1101/pdb.prot099937",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 16,
+      "title": ", Inform: a toolkit for information-theoretic analysis of complex systems , Proceedings of the 2017 ",
+      "year": "2018",
+      "doi": "10.1109/ssci.2017.8285197",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 17,
+      "title": ", Telocytes in their context with other intercellular communication agents , Seminars in Cell and De",
+      "year": "2016",
+      "doi": "10.1016/j.semcdb.2016.03.010",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 18,
+      "title": ", Endogenous bioelectric cues as morphogenetic signals in vivo , Chapter 15 in D",
+      "year": "2014",
+      "doi": "10.1201/b10799-8",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 19,
+      "title": ", Molecular mechanisms establishing consistent left-right asymmetry during vertebrate embryogenesis ",
+      "year": "2009",
+      "doi": "10.1017/cbo9780511576744.002",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 20,
+      "title": ", Establishing and maintaining a Xenopus laevis colony for research laboratories , in P",
+      "year": "2007",
+      "doi": "10.1007/978-1-59745-285-4_17",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 21,
+      "title": ", Gap junctions provide new links in left-right patterning , Cell , 129(4): 645-647",
+      "year": "2007",
+      "doi": "10.1016/j.cell.2007.05.005",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 22,
+      "title": ", Evidence for the regulation of left-right asymmetry in Ciona intestinalis by ion flux , Developmen",
+      "year": "2006",
+      "doi": "10.1002/dvdy.20792",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 23,
+      "title": ", Mathematical Model of Morphogen Electrophoresis through Gap Junctions , Developmental Dynamics , 2",
+      "year": "2006",
+      "doi": "10.1002/dvdy.20870",
+      "recovered": false,
+      "cands": 4
+    },
+    {
+      "i": 24,
+      "title": ", Of Minds and Embryos: Left-Right Asymmetry and the Serotonergic Controls of Pre-Neural Morphogenes",
+      "year": "2006",
+      "doi": "10.1159/000091915",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 25,
+      "title": ", Asymmetric expression of Syndecan-2 in early chick embryogenesis , Gene Expression Patterns , 5(4)",
+      "year": "2005",
+      "doi": "10.1016/j.modgep.2004.12.001",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 26,
+      "title": ", Gap Junction-Mediated Transfer of Left-Right Patterning Signals in the Early Chick Blastoderm is U",
+      "year": "1999",
+      "doi": "10.1242/dev.126.21.4703",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 27,
+      "title": ", Laterality defects in conjoined twins , Nature , 384(6607): 321",
+      "year": "1996",
+      "doi": "10.1038/384321a0",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 28,
+      "title": ", A Julia set model of field-directed morphogenesis: developmental biology and artificial life , Com",
+      "year": "1994",
+      "doi": "10.1093/bioinformatics/10.2.85",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 29,
+      "title": ", Stem cells and ion channels , Stem Cells International , 2013: 238635",
+      "year": "2013",
+      "doi": "10.1155/2013/238635",
+      "recovered": false,
+      "cands": 6
+    },
+    {
+      "i": 30,
+      "title": ", Errors of Geometry: Regeneration in a broader perspective , Seminars in Cell & Developmental Biolo",
+      "year": "2009",
+      "doi": "10.1016/j.semcdb.2009.05.006",
+      "recovered": false,
+      "cands": 4
+    },
+    {
+      "i": 31,
+      "title": ", Regeneration: Recent advances, major puzzles, and biomedical opportunities , Seminars in Cell & De",
+      "year": "2009",
+      "doi": "10.1016/j.semcdb.2009.04.011",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 32,
+      "title": ", Ingressing Patterns of Life , Orbital Studies , May 6 URL |  Alexander, V",
+      "year": "2026",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 33,
+      "title": ", Patterns are alive, and we are living patterns , IAI News , August 15 URL Levin, M. (2024), The Sp",
+      "year": "2024",
+      "doi": "10.1038/scientificamericanmind0322-24",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 34,
+      "title": ", Biology, Buddhism, and AI: Care as the Driver of Intelligence , MindRxiv , 10 Mar. 2022 URL",
+      "year": "2022",
+      "doi": "10.31231/osf.io/wemr6",
+      "recovered": false,
+      "cands": 8
+    },
+    {
+      "i": 35,
+      "title": ", BindsNET – A Framework for Spiking Neuronal Simulation , Medium URL",
+      "year": "2020",
+      "doi": "10.31219/osf.io/h5c32",
+      "recovered": true,
+      "cands": 4,
+      "url": "https://osf.io/h5c32/download",
+      "format": "pdf"
+    },
+    {
+      "i": 36,
+      "title": ", Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Re",
+      "year": "2019",
+      "doi": "10.1098/rstb.2019.0765",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 37,
+      "title": "Ingressing Patterns of Life",
+      "year": "2026",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 38,
+      "title": ", \"Competition for Finite Resources as Coordination Mechanism for Morphogenesis: an evolutionary alg",
+      "year": "2022",
+      "doi": "10.1016/j.biosystems.2022.104762",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 39,
+      "title": ", \"Regulation of axial and head patterning during planarian regeneration by a commensal bacterium,\" ",
+      "year": "2020",
+      "doi": "10.1016/j.mod.2020.103614",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 40,
+      "title": ", \"Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas",
+      "year": "2015",
+      "doi": "10.1126/scisignal.aac6609",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 41,
+      "title": ", \"Rewiring Endogenous Bioelectric Circuits in the Xenopus laevis Embryo Model\", Methods in Molecula",
+      "year": "2021",
+      "doi": "10.1007/978-1-0716-1174-6_7",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 42,
+      "title": ", \"Integrating Variational Approaches to Pattern Formation into a Deeper Physics: Reply to comments ",
+      "year": "2020",
+      "doi": "10.1016/j.plrev.2020.07.001",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 43,
+      "title": ", \"Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying R",
+      "year": "2019",
+      "doi": "10.1098/rstb.2019.0765",
+      "recovered": false,
+      "cands": 3
+    },
+    {
+      "i": 44,
+      "title": ", \"Inverse Drug Screening of Bioelectric Signaling and Neurotransmitter Roles: Illustrated Using a X",
+      "year": "2018",
+      "doi": "10.1101/pdb.prot099937",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 45,
+      "title": ", \"Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas",
+      "year": "2015",
+      "doi": "10.1126/scisignal.aac6609",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 46,
+      "title": ", \"Serotonergic regulation of melanocyte conversion: A bioelectrically regulated network for stochas",
+      "year": "2015",
+      "doi": "10.1126/scisignal.aac6609",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 47,
+      "title": ", \"Endogenous bioelectric cues as morphogenetic signals in vivo \", Chapter 15 in D",
+      "year": "2014",
+      "doi": "10.1201/b10799-8",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 48,
+      "title": "craniofacial structures",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 49,
+      "title": "control cell-level behaviors such as migration, differentiation, and proliferation",
+      "year": "",
+      "doi": "10.1021/acsomega.4c07504.s001",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 50,
+      "title": "master regulators of large-scale shap",
+      "year": "",
+      "doi": "10.1016/j.jdsr.2021.10.001",
+      "recovered": false,
+      "cands": 6
+    },
+    {
+      "i": 51,
+      "title": "long-range sources of patterning information",
+      "year": "",
+      "doi": "10.1021/acs.nanolett.0c03672.s001",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 52,
+      "title": "cytoskeletal chirality",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 53,
+      "title": "spreading LR information across a blastoderm",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 54,
+      "title": "modeled this process quantitatively",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 55,
+      "title": "linking an early biophysical process to transcriptional regulation via chromatin modification pathwa",
+      "year": "",
+      "doi": "10.64898/2026.01.28.702387",
+      "recovered": false,
+      "cands": 8
+    },
+    {
+      "i": 56,
+      "title": "formalization for morphogenetic processes",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 57,
+      "title": "Link between symmetries and conservation laws",
+      "year": "",
+      "doi": "10.23943/princeton/9780691174938.003.0005",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 58,
+      "title": "Field Theory in Biology",
+      "year": "",
+      "doi": "10.20944/preprints202512.0050.v1",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 59,
+      "title": "The Electrodynamic Theory of Life",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 60,
+      "title": "The Science and Philosophy of the Organism",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 61,
+      "title": "Control of development by steady ionic currents",
+      "year": "",
+      "doi": "10.1016/0038-1098(77)90927-9",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 62,
+      "title": "The role of ionic currents in establishing developmental pattern",
+      "year": "",
+      "doi": "10.1098/rstb.1981.0160",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 63,
+      "title": "The Varieties of Religious Experience",
+      "year": "",
+      "doi": "10.1093/owc/9780199691647.001.0001",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 64,
+      "title": "A Pluralistic Universe",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 65,
+      "title": "Essays in Radical Empiricism",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    },
+    {
+      "i": 66,
+      "title": "Collected Works of Warren S. McCulloch",
+      "year": "",
+      "doi": "10.5817/cz.muni.m210-6346-2013",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 67,
+      "title": "From logical neurons to poetic embodiments of mind: Warren S. McCulloch's project in neuroscience",
+      "year": "",
+      "doi": "10.1017/s0269889701000266",
+      "recovered": false,
+      "cands": 2
+    },
+    {
+      "i": 68,
+      "title": "Jakob Johann von Uexküll",
+      "year": "",
+      "doi": "10.1515/uexkull_jakob_von",
+      "recovered": false,
+      "cands": 1
+    },
+    {
+      "i": 69,
+      "title": "Principles of Development",
+      "year": "",
+      "doi": null,
+      "recovered": false,
+      "cands": 0
+    }
+  ]
+}

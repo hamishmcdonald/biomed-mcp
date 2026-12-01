@@ -3,7 +3,7 @@ title: "Brains and where else? Mapping theories of consciousness to unconvention
 year: "2026"
 doi: "10.1098/rsta.2025.0082"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026RouleauBrainsAndWhereElseMappingTheoriesOfConsciousness.pdf"
+source_path: "levin_archive/papers/2026RouleauBrainsAndWhereElseMappingTheoriesOfConsciousness.pdf"
 pages: 32
 content_suspect: false
 quality: "ok"

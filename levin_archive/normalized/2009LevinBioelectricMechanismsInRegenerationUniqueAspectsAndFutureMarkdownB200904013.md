@@ -3,7 +3,7 @@ title: "Bioelectric mechanisms in regeneration: unique aspects and future perspe
 year: "2009"
 doi: "10.1016/j.semcdb.2009.04.013"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009LevinBioelectricMechanismsInRegenerationUniqueAspectsAndFu.md"
+source_path: "levin_archive/papers/2009LevinBioelectricMechanismsInRegenerationUniqueAspectsAndFu.md"
 quality: "ok"
 quality_reasons: ""
 ---

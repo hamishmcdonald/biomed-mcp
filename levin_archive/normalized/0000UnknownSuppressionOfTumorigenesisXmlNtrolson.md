@@ -3,7 +3,7 @@ title: "suppression of tumorigenesis"
 year: ""
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2014ChernetTransmembraneVoltagePotentialOfSomaticCellsControlsOn.xml"
+source_path: "levin_archive/papers/2014ChernetTransmembraneVoltagePotentialOfSomaticCellsControlsOn.xml"
 quality: "ok"
 quality_reasons: ""
 ---

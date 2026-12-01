@@ -3,7 +3,7 @@ title: "Exploring The Behavior of Bioelectric Circuits using Evolution Heuristic
 year: "2022"
 doi: "10.1089/bioe.2022.0033"
 source_format: "markdown"
-source_path: "levin_archive\papers\2022HazanExploringTheBehaviorOfBioelectricCircuitsUsingEvoluti.md"
+source_path: "levin_archive/papers/2022HazanExploringTheBehaviorOfBioelectricCircuitsUsingEvoluti.md"
 quality: "ok"
 quality_reasons: ""
 ---

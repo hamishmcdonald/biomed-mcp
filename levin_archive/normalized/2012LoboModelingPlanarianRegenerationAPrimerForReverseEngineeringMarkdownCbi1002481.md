@@ -1,13 +1,14 @@
 ---
-title: "Modeling planarian regeneration: a primer for reverse-engineering the worm , PLoS Computational Biology , 8(4): e1002481"
+title: "Modeling Planarian Regeneration: A Primer for Reverse-Engineering the Worm"
 year: "2012"
 doi: "10.1371/journal.pcbi.1002481"
 source_format: "markdown"
-source_path: "levin_archive\papers\2012LoboModelingPlanarianRegenerationAPrimerForReverseEnginee.md"
+source_path: "levin_archive/papers/2012LoboModelingPlanarianRegenerationAPrimerForReverseEnginee.md"
 quality: "ok"
 quality_reasons: ""
 ---
-# Modeling planarian regeneration: a primer for reverse-engineering the worm , PLoS Computational Biology , 8(4): e1002481
+
+# Modeling Planarian Regeneration: A Primer for Reverse-Engineering the Worm
 
 ## Abstract
 
@@ -15,7 +16,7 @@ A mechanistic understanding of robust self-assembly and repair capabilities of c
 
 Citation: Lobo D, Beane WS, Levin M 2012 Modeling Planarian Regeneration: A Primer for Reverse-Engineering the Worm. PLoS Comput Biol 8(4):
  e1002481.
-
+ 
  {{cite key="10.1371/journal.pcbi.1002481" doi="10.1371/journal.pcbi.1002481" text="10.1371/journal.pcbi.1002481"}}
 
 Editor: Takashi Gojobori, National Institute of Genetics, Japan
@@ -50,6 +51,10 @@ In this review, we hope to close the gap between regenerative biology and the fi
 
 Several species are used for research; Figure 1 summarizes the basic anatomy of Schmidtea mediterranea planaria and outlines their major anatomical axes. Planaria possess an intestine (gastrovascular tract), a body-wall musculature, a well-differentiated nervous system (including brain) with most of the same neurotransmitters as humans, three tissue layers (endoderm, ectoderm, and mesoderm), and bilateral symmetry [3] . The gastrovascular tract consists of a highly branched gut spread throughout the entire body, with a single ventral opening from which a long muscular tube (the pharynx) both takes in food and expels wastes [40] . The central nervous system is comprised of a bi-lobed cephalic ganglia (the brain) connected to two ventral nerve cords that run longitudinally throughout the animal and fuse in the tail [41] . Planarians possess a diverse set of sensory receptors that can detect light [42] , [43] , chemical gradients [44] , [45] , vibration [46] , electric fields [47] , magnetic fields [48] , [49] , and even weak γ–radiation [50] . At least 20–30 different types of planarian cells have been described [51] , [52] , including broadly distributed pluripotent adult stem cells called neoblasts that constitute 20%–30% of the total planarian cell population [53] . Neoblasts are the only proliferative cells in the body, with the ability to differentiate into any other planarian cell type, and are a key component of the planarian's ability to regenerate [54] .
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) Dorsal side of the planarian Schmidtea mediterranea . ( B ) Planarian diagram showing the brain lobes, nerve cords, and secondary nerves (green); the two eyes (black and white); the gastrovascular tract (gray); and the pharynx (light brown). ( C ) The three main axes of the planarian anatomy: anterior-posterior (AP), dorsal-ventral (DV), and medial-lateral (ML).
 
 ( A ) Dorsal side of the planarian Schmidtea mediterranea . ( B ) Planarian diagram showing the brain lobes, nerve cords, and secondary nerves (green); the two eyes (black and white); the gastrovascular tract (gray); and the pharynx (light brown). ( C ) The three main axes of the planarian anatomy: anterior-posterior (AP), dorsal-ventral (DV), and medial-lateral (ML).
@@ -78,6 +83,10 @@ A large amount of functional data has been generated over the last century that 
 
 Any useful model of planarian regeneration must exhibit the behavior observed in these functional experiments. To facilitate efforts at constructing such models, in this section we highlight a selection of the main types of experiments found in the literature ( Figure 2 ). For convenience, we organized the experiments into several broad categories of the kind of regenerative questions these experiments attempt to answer. This is not to suggest that the mechanisms in planarians are independent or modularized in this way. Indeed, computational models that do not have any pre-determined organizational bias are more likely to uncover significant, novel regenerative mechanisms.
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) Cutting experiments amputate part of the planarian body (shadowed); normally, a complete regenerated worm results within 1–2 weeks. ( B ) Transplantation of diverse parts also regenerates into a complete worm. ( C ) Planarians degrowth when starved; they restore their original size upon feeding. ( D ) Octanol blocks gap junction communication between the worm cells; a trunk fragment treated with octanol regenerates into a double-headed worm. ( E ) A post-pharyngeal fragment treated with octanol and with the nerve cords partially amputated regenerates into a quadruple-headed worm. ( F ) An external electric field applied to a trunk fragment disturbs AP polarity during regeneration when the anode is located in the head wound; low-intensity currents cause double-headed worms, whereas high-intensity currents cause reversed-polarity worms. ( G ) The drugs ivermectin ( IVM ) and SCH-28080 ( SCH ) disturb the ion pumps in the worm cells, altering their membrane voltage. IVM causes cell depolarization (more positive) and trunk fragments to regenerate into double-headed worms; SCH causes cell hyperpolarization (more negative) and trunk fragments to regenerate into worms with no heads.
 
 ( A ) Cutting experiments amputate part of the planarian body (shadowed); normally, a complete regenerated worm results within 1–2 weeks. ( B ) Transplantation of diverse parts also regenerates into a complete worm. ( C ) Planarians degrowth when starved; they restore their original size upon feeding. ( D ) Octanol blocks gap junction communication between the worm cells; a trunk fragment treated with octanol regenerates into a double-headed worm. ( E ) A post-pharyngeal fragment treated with octanol and with the nerve cords partially amputated regenerates into a quadruple-headed worm. ( F ) An external electric field applied to a trunk fragment disturbs AP polarity during regeneration when the anode is located in the head wound; low-intensity currents cause double-headed worms, whereas high-intensity currents cause reversed-polarity worms. ( G ) The drugs ivermectin ( IVM ) and SCH-28080 ( SCH ) disturb the ion pumps in the worm cells, altering their membrane voltage. IVM causes cell depolarization (more positive) and trunk fragments to regenerate into double-headed worms; SCH causes cell hyperpolarization (more negative) and trunk fragments to regenerate into worms with no heads.
@@ -87,6 +96,10 @@ Any useful model of planarian regeneration must exhibit the behavior observed in
 Following injury, a cascade of signaling events is triggered that initiates the regeneration process. Experiments using markers for both neoblasts and their mitotic activity have provided evidence for the existence of two different signaling events, which distinguish between simple wounding (resulting in wound healing alone) and the loss of tissue (requiring regeneration) [9] . After wounding, an increase in neoblast mitoses occurs throughout the animal; however, only tissue loss results in neoblast migration to the wound site and a second mitotic peak at the wound resulting in blastema formation [9] . The signal that causes neoblast cells to stop proliferating and start differentiating within the blastema requires the activation of the extracellular signal-related kinase (ERK), since pharmacological experiments blocking ERK result in blastema formation without neoblast differentiation [78] . Finally, c-Jun N-terminal kinase (JNK) signaling is required for blastema formation [79] , while epidermal growth factor (EGF) receptors have been shown to regulate the differentiation of several cell types during regeneration [80] .
 
 Polarity refers to an asymmetric distribution of a particular property [81] . Planarians have several polarities along their body axes, with anterior-posterior (AP, or head versus tail polarity) and dorsal-ventral (DV, or top versus bottom polarity) being the most prominent in the literature. Remarkably, this polarity is somehow maintained even when anatomical cues, such as the brain and pharynx, are removed. For instance, a worm trunk fragment generated by removing both the head and tail will always re-grow its head in the same orientation as the original worm (never producing a head in the direction of the original tail), thus maintaining its AP polarity ( Figure 3 ).
+
+- PNG larger image
+
+- TIFF original image
 
 ( A ) A bar magnet restores the original polarity after being cut transversally. ( B ) Similarly, after bisecting a worm, polarity is restored correctly in each fragment. Note that even though cells on either side of the amputation plane were direct neighbors before the cut, the ones facing posterior make a completely different structure (a tail) than the ones facing anterior (a head). The drastically different fates of cells with essentially the same positional information suggest models based on non-local control of orientation [8] .
 
@@ -144,6 +157,10 @@ Specification of target morphology: What is the mechanism (whether directly enco
 
 A key question concerns the possible existence of a direct encoding of “target morphology”. It is commonly held that shape is an emergent property of cell interactions. However, recent data suggest that at least basic AP polarity in worms may be directly stored. A transient modulation of physiological events in a worm results in a bipolar 2-headed outcome; remarkably, although this change did not affect the DNA sequence, the patterning change persists upon multiple subsequent amputations in the absence of any other perturbation. The shape to which the animal regenerates upon damage (the target morphology) has been stably altered, suggesting the possibility that the large-scale axial anatomic plan may be encoded in physiological networks and thus directly modifiable by non-genetic experimental interventions. The concept is highlighted in the following hypothetical experiment, illustrated in Figure 4 . Take one planarian from each of two species with clearly different morphologies: S. mediterranea with a rounded head, and P. felina with a hammerhead. In this experiment, the neoblasts are killed off (by irradiation) in half of the S. mediterranea worm. Subsequently, live neoblasts from the P. felina worm are transplanted into the irradiated worm. If this chimeric worm is now cut, forcing it to regenerate its head, which head shape will be regenerated (round or hammer, or perhaps a hybrid, or perhaps regeneration will never cease as each set of neoblasts works to remodel the head)? Without a theory of how the organism's final morphology determines stem cell-driven processes during planarian regeneration, it is impossible to predict the outcome of this experiment. Truly successful algorithmic models, that can be used predicatively to forward the regeneration field, should be able to answer these types of questions.
 
+- PNG larger image
+
+- TIFF original image
+
 ( A ) S. mediterranea (left, rounded head) and P. felina (right, hammerhead) are planarian species with different head morphology. ( B ) Half the neoblasts of the rounded-head worm are killed by using irradiation and a lead shield. ( C ) Half the neoblasts of the hammerhead worm are transplanted to the rounded-head worm. ( D ) After the neoblasts have diffused, the head of the rounded-head worm is amputated. Without a model of how target morphology is determined, it is impossible to predict what shape will regenerate.
 
 ( A ) S. mediterranea (left, rounded head) and P. felina (right, hammerhead) are planarian species with different head morphology. ( B ) Half the neoblasts of the rounded-head worm are killed by using irradiation and a lead shield. ( C ) Half the neoblasts of the hammerhead worm are transplanted to the rounded-head worm. ( D ) After the neoblasts have diffused, the head of the rounded-head worm is amputated. Without a model of how target morphology is determined, it is impossible to predict what shape will regenerate.
@@ -182,33 +199,93 @@ We thank Junji Morokuma and other members of the planarian regeneration communit
 
 - 1. Waddington CH 1968 Towards a theoretical biology. Nature 218: 525–527. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 2. Sarnat HB, Netsky MG 1985 The brain of the planarian as the ancestor of the human brain. Can J Neurol Sci 12: 296–302. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 3. Reddien P, Sánchez Alvarado A 2004 Fundamentals of planarian regeneration. Annu Rev Cell Dev Biol 20: 725–757. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 4. Aboobaker AA 2011 Planarian stem cells: a simple paradigm for regeneration. Trends Cell Biol 21: 304–311. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 5. Morgan T (1898) Experimental studies of the regeneration of Planaria maculata. Dev Genes Evol 7: 364–397. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 6. Montgomery JR, Coward SJ 1974 On the minimal size of a planarian capable of regeneration. Trans Am Mic Sci 93: 386–391. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 7. Gentile L, Cebrià F, Bartscherer K 2011 The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration. Dis Mod Mech 4: 12–19. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 8. Oviedo N, Morokuma J, Walentek P, Kema I, Gu MB, et al. 2010 Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Dev Biol 339: 188–199. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 9. Wenemoser D, Reddien P 2010 Planarian regeneration involves distinct stem cell responses to wounds and tissue absence. Dev Biol 344: 979–991. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 10. Adell T, Cebrià F, Saló E 2010 Gradients in planarian regeneration and homeostasis.. Cold Spring Harb Perspect Biol 2: a000505. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 11. Gaviño MA, Reddien PW 2011 A Bmp/Admp regulatory circuit controls maintenance and regeneration of dorsal-ventral polarity in planarians. Curr Biol 21: 294–299. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 12. Molina MD, Salo E, Cebria F 2011 Organizing the DV axis during planarian regeneration. Commun Integr Biol 4: 498–500. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 13. Newmark PA 2005 Opening a new can of worms: a large-scale RNAi screen in planarians. Dev Cell 8: 623–624. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 14. Priami C 2009 Algorithmic systems biology. Commun ACM 52: 80–88. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 15. Fisher J, Henzinger TA 2007 Executable cell biology. Nat Biotechnol 25: 1239–1249. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 16. Ball P 1999 The self-made tapestry: pattern formation in nature. Oxford; New York: Oxford University Press. 287 p.
 
@@ -220,11 +297,27 @@ We thank Junji Morokuma and other members of the planarian regeneration communit
 
 - 20. Slack J 1980 A serial threshold theory of regeneration. J Theor Biol 82: 105–140. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 21. Kato K, Orii H, Watanabe K, Agata K 1999 The role of dorsoventral interaction in the onset of planarian regeneration. Development 126: 1031–1040. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 22. Meinhardt H 2009 Beta-catenin and axis formation in planarians. Bioessays 31: 5–9. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 23. Lange C, Steele V 1978 The Mechanism of anterior-posterior polarity control in planarians. Differentiation 11: 1–12. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 24. Chaplain MAJ, McLachlan JC, Singh GD 1999 On growth and form: spatio-temporal pattern formation in biology. New York: Wiley. 413 p.
 
@@ -236,235 +329,683 @@ We thank Junji Morokuma and other members of the planarian regeneration communit
 
 - 28. Morgan T 1901 Growth and regeneration in Planaria lugubris. Dev Genes Evol 13: 179–212. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 29. Brøndsted HV 1955 Planarian regeneration. Biological Reviews 30: 65–126. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 30. Brøndsted HV 1969 Planarian regeneration. New York: Pergamon Press.
 
 - 31. Saló E, Baguñá J 1984 Regeneration and pattern formation in planarians. I. The pattern of mitosis in anterior and posterior regeneration in Dugesia (G) tigrina, and a new proposal for blastema formation. J Emb Exp Mor 83: 63–80. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 32. Newmark P, Alvarado A 2002 Not your father's planarian: a classic model enters the era of functional genomics. Nat Rev Genet 3: 210–219. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 33. Agata K 2003 Regeneration and gene regulation in planarians. Curr Opin Genet Dev 13: 492–496. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 34. Saló E, Abril JF, Adell T, Cebrià F, Eckelt K, et al. 2009 Planarian regeneration: achievements and future directions after 20 years of research. Int J Dev Biol 53: 1317–1327. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 35. Rubenstein M, Sai Y, Chuong CM, Shen WM 2009 Regenerative patterning in Swarm Robots: mutual benefits of research in robotics and stem cell biology. Int J Dev Biol 53: 869–881. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 36. Gordon R, Melvin CA 2003 Reverse engineering the embryo: a graduate course in developmental biology for engineering students at the University of Manitoba, Canada. Int J Dev Biol 47: 183–187. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 37. Perkins TJ, Jaeger J, Reinitz J, Glass L 2006 Reverse engineering the gap gene network of Drosophila melanogaster. PLoS Comp Biol 2: e51. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 38. Jaeger J 2009 Modelling the Drosophila embryo. Mol Biosys 5: 1549–1568. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 39. Hogeweg P 2011 The roots of bioinformatics in theoretical biology. PLoS Comp Biol 7: e1002021. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 40. Forsthoefel DJ, Park AE, Newmark PA 2011 Stem cell-based growth, regeneration, and remodeling of the planarian intestine. Dev Biol 356: 445–459. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 41. Cebrià F 2007 Regenerating the central nervous system: how easy for planarians! Dev Genes Evol 217: 733–748. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 42. Brown HM, Ito H, Ogden TE 1968 Spectral sensitivity of the planarian ocellus. J Gen Phys 51: 255–260. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 43. Brown FA, Park YH 1975 A persistent monthly variation in responses of planarians to light, and its annual modulation. Int J Chronobio 3: 57–62. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 44. Mason PR 1975 Chemo-klino-kinesis in planarian food location. Anim Behav 23: 460–469. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 45. Miyamoto S, Shimozawa A 1985 Chemotaxis in the freshwater planarian Dugesia japonica. Zool Sci 2: 389–396. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 46. Aoki R, Wake H, Sasaki H, Agata K 2009 Recording and spectrum analysis of the planarian electroencephalogram. Neuroscience 159: 908–914. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 47. Brown HM, Ogden TE 1968 The electrical response of the planarian ocellus. J Gen Phys 51: 237–253. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 48. Brown FA 1966 Effects and after-effects on planarians of reversals of the horizontal magnetic vector. Nature 209: 533–535. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 49. Brown FA, Chow CS 1975 Differentiation between clockwise and counterclockwise magnetic rotation by planarian, Dugesia dorotacephala. Physiol Zool 48: 168–176. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 50. Brown FA, Park YH 1964 Seasonal variations in sign and strength of gamma-taxis in planarians. Nature 202: 469–471. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 51. Baguñá J, Romero R 1981 Quantitative analysis of cell types during growth, degrowth and regeneration in the planarians Dugesia mediterranea and Dugesia tigrina. Hydrobiologia 84: 181–194. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 52. Takeda H, Nishimura K, Agata K 2009 Planarians maintain a constant ratio of different cell types during changes in body size by using the stem cell system. Zool Sci 26: 805–813. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 53. Baguñá J, Saló E, Auladell C 1989 Regeneration and pattern-formation in planarians .3. Evidence that neoblasts are totipotent stem-cells and the source of blastema cells. Development 107: 77–86. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 54. Wagner DE, Wang IE, Reddien PW 2011 Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration. Science 332: 811–816. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 55. Handberg-Thorsager M, Fernandez E, Salo E 2008 Stem cells and regeneration in planarians. Front Biosci 13: 6374–6394. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 56. Pascolini R, Tei S, Vagnetti D, Bondi C 1984 Epidermal-cell migration during wound-healing in Dugesia-Lugubris - observations based on scanning electron-microscopy and treatment with cytochalasin. Cell Tissue Res 236: 345–349. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 57. Chandebois R 1979 The dynamics of wound closure and its role in the programming of planarian regeneration I—Blastema emergence. Dev Growth Differ 21: 195–204. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 58. Pellettieri J, Fitzgerald P, Watanabe S, Mancuso J, Green DR, et al. 2010 Cell death and tissue remodeling in planarian regeneration. Dev Biol 338: 76–85. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 59. Saló E 2006 The power of regeneration and the stem-cell kingdom: freshwater planarians (Platyhelminthes). Bioessays 28: 546–559. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 60. Santos FV 1929 Studies on transplantation in Planaria. Biol Bull 57: 188–197. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 61. Kobayashi C, Nogi T, Watanabe K, Agata K 1999 Ectopic pharynxes arise by regional reorganization after anterior/posterior chimera in planarians. Mech Dev 89: 25–34. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 62. Levin M 2007 Gap junctional communication in morphogenesis. Prog Biophys Mol Biol 94: 186–206. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 63. Esser AT, Smith KC, Weaver JC, Levin M 2006 Mathematical model of morphogen electrophoresis through gap junctions. Dev Dyn 235: 2144–2159. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 64. Levin M, Buznikov GA, Lauder JM 2006 Of minds and embryos: left-right asymmetry and the serotonergic controls of pre-neural morphogenesis. Dev Neurosci 28: 171–185. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 65. Nogi T, Levin M 2005 Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration. Dev Biol 287: 314–335. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 66. Oviedo N, Levin M 2007 smedinx-11 is a planarian stem cell gap junction gene required for regeneration and homeostasis. Development 134: 3121–3131. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 67. Levin M 2007 Large-scale biophysics: ion flows and regeneration. Trends Cell Biol 17: 261–270. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 68. Levin M 2009 Bioelectric mechanisms in regeneration: unique aspects and future perspectives. Semin Cell Dev Biol 20: 543–556. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 69. Adams DS 2008 A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration. Tissue Eng Part A 14: 1461–1468. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 70. Beane WS, Morokuma J, Adams DS, Levin M 2011 A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration. Chem Biol 18: 77–89. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 71. Nogi T, Yuan YE, Sorocco D, Perez-Tomas R, Levin M 2005 Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica. Laterality 10: 193–205. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 72. Nogi T, Zhang D, Chan JD, Marchant JS 2009 A novel biological activity of praziquantel requiring voltage-operated Ca2+ channel beta subunits: subversion of flatworm regenerative polarity. PLoS Negl Trop Dis 3: e464. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 73. Sasaki M, Gonzalez-Zulueta M, Huang H, Herring WJ, Ahn SY, et al. 2000 Dynamic regulation of neuronal NO synthase transcription by calcium influx through a CREB family transcription factor-dependent mechanism. Proc Natl Acad Sci U S A 97: 8617–8622. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 74. Zhao M, Song B, Pu J, Wada T, Reid B, et al. 2006 Electrical signals control wound healing through phosphatidylinositol-3-OH kinase-gamma and PTEN. Nature 442: 457–460. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 75. Yang SJ, Liang HL, Ning G, Wong-Riley MTT 2004 Ultrastructural study of depolarization-induced translocation of NRF-2 transcription factor in cultured rat visual cortical neurons. Eur J Neurosci 19: 1153–1162. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 76. Petersen CP, Reddien PW 2008 Smed-betacatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science 319: 327–330. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 77. Cebrià F, Newmark PA 2007 Morphogenesis defects are associated with abnormal nervous system regeneration following roboA RNAi in planarians. Development 134: 833–837. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 78. Tasaki J, Shibata N, Nishimura O, Itomi K, Tabata Y, et al. 2011 ERK signaling controls blastema cell differentiation during planarian regeneration. Development 138: 2417–2427. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 79. Tasaki J, Shibata N, Sakurai T, Agata K, Umesono Y 2011 Role of c-Jun N-terminal kinase activation in blastema formation during planarian regeneration. Dev Growth Differ 53: 389–400. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 80. Fraguas S, Barberán S, Cebrià F 2011 EGFR signaling regulates cell proliferation, differentiation and morphogenesis during planarian regeneration and homeostasis. Dev Biol 354: 87–101. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 81. Meinhardt H 1982 Models of biological pattern formation. Academic Press.
 
 - 82. Jenkins MM 1963 Bipolar planarians in a stock culture. Science (New York, NY) 142: View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 83. Petersen C, Reddien P 2009 Wnt Signaling and the polarity of the primary body axis. Cell 139: 1056–1068. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 84. Petersen C, Reddien P 2008 Smed-βcatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Science 319: 327–330. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 85. Iglesias M, Gomez-Skarmeta JL, Saló E, Adell T 2008 Silencing of Smed-βcatenin1 generates radial-like hypercephalized planarians. Development 135: 1215–1221. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 86. Rink JC, Gurley KA, Elliott SA, Sánchez Alvarado A 2009 Planarian Hh signaling regulates regeneration polarity and links Hh pathway evolution to cilia. Science 326: 1406–1410. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 87. Yazawa S, Umesono Y, Hayashi T, Tarui H, Agata K 2009 Planarian Hedgehog/Patched establishes anterior-posterior polarity by regulating Wnt signaling. Proc Natl Acad Sci USA 106: 22329–22334. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 88. Gurley KA, Rink JC, Alvarado AS 2008 β-catenin defines head versus tail identity during planarian regeneration and homeostasis. Science 319: 323–327. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 89. Petersen C, Reddien P 2011 Polarized notum activation at wounds inhibits Wnt function to promote planarian head regeneration. Science 332: 852–855. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 90. Iglesias M, Almuedo-Castillo M, Aboobaker AA, Salo E 2011 Early planarian brain regeneration is independent of blastema polarity mediated by the Wnt/beta-catenin pathway. Dev Biol 358: 68–78. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 91. Romero R, Bueno D 2001 Disto-proximal regional determination and intercalary regeneration in planarians, revealed by retinoic acid induced disruption of regeneration. Int J Dev Biol 45: 669–673. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 92. Marsh G, Beams HW 1952 Electrical control of morphogenesis in regenerating Dugesia tigrina. I. Relation of axial polarity to field strength. J Cell Comp Physiol 39: 191–213. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 93. Dimmitt J, Marsh G 1952 Electrical control of morphogenesis in regenerating Dugesia tigrina. II. Potential gradient vs. current density as control factors. J Cell Comp Physiol 40: 11–23. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 94. Mcwhinnie MA 1955 The effect of colchicine on reconstitutional development in Dugesia-Dorotocephala. Biol Bull 108: 54–65. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 95. Kanatani H 1958 Formation of bipolar heads induced by demecolcine in the planarian Dugesia gonocephala. J Fac Sci Tokyo Univ 8: 253–270. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 96. Lowe CJ, Terasaki M, Wu M, Freeman RM Jr, Runft L, et al. 2006 Dorsoventral patterning in hemichordates: insights into early chordate evolution. PLoS Biol 4: e291. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 97. Brown FD, Prendergast A, Swalla BJ 2008 Man is but a worm: chordate origins. Genesis 46: 605–613. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 98. Molina MD, Saló E, Cebrià F 2007 The BMP pathway is essential for re-specification and maintenance of the dorsoventral axis in regenerating and intact planarians. Dev Biol 311: 79–94. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 99. Orii H, Watanabe K 2007 Bone morphogenetic protein is required for dorso-ventral patterning in the planarian Dugesia japonica. Dev Growth Differ 49: 345–349. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 100. Reddien PW, Bermange AL, Kicza AM, Sanchez Alvarado A 2007 BMP signaling regulates the dorsal planarian midline and is needed for asymmetric regeneration. Development 134: 4043–4051. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 101. Molina MD, Neto A, Maeso I, Gomez-Skarmeta JL, Saló E, et al. 2011 Noggin and noggin-like genes control dorsoventral axis regeneration in planarians. Curr Biol 21: 300–305. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 102. Cebrià F, Guo TX, Jopek J, Newmark PA 2007 Regeneration and maintenance of the planarian midline is regulated by a slit orthologue. Dev Biol 307: 394–406. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 103. Gurley KA, Elliott SA, Simakov O, Schmidt HA, Holstein TW, et al. 2010 Expression of secreted Wnt pathway components reveals unexpected complexity of the planarian amputation response. Dev Biol 347: 24–39. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 104. Adell T, Saló E, Boutros M, Bartscherer K 2009 Smed-Evi/Wntless is required for beta-catenin-dependent and -independent processes during planarian regeneration. Development 136: 905–910. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 105. Reddien PW 2011 Constitutive gene expression and the specification of tissue identity in adult planarian biology. Trends Genet 27: 277–285. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 106. Newmark PA, Sánchez Alvarado A 1999 Planarian regeneration. Embryonic encyclopedia of life sciences. London: Nature Publishing Group.
 
 - 107. Palakodeti D, Smielewska M, Lu YC, Yeo GW, Graveley BR 2008 The PIWI proteins SMEDWI-2 and SMEDWI-3 are required for stem cell function and piRNA expression in planarians. RNA 14: 1174–1186. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 108. Rossi L, Salvetti A, Lena A, Batistoni R, Deri P, et al. 2006 DjPiwi-1, a member of the PAZ-Piwi gene family, defines a subpopulation of planarian stem cells. Dev Genes Evol 216: 335–346. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 109. Reddien P, Oviedo N, Jennings J, Jenkin J, Alvarado A 2005 SMEDWI-2 is a PIWI-like protein that regulates planarian stem cells. Science 310: 1327–1330. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 110. Eisenhoffer G, Kang H, Alvarado A 2008 Molecular analysis of stem cells and their descendants during cell turnover and regeneration in the planarian Schmidtea mediterranea. Cell Stem Cell 3: 327–339. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 111. Oviedo N, Pearson B, Levin M, Alvarado A 2008 Planarian PTEN homologs regulate stem cells and regeneration through TOR signaling. Dis Mod Mech 1: View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 112. Hollander MC, Blumenthal GM, Dennis PA 2011 PTEN loss in the continuum of common cancers, rare syndromes and mouse models. Nat Rev Cancer 11: 289–301. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 113. Nishimura K, Kitamura Y, Taniguchi T, Agata K 2010 Analysis of motor function modulated by cholinergic neurons in planarian Dugesia japonica. Neuroscience 168: 18–30. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 114. Nishimura K, Kitamura Y, Umesono Y, Takeuchi K, Takata K, et al. 2008 Identification of glutamic acid decarboxylase gene and distribution of GABAergic nervous system in the planarian Dugesia japonica. Neuroscience 153: 1103–1114. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 115. Nishimura K, Kitamura Y, Inoue T, Umesono Y, Sano S, et al. 2007 Reconstruction of dopaminergic neural network and locomotion function in planarian regenerates. Developmental neurobiology 67: 1059–1078. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 116. Cebrià F 2008 Organization of the nervous system in the model planarian Schmidtea mediterranea: an immunocytochemical study. Neurosci Res 61: 375–384. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 117. Almuedo-Castillo M, Saló E, Adell T 2011 Dishevelled is essential for neural connectivity and planar cell polarity in planarians. Proc Natl Acad Sci USA 108: 2813–2818. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 118. Cebrià F, Kobayashi C, Umesono Y, Nakazawa M, Mineta K, et al. 2002 FGFR-related gene nou-darake restricts brain tissues to the head region of planarians. Nature 419: 620–624. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 119. Cebrià F, Newmark PA 2005 Planarian homologs of netrin and netrin receptor are required for proper regeneration of the central nervous system and the maintenance of nervous system architecture. Development 132: 3691–3703. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 120. Mittenthal JE, Nuelle JR 1988 Discontinuities of pattern and rules for regeneration in limbs of crayfish. Dev Biol 126: 315–326. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 121. Saló E, Baguñá J 1985 Proximal and distal transformation during intercalary regeneration in the planarian Dugesia (S) mediterranea - evidence using a chromosomal marker. Wilhelm Rouxs Arch Dev Biol 194: 364–368. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 122. Pellettieri J, Sánchez Alvarado A 2007 Cell turnover and adult tissue homeostasis: From humans to planarians. Annu Rev Genet 41: 83–105. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 123. Oviedo N, Newmark P, Sánchez Alvarado A 2003 Allometric scaling and proportion regulation in the freshwater planarian Schmidtea mediterranea. Dev Dyn 226: 326–333. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 124. González-Estévez C, Felix DA, Aboobaker AA, Saló E 2007 Gtdap-1 and the role of autophagy during planarian regeneration and starvation. Autophagy 3: 640–642. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 125. Wolpert L 1969 Positional information and the spatial pattern of cellular differentiation. J Theor Biol 25: 1–47. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 126. Meinhardt H 1978 Space-dependent cell determination under the control of morphogen gradient. J Theor Biol 74: 307–321. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 127. Turing AM 1952 The chemical basis of morphogenesis. Philos Trans R Soc Lond, Ser B: Biol Sci 237: 37–72. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 128. Meinhardt H 2009 Models for the generation and interpretation of gradients. Cold Spring Harb Perspect Biol 1: View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 129. Agata K, Tanaka T, Kobayashi C, Kato K, Saitoh Y 2003 Intercalary regeneration in planarians. Dev Dyn 226: 308–316. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 130. Bongard J, Zykov V, Lipson H 2006 Resilient machines through continuous self-modeling. Science 314: 1118–1121. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 131. Basanta D, Miodownik M, Baum B 2008 The evolution of robust development and homeostasis in artificial organisms. PLoS Comp Biol 4: e1000030. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 132. Andersen T, Newman R, Otter T 2009 Shape homeostasis in virtual embryos. Artif Life 15: 161–183. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 133. Larson D, Johnson R, Swat M, Cordero J, Glazier J, et al. 2010 Computer simulation of cellular patterning within the Drosophila pupal eye. PLoS Comp Biol 6: e1000841. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 134. Kennaway R, Coen E, Green A, Bangham A 2011 Generation of diverse biological forms through combinatorial interactions between tissue polarity and growth. PLoS Comp Biol 7: e1002071. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 135. de Garis H 1992 Artificial embryology: the genetic programming of an artificial embryo. In: Soucek B, editor. Dynamic, genetic, and chaotic programming: New York Wiley.
 
 - 136. Glazier JA, Graner F 1993 Simulation of the differential adhesion driven rearrangement of biological cells. Phys Rev E 47: 2128–2154. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 137. Savill NJ, Hogeweg P 1997 Modelling morphogenesis: From single cells to crawling slugs. J Theor Biol 184: 229–235. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 138. Lindenmayer A 1968 Mathematical models for cellular interaction in development: Parts I and II. J Theor Biol 18: 280–315. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 139. Gautier H, Mech R, Prusinkiewicz P, Varlet-Grancher C 2000 3D architectural modelling of aerial photomorphogenesis in white clover (Trifolium repens L.) using L-systems. Ann Bot 85: 359–370. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 140. Allen MT, Prusinkiewicz P, DeJong TM 2005 Using L-systems for modeling source-sink interactions, architecture and physiology of growing trees: the L-PEACH model. New Phytol 166: 869–880. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 141. Prusinkiewicz P, Erasmus Y, Lane B, Harder LD, Coen E 2007 Evolution and development of inflorescence architectures. Science 316: 1452–1456. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 142. Lobo D, Vico FJ, Dassow J 2011 Graph grammars with string-regulated rewriting. Theor Comp Sci 412: 6101–6111. View Article Google Scholar
 
+- View Article
+
+- Google Scholar
+
 - 143. Fernández-Blanco E, Dorado J, Rabuñal J, Gestal M, Pedreira N 2007 A computational morphogenesis approach to simple structure development. Lecture Notes in Artificial Intelligence 4648: 825–834. View Article Google Scholar
+
+- View Article
+
+- Google Scholar
 
 - 144. Haddow P, Hoye J 2007 Achieving a simple development model for 3D shapes: are chemicals necessary? pp. 1013–1020. GECCO '07: Proceedings of the 9th annual conference on Genetic and evolutionary computation. London, England: ACM.
 
@@ -474,11 +1015,6 @@ We thank Junji Morokuma and other members of the planarian regeneration communit
 
 - 147. Lobo D, Vico FJ 2010 Evolution of form and function in a model of differentiated multicellular organisms with gene regulatory networks. BioSyst 102: 112–123. View Article Google Scholar
 
-## Bibliography
+- View Article
 
-- {{cite key="10.1371/journal.pcbi.1002481" doi="10.1371/journal.pcbi.1002481" text="10.1371/journal.pcbi.1002481"}}
-- {{cite key="10.1371/journal.pcbi.1002481.g001" doi="10.1371/journal.pcbi.1002481.g001" text="10.1371/journal.pcbi.1002481.g001"}}
-- {{cite key="10.1371/journal.pcbi.1002481.g002" doi="10.1371/journal.pcbi.1002481.g002" text="10.1371/journal.pcbi.1002481.g002"}}
-- {{cite key="10.1371/journal.pcbi.1002481.g003" doi="10.1371/journal.pcbi.1002481.g003" text="10.1371/journal.pcbi.1002481.g003"}}
-- {{cite key="10.1371/journal.pcbi.1002481.g004" doi="10.1371/journal.pcbi.1002481.g004" text="10.1371/journal.pcbi.1002481.g004"}}
-- {{cite key="10.1371/journal.pcbi.1002481.s001" doi="10.1371/journal.pcbi.1002481.s001" text="10.1371/journal.pcbi.1002481.s001"}}
+- Google Scholar

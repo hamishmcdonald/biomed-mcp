@@ -3,7 +3,7 @@ title: "Repeated removal of developing limb buds permanently reduces appendage s
 year: "2017"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2017BryantRepeatedRemovalOfDevelopingLimbBudsPermanentlyReduces.md"
+source_path: "levin_archive/papers/2017BryantRepeatedRemovalOfDevelopingLimbBudsPermanentlyReduces.md"
 quality: "ok"
 quality_reasons: ""
 ---

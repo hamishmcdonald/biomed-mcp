@@ -3,7 +3,7 @@ title: "Revealing non-trivial information structures in aneural biological tissu
 year: "2024"
 doi: "10.1101/2024.05.09.593467"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024BlackistonRevealingNonTrivialInformationStructuresInAneuralBiological.md"
+source_path: "levin_archive/papers/2024BlackistonRevealingNonTrivialInformationStructuresInAneuralBiological.md"
 quality: "ok"
 quality_reasons: ""
 ---

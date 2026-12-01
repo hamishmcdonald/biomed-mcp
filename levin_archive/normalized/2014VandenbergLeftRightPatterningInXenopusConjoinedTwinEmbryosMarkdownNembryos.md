@@ -3,7 +3,7 @@ title: "Left-right patterning in Xenopus conjoined twin embryos requires seroton
 year: "2014"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2014VandenbergLeftRightPatterningInXenopusConjoinedTwinEmbryos.md"
+source_path: "levin_archive/papers/2014VandenbergLeftRightPatterningInXenopusConjoinedTwinEmbryos.md"
 quality: "ok"
 quality_reasons: ""
 ---

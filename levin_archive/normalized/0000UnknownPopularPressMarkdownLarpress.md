@@ -3,7 +3,7 @@ title: "Popular Press"
 year: ""
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\0000UnknownPopularPress.md"
+source_path: "levin_archive/papers/0000UnknownPopularPress.md"
 quality: "ok"
 quality_reasons: ""
 ---

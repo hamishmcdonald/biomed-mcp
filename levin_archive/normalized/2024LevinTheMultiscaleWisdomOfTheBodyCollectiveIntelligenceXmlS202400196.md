@@ -3,7 +3,7 @@ title: "The Multiscale Wisdom of the Body: Collective Intelligence as a Tractabl
 year: "2024"
 doi: "10.1002/bies.202400196"
 source_format: "xml"
-source_path: "levin_archive\papers\2024LevinTheMultiscaleWisdomOfTheBodyCollectiveIntelligence.xml"
+source_path: "levin_archive/papers/2024LevinTheMultiscaleWisdomOfTheBodyCollectiveIntelligence.xml"
 quality: "ok"
 quality_reasons: ""
 ---

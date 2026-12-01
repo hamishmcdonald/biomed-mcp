@@ -3,7 +3,7 @@ title: "Why isn’t sex optional? Stem-cell competition, loss of regenerative ca
 year: "2020"
 doi: "10.1080/19420889.2020.1838809"
 source_format: "xml"
-source_path: "levin_archive\papers\2020FieldsWhyIsnTSexOptionalStemCellCompetition.xml"
+source_path: "levin_archive/papers/2020FieldsWhyIsnTSexOptionalStemCellCompetition.xml"
 quality: "ok"
 quality_reasons: ""
 ---

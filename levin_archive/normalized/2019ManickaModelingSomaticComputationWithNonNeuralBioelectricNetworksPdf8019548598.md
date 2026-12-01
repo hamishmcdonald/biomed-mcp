@@ -1,16 +1,16 @@
 ---
-title: "Modeling somatic computation with non-neural bioelectric networks , arXiv"
+title: "Modeling somatic computation with non-neural bioelectric networks"
 year: "2019"
 doi: "10.1038/s41598-019-54859-8"
 source_format: "pdf"
-source_path: "levin_archive\papers\2019ManickaModelingSomaticComputationWithNonNeuralBioelectricNetworks.pdf"
+source_path: "levin_archive/papers/2019ManickaModelingSomaticComputationWithNonNeuralBioelectricNetworks.pdf"
 pages: 37
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Modeling somatic computation with non-neural bioelectric networks , arXiv
+# Modeling somatic computation with non-neural bioelectric networks
 
 “Modeling somatic computation with non-neural bioelectric networks”
 

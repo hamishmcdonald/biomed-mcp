@@ -3,7 +3,7 @@ title: "Physiological inputs regulate species-specific anatomy during embryogene
 year: "2016"
 doi: "10.1080/19420889.2016.1192733"
 source_format: "markdown"
-source_path: "levin_archive\papers\2016SullivanPhysiologicalInputsRegulateSpeciesSpecificAnatomyDurin.md"
+source_path: "levin_archive/papers/2016SullivanPhysiologicalInputsRegulateSpeciesSpecificAnatomyDurin.md"
 quality: "ok"
 quality_reasons: ""
 ---

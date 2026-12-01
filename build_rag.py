@@ -151,17 +151,45 @@ def cosine(a: np.ndarray, b: np.ndarray) -> float:
     return float(np.dot(a, b) / (na * nb))
 
 
+def _pack_sentences(sentences: list[str], min_chars: int, max_chars: int) -> list[str]:
+    """Fixed-size packing (no embedding breakpoints) for huge sections."""
+    chunks: list[str] = []
+    buf: list[str] = []
+    buf_len = 0
+    for sent in sentences:
+        would = buf_len + (1 if buf else 0) + len(sent)
+        if buf and would > max_chars and buf_len >= min_chars:
+            chunks.append(" ".join(buf))
+            buf = [sent]
+            buf_len = len(sent)
+        else:
+            buf.append(sent)
+            buf_len = would
+    if buf:
+        if chunks and len(" ".join(buf)) < min_chars:
+            chunks[-1] = chunks[-1] + " " + " ".join(buf)
+        else:
+            chunks.append(" ".join(buf))
+    return chunks
+
+
 def semantic_chunk_sentences(
     sentences: list[str],
     embed_fn,
     breakpoint_percentile: float = 90.0,
     min_chars: int = 250,
     max_chars: int = 1800,
+    semantic_sentence_cap: int = 120,
 ) -> list[str]:
     if not sentences:
         return []
     if len(sentences) == 1:
         return sentences
+
+    # Very large sections (multi-MB dumps) make all-pair sentence embeds intractable.
+    # Fall back to fixed-size packing so the full corpus rebuild can finish.
+    if len(sentences) > semantic_sentence_cap:
+        return _pack_sentences(sentences, min_chars=min_chars, max_chars=max_chars)
 
     embs = embed_fn(sentences)
     dists = []
@@ -221,15 +249,23 @@ def chunk_paper(path: Path, embed_fn) -> list[Chunk]:
     fmt = meta.get("source_format") or ""
     src = meta.get("source_path") or ""
 
+    sections = split_sections(body)
+    # Conference-abstract dumps / OCR megabytes produce thousands of tiny sections.
+    # Skip semantic breakpoint embeds and pack fixed-size chunks instead.
+    use_semantic = len(body) < 250_000 and len(sections) <= 80
+
     out: list[Chunk] = []
     idx = 0
-    for section, sec_text in split_sections(body):
+    for section, sec_text in sections:
         # Reference lists are poor retrieval units; keep a short stub only
         if re.search(r"(?i)^(references|bibliography|acknowledgements?|author contributions|funding|conflicts?)\b", section):
             continue
         clean = strip_cites_for_embed(sec_text)
         sents = split_sentences(clean)
-        pieces = semantic_chunk_sentences(sents, embed_fn)
+        if use_semantic:
+            pieces = semantic_chunk_sentences(sents, embed_fn)
+        else:
+            pieces = _pack_sentences(sents, min_chars=250, max_chars=1800)
         parent = sec_text[:4000]
         for piece in pieces:
             piece = piece.strip()
@@ -272,14 +308,22 @@ def main() -> None:
     parser.add_argument("--model", default="sentence-transformers/all-MiniLM-L6-v2")
     parser.add_argument("--limit", type=int, default=0, help="Optional cap for dry runs")
     parser.add_argument("--breakpoint-percentile", type=float, default=90.0)
+    parser.add_argument(
+        "--all-normalized",
+        action="store_true",
+        help="Index every normalized .md (except README) instead of rag_approved.json",
+    )
     args = parser.parse_args()
 
-    if not APPROVED.exists():
-        raise SystemExit(f"missing {APPROVED}; run selection/review first")
-
-    approved = json.loads(APPROVED.read_text(encoding="utf-8"))
-    files = [NORM / row["file"] for row in approved["approved"]]
-    files = [p for p in files if p.exists()]
+    if args.all_normalized:
+        files = sorted(p for p in NORM.glob("*.md") if p.name != "README.md")
+        log(f"Using --all-normalized: {len(files)} files from {NORM}")
+    else:
+        if not APPROVED.exists():
+            raise SystemExit(f"missing {APPROVED}; run selection/review first")
+        approved = json.loads(APPROVED.read_text(encoding="utf-8"))
+        files = [NORM / row["file"] for row in approved["approved"]]
+        files = [p for p in files if p.exists()]
     if args.limit:
         files = files[: args.limit]
 

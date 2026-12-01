@@ -3,7 +3,7 @@ title: "L-type voltage-gated Ca 2+ channel Ca V 1.2 regulates chondrogenesis dur
 year: "2019"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2019AtsutaLTypeVoltageGatedCa2ChannelCa.md"
+source_path: "levin_archive/papers/2019AtsutaLTypeVoltageGatedCa2ChannelCa.md"
 quality: "ok"
 quality_reasons: ""
 ---

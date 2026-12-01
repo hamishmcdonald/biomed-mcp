@@ -3,7 +3,7 @@ title: "Gap Junctional Signaling in Pattern Regulation: Physiological Network Co
 year: "2017"
 doi: "10.1002/dneu.22405/full"
 source_format: "xml"
-source_path: "levin_archive\papers\2017MathewsGapJunctionalSignalingInPatternRegulationPhysiological.xml"
+source_path: "levin_archive/papers/2017MathewsGapJunctionalSignalingInPatternRegulationPhysiological.xml"
 quality: "ok"
 quality_reasons: ""
 ---

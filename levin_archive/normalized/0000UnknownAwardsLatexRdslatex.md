@@ -3,7 +3,7 @@ title: "Awards"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownAwardsLatex"
+source_path: "levin_archive/papers/0000UnknownAwardsLatex"
 quality: "ok"
 quality_reasons: ""
 ---

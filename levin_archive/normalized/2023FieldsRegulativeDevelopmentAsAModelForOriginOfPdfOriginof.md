@@ -3,7 +3,7 @@ title: "Regulative development as a model for origin of life and artificial life
 year: "2023"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2023FieldsRegulativeDevelopmentAsAModelForOriginOf.pdf"
+source_path: "levin_archive/papers/2023FieldsRegulativeDevelopmentAsAModelForOriginOf.pdf"
 pages: 37
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Regenerative Adaptation to Electrochemical Perturbation in Planaria: A M
 year: "2019"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInP.xml"
+source_path: "levin_archive/papers/2019EmmonsBellRegenerativeAdaptationToElectrochemicalPerturbationInP.xml"
 quality: "ok"
 quality_reasons: ""
 ---

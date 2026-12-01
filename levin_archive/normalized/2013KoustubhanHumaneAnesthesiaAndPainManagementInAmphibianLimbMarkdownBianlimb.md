@@ -3,7 +3,7 @@ title: "Humane Anesthesia and Pain Management in Amphibian Limb Surgery of Rana 
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013KoustubhanHumaneAnesthesiaAndPainManagementInAmphibianLimb.md"
+source_path: "levin_archive/papers/2013KoustubhanHumaneAnesthesiaAndPainManagementInAmphibianLimb.md"
 quality: "ok"
 quality_reasons: ""
 ---

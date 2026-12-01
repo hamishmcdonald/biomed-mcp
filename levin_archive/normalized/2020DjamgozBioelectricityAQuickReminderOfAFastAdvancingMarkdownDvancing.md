@@ -3,7 +3,7 @@ title: "Bioelectricity: A Quick Reminder of a Fast-Advancing Discipline!"
 year: "2020"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2020DjamgozBioelectricityAQuickReminderOfAFastAdvancing.md"
+source_path: "levin_archive/papers/2020DjamgozBioelectricityAQuickReminderOfAFastAdvancing.md"
 quality: "ok"
 quality_reasons: ""
 ---

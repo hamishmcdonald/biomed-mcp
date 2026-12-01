@@ -3,7 +3,7 @@ title: "Applications and ethics of computer-designed organisms"
 year: "2020"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2020LevinApplicationsAndEthicsOfComputerDesignedOrganisms.pdf"
+source_path: "levin_archive/papers/2020LevinApplicationsAndEthicsOfComputerDesignedOrganisms.pdf"
 pages: 3
 content_suspect: false
 quality: "ok"

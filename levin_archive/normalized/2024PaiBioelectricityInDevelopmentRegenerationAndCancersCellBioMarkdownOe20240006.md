@@ -3,7 +3,7 @@ title: "“Bioelectricity in Development, Regeneration, and Cancers” Cell Bio 
 year: "2024"
 doi: "10.1089/bioe.2024.0006"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024PaiBioelectricityInDevelopmentRegenerationAndCancersCell.md"
+source_path: "levin_archive/papers/2024PaiBioelectricityInDevelopmentRegenerationAndCancersCell.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,35 +3,60 @@ title: "Programmable delivery of fluoxetine via wearable bioelectronics for woun
 year: "2023"
 doi: "10.1101/2023.10.10.561754"
 source_format: "markdown"
-source_path: "levin_archive\papers\2023LiProgrammableDeliveryOfFluoxetineViaWearableBioelectronicsFor.md"
+source_path: "levin_archive/papers/2023LiProgrammableDeliveryOfFluoxetineViaWearableBioelectronicsFor.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Programmable delivery of fluoxetine via wearable bioelectronics for wound healing in vivo
 
 - ORCID record for Houpu Li
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Hsin-ya Yang
+
+- For correspondence: rrisseroff{at}ucdavis.edu
 
 - ORCID record for Narges Asefifeyzabadi
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Prabhat Baniya
+
+- For correspondence: mrolandi{at}ucsc.edu
 
 - ORCID record for Andrea Medina Lopez
 
+- For correspondence: rrisseroff{at}ucdavis.edu
+
 - ORCID record for Anthony Gallegos
+
+- For correspondence: rrisseroff{at}ucdavis.edu
 
 - ORCID record for Kan Zhu
 
+- For correspondence: rrisseroff{at}ucdavis.edu
+
 - ORCID record for Hao-Chieh Hsieh
+
+- For correspondence: mrolandi{at}ucsc.edu
 
 - ORCID record for Tiffany Nguyen
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Cristian Hernandez
+
+- For correspondence: mrolandi{at}ucsc.edu
 
 - ORCID record for Ksenia Zlobina
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Cynthia Recendez
+
+- For correspondence: rrisseroff{at}ucdavis.edu
 
 - ORCID record for Maryam Tebyani
 
@@ -41,9 +66,15 @@ quality_reasons: ""
 
 - ORCID record for Le Luo
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Moyasar A. Alhamo
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Athena M. Soulika
+
+- For correspondence: rrisseroff{at}ucdavis.edu
 
 - ORCID record for Michael Levin
 
@@ -51,9 +82,15 @@ quality_reasons: ""
 
 - ORCID record for Marcella Gomez
 
+- For correspondence: mrolandi{at}ucsc.edu
+
 - ORCID record for Min Zhao
 
+- For correspondence: rrisseroff{at}ucdavis.edu
+
 - ORCID record for Mircea Teodorescu
+
+- For correspondence: mrolandi{at}ucsc.edu
 
 - ORCID record for Roslyn Rivkah Isseroff
 
@@ -77,7 +114,7 @@ The ability to deliver drugs with precise dosages at specific time points can si
 
 The authors have declared no competing interest.
 
-## Supplementary Material
+Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

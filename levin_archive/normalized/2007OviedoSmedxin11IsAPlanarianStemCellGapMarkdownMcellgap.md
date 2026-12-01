@@ -3,7 +3,7 @@ title: "smedxin-11 is a Planarian Stem Cell Gap Junction Gene Required for Regen
 year: "2007"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2007OviedoSmedxin11IsAPlanarianStemCellGap.md"
+source_path: "levin_archive/papers/2007OviedoSmedxin11IsAPlanarianStemCellGap.md"
 quality: "ok"
 quality_reasons: ""
 ---

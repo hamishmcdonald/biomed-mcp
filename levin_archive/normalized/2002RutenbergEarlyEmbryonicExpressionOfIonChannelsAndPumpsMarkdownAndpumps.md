@@ -3,7 +3,7 @@ title: "Early embryonic expression of ion channels and pumps in chick and Xenopu
 year: "2002"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2002RutenbergEarlyEmbryonicExpressionOfIonChannelsAndPumps.md"
+source_path: "levin_archive/papers/2002RutenbergEarlyEmbryonicExpressionOfIonChannelsAndPumps.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Defined extracellular ionic solutions to study and manipulate the cellul
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulat.xml"
+source_path: "levin_archive/papers/2020BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulat.xml"
 quality: "ok"
 quality_reasons: ""
 ---

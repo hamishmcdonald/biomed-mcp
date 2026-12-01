@@ -3,7 +3,7 @@ title: "Light-activation of the Archaerhodopsin H+-pump reverses age-dependent l
 year: "2013"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2013AdamsLightActivationOfTheArchaerhodopsinHPumpReverses.xml"
+source_path: "levin_archive/papers/2013AdamsLightActivationOfTheArchaerhodopsinHPumpReverses.xml"
 quality: "ok"
 quality_reasons: ""
 ---

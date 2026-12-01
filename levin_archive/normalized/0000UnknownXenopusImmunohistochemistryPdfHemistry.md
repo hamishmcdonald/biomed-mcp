@@ -3,7 +3,7 @@ title: "Xenopus Immunohistochemistry"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownXenopusImmunohistochemistry.pdf"
+source_path: "levin_archive/papers/0000UnknownXenopusImmunohistochemistry.pdf"
 pages: 3
 content_suspect: true
 quality: "fail"

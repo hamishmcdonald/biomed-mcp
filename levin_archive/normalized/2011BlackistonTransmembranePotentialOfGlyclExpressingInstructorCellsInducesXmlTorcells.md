@@ -3,7 +3,7 @@ title: "Transmembrane potential of GlyCl-expressing instructor cells induces a n
 year: "2011"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2011BlackistonTransmembranePotentialOfGlyclExpressingInstructorCells.xml"
+source_path: "levin_archive/papers/2011BlackistonTransmembranePotentialOfGlyclExpressingInstructorCells.xml"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -3,7 +3,7 @@ title: "Why We Fear Diverse Intelligence Like AI , Noēma , September 3 URL Levi
 year: "2024"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2024LevinWhyWeFearDiverseIntelligenceLikeAiNo.md"
+source_path: "levin_archive/papers/2024LevinWhyWeFearDiverseIntelligenceLikeAiNo.md"
 quality: "ok"
 quality_reasons: ""
 ---

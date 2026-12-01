@@ -3,7 +3,7 @@ title: "Multiscale Memory And Bioelectric Error Correction In The Cytoplasm-Cyto
 year: "2018"
 doi: "10.1002/wsbm.1410/full"
 source_format: "pdf"
-source_path: "levin_archive\papers\2018FieldsMultiscaleMemoryAndBioelectricErrorCorrectionInThe.pdf"
+source_path: "levin_archive/papers/2018FieldsMultiscaleMemoryAndBioelectricErrorCorrectionInThe.pdf"
 pages: 30
 content_suspect: false
 quality: "ok"

@@ -3,7 +3,7 @@ title: "Meet the Xenobots, Virtual Creatures Brought to Life ( The New York Time
 year: "2020"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2020UnknownMeetTheXenobotsVirtualCreaturesBroughtToLife.xml"
+source_path: "levin_archive/papers/2020UnknownMeetTheXenobotsVirtualCreaturesBroughtToLife.xml"
 quality: "ok"
 quality_reasons: ""
 ---

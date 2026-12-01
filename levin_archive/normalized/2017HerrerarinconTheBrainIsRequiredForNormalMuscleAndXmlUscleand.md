@@ -3,7 +3,7 @@ title: "The brain is required for normal muscle and nerve patterning during earl
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017HerreraRinconTheBrainIsRequiredForNormalMuscleAnd.xml"
+source_path: "levin_archive/papers/2017HerreraRinconTheBrainIsRequiredForNormalMuscleAnd.xml"
 quality: "ok"
 quality_reasons: ""
 ---

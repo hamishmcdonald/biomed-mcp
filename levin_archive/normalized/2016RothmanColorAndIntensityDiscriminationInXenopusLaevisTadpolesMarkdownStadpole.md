@@ -3,7 +3,7 @@ title: "Color and intensity discrimination in Xenopus laevis tadpoles"
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016RothmanColorAndIntensityDiscriminationInXenopusLaevisTadpole.md"
+source_path: "levin_archive/papers/2016RothmanColorAndIntensityDiscriminationInXenopusLaevisTadpole.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -1,15 +1,14 @@
 ---
-title: "\\\\"Ivermectin Promotes Peripheral Nerve Regeneration"
+title: "\\"Ivermectin Promotes Peripheral Nerve Regeneration"
 year: "2018"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2018CairnsIvermectinPromotesPeripheralNerveRegenerationDuringWou.xml"
+source_path: "levin_archive/papers/2018CairnsIvermectinPromotesPeripheralNerveRegenerationDuringWou.xml"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# \\"Ivermectin Promotes Peripheral Nerve Regeneration
-
+# \"Ivermectin Promotes Peripheral Nerve Regeneration
 during Wound Healing
 
 ## Abstract
@@ -183,7 +182,6 @@ peripheral nerve regeneration during mammalian wound healing.
 ## Results
 
 ## Treating Dermal Fibroblasts
-
 with Ivermectin
 Induces Proliferation in Co-cultured hiNSCs
 
@@ -207,7 +205,6 @@ that ivermectin-treated hDFs induced proliferation in adjacent hiNSCs
 in 3D bilayer co-cultures.
 
 ## Ivermectin-Treated Fibroblasts
-
 Induce Migration
 of Differentiated Neurons
 
@@ -237,7 +234,6 @@ the result of the initial pretreatment of separate cell types and
 not the effect of the drug itself on the entire co-culture constructs.
 
 ## Treatment with Ivermectin Causes Dermal Fibroblasts
-
 to Adopt Functional Characteristics of Glial Cells
 
 We first
@@ -285,7 +281,6 @@ that this antibody was able to diminish the effects of ivermectin-treated
 hDFs on hiNSC migration (Figure S4).
 
 ## Ivermectin-Treated Fibroblasts Demonstrate
-
 Glia-like Morphology and Upregulate GFAP
 
 Having established
@@ -321,7 +316,6 @@ the drug itself and not by potentially contaminating byproducts of
 the manufacturing process.
 
 ## Effect of Ivermectin in
-
 an in Vivo Model of
 Wound Healing
 
@@ -347,7 +341,6 @@ as well as 11–12, ivermectin-treated wounds were significantly
 smaller than DMSO-treated controls.
 
 ## Healed Ivermectin-Treated Wounds Have Increased
-
 Neuronal and Glial Marker Expression
 
 We next assayed for
@@ -464,7 +457,6 @@ delivery for treating Parkinson’s disease.{{cite key="ref41" doi="10.1007/978-
 ## Materials and Methods
 
 ## Generation
-
 of hiNSCs
 
 hiNSC lines
@@ -494,7 +486,6 @@ MI). For all preparations of the drug, DMSO was used for reconstitution
 from its lyophilized form.
 
 ## Three-Dimensional Collagen
-
 Gel hiNSC Co-cultures
 
 Human dermal fibroblasts (hDFs) and
@@ -532,7 +523,6 @@ and the relative number of DiD-labeled neurons migrating to the bottom
 of transwells was quantified.
 
 ## Glutamate
-
 Uptake Assay
 
 hDFs were
@@ -552,7 +542,6 @@ qPCR Array Kit (ScienCell Research Laboratories, Carlsbad, CA) according
 to the manufacturers’ instructions.
 
 ## GDNF
-
 ELISA
 
 A GDNF ELISA (Promega)
@@ -583,7 +572,6 @@ software. Images of whole mount 3D samples were taken using an Olympus
 MVX10 macroscope and associated software.
 
 ## In Vivo
-
 Wound Assay
 
 Animal studies
@@ -852,44 +840,194 @@ ao8b01451_si_001.pdf
 
 ## Bibliography
 
-- {{cite key="ref1" doi="10.1111/j.1085-9489.2003.03027.x" pmid="14641646" text="ref1"}}
-- {{cite key="ref2" doi="10.1590/0004-282X20130127" pmid="24212521" text="ref2"}}
-- {{cite key="ref3" doi="10.1155/2014/698256" pmid="25276813" text="ref3"}}
-- {{cite key="ref4" doi="10.1523/JNEUROSCI.15-05-03886.1995" pmid="7751953" text="ref4"}}
-- {{cite key="ref5" doi="10.4103/1673-5374.205000" pmid="28553320" text="ref5"}}
-- {{cite key="ref6" doi="10.1038/srep29856" pmid="27432639" text="ref6"}}
-- {{cite key="ref7" doi="10.1002/glia.22491" pmid="23553603" text="ref7"}}
-- {{cite key="ref8" doi="10.1089/hum.2009.002" pmid="19374591" text="ref8"}}
-- {{cite key="ref9" doi="10.1016/S0006-8993(01)02395-2" pmid="11384621" text="ref9"}}
-- {{cite key="ref10" doi="10.1101/cshperspect.a020487" pmid="25957303" text="ref10"}}
-- {{cite key="ref11" doi="10.1242/jcs.03168" pmid="16988027" text="ref11"}}
-- {{cite key="ref12" doi="10.1038/sj.gt.3302533" pmid="15843809" text="ref12"}}
-- {{cite key="ref13" doi="10.1016/j.tig.2017.05.006" pmid="28648452" text="ref13"}}
-- {{cite key="ref14" doi="10.1016/j.tins.2012.08.003" pmid="22989534" text="ref14"}}
-- {{cite key="ref15" doi="10.1002/dvdy.21890" pmid="19280606" text="ref15"}}
-- {{cite key="ref16" doi="10.1016/S0022-3468(74)80220-4" pmid="4473530" text="ref16"}}
-- {{cite key="ref17" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="ref17"}}
-- {{cite key="ref18" doi="10.1038/nrmicro1048" pmid="15550944" text="ref18"}}
-- {{cite key="ref19" doi="10.1074/jbc.M011264200" pmid="11278873" text="ref19"}}
-- {{cite key="ref20" doi="10.1085/jgp.200308986" pmid="14769846" text="ref20"}}
-- {{cite key="ref21" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" text="ref21"}}
-- {{cite key="ref22" doi="10.1002/jcp.1041370221" pmid="2903864" text="ref22"}}
-- {{cite key="ref23" doi="10.1007/s004410050695" pmid="8854895" text="ref23"}}
-- {{cite key="ref24" doi="10.1038/s41467-017-01488-2" pmid="29339718" text="ref24"}}
-- {{cite key="ref25" doi="10.1016/j.stem.2016.06.002" pmid="27376984" text="ref25"}}
-- {{cite key="ref26" doi="10.2183/pjab.87.13" pmid="21321478" text="ref26"}}
-- {{cite key="ref27" pmid="2447480" text="ref27"}}
-- {{cite key="ref28" doi="10.1016/S0014-2999(00)00164-3" pmid="10771281" text="ref28"}}
-- {{cite key="ref29" doi="10.3389/fnmol.2015.00055" pmid="26441518" text="ref29"}}
-- {{cite key="ref30" doi="10.1124/mol.53.2.283" pmid="9463487" text="ref30"}}
-- {{cite key="ref31" doi="10.1111/j.1476-5381.2012.01987.x" pmid="22506590" text="ref31"}}
-- {{cite key="ref32" doi="10.2174/1874372200802010051" text="ref32"}}
-- {{cite key="ref33" doi="10.1016/j.bbagen.2006.09.017" pmid="17113713" text="ref33"}}
-- {{cite key="ref34" doi="10.1242/jcs.112.3.297" pmid="9885283" text="ref34"}}
-- {{cite key="ref35" doi="10.1097/01.LAB.0000053917.46614.12" pmid="12594236" text="ref35"}}
-- {{cite key="ref36" doi="10.1016/j.ajpath.2011.09.001" pmid="21964189" text="ref36"}}
-- {{cite key="ref37" doi="10.1111/j.1524-475X.2007.00266.x" pmid="17650103" text="ref37"}}
-- {{cite key="ref38" doi="10.1038/ncpendmet0142" pmid="16932298" text="ref38"}}
-- {{cite key="ref39" doi="10.1126/science.290.5489.124" pmid="11021795" text="ref39"}}
-- {{cite key="ref40" doi="10.1038/mt.2014.76" pmid="24769910" text="ref40"}}
-- {{cite key="ref41" doi="10.1007/978-3-211-33081-4_16" pmid="17691299" text="ref41"}}
+- {{cite key="ref1" doi="10.1111/j.1085-9489.2003.03027.x" pmid="14641646" text="ref1"}}  (2003). Lundborg G.; Richard P.
+Nerve injury and repair--a challenge to the plastic
+brain. J. Peripher. Nerv. Syst.
+2003, 8, 209–226. 10.1111/j.1085-9489.2003.03027.x.
+- {{cite key="ref2" doi="10.1590/0004-282X20130127" pmid="24212521" text="ref2"}}  (2013). Martins R. S.; Bastos D.; Siqueira M. G.; Heise C. O.; Teixeira M. J.
+Traumatic
+injuries of peripheral nerves: a review with emphasis on surgical
+indication. Arq. Neuro-Psiquiatr.
+2013, 71, 811–814. 10.1590/0004-282X20130127.
+- {{cite key="ref3" doi="10.1155/2014/698256" pmid="25276813" text="ref3"}}  (2014). Grinsell D.; Keating C. P.
+Peripheral nerve reconstruction after
+injury: a review
+of clinical and experimental therapies. Biomed.
+Res. Int.
+2014, 2014, 698256 10.1155/2014/698256.
+- {{cite key="ref4" doi="10.1523/JNEUROSCI.15-05-03886.1995" pmid="7751953" text="ref4"}}  (1995). Fu S. Y.; Gordon T.
+Contributing factors
+to poor functional
+recovery after delayed nerve repair: prolonged denervation. J. Neurosci.
+1995, 15, 3886–3895. 10.1523/JNEUROSCI.15-05-03886.1995.
+- {{cite key="ref5" doi="10.4103/1673-5374.205000" pmid="28553320" text="ref5"}}  (2017). Wong K. M.; Babetto E.; Beirowski B.
+Axon degeneration:
+make the Schwann
+cell great again. Neural Regener. Res.
+2017, 12, 518–524. 10.4103/1673-5374.205000.
+- {{cite key="ref6" doi="10.1038/srep29856" pmid="27432639" text="ref6"}}  (2016). Saitoh F.; Wakatsuki S.; Tokunaga S.; Fujieda H.; Araki T.
+Glutamate signals through
+mGluR2 to control Schwann cell differentiation
+and proliferation. Sci. Rep.
+2016, 6, 29856 10.1038/srep29856.
+- {{cite key="ref7" doi="10.1002/glia.22491" pmid="23553603" text="ref7"}}  (2013). Xu P.; Rosen K. M.; Hedstrom K.; Rey O.; Guha S.; Hart C.; Corfas G.
+Nerve injury induces glial cell line-derived
+neurotrophic factor (GDNF) expression in Schwann cells through purinergic
+signaling and the PKC-PKD pathway. Glia
+2013, 61, 10
+- {{cite key="ref8" doi="10.1089/hum.2009.002" pmid="19374591" text="ref8"}}  (2009). Liu G. S.; Shi J. Y.; Lai C. L.; Hong Y. R.; Shin S. J.; Huang H. T.; Lam H. C.; Wen Z. H.; Hsu K. S.; Chen C. H.; Howng S. L.; Tai M. H.
+Peripheral
+gene transfer of glial cell-derived neurotrophic factor ameliorates
+neuropathic deficits in
+- {{cite key="ref9" doi="10.1016/S0006-8993(01)02395-2" pmid="11384621" text="ref9"}}  (2001). Chen Z. Y.; Chai Y. F.; Cao L.; Lu C. L.; He C.
+Glial cell line-derived neurotrophic
+factor enhances axonal regeneration
+following sciatic nerve transection in adult rats. Brain Res.
+2001, 902, 272–276. 10.1016/S0006-8993(01)02395-2.
+- {{cite key="ref10" doi="10.1101/cshperspect.a020487" pmid="25957303" text="ref10"}}  (2015). Jessen K. R.; Mirsky R.; Lloyd A. C.
+Schwann Cells: Development and Role
+in Nerve Repair. Cold Spring Harbor Perspect.
+Biol.
+2015, 7, a020487 10.1101/cshperspect.a020487.
+- {{cite key="ref11" doi="10.1242/jcs.03168" pmid="16988027" text="ref11"}}  (2006). Triolo D.; Dina G.; Lorenzetti I.; Malaguti M.; Morana P.; Del Carro U.; Comi G.; Messing A.; Quattrini A.; Previtali S. C.
+Loss of glial fibrillary acidic protein (GFAP) impairs
+Schwann cell proliferation and delays nerve regeneration afte
+- {{cite key="ref12" doi="10.1038/sj.gt.3302533" pmid="15843809" text="ref12"}}  (2005). Chattopadhyay M.; Krisky D.; Wolfe D.; Glorioso J. C.; Mata M.; Fink D. J.
+HSV-mediated
+gene transfer of vascular endothelial
+growth factor to dorsal root ganglia prevents diabetic neuropathy. Gene Ther.
+2005, 12, 1377–1384. 10.1038/sj.gt.3
+- {{cite key="ref13" doi="10.1016/j.tig.2017.05.006" pmid="28648452" text="ref13"}}  (2017). Haas B. J.; Whited J. L.
+Advances in Decoding
+Axolotl Limb Regeneration. Trends Genet.
+2017, 553–565. 10.1016/j.tig.2017.05.006.
+- {{cite key="ref14" doi="10.1016/j.tins.2012.08.003" pmid="22989534" text="ref14"}}  (2012). Kumar A.; Brockes J. P.
+Nerve dependence
+in tissue, organ, and appendage regeneration. Trends Neurosci.
+2012, 35, 691–699. 10.1016/j.tins.2012.08.003.
+- {{cite key="ref15" doi="10.1002/dvdy.21890" pmid="19280606" text="ref15"}}  (2009). Beck C. W.; Izpisua Belmonte J. C.; Christen B.
+Beyond early development: Xenopus as
+an emerging model for the study of regenerative mechanisms. Dev. Dyn.
+2009, 238, 1226–48. 10.1002/dvdy.21890.
+- {{cite key="ref16" doi="10.1016/S0022-3468(74)80220-4" pmid="4473530" text="ref16"}}  (1974). Illingworth C. M.
+Trapped
+fingers and amputated finger tips in children. J. Pediatr. Surg.
+1974, 9, 853–858. 10.1016/S0022-3468(74)80220-4.
+- {{cite key="ref17" doi="10.1007/s13311-014-0317-7" pmid="25449797" text="ref17"}}  (2015). Blackiston D. J.; Anderson G. M.; Rahman N.; Bieck C.; Levin M.
+A novel method for
+inducing nerve
+growth via modulation of host resting potential: gap junction-mediated
+and serotonergic signaling mechanisms. Neurotherapeutics
+2015, 12, 170–
+- {{cite key="ref18" doi="10.1038/nrmicro1048" pmid="15550944" text="ref18"}}  (2004). Omura S.; Crump A.
+The life and times
+of ivermectin - a success story. Nat. Rev. Microbiol.
+2004, 2, 984–9. 10.1038/nrmicro1048.
+- {{cite key="ref19" doi="10.1074/jbc.M011264200" pmid="11278873" text="ref19"}}  (2001). Shan Q.; Haddrill J. L.; Lynch J. W.
+Ivermectin, an unconventional
+agonist
+of the glycine receptor chloride channel. J.
+Biol. Chem.
+2001, 276, 12556–64. 10.1074/jbc.M011264200.
+- {{cite key="ref20" doi="10.1085/jgp.200308986" pmid="14769846" text="ref20"}}  (2004). Priel A.; Silberberg S. D.
+Mechanism
+of ivermectin facilitation of human P2X4
+receptor channels. J. Gen. Physiol.
+2004, 123, 281–293. 10.1085/jgp.200308986.
+- {{cite key="ref21" doi="10.1016/j.stemcr.2016.07.017" pmid="27569063" text="ref21"}}  (2016). Cairns D. M.; Chwalek K.; Moore Y. E.; Kelley M. R.; Abbott R. D.; Moss S.; Kaplan D. L.
+Expandable and Rapidly
+Differentiating
+Human Induced Neural Stem Cell Lines for Multiple Tissue Engineering
+Applications. Stem Cell Rep.
+2016, 7, 557–7
+- {{cite key="ref22" doi="10.1002/jcp.1041370221" pmid="2903864" text="ref22"}}  (1988). Bannai S.; Ishii T.
+A novel function of glutamine in
+cell culture: utilization of glutamine
+for the uptake of cystine in human fibroblasts. J. Cell. Physiol.
+1988, 137, 360–6. 10.1002/jcp.1041370221.
+- {{cite key="ref23" doi="10.1007/s004410050695" pmid="8854895" text="ref23"}}  (1996). Moretto G.; Walker D. G.; Lanteri P.; Taioli F.; Zaffagnini S.; Xu R. Y.; Rizzuto N.
+Expression
+and regulation of glial-cell-line-derived
+neurotrophic factor (GDNF) mRNA in human astrocytes in vitro. Cell Tissue Res.
+1996, 286, 257–262. 10.
+- {{cite key="ref24" doi="10.1038/s41467-017-01488-2" pmid="29339718" text="ref24"}}  (2018). Parfejevs V.; Debbache J.; Shakhova O.; Schaefer S. M.; Glausch M.; Wegner M.; Suter U.; Riekstina U.; Werner S.; Sommer L.
+Injury-activated glial
+cells promote
+wound healing of the adult skin in mice. Nat.
+Commun.
+2018, 9, 236 10.1038/s414
+- {{cite key="ref25" doi="10.1016/j.stem.2016.06.002" pmid="27376984" text="ref25"}}  (2016). Johnston A. P.; Yuzwa S. A.; Carr M. J.; Mahmud N.; Storer M. A.; Krause M. P.; Jones K.; Paul S.; Kaplan D. R.; Miller F. D.
+Dedifferentiated
+Schwann Cell Precursors Secreting
+Paracrine Factors Are Required for Regeneration of the Mammalia
+- {{cite key="ref26" doi="10.2183/pjab.87.13" pmid="21321478" text="ref26"}}  (2011). Crump A.; Omura S.
+Ivermectin, ‘wonder drug’
+from Japan: the human use
+perspective. Proc. Jpn. Acad., Ser. B
+2011, 87, 13–28. 10.2183/pjab.87.13.
+- {{cite key="ref27" pmid="2447480" text="ref27"}}  (1987). Sigel E.; Baur R.
+Effect of avermectin B1a on chick neuronal gamma-aminobutyrate receptor
+channels expressed
+in Xenopus oocytes. Mol. Pharmacol.
+1987, 32, 749–752.
+- {{cite key="ref28" doi="10.1016/S0014-2999(00)00164-3" pmid="10771281" text="ref28"}}  (2000). Adelsberger H.; Lepier A.; Dudel J.
+Activation
+of rat recombinant alpha(1)beta(2)gamma(2S) GABA(A) receptor by the
+insecticide ivermectin. Eur. J. Pharmacol.
+2000, 394, 163–70. 10.1016/S0014-2999(00)00164-3.
+- {{cite key="ref29" doi="10.3389/fnmol.2015.00055" pmid="26441518" text="ref29"}}  (2015). Estrada-Mondragon A.; Lynch J. W.
+Functional characterization
+of ivermectin binding sites in alpha1beta2gamma2L GABA(A) receptors. Front. Mol. Neurosci.
+2015, 8, 55. 10.3389/fnmol.2015.00055.
+- {{cite key="ref30" doi="10.1124/mol.53.2.283" pmid="9463487" text="ref30"}}  (1998). Krause R. M.; Buisson B.; Bertrand S.; Corringer P. J.; Galzi J. L.; Changeux J. P.; Bertrand D.
+Ivermectin: a positive
+allosteric effector of the alpha7 neuronal nicotinic acetylcholine
+receptor. Mol. Pharmacol.
+1998, 53, 283–94. 10.1124/m
+- {{cite key="ref31" doi="10.1111/j.1476-5381.2012.01987.x" pmid="22506590" text="ref31"}}  (2012). Nörenberg W.; Sobottka H.; Hempel C.; Plotz T.; Fischer W.; Schmalzing G.; Schaefer M.
+Positive allosteric modulation by
+ivermectin of human but not murine P2X7 receptors. Br. J. Pharmacol.
+2012, 167, 48–66. 10.1111/j.1476-5381.2012.01987.x
+- {{cite key="ref32" doi="10.2174/1874372200802010051" text="ref32"}}  (2008). Booken D.; Henrich-Kellner C.; Klein D.; Goerdt S.; Kurzen H.
+Glycine Receptors
+are Present in Human Epidermis. Open Dermatol.
+J.
+2008, 2, 51–56. 10.2174/1874372200802010051.
+- {{cite key="ref33" doi="10.1016/j.bbagen.2006.09.017" pmid="17113713" text="ref33"}}  (2007). Ito K.; Tanaka K.; Nishibe Y.; Hasegawa J.; Ueno H.
+GABA-synthesizing
+enzyme, GAD67, from dermal fibroblasts: evidence for a new skin function. Biochim. Biophys. Acta
+2007, 1770, 291–6. 10.1016/j.bbagen.2006.09.017.
+- {{cite key="ref34" doi="10.1242/jcs.112.3.297" pmid="9885283" text="ref34"}}  (1999). Solini A.; Chiozzi P.; Morelli A.; Fellin R.; Di Virgilio F.
+Human primary
+fibroblasts in vitro express a purinergic P2X7 receptor coupled to
+ion fluxes, microvesicle formation and IL-6 release. J. Cell Sci.
+1999, 112, 297–305.
+- {{cite key="ref35" doi="10.1097/01.LAB.0000053917.46614.12" pmid="12594236" text="ref35"}}  (2003). Arredondo J.; Hall L. L.; Ndoye A.; Nguyen V. T.; Chernyavsky A. I.; Bercovich D.; Orr-Urtreger A.; Beaudet A. L.; Grando S. A.
+Central
+role of fibroblast alpha3 nicotinic acetylcholine receptor in mediating
+cutaneous effects of nicotine. L
+- {{cite key="ref36" doi="10.1016/j.ajpath.2011.09.001" pmid="21964189" text="ref36"}}  (2011). Werner S.
+A novel enhancer
+of the wound healing process: the fibroblast growth factor-binding
+protein. Am. J. Pathol.
+2011, 179, 2144–2147. 10.1016/j.ajpath.2011.09.001.
+- {{cite key="ref37" doi="10.1111/j.1524-475X.2007.00266.x" pmid="17650103" text="ref37"}}  (2007). Davis T. A.; Amare M.; Naik S.; Kovalchuk A. L.; Tadaki D.
+Differential cutaneous wound healing in thermally injured
+MRL/MPJ mice. Wound Repair Regener.
+2007, 15, 577–88. 10.1111/j.1524-475X.2007.00266.x.
+- {{cite key="ref38" doi="10.1038/ncpendmet0142" pmid="16932298" text="ref38"}}  (2006). Vinik A.; Ullal J.; Parson H. K.; Casellini C. M.
+Diabetic
+neuropathies: clinical manifestations and current treatment options. Nat. Clin. Pract. Endocrinol. Metab.
+2006, 2, 269–81. 10.1038/ncpendmet0142.
+- {{cite key="ref39" doi="10.1126/science.290.5489.124" pmid="11021795" text="ref39"}}  (2000). Boucher T. J.; Okuse K.; Bennett D. L.; Munson J. B.; Wood J. N.; McMahon S. B.
+Potent analgesic effects of GDNF in neuropathic pain
+states. Science
+2000, 290, 124–7. 10.1126/science.290.5489.124.
+- {{cite key="ref40" doi="10.1038/mt.2014.76" pmid="24769910" text="ref40"}}  (2014). Shvartsman D.; Storrie-White H.; Lee K.; Kearney C.; Brudno Y.; Ho N.; Cezar C.; McCann C.; Anderson E.; Koullias J.; Tapia J. C.; Vandenburgh H.; Lichtman J. W.; Mooney D. J.
+Sustained
+delivery of VEGF maintains innervation and promotes re
+- {{cite key="ref41" doi="10.1007/978-3-211-33081-4_16" pmid="17691299" text="ref41"}}  (2007). Patel N. K.; Gill S. S.
+GDNF delivery for
+Parkinson’s disease. Acta Neurochir.,
+Suppl.
+2007, 97, 135–54. 10.1007/978-3-211-33081-4_16.

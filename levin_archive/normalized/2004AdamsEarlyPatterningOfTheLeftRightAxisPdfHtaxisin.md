@@ -3,7 +3,7 @@ title: "Early Patterning of the Left/Right Axis"
 year: "2004"
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\2004AdamsEarlyPatterningOfTheLeftRightAxisIn.pdf"
+source_path: "levin_archive/papers/2004AdamsEarlyPatterningOfTheLeftRightAxisIn.pdf"
 pages: 16
 content_suspect: false
 quality: "ok"

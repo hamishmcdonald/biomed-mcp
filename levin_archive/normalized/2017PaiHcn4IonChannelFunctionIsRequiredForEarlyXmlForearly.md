@@ -3,7 +3,7 @@ title: "HCN4 ion channel function is required for early events that regulate ana
 year: "2017"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2017PaiHcn4IonChannelFunctionIsRequiredForEarly.xml"
+source_path: "levin_archive/papers/2017PaiHcn4IonChannelFunctionIsRequiredForEarly.xml"
 quality: "ok"
 quality_reasons: ""
 ---

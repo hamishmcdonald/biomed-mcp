@@ -3,7 +3,7 @@ title: "A Unified Model for Left-Right Asymmetry? Comparison and Synthesis of Mo
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013VandenbergAUnifiedModelForLeftRightAsymmetryComparison.md"
+source_path: "levin_archive/papers/2013VandenbergAUnifiedModelForLeftRightAsymmetryComparison.md"
 quality: "ok"
 quality_reasons: ""
 ---

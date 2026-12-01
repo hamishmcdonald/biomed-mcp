@@ -1,0 +1,1098 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>ACS Applied Materials &amp; Interfaces</journal-title><abbrev-journal-title>ACS Appl Mater Interfaces</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11827599</article-id><article-id pub-id-type="pmcaid">11827599</article-id><article-id pub-id-type="pmcaiid">11827599</article-id><article-id pub-id-type="pmid">39880384</article-id><article-id pub-id-type="doi">10.1021/acsami.4c12387</article-id><title-group><article-title>Wireless
+Stimulation of Barium Titanate@PEDOT Nanoparticles
+Toward Bioelectrical Modulation in Cancer</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Jones</surname><given-names initials="CF">Catarina
+Franco</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Carvalho</surname><given-names initials="MS">Marta S</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Jain</surname><given-names initials="A">Akhil</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Rodriguez-Lejarraga</surname><given-names initials="P">Paula</given-names></name><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Pires</surname><given-names initials="F">Filipa</given-names></name><xref ref-type="aff" rid="aff5">⊥</xref></contrib><contrib><name name-style="western"><surname>Morgado</surname><given-names initials="J">Jorge</given-names></name><xref ref-type="aff" rid="aff5">⊥</xref></contrib><contrib><name name-style="western"><surname>Lanceros-Mendez</surname><given-names initials="S">Senentxu</given-names></name><xref ref-type="aff" rid="aff4">∥</xref><xref ref-type="aff" rid="aff6">#</xref><xref ref-type="aff" rid="aff7">∇</xref></contrib><contrib><name name-style="western"><surname>Ferreira</surname><given-names initials="FC">Frederico Castelo</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Esteves</surname><given-names initials="T">Teresa</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Sanjuan-Alberte</surname><given-names initials="P">Paola</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff2">‡</xref><xref rid="cor3" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Department
+of Bioengineering and iBB - Institute of Bioengineering and Biosciences,
+Instituto Superior Técnico, Universidade
+de Lisboa, Av. Rovisco Pais, Lisbon 1049-001, Portugal</aff><aff id="aff2"><label>‡</label>Associate
+Laboratory i4HB−Institute for Health and Bioeconomy, Instituto
+Superior Técnico, Universidade de
+Lisboa, Av. Rovisco Pais, Lisbon 1049-001, Portugal</aff><aff id="aff3"><label>§</label>Division
+of Pharmacy and Optometry, Faculty of Biology, Medicine and Health, University of Manchester, Oxford Road, Manchester M13 9PT, U.K.</aff><aff id="aff4"><label>∥</label>Basque
+Center for Materials, Applications and Nanostructures, UPV/EHU Science
+Park, BCMaterials, Leioa 48940, Spain</aff><aff id="aff5"><label>⊥</label>Department
+of Bioengineering and Instituto de Telecomunicações
+(IT), Instituto Superior Técnico, Universidade de Lisboa, Lisboa 1049-001, Portugal</aff><aff id="aff6"><label>#</label>Centre
+of
+Physics Universities of Minho and Porto (CFUM-UP), University of Minho and Laboratory of Physics for Materials and Emergent
+Technologies, LapMET, Campus de Gualtar, Braga 4710-057, Portugal</aff><aff id="aff7"><label>∇</label>Ikerbasque,
+Basque Foundation for Science, Bilbao 48009, Spain</aff><author-notes><fn id="cor1"><label>*</label><p>E-mail: <email>frederico.ferreira@tecnico.ulisboa.pt</email>.</p></fn><fn id="cor2"><label>*</label><p>E-mail: <email>teresa.esteves@tecnico.ulisboa.pt</email>.</p></fn><fn id="cor3"><label>*</label><p>E-mail: <email>paola.alberte@tecnico.ulisboa.pt</email>.</p></fn></author-notes><pub-date><day>29</day><month>1</month><year>2025</year></pub-date><volume>17</volume><issue>6</issue><fpage>8836</fpage><page-range>8836–8848</page-range><pub-history><event event-type="pmc-release"><date><day>29</day><month>1</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="am4c12387.pdf" content-type="pmc-pdf"><?cloudpmc-path 4d9f/11827599/72654f2631cd/am4c12387.pdf?><?cloudpmc-bucket app?><?size 8398576?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="am4c12387_0006.jpg"><?cloudpmc-path blobs/4d9f/11827599/8668b57835e4/am4c12387_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 466?><?original-width 996?><?scaled-height 311?><?scaled-width 664?></graphic><p>Cancer cells possess
+distinct bioelectrical properties, yet therapies
+leveraging these characteristics remain underexplored. Herein, we
+introduce an innovative nanobioelectronic system combining a piezoelectric
+barium titanate nanoparticle core with a conducting poly(3,4-ethylenedioxythiophene)
+shell (BTO@PEDOT NPs), designed to modulate cancer cell bioelectricity
+through noninvasive, wireless stimulation. Our hypothesis is that
+acting as nanoantennas, BTO@PEDOT NPs convert mechanical inputs provided
+by ultrasound (US) into electrical signals, capable of interfering
+with the bioelectronic circuitry of two human breast cancer cell lines,
+MCF-7 and MDA-MB-231. Upon US stimulation, the viability of MCF-7
+and MDA-MB-231 cells treated with 200 μg mL<sup>–1</sup> BTO@PEDOT NPs and US reduced significantly to 31% and 24%, respectively,
+while healthy human mammary fibroblasts (HMF) were unaffected by the
+treatment. Subsequent assays shed light on how this approach could
+interact with cell’s bioelectrical mechanisms, namely, by increasing
+intracellular reactive oxygen species (ROS) and calcium concentrations.
+Furthermore, this system was able to polarize cancer cell membranes,
+halting their cell cycle and potentially harnessing their tumorigenic
+characteristics. These findings underscore the crucial role of bioelectricity
+in cancer progression and highlight the potential of nanobioelectronic
+systems as an emerging and promising strategy for cancer intervention.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> cancer bioelectricity, nanobioelectronics, multifunctional nanoparticles, wireless stimulation, breast cancer, ultrasound
+stimulation</p></sec></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2024 Jul 24; Accepted 2024 Nov 27; Revised 2024 Nov 26; Collection date 2025 Feb 12.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><label>1.</label><title>Introduction</title><p>Bioelectrical properties
+of cancer cells have emerged as a promising
+target for novel therapeutic strategies.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref2" ref-type="bibr">2</xref></sup> Cancer cells
+exhibit an aberrant bioelectrical behavior with a key role in its
+pathophysiology, characterized by a more depolarized membrane linked
+to their growth and proliferation.<sup><xref rid="ref3" ref-type="bibr">3</xref>−<xref rid="ref5" ref-type="bibr">5</xref></sup> This has been associated
+with the overexpression of ionic channels<sup><xref rid="ref2" ref-type="bibr">2</xref></sup> including calcium,<sup><xref rid="ref6" ref-type="bibr">6</xref></sup> sodium,<sup><xref rid="ref7" ref-type="bibr">7</xref></sup> potassium,<sup><xref rid="ref8" ref-type="bibr">8</xref></sup> chloride,<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> and piezo channels;<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> and dysregulation of faradaic currents that stem from a heightened
+metabolic activity.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref11" ref-type="bibr">11</xref>,<xref rid="ref12" ref-type="bibr">12</xref></sup> As a result, it has been shown that in breast cancer biopsy samples,
+the resting membrane potential is approximately −13 mV, markedly
+depolarized in comparison to the approximately −60 mV observed
+in he breast cells.<sup><xref rid="ref13" ref-type="bibr">13</xref></sup></p><p>By modulating
+the bioelectrical state of cancer cells using bioelectronics,
+it is possible to regulate their growth and proliferation.<sup><xref rid="ref14" ref-type="bibr">14</xref></sup> For instance, Tumor Treating Fields (TTFs) use
+high-frequency alternating currents to disrupt cell division.<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> This technology is used for the treatment of
+glioblastoma type IV, a very lethal brain cancer, and has been shown
+to increase life expectancy in conjunction with conventional therapies.<sup><xref rid="ref16" ref-type="bibr">16</xref></sup> However, its use presents limitations and side
+effects and is not yet translatable to other tumors.<sup><xref rid="ref16" ref-type="bibr">16</xref>,<xref rid="ref17" ref-type="bibr">17</xref></sup> Wireless nanobioelectronics, instead, present greater spatial resolution
+without requiring physical connection to power supplies.<sup><xref rid="ref2" ref-type="bibr">2</xref></sup> Therefore, they have the potential to target
+cancer bioelectricity in a noninvasive manner. This nanoscale precision
+allows for more direct interaction with cellular processes.<sup><xref rid="ref2" ref-type="bibr">2</xref>,<xref rid="ref18" ref-type="bibr">18</xref></sup> However, the development of such systems is in its infancy.</p><p>Building upon such innovations, our research introduces a novel
+wireless nanobioelectronic system based on piezoelectric barium titanate
+nanoparticles (BTO) as a building block. BTO has already demonstrated
+its potential to be remotely activated under external ultrasounds
+(US)<sup><xref rid="ref19" ref-type="bibr">19</xref></sup> and its antitumorigenic capabilities
+have shown promising results across various cancer models.<sup><xref rid="ref20" ref-type="bibr">20</xref>−<xref rid="ref24" ref-type="bibr">24</xref></sup> Additionally, nanoparticles (NPs) have the advantage that they could
+bypass drug efflux mechanisms of cancer cells<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> due to their small size and surface modification capabilities, increasing
+their retention within cells, or even achieve controlled and sustained
+release of trapped anticancer agents.<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> The mechanism of cellular uptake of BTO, typically involves endocytosis.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> Studies have shown that naked BTO may display
+low cellular uptake efficiency<sup><xref rid="ref28" ref-type="bibr">28</xref></sup> and modifications
+such as coating with polymers can enhance this.<sup><xref rid="ref29" ref-type="bibr">29</xref></sup></p><p>Previously, Wang et al. designed NPs consisting of
+a BTO core surrounded
+by a poly(3,4-ethylenedioxythiophene) (PEDOT) shell (BTO@PEDOT NPs),
+with the aim to develop a material with a high dielectric constant
+and low dielectric loss for applications in miniaturized electronics.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> In fact, BTO@PEDOT NPs have immense potential
+in bioelectronics, due the high biocompatibility of these materials;<sup><xref rid="ref31" ref-type="bibr">31</xref>,<xref rid="ref32" ref-type="bibr">32</xref></sup> yet their biological applications have never been explored to harness
+their therapeutic potential.</p><p>In this work, we present a wireless
+nanobioelectronic system consisting
+of BTO@PEDOT NPs remotely activated by external US with the ability
+to disrupt cancer bioelectricity. US are widely employed in clinical
+settings, evolving from their traditional diagnostic applications
+to alternative therapies. In oncology, High-Intensity Focused Ultrasound
+(HIFU) is the most common US modality.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> HIFU delivers targeted thermal energy for tumor ablation and necrosis.
+In contrast, our approach utilizes Low-Intensity Pulsed Ultrasound
+(LIPUS), which operates at much lower intensities and is primarily
+applied in the tissue regeneration, drug delivery, and fracture healing
+fields, with less direct application in cancer therapy.<sup><xref rid="ref34" ref-type="bibr">34</xref>−<xref rid="ref36" ref-type="bibr">36</xref></sup> Herein, we repurpose the US not as a direct therapeutic agent—given
+that the frequency and intensity utilized are lower than those typically
+employed in therapeutic applications—but as a noninvasive approach
+to activate our NP system. Furthermore, unlike sonodynamic therapy
+(SDT), which relies on sonosensitizers to generate reactive oxygen
+species (ROS) upon US activation, our approach leverages the intrinsic
+piezoelectric properties of BTO@PEDOT NPs to interfere directly with
+cancer cell bioelectricity.</p><p>To achieve this, core–shell
+BTO@PEDOT NPs were initially
+synthesized. The choice of PEDOT as shell material is critical<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> for enhancing the overall efficacy of the BTO,<sup><xref rid="ref38" ref-type="bibr">38</xref></sup> as it provides excellent chemical and electrochemical
+stability<sup><xref rid="ref39" ref-type="bibr">39</xref></sup> and biocompatibility,<sup><xref rid="ref40" ref-type="bibr">40</xref></sup> and it amplifies the electrical response of
+the BTO@PEDOT NPs under US stimulation by homogenizing the electrical
+potential developed by the piezoelectric core under US.<sup><xref rid="ref41" ref-type="bibr">41</xref>,<xref rid="ref42" ref-type="bibr">42</xref></sup> Next, the anticancer potential of the BTO@PEDOT NPs under US was
+evaluated on two breast cancer cell models, MCF-7 and MDA-MB-231,
+and a healthy model, primary human mammary fibroblasts (HMF). Finally,
+the mechanisms underlying the cell responses, including ROS production,
+caspase-3 activity, membrane polarization, intracellular calcium concentrations
+and cell cycle dynamics were evaluated to establish links with cancer
+bioelectricity, confirming the disruption of the bioelectrical signals
+of cancer cells induced by the US-stimulated BTO@PEDOT NPs.</p></sec><sec id="sec2" disp-level="1"><label>2.</label><title>Materials and Methods</title><sec id="sec2.1" disp-level="2"><label>2.1.</label><title>Materials</title><p>BaTiO<sub>3</sub> nanoparticles
+(BTO, 99.9%, Tetragonal), with an average diameter of 200 and 500
+nm were supplied by US Research Nanomaterials, Inc., USA. α-bromoisobutyryl
+bromide (BiBB), aminopropyl trimethoxysilane (γ-APS), 2,2′-bipyridine,
+sodium 4-styrenesulfonate (SS), <italic>N</italic>-hydroxysuccinimid,
+copper(I) bromide, 3,4-ethylenedioxythiophene (EDOT), iron(III) chloride
+(FeCl<sub>3</sub>),hydrogen peroxide (35% H<sub>2</sub>O<sub>2</sub>), WST-8 cell counting kit and the Fluo-4, AM, cell permeant were
+purchased from Sigma-Aldrich. Fetal bovine serum (FBS), <sc>l</sc>-glutamine, penicillin-streptomycin solution (5.000 U mL<sup>–1</sup>), Roswell Park Memorial Institute (RPMI) 1640 Medium, Dulbecco’s
+Modified Eagle Medium/Nutrient Mixture F-12 (DMEM F-12), LIVE/DEAD
+Viability/Cytotoxicity Kit, CellsDirect One-Step qRT-PCR Kit, High-Capacity
+cDNA Reverse Transcription kit and DiBAC<sub>4</sub>(3) (bis(1,3-dibutylbarbituric
+acid)trimethine oxonol) were purchased from ThermoFisher.</p><p>DCFDA/H2DCFDA—Cellular
+ROS Assay Kit (ab113851), Cell Cycle Analysis Kit (ab287852) and Caspase-3
+Assay Kit (Colorimetric) (ab39401) were purchased from Abcam. RNeasy
+Mini Kit was purchased from QIAGEN. MCF-7 cells were obtained from
+the Stem Cell Engineering and Regenerative Medicine Research Group
+(SCERG) cell bank of the Instituto Superior Técnico (Lisbon).
+MDA-MB-231 cells were purchased from ATCC and primary human mammary
+fibroblasts (HMF) were purchased from Innoprot (Spain, ref # <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/protein/P10893" ext-link-type="uri">P10893</ext-link>).</p></sec><sec id="sec2.2" disp-level="2"><label>2.2.</label><title>BTO@PEDOT NPs Synthesis</title><p>The synthesis
+of the nanobioelectronic system consisting of a BTO core surrounded
+by a PEDOT shell (BTO@PEDOT NPs) was adapted from a previously described
+protocol<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> consisting of four main steps:
+hydroxylation of BTO (BTO–OH), bromination (BTO-Br), surface-initiated
+atom transfer radical polymerization (SI-ATRP) of polystyrenesulfonate
+(PSS, BTO-PSS), and finally the chemical oxidative polymerization
+of EDOT (BTO@PEDOT NPs).</p><p>Briefly, a solution of 0.179 g mL<sup>–1</sup> of either 200 or 500 nm BTO in H<sub>2</sub>O<sub>2</sub> was prepared in a round-bottom flask. The mixture was sonicated
+for 30 min and refluxed at 105 °C overnight. The particles were
+recovered through centrifugation at 10000 rpm for 8 min and washed
+three times with deionized water. BTO–OH NPs were dried under
+vacuum at 80 °C overnight. A suspension of 0.179 g mL<sup>–1</sup> of BTO–OH NPs in toluene was subsequently prepared in a round-bottom
+flask. The mixture was sonicated for 30 min and 7.9% (v/v) of γ-APS
+was added. The mixture was heated to 80 °C for 24 h under N<sub>2</sub> atmosphere. The particles were recovered through centrifugation
+at 10000 rpm for 8 min and washed three times with toluene and dried
+under vacuum at 80 °C overnight. A suspension of the previous
+BTO–OH NPs in CH<sub>2</sub>Cl<sub>2</sub> (0.2 g mL<sup>–1</sup>) dichloromethane was prepared and sonicated for 1 h, and 1.45% (v/v)
+of triethylamine (Et<sub>3</sub>N) was added to the previous suspension
+at 0 °C. In parallel, a 10.08% (v/v) of BiBB in CH<sub>2</sub>Cl<sub>2</sub> was prepared. This mixture was then added dropwise
+to the previous dispersion at 0 °C and stirred at 0 °C for
+3 h and then at room temperature for the following 20 h. The BTO-Br
+NPs were recovered through centrifugation at 10000 rpm for 8 min and
+washed three times with CH<sub>2</sub>Cl<sub>2</sub> and dried under
+vacuum at 80 °C overnight. A 0.045 mg mL<sup>–1</sup> dispersion
+of BTO-Br NPs was prepared in a solvent mixture of water:methanol
+(3:1, v/v), under sonication for 30 min in a Schlenk. Several ratios
+of SS to BTO-Br NPs were added to the mixture, as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Table S1</ext-link>, as well as 6.16 mg mL<sup>–1</sup> of 2,2′-bipyridine. The mixture was degassed with a nitrogen
+purge for 30 min with continuous stirring, followed by the addition
+of 2.88 mg mL<sup>–1</sup> of CuBr under N<sub>2</sub> atmosphere.
+The reactant mixture was degassed by three freeze-thaw cycles, backfilled
+with nitrogen and stirred at 25 °C overnight. The BTO-PSS NPs
+were recovered through centrifugation at 10000 rpm for 8 min and washed
+three times with deionized water and dried under vacuum at 80 °C
+for 3 days. A dispersion of 0.04 g mL<sup>–1</sup> of BTO-PSS
+NPs in deionized water was prepared in an ultrasonic bath for 30
+min. According to the ratio studied (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Table S1</ext-link>), different amounts of EDOT and FeCl<sub>3</sub> were added to the
+previous mixture. The feeding ratio of EDOT: SS was always kept at
+2:1. The mixture was stirred for 41 h at room temperature. Following
+this, acetone was added to the mixture in a 3:1 ratio. The BTO@PEDOT
+NPs were collected by filtration with a Buchner funnel and the mixture
+was washed with ethanol:water (1:2, v/v) until the filtrate was transparent.
+The final product was washed with deionized water. The dry filter
+cake was dried under vacuum at room temperature for 24 h. A black
+powder of BTO@PEDOT NPs was obtained after manual grinding.</p></sec><sec id="sec2.3" disp-level="2"><label>2.3.</label><title>BTO@PEDOT NPs Characterization</title><p>The
+BTO@PEDOT NPs were analyzed through dynamic light scattering (DLS,
+Nano ZS90, Malvern Instruments, Worcester, UK) at 25 °C in Milli-Q
+water using a He–Ne laser of 633 nm and a detector angle of
+173°. Each sample was prepared at a concentration of 1 mg mL<sup>–1</sup> in miliQ water and sonicated prior to the analysis.</p><p>The morphology of the BTO@PEDOT NPs was analyzed by transmission
+electron microscopy (TEM). Samples at 1 mg mL<sup>–1</sup> were
+sonicated for 15 min for dispersion in water, and 10 μL were
+placed on a carbon film coated 200 mesh copper grid (EM resolution)
+for 1 h, followed by placing another 5 μL of sample after 30
+min. The measurements were performed in a JEOL 2100+ TEM equipped
+with an Oxford Instruments X-MaxN 80 TLE EDS detector for elemental
+analysis, operating at 200 kV accelerating voltage. JEOL 2100+ TEM
+is also equipped with bright field STEM detector and a HADDF (high-angle
+annular dark-field scanning-TEM) detector.</p><p>Additionally, BTO@PEDOT
+NPs were analyzed by ATR–FTIR using
+a Spectrum Two FT-IR Spectrometer (PerkinElmer, Waltham, MA, USA),
+equipped with a Pike Technologies MIRacle ATR accessory (Fitchburg,
+WI, USA). Transmittance spectra were obtained from 400 to 4000 cm<sup>–1</sup> (resolution of 4 cm<sup>–1</sup> accumulation
+of 8 scans) at room temperature and an automatic baseline correction
+treatment was applied using the acquisition software.</p></sec><sec id="sec2.4" disp-level="2"><label>2.4.</label><title>Piezoresponse Force Microscopy</title><p>200
+and 500 nm BTO and BTO@PEDOT NPs underwent dispersion in water utilizing
+an ultrasonic bath. Subsequently, a droplet of this dispersion was
+deposited onto an Indium–Tin Oxide (ITO) coated glass substrate.
+Piezoresponse Force Microscopy (PFM) measurements were conducted on
+a NX10 Atomic Force Microscope (Park System), equipped with a silicon
+tip ElectriMulti 75 (Budgetsensors). The topographical images were
+obtained in noncontact mode and the piezoresponse signal was obtained
+by applying a DC voltage ranging from −10 to 10 V in the off-field
+mode. Hysteresis loops were captured in the off-field mode, and a
+total of at least 6 cycles were used to obtain the results.</p></sec><sec id="sec2.5" disp-level="2"><label>2.5.</label><title>Electrochemical Characterization</title><p>For cyclic voltammetry
+assays, 5 mg mL<sup>–1</sup> dispersion
+of BTO and BTO@PEDOT NPs were placed on top of a C11L screen-printed
+electrode (Metrohm DropSens), which was submerged in a deaerated 0.05%
+Tween 20 (Sigma-Aldrich) solution prepared in phosphate buffered saline
+(PBS, Sigma-Aldrich). The setup was combined with a Bipotentiostat
+μStat 300 (Metrohm DropSens). The assay was performed with a
+potential range of −0.8 to 1 V and a sensitivity of 1 ×
+10<sup>–4</sup> A V<sup>–1</sup>, with scan rates of
+0.01; 0.02; 0.04; 0.08; 0.1; 0.2 and 0.3 V s<sup>–1</sup>.</p><p>The electrical conductivity of the BTO@PEDOT NPs was measured by
+the four-contact probe method for at least three independent samples
+(<italic>n</italic> = 3). Initially, a suspension of BTO@PEDOT NPs
+was deposited on glass substrates by drop casting. Then, four gold
+stripes were thermally evaporated (Edwards Coating System E 306A,
+Irvine, CA, USA) on top of each sample. The next step involved estimating
+the sheet resistance (ΔV/I) of each sample by applying different
+electrical currents across the outer contacts using a Keithley 2400
+source measure unit (Cleveland, OH, USA) and measuring the voltage
+drop between the inner contacts using an Agilent 34401A multimeter
+(Agilent Technologies, Santa Clara, CA, USA). A Veeco Dektak 8 Profilometer
+(Bruker, Billerica, Mass, USA) was used to measure the thickness of
+the samples.</p></sec><sec id="sec2.6" disp-level="2"><label>2.6.</label><title>Cell Culture</title><p>MDA-MB-231
+and MCF-7
+cells were cultured in RPMI Medium 1640 supplemented with 10% FBS,
+1% Glutamine and 1% Penicillin/Streptomycin. HMF cells were cultured
+in DMEM F-12, supplemented with 10% FBS and 1% PenStrep. All cell
+lines were cultured at 37 °C in a humidified atmosphere with
+5% CO<sub>2</sub>. Cell media was changed twice/thrice weekly. Cells
+were passaged when reaching 80% confluency.</p></sec><sec id="sec2.7" disp-level="2"><label>2.7.</label><title>Evaluation
+of BTO@PEDOT NPs Cytotoxicity</title><p>The evaluation of the BTO@PEDOT
+NPs cytotoxicity was performed
+using a water-soluble tetrazolium salt (WST-8) assay. The three different
+cell lines (MCF-7, MDA-MB-231 and HMF) were incubated at a concentration
+of 10<sup>4</sup> cells/well in 96-well plates 24 h prior the experiment.
+After this, 200 and 500 nm BTO@PEDOT NPs at concentrations of 10,
+25, 50, 100, 150, and 200 μg mL<sup>–1</sup> were added
+to the culture media and incubated for further 24 h. Subsequently,
+media was replaced with 10% WST-8 in complete media and incubated
+for an hour before reading the absorbance at 450 nm in a microplate
+reader (Infinite 200 PRO, Tecan). Cells cultured in complete media
+were used as negative controls and assumed as 100% viability.</p></sec><sec id="sec2.8" disp-level="2"><label>2.8.</label><title>Determination of the Parameters of US Stimulation</title><p>HMF
+were cultured at a concentration of 5 × 10<sup>5</sup> cells/well
+in a 6-well plate 24 h prior the stimulation. Different
+regimes were evaluated at intensities of 0.1 W cm<sup>–2</sup>, 0.2 W cm<sup>–2</sup>, 0.3 W cm<sup>–2</sup>, 0.4
+W cm<sup>–2</sup> and 0.5 W cm<sup>–2</sup> for a duration
+of 2 min 30 s and 5 min at a fixed frequency of 1 MHz using a Sonidel
+SP100 Sonoporator (Sonidel, Ireland). Each condition was evaluated
+in triplicate (<italic>N</italic> = 3).</p></sec><sec id="sec2.9" disp-level="2"><label>2.9.</label><title>Live/Dead
+Assays</title><p>Live/dead assays
+were performed to assess cell viability in the presence and absence
+of US stimulation and BTO@PEDOT NPs. For this, after stimulation,
+and/or incubation with the BTO@PEDOT NPs, cells were carefully washed
+with PBS and incubated for 30 min in 1 μM acetoxymethyl (AM)
+calcein solution in PBS to stain viable cells (green) and dead cells
+(red) were stained with 5 μM ethidium homodimer-I in PBS. Fluorescence
+images were obtained with a Leica DMI3000B fluorescence microscope
+(Leica Microsystems). Two representative images were obtained for
+each condition in triplicate (<italic>N</italic> = 3, <italic>n</italic> = 2). Those were used to quantify live and dead cells using ImageJ
+software (ImageJ 1.51f, National Institutes of Health, Bethesda, MD,
+USA).</p></sec><sec id="sec2.10" disp-level="2"><label>2.10.</label><title>Reactive Oxygen Species Cytotoxicity Assay</title><p>A reactive oxygen species (ROS) detection kit based on fluorescence
+detection was used to identify the intracellular ROS levels in the
+presence/absence of US stimulation (0.4 W cm<sup>–2</sup> for
+2 min 30 s) and BTO@PEDOT NPs at a concentration of 200 μg mL<sup>–1</sup>. Cells were cultured at a concentration of 5 ×
+10<sup>5</sup> cells/well in a 6-well plate 24 h prior the stimulation.
+Cells cultured in media in the absence of stimulation were used as
+negative controls whereas the positive control consisted of cells
+incubated with <italic>tert</italic>-butyl hydroperoxide (TBHP). The
+assay was performed according to the instructions of the manufacturer.
+The US stimulation was performed in the dark and the pictures were
+taken in a fluorescence microscope. Image analysis was conducted using
+ImageJ software, which quantified fluorescence intensity. This analysis
+was systematically performed at four distinct sites within each image
+to ensure representative sampling and accuracy in the assessment of
+fluorescence levels.</p></sec><sec id="sec2.11" disp-level="2"><label>2.11.</label><title>Caspase-3 Assay</title><p>After the adhesion
+of 1 × 10<sup>6</sup> cells in 6-well plates for 24 h, MDA-MB-231
+and HMF cells were cultured with 200 μg mL<sup>–1</sup> BTO NPs and BTO@PEDOT NPs for 24 h, subjected to the US stimulation
+(0.4 W cm<sup>–2</sup> for 2 min 30 s) and collected in tubes
+by centrifugation (1250 rpm, 5 min). 50 μL of lysis buffer was
+added to the cell pellet and the mixture was incubated in ice for
+10 min. The tubes were again centrifuged at 10000 rpm for 1 min and
+each supernatant was transferred to a 96-well plate. Blanks (lysis
+buffer only) and controls (only cells in duplicated) were used (<italic>N</italic> = 3, <italic>n</italic> = 2). To each well, 50 μL
+of 2× Reaction Buffer and 0.5 μL of DTT was added, as well
+as 5 μL of DEVD-pNA. The microplate was incubated for 90 min
+at 37 °C and the output was measured in a microplate reader (Infinite
+200 PRO, Tecan) at 400 nm. Caspase-3 assay relies on spectrophotometric
+detection of the chromophore p-nitroaniline (p-NA) after its cleavage.
+By comparing the absorbance of p-NA between an apoptotic sample and
+an untreated control, the fold increase in caspase-3 activity can
+be determined.</p></sec><sec id="sec2.12" disp-level="2"><label>2.12.</label><title>Membrane Potential Assay</title><p>(2–5)
+× 10<sup>5</sup> MCF-7, MDA-MB-231 and HMF cells were seeded
+in 6-well plates for 24 h. Then, cells were treated with 200 μg
+mL<sup>–1</sup> of BTO@PEDOT NPs. After further 24 h, the cells
+were submitted to the US treatment (0.4 W cm<sup>–2</sup>).
+To evaluate the membrane potential progression, 5 different US treatment
+durations were tested: no US, 30 s, 1 min 30 s, 2 min, and 2 min 30
+s. After the treatment, each well was loaded with DiBAC<sub>4</sub>(3) in a final concentration of 500 nM. The plates were incubated
+protected from light with aluminum foil for 2 h and then analyzed
+with fluorescence microscopy, followed by their quantification using
+ImageJ software (<italic>N</italic> = 4).</p></sec><sec id="sec2.13" disp-level="2"><label>2.13.</label><title>Intracellular
+Calcium Quantification Assay</title><p>5 × 10<sup>5</sup> MDA-MB-231
+and MCF-7 cells were seeded
+in 6-well plates for 24 h. Then, cells were treated with 200 μg
+mL<sup>–1</sup> of BTO@PEDOT NPs. After further 24 h, the cells
+were submitted to the US treatment (0.4 W cm<sup>–2</sup>).
+To evaluate the intracellular calcium progression during the treatment,
+6 different US treatment durations were tested: no US, 30 s, 1 min,
+1 min 30 s, 2 and 2 min 30 s. Fluo-4 AM loading solution consisted
+of 3 μM fluo-4 AM (reconstituted in DMSO) and 0.1% Pluronic
+F-127 in calcium-free PBS. To reconstitute fluo-4 AM, 44 μL
+of DMSO were added to one vial of fluo-4 AM (50 μg) and vortexed
+thoroughly. 9 μL of Pluronic F-127 were added to the reconstituted
+fluo-4 AM and vortexed thoroughly. Finally, 50 μL of the 860
+μM fluo-4 AM/Pluronic F 127 solution were added to 14.3 mL of
+calcium-free PBS. Cells were washed with 1 mL of PBS, followed by
+the loading of 1 mL of the previous loading solution. The cells were
+then incubated in the dark at room temperature for 60 min and washed
+with 1 mL of PBS. Before the stimulation, 2 mL of PBS were added to
+each well, to apply the US. The cells were then analyzed with fluorescence
+microscopy and the fluorescence was quantified using ImageJ software
+(<italic>N</italic> = 4).</p></sec><sec id="sec2.14" disp-level="2"><label>2.14.</label><title>Cell Cycle Assay</title><p>(2–5) ×
+10<sup>5</sup> MCF-7, MDA-MB-231 and HMF cells were seeded in 6-well
+plates for 24 h. 200 μg mL<sup>–1</sup> BTO@PEDOT NPs
+were added for further 24 h. Afterward, US stimulation was performed
+(0.4 W cm<sup>–2</sup> for 2 min 30 s). As control, cells were
+incubated in culture medium with 10% FBS without NPs. Cells were harvested
+and centrifuged at 400G for 5 min. The 1× Cell Cycle Assay Buffer
+and the Staining Solution were prepared according to the manufacturer’s
+instructions. The supernatant was removed, and the cells were washed
+in 2 mL ice cold 1× Cell Cycle Assay Buffer. Finally, cells were
+again centrifuged at 400 G for 5 min and the supernatant was removed.
+For the nucleic acid labeling, cells were first fixed by adding 2
+mL ice cold 70% ethanol to the cell pellet and left on ice for 30
+min. The cells were centrifuged at 400 G for 5 min and the supernatant
+was carefully removed. Cells were washed in 2 mL of 1× Cell Cycle
+Assay Buffer and centrifuged at 400 G for 5 min and the supernatant
+was carefully removed. Cells were resuspended completely with 500
+μL of Staining Solution and protected from light exposure. Finally,
+they were incubated at room temperature for 30 min. The samples were
+analyzed in a FACSCalibur flow cytometer (BD Biosciences, USA). During
+flow cytometry data analysis, the main cell population was selected
+in the FSC vs SSC plot. Within the main cell population, cell debris
+and cell aggregates were excluded by gating on single cells in a FL2-A
+vs FL2-W plot. Data was analyzed using FlowJo v10 software (FlowJo
+LLC, USA).</p></sec><sec id="sec2.15" disp-level="2"><label>2.15.</label><title>qRT-PCR</title><p>Total
+RNA was extracted
+using the RNeasy Mini Kit (QIAGEN) following the manufacturer’s
+instructions. Briefly, after the treatment with BTO@PEDOT NPs and
+US stimulation, MDA-MB-231, MCF-7 and HMF cells were mixed with RLT
+lysis buffer and vortexed. Afterward, total RNA was isolated according
+to the manufacturer’s protocol. Total RNA was quantified using
+a Nanodrop (NanoVue Plus, GE Healthcare). cDNA was synthesized from
+the purified RNA using a High-Capacity cDNA Reverse Transcription
+kit. Reaction mixtures (20 μL) were incubated in a thermal cycler
+(96-well <italic>T</italic>-100 Thermal Cycler, Biorad) for 5 min
+at 25 °C, 20 min at 46 °C and 1 min at 95 °C and then
+were maintained at 4 °C. The Quantitative Reverse Transcription-Polymerase
+Chain Reaction (qRT-PCR) was performed using NZYSpeedy qPCR Green
+Master Mix (2×), ROX plus (NZYTech) and StepOnePlus real-time
+PCR system (Applied Biosystems). Target genes included CACNA1H and
+CACNA1C. Primer sequences used in the qRT-PCR analysis are presented
+in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Table S2</ext-link>. All reactions were carried
+out at 95 °C for 10 min, followed by 40 cycles of 95 °C
+for 15 s and 60 °C for 1 min. All samples were analyzed in triplicates
+(<italic>N</italic> = 3, <italic>n</italic> = 3). Target gene expression
+was primarily normalized to the housekeeping gene glyceraldehyde 3-phosphate
+dehydrogenase (GAPDH) and then determined as a fold change relative
+to the baseline expression of the target gene measured in cells cultured
+in media in the absence of stimulation (control conditions).</p></sec><sec id="sec2.16" disp-level="2"><label>2.16.</label><title>Statistical Analysis</title><p>Data were expressed
+as mean ± standard deviation (SD). Statistical significance was
+performed by one-way or two-way ANOVA using GraphPad Prism v10.1.1.
+When <italic>p</italic> &lt; 0.05 data were considered statistically
+significant (*<italic>p</italic> &lt; 0.05, **<italic>p</italic> &lt;
+0.01, ***<italic>p</italic> &lt; 0.001 and ****<italic>p</italic> &lt;
+0.0001)</p></sec></sec><sec id="sec3" disp-level="1"><label>3.</label><title>Results and Discussion</title><sec id="sec3.1" disp-level="2"><label>3.1.</label><title>Characterization of BTO@PEDOT NPs</title><p>The synthesis of
+BTO@PEDOT NPs consisted of a four-step protocol<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a): (i) hydroxylation, (ii) silanization, (iii) surface initiated
+atomic transfer radical polymerization (SI-ATRP) and (iv) oxidative
+chemical polymerization to produce BTO@PEDOT NPs. Two modifications
+were introduced from the original synthesis: 1) we explored two different
+BTO sizes (200 and 500 nm), in contrast to the previous work<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> where only 200 nm BTO were used; and 2) different
+PSS:BTO ratios (1.5:1, 2.5:1 and 3.5:1) were assessed in the ATRP
+step. We hypothesized that higher BTO sizes could potentially amplify
+better the electrical output provided by the US as shown in other
+works<sup><xref rid="ref43" ref-type="bibr">43</xref></sup> as this effect has not been demonstrated
+in vitro. It is also important to note that the BTO@PEDOT NPs formulation
+was optimized iteratively, based on the outcomes of the cellular studies
+described in the following section. In subsequent experiments, the
+BTO@PEDOT NPs used correspond to the 500 nm BTO and 1.5:1 PSS:BTO
+ratio unless otherwise stated.</p><fig id="fig1" position="float"><?disp-level 3?><label>Figure 1</label><caption><p>Synthesis and characterization of BTO@PEDOT
+NPs. a) Schematic representation
+of the synthesis of the nanobioelectronic systems proposed in this
+work to obtain the BTO@PEDOT NPs.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> b)
+Hydrodynamic size and c) ζ-potential of the different intermediates
+of the synthesis of BTO@PEDOT NPs obtained by Dynamic-light scattering
+for the 200 and 500 nm BTO (<italic>n</italic> = 3). d) TEM images
+of the 500 nm BTO-PSS (orange) and BTO@PEDOT NPs (blue). e) Size distribution
+(<italic>n</italic> = 50) and f) elemental mapping of the 500 nm BTO@PEDOT
+NPs.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="am4c12387_0001.jpg"><?cloudpmc-path blobs/4d9f/11827599/28457d32d01f/am4c12387_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1521?><?original-width 996?><?scaled-height 1014?><?scaled-width 664?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="am4c12387_0001.gif"><?cloudpmc-path blobs/4d9f/11827599/7a40db0a4380/am4c12387_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The success of the BTO@PEDOT NPs
+synthesis was confirmed through
+several techniques, namely Fourier Transform infrared analysis (FTIR),
+Dynamic Light Scattering (DLS), Transmission Electron Microscopy (TEM)
+and Energy dispersive X-ray (EDX). DLS measurements were performed
+for the optimized PSS:BTO ratio on the 200 and 500 nm BTO. DLS showed
+that the BTO@PEDOT NP size increased while the zeta potential changed
+dynamically following each synthesis step, indicating that surface
+modifications were taking place. The initial hydrodynamic size corresponded
+to 478.7 and 682.2 nm, respectively, increasing after each chemical
+modification and reaching 1836.6 and 2925 nm (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b). Values of zeta potential (ζ) also
+changed with the functional group additions and polymer layer formations
+on the BTO from −17.7 mV and −11.7 mV in BTO–OH
+NPs, to 25.9 mV and 41.9 mV in BTO-Br NPs, to values of −37.5
+mV and −45.3 mV after PSS modification, and finally −23.4
+mV and −15.8 mV in the BTO@PEDOT NPs (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>c).</p><p>FTIR analysis of naked BTO revealed
+peaks at 1455 cm<sup>–1</sup>, 1634 and 3412 cm<sup>–1</sup> corresponding to the stretching
+vibration of −CO<sub>3</sub><sup>2–</sup>, associated
+with barium carbonate, precursor in BTO synthesis, and stretching
+in Ti–O (normal and bending mode), Ti–OH and Ba–OH
+bonds in BTO, as reported in previous works<sup><xref rid="ref44" ref-type="bibr">44</xref>−<xref rid="ref46" ref-type="bibr">46</xref></sup> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S1</ext-link>). A peak associated with the hydroxylation
+step (BTO–OH) was also observed at 1638 cm<sup>–1</sup>, corresponding to the bending mode of H–O–H.<sup><xref rid="ref46" ref-type="bibr">46</xref></sup> Regarding the BTO-Br, absorption peaks at 1133
+cm<sup>–1</sup> (Si–O-particle) and 1034 cm<sup>–1</sup> (Si–O–Si) were observed, suggesting that silane was
+successfully attached to the surface of BTO. A broad peak between
+2851 and 2090 cm<sup>–1</sup> that might be attributed to the
+N–H stretching, present between the Si and the α-bromoisobutyryl
+bromide group, could also be observed.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> Peaks at 1298 and 1194 cm<sup>–1</sup> corresponding to the
+S=O stretching vibrations from sulfonic acid groups, indicate
+the presence of PSS. The two peaks between 1000 and 1100 cm<sup>–1</sup> can be attributed to aromatic C–H in-plane bending and C–S
+stretching vibrations, which are also characteristic of PSS.<sup><xref rid="ref47" ref-type="bibr">47</xref>,<xref rid="ref48" ref-type="bibr">48</xref></sup> The peak at 1526 cm<sup>–1</sup> is usually associated with
+C=C stretching vibrations from the thiophene ring in PEDOT
+and the peaks at 834 cm<sup>–1</sup>, 920 and 978 cm<sup>–1</sup> are characteristic of the C–S stretching vibrations in PEDOT,
+which confirms the successful grafting of the PEDOT shell.</p><p>Further
+characterization of the BTO-PSS and BTO@PEDOT NPs was performed
+by TEM and EDX. Morphological differences after PSS grafting and PEDOT
+polymerization are presented in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>d. On the top images, a light outer layer grafted to
+the core can be observed and attributed to the grafted PSS shell layer.
+A higher magnification image of this layer is presented in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S2</ext-link>, with an approximate thickness of 50
+nm. After the polymerization of the PEDOT, a cloud-like structure
+is observed on the bottom images around the core. The size distribution
+of the particles was calculated from the TEM images, with diameters
+in the range 400–1200 nm (<xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>e and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">S3</ext-link>) which
+might be related to the polydispersity of the initial BTO and uneven
+polymer growth. EDX analysis of BTO@PEDOT NPs revealed a high content
+of Ba, Ti and O at the core, as expected, and a sulfur corona around
+it that could be attributed to the PEDOT (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>f). Additionally, the elemental mapping revealed
+a heavy presence of Si at the core, stemming from the silanization
+step, and Br from the ATRP initiation step. Traces of Cu, catalyzer
+of the PSS grafting, can also be observed at the core, and Fe is also
+present at the PEDOT shell as it is used as catalyzer and doping agent
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S4</ext-link>).</p><p>The evaluation of the
+potential mechanoelectrical transduction
+of the BTO@PEDOT NPs was performed indirectly by piezoelectric Atomic
+Force Microscopy (piezoAFM), as direct measurement under US is challenging
+due to the lack of specialized instrumentation and the nanoscale size
+of the particles. The piezoelectric nature of the NPs was confirmed
+due to the 180° phase shift and the amplitude butterfly shape
+in the hysteresis loops (<xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref>a,b). Furthermore, a higher BTO size and the presence
+of PEDOT are associated with increased coercivity (Vc) requiring a
+larger applied voltage for their poling (Vc<sub>BTO 200 nm</sub> = 0.59 ± 0.12; Vc<sub>BTO@PEDOT 200 nm</sub> = 1.84
+± 0.38; Vc<sub>BTO 500 nm</sub> = 2.05 ± 0.46;
+Vc<sub>BTO@PEDOT 500 nm</sub> = 2.54 ± 0.44).</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Piezoelectric
+and electrochemical analysis of BTO@PEDOT NPs. a)
+Topographical image of an individual nanoparticle and b) its representative
+hysteresis loop illustrating the piezoresponse behavior of the material.
+The amplitude and phase of the piezoresponse are plotted against the
+DC applied voltage. c) Cyclic voltammetry curves for BTO, and BTO@PEDOT
+NPs at 300 mV/s scan rate.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="am4c12387_0002.jpg"><?cloudpmc-path blobs/4d9f/11827599/37025fa69bc0/am4c12387_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1970?><?original-width 996?><?scaled-height 1313?><?scaled-width 664?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="am4c12387_0002.gif"><?cloudpmc-path blobs/4d9f/11827599/2d4a5c53add1/am4c12387_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>To further validate the enhancement of electrical properties caused
+by the PEDOT layer, we performed a four-contact probe assay on drop-casted
+500 nm BTO@PEDOT NPs, which revealed a conductivity of 3.08 ×
+10<sup>–5</sup> S cm<sup>–1</sup>. Other works on plain
+PEDOT NPs have reported similar conductivity values, namely 2.1 ×
+10<sup>–6</sup> S cm<sup>–1</sup>.<sup><xref rid="ref46" ref-type="bibr">46</xref>,<xref rid="ref49" ref-type="bibr">49</xref></sup> In contrast, BTO displayed insulating behavior, with no measurable
+conductivity, underscoring a significant improvement conferred by
+the PEDOT coating.</p><p>Cyclic voltammetry (CV) was also performed
+to understand the electrochemical
+behavior and stability of BTO and BTO@PEDOT NPs. The CV curves exhibit
+quasi-rectangular shapes suggesting an electrical double layer capacitive
+behavior and charge storage capability of the materials, which increases
+with the addition of the PEDOT layer (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c). This shape is also observed at different
+scan rates (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S5</ext-link>). A very small peak
+can also be observed in the BTO at 0.067 V and −0.050 V, becoming
+less evident in the BTO@PEDOT NPs (0.084 V and −0.080 V). Nevertheless,
+these results demonstrate that the particles are electrochemically
+stable.</p></sec><sec id="sec3.2" disp-level="2"><label>3.2.</label><title>US Optimization and Preliminary Assessment
+of Cell Viability</title><p>The biocompatibility of the 200 and 500
+nm BTO@PEDOT NPs was evaluated using a WST-8 metabolic activity assay
+as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S6</ext-link> on the two breast
+cancer cell lines MCF-7 and MDA-MB-231 and the healthy model consisting
+of primary human mammary fibroblasts (HMF). From those results it
+was possible to observe that concentrations up to 200 μg mL<sup>–1</sup> did not impact cell viability in any of the cell
+lines.</p><p>Parameters of US stimulation were then optimized on HMF
+cells to avoid a detrimental effect on cell viability in the absence
+of the BTO@PEDOT NPs. No morphological differences were observed after
+stimulation (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S7</ext-link>), however, longer
+exposure to the US, particularly at higher intensities, seemed to
+negatively impact HMF viability (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S8</ext-link>). Nevertheless, viability values were above 91.07% up to an intensity
+of 0.4 W cm<sup>–2</sup>, and for subsequent experiments the
+US stimulation parameters consisted of 0.4 W cm<sup>–2</sup> for 2 min 30 s.</p><p>The formulation of the particles was optimized
+according to the
+effect they displayed in the viability of MCF-7 cells prior and after
+US stimulation. For 200 nm BTO, the PSS:BTO ratio of 1.5:1 showed
+a reduction in cell viability with US stimulation but was considered
+insufficient for this application (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>). The 2.5:1 ratio was more effective but also exhibited cytotoxicity
+in the absence of US, leading to its rejection (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>). The 3.5:1 ratio did not significantly affect viability
+upon stimulation; thus, it was also discarded. In contrast, for 500
+nm BTO, the PSS:BTO ratio of 1.5:1 effectively reduced MCF-7 viability
+in a dose-dependent manner without cytotoxic effects, making it the
+preferred formulation in subsequent studies (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S10</ext-link>). The 2.5:1 ratio of 500 nm BTO was discarded due to similar
+cytotoxic concerns, and the 3.5:1 ratio caused particle aggregation,
+rendering it unsuitable.</p></sec><sec id="sec3.3" disp-level="2"><label>3.3.</label><title>Antitumor Effects of US-Stimulated
+BTO@PEDOT
+NPs</title><p>Once the US stimulation regime and the BTO@PEDOT formulation
+was selected, the antitumor effects of the BTO@PEDOT NPs under external
+US stimulation were evaluated on the MCF-7, MDA-MB-231 and HMF cell
+lines.</p><p>As shown in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a,b, US on its own does not lead to any significant
+cytotoxic effects in any of the cell lines. However, when the BTO@PEDOT
+NPs are incubated with the cells in the absence of US, there is a
+slight decrease in viability in the MDA-MB-231 cells, reaching 88.52%.
+This was not observed in the MCF-7 or the HMF cells, where they maintained
+values of 94.27% and 94.13%, respectively. Interestingly, when US
+stimulation is applied in the presence of the BTO@PEDOT NPs, there
+is a profound and significant decrease in the viability of both cancer
+cell lines, reaching 31.05% in MCF-7 and 24.03% in MDA-MB-231. In
+the case of the HMF, cell viability is maintained at 94.45% (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>b).</p><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>Treatment consisting
+of BTO@PEDOT NPs and US stimulation decreases
+the viability of human breast cancer cell lines. a) Representative
+fluorescence microscopy images of the MCF-7, MDA-MB-231 and HMF cells
+in the absence (controls) and presence of BTO@PEDOT NPs at a concentration
+of 200 μg mL-1 and ultrasound (US) stimulation (I = 0.4 W cm<sup>–2</sup>, <italic>f</italic> = 1 MHz, DC = 50%) after live/dead
+staining. Scale bar 100 μm. Green fluorescence was acquired
+through cell-permeant dye calcein AM and red fluorescence was acquired
+through the high-affinity nucleic acid stain ethidium homodimer. b)
+Calculation of the percentage of viable cells at the previous conditions.
+Statistical analysis was performed using one-way ANOVA (***<italic>p</italic> &lt; 0.001 and ****<italic>p</italic> &lt; 0.0001). Data
+are shown as mean ± SD (<italic>N</italic> = 3, <italic>n</italic> = 2).</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="am4c12387_0003.jpg"><?cloudpmc-path blobs/4d9f/11827599/0e4b45f9af60/am4c12387_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1688?><?original-width 1422?><?scaled-height 844?><?scaled-width 711?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="am4c12387_0003.gif"><?cloudpmc-path blobs/4d9f/11827599/cf41801b4489/am4c12387_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec3.4" disp-level="2"><label>3.4.</label><title>Evaluation
+of the Cancer Bioelectrical Dysregulation</title><p>MDA-MB-231 cells
+inherently exhibited higher baseline ROS levels
+than the MCF-7, as described in other studies<sup><xref rid="ref50" ref-type="bibr">50</xref>,<xref rid="ref51" ref-type="bibr">51</xref></sup> (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a). For
+both cancer cell lines, baseline levels of ROS are observed to be
+higher than those in HMF cells. When US stimulation was applied, a
+slight increase in ROS production was observed in all conditions.
+The application of US in the presence of naked BTO was also evaluated,
+resulting in a significant increase only in MDA-MB-231 cells (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b). This further
+confirms the critical role of the PEDOT layer in enhancing the cytotoxic
+effects of BTO@PEDOT NPs, as naked BTO are not as effective (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S11</ext-link>). When cells were stimulated with
+US in the presence of the BTO@PEDOT NPs, a marked 6-fold and 8-fold
+increase in ROS production, equivalent to 371 μM and 281 μM
+of TBHP-induced toxicity based on a fluorescence-TBHP calibration
+curve (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S12</ext-link>), was observed in MCF-7
+and MDA-MB-231, respectively, while no significant increase was observed
+in the HMF (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b). TBHP is a lipid hydroperoxide analogue commonly used as a pro-oxidant
+in vitro. It mimics the toxic effects of peroxidized fatty acids,
+leading to oxidative stress by damaging DNA, lipids, and other macromolecules.<sup><xref rid="ref52" ref-type="bibr">52</xref></sup> Previous studies have shown that concentrations
+starting at 100 μM of TBHP may be toxic to breast cancer cells.<sup><xref rid="ref53" ref-type="bibr">53</xref></sup> In cancer cells, higher ROS levels are linked
+to increased metabolic activity, oncogene expression, and mitochondrial
+dysfunction, promoting cell proliferation, survival, and metastasis.<sup><xref rid="ref54" ref-type="bibr">54</xref></sup> Yet, excessive ROS levels can also be detrimental
+to cancer cells, leading to oxidative stress, cell damage, and apoptosis.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> Although ROS is commonly used as a toxic agent
+to target cancer cells in many treatments, we suspected that other
+mechanisms related to bioelectric disruption might also drive toxicity
+in our system. To explore this possibility, additional assays were
+performed to understand the roles of membrane depolarization, intracellular
+calcium changes, and cell cycle arrest in mediating the observed effects.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>US stimulation
+in the presence of BTO@PEDOT NPs increases ROS production
+in MCF-7 and MDA-MB-231, activates caspase-3 in MDA-MB-231 cells and
+polarizes cell membranes. a) Fluorescence microscopy images of ROS
+generation and normalized semiquantitative analysis of b) ROS generation
+(<italic>N</italic> = 4) and c) caspase-3 activity (<italic>N</italic> = 3, <italic>n</italic> = 2) in MCF-7, MDA-MB-231 and HMF cells
+under different conditions. d) Normalized semiquantitative analysis
+of DiBAC<sub>4</sub>(3) levels in MCF-7, MDA-MB-231 and HMF cells
+under different US application times and with BTO@PEDOT NPs (<italic>N</italic> = 4). e) Fluorescence microscopy images of control and
+US-stimulated MDA-MB-231 in the presence of BTO@PEDOT NPs after evaluation
+with DiBAC<sub>4</sub>(3), which correlates higher cell membrane polarization
+with lower fluorescence. Scale bar 200 μm. . Statistical analysis
+was performed using two-way ANOVA (*<italic>p</italic> &lt; 0.05,
+**<italic>p</italic> &lt; 0.01, ***<italic>p</italic> &lt; 0.001 and
+****<italic>p</italic> &lt; 0.0001). Data are shown as mean ±
+SD.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr6" xlink:href="am4c12387_0004.jpg"><?cloudpmc-path blobs/4d9f/11827599/a05f553319cc/am4c12387_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1568?><?original-width 1444?><?scaled-height 784?><?scaled-width 722?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="am4c12387_0004.gif"><?cloudpmc-path blobs/4d9f/11827599/ec8de177e501/am4c12387_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>To achieve this, we quantified
+caspase-3 levels in all cell lines
+with and without US stimulation, as caspase-3 plays a pivotal role
+in orchestrating apoptosis.<sup><xref rid="ref56" ref-type="bibr">56</xref>,<xref rid="ref57" ref-type="bibr">57</xref></sup> We observed a 1.7-fold
+increase in caspase-3 levels of US stimulated MDA-MB-231 cells in
+the presence of the BTO@PEDOT NPs (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c). However, significantly increased levels
+of caspase-3 were also observed in unstimulated conditions in the
+presence of BTO@PEDOT NPs and when those cells were stimulated in
+the presence of BTO. In the case of MCF-7 and HMF cells, caspase levels
+did not significantly increase. Diminished caspase activity typifies
+most cancer cells, as they lack the standard mechanisms for programmed
+cell death, contributing to their uncontrolled proliferation.<sup><xref rid="ref58" ref-type="bibr">58</xref></sup> Our results showed that MDA-MB-231 cells exhibited
+significantly higher caspase-3 activity when compared with MCF-7 cells
+upon treatment, which are inherently caspase-3 deficient, and could
+be linked to their higher susceptibility to the treatment.<sup><xref rid="ref59" ref-type="bibr">59</xref></sup></p><p>A membrane potential assay was performed
+to evaluate the capacity
+of the treatment to polarize cancer cells. Our results revealed increased
+polarization with increasing times of US application on MCF-7, MDA-MB-231
+and HMF cells with BTO@PEDOT NPs, evidenced by a significant decrease
+in fluorescence intensity (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>d,e). This polarization can disrupt cancer cells’
+bioelectric mechanisms, leading to their death and cell cycle arrest,
+since quiescent states are associated with membrane hyperpolarization,<sup><xref rid="ref60" ref-type="bibr">60</xref></sup> underscoring the role of bioelectricity as a
+fundamental determinant in the pathophysiology of cancer progression.
+US application on its own did not polarize cell membranes; in fact,
+in MDA-MB-231 cells, it caused a slight depolarization (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S13</ext-link>). Mechanical stimuli can activate
+Piezo channels, which are overexpressed in more aggressive cancers,
+increasing intracellular calcium influx and potentially enhancing
+tumorigenic properties, correlated with higher depolarization.<sup><xref rid="ref61" ref-type="bibr">61</xref>,<xref rid="ref62" ref-type="bibr">62</xref></sup></p><p>Following this, the quantification of intracellular Ca<sup>2+</sup> was performed due to its involvement in various bioelectrical
+processes<sup><xref rid="ref63" ref-type="bibr">63</xref></sup> as the modulation of Ca<sup>2+</sup> influx
+is involved in cellular signaling pathways. For instance, voltage-gated
+Ca<sup>2+</sup> channel antagonists, such Mibefradil,<sup><xref rid="ref64" ref-type="bibr">64</xref>,<xref rid="ref65" ref-type="bibr">65</xref></sup> inhibits breast cancer progression and invasion.<sup><xref rid="ref66" ref-type="bibr">66</xref></sup> When MCF-7 and MDA-MB-231 cells were stimulated with US
+in the presence of the BTO@PEDOT NPs, a time-dependent increase in
+intracellular Ca<sup>2+</sup> was observed (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a), reaching a 7.2 and 9.5-fold increase
+in MCF-7 and MDA-MB-231 cells, respectively after 2 min 30 s of stimulation
+(<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b). US in
+the absence of the BTO@PEDOT NPs can slightly increase intracellular
+Ca<sup>2+</sup> levels, a finding supported by previous literature
+which suggests that mechanical stimuli like US can induce transient
+Ca<sup>2+</sup> influx through mechanosensitive pathways, including
+Piezo1 channels and other stretch-activated channels, contributing
+to various cellular responses (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figure S14</ext-link>).</p><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p>US stimulation in the presence of BTO@PEDOT NPs increases intracellular
+Ca<sup>2+</sup>in MCF-7 and MDA-MB-231 cells, alters their cell cycle
+and upregulates CACNA1C and CACNA1H genes in MDA-MB-231 cells. a)
+Fluorescence microscopy images and b) normalized semiquantitative
+analysis of the intracellular Ca<sup>2+</sup> content of MCF-7, MDA-MB-231
+and HMF cells at increasing times of US stimulation in the presence
+of BTO@PEDOT NPs. Scale bar 200 μm. Statistical analysis was
+performed using two-way ANOVA (*<italic>p</italic> &lt; 0.05, **<italic>p</italic> &lt; 0.01 and ****<italic>p</italic> &lt; 0.0001). Data
+are shown as mean ± SD (<italic>N</italic> = 4). c) Cell cycle
+analysis of MCF-7, MDA-MB-231 and HMF cells. Percentage of cells in
+each phase of the cell cycle as determined by fluorescence-activated
+cell sorting (FACS) analysis in control conditions and after US stimulation
+in the presence of BTO@PEDOT NPs. d) CACNA1C and e) CACNA1H gene expression
+of obtained by RT-qPCR analysis of MCF-7, MDA-MB-231 and HMF cells
+incubated with BTO@PEDOT NPs with and without US stimulation. Gene
+expressions are normalized against the housekeeping gene GAPDH and
+presented as fold-change levels relative to controls consisting on
+cells cultured on media (represented by dotted line) (<italic>N</italic> = 3, <italic>n</italic> = 3). Statistical analysis was performed
+using one-way ANOVA (***<italic>p</italic> &lt; 0.001 and ****<italic>p</italic> &lt; 0.0001). Data are shown as mean ± SD.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr7" xlink:href="am4c12387_0005.jpg"><?cloudpmc-path blobs/4d9f/11827599/a0a26a18809e/am4c12387_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1561?><?original-width 1628?><?scaled-height 624?><?scaled-width 651?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="am4c12387_0005.gif"><?cloudpmc-path blobs/4d9f/11827599/416adc50ca70/am4c12387_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Since cancer cells also exhibit enhanced proliferative
+and survival
+capabilities under depolarized conditions,<sup><xref rid="ref67" ref-type="bibr">67</xref></sup> we also evaluated the potential of the BTO@PEDOT NPs to interfere
+with the cell cycle. Our results show a reduction in the number of
+MCF-7 cells in the G2 phase from 62.6% to 15.9% after US stimulation
+of the BTO@PEDOT NPs, and from 21.2% to 5.12% in MDA-MB-231 cells
+(<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>c). It is
+well-known that the membrane potential fluctuates during the cell
+cycle. At the G1/S border, Vm undergoes hyperpolarization. During
+the G2 and M phases, Vm depolarizes, and quiescent cells in the G0
+stage exhibit mitotic activity after Vm depolarization. The polarization
+caused by the stimulation of BTO@PEDOT NPs may hinder cells from entering
+the depolarized G2 phase, as shown in the assay, causing them to arrest
+at G1 and stop their mitotic activity. In the case of the HMF, values
+remain uniform consisting of 48.3% and 46.6%. This contrasts with
+the increase in the sub-G1 (&lt;G1) population of MCF-7 and MDA-MB-231
+cells, an indicator of apoptotic events,<sup><xref rid="ref68" ref-type="bibr">68</xref></sup> after US stimulation of BTO@PEDOT NPs, where values increase from
+3.15% to 19.5% and from 0.32% to 58.2%, respectively (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>c). The percentage of HMF cells
+at the sub-G1 phase does not vary significantly, consisting of 1.43%
+and 0.95%. The previous results were calculated from the graphs obtained
+by fluorescence-activated cell sorting (FACS) shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">Figures S15</ext-link>–<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">S17</ext-link>. These bioelectric disruptions, alongside the increased intracellular
+calcium signaling—a key bioelectric parameter—provide
+consistent evidence that our nanobioelectronic system can harness
+cancer’s bioelectricity. Previous works also demonstrated that
+electrical stimulation led to an increase in intracellular calcium
+content,<sup><xref rid="ref69" ref-type="bibr">69</xref>−<xref rid="ref71" ref-type="bibr">71</xref></sup> further corroborating our data.</p><p>We also evaluated
+the impact of the US stimulation of the BTO@PEDOT
+NPs on the expression of two voltage dependent Ca<sup>2+</sup> channels
+associated with breast cancer progression, encoded by the genes CACNA1C
+and CACNA1H. In the case of MDA-MB-231, there is a 10.28-fold increase
+in the expression of CACNA1C after US stimulation in the presence
+of BTO@PEDOT NPs relative to controls (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>d), significantly increasing from the 2.23-fold
+increase observed in unstimulated conditions, aligning with the results
+obtained for intracellular Ca<sup>2+</sup> content. However, in MCF-7
+cells, data is inconclusive, as the BTO@PEDOT NPs presence is correlated
+with increased CACNA1C expression, regardless of stimulation—7.65-fold
+higher unstimulated and 8-fold when stimulated, compared to controls.
+In HMF cells, CACNA1C levels remained comparable to controls. Similarly,
+MDA-MB-231 cells showed a marked upregulation of CACNA1H upon stimulation
+in the presence of BTO@PEDOT NPs, with an increase from 1.19-fold
+to 3.94-fold, while MCF-7 and HMF cells maintained stable levels in
+all conditions (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>e). The CACNA1C gene encodes an L-type voltage-dependent calcium
+channel associated with cancer cell proliferation,<sup><xref rid="ref72" ref-type="bibr">72</xref></sup> cell cycle progression<sup><xref rid="ref73" ref-type="bibr">73</xref></sup> and
+invasion,<sup><xref rid="ref66" ref-type="bibr">66</xref></sup> while CACNA1H encodes a T-type
+CaV3.2 member of the alpha-1 subunit family, a protein in the voltage-dependent
+calcium channel complex. These results suggest that BTO@PEDOT NPs
+could potentially induce the upregulation of the CACNA1C and CACNA1H
+genes in MDA-MB-231 cells, which are essential to maintain their bioelectrical
+activity and possibly modulate their metastatic and aggressive behavior.
+The fact that the MDA-MB-231 cells have the potential to easily upregulate
+these channels, might stem from their metastatic and aggressive phenotype,
+naturally allowing the cells to produce more voltage-gated calcium
+channels.</p></sec></sec><sec id="sec4" disp-level="1"><label>4.</label><title>Conclusions</title><p>In this
+work, a wireless nanobioelectronic system activated by
+external US was developed to effectively harness cancer’s bioelectrical
+properties. BTO@PEDOT NPs upon US stimulation were able to significantly
+reduce the viability of MCF-7 and MDA-MB-231 cells, while BTO@PEDOT
+NPs and US on their own did not impact cell viability. Our healthy
+model consisting of HMF was not affected, suggesting that cancer cells
+present a higher susceptibility to this treatment, representing a
+novel strategy toward cancer therapeutic intervention.</p><p>Other
+systems based on piezoelectric NPs require more intense and/or
+frequent stimulation regimes to achieve the same results on cancer
+cell viability,<sup><xref rid="ref69" ref-type="bibr">69</xref></sup> which could increase
+the risk of side effects such as heating and cavitation of the NPs.
+Our US stimulation parameters, on the other hand, lay within the clinical
+range (1.0 MHz, 0.4 W cm<sup>–2</sup>) as frequencies used
+in therapy are typically between 1.0 and 3.0 MHz and intensities often
+below 1 W cm<sup>–2</sup>. This also demonstrates the improved
+ability of the BTO@PEDOT NPs over other piezoelectric NPs to transduce
+external US stimulation.</p><p>We hypothesize that our nanobioelectronic
+system is capable of
+rewiring the bioelectric circuitry of cancer cells, targeting their
+inherent electrical dysregulation and that bioelectricity is a much
+more critical driver of cancer cell behavior than is currently understood.
+In this study, we observed that our treatment effectively polarized
+the membranes of cancer cells, which are known to have more depolarized
+membranes compared to healthy cells, particularly the MDA-MB-231 cell
+line. Previous work has established that MDA-MD-231 cells present
+a higher electrical activity than the nonmetastatic cell line MCF-7,
+which could be linked to its aggressiveness and metastatic potential.<sup><xref rid="ref74" ref-type="bibr">74</xref></sup> This led to a significant increase in cell death,
+suggesting that these cells, due to their bioelectrical abnormalities,
+may rely heavily on their dysregulated bioelectric states to maintain
+their aggressive behavior. Additionally, we demonstrated that the
+cell cycle was halted, with a marked decrease in cells in the G2 phase—a
+phase that also requires depolarization. This polarization was associated
+with increased ROS production, elevated intracellular calcium levels,
+and overexpression of voltage-gated calcium channels. In contrast,
+healthy HMF cells, which maintain polarized cell membranes and do
+not rely as heavily on bioelectricity for homeostasis, were largely
+unaffected by the treatment.</p><p>While this study serves as a proof
+of concept for the potential
+of BTO@PEDOT NPs in cancer therapy, future efforts will include optimizing
+synthesis methods to be more environmentally friendly and sustainable.
+By adopting greener synthesis approaches, we aim to further improve
+the safety profile of our nanomaterials for potential clinical applications.</p><p>These findings not only contribute to expanding our comprehension
+of the bioelectrical aspects of cancer but also pave the way for the
+development of advanced noninvasive therapeutic strategies that exploit
+the bioelectrical susceptibility of cancer cells.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>“la
+Caixa” foundation is acknowledged
+for supporting the Junior Leader Fellowship granted to PS-A. Dr Ana
+Clara Marques and Dr Fabio Garrudo are acknowledged for access and
+technical assistance, respectively, to the FTIR equipment. Dr Frankie
+Rawson is also acknowledged for providing laboratory access required
+for the TEM analysis. Dr Joao C. Silva is thanked for helpful discussions.</p></sec><sec id="notes1" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acsami.4c12387?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acsami.4c12387</ext-link>.</p><list list-type="simple" id="silist1"><list-item><p>Reagent quantities used
+in the synthesis of the different
+PSS:BTO ratios (Table S1); primer sequences used for qRT-PCR analysis
+(Table S2); FTIR characterization of the BTO, BTO–OH and BTO-Br
+and BTO-PSS intermediaries and BTO@PEDOT NPs (Figure S1); high-resolution
+TEM image of BTO-PSS particle (Figure S2); TEM image of 500 nm BTO@PEDOT
+NPs (Figure S3); Cu and Fe distribution on the BTO@PEDOT NPs analyzed
+by EDX (Figure S4); cyclic voltammogram of the BTO and BTO@PEDOT NPs
+at different scan rates (Figure S5); WST-8 metabolic activity assay
+in all cell lines incubated with increasing concentrations of 200
+and 500 nm BTO@PEDOT NPs (Figure S6); fluorescence microscopy images
+of the HMF after application of different parameters of US (Figure
+S7); calculation of the HMF viability after US stimulation (Figure
+S8); percentage of viable MCF-7 cells at increasing concentration
+of 200 and 500 nm BTO@PEDOT NPs with different PSS:BTO ratios (Figures
+S9–S10); percentage of viable MCF-7 cells at increasing concentration
+of 500 nm BTNPs (Figure S11); calibration curve of ROS fluorescence
+measured at increasing concentrations of TBHP (Figure S12); DiBAC<sub>4</sub>(3) fluorescence detected after US stimulation (Figure S13);
+intracellular calcium concentrations obtained after US stimulation
+(Figure S14); evaluation of the cell cycle of MCF-7, MDA-MB-231 and
+HMF cells performed by flow cytometry (Figures S15–S17) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsami.4c12387/suppl_file/am4c12387_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes2" disp-level="1"><title>Author Contributions</title><p>F.C.F., T.E.,
+and P.S.-A. conceived this work. C.F.J. and T.E. contributed to the
+synthesis of the BTO@PEDOT NPs, C.F.J. performed the characterization
+of BTO@PEDOT NPs and cell studies. A.J. performed the TEM characterization
+and EDX analysis. P.R.-L. and S.L.-M. performed the piezoresponse
+measurements. F.P. and J.M. performed the four-probe measurements.
+M.S.C. assisted with the flow cytometry and PCR evaluation. C.F.J.
+and P.S.-A. contributed to the drafting of the original manuscript.
+All authors contributed to the discussion of the results and editing
+of the manuscript. All authors approved the final manuscript.</p></sec><sec id="notes4" disp-level="1"><p>The authors acknowledge
+funding from FCT—Portuguese Foundation for Science and Technology,
+with dedicated funding from the project eOnco (2022.07252.PTDC) and
+institutional funds to iBB (UIDB/04565/2020 and UIDP/04565/2020),
+Associate Laboratory i4HB (LA/P/0140/2020) and IT (UIDB/50008/2020).
+This project also received financial support from “la Caixa”
+Foundation (ID 100010434) through the project LCF/BQ/PI22/11910025,
+the BBSRC International Partnership Funding and the Engineering and
+Physical Sciences Research Council (EP/R004072/1). The authors acknowledge
+funding by the Spanish Ministry of Science and Innovation (Grant number
+PID2022–138572OB-C42)</p></sec><sec id="notes3" disp-level="1"><p>The
+authors
+declare no competing financial interest.</p></sec><sec id="sec25" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="am4c12387_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 4d9f/11827599/79f77dbc2c36/am4c12387_si_001.pdf?><?cloudpmc-bucket app?><?size 1054855?><caption><p>am4c12387_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Jain A.; Gosling J.; Liu S.; Wang H.; Stone E. M.; Chakraborty S.; Jayaraman P.-S.; Smith S.; Amabilino D. B.; Fromhold M.
+Wireless Electrical–Molecular Quantum Signalling
+for Cancer Cell Apoptosis. Nat. Nanotechnol.
+2024, 19 (1), 106–114. 10.1038/s41565-023-01496-y.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41565-023-01496-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10796273"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37709951"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Nanotechnol.&amp;title=Wireless Electrical–Molecular Quantum Signalling for Cancer Cell Apoptosis&amp;author=A. Jain&amp;author=J. Gosling&amp;author=S. Liu&amp;author=H. Wang&amp;author=E. M. Stone&amp;volume=19&amp;issue=1&amp;publication_year=2024&amp;pages=106-114&amp;pmid=37709951&amp;doi=10.1038/s41565-023-01496-y&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Gibney S.; Hicks J. M.; Robinson A.; Jain A.; Sanjuan-Alberte P.; Rawson F. J.
+Toward Nanobioelectronic Medicine: Unlocking New Applications
+Using Nanotechnology. WIREs Nanomed. Nanobiotechnol.
+2021, 13 (3), e1693 10.1002/wnan.1693.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/wnan.1693"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33442962"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=WIREs Nanomed. Nanobiotechnol.&amp;title=Toward Nanobioelectronic Medicine: Unlocking New Applications Using Nanotechnology&amp;author=S. Gibney&amp;author=J. M. Hicks&amp;author=A. Robinson&amp;author=A. Jain&amp;author=P. Sanjuan-Alberte&amp;volume=13&amp;issue=3&amp;publication_year=2021&amp;pages=e1693&amp;pmid=33442962&amp;doi=10.1002/wnan.1693&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Carvalho J.
+A Bioelectric
+Model of Carcinogenesis, Including Propagation of Cell Membrane Depolarization
+and Reversal Therapies. Sci. Rep.
+2021, 11 (1), 13607. 10.1038/s41598-021-92951-0.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41598-021-92951-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8245601"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34193902"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=A Bioelectric Model of Carcinogenesis, Including Propagation of Cell Membrane Depolarization and Reversal Therapies&amp;author=J. Carvalho&amp;volume=11&amp;issue=1&amp;publication_year=2021&amp;pages=13607&amp;pmid=34193902&amp;doi=10.1038/s41598-021-92951-0&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Sanjuan-Alberte P.; Alexander M. R.; Hague R. J. M.; Rawson F. J.
+Electrochemically
+Stimulating Developments in Bioelectronic Medicine. Bioelectron. Med.
+2018, 4 (1), 1. 10.1186/s42234-018-0001-z.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s42234-018-0001-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7098225"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32232077"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bioelectron. Med.&amp;title=Electrochemically Stimulating Developments in Bioelectronic Medicine&amp;author=P. Sanjuan-Alberte&amp;author=M. R. Alexander&amp;author=R. J. M. Hague&amp;author=F. J. Rawson&amp;volume=4&amp;issue=1&amp;publication_year=2018&amp;pages=1&amp;pmid=32232077&amp;doi=10.1186/s42234-018-0001-z&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Levin M.
+Bioelectric
+Signaling: Reprogrammable Circuits Underlying Embryogenesis, Regeneration,
+and Cancer. Cell
+2021, 184 (8), 1971–1989. 10.1016/j.cell.2021.02.034.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cell.2021.02.034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33826908"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Bioelectric Signaling: Reprogrammable Circuits Underlying Embryogenesis, Regeneration, and Cancer&amp;author=M. Levin&amp;volume=184&amp;issue=8&amp;publication_year=2021&amp;pages=1971-1989&amp;pmid=33826908&amp;doi=10.1016/j.cell.2021.02.034&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Tajada S.; Villalobos C.
+Calcium Permeable
+Channels in Cancer Hallmarks. Front. Pharmacol.
+2020, 11, 968. 10.3389/fphar.2020.00968.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphar.2020.00968"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7358640"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32733237"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Pharmacol.&amp;title=Calcium Permeable Channels in Cancer Hallmarks&amp;author=S. Tajada&amp;author=C. Villalobos&amp;volume=11&amp;publication_year=2020&amp;pages=968&amp;pmid=32733237&amp;doi=10.3389/fphar.2020.00968&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Fraser S. P.; Diss J. K. J.; Chioni A.-M.; Mycielska M. E.; Pan H.; Yamaci R. F.; Pani F.; Siwy Z.; Krasowska M.; Grzywna Z.
+Voltage-Gated Sodium Channel Expression and Potentiation
+of Human Breast Cancer Metastasis. Clin. Cancer
+Res.
+2005, 11 (15), 5381–5389. 10.1158/1078-0432.CCR-05-0327.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1158/1078-0432.CCR-05-0327"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16061851"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Cancer Res.&amp;title=Voltage-Gated Sodium Channel Expression and Potentiation of Human Breast Cancer Metastasis&amp;author=S. P. Fraser&amp;author=J. K. J. Diss&amp;author=A.-M. Chioni&amp;author=M. E. Mycielska&amp;author=H. Pan&amp;volume=11&amp;issue=15&amp;publication_year=2005&amp;pages=5381-5389&amp;pmid=16061851&amp;doi=10.1158/1078-0432.CCR-05-0327&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Pardo L. A.; Contreras-Jurado C.; Zientkowska M.; Alves F.; Stühmer W.
+Role of Voltage-Gated
+Potassium Channels in Cancer. J. Membr. Biol.
+2005, 205 (3), 115–124. 10.1007/s00232-005-0776-1.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00232-005-0776-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16362499"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Membr. Biol.&amp;title=Role of Voltage-Gated Potassium Channels in Cancer&amp;author=L. A. Pardo&amp;author=C. Contreras-Jurado&amp;author=M. Zientkowska&amp;author=F. Alves&amp;author=W. Stühmer&amp;volume=205&amp;issue=3&amp;publication_year=2005&amp;pages=115-124&amp;pmid=16362499&amp;doi=10.1007/s00232-005-0776-1&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Suh K.; Yuspa S.
+Intracellular
+Chloride Channels: Critical Mediators of Cell Viability
+and Potential Targets for Cancer Therapy. Curr.
+Pharm. Des.
+2005, 11 (21), 2753–2764. 10.2174/1381612054546806.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.2174/1381612054546806"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16101453"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Pharm. Des.&amp;title=Intracellular Chloride Channels: Critical Mediators of Cell Viability and Potential Targets for Cancer Therapy&amp;author=K. Suh&amp;author=S. Yuspa&amp;volume=11&amp;issue=21&amp;publication_year=2005&amp;pages=2753-2764&amp;pmid=16101453&amp;doi=10.2174/1381612054546806&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Pethő Z.; Najder K.; Bulk E.; Schwab A.
+Mechanosensitive
+Ion
+Channels Push Cancer Progression. Cell Calcium
+2019, 80, 79–90. 10.1016/j.ceca.2019.03.007.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ceca.2019.03.007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30991298"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Calcium&amp;title=Mechanosensitive Ion Channels Push Cancer Progression&amp;author=Z. Pethő&amp;author=K. Najder&amp;author=E. Bulk&amp;author=A. Schwab&amp;volume=80&amp;publication_year=2019&amp;pages=79-90&amp;pmid=30991298&amp;doi=10.1016/j.ceca.2019.03.007&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Matsumae Y.; Takahashi Y.; Ino K.; Shiku H.; Matsue T.
+Electrochemical
+Monitoring of Intracellular Enzyme Activity of Single Living Mammalian
+Cells by Using a Double-Mediator System. Anal.
+Chim. Acta
+2014, 842, 20–26. 10.1016/j.aca.2014.06.047.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.aca.2014.06.047"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25127647"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Anal. Chim. Acta&amp;title=Electrochemical Monitoring of Intracellular Enzyme Activity of Single Living Mammalian Cells by Using a Double-Mediator System&amp;author=Y. Matsumae&amp;author=Y. Takahashi&amp;author=K. Ino&amp;author=H. Shiku&amp;author=T. Matsue&amp;volume=842&amp;publication_year=2014&amp;pages=20-26&amp;pmid=25127647&amp;doi=10.1016/j.aca.2014.06.047&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Zhou H.; Liu Q.; Rawson F. J.; Ma W.; Li D.-W.; Li D.; Long Y.-T.
+Optical Monitoring of Faradaic Reaction Using Single
+Plasmon-Resonant Nanorods Functionalized with Graphene. Chem. Commun.
+2015, 51 (15), 3223–3226. 10.1039/C4CC07939F.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C4CC07939F"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25604333"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Commun.&amp;title=Optical Monitoring of Faradaic Reaction Using Single Plasmon-Resonant Nanorods Functionalized with Graphene&amp;author=H. Zhou&amp;author=Q. Liu&amp;author=F. J. Rawson&amp;author=W. Ma&amp;author=D.-W. Li&amp;volume=51&amp;issue=15&amp;publication_year=2015&amp;pages=3223-3226&amp;pmid=25604333&amp;doi=10.1039/C4CC07939F&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Yu H.
+Depolarization
+or Hyperpolarization: Emerging Role of Altered Bioelectricity in Breast
+Cancer Metastasis. EBioMedicine
+2022, 76, 103853. 10.1016/j.ebiom.2022.103853.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ebiom.2022.103853"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8814375"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35104786"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=EBioMedicine&amp;title=Depolarization or Hyperpolarization: Emerging Role of Altered Bioelectricity in Breast Cancer Metastasis&amp;author=H. Yu&amp;volume=76&amp;publication_year=2022&amp;pages=103853&amp;pmid=35104786&amp;doi=10.1016/j.ebiom.2022.103853&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Huang Q.; Zhu W.; Gao X.; Liu X.; Zhang Z.; Xing B.
+Nanoparticles-Mediated
+Ion Channels Manipulation: From Their Membrane Interactions to Bioapplications. Adv. Drug Delivery Rev.
+2023, 195, 114763. 10.1016/j.addr.2023.114763.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.addr.2023.114763"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36841331"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Drug Delivery Rev.&amp;title=Nanoparticles-Mediated Ion Channels Manipulation: From Their Membrane Interactions to Bioapplications&amp;author=Q. Huang&amp;author=W. Zhu&amp;author=X. Gao&amp;author=X. Liu&amp;author=Z. Zhang&amp;volume=195&amp;publication_year=2023&amp;pages=114763&amp;pmid=36841331&amp;doi=10.1016/j.addr.2023.114763&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Sun Y.-S.
+Direct-Current
+Electric Field Distribution in the Brain for Tumor Treating Field
+Applications: A Simulation Study. Comput. Math.
+Methods Med.
+2018, 2018, 1–13. 10.1155/2018/3829768.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1155/2018/3829768"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5842745"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29681995"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Comput. Math. Methods Med.&amp;title=Direct-Current Electric Field Distribution in the Brain for Tumor Treating Field Applications: A Simulation Study&amp;author=Y.-S. Sun&amp;volume=2018&amp;publication_year=2018&amp;pages=1-13&amp;pmid=29681995&amp;doi=10.1155/2018/3829768&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Wang M.; Zhang C.; Wang X.; Yu H.; Zhang H.; Xu J.; Zhao J.; Jiang X.
+Tumor-Treating Fields (TTFields)-Based
+Cocktail Therapy: A Novel Blueprint for Glioblastoma Treatment. Am. J. Cancer Res.
+2021, 11 (4), 1069–1086.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8085847"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33948346"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Am. J. Cancer Res.&amp;title=Tumor-Treating Fields (TTFields)-Based Cocktail Therapy: A Novel Blueprint for Glioblastoma Treatment&amp;author=M. Wang&amp;author=C. Zhang&amp;author=X. Wang&amp;author=H. Yu&amp;author=H. Zhang&amp;volume=11&amp;issue=4&amp;publication_year=2021&amp;pages=1069-1086&amp;pmid=33948346&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Tumor Treating Field on-going and completed Clinical Trials. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://clinicaltrials.gov/ct2/results?term=tumor+treating+fields%26Search=Apply%26recrs=d%26recrs=e%26age_v=%26gndr=%26type=%26rslt=" ext-link-type="uri">https://clinicaltrials.gov/ct2/results?term=tumor+treating+fields&amp;Search=Apply&amp;recrs=d&amp;recrs=e&amp;age_v=&amp;gndr=&amp;type=&amp;rslt=</ext-link>. (accessed 20 October 2022).</named-content></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Sanjuan-Alberte P.; Jain A.; Shaw A. J.; Abayzeed S. A.; Domínguez R. F.; Alea-Reyes M. E.; Clark M.; Alexander M. R.; Hague R. J. M.; Pérez-García L.
+Wireless Nanobioelectronics
+for Electrical Intracellular Sensing. ACS Appl.
+Nano Mater.
+2019, 2 (10), 6397–6408. 10.1021/acsanm.9b01374.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsanm.9b01374"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Nano Mater.&amp;title=Wireless Nanobioelectronics for Electrical Intracellular Sensing&amp;author=P. Sanjuan-Alberte&amp;author=A. Jain&amp;author=A. J. Shaw&amp;author=S. A. Abayzeed&amp;author=R. F. Domínguez&amp;volume=2&amp;issue=10&amp;publication_year=2019&amp;pages=6397-6408&amp;doi=10.1021/acsanm.9b01374&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Yang S.; Wang Y.; Liang X.
+Piezoelectric Nanomaterials Activated
+by Ultrasound in Disease Treatment. Pharmaceutics
+2023, 15 (5), 1338. 10.3390/pharmaceutics15051338.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/pharmaceutics15051338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10223188"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37242580"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pharmaceutics&amp;title=Piezoelectric Nanomaterials Activated by Ultrasound in Disease Treatment&amp;author=S. Yang&amp;author=Y. Wang&amp;author=X. Liang&amp;volume=15&amp;issue=5&amp;publication_year=2023&amp;pages=1338&amp;pmid=37242580&amp;doi=10.3390/pharmaceutics15051338&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Wang P.; Tang Q.; Zhang L.; Xu M.; Sun L.; Sun S.; Zhang J.; Wang S.; Liang X.
+Ultrasmall Barium Titanate
+Nanoparticles for Highly Efficient Hypoxic Tumor Therapy via Ultrasound
+Triggered Piezocatalysis and Water Splitting. ACS Nano
+2021, 15 (7), 11326–11340. 10.1021/acsnano.1c00616.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsnano.1c00616"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34180675"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Nano&amp;title=Ultrasmall Barium Titanate Nanoparticles for Highly Efficient Hypoxic Tumor Therapy via Ultrasound Triggered Piezocatalysis and Water Splitting&amp;author=P. Wang&amp;author=Q. Tang&amp;author=L. Zhang&amp;author=M. Xu&amp;author=L. Sun&amp;volume=15&amp;issue=7&amp;publication_year=2021&amp;pages=11326-11340&amp;pmid=34180675&amp;doi=10.1021/acsnano.1c00616&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Yoon Y. N.; Lee D.-S.; Park H. J.; Kim J.-S.
+Barium Titanate
+Nanoparticles Sensitise Treatment-Resistant Breast Cancer Cells to
+the Antitumor Action of Tumour-Treating Fields. Sci. Rep.
+2020, 10 (1), 2560. 10.1038/s41598-020-59445-x.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41598-020-59445-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7018996"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32054945"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=Barium Titanate Nanoparticles Sensitise Treatment-Resistant Breast Cancer Cells to the Antitumor Action of Tumour-Treating Fields&amp;author=Y. N. Yoon&amp;author=D.-S. Lee&amp;author=H. J. Park&amp;author=J.-S. Kim&amp;volume=10&amp;issue=1&amp;publication_year=2020&amp;pages=2560&amp;pmid=32054945&amp;doi=10.1038/s41598-020-59445-x&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Zhan L.; Xiao C.; Li C.; Zhai J.; Yang F.; Piao J.; Ning C.; Zhou Z.; Yu P.; Qi S.
+Internal Wireless Electrical Stimulation from Piezoelectric Barium
+Titanate Nanoparticles as a New Strategy for the Treatment of Triple-Negative
+Breast Cancer. ACS Appl. Mater. Interfaces
+2022, 14 (39), 45032–45041. 10.1021/acsami.2c12668.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.2c12668"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36153948"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Internal Wireless Electrical Stimulation from Piezoelectric Barium Titanate Nanoparticles as a New Strategy for the Treatment of Triple-Negative Breast Cancer&amp;author=L. Zhan&amp;author=C. Xiao&amp;author=C. Li&amp;author=J. Zhai&amp;author=F. Yang&amp;volume=14&amp;issue=39&amp;publication_year=2022&amp;pages=45032-45041&amp;pmid=36153948&amp;doi=10.1021/acsami.2c12668&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Ahamed M.; Akhtar M. J.; Majeed Khan M. A.; Alhadlaq H. A.; Alshamsan A.
+Barium Titanate
+(BaTiO3) Nanoparticles Exert Cytotoxicity through Oxidative Stress
+in Human Lung Carcinoma (A549) Cells. Nanomaterials
+2020, 10 (11), 2309. 10.3390/nano10112309.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/nano10112309"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7700150"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33266501"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanomaterials&amp;title=Barium Titanate (BaTiO3) Nanoparticles Exert Cytotoxicity through Oxidative Stress in Human Lung Carcinoma (A549) Cells&amp;author=M. Ahamed&amp;author=M. J. Akhtar&amp;author=M. A. Majeed Khan&amp;author=H. A. Alhadlaq&amp;author=A. Alshamsan&amp;volume=10&amp;issue=11&amp;publication_year=2020&amp;pages=2309&amp;pmid=33266501&amp;doi=10.3390/nano10112309&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Marino A.; Almici E.; Migliorin S.; Tapeinos C.; Battaglini M.; Cappello V.; Marchetti M.; de Vito G.; Cicchi R.; Pavone F. S.
+Piezoelectric Barium
+Titanate Nanostimulators for the
+Treatment of Glioblastoma Multiforme. J. Colloid
+Interface Sci.
+2019, 538, 449–461. 10.1016/j.jcis.2018.12.014.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jcis.2018.12.014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6697537"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30537658"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Colloid Interface Sci.&amp;title=Piezoelectric Barium Titanate Nanostimulators for the Treatment of Glioblastoma Multiforme&amp;author=A. Marino&amp;author=E. Almici&amp;author=S. Migliorin&amp;author=C. Tapeinos&amp;author=M. Battaglini&amp;volume=538&amp;publication_year=2019&amp;pages=449-461&amp;pmid=30537658&amp;doi=10.1016/j.jcis.2018.12.014&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Tian Y.; Lei Y.; Wang Y.; Lai J.; Wang J.; Xia F.
+Mechanism
+of Multidrug Resistance to Chemotherapy Mediated by Pglycoprotein
+(Review). Int. J. Oncol.
+2023, 63 (5), 119. 10.3892/ijo.2023.5567.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3892/ijo.2023.5567"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10546381"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37654171"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Oncol.&amp;title=Mechanism of Multidrug Resistance to Chemotherapy Mediated by Pglycoprotein (Review)&amp;author=Y. Tian&amp;author=Y. Lei&amp;author=Y. Wang&amp;author=J. Lai&amp;author=J. Wang&amp;volume=63&amp;issue=5&amp;publication_year=2023&amp;pages=119&amp;pmid=37654171&amp;doi=10.3892/ijo.2023.5567&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Dey N.; Kamatchi C.; Vickram A. S.; Anbarasu K.; Thanigaivel S.; Palanivelu J.; Pugazhendhi A.; Ponnusamy V. K.
+Role of
+Nanomaterials in Deactivating Multiple Drug Resistance Efflux Pumps
+– A Review. Environ. Res.
+2022, 204, 111968. 10.1016/j.envres.2021.111968.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envres.2021.111968"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34453898"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Res.&amp;title=Role of Nanomaterials in Deactivating Multiple Drug Resistance Efflux Pumps – A Review&amp;author=N. Dey&amp;author=C. Kamatchi&amp;author=A. S. Vickram&amp;author=K. Anbarasu&amp;author=S. Thanigaivel&amp;volume=204&amp;publication_year=2022&amp;pages=111968&amp;pmid=34453898&amp;doi=10.1016/j.envres.2021.111968&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Karvounis A.; Timpu F.; Vogler-Neuling V. V.; Savo R.; Grange R.
+Barium Titanate
+Nanostructures and Thin Films for Photonics. Adv. Opt. Mater.
+2020, 8 (24), 2001249. 10.1002/adom.202001249.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adom.202001249"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Opt. Mater.&amp;title=Barium Titanate Nanostructures and Thin Films for Photonics&amp;author=A. Karvounis&amp;author=F. Timpu&amp;author=V. V. Vogler-Neuling&amp;author=R. Savo&amp;author=R. Grange&amp;volume=8&amp;issue=24&amp;publication_year=2020&amp;pages=2001249&amp;doi=10.1002/adom.202001249&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Dempsey C.; Lee I.; Cowan K. R.; Suh J.
+Coating Barium Titanate Nanoparticles
+with Polyethylenimine Improves Cellular Uptake and Allows for Coupled
+Imaging and Gene Delivery. Colloids Surf., B
+2013, 112, 108–112. 10.1016/j.colsurfb.2013.07.045.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.colsurfb.2013.07.045"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4662384"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23973999"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Colloids Surf., B&amp;title=Coating Barium Titanate Nanoparticles with Polyethylenimine Improves Cellular Uptake and Allows for Coupled Imaging and Gene Delivery&amp;author=C. Dempsey&amp;author=I. Lee&amp;author=K. R. Cowan&amp;author=J. Suh&amp;volume=112&amp;publication_year=2013&amp;pages=108-112&amp;pmid=23973999&amp;doi=10.1016/j.colsurfb.2013.07.045&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Genchi G. G.; Marino A.; Rocca A.; Mattoli V.; Ciofani G.
+Barium Titanate
+Nanoparticles: Promising Multitasking Vectors in Nanomedicine. Nanotechnology
+2016, 27 (23), 232001. 10.1088/0957-4484/27/23/232001.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/0957-4484/27/23/232001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27145888"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nanotechnology&amp;title=Barium Titanate Nanoparticles: Promising Multitasking Vectors in Nanomedicine&amp;author=G. G. Genchi&amp;author=A. Marino&amp;author=A. Rocca&amp;author=V. Mattoli&amp;author=G. Ciofani&amp;volume=27&amp;issue=23&amp;publication_year=2016&amp;pages=232001&amp;pmid=27145888&amp;doi=10.1088/0957-4484/27/23/232001&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Wang T.; Zhang X.; Chen D.; Ma Y.; Wang L.; Zhao C.; Yang W.
+Preparation of a Hybrid
+Core–Shell
+Structured BaTiO 3 @PEDOT Nanocomposite and Its Applications in Dielectric
+and Electrode Materials. Appl. Surf. Sci.
+2015, 356, 232–239. 10.1016/j.apsusc.2015.08.077.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.apsusc.2015.08.077"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Surf. Sci.&amp;title=Preparation of a Hybrid Core–Shell Structured BaTiO 3 @PEDOT Nanocomposite and Its Applications in Dielectric and Electrode Materials&amp;author=T. Wang&amp;author=X. Zhang&amp;author=D. Chen&amp;author=Y. Ma&amp;author=L. Wang&amp;volume=356&amp;publication_year=2015&amp;pages=232-239&amp;doi=10.1016/j.apsusc.2015.08.077&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Candito M.; Simoni E.; Gentilin E.; Martini A.; Marioni G.; Danti S.; Astolfi L.
+Neuron Compatibility
+and Antioxidant
+Activity of Barium Titanate and Lithium Niobate Nanoparticles. Int. J. Mol. Sci.
+2022, 23 (3), 1761. 10.3390/ijms23031761.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/ijms23031761"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8836423"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35163681"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Mol. Sci.&amp;title=Neuron Compatibility and Antioxidant Activity of Barium Titanate and Lithium Niobate Nanoparticles&amp;author=M. Candito&amp;author=E. Simoni&amp;author=E. Gentilin&amp;author=A. Martini&amp;author=G. Marioni&amp;volume=23&amp;issue=3&amp;publication_year=2022&amp;pages=1761&amp;pmid=35163681&amp;doi=10.3390/ijms23031761&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Lu Y.; Liu R.; Hang X.-C.; Young D. J.
+Biocompatible, Flexible and Conductive
+Polymers Prepared by Biomass-Derived Ionic Liquid Treatment. Polym. Chem.
+2021, 12 (14), 2115–2121. 10.1039/D1PY00064K.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D1PY00064K"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Polym. Chem.&amp;title=Biocompatible, Flexible and Conductive Polymers Prepared by Biomass-Derived Ionic Liquid Treatment&amp;author=Y. Lu&amp;author=R. Liu&amp;author=X.-C. Hang&amp;author=D. J. Young&amp;volume=12&amp;issue=14&amp;publication_year=2021&amp;pages=2115-2121&amp;doi=10.1039/D1PY00064K&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Hsiao Y.-H.; Kuo S.-J.; Tsai H.-D.; Chou M.-C.; Yeh G.-P.
+Clinical
+Application of High-Intensity Focused Ultrasound in Cancer Therapy. J. Cancer
+2016, 7 (3), 225–231. 10.7150/jca.13906.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.7150/jca.13906"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4747875"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26918034"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cancer&amp;title=Clinical Application of High-Intensity Focused Ultrasound in Cancer Therapy&amp;author=Y.-H. Hsiao&amp;author=S.-J. Kuo&amp;author=H.-D. Tsai&amp;author=M.-C. Chou&amp;author=G.-P. Yeh&amp;volume=7&amp;issue=3&amp;publication_year=2016&amp;pages=225-231&amp;pmid=26918034&amp;doi=10.7150/jca.13906&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Takase K.; Fukui T.; Oe K.; Sawauchi K.; Yoshikawa R.; Yamamoto Y.; Hayashi S.; Matsumoto T.; Kuroda R.; Niikura T.
+Effect of Low-Intensity Pulsed Ultrasound
+on Osteogenic Differentiation of Human Induced Membrane-Derived Cells
+in Masquelet Technique. Injury
+2023, 54 (6), 1444–1450. 10.1016/j.injury.2023.04.004.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.injury.2023.04.004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37062672"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Injury&amp;title=Effect of Low-Intensity Pulsed Ultrasound on Osteogenic Differentiation of Human Induced Membrane-Derived Cells in Masquelet Technique&amp;author=K. Takase&amp;author=T. Fukui&amp;author=K. Oe&amp;author=K. Sawauchi&amp;author=R. Yoshikawa&amp;volume=54&amp;issue=6&amp;publication_year=2023&amp;pages=1444-1450&amp;pmid=37062672&amp;doi=10.1016/j.injury.2023.04.004&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Frutos
+Díaz-Alejo J.; Gonzalez Gomez I.; Earl J.
+Ultrasounds in Cancer
+Therapy: A Summary of Their Use and Unexplored Potential. Oncol. Rev.
+2022, 16 (1), 531. 10.4081/oncol.2022.531.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.4081/oncol.2022.531"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8941342"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35340884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Oncol. Rev.&amp;title=Ultrasounds in Cancer Therapy: A Summary of Their Use and Unexplored Potential&amp;author=J. Frutos Díaz-Alejo&amp;author=I. Gonzalez Gomez&amp;author=J. Earl&amp;volume=16&amp;issue=1&amp;publication_year=2022&amp;pages=531&amp;pmid=35340884&amp;doi=10.4081/oncol.2022.531&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Tan Y.; Guo Y.; Reed-Maldonado A. B.; Li Z.; Lin G.; Xia S.-J.; Lue T. F.
+Low-Intensity Pulsed
+Ultrasound Stimulates
+Proliferation of Stem/Progenitor Cells. Asian
+J. Androl.
+2021, 23 (6), 602–610. 10.4103/aja.aja_25_21.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.4103/aja.aja_25_21"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8577250"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33818526"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Asian J. Androl.&amp;title=Low-Intensity Pulsed Ultrasound Stimulates Proliferation of Stem/Progenitor Cells&amp;author=Y. Tan&amp;author=Y. Guo&amp;author=A. B. Reed-Maldonado&amp;author=Z. Li&amp;author=G. Lin&amp;volume=23&amp;issue=6&amp;publication_year=2021&amp;pages=602-610&amp;pmid=33818526&amp;doi=10.4103/aja.aja_25_21&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Jones C. F.; Resina L.; Ferreira F. C.; Sanjuan-Alberte P.; Esteves T.
+Conductive Core–Shell Nanoparticles: Synthesis
+and Applications. J. Phys. Chem. C
+2024, 128 (27), 11083–11100. 10.1021/acs.jpcc.4c02012.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcc.4c02012"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=Conductive Core–Shell Nanoparticles: Synthesis and Applications&amp;author=C. F. Jones&amp;author=L. Resina&amp;author=F. C. Ferreira&amp;author=P. Sanjuan-Alberte&amp;author=T. Esteves&amp;volume=128&amp;issue=27&amp;publication_year=2024&amp;pages=11083-11100&amp;doi=10.1021/acs.jpcc.4c02012&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Shahrim N. A.; Ahmad Z.; Wong Azman A.; Fachmi Buys Y.; Sarifuddin N.
+Mechanisms for Doped PEDOT: PSS Electrical Conductivity
+Improvement. Mater. Adv.
+2021, 2 (22), 7118–7138. 10.1039/D1MA00290B.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/D1MA00290B"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mater. Adv.&amp;title=Mechanisms for Doped PEDOT: PSS Electrical Conductivity Improvement&amp;author=N. A. Shahrim&amp;author=Z. Ahmad&amp;author=A. Wong Azman&amp;author=Y. Fachmi Buys&amp;author=N. Sarifuddin&amp;volume=2&amp;issue=22&amp;publication_year=2021&amp;pages=7118-7138&amp;doi=10.1039/D1MA00290B&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Marzocchi M.; Gualandi I.; Calienni M.; Zironi I.; Scavetta E.; Castellani G.; Fraboni B.
+Physical and Electrochemical Properties
+of PEDOT: PSS as a Tool for Controlling Cell Growth. ACS Appl. Mater. Interfaces
+2015, 7 (32), 17993–18003. 10.1021/acsami.5b04768.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.5b04768"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26208175"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Physical and Electrochemical Properties of PEDOT: PSS as a Tool for Controlling Cell Growth&amp;author=M. Marzocchi&amp;author=I. Gualandi&amp;author=M. Calienni&amp;author=I. Zironi&amp;author=E. Scavetta&amp;volume=7&amp;issue=32&amp;publication_year=2015&amp;pages=17993-18003&amp;pmid=26208175&amp;doi=10.1021/acsami.5b04768&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">He H.; Zhang L.; Guan X.; Cheng H.; Liu X.; Yu S.; Wei J.; Ouyang J.
+Biocompatible Conductive Polymers
+with High Conductivity and High Stretchability. ACS Appl. Mater. Interfaces
+2019, 11 (29), 26185–26193. 10.1021/acsami.9b07325.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.9b07325"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31257845"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Biocompatible Conductive Polymers with High Conductivity and High Stretchability&amp;author=H. He&amp;author=L. Zhang&amp;author=X. Guan&amp;author=H. Cheng&amp;author=X. Liu&amp;volume=11&amp;issue=29&amp;publication_year=2019&amp;pages=26185-26193&amp;pmid=31257845&amp;doi=10.1021/acsami.9b07325&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Ren H.; Liu X.; Wei S.; Zhao F.; Chen Z.; Xiao H.
+An Electrochemical
+Immunosensor with PEDOT: PSS/MWCNTs-COOH Nanocomposites as a Modified
+Working Electrode Material for Detecting Tau-441. Chemosensors
+2023, 11 (12), 573. 10.3390/chemosensors11120573.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/chemosensors11120573"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosensors&amp;title=An Electrochemical Immunosensor with PEDOT: PSS/MWCNTs-COOH Nanocomposites as a Modified Working Electrode Material for Detecting Tau-441&amp;author=H. Ren&amp;author=X. Liu&amp;author=S. Wei&amp;author=F. Zhao&amp;author=Z. Chen&amp;volume=11&amp;issue=12&amp;publication_year=2023&amp;pages=573&amp;doi=10.3390/chemosensors11120573&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Bidinger S. L.; Han S.; Malliaras G. G.; Hasan T.
+Highly Stable PEDOT: PSS Electrochemical
+Transistors. Appl. Phys. Lett.
+2022, 120 (7), 073302. 10.1063/5.0079011.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/5.0079011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Phys. Lett.&amp;title=Highly Stable PEDOT: PSS Electrochemical Transistors&amp;author=S. L. Bidinger&amp;author=S. Han&amp;author=G. G. Malliaras&amp;author=T. Hasan&amp;volume=120&amp;issue=7&amp;publication_year=2022&amp;pages=073302&amp;doi=10.1063/5.0079011&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Motora K. G.; Wu C.-M.; Rani G. M.; Yen W.-T.
+Effect of ZnO Particle
+Size on Piezoelectric Nanogenerators and Mechanical Energy Harvesting. Express Polym. Lett.
+2022, 16 (11), 1208–1227. 10.3144/expresspolymlett.2022.88.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3144/expresspolymlett.2022.88"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Express Polym. Lett.&amp;title=Effect of ZnO Particle Size on Piezoelectric Nanogenerators and Mechanical Energy Harvesting&amp;author=K. G. Motora&amp;author=C.-M. Wu&amp;author=G. M. Rani&amp;author=W.-T. Yen&amp;volume=16&amp;issue=11&amp;publication_year=2022&amp;pages=1208-1227&amp;doi=10.3144/expresspolymlett.2022.88&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Singh M.; Yadav B. C.; Ranjan A.; Kaur M.; Gupta S. K.
+Synthesis
+and Characterization of Perovskite Barium Titanate Thin Film and Its
+Application as LPG Sensor. Sens. Actuators,
+B
+2017, 241, 1170–1178. 10.1016/j.snb.2016.10.018.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.snb.2016.10.018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sens. Actuators, B&amp;title=Synthesis and Characterization of Perovskite Barium Titanate Thin Film and Its Application as LPG Sensor&amp;author=M. Singh&amp;author=B. C. Yadav&amp;author=A. Ranjan&amp;author=M. Kaur&amp;author=S. K. Gupta&amp;volume=241&amp;publication_year=2017&amp;pages=1170-1178&amp;doi=10.1016/j.snb.2016.10.018&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Chang S.-J.; Liao W.-S.; Ciou C.-J.; Lee J.-T.; Li C.-C.
+An Efficient
+Approach to Derive Hydroxyl Groups on the Surface of Barium Titanate
+Nanoparticles to Improve Its Chemical Modification Ability. J. Colloid Interface Sci.
+2009, 329 (2), 300–305. 10.1016/j.jcis.2008.10.011.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jcis.2008.10.011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18977001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Colloid Interface Sci.&amp;title=An Efficient Approach to Derive Hydroxyl Groups on the Surface of Barium Titanate Nanoparticles to Improve Its Chemical Modification Ability&amp;author=S.-J. Chang&amp;author=W.-S. Liao&amp;author=C.-J. Ciou&amp;author=J.-T. Lee&amp;author=C.-C. Li&amp;volume=329&amp;issue=2&amp;publication_year=2009&amp;pages=300-305&amp;pmid=18977001&amp;doi=10.1016/j.jcis.2008.10.011&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Prokhorov E.; Bárcenas G. L.; España Sánchez B. L.; Franco B.; Padilla-Vaca F.; Hernández Landaverde M. A.; Yáñez Limón J. M.; López R. A.
+Chitosan-BaTiO3
+Nanostructured Piezopolymer for Tissue Engineering. Colloids Surf., B
+2020, 196, 111296. 10.1016/j.colsurfb.2020.111296.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.colsurfb.2020.111296"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32771819"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Colloids Surf., B&amp;title=Chitosan-BaTiO3 Nanostructured Piezopolymer for Tissue Engineering&amp;author=E. Prokhorov&amp;author=G. L. Bárcenas&amp;author=B. L. España Sánchez&amp;author=B. Franco&amp;author=F. Padilla-Vaca&amp;volume=196&amp;publication_year=2020&amp;pages=111296&amp;pmid=32771819&amp;doi=10.1016/j.colsurfb.2020.111296&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Xiong S.; Zhang L.; Lu X.
+Conductivities Enhancement of Poly(3,4-Ethylenedioxythiophene)/Poly(Styrene
+Sulfonate) Transparent Electrodes with Diol Additives. Polym. Bull.
+2013, 70 (1), 237–247. 10.1007/s00289-012-0833-8.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00289-012-0833-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Polym. Bull.&amp;title=Conductivities Enhancement of Poly(3,4-Ethylenedioxythiophene)/Poly(Styrene Sulfonate) Transparent Electrodes with Diol Additives&amp;author=S. Xiong&amp;author=L. Zhang&amp;author=X. Lu&amp;volume=70&amp;issue=1&amp;publication_year=2013&amp;pages=237-247&amp;doi=10.1007/s00289-012-0833-8&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Susanti E.; Wulandari P.
+Effect of Localized Surface Plasmon
+Resonance from
+Incorporated Gold Nanoparticles in PEDOT: PSS Hole Transport Layer
+for Hybrid Solar Cell Applications. J. Phys.:
+Conf. Ser.
+2018, 1080, 012010. 10.1088/1742-6596/1080/1/012010.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1088/1742-6596/1080/1/012010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys.: Conf. Ser.&amp;title=Effect of Localized Surface Plasmon Resonance from Incorporated Gold Nanoparticles in PEDOT: PSS Hole Transport Layer for Hybrid Solar Cell Applications&amp;author=E. Susanti&amp;author=P. Wulandari&amp;volume=1080&amp;publication_year=2018&amp;pages=012010&amp;doi=10.1088/1742-6596/1080/1/012010&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Culebras M.; Serrano-Claumarchirant J. F.; Sanchis M. J.; Landfester K.; Cantarero A.; Gómez C. M.; Muñoz-Espí R.
+Conducting
+PEDOT Nanoparticles: Controlling Colloidal Stability and Electrical
+Properties. J. Phys. Chem. C
+2018, 122 (33), 19197–19203. 10.1021/acs.jpcc.8b04981.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcc.8b04981"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=Conducting PEDOT Nanoparticles: Controlling Colloidal Stability and Electrical Properties&amp;author=M. Culebras&amp;author=J. F. Serrano-Claumarchirant&amp;author=M. J. Sanchis&amp;author=K. Landfester&amp;author=A. Cantarero&amp;volume=122&amp;issue=33&amp;publication_year=2018&amp;pages=19197-19203&amp;doi=10.1021/acs.jpcc.8b04981&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Giordano F.; Paolì A.; Forastiero M.; Marsico S.; De Amicis F.; Marrelli M.; Naimo G. D.; Mauro L.; Panno M. L.
+Valproic
+Acid Inhibits Cell Growth in Both MCF-7 and MDA-MB231 Cells by Triggering
+Different Responses in a Cell Type-Specific Manner. J. Transl. Med.
+2023, 21 (1), 165. 10.1186/s12967-023-04015-8.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12967-023-04015-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9983172"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36864445"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Transl. Med.&amp;title=Valproic Acid Inhibits Cell Growth in Both MCF-7 and MDA-MB231 Cells by Triggering Different Responses in a Cell Type-Specific Manner&amp;author=F. Giordano&amp;author=A. Paolì&amp;author=M. Forastiero&amp;author=S. Marsico&amp;author=F. De Amicis&amp;volume=21&amp;issue=1&amp;publication_year=2023&amp;pages=165&amp;pmid=36864445&amp;doi=10.1186/s12967-023-04015-8&amp;"/></mixed-citation></ref><ref id="ref51"><mixed-citation id="cit51"><named-content content-type="citation-string">Wigner P.; Zielinski K.; Labieniec-Watala M.; Marczak A.; Szwed M.
+Doxorubicin–Transferrin
+Conjugate Alters Mitochondrial Homeostasis and Energy Metabolism in
+Human Breast Cancer Cells. Sci. Rep.
+2021, 11 (1), 4544. 10.1038/s41598-021-84146-4.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41598-021-84146-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7907108"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33633284"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=Doxorubicin–Transferrin Conjugate Alters Mitochondrial Homeostasis and Energy Metabolism in Human Breast Cancer Cells&amp;author=P. Wigner&amp;author=K. Zielinski&amp;author=M. Labieniec-Watala&amp;author=A. Marczak&amp;author=M. Szwed&amp;volume=11&amp;issue=1&amp;publication_year=2021&amp;pages=4544&amp;pmid=33633284&amp;doi=10.1038/s41598-021-84146-4&amp;"/></mixed-citation></ref><ref id="ref52"><mixed-citation id="cit52"><named-content content-type="citation-string">Figueroa D.; Asaduzzaman M.; Young F.
+Real Time Monitoring and Quantification
+of Reactive Oxygen Species in Breast Cancer Cell Line MCF-7 by 2′,7′–Dichlorofluorescin
+Diacetate (DCFDA) Assay. J. Pharmacol. Toxicol.
+Methods
+2018, 94, 26–33. 10.1016/j.vascn.2018.03.007.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.vascn.2018.03.007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29630935"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Pharmacol. Toxicol. Methods&amp;title=Real Time Monitoring and Quantification of Reactive Oxygen Species in Breast Cancer Cell Line MCF-7 by 2′,7′–Dichlorofluorescin Diacetate (DCFDA) Assay&amp;author=D. Figueroa&amp;author=M. Asaduzzaman&amp;author=F. Young&amp;volume=94&amp;publication_year=2018&amp;pages=26-33&amp;pmid=29630935&amp;doi=10.1016/j.vascn.2018.03.007&amp;"/></mixed-citation></ref><ref id="ref53"><mixed-citation id="cit53"><named-content content-type="citation-string">Dashtaki A.; Mahjoub S.; Zabihi E.; Pourbagher R.
+The Effects
+of Pre-Treatment and Post-Treatment of Thymol against Tert-Butyl Hydroperoxide
+(t-BHP) Cytotoxicity in MCF-7 Cell Line and Fibroblast Derived Foreskin. Rep. Biochem. Mol. Biol.
+2020, 9 (3), 338–347. 10.29252/rbmb.9.3.338.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.29252/rbmb.9.3.338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7816789"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33649728"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Rep. Biochem. Mol. Biol.&amp;title=The Effects of Pre-Treatment and Post-Treatment of Thymol against Tert-Butyl Hydroperoxide (t-BHP) Cytotoxicity in MCF-7 Cell Line and Fibroblast Derived Foreskin&amp;author=A. Dashtaki&amp;author=S. Mahjoub&amp;author=E. Zabihi&amp;author=R. Pourbagher&amp;volume=9&amp;issue=3&amp;publication_year=2020&amp;pages=338-347&amp;pmid=33649728&amp;doi=10.29252/rbmb.9.3.338&amp;"/></mixed-citation></ref><ref id="ref54"><mixed-citation id="cit54"><named-content content-type="citation-string">Kumari S.; Badana A. K.; G M. M.; G S.; Malla R.
+Reactive Oxygen Species:
+A Key Constituent in Cancer Survival. Biomarker
+Insights
+2018, 13, 117727191875539. 10.1177/1177271918755391.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1177/1177271918755391"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5808965"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29449774"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biomarker Insights&amp;title=Reactive Oxygen Species: A Key Constituent in Cancer Survival&amp;author=S. Kumari&amp;author=A. K. Badana&amp;author=M. M. G&amp;author=S. G&amp;author=R. Malla&amp;volume=13&amp;publication_year=2018&amp;pages=117727191875539&amp;pmid=29449774&amp;doi=10.1177/1177271918755391&amp;"/></mixed-citation></ref><ref id="ref55"><mixed-citation id="cit55"><named-content content-type="citation-string">Zhao Y.; Ye X.; Xiong Z.; Ihsan A.; Ares I.; Martínez M.; Lopez-Torres B.; Martínez-Larrañaga M.-R.; Anadón A.; Wang X.
+Cancer Metabolism: The Role of ROS
+in DNA Damage and Induction of Apoptosis in Cancer Cells. Metabolites
+2023, 13 (7), 796. 10.3390/metabo13070796.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/metabo13070796"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10383295"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37512503"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Metabolites&amp;title=Cancer Metabolism: The Role of ROS in DNA Damage and Induction of Apoptosis in Cancer Cells&amp;author=Y. Zhao&amp;author=X. Ye&amp;author=Z. Xiong&amp;author=A. Ihsan&amp;author=I. Ares&amp;volume=13&amp;issue=7&amp;publication_year=2023&amp;pages=796&amp;pmid=37512503&amp;doi=10.3390/metabo13070796&amp;"/></mixed-citation></ref><ref id="ref56"><mixed-citation id="cit56"><named-content content-type="citation-string">Blanc C.; Deveraux Q. L.; Krajewski S.; Jänicke R. U.; Porter A. G.; Reed J. C.; Jaggi R.; Marti A.
+Caspase-3
+Is Essential for Procaspase-9 Processing and Cisplatin-Induced Apoptosis
+of MCF-7 Breast Cancer Cells. Cancer Res.
+2000, 60 (16), 4386–4390.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10969782"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cancer Res.&amp;title=Caspase-3 Is Essential for Procaspase-9 Processing and Cisplatin-Induced Apoptosis of MCF-7 Breast Cancer Cells&amp;author=C. Blanc&amp;author=Q. L. Deveraux&amp;author=S. Krajewski&amp;author=R. U. Jänicke&amp;author=A. G. Porter&amp;volume=60&amp;issue=16&amp;publication_year=2000&amp;pages=4386-4390&amp;pmid=10969782&amp;"/></mixed-citation></ref><ref id="ref57"><mixed-citation id="cit57"><named-content content-type="citation-string">Zhou M.; Liu X.; Li Z.; Huang Q.; Li F.; Li C.
+Caspase-3
+Regulates the Migration, Invasion and Metastasis of Colon Cancer Cells. Int. J. Cancer
+2018, 143 (4), 921–930. 10.1002/ijc.31374.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/ijc.31374"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6204286"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29524226"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Cancer&amp;title=Caspase-3 Regulates the Migration, Invasion and Metastasis of Colon Cancer Cells&amp;author=M. Zhou&amp;author=X. Liu&amp;author=Z. Li&amp;author=Q. Huang&amp;author=F. Li&amp;volume=143&amp;issue=4&amp;publication_year=2018&amp;pages=921-930&amp;pmid=29524226&amp;doi=10.1002/ijc.31374&amp;"/></mixed-citation></ref><ref id="ref58"><mixed-citation id="cit58"><named-content content-type="citation-string">Boice A.; Bouchier-Hayes L.
+Targeting
+Apoptotic Caspases in Cancer. Biochim. Biophys.
+Acta, Mol. Cell Res.
+2020, 1867 (6), 118688. 10.1016/j.bbamcr.2020.118688.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bbamcr.2020.118688"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7155770"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32087180"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochim. Biophys. Acta, Mol. Cell Res.&amp;title=Targeting Apoptotic Caspases in Cancer&amp;author=A. Boice&amp;author=L. Bouchier-Hayes&amp;volume=1867&amp;issue=6&amp;publication_year=2020&amp;pages=118688&amp;pmid=32087180&amp;doi=10.1016/j.bbamcr.2020.118688&amp;"/></mixed-citation></ref><ref id="ref59"><mixed-citation id="cit59"><named-content content-type="citation-string">Jänicke R. U.
+MCF-7 Breast
+Carcinoma Cells Do Not Express Caspase-3. Breast
+Cancer Res. Treat.
+2009, 117 (1), 219–221. 10.1007/s10549-008-0217-9.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s10549-008-0217-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18853248"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Breast Cancer Res. Treat.&amp;title=MCF-7 Breast Carcinoma Cells Do Not Express Caspase-3&amp;author=R. U. Jänicke&amp;volume=117&amp;issue=1&amp;publication_year=2009&amp;pages=219-221&amp;pmid=18853248&amp;doi=10.1007/s10549-008-0217-9&amp;"/></mixed-citation></ref><ref id="ref60"><mixed-citation id="cit60"><named-content content-type="citation-string">Carvalho J.
+A Computational
+Model of Cell Membrane Bioelectric Polarization and Depolarization,
+Connected with Cell Proliferation, in Different Tissue Geometries. J. Theor. Biol.
+2023, 557, 111338. 10.1016/j.jtbi.2022.111338.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jtbi.2022.111338"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36343668"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Theor. Biol.&amp;title=A Computational Model of Cell Membrane Bioelectric Polarization and Depolarization, Connected with Cell Proliferation, in Different Tissue Geometries&amp;author=J. Carvalho&amp;volume=557&amp;publication_year=2023&amp;pages=111338&amp;pmid=36343668&amp;doi=10.1016/j.jtbi.2022.111338&amp;"/></mixed-citation></ref><ref id="ref61"><mixed-citation id="cit61"><named-content content-type="citation-string">Li Y.; Xu C.; Sun B.; Zhong F.; Cao M.; Yang L.
+Piezo1 Promoted
+Hepatocellular Carcinoma Progression and EMT through Activating TGF-β
+Signaling by Recruiting Rab5c. Cancer Cell Int.
+2022, 22 (1), 162. 10.1186/s12935-022-02574-2.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12935-022-02574-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9035260"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35461277"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cancer Cell Int.&amp;title=Piezo1 Promoted Hepatocellular Carcinoma Progression and EMT through Activating TGF-β Signaling by Recruiting Rab5c&amp;author=Y. Li&amp;author=C. Xu&amp;author=B. Sun&amp;author=F. Zhong&amp;author=M. Cao&amp;volume=22&amp;issue=1&amp;publication_year=2022&amp;pages=162&amp;pmid=35461277&amp;doi=10.1186/s12935-022-02574-2&amp;"/></mixed-citation></ref><ref id="ref62"><mixed-citation id="cit62"><named-content content-type="citation-string">Luo M.; Cai G.; Ho K. K. Y.; Wen K.; Tong Z.; Deng L.; Liu A. P.
+Compression
+Enhances Invasive Phenotype and Matrix
+Degradation of Breast Cancer Cells via Piezo1 Activation. BMC Mol. Cell Biol.
+2022, 23 (1), 1. 10.1186/s12860-021-00401-6.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12860-021-00401-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8722159"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34979904"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=BMC Mol. Cell Biol.&amp;title=Compression Enhances Invasive Phenotype and Matrix Degradation of Breast Cancer Cells via Piezo1 Activation&amp;author=M. Luo&amp;author=G. Cai&amp;author=K. K. Y. Ho&amp;author=K. Wen&amp;author=Z. Tong&amp;volume=23&amp;issue=1&amp;publication_year=2022&amp;pages=1&amp;pmid=34979904&amp;doi=10.1186/s12860-021-00401-6&amp;"/></mixed-citation></ref><ref id="ref63"><mixed-citation id="cit63"><named-content content-type="citation-string">Li A.; Zhou J.; Widelitz R. B.; Chow R. H.; Chuong C.-M.
+Integrating
+Bioelectrical Currents and Ca <sup>2+</sup> Signaling with Biochemical
+Signaling in Development and Pathogenesis. Bioelectricity
+2020, 2 (3), 210–220. 10.1089/bioe.2020.0001.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1089/bioe.2020.0001"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8370337"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34476353"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Bioelectricity&amp;title=Integrating Bioelectrical Currents and Ca 2+ Signaling with Biochemical Signaling in Development and Pathogenesis&amp;author=A. Li&amp;author=J. Zhou&amp;author=R. B. Widelitz&amp;author=R. H. Chow&amp;author=C.-M. Chuong&amp;volume=2&amp;issue=3&amp;publication_year=2020&amp;pages=210-220&amp;pmid=34476353&amp;doi=10.1089/bioe.2020.0001&amp;"/></mixed-citation></ref><ref id="ref64"><mixed-citation id="cit64"><named-content content-type="citation-string">Bhargava A.; Saha S.
+T-Type Voltage Gated Calcium Channels: A Target in Breast Cancer?. Breast Cancer Res. Treat.
+2019, 173 (1), 11–21. 10.1007/s10549-018-4970-0.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s10549-018-4970-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30242580"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Breast Cancer Res. Treat.&amp;title=T-Type Voltage Gated Calcium Channels: A Target in Breast Cancer?&amp;author=A. Bhargava&amp;author=S. Saha&amp;volume=173&amp;issue=1&amp;publication_year=2019&amp;pages=11-21&amp;pmid=30242580&amp;doi=10.1007/s10549-018-4970-0&amp;"/></mixed-citation></ref><ref id="ref65"><mixed-citation id="cit65"><named-content content-type="citation-string">Huang W.; Lu C.; Wu Y.; Ouyang S.; Chen Y.
+T-Type Calcium Channel
+Antagonists, Mibefradil and NNC-55–0396 Inhibit Cell Proliferation
+and Induce Cell Apoptosis in Leukemia Cell Lines. J. Exp. Clin. Cancer Res.
+2015, 34 (1), 54. 10.1186/s13046-015-0171-4.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s13046-015-0171-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4443536"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25989794"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Exp. Clin. Cancer Res.&amp;title=T-Type Calcium Channel Antagonists, Mibefradil and NNC-55–0396 Inhibit Cell Proliferation and Induce Cell Apoptosis in Leukemia Cell Lines&amp;author=W. Huang&amp;author=C. Lu&amp;author=Y. Wu&amp;author=S. Ouyang&amp;author=Y. Chen&amp;volume=34&amp;issue=1&amp;publication_year=2015&amp;pages=54&amp;pmid=25989794&amp;doi=10.1186/s13046-015-0171-4&amp;"/></mixed-citation></ref><ref id="ref66"><mixed-citation id="cit66"><named-content content-type="citation-string">Wang C.-Y.; Lai M.-D.; Phan N. N.; Sun Z.; Lin Y.-C.
+Meta-Analysis
+of Public Microarray Datasets Reveals Voltage-Gated Calcium Gene Signatures
+in Clinical Cancer Patients. PLoS One
+2015, 10 (7), e0125766 10.1371/journal.pone.0125766.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0125766"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4493072"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26147197"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=Meta-Analysis of Public Microarray Datasets Reveals Voltage-Gated Calcium Gene Signatures in Clinical Cancer Patients&amp;author=C.-Y. Wang&amp;author=M.-D. Lai&amp;author=N. N. Phan&amp;author=Z. Sun&amp;author=Y.-C. Lin&amp;volume=10&amp;issue=7&amp;publication_year=2015&amp;pages=e0125766&amp;pmid=26147197&amp;doi=10.1371/journal.pone.0125766&amp;"/></mixed-citation></ref><ref id="ref67"><mixed-citation id="cit67"><named-content content-type="citation-string">Robinson A. J.; Jain A.; Sherman H. G.; Hague R. J. M.; Rahman R.; Sanjuan-Alberte P.; Rawson F. J.
+Toward Hijacking
+Bioelectricity in
+Cancer to Develop New Bioelectronic Medicine. Adv. Ther.
+2021, 4 (3), 2000248. 10.1002/adtp.202000248.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/adtp.202000248"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Ther.&amp;title=Toward Hijacking Bioelectricity in Cancer to Develop New Bioelectronic Medicine&amp;author=A. J. Robinson&amp;author=A. Jain&amp;author=H. G. Sherman&amp;author=R. J. M. Hague&amp;author=R. Rahman&amp;volume=4&amp;issue=3&amp;publication_year=2021&amp;pages=2000248&amp;doi=10.1002/adtp.202000248&amp;"/></mixed-citation></ref><ref id="ref68"><mixed-citation id="cit68"><named-content content-type="citation-string">Plesca D.; Mazumder S.; Almasan A.
+DNA Damage
+Response and Apoptosis. Methods Enzymol.
+2008, 446, 107–122. 10.1016/S0076-6879(08)01606-6.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0076-6879(08)01606-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2911482"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18603118"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Methods Enzymol.&amp;title=DNA Damage Response and Apoptosis&amp;author=D. Plesca&amp;author=S. Mazumder&amp;author=A. Almasan&amp;volume=446&amp;publication_year=2008&amp;pages=107-122&amp;pmid=18603118&amp;doi=10.1016/S0076-6879(08)01606-6&amp;"/></mixed-citation></ref><ref id="ref69"><mixed-citation id="cit69"><named-content content-type="citation-string">Marino A.; Battaglini M.; De Pasquale D.; Degl’innocenti A.; Ciofani G.
+Ultrasound-Activated
+Piezoelectric Nanoparticles Inhibit
+Proliferation of Breast Cancer Cells. Sci. Rep.
+2018, 8 (1), 6257. 10.1038/s41598-018-24697-1.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41598-018-24697-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5908835"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29674690"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Rep.&amp;title=Ultrasound-Activated Piezoelectric Nanoparticles Inhibit Proliferation of Breast Cancer Cells&amp;author=A. Marino&amp;author=M. Battaglini&amp;author=D. De Pasquale&amp;author=A. Degl’innocenti&amp;author=G. Ciofani&amp;volume=8&amp;issue=1&amp;publication_year=2018&amp;pages=6257&amp;pmid=29674690&amp;doi=10.1038/s41598-018-24697-1&amp;"/></mixed-citation></ref><ref id="ref70"><mixed-citation id="cit70"><named-content content-type="citation-string">Khatib L.; Golan D. E.; Cho M.
+Physiologic
+Electrical Stimulation
+Provokes Intracellular Calcium Increase Mediated by Phospholipase
+C Activation in Human Osteoblasts. FASEB J.
+2004, 18 (15), 1903–1905. 10.1096/fj.04-1814fje.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1096/fj.04-1814fje"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15385433"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=FASEB J.&amp;title=Physiologic Electrical Stimulation Provokes Intracellular Calcium Increase Mediated by Phospholipase C Activation in Human Osteoblasts&amp;author=L. Khatib&amp;author=D. E. Golan&amp;author=M. Cho&amp;volume=18&amp;issue=15&amp;publication_year=2004&amp;pages=1903-1905&amp;pmid=15385433&amp;doi=10.1096/fj.04-1814fje&amp;"/></mixed-citation></ref><ref id="ref71"><mixed-citation id="cit71"><named-content content-type="citation-string">Adams R. D.; Gupta B.; Harkins A. B.
+Validation of Electrical Stimulation
+Models: Intracellular Calcium Measurement in Three-Dimensional Scaffolds. J. Neurophysiol.
+2017, 118 (2), 1415–1424. 10.1152/jn.00223.2017.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1152/jn.00223.2017"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5558030"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28592688"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Neurophysiol.&amp;title=Validation of Electrical Stimulation Models: Intracellular Calcium Measurement in Three-Dimensional Scaffolds&amp;author=R. D. Adams&amp;author=B. Gupta&amp;author=A. B. Harkins&amp;volume=118&amp;issue=2&amp;publication_year=2017&amp;pages=1415-1424&amp;pmid=28592688&amp;doi=10.1152/jn.00223.2017&amp;"/></mixed-citation></ref><ref id="ref72"><mixed-citation id="cit72"><named-content content-type="citation-string">Li S.; Lee D.-J.; Kim H.-Y.; Kim J.-Y.; Jung Y.-S.; Jung H.-S.
+Unraveled Roles
+of Cav1.2 in Proliferation and Stemness
+of Ameloblastoma. Cell Biosci.
+2022, 12 (1), 145. 10.1186/s13578-022-00873-9.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s13578-022-00873-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9440535"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36057617"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Biosci.&amp;title=Unraveled Roles of Cav1.2 in Proliferation and Stemness of Ameloblastoma&amp;author=S. Li&amp;author=D.-J. Lee&amp;author=H.-Y. Kim&amp;author=J.-Y. Kim&amp;author=Y.-S. Jung&amp;volume=12&amp;issue=1&amp;publication_year=2022&amp;pages=145&amp;pmid=36057617&amp;doi=10.1186/s13578-022-00873-9&amp;"/></mixed-citation></ref><ref id="ref73"><mixed-citation id="cit73"><named-content content-type="citation-string">Buchanan P. J.; McCloskey K. D.
+CaV Channels
+and Cancer: Canonical Functions Indicate
+Benefits of Repurposed Drugs as Cancer Therapeutics. Eur. Biophys. J.
+2016, 45 (7), 621–633. 10.1007/s00249-016-1144-z.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00249-016-1144-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5045480"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27342111"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Eur. Biophys. J.&amp;title=CaV Channels and Cancer: Canonical Functions Indicate Benefits of Repurposed Drugs as Cancer Therapeutics&amp;author=P. J. Buchanan&amp;author=K. D. McCloskey&amp;volume=45&amp;issue=7&amp;publication_year=2016&amp;pages=621-633&amp;pmid=27342111&amp;doi=10.1007/s00249-016-1144-z&amp;"/></mixed-citation></ref><ref id="ref74"><mixed-citation id="cit74"><named-content content-type="citation-string">Ribeiro M.; Elghajiji A.; Fraser S. P.; Burke Z. D.; Tosh D.; Djamgoz M. B. A.; Rocha P. R. F.
+Human Breast Cancer Cells Demonstrate
+Electrical Excitability. Front. Neurosci.
+2020, 14, 404. 10.3389/fnins.2020.00404.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fnins.2020.00404"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7204841"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32425751"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Neurosci.&amp;title=Human Breast Cancer Cells Demonstrate Electrical Excitability&amp;author=M. Ribeiro&amp;author=A. Elghajiji&amp;author=S. P. Fraser&amp;author=Z. D. Burke&amp;author=D. Tosh&amp;volume=14&amp;publication_year=2020&amp;pages=404&amp;pmid=32425751&amp;doi=10.3389/fnins.2020.00404&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="am4c12387_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 4d9f/11827599/79f77dbc2c36/am4c12387_si_001.pdf?><?cloudpmc-bucket app?><?size 1054855?><caption><p>am4c12387_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

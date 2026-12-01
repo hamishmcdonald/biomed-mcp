@@ -1,14 +1,14 @@
 ---
-title: "The Stability of Memories During Brain Remodeling: a Perspective , Communicative & Integrative Biology , 8(5): e1073424"
+title: "The stability of memories during brain remodeling: A perspective"
 year: "2015"
 doi: "10.1080/19420889.2015.1073424"
 source_format: "xml"
-source_path: "levin_archive\papers\2015BlackistonTheStabilityOfMemoriesDuringBrainRemodelingA.xml"
+source_path: "levin_archive/papers/2015BlackistonTheStabilityOfMemoriesDuringBrainRemodelingA.xml"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# The Stability of Memories During Brain Remodeling: a Perspective , Communicative & Integrative Biology , 8(5): e1073424
+# The stability of memories during brain remodeling: A perspective
 
 ## Abstract
 

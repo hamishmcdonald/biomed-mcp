@@ -1,16 +1,16 @@
 ---
-title: "Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life , arXiv"
+title: "Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life"
 year: "2026"
 doi: "10.48550/arXiv.2607.28250"
 source_format: "pdf"
-source_path: "levin_archive\papers\2026PigozziCausalOrganizationPriorToAndPromotingSelfReplication.pdf"
+source_path: "levin_archive/papers/2026PigozziCausalOrganizationPriorToAndPromotingSelfReplication.pdf"
 pages: 18
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life , arXiv
+# Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life
 
 Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life
 

@@ -3,7 +3,7 @@ title: "Characterization of innexin gene expression and functional roles of gap-
 year: "2005"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2005NogiCharacterizationOfInnexinGeneExpressionAndFunctionalR.xml"
+source_path: "levin_archive/papers/2005NogiCharacterizationOfInnexinGeneExpressionAndFunctionalR.xml"
 quality: "ok"
 quality_reasons: ""
 ---

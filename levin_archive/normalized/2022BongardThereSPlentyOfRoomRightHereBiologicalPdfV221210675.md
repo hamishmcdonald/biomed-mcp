@@ -1,16 +1,16 @@
 ---
-title: "There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-scale Machines , arXiv"
+title: "There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-Scale Machines"
 year: "2022"
 doi: "10.48550/arXiv.2212.10675"
 source_format: "pdf"
-source_path: "levin_archive\papers\2022BongardThereSPlentyOfRoomRightHereBiological.pdf"
+source_path: "levin_archive/papers/2022BongardThereSPlentyOfRoomRightHereBiological.pdf"
 pages: 41
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-scale Machines , arXiv
+# There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-Scale Machines
 
 There’s Plenty of Room Right Here: Biological Systems as Evolved, Overloaded, Multi-scale Machines
 

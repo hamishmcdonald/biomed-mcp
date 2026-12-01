@@ -1,16 +1,16 @@
 ---
-title: "Oncomorphic neural agent populations for resource-limited sequential learning , arXiv"
+title: "Oncomorphic neural agent populations for resource-limited sequential learning"
 year: "2025"
 doi: "10.48550/arXiv.2503.12743"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025MoredduOncomorphicNeuralAgentPopulationsForResourceLimitedSequentia.pdf"
+source_path: "levin_archive/papers/2025MoredduOncomorphicNeuralAgentPopulationsForResourceLimitedSequentia.pdf"
 pages: 17
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# Oncomorphic neural agent populations for resource-limited sequential learning , arXiv
+# Oncomorphic neural agent populations for resource-limited sequential learning
 
 Oncomorphic neural agent populations for resource-limited sequential learning
 

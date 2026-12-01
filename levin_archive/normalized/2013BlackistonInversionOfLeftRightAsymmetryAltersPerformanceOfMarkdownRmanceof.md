@@ -3,7 +3,7 @@ title: "Inversion of left–right asymmetry alters performance of Xenopus tadpol
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013BlackistonInversionOfLeftRightAsymmetryAltersPerformanceOf.md"
+source_path: "levin_archive/papers/2013BlackistonInversionOfLeftRightAsymmetryAltersPerformanceOf.md"
 quality: "ok"
 quality_reasons: ""
 ---

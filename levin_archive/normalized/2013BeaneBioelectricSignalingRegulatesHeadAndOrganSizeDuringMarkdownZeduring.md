@@ -3,7 +3,7 @@ title: "Bioelectric signaling regulates head and organ size during planarian reg
 year: "2013"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2013BeaneBioelectricSignalingRegulatesHeadAndOrganSizeDuring.md"
+source_path: "levin_archive/papers/2013BeaneBioelectricSignalingRegulatesHeadAndOrganSizeDuring.md"
 quality: "ok"
 quality_reasons: ""
 ---

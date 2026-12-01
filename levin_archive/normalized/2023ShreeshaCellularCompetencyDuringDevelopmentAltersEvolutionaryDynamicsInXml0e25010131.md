@@ -3,7 +3,7 @@ title: "Cellular Competency during Development Alters Evolutionary Dynamics in a
 year: "2023"
 doi: "10.3390/e25010131"
 source_format: "xml"
-source_path: "levin_archive\papers\2023ShreeshaCellularCompetencyDuringDevelopmentAltersEvolutionaryD.xml"
+source_path: "levin_archive/papers/2023ShreeshaCellularCompetencyDuringDevelopmentAltersEvolutionaryD.xml"
 quality: "ok"
 quality_reasons: ""
 ---

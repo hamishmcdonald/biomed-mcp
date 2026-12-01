@@ -1,16 +1,16 @@
 ---
-title: "What Lives? A meta-analysis of diverse opinions on the definition of life , arXiv"
+title: "What Lives? A Meta-Analysis of Diverse Opinions on the Definition of Life"
 year: "2025"
 doi: "10.48550/arXiv.2505.15849"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025BenderWhatLivesAMetaAnalysisOfDiverseOpinions.pdf"
+source_path: "levin_archive/papers/2025BenderWhatLivesAMetaAnalysisOfDiverseOpinions.pdf"
 pages: 54
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
 ---
 
-# What Lives? A meta-analysis of diverse opinions on the definition of life , arXiv
+# What Lives? A Meta-Analysis of Diverse Opinions on the Definition of Life
 
 What Lives? A meta-analysis of diverse opinions on the definition of life
 

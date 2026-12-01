@@ -30,7 +30,7 @@ M.L. is scientific co-founder of a company called Fauna Systems, which is involv
 
 ## Funder Information Declared
 
-Supplementary Material
+## Supplementary Material
 
 Thank you for your interest in spreading the word about bioRxiv.
 

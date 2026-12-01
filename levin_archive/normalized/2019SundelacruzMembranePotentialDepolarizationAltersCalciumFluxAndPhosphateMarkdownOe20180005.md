@@ -3,7 +3,7 @@ title: "Membrane Potential Depolarization Alters Calcium Flux and Phosphate Sign
 year: "2019"
 doi: "10.1089/bioe.2018.0005"
 source_format: "markdown"
-source_path: "levin_archive\papers\2019SundelacruzMembranePotentialDepolarizationAltersCalciumFluxAndPh.md"
+source_path: "levin_archive/papers/2019SundelacruzMembranePotentialDepolarizationAltersCalciumFluxAndPh.md"
 quality: "ok"
 quality_reasons: ""
 ---

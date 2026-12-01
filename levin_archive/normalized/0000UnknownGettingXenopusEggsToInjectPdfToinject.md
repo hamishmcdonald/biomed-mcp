@@ -3,7 +3,7 @@ title: "Getting Xenopus eggs to inject"
 year: ""
 doi: ""
 source_format: "pdf"
-source_path: "levin_archive\papers\0000UnknownGettingXenopusEggsToInject.pdf"
+source_path: "levin_archive/papers/0000UnknownGettingXenopusEggsToInject.pdf"
 pages: 2
 content_suspect: false
 quality: "fail"

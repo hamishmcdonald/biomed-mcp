@@ -3,7 +3,7 @@ title: "Stress sharing as cognitive glue for collective intelligences: A computa
 year: "2024"
 doi: "10.31219/osf.io/9y8ku"
 source_format: "markdown"
-source_path: "levin_archive\papers\2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligences.md"
+source_path: "levin_archive/papers/2024ShreeshaStressSharingAsCognitiveGlueForCollectiveIntelligences.md"
 quality: "ok"
 quality_reasons: ""
 ---

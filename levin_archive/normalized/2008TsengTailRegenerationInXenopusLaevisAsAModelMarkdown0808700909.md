@@ -3,7 +3,7 @@ title: "Tail Regeneration in Xenopus laevis as a Model for Understanding Tissue 
 year: "2008"
 doi: "10.1177/154405910808700909"
 source_format: "markdown"
-source_path: "levin_archive\papers\2008TsengTailRegenerationInXenopusLaevisAsAModel.md"
+source_path: "levin_archive/papers/2008TsengTailRegenerationInXenopusLaevisAsAModel.md"
 quality: "ok"
 quality_reasons: ""
 ---

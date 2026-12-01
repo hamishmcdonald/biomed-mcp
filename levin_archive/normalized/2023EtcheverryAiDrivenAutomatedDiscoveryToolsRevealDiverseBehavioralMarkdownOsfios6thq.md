@@ -3,10 +3,11 @@ title: "AI-driven automated discovery tools reveal diverse behavioral competenci
 year: "2023"
 doi: "10.31219/osf.io/s6thq"
 source_format: "markdown"
-source_path: "levin_archive\papers\2023EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehavioral.md"
+source_path: "levin_archive/papers/2023EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehavioral.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks
 
 #### Roles
@@ -191,7 +192,7 @@ For the main experiments on biological networks, the intervention space I ⊂ R 
 
 #### Biological networks database
 
-All the ODE models we use in this work are s, and that are handled by the SBMLtoODEjax simulator (as SBMLtoODEjax does not handle models with discrete events, custom functions, or other specific cases as detailed in Etcheverry et al., 2023b ). Note that the original models 37, 262, 263, 284, 454, 455, 459, 461, and 624 have been previously analyzed while clamping certain nodes at fixed values (as detailed in Supplementary file 1 ). Here, we relaxed this condition for a more realistic simulation in which all of the nodes' concentration are free to vary.
+All the ODE models we use in this work are downloaded from the BioModels database ( Glont, 2018 , Malik-Sheriff et al., 2020 ) in SBML format. From all models referenced on the website, we only consider the ones that are curated, that have at least three nodes, and that are handled by the SBMLtoODEjax simulator (as SBMLtoODEjax does not handle models with discrete events, custom functions, or other specific cases as detailed in Etcheverry et al., 2023b ). Note that the original models 37, 262, 263, 284, 454, 455, 459, 461, and 624 have been previously analyzed while clamping certain nodes at fixed values (as detailed in Supplementary file 1 ). Here, we relaxed this condition for a more realistic simulation in which all of the nodes' concentration are free to vary.
 
 To ensure the inclusion of models suitable for our analyses, we then applied specific filters to the collected models.
 
@@ -286,12 +287,16 @@ Aleksandra M Walczak, École Normale Supérieure - PSL, France.
 This paper was supported by the following grants:
 
 - Poietis Company
+ to Mayalen Etcheverry.
 
 Poietis Company
+ to Mayalen Etcheverry.
 
 - French National Association of Research and Technology
+ to Mayalen Etcheverry.
 
 French National Association of Research and Technology
+ to Mayalen Etcheverry.
 
 - French National Research Agency
 
@@ -341,7 +346,7 @@ Conceptualization, Resources, Supervision, Funding acquisition, Methodology, Wri
 
 ## Data availability
 
-Source code is available on GitHub (copy archived at Etcheverry et al., 2024 ). It contains experimental data and an executable notebook version of the paper to reproduce all paper figures. It also contains additional step-by-step tutorials to reproduce results from scratch for Figures 4, 6 and 8 and Figure 9 , as well as the codebase to reproduce the whole experimental campaign. All our codebase is open-source under MIT License. The ODE models we use in this work are
+Source code is available on GitHub (copy archived at Etcheverry et al., 2024 ). It contains experimental data and an executable notebook version of the paper to reproduce all paper figures. It also contains additional step-by-step tutorials to reproduce results from scratch for Figures 4, 6 and 8 and Figure 9 , as well as the codebase to reproduce the whole experimental campaign. All our codebase is open-source under MIT License. The ODE models we use in this work are downloaded from the BioModels database, and ID references of these models are detailed in Supplementary file 1 .
 
 ## References
 
@@ -843,107 +848,4 @@ This section collects any data citations, data availability statements, or suppl
 
 ## Data Availability Statement
 
-Source code is available on GitHub (copy archived at Etcheverry et al., 2024 ). It contains experimental data and an executable notebook version of the paper to reproduce all paper figures. It also contains additional step-by-step tutorials to reproduce results from scratch for Figures 4, 6 and 8 and Figure 9 , as well as the codebase to reproduce the whole experimental campaign. All our codebase is open-source under MIT License. The ODE models we use in this work are
-
-## Bibliography
-
-- {{cite key="Sanz_Ezquerro_et_al__2017" text="Sanz-Ezquerro et al., 2017"}}
-- {{cite key="Balleza_et_al__2008" text="Balleza et al., 2008"}}
-- {{cite key="Huang_et_al__2005" text="Huang et al., 2005"}}
-- {{cite key="Davidson_2010" text="Davidson, 2010"}}
-- {{cite key="Peter_and_Davidson_2011" text="Peter and Davidson, 2011"}}
-- {{cite key="Tusscher_and_Hogeweg_2011" text="Tusscher and Hogeweg, 2011"}}
-- {{cite key="Kim_and_Sayama_2018" text="Kim and Sayama, 2018"}}
-- {{cite key="Srivastava_2021" text="Srivastava, 2021"}}
-- {{cite key="Singh_et_al__2018" text="Singh et al., 2018"}}
-- {{cite key="Qin_et_al__2019" text="Qin et al., 2019"}}
-- {{cite key="Fazilaty_et_al__2019" text="Fazilaty et al., 2019"}}
-- {{cite key="Davies_and_Levin_2022" text="Davies and Levin, 2022"}}
-- {{cite key="Toda_et_al__2018" text="Toda et al., 2018"}}
-- {{cite key="Toda_et_al__2020" text="Toda et al., 2020"}}
-- {{cite key="Ho_and_Morsut_2021" text="Ho and Morsut, 2021"}}
-- {{cite key="Santorelli_et_al__2019" text="Santorelli et al., 2019"}}
-- {{cite key="Jong_2002" text="Jong, 2002"}}
-- {{cite key="Schlitt_and_Brazma_2007" text="Schlitt and Brazma, 2007"}}
-- {{cite key="Fetrow_and_Babbitt_2018" text="Fetrow and Babbitt, 2018"}}
-- {{cite key="Vela_2019" text="Vela, 2019"}}
-- {{cite key="Glont_2018" text="Glont, 2018"}}
-- {{cite key="Malik_Sheriff_et_al__2020" text="Malik-Sheriff et al., 2020"}}
-- {{cite key="Kauffman_1993" text="Kauffman, 1993"}}
-- {{cite key="Kauffman_1995" text="Kauffman, 1995"}}
-- {{cite key="Abramson_and_Levin_2021" text="Abramson and Levin, 2021"}}
-- {{cite key="Levin_2016" text="Levin, 2016"}}
-- {{cite key="Dodig_Crnkovic_2022" text="Dodig-Crnkovic, 2022"}}
-- {{cite key="Katz_et_al__2018" text="Katz et al., 2018"}}
-- {{cite key="Csermely_et_al__2020" text="Csermely et al., 2020"}}
-- {{cite key="Fields_and_Levin_2022" text="Fields and Levin, 2022"}}
-- {{cite key="Watson_et_al__2010" text="Watson et al., 2010"}}
-- {{cite key="Mathews_et_al__2023" text="Mathews et al., 2023"}}
-- {{cite key="Lagasse_and_Levin_2023" text="Lagasse and Levin, 2023"}}
-- {{cite key="Clawson_and_Levin_2023" text="Clawson and Levin, 2023"}}
-- {{cite key="Krist_et_al__2021" text="Krist et al., 2021"}}
-- {{cite key="Hanczyc_et_al__2011" text="Hanczyc et al., 2011"}}
-- {{cite key="Rosenblueth_et_al__1943" text="Rosenblueth et al., 1943"}}
-- {{cite key="Bongard_and_Levin_2021" text="Bongard and Levin, 2021"}}
-- {{cite key="Levin_2022" text="Levin, 2022"}}
-- {{cite key="Lyon_2006" text="Lyon, 2006"}}
-- {{cite key="Barandiaran_and_Moreno_2006" text="Barandiaran and Moreno, 2006"}}
-- {{cite key="Lengeler_2000" text="Lengeler, 2000"}}
-- {{cite key="McGivern_2020" text="McGivern, 2020"}}
-- {{cite key="Levin_2023b" text="Levin, 2023b"}}
-- {{cite key="Pezzulo_and_Levin_2015" text="Pezzulo and Levin, 2015"}}
-- {{cite key="Pezzulo_and_Levin_2016" text="Pezzulo and Levin, 2016"}}
-- {{cite key="Wong_et_al__2008" text="Wong et al., 2008"}}
-- {{cite key="Samuel_et_al__2018" text="Samuel et al., 2018"}}
-- {{cite key="Baum_2007" text="Baum, 2007"}}
-- {{cite key="Lobo_et_al__2014" text="Lobo et al., 2014"}}
-- {{cite key="Stucki_1979" text="Stucki, 1979"}}
-- {{cite key="Ingalls_2004" text="Ingalls, 2004"}}
-- {{cite key="Ingalls_2008" text="Ingalls, 2008"}}
-- {{cite key="Dang_et_al__2011" text="Dang et al., 2011"}}
-- {{cite key="Rozum_and_Albert_2022" text="Rozum and Albert, 2022"}}
-- {{cite key="Steinway_et_al__2015" text="Steinway et al., 2015"}}
-- {{cite key="Albert_2015" text="Albert, 2015"}}
-- {{cite key="Fontanals_et_al__2020" text="Fontanals et al., 2020"}}
-- {{cite key="Murrugarra_et_al__2016" text="Murrugarra et al., 2016"}}
-- {{cite key="Choo_et_al__2018" text="Choo et al., 2018"}}
-- {{cite key="Choo_et_al__2019" text="Choo et al., 2019"}}
-- {{cite key="Paladugu_et_al__2006" text="Paladugu et al., 2006"}}
-- {{cite key="Noman_et_al__2015" text="Noman et al., 2015"}}
-- {{cite key="Hiscock_2019" text="Hiscock, 2019"}}
-- {{cite key="Shen_et_al__2021" text="Shen et al., 2021"}}
-- {{cite key="Camacho_et_al__2018" text="Camacho et al., 2018"}}
-- {{cite key="Volk_et_al__2020" text="Volk et al., 2020"}}
-- {{cite key="Kitano_2007a" text="Kitano, 2007a"}}
-- {{cite key="Manicka_and_Levin_2019" text="Manicka and Levin, 2019"}}
-- {{cite key="Biswas_et_al__2021" text="Biswas et al., 2021"}}
-- {{cite key="Biswas_et_al__2023" text="Biswas et al., 2023"}}
-- {{cite key="Baranes_and_Oudeyer_2013" text="Baranes and Oudeyer, 2013"}}
-- {{cite key="Forestier_et_al__2022" text="Forestier et al., 2022"}}
-- {{cite key="Grizou_et_al__2020" text="Grizou et al., 2020"}}
-- {{cite key="Falk_et_al__2024" text="Falk et al., 2024"}}
-- {{cite key="Reinke_et_al__2020" text="Reinke et al., 2020"}}
-- {{cite key="Etcheverry_et_al__2020" text="Etcheverry et al., 2020"}}
-- {{cite key="Hamon_et_al__2024" text="Hamon et al., 2024"}}
-- {{cite key="Kitano_2007b" text="Kitano, 2007b"}}
-- {{cite key="Barkoulas_2015" text="Barkoulas, 2015"}}
-- {{cite key="Ingolia_2004" text="Ingolia, 2004"}}
-- {{cite key="Ma_et_al__2006" text="Ma et al., 2006"}}
-- {{cite key="Deutscher_et_al__2006" text="Deutscher et al., 2006"}}
-- {{cite key="Dassow_et_al__2000" text="Dassow et al., 2000"}}
-- {{cite key="Lehman_and_Stanley_2011" text="Lehman and Stanley, 2011"}}
-- {{cite key="Kwang_Hyun_et_al__2003" text="Kwang-Hyun et al., 2003"}}
-- {{cite key="McInnes_et_al__2017" text="McInnes et al., 2017"}}
-- {{cite key="Lehman_and_Stanley_2008" text="Lehman and Stanley, 2008"}}
-- {{cite key="Cully_et_al__2015" text="Cully et al., 2015"}}
-- {{cite key="Pugh_et_al__2016" text="Pugh et al., 2016"}}
-- {{cite key="Doncieux_et_al__2019" text="Doncieux et al., 2019"}}
-- {{cite key="Benureau_2015" text="Benureau, 2015"}}
-- {{cite key="Bell_and_Gilan_2020" text="Bell and Gilan, 2020"}}
-- {{cite key="Rizk_et_al__2009" text="Rizk et al., 2009"}}
-- {{cite key="Walcott_1996" text="Walcott, 1996"}}
-- {{cite key="Luschi_et_al__2001" text="Luschi et al., 2001"}}
-- {{cite key="Bisch_Knaden_and_Wehner_2001" text="Bisch-Knaden and Wehner, 2001"}}
-- {{cite key="Abramson_1994" text="Abramson, 1994"}}
-- {{cite key="Li_and_Wang_2013" text="Li and Wang, 2013"}}
-- {{cite key="Li_and_Wang_2014" text="Li and Wang, 2014"}}
+Source code is available on GitHub (copy archived at Etcheverry et al., 2024 ). It contains experimental data and an executable notebook version of the paper to reproduce all paper figures. It also contains additional step-by-step tutorials to reproduce results from scratch for Figures 4, 6 and 8 and Figure 9 , as well as the codebase to reproduce the whole experimental campaign. All our codebase is open-source under MIT License. The ODE models we use in this work are downloaded from the BioModels database, and ID references of these models are detailed in Supplementary file 1 .

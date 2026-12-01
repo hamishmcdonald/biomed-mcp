@@ -3,10 +3,11 @@ title: "Bioelectric memory: modeling resting potential bistability in amphibian 
 year: "2015"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2015LawBioelectricMemoryModelingRestingPotentialBistabilityIn.xml"
+source_path: "levin_archive/papers/2015LawBioelectricMemoryModelingRestingPotentialBistabilityIn.xml"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells
 
 ## Abstract
@@ -38,14 +39,54 @@ A key property of developmental bioelectricity is the ability of key cells to ma
 ## Conductance models
 
 Membrane potentials evolve in time due to currents that flow across the membrane through populations of ion channels, and these channel populations themselves activate or inactivate at rates that often depend on the membrane potential. Conductance models are systems of ordinary differential equations that allow one to simulate and interpret these interdependent processes. The elementary theory is due essentially to Hodgkin and Huxley [{{cite key="CR48" doi="10.1113/jphysiol.1952.sp004717" pmid="14946713" label="48." text="Hodgkin et al., 1952"}}], and recapitulated in some detail in Additional file 1: Section 1. The standard form for this system is in terms of current:1\documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  -C\frac{dV}{dt}={I}_{ext}+{\displaystyle \sum_i{g}_i\cdot \left(V-{E}_i\right)}−CdVdt=Iext+∑igi⋅V−Ei
 
 where *i* indexes the ion channels, *C* is the membrane capacitance, *V* the membrane potential, *I**ext* a source of external current (e.g. a voltage clamp), and *E* the reversal potential of an ion channel. Each channel conductance *g**i* takes the form2\documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  g=\overline{g}{m}^a{h}^bg=g¯mahb
 
 where *a* and *b* are natural numbers and \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \overline{g}g¯ is the maximal conductance for that channel. The functions *m*(*V*, *t*) and *h*(*V*, *t*) are themselves governed by the differential equations:3\documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  {\tau}_m\frac{dm}{dt}={m}_{\infty }-mτmdmdt=m∞−m4\documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  {\tau}_h\frac{dh}{dt}={h}_{\infty }-hτhdhdt=h∞−h
 
 and the functions *x*∞(*V*) and *τ**x*(*V*) are experimentally determined (typically by voltage clamping; [{{cite key="CR49" doi="10.1113/jphysiol.1952.sp004718" pmid="14946714" label="49." text="Hodgkin et al., 1952"}}]). The steady-state activity *x*∞ is typically fit to a sigmoid function ranging the interval [0,1], and the relaxation time *τ**x* is usually approximately Gaussian (e.g. [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]). Together, these two functions describe the voltage-dependence of channel kinetics.
@@ -53,13 +94,45 @@ and the functions *x*∞(*V*) and *τ**x*(*V*) are experimentally determined (ty
 ## Definition of bistability
 
 A fixed point in voltage is a point at which \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}=0dVdt=0, and such a point is called asymptotically stable (or an *attractor*) if, given a nearby initial voltage and time derivative thereof, the system always evolves toward that voltage value. When assessing stability by simulation, we will adopt a looser convention, saying a conductance model is bistable, or has two *memories*, if for all chosen initial voltages in the physiological range, the dynamics evolve toward one of two final voltages. Mono- and multistability are defined similarly.
 
 ## Timescales and phase portrait analysis
 
 Some channel models are tractable to analytic methods that can guarantee multistability. To wit, the membrane timescale is \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  {\tau}_{membrane}=\frac{{\overline{g}}_{leak}}{C}τmembrane=g¯leakC, corresponding to the relaxation time of a simple RC circuit with the leak channel as resistor and membrane as capacitor; so-called *fast* channel variables with *τ**x* < < *τ**membrane* are amenable to a reduction of variables *x*(*V*, *t*) ≈ *x*∞(*V*) [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]. When all channel variables are fast, the system can be expressed one-dimensionally as \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}=f(V)dVdt=fV, and the dynamics are qualitatively captured by the phase portrait method illustrated in Fig. 2. One may verify by visual inspection that such systems have memories: those roots of *f*(*V*) where the slope \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \frac{d}{dV}f(V)ddVfV is negative.
 
 ## Methods
@@ -77,7 +150,23 @@ The ion channel models were recalibrated to one of two sets of mock experimental
 ## Membrane constants and channel timescales
 
 We let the membrane capacitance *C* = 1 *μF*/*cm*2 and the leak conductance \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  {\overline{g}}_{leak}=200\mu S/c{m}^2g¯leak=200μS/cm2, corresponding to a linear membrane time constant *τ**membrane* = 5 *ms*. Timescale ranges were computed for the transition region of all channel variables in the following way: the voltages at which *x*∞ = 0.05 and *x*∞ = 0.95 were computed, and *τ**x* was then evaluated at these voltages to obtain an effective timescale range for membrane variables. We classified as fast all variables whose effective timescale range fell below the membrane time constant (Table 3) non-leak channels had maximum conductance set to \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  {\overline{g}}_i=2mS/c{m}^2g¯i=2mS/cm2: ten times the leak conductance.Table 3Simulated ion channelsChannelRemarksReferenceCav2.1Fast, Persistent[{{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}}]Cav2.2[{{cite key="CR55" doi="10.1016/S0306-4522(97)00351-5" pmid="9607715" label="55." text="Huang et al., 1998"}}]Cav2.3[{{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}}]Cav3.3[{{cite key="CR63" doi="10.1113/jphysiol.2006.114496" pmid="17082234" label="63." text="Traboulsie et al., 2007"}}]HCN1Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN2Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN3Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]HCN4Persistent[{{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}]Kir2.1Fast activation[{{cite key="CR56" doi="10.1113/jphysiol.2005.085746" pmid="16109731" label="56." text="Makary et al., 2005"}}]Kv1.1[{{cite key="CR52" doi="10.1126/science.2539643" pmid="2539643" label="52." text="Christie et al., 1989"}}]Kv1.2[{{cite key="CR61" doi="10.1016/S0014-2999(96)00556-0" pmid="8957259" label="61." text="Sprunger et al., 1996"}}]Kv1.4[{{cite key="CR62" doi="10.1002/j.1460-2075.1989.tb08483.x" pmid="2555158" label="62." text="Stuhmer et al., 1989"}}]Kv1.6[{{cite key="CR54" doi="10.1002/j.1460-2075.1990.tb08299.x" pmid="2347305" label="54." text="Grupe et al., 1990"}}]Kv2.1[{{cite key="CR64" doi="10.1016/0896-6273(90)90082-Q" pmid="2206531" label="64." text="VanDongen et al., 1990"}}]Kv2.2[{{cite key="CR59" doi="10.1152/ajpgi.1998.274.5.G901" pmid="9612272" label="59." text="Schmalz et al., 1998"}}]Nav1.3Fast activation[{{cite key="CR53" doi="10.1523/JNEUROSCI.21-16-05952.2001" pmid="11487618" label="53." text="Cummins et al., 2001"}}]Nav1.6Fast, Persistent[{{cite key="CR60" doi="10.1523/JNEUROSCI.18-16-06093.1998" pmid="9698304" label="60." text="Smith et al., 1998"}}]See text for definition of fast variables and persistent channels
 
 ## Combinatorial model construction and simulation
@@ -95,9 +184,25 @@ The channel models considered included four major families: HCN channels as well
 ## Nav1.6 + leak is bistable in mammalian models
 
 We first investigated in some detail the known bistability in the mammalian Nav1.6 + leak model (*cf*. the Na,p + leak model so-called in [{{cite key="CR50" label="50." text="Izhikevich, 2007"}}]), both by simulation and through the phase portrait method. After the fast channel reduction, the model is:5\documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  -C\frac{dV}{dt}=\frac{{\overline{g}}_{Na}}{1+{e}^{-0.1565\cdot \left(V+17\right)}}\cdot \left(V-{E}_{Na}\right)+{\overline{g}}_{leak}\cdot \left(V-{E}_{leak}\right)+{I}_{ext}−CdVdt=g¯Na1+e−0.1565⋅V+17⋅V−ENa+g¯leak⋅V−Eleak+Iext
 
 where *E**Na* = 60 *mV* and *E**leak* = − 67 *mV*. Transmembrane currents near one equilibrium are visualized directly in Fig. 1b, c and voltage evolution near clamp release is shown in Fig. 1d. The former illustrates one part of the simple underlying mechanism: at the high-voltage memory, the *Na* channels are largely open and overwhelm the leak channel current so that the voltage approaches the sodium reversal potential. At the low-voltage memory, the *Na* channels are closed, and the voltage approaches an equilibrium near the leak reversal. This system’s dynamics are further elucidated in the phase portrait in Fig. 2a, where the voltage evolves in the direction of \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \frac{dV}{dt}dVdt (black arrowheads). Two memory voltages may be ascertained from this diagram, and simulations from 30 clamped initial conditions (Fig. 2b) confirmed that voltages evolve toward one of these two equilibria. Thus, in mammals, if Nav1.6 and leak channels are the ion channels predominantly expressed in a cell, and if the sodium channels are overexpressed relative to the leak channels, one might expect two stable memory states: one near the sodium reversal and one near the leak reversal.Fig. 1Modeling of voltage stability for ion channel combinations. Our approach for retrieving, calibrating, and simulating is diagrammed in (**a**). Currents (suppresing a factor of 2) for an arbitrary ion channel are schematized geometrically in (**b**); inward or outward currents are represented by wedge areas inside or outside the circle, respectively (**c**) Currents diagrammed using the method illustrated in **b** at three voltages above (*top*), below (*bottom*) and at (*middle*) a stable equilibrium for the Nav1.6 + leak model system, in mammals, with a 10:1 ratio of maximal conductances between Nav1.6 and leak channels. Arrows indicate the direction of voltage evolution. Note that in these diagrams, *V* and *E* have been shifted by +150 mV to be strictly positive. **d** Simulations of voltage evolution in the mammalian Nav1.6 + leak model after a 50 *ms* initial voltage-clamping period, with corresponding currents as indicated in **c**Fig. 2Phase-space diagrams and simulations demonstrate Nav1.6 + leak is bistable for mammalian cells but not for amphibian oocytes. We compared the phase spaces and membrane voltage dynamics for the Nav1.6 + leak model (with 10:1 maximal conductance ratio) under mammalian and amphibian oocyte conditions. **a** Phase plane for the timescale-reduced Nav1.6 + leak model for mammals and **b** corresponding simulations of voltage evolution. **c** Phase plane of the same ion channels expressed in amphibian oocyte models with corresponding simulation in (**d**). Black arrows in (**a**) and (**c**) indicate the direction of voltage evolution. Red curves indicate dV/dt as a function of V for the combined system, while blue (resp. green) indicates dV/dt supposing the Nav1.6 channel (resp. leak channel) were expressed alone. In the simulations, 30 initial voltages were chosen ranging from −140 to 150 *mV* and clamped for 50 *ms* before release. The model is bistable in the mammalian case, but monostable in the amphibian case
 
 ## Nav1.6 + leak is monostable in amphibian oocyte models
@@ -133,7 +238,23 @@ Although our models assert a specific 2 *mS*/*cm*2 maximal conductance for its n
 Interestingly, the specific channels we identified are already implicated in examples of bioelectric control of patterning. For example, Kir2.1 is known to regulate muscle cell differentiation [{{cite key="CR83" doi="10.1242/dev.011387" pmid="18216177" label="83." text="Hinard et al., 2008"}}–{{cite key="CR86" doi="10.1093/hmg/ddu462" pmid="25205110" label="86." text="Sacco et al., 2014"}}] and craniofacial patterning (being responsible for Andersen Tawil Syndrome and its craniofacial deformities [{{cite key="CR87" doi="10.1242/dev.078592" pmid="22949619" label="87." text="Dahal et al., 2012"}}–{{cite key="CR89" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="89." text="Tristani-Firouzi et al., 2010"}}]). Likewise, the NaV1.6 channel is implicated in neural development [{{cite key="CR90" doi="10.1016/j.neuron.2013.09.012" pmid="24139034" label="90." text="Black et al., 2013"}}–{{cite key="CR92" doi="10.1242/dev.02559" pmid="16943272" label="92." text="Pineda et al., 2006"}}].
 
 The ion channels we have simulated, of course, do not represent channels in totality, and our work highlights the need for further contributions to databases such as Channelpedia; Nav1.2 and Nav1.5, for instance, are also strongly implicated in patterning [{{cite key="CR33" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="33." text="Tseng et al., 2010"}}] and cellular controls [{{cite key="CR93" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="93." text="Onkal et al., 2009"}}–{{cite key="CR95" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="95." text="Yang et al., 2012"}}] but not found in this database. More complete repositories of channel models should facilitate further discoveries based on combinatorial approaches such as this one. However, given the set we have simulated, the relative rarity of channels capable of generating bistable voltage patterns raises the possibility that three- and higher-fold stability is *not possible* for uncoupled cells in uniform bath conditions without the aid of regulatory processes or modulators that alter the level of ion channel expression or efficacy. This hypothesis would be falsified if a combination of fast ion channels could be found such that the Equation (1) has 5 or more zero crossings with derivatives of alternating sign. If membrane voltage multistability indeed represents a switch affecting cell metabolism, then a deeper search for higher-fold stability would certainly be worthwhile. This, however, may depend on the relative expression levels of different ion channel populations. Maximizing the number of memories for an arbitrary set of fast ion channel models is equivalent to the following optimization problem: \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \underset{\overline{\mathbf{g}}}{ \arg \max}\left|r\left(f\left(V,\overline{\mathbf{g}}\right)\right)\right|argmaxg¯|rfVg¯|, where *f* is the right hand side of equation (1), \documentclass[12pt]{minimal}
+ \usepackage{amsmath}
+ \usepackage{wasysym} 
+ \usepackage{amsfonts} 
+ \usepackage{amssymb} 
+ \usepackage{amsbsy}
+ \usepackage{mathrsfs}
+ \usepackage{upgreek}
+ \setlength{\oddsidemargin}{-69pt}
  \overline{\mathbf{g}}g¯ is a vector of maximal conductances, and |*r*(⋅)| counts the real roots of a function.
 
 However, it is not necessary that individual cells shoulder all the burden for multistability. Given that evidence indicates many locally stable voltages existing concurrently in frog embryos, it is likely that gap-junction coupling plays a much larger role *in vivo* than in the relatively simple ion channel dynamics we have depicted here. Moreover, the memories we have approached here are fixed points: zero-dimensional subspaces of the phase space. There is certainly no reason that higher-dimensional attractors - stable voltage oscillations, for instance - should not also be considered as candidates for functional memories, although the means of transduction between membrane potential oscillations and cell metabolic processes is less obvious. Finally, it should be noted that *in vivo*, some cells are able to regulate both internal and external ion levels as well as the complement of ion channels, allowing them to fine-tune the stability points of any voltage memories. Future studies must examine the constraints and capabilities of such self-tuning electric networks in the context of multicellular tissues.
@@ -152,113 +273,105 @@ Additional file 1:**Supplementary Materials.** (PDF 261 kb)
 
 ## Bibliography
 
-- {{cite key="CR1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="1." text="Adams, 2008"}}
-- {{cite key="CR2" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="2." text="Levin, 2014"}}
-- {{cite key="CR3" label="3." text="Borgens et al., 1989"}}
-- {{cite key="CR7" label="7." text="Lund, 1947"}}
-- {{cite key="CR8" doi="10.4161/cc.8.21.9888" pmid="19823012" label="8." text="Blackiston et al., 2009"}}
-- {{cite key="CR13" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="13." text="Sundelacruz et al., 2009"}}
-- {{cite key="CR14" doi="10.1186/s12861-015-0051-3" pmid="25591552" label="14." text="Kruger et al., 2015"}}
-- {{cite key="CR15" doi="10.1038/286084a0" pmid="7393329" label="15." text="Woodruff et al., 1980"}}
-- {{cite key="CR16" doi="10.1002/dvdy.22685" pmid="21761475" label="16." text="Vandenberg et al., 2011"}}
-- {{cite key="CR17" doi="10.1242/dev.02341" pmid="16554361" label="17." text="Adams et al., 2006"}}
-- {{cite key="CR19" doi="10.1159/000129628" pmid="18453744" label="19." text="Morokuma et al., 2008"}}
-- {{cite key="CR20" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="20." text="Pai et al., 2015"}}
-- {{cite key="CR21" doi="10.1007/s13311-014-0317-7" pmid="25449797" label="21." text="Blackiston et al., 2015"}}
-- {{cite key="CR22" doi="10.1167/iovs.08-2743" pmid="18836173" label="22." text="Nuckels et al., 2009"}}
-- {{cite key="CR23" doi="10.1242/dev.073759" pmid="22159581" label="23." text="Pai et al., 2012"}}
-- {{cite key="CR24" doi="10.1242/dmm.005561" pmid="20959630" label="24." text="Blackiston et al., 2011"}}
-- {{cite key="CR26" doi="10.1016/j.canlet.2012.03.036" pmid="22484465" label="26." text="Yildirim et al., 2012"}}
-- {{cite key="CR27" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="27." text="Beane et al., 2011"}}
-- {{cite key="CR28" doi="10.1371/journal.pgen.1004080" pmid="24453984" label="28." text="Perathoner et al., 2014"}}
-- {{cite key="CR29" doi="10.1089/scd.2010.0484" pmid="21126173" label="29." text="Lange et al., 2011"}}
-- {{cite key="CR31" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="31." text="Sundelacruz et al., 2013"}}
-- {{cite key="CR32" doi="10.1242/dev.02812" pmid="17329365" label="32." text="Adams et al., 2007"}}
-- {{cite key="CR33" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="33." text="Tseng et al., 2010"}}
-- {{cite key="CR34" doi="10.1002/bies.201100136" pmid="22237730" label="34." text="Levin, 2012"}}
-- {{cite key="CR35" doi="10.1002/ar.22495" pmid="22933452" label="35." text="Tseng et al., 2012"}}
-- {{cite key="CR36" doi="10.1089/soro.2014.0011" label="36." text="Mustard et al., 2014"}}
-- {{cite key="CR37" doi="10.1016/B978-0-12-391498-9.00011-5" pmid="24512713" label="37." text="Chara et al., 2014"}}
-- {{cite key="CR39" doi="10.1103/PhysRevLett.114.138101" pmid="25884138" label="39." text="Werner et al., 2015"}}
-- {{cite key="CR40" doi="10.1242/bio.20133665" pmid="23519324" label="40." text="Adams et al., 2013"}}
-- {{cite key="CR42" doi="10.4161/cib.22595" pmid="23802040" label="42." text="Tseng et al., 2013"}}
-- {{cite key="CR43" doi="10.1089/soro.2014.0014" label="43." text="Doursat et al., 2014"}}
-- {{cite key="CR44" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="44." text="Kamm et al., 2014"}}
-- {{cite key="CR45" doi="10.1002/wsbm.1236" pmid="23897652" label="45." text="Levin, 2013"}}
-- {{cite key="CR46" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="46." text="Levin et al., 2012"}}
-- {{cite key="CR47" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="47." text="Binggeli et al., 1986"}}
-- {{cite key="CR48" doi="10.1113/jphysiol.1952.sp004717" pmid="14946713" label="48." text="Hodgkin et al., 1952"}}
-- {{cite key="CR49" doi="10.1113/jphysiol.1952.sp004718" pmid="14946714" label="49." text="Hodgkin et al., 1952"}}
-- {{cite key="CR50" label="50." text="Izhikevich, 2007"}}
-- {{cite key="CR51" doi="10.3389/fninf.2011.00036" pmid="22232598" label="51." text="Ranjan et al., 2011"}}
-- {{cite key="CR52" doi="10.1126/science.2539643" pmid="2539643" label="52." text="Christie et al., 1989"}}
-- {{cite key="CR65" doi="10.1073/pnas.0305167101" pmid="14724293" label="65." text="Yu et al., 2004"}}
-- {{cite key="CR66" label="66." text="66."}}
-- {{cite key="CR67" doi="10.1145/1089014.1089020" label="67." text="Hindmarsh et al., 2005"}}
-- {{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}}
-- {{cite key="CR55" doi="10.1016/S0306-4522(97)00351-5" pmid="9607715" label="55." text="Huang et al., 1998"}}
-- {{cite key="CR63" doi="10.1113/jphysiol.2006.114496" pmid="17082234" label="63." text="Traboulsie et al., 2007"}}
-- {{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}}
-- {{cite key="CR56" doi="10.1113/jphysiol.2005.085746" pmid="16109731" label="56." text="Makary et al., 2005"}}
-- {{cite key="CR61" doi="10.1016/S0014-2999(96)00556-0" pmid="8957259" label="61." text="Sprunger et al., 1996"}}
-- {{cite key="CR62" doi="10.1002/j.1460-2075.1989.tb08483.x" pmid="2555158" label="62." text="Stuhmer et al., 1989"}}
-- {{cite key="CR54" doi="10.1002/j.1460-2075.1990.tb08299.x" pmid="2347305" label="54." text="Grupe et al., 1990"}}
-- {{cite key="CR64" doi="10.1016/0896-6273(90)90082-Q" pmid="2206531" label="64." text="VanDongen et al., 1990"}}
-- {{cite key="CR59" doi="10.1152/ajpgi.1998.274.5.G901" pmid="9612272" label="59." text="Schmalz et al., 1998"}}
-- {{cite key="CR53" doi="10.1523/JNEUROSCI.21-16-05952.2001" pmid="11487618" label="53." text="Cummins et al., 2001"}}
-- {{cite key="CR60" doi="10.1523/JNEUROSCI.18-16-06093.1998" pmid="9698304" label="60." text="Smith et al., 1998"}}
-- {{cite key="CR68" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" label="68." text="Felipe et al., 2006"}}
-- {{cite key="CR70" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="70." text="Masotti et al., 2015"}}
-- {{cite key="CR71" doi="10.1186/gb-2001-2-10-reviews1029" pmid="11597339" label="71." text="Beck et al., 2001"}}
-- {{cite key="CR72" doi="10.3389/fphys.2014.00519" pmid="25646081" label="72." text="Chernet et al., 2015"}}
-- {{cite key="CR73" label="73." text="Gerstner et al., 2002"}}
-- {{cite key="CR74" doi="10.1016/S0006-3495(99)77345-5" pmid="10096884" label="74." text="Egelman et al., 1999"}}
-- {{cite key="CR75" doi="10.1073/pnas.0305167101" pmid="14724293" label="75." text="Yu, 2004"}}
-- {{cite key="CR76" doi="10.1152/jn.00251.2011" pmid="21525363" label="76." text="Fortin et al., 2011"}}
-- {{cite key="CR77" doi="10.1021/jp508304h" pmid="25286866" label="77." text="Cervera et al., 2014"}}
-- {{cite key="CR82" doi="10.1113/jphysiol.2001.013136" pmid="11882679" label="82." text="Williams et al., 2002"}}
-- {{cite key="CR83" doi="10.1242/dev.011387" pmid="18216177" label="83." text="Hinard et al., 2008"}}
-- {{cite key="CR86" doi="10.1093/hmg/ddu462" pmid="25205110" label="86." text="Sacco et al., 2014"}}
-- {{cite key="CR87" doi="10.1242/dev.078592" pmid="22949619" label="87." text="Dahal et al., 2012"}}
-- {{cite key="CR89" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="89." text="Tristani-Firouzi et al., 2010"}}
-- {{cite key="CR90" doi="10.1016/j.neuron.2013.09.012" pmid="24139034" label="90." text="Black et al., 2013"}}
-- {{cite key="CR92" doi="10.1242/dev.02559" pmid="16943272" label="92." text="Pineda et al., 2006"}}
-- {{cite key="CR93" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="93." text="Onkal et al., 2009"}}
-- {{cite key="CR95" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="95." text="Yang et al., 2012"}}
-- {{cite key="CR96" doi="10.1016/S0006-3495(94)80518-1" pmid="7524708" label="96." text="Marom et al., 1994"}}
-- {{cite key="CR97" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" label="97." text="Levin, 2007"}}
-- {{cite key="CR99" doi="10.1016/j.bbamem.2012.05.026" pmid="22659675" label="99." text="Pereda et al., 2013"}}
-- {{cite key="CR100" doi="10.1101/pdb.prot067702" pmid="22474652" label="100." text="Adams et al., 2012"}}
-- {{cite key="CR101" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="101." text="Adams et al., 2013"}}
-- {{cite key="CR9" doi="10.1152/physrev.00020.2004" pmid="15987799" label="9." text="McCaig et al., 2005"}}
-- {{cite key="CR12" doi="10.1002/bies.20656" pmid="17935197" label="12." text="Stewart et al., 2007"}}
-- {{cite key="CR102" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="102." text="Chernet et al., 2013"}}
-- {{cite key="CR1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="1." text="Adams et al., 2008"}}
-- {{cite key="CR2" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="2." text="Levin et al., 2014"}}
-- {{cite key="CR4" doi="10.1086/394488" label="4." text="Burr et al., 1935"}}
-- {{cite key="CR5" doi="10.1159/000224545" pmid="5495918" label="5." text="Cone et al., 1970"}}
-- {{cite key="CR6" label="6." text="Jaffe et al., 1979"}}
-- {{cite key="CR7" label="7." text="Lund et al., 1947"}}
-- {{cite key="CR10" doi="10.1016/S0070-2153(03)58001-2" pmid="14711011" label="10." text="Nuccitelli et al., 2003"}}
-- {{cite key="CR11" label="11." text="Pullar et al., 2011"}}
-- {{cite key="CR18" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="18." text="Levin et al., 2002"}}
-- {{cite key="CR25" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="25." text="Lobikin et al., 2012"}}
-- {{cite key="CR30" doi="10.1371/journal.pone.0003737" pmid="19011685" label="30." text="Sundelacruz et al., 2008"}}
-- {{cite key="CR34" doi="10.1002/bies.201100136" pmid="22237730" label="34." text="Levin et al., 2012"}}
-- {{cite key="CR38" doi="10.1098/rsif.2013.0918" pmid="24402915" label="38." text="Lobo et al., 2014"}}
-- {{cite key="CR41" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" label="41." text="Hechavarria et al., 2010"}}
-- {{cite key="CR45" doi="10.1002/wsbm.1236" pmid="23897652" label="45." text="Levin et al., 2013"}}
-- {{cite key="CR50" label="50." text="Izhikevich et al., 2007"}}
-- {{cite key="CR69" doi="10.1007/s13312-011-0008-y" pmid="21317470" label="69." text="Kamate et al., 2011"}}
-- {{cite key="CR75" doi="10.1073/pnas.0305167101" pmid="14724293" label="75." text="Yu et al., 2004"}}
-- {{cite key="CR78" doi="10.1523/JNEUROSCI.21-14-05311.2001" pmid="11438607" label="78." text="Heyward et al., 2001"}}
-- {{cite key="CR79" doi="10.1088/0954-898X_5_3_001" label="79." text="Marom et al., 1994"}}
-- {{cite key="CR80" doi="10.1016/S0301-4622(03)00135-2" pmid="14516908" label="80." text="van et al., 2003"}}
-- {{cite key="CR81" doi="10.1142/S0218339099000267" label="81." text="Vinet et al., 1999"}}
-- {{cite key="CR84" doi="10.1152/ajpheart.00217.2006" pmid="16617135" label="84." text="Jantzi et al., 2006"}}
-- {{cite key="CR85" doi="10.1074/jbc.M313932200" pmid="15084602" label="85." text="Konig et al., 2004"}}
-- {{cite key="CR88" doi="10.4161/chan.5.6.18524" pmid="22186697" label="88." text="Marrus et al., 2011"}}
-- {{cite key="CR91" doi="10.1152/jn.01070.2004" pmid="15673553" label="91." text="Pineda et al., 2005"}}
-- {{cite key="CR94" doi="10.1002/jcp.21451" pmid="18393272" label="94." text="Onkal et al., 2008"}}
-- {{cite key="CR97" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" label="97." text="Levin et al., 2007"}}
-- {{cite key="CR98" doi="10.1073/pnas.0901923106" pmid="19706392" label="98." text="Palacios-Prado et al., 2009"}}
+- {{cite key="CR1" doi="10.1089/ten.tea.2008.0080" pmid="18601591" label="1." text="Adams et al., 2008"}} Adams (2008). A new tool for tissue engineers: ions as regulators of morphogenesis during development and regeneration Tissue Eng Part A
+- {{cite key="CR2" doi="10.1091/mbc.E13-12-0708" pmid="25425556" label="2." text="Levin et al., 2014"}} Levin (2014). Molecular bioelectricity: how endogenous voltage potentials control cell behavior and instruct pattern regulation in vivo Mol Biol Cell
+- {{cite key="CR3" label="3." text="Borgens et al., 1989"}} Borgens, Robinson, Vanable et al. (1989).  Electric fields in vertebrate repair
+- {{cite key="CR4" doi="10.1086/394488" label="4." text="Burr et al., 1935"}} Burr, Northrop (1935). The electro-dynamic theory of life Q Rev Biol
+- {{cite key="CR5" doi="10.1159/000224545" pmid="5495918" label="5." text="Cone et al., 1970"}} Cone (1970). Variation of the transmembrane potential level as a basic mechanism of mitosis control Oncology
+- {{cite key="CR6" label="6." text="Jaffe et al., 1979"}} Jaffe, Cone, Dowling (1979). Control of development by ionic currents Membrane transduction mechanisms
+- {{cite key="CR7" label="7." text="Lund et al., 1947"}} Lund (1947).  Bioelectric fields and growth
+- {{cite key="CR8" doi="10.4161/cc.8.21.9888" pmid="19823012" label="8." text="Blackiston et al., 2009"}} Blackiston, McLaughlin, Levin (2009). Bioelectric controls of cell proliferation: ion channels, membrane voltage and the cell cycle Cell Cycle
+- {{cite key="CR9" doi="10.1152/physrev.00020.2004" pmid="15987799" label="9." text="McCaig et al., 2005"}} McCaig, Rajnicek, Song et al. (2005). Controlling cell behavior electrically: current views and future potential Physiol Rev
+- {{cite key="CR10" doi="10.1016/S0070-2153(03)58001-2" pmid="14711011" label="10." text="Nuccitelli et al., 2003"}} Nuccitelli (2003). A role for endogenous electric fields in wound healing Curr Top Dev Biol
+- {{cite key="CR11" label="11." text="Pullar et al., 2011"}} Pullar (2011).  The physiology of bioelectricity in development, tissue regeneration, and cancer
+- {{cite key="CR12" doi="10.1002/bies.20656" pmid="17935197" label="12." text="Stewart et al., 2007"}} Stewart, Rojas-Munoz, Izpisua Belmonte (2007). Bioelectricity and epimorphic regeneration BioEssays
+- {{cite key="CR13" doi="10.1007/s12015-009-9080-2" pmid="19562527" label="13." text="Sundelacruz et al., 2009"}} Sundelacruz, Levin, Kaplan (2009). Role of membrane potential in the regulation of cell proliferation and differentiation Stem Cell Rev Rep
+- {{cite key="CR14" doi="10.1186/s12861-015-0051-3" pmid="25591552" label="14." text="Kruger et al., 2015"}} Kruger, Bohrmann (2015). Bioelectric patterning during oogenesis: stage-specific distribution of membrane potentials, intracellular pH and ion-transport mechanisms in Drosophila ovarian follicles BMC Dev Biol
+- {{cite key="CR15" doi="10.1038/286084a0" pmid="7393329" label="15." text="Woodruff et al., 1980"}} Woodruff, Telfer (1980). Electrophoresis of proteins in intercellular bridges Nature
+- {{cite key="CR16" doi="10.1002/dvdy.22685" pmid="21761475" label="16." text="Vandenberg et al., 2011"}} Vandenberg, Morrie, Adams (2011). V-ATPase-dependent ectodermal voltage and pH regionalization are required for craniofacial morphogenesis Dev Dyn
+- {{cite key="CR17" doi="10.1242/dev.02341" pmid="16554361" label="17." text="Adams et al., 2006"}} Adams, Robinson, Fukumoto et al. (2006). Early, H + −V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates Development
+- {{cite key="CR18" doi="10.1016/S0092-8674(02)00939-X" pmid="12372302" label="18." text="Levin et al., 2002"}} Levin, Thorlin, Robinson et al. (2002). Asymmetries in H+/K + −ATPase and cell membrane potentials comprise a very early step in left-right patterning Cell
+- {{cite key="CR19" doi="10.1159/000129628" pmid="18453744" label="19." text="Morokuma et al., 2008"}} Morokuma, Blackiston, Levin (2008). KCNQ1 and KCNE1 K+ channel components are involved in early left-right patterning in Xenopus laevis embryos Cell Physiol Biochem
+- {{cite key="CR20" doi="10.1523/JNEUROSCI.1877-14.2015" pmid="25762681" label="20." text="Pai et al., 2015"}} Pai, Lemire, Pare et al. (2015). Endogenous gradients of resting potential instructively pattern embryonic neural tissue via notch signaling and regulation of proliferation J Neurosci
+- {{cite key="CR21" doi="10.1007/s13311-014-0317-7" pmid="25449797" label="21." text="Blackiston et al., 2015"}} Blackiston, Anderson, Rahman et al. (2015). A novel method for inducing nerve growth via modulation of host resting potential: Gap junction-mediated and serotonergic signaling mechanisms Neurotherapeutics
+- {{cite key="CR22" doi="10.1167/iovs.08-2743" pmid="18836173" label="22." text="Nuckels et al., 2009"}} Nuckels, Ng, Darland et al. (2009). The vacuolar-ATPase complex regulates retinoblast proliferation and survival, photoreceptor morphogenesis, and pigmentation in the zebrafish eye Invest Ophthalmol Vis Sci
+- {{cite key="CR23" doi="10.1242/dev.073759" pmid="22159581" label="23." text="Pai et al., 2012"}} Pai, Aw, Shomrat et al. (2012). Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis Development
+- {{cite key="CR24" doi="10.1242/dmm.005561" pmid="20959630" label="24." text="Blackiston et al., 2011"}} Blackiston, Adams, Lemire et al. (2011). Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway Dis Model Mech
+- {{cite key="CR25" doi="10.1088/1478-3975/9/6/065002" pmid="23196890" label="25." text="Lobikin et al., 2012"}} Lobikin, Chernet, Lobo et al. (2012). Resting potential, oncogene-induced tumorigenesis, and metastasis: the bioelectric basis of cancer in vivo Phys Biol
+- {{cite key="CR26" doi="10.1016/j.canlet.2012.03.036" pmid="22484465" label="26." text="Yildirim et al., 2012"}} Yildirim, Altun, Gumushan et al. (2012). Voltage-gated sodium channel activity promotes prostate cancer metastasis in vivo Cancer Lett
+- {{cite key="CR27" doi="10.1016/j.chembiol.2010.11.012" pmid="21276941" label="27." text="Beane et al., 2011"}} Beane, Morokuma, Adams et al. (2011). A Chemical genetics approach reveals H, K-ATPase-mediated membrane voltage is required for planarian head regeneration Chem Biol
+- {{cite key="CR28" doi="10.1371/journal.pgen.1004080" pmid="24453984" label="28." text="Perathoner et al., 2014"}} Perathoner, Daane, Henrion et al. (2014). Bioelectric signaling regulates size in zebrafish fins PLoS Genet
+- {{cite key="CR29" doi="10.1089/scd.2010.0484" pmid="21126173" label="29." text="Lange et al., 2011"}} Lange, Prenninger, Knuckles et al. (2011). The H(+) vacuolar ATPase maintains neural stem cells in the developing mouse cortex Stem Cells Dev
+- {{cite key="CR30" doi="10.1371/journal.pone.0003737" pmid="19011685" label="30." text="Sundelacruz et al., 2008"}} Sundelacruz, Levin, Kaplan (2008). Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells PLoS One
+- {{cite key="CR31" doi="10.1089/ten.tea.2012.0425.rev" pmid="23738690" label="31." text="Sundelacruz et al., 2013"}} Sundelacruz, Levin, Kaplan (2013). Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue engineering Tissue Eng Part A
+- {{cite key="CR32" doi="10.1242/dev.02812" pmid="17329365" label="32." text="Adams et al., 2007"}} Adams, Masi, Levin (2007). H+ pump-dependent changes in membrane voltage are an early mechanism necessary and sufficient to induce Xenopus tail regeneration Development
+- {{cite key="CR33" doi="10.1523/JNEUROSCI.3315-10.2010" pmid="20881138" label="33." text="Tseng et al., 2010"}} Tseng, Beane, Lemire et al. (2010). Induction of vertebrate regeneration by a transient sodium current J Neurosci
+- {{cite key="CR34" doi="10.1002/bies.201100136" pmid="22237730" label="34." text="Levin et al., 2012"}} Levin (2012). Molecular bioelectricity in developmental biology: new tools and recent discoveries: control of cell behavior and pattern formation by transmembrane potential gradients BioEssays
+- {{cite key="CR35" doi="10.1002/ar.22495" pmid="22933452" label="35." text="Tseng et al., 2012"}} Tseng, Levin (2012). Transducing bioelectric signals into epigenetic pathways during tadpole tail regeneration Anat Rec
+- {{cite key="CR36" doi="10.1089/soro.2014.0011" label="36." text="Mustard et al., 2014"}} Mustard, Levin (2014). Bioelectrical mechanisms for programming growth and form: taming physiological networks for soft body robotics Soft Robotics
+- {{cite key="CR37" doi="10.1016/B978-0-12-391498-9.00011-5" pmid="24512713" label="37." text="Chara et al., 2014"}} Chara, Tanaka, Brusch (2014). Mathematical modeling of regenerative processes Curr Top Dev Biol
+- {{cite key="CR38" doi="10.1098/rsif.2013.0918" pmid="24402915" label="38." text="Lobo et al., 2014"}} Lobo, Solano, Bubenik et al. (2014). A linear-encoding model explains the variability of the target morphology in regeneration J R Soc Interface
+- {{cite key="CR39" doi="10.1103/PhysRevLett.114.138101" pmid="25884138" label="39." text="Werner et al., 2015"}} Werner, Stückemann, Beirán Amigo et al. (2015). Scaling and regeneration of self-organized patterns Phys Rev Lett
+- {{cite key="CR40" doi="10.1242/bio.20133665" pmid="23519324" label="40." text="Adams et al., 2013"}} Adams, Tseng, Levin (2013). Light-activation of the Archaerhodopsin H(+)-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo Biology open
+- {{cite key="CR41" doi="10.1016/j.medengphy.2010.07.010" pmid="20708956" label="41." text="Hechavarria et al., 2010"}} Hechavarria, Dewilde, Braunhut et al. (2010). BioDome regenerative sleeve for biochemical and biophysical stimulation of tissue regeneration Med Eng Phys
+- {{cite key="CR42" doi="10.4161/cib.22595" pmid="23802040" label="42." text="Tseng et al., 2013"}} Tseng, Levin (2013). Cracking the bioelectric code: probing endogenous ionic controls of pattern formation Commun Integr Biol
+- {{cite key="CR43" doi="10.1089/soro.2014.0014" label="43." text="Doursat et al., 2014"}} Doursat, Sanchez (2014). Growing fine-grained multicellular robots Soft Robotics
+- {{cite key="CR44" doi="10.1007/s10439-013-0902-7" pmid="24006130" label="44." text="Kamm et al., 2014"}} Kamm, Bashir (2014). Creating living cellular machines Ann Biomed Eng
+- {{cite key="CR45" doi="10.1002/wsbm.1236" pmid="23897652" label="45." text="Levin et al., 2013"}} Levin (2013). Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities Wiley Interdiscip Rev Syst Biol Med
+- {{cite key="CR46" doi="10.1146/annurev-bioeng-071811-150114" pmid="22809139" label="46." text="Levin et al., 2012"}} Levin, Stevenson (2012). Regulation of cell behavior and tissue patterning by bioelectrical signals: challenges and opportunities for biomedical engineering Annu Rev Biomed Eng
+- {{cite key="CR47" doi="10.1016/S0022-5193(86)80209-0" pmid="2443763" label="47." text="Binggeli et al., 1986"}} Binggeli, Weinstein (1986). Membrane potentials and sodium channels: hypotheses for growth regulation and cancer formation based on changes in sodium channels and gap junctions J Theor Biol
+- {{cite key="CR48" doi="10.1113/jphysiol.1952.sp004717" pmid="14946713" label="48." text="Hodgkin et al., 1952"}} Hodgkin, Huxley (1952). Currents carried by sodium and potassium ions through the membrane of the giant axon of Loligo J Physiol
+- {{cite key="CR49" doi="10.1113/jphysiol.1952.sp004718" pmid="14946714" label="49." text="Hodgkin et al., 1952"}} Hodgkin, Huxley (1952). The components of membrane conductance in the giant axon of Loligo J Physiol
+- {{cite key="CR50" label="50." text="Izhikevich et al., 2007"}} Izhikevich (2007).  Dynamical systems in neuroscience
+- {{cite key="CR51" doi="10.3389/fninf.2011.00036" pmid="22232598" label="51." text="Ranjan et al., 2011"}} Ranjan, Khazen, Gambazzi et al. (2011). Channelpedia: an integrative and interactive database for ion channels Front Neuroinform
+- {{cite key="CR52" doi="10.1126/science.2539643" pmid="2539643" label="52." text="Christie et al., 1989"}} Christie, Adelman, Douglass et al. (1989). Expression of a cloned rat brain potassium channel in Xenopus oocytes Science
+- {{cite key="CR53" doi="10.1523/JNEUROSCI.21-16-05952.2001" pmid="11487618" label="53." text="Cummins et al., 2001"}} Cummins, Aglieco, Renganathan et al. (2001). Nav1. 3 sodium channels: rapid repriming and slow closed-state inactivation display quantitative differences after expression in a mammalian cell line and in spinal sensory neurons J Neurosci
+- {{cite key="CR54" doi="10.1002/j.1460-2075.1990.tb08299.x" pmid="2347305" label="54." text="Grupe et al., 1990"}} Grupe, Schröter, Ruppersberg et al. (1990). Cloning and expression of a human voltage-gated potassium channel. A novel member of the RCK potassium channel family EMBO J
+- {{cite key="CR55" doi="10.1016/S0306-4522(97)00351-5" pmid="9607715" label="55." text="Huang et al., 1998"}} Huang, Robinson (1998). Activation and inactivation properties of voltage-gated calcium currents in developing cat retinal ganglion cells Neuroscience
+- {{cite key="CR56" doi="10.1113/jphysiol.2005.085746" pmid="16109731" label="56." text="Makary et al., 2005"}} Makary, Claydon, Enkvetchakul et al. (2005). A difference in inward rectification and polyamine block and permeation between the Kir2. 1 and Kir3. 1/Kir3. 4 K+ channels J Physiol
+- {{cite key="CR57" doi="10.1016/S0006-8993(00)03206-6" pmid="11164813" label="57." text="Miyasho et al., 2001"}} Miyasho, Takagi, Suzuki et al. (2001). Low-threshold potassium channels and a low-threshold calcium channel regulate Ca 2+ spike firing in the dendrites of cerebellar Purkinje neurons: a modeling study Brain Res
+- {{cite key="CR58" doi="10.1046/j.1432-1327.2001.02036.x" pmid="11248683" label="58." text="Moosmang et al., 2001"}} Moosmang, Stieber, Zong et al. (2001). Cellular expression and functional characterization of four hyperpolarization-activated pacemaker channels in cardiac and neuronal tissues Eur J Biochem
+- {{cite key="CR59" doi="10.1152/ajpgi.1998.274.5.G901" pmid="9612272" label="59." text="Schmalz et al., 1998"}} Schmalz, Kinsella, Koh et al. (1998). Molecular identification of a component of delayed rectifier current in gastrointestinal smooth muscles Am J Physiol Gastrointest Liver Physiol
+- {{cite key="CR60" doi="10.1523/JNEUROSCI.18-16-06093.1998" pmid="9698304" label="60." text="Smith et al., 1998"}} Smith, Smith, Plummer et al. (1998). Functional analysis of the mouse Scn8a sodium channel J Neurosci
+- {{cite key="CR61" doi="10.1016/S0014-2999(96)00556-0" pmid="8957259" label="61." text="Sprunger et al., 1996"}} Sprunger, Stewig, O’Grady (1996). Effects of charybdotoxin on K+ channel (KV1. 2) deactivation and inactivation kinetics Eur J Pharmacol
+- {{cite key="CR62" doi="10.1002/j.1460-2075.1989.tb08483.x" pmid="2555158" label="62." text="Stuhmer et al., 1989"}} Stuhmer, Ruppersberg, Schröter et al. (1989). Molecular basis of functional diversity of voltage-gated potassium channels in mammalian brain EMBO J
+- {{cite key="CR63" doi="10.1113/jphysiol.2006.114496" pmid="17082234" label="63." text="Traboulsie et al., 2007"}} Traboulsie, Chemin, Chevalier et al. (2007). Subunit-specific modulation of T-type calcium channels by zinc J Physiol
+- {{cite key="CR64" doi="10.1016/0896-6273(90)90082-Q" pmid="2206531" label="64." text="VanDongen et al., 1990"}} VanDongen, Frech, Drewe et al. (1990). Alteration and restoration of K+ channel function by deletions at the N-and C-termini Neuron
+- {{cite key="CR65" doi="10.1073/pnas.0305167101" pmid="14724293" label="65." text="Yu et al., 2004"}} Yu, Duan, Shang et al. (2004). Calcium influx through hyperpolarization-activated cation channels (I(h) channels) contributes to activity-evoked neuronal secretion Proc Natl Acad Sci U S A
+- {{cite key="CR66" label="66." text="66."}}  ().
+- {{cite key="CR67" doi="10.1145/1089014.1089020" label="67." text="Hindmarsh et al., 2005"}} Hindmarsh, Brown, Grant et al. (2005). SUNDIALS: suite of nonlinear and differential/algebraic equation solvers ACM T Math Software
+- {{cite key="CR68" doi="10.1016/j.cdp.2006.06.002" pmid="16971052" label="68." text="Felipe et al., 2006"}} Felipe, Vicente, Villalonga et al. (2006). Potassium channels: new targets in cancer therapy Cancer Detect Prev
+- {{cite key="CR69" doi="10.1007/s13312-011-0008-y" pmid="21317470" label="69." text="Kamate et al., 2011"}} Kamate, Chetal (2011). Andersen Tawil syndrome - periodic paralysis with dysmorphism Indian Pediatr
+- {{cite key="CR70" doi="10.1016/j.ajhg.2014.12.011" pmid="25620207" label="70." text="Masotti et al., 2015"}} Masotti, Uva, Davis-Keppen et al. (2015). Keppen-Lubinsky syndrome is caused by mutations in the inwardly rectifying K(+) channel encoded by KCNJ6 Am J Hum Genet
+- {{cite key="CR71" doi="10.1186/gb-2001-2-10-reviews1029" pmid="11597339" label="71." text="Beck et al., 2001"}} Beck, Slack (2001). An amphibian with ambition: a new role for Xenopus in the 21st century Genome Biol
+- {{cite key="CR72" doi="10.3389/fphys.2014.00519" pmid="25646081" label="72." text="Chernet et al., 2015"}} Chernet, Fields, Levin (2015). Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos Front Physiol
+- {{cite key="CR73" label="73." text="Gerstner et al., 2002"}} Gerstner, Kistler (2002).  Spiking neuron models: Single neurons, populations, plasticity
+- {{cite key="CR74" doi="10.1016/S0006-3495(99)77345-5" pmid="10096884" label="74." text="Egelman et al., 1999"}} Egelman, Montague (1999). Calcium dynamics in the extracellular space of mammalian neural tissue Biophys J
+- {{cite key="CR75" doi="10.1073/pnas.0305167101" pmid="14724293" label="75." text="Yu et al., 2004"}} Yu (2004). Calcium influx through hyperpolarization-activated cation channels (Ih channels) contributes to activity-evoked neuronal secretion Proc Natl Acad Sci U S A
+- {{cite key="CR76" doi="10.1152/jn.00251.2011" pmid="21525363" label="76." text="Fortin et al., 2011"}} Fortin, Dunn, Fedorchak et al. (2011). Optogenetic photochemical control of designer K+ channels in mammalian neurons J Neurophysiol
+- {{cite key="CR77" doi="10.1021/jp508304h" pmid="25286866" label="77." text="Cervera et al., 2014"}} Cervera, Alcaraz, Mafe (2014). Membrane potential bistability in nonexcitable cells as described by inward and outward voltage-gated ion channels J Phys Chem B
+- {{cite key="CR78" doi="10.1523/JNEUROSCI.21-14-05311.2001" pmid="11438607" label="78." text="Heyward et al., 2001"}} Heyward, Ennis, Keller et al. (2001). Membrane bistability in olfactory bulb mitral cells J Neurosci
+- {{cite key="CR79" doi="10.1088/0954-898X_5_3_001" label="79." text="Marom et al., 1994"}} Marom (1994). A note on bistability in a simple synapseless point neuron model Netw Comput Neural Syst
+- {{cite key="CR80" doi="10.1016/S0301-4622(03)00135-2" pmid="14516908" label="80." text="van et al., 2003"}} van Mil, Siegenbeek van Heukelom, Bier (2003). A bistable membrane potential at low extracellular potassium concentration Biophys Chem
+- {{cite key="CR81" doi="10.1142/S0218339099000267" label="81." text="Vinet et al., 1999"}} Vinet (1999). Memory and bistability in a one-dimensional loop of model cardiac cells J Biol Syst
+- {{cite key="CR82" doi="10.1113/jphysiol.2001.013136" pmid="11882679" label="82." text="Williams et al., 2002"}} Williams, Christensen, Stuart et al. (2002). Membrane potential bistability is controlled by the hyperpolarization-activated current I(H) in rat cerebellar Purkinje neurons in vitro J Physiol
+- {{cite key="CR83" doi="10.1242/dev.011387" pmid="18216177" label="83." text="Hinard et al., 2008"}} Hinard, Belin, Konig et al. (2008). Initiation of human myoblast differentiation via dephosphorylation of Kir2.1 K+ channels at tyrosine 242 Development
+- {{cite key="CR84" doi="10.1152/ajpheart.00217.2006" pmid="16617135" label="84." text="Jantzi et al., 2006"}} Jantzi, Brett, Jackson et al. (2006). Inward rectifying potassium channels facilitate cell-to-cell communication in hamster retractor muscle feed arteries Am J Physiol Heart Circ Physiol
+- {{cite key="CR85" doi="10.1074/jbc.M313932200" pmid="15084602" label="85." text="Konig et al., 2004"}} Konig, Hinard, Arnaudeau et al. (2004). Membrane hyperpolarization triggers myogenin and myocyte enhancer factor-2 expression during human myoblast differentiation J Biol Chem
+- {{cite key="CR86" doi="10.1093/hmg/ddu462" pmid="25205110" label="86." text="Sacco et al., 2014"}} Sacco, Giuliano, Sacconi et al. (2014). The inward rectifier potassium channel Kir2.1 is required for osteoblastogenesis Hum Mol Genet
+- {{cite key="CR87" doi="10.1242/dev.078592" pmid="22949619" label="87." text="Dahal et al., 2012"}} Dahal, Rawson, Gassaway et al. (2012). An inwardly rectifying K+ channel is required for patterning Development
+- {{cite key="CR88" doi="10.4161/chan.5.6.18524" pmid="22186697" label="88." text="Marrus et al., 2011"}} Marrus, Cuculich, Wang et al. (2011). Characterization of a novel, dominant negative KCNJ2 mutation associated with Andersen-Tawil syndrome Channels
+- {{cite key="CR89" doi="10.1007/s00424-010-0820-6" pmid="20306271" label="89." text="Tristani-Firouzi et al., 2010"}} Tristani-Firouzi, Etheridge (2010). Kir 2.1 channelopathies: the Andersen-Tawil syndrome Pflugers Arch
+- {{cite key="CR90" doi="10.1016/j.neuron.2013.09.012" pmid="24139034" label="90." text="Black et al., 2013"}} Black, Waxman (2013). Noncanonical roles of voltage-gated sodium channels Neuron
+- {{cite key="CR91" doi="10.1152/jn.01070.2004" pmid="15673553" label="91." text="Pineda et al., 2005"}} Pineda, Heiser, Ribera (2005). Developmental, molecular, and genetic dissection of INa in vivo in embryonic zebrafish sensory neurons J Neurophysiol
+- {{cite key="CR92" doi="10.1242/dev.02559" pmid="16943272" label="92." text="Pineda et al., 2006"}} Pineda, Svoboda, Wright et al. (2006). Knockdown of Nav1.6a Na + channels affects zebrafish motoneuron development Development
+- {{cite key="CR93" doi="10.1016/j.ejphar.2009.08.040" pmid="19835862" label="93." text="Onkal et al., 2009"}} Onkal, Djamgoz (2009). Molecular pharmacology of voltage-gated sodium channel expression in metastatic disease: clinical potential of neonatal Nav1.5 in breast cancer Eur J Pharmacol
+- {{cite key="CR94" doi="10.1002/jcp.21451" pmid="18393272" label="94." text="Onkal et al., 2008"}} Onkal, Mattis, Fraser et al. (2008). Alternative splicing of Nav1.5: an electrophysiological comparison of ‘neonatal’ and ‘adult’ isoforms and critical involvement of a lysine residue J Cell Physiol
+- {{cite key="CR95" doi="10.1007/s10549-012-2102-9" pmid="22678159" label="95." text="Yang et al., 2012"}} Yang, Kozminski, Wold et al. (2012). Therapeutic potential for phenytoin: targeting Na(v)1.5 sodium channels to reduce migration and invasion in metastatic breast cancer Breast Cancer Res Treat
+- {{cite key="CR96" doi="10.1016/S0006-3495(94)80518-1" pmid="7524708" label="96." text="Marom et al., 1994"}} Marom, Abbott (1994). Modeling state-dependent inactivation of membrane currents Biophys J
+- {{cite key="CR97" doi="10.1016/j.pbiomolbio.2007.03.005" pmid="17481700" label="97." text="Levin et al., 2007"}} Levin (2007). Gap junctional communication in morphogenesis Prog Biophys Mol Biol
+- {{cite key="CR98" doi="10.1073/pnas.0901923106" pmid="19706392" label="98." text="Palacios-Prado et al., 2009"}} Palacios-Prado, Bukauskas (2009). Heterotypic gap junction channels as voltage-sensitive valves for intercellular signaling Proc Natl Acad Sci U S A
+- {{cite key="CR99" doi="10.1016/j.bbamem.2012.05.026" pmid="22659675" label="99." text="Pereda et al., 2013"}} Pereda, Curti, Hoge et al. (2013). Gap junction-mediated electrical transmission: regulatory mechanisms and plasticity Biochim Biophys Acta
+- {{cite key="CR100" doi="10.1101/pdb.prot067702" pmid="22474652" label="100." text="Adams et al., 2012"}} Adams, Levin (2012). Measuring resting membrane potential using the fluorescent voltage reporters DiBAC4(3) and CC2-DMPE Cold Spring Harb Protoc
+- {{cite key="CR101" doi="10.1007/s00441-012-1329-4" pmid="22350846" label="101." text="Adams et al., 2013"}} Adams, Levin (2013). Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation Cell Tissue Res
+- {{cite key="CR102" doi="10.4172/2324-9110.S1-002" pmid="25525610" label="102." text="Chernet et al., 2013"}} Chernet, Levin (2013). Endogenous voltage potentials and the microenvironment: bioelectric signals that reveal, induce and normalize cancer J Clin Exp Oncol

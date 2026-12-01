@@ -7,6 +7,7 @@ source_path: "levin_archive\papers\2015LawBioelectricMemoryModelingRestingPotent
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells
 
 ## Abstract

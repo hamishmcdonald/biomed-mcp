@@ -1,14 +1,14 @@
 ---
-title: "\\\\\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\\\\", Cold Spring Harbor Protocols , 2012(4): 447-452"
+title: "A versatile protocol for mRNA electroporation of Xenopus laevis embryos , Cold Spring Harbor Protocols , 2012(4): 447-452"
 year: "2012"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2012ChernetAVersatileProtocolForMrnaElectroporationOfXenopus.md"
+source_path: "levin_archive/papers/2012ChernetAVersatileProtocolForMrnaElectroporationOfXenopus.md"
 quality: "ok"
 quality_reasons: ""
 ---
 
-# \\"A versatile protocol for mRNA electroporation of Xenopus laevis embryos\\", Cold Spring Harbor Protocols , 2012(4): 447-452
+# A versatile protocol for mRNA electroporation of Xenopus laevis embryos , Cold Spring Harbor Protocols , 2012(4): 447-452
 
 Author for correspondence: michael.levin@tufts.edu tel. (617) 627-6161
 
@@ -231,14 +231,3 @@ may be harmful by inhalation, ingestion, or skin absorption. Wear appropriate gl
 - Wacker SA, Oswald F, Wiedenmann J, Knochel W. A green to red photoconvertible protein as an analyzing tool for early vertebrate development. Dev Dyn. 2007;236(2):473–80. doi: 10.1002/dvdy.20955. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - Bowes JB, Snyder KA, Segerdell E, Jarabek CJ, Azam K, Zorn AM, Vize PD. Xenbase: gene expression and improved integration. Nucleic Acids Res. 2009;38(Database issue):D607–12. doi: 10.1093/nar/gkp953. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
-
-## Bibliography
-
-- {{cite key="Sasagawa_et_al__2002" text="Sasagawa et al., 2002"}}
-- {{cite key="Falk_et_al__2007" text="Falk et al., 2007"}}
-- {{cite key="Liu_and_Haas_2011" text="Liu and Haas, 2011"}}
-- {{cite key="Nieuwkoop_and_Faber_1967" text="Nieuwkoop and Faber, 1967"}}
-- {{cite key="Wacker_et_al__2007" text="Wacker et al., 2007"}}
-- {{cite key="Shaner_et_al__2004" text="Shaner et al., 2004"}}
-- {{cite key="Bowes_et_al__2009" text="Bowes et al., 2009"}}
-- {{cite key="Akaneya_et_al__2005" text="Akaneya et al., 2005"}}

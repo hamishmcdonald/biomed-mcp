@@ -614,7 +614,7 @@ Disclaimer/Publisher’s Note: The statements, opinions and data contained in al
 
 - 152. Gumuskaya G., Srivastava P., Cooper B.G., Lesser H., Semegran B., Garnier S., Levin M. Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells. Adv. Sci. 2024;11:e2303575. doi: 10.1002/advs.202303575. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
 
-- 153. Mani M.S. Ecology of plant galls. Monogr. Biol. 1964;1 doi: 10.1007/978-94-017-6230-4. 
+- 153. Mani M.S. Ecology of plant galls. Monogr. Biol. 1964;1 doi: 10.1007/978-94-017-6230-4.
 online resource
 . [ DOI ] [ Google Scholar ]
 
@@ -895,3 +895,8 @@ online resource
 - 291. Orive G., Taebnia N., Dolatshahi-Pirouz A. A New Era for Cyborg Science Is Emerging: The Promise of Cyborganic Beings. Adv. Healthc. Mater. 2020;9:e1901023. doi: 10.1002/adhm.201901023. [ DOI ] [ PubMed ] [ Google Scholar ]
 
 - 292. McGilchrist I. The Matter with Things. Perspectiva; London, UK: 2021. [ Google Scholar ]
+
+## Bibliography
+
+- {{cite key="May_2024" text="May, 2024"}}
+- {{cite key="April_2024" text="April, 2024"}}

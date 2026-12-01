@@ -3,7 +3,7 @@ title: "Patterned femtosecond-laser ablation of Xenopus laevis melanocytes for s
 year: "2011"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2011MondiaPatternedFemtosecondLaserAblationOfXenopusLaevisMelan.xml"
+source_path: "levin_archive/papers/2011MondiaPatternedFemtosecondLaserAblationOfXenopusLaevisMelan.xml"
 quality: "ok"
 quality_reasons: ""
 ---

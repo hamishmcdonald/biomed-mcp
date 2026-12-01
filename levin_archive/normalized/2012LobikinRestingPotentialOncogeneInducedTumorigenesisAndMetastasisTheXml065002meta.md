@@ -3,7 +3,7 @@ title: "Resting Potential, Oncogene-induced Tumorigenesis, and Metastasis: The B
 year: "2012"
 doi: "10.1088/1478-3975/9/6/065002/meta"
 source_format: "xml"
-source_path: "levin_archive\papers\2012LobikinRestingPotentialOncogeneInducedTumorigenesisAndMetasta.xml"
+source_path: "levin_archive/papers/2012LobikinRestingPotentialOncogeneInducedTumorigenesisAndMetasta.xml"
 quality: "ok"
 quality_reasons: ""
 ---

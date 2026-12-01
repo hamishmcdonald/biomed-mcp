@@ -3,7 +3,7 @@ title: "Asymmetries in H + /K + -ATPase and Cell Membrane Potentials Comprise a 
 year: "2002"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2002LevinAsymmetriesInHKAtpaseAndCellMembranePotentialsCompr.md"
+source_path: "levin_archive/papers/2002LevinAsymmetriesInHKAtpaseAndCellMembranePotentialsCompr.md"
 quality: "ok"
 quality_reasons: ""
 ---

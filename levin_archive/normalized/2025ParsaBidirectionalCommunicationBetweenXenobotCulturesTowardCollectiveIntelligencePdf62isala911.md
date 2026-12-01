@@ -3,7 +3,7 @@ title: "Bidirectional Communication Between Xenobot Cultures? Toward Collective 
 year: "2025"
 doi: "10.1162/ISAL.a.911"
 source_format: "pdf"
-source_path: "levin_archive\papers\2025ParsaBidirectionalCommunicationBetweenXenobotCulturesToward.pdf"
+source_path: "levin_archive/papers/2025ParsaBidirectionalCommunicationBetweenXenobotCulturesToward.pdf"
 pages: 9
 content_suspect: false
 quality: "ok"

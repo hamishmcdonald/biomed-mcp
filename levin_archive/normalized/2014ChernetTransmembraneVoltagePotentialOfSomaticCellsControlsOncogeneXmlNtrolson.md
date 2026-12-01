@@ -3,7 +3,7 @@ title: "Transmembrane voltage potential of somatic cells controls oncogene-media
 year: "2014"
 doi: ""
 source_format: "xml"
-source_path: "levin_archive\papers\2014ChernetTransmembraneVoltagePotentialOfSomaticCellsControlsOn.xml"
+source_path: "levin_archive/papers/2014ChernetTransmembraneVoltagePotentialOfSomaticCellsControlsOn.xml"
 quality: "ok"
 quality_reasons: ""
 ---

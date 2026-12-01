@@ -3,13 +3,12 @@ title: "work"
 year: ""
 doi: ""
 source_format: "latex"
-source_path: "levin_archive\papers\0000UnknownWorkLatex"
+source_path: "levin_archive/papers/0000UnknownWorkLatex"
 quality: "ok"
 quality_reasons: ""
 ---
 
 # work
-
 
 ## Abstract
 

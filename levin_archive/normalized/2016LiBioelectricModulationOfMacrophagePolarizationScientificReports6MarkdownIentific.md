@@ -3,10 +3,11 @@ title: "Bioelectric modulation of macrophage polarization , Scientific Reports ,
 year: "2016"
 doi: ""
 source_format: "markdown"
-source_path: "levin_archive\papers\2016LiBioelectricModulationOfMacrophagePolarizationScientific.md"
+source_path: "levin_archive/papers/2016LiBioelectricModulationOfMacrophagePolarizationScientific.md"
 quality: "ok"
 quality_reasons: ""
 ---
+
 # Bioelectric modulation of macrophage polarization , Scientific Reports , 6: 21044
 
 ## Abstract
@@ -135,13 +136,19 @@ How to cite this article : Li, C. et al. Bioelectric modulation of macrophage po
 
 Martinez, F. O., Sica, A., Mantovani, A. & Locati, M. Macrophage activation and polarization. Front. Biosci. 13, 453–461 2008.
 
+Article CAS PubMed Google Scholar
+
 - Mosser, D. M. & Edwards, J. P. Exploring the full spectrum of macrophage activation. Nat. Rev. Immunol. 8, 958–969 2008. Article CAS PubMed PubMed Central Google Scholar
 
 Mosser, D. M. & Edwards, J. P. Exploring the full spectrum of macrophage activation. Nat. Rev. Immunol. 8, 958–969 2008.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Sica, A., Erreni, M., Allavena, P. & Porta, C. Macrophage polarization in pathology. Cell. Mol. Life Sci. 72, 4111–4126 2015. Article CAS PubMed Google Scholar
 
 Sica, A., Erreni, M., Allavena, P. & Porta, C. Macrophage polarization in pathology. Cell. Mol. Life Sci. 72, 4111–4126 2015.
+
+Article CAS PubMed Google Scholar
 
 - Zhao, M. Electrical fields in wound healing—An overriding signal that directs cell migration. Seminars in Cell & Developmental Biology 20, 674–682 2009. Article CAS Google Scholar
 
@@ -159,6 +166,8 @@ Article PubMed PubMed Central Google Scholar
 
 Levin, M. Molecular bioelectricity in developmental biology: New tools and recent discoveries. Bioessays 34, 205–217 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Sundelacruz, S., Levin, M. & Kaplan, D. L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE 3, e3737 2008. Article ADS PubMed PubMed Central CAS Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan, D. L. Membrane potential controls adipogenic and osteogenic differentiation of mesenchymal stem cells. PLoS ONE 3, e3737 2008.
@@ -168,6 +177,8 @@ Article ADS PubMed PubMed Central CAS Google Scholar
 - Sundelacruz, S., Levin, M. & Kaplan., D. L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng. Part A 19, 1889–1908 2013. Article CAS PubMed PubMed Central Google Scholar
 
 Sundelacruz, S., Levin, M. & Kaplan., D. L. Depolarization alters phenotype, maintains plasticity of predifferentiated mesenchymal stem cells. Tissue Eng. Part A 19, 1889–1908 2013.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Reid, B., Graue-Hernandez, E. O., Mannis, M. J. & Zhao, M. Modulating endogenous electric currents in human corneal wounds–a novel approach of bioelectric stimulation without electrodes. Cornea 30, 338–343 2011. Article PubMed PubMed Central Google Scholar
 
@@ -182,6 +193,8 @@ Pullar, C. E. The physiology of bioelectricity in development, tissue regenerati
 - Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Macrophages are required for adult salamander limb regeneration. Proc. Natl. Acad. Sci. USA 110, 9415–9420 2013. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Godwin, J. W., Pinto, A. R. & Rosenthal, N. A. Macrophages are required for adult salamander limb regeneration. Proc. Natl. Acad. Sci. USA 110, 9415–9420 2013.
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 - Duffield, J. S. Macrophages in kidney repair and regeneration. J. Am. Soc. Nephrol. 22, 199–201 2011. Article PubMed Google Scholar
 
@@ -199,25 +212,37 @@ PubMed Google Scholar
 
 Cahalan, M., Wulff, H. & Chandy, K. G. Molecular properties and physiological roles of ion channels in the immune system. J. Clin. Immunol. 21, 235–252 2001.
 
+Article CAS PubMed Google Scholar
+
 - Kis-Toth, K. et al. Voltage-gated sodium channel Nav1.7 maintains the membrane potential and regulates the activation and chemokine-induced migration of a monocyte-derived dendritic cell subset. J. Immunol. 187, 1273–1280 2011. Article CAS PubMed Google Scholar
 
 Kis-Toth, K. et al. Voltage-gated sodium channel Nav1.7 maintains the membrane potential and regulates the activation and chemokine-induced migration of a monocyte-derived dendritic cell subset. J. Immunol. 187, 1273–1280 2011.
+
+Article CAS PubMed Google Scholar
 
 - Zhang, J., Shipston, M. & Brown, S. A role for potassium permeability in the recognition, clearance and anti-inflammatory effects of apoptotic cells. Mol. Neurobiol. 42, 17–24 2010. Article CAS PubMed Google Scholar
 
 Zhang, J., Shipston, M. & Brown, S. A role for potassium permeability in the recognition, clearance and anti-inflammatory effects of apoptotic cells. Mol. Neurobiol. 42, 17–24 2010.
 
+Article CAS PubMed Google Scholar
+
 - Vicente, R. et al. Differential voltage-dependent K+ channel responses during proliferation and activation in macrophages. J. Biol. Chem. 278, 46307–46320 2003. Article CAS PubMed Google Scholar
 
 Vicente, R. et al. Differential voltage-dependent K+ channel responses during proliferation and activation in macrophages. J. Biol. Chem. 278, 46307–46320 2003.
+
+Article CAS PubMed Google Scholar
 
 - Papavlassopoulos, M. et al. MaxiK blockade selectively inhibits the lipopolysaccharide-induced IκB-α/NF-κB signaling pathway in macrophages. J. Immunol. 177, 4086–4093 2006. Article CAS PubMed Google Scholar
 
 Papavlassopoulos, M. et al. MaxiK blockade selectively inhibits the lipopolysaccharide-induced IκB-α/NF-κB signaling pathway in macrophages. J. Immunol. 177, 4086–4093 2006.
 
+Article CAS PubMed Google Scholar
+
 - Mackenzie, A. B., Chirakkal, H. & North, R. A. Kv1.3 potassium channels in human alveolar macrophages. American Journal of Physiology–Lung Cellular and Molecular Physiology 285, L862–L868 2003. Article CAS PubMed Google Scholar
 
 Mackenzie, A. B., Chirakkal, H. & North, R. A. Kv1.3 potassium channels in human alveolar macrophages. American Journal of Physiology–Lung Cellular and Molecular Physiology 285, L862–L868 2003.
+
+Article CAS PubMed Google Scholar
 
 - Tjiu, J.-W. et al. Tumor-associated macrophage-induced invasion and angiogenesis of human basal cell carcinoma cells by cyclooxygenase-2 induction. J Invest Dermatol 129, 1016–1025 2008. Article PubMed CAS Google Scholar
 
@@ -229,29 +254,43 @@ Article PubMed CAS Google Scholar
 
 Sica, A. & Mantovani, A. Macrophage plasticity and polarization: in vivo veritas. J. Clin. Invest. 122, 787–795 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Lawrence, T. & Natoli, G. Transcriptional regulation of macrophage polarization: enabling diversity with identity. Nat. Rev. Immunol. 11, 750–761 2011. Article CAS PubMed Google Scholar
 
 Lawrence, T. & Natoli, G. Transcriptional regulation of macrophage polarization: enabling diversity with identity. Nat. Rev. Immunol. 11, 750–761 2011.
+
+Article CAS PubMed Google Scholar
 
 - Aw, S. et al. The ATP-sensitive K + -channel (KATP) controls early left-right patterning in Xenopus and chick embryos. Dev. Biol. 346, 39–53 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Aw, S. et al. The ATP-sensitive K + -channel (KATP) controls early left-right patterning in Xenopus and chick embryos. Dev. Biol. 346, 39–53 2010.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Pai, V. P. et al. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139, 313–323 2012. Article CAS PubMed PubMed Central Google Scholar
 
 Pai, V. P. et al. Transmembrane voltage potential controls embryonic eye patterning in Xenopus laevis. Development 139, 313–323 2012.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Ling, M.-Y. et al. Up-regulated ATP-sensitive potassium channels play a role in increased inflammation and plaque vulnerability in macrophages. Atherosclerosis 226, 348–355 2013. Article CAS PubMed Google Scholar
 
 Ling, M.-Y. et al. Up-regulated ATP-sensitive potassium channels play a role in increased inflammation and plaque vulnerability in macrophages. Atherosclerosis 226, 348–355 2013.
 
+Article CAS PubMed Google Scholar
+
 - Ortega, F. J. et al. ATP-dependent potassium channel blockade strengthens microglial neuroprotection after hypoxia–ischemia in rats. Exp. Neurol. 235, 282–296 2012. Article CAS PubMed Google Scholar
 
 Ortega, F. J. et al. ATP-dependent potassium channel blockade strengthens microglial neuroprotection after hypoxia–ischemia in rats. Exp. Neurol. 235, 282–296 2012.
 
+Article CAS PubMed Google Scholar
+
 - Buckley, J. F., Singer, M. & Clapp, L. H. Role of KATP channels in sepsis. Cardiovasc. Res 72, 220–230 2006. Article CAS PubMed Google Scholar
 
 Buckley, J. F., Singer, M. & Clapp, L. H. Role of KATP channels in sepsis. Cardiovasc. Res 72, 220–230 2006.
+
+Article CAS PubMed Google Scholar
 
 - Alejandro, A. S., Eliza, H., Colin, G. N. & Monica, S.-R. Molecular biology of KATP channels and implications for health and disease. IUBMB Life 61, 971–978 2009. Article CAS Google Scholar
 
@@ -263,6 +302,8 @@ Article CAS Google Scholar
 
 Camacho, M. et al. Leishmania amazonensis infection may affect the ability of the host macrophage to be activated by altering their outward potassium currents. Exp. Parasitol. 120, 50–56 2008.
 
+Article CAS PubMed Google Scholar
+
 - Müller, M. et al. The role of membrane-bound LBP, endotoxin aggregates and the MaxiK channel in LPS-induced cell activation. J. Endotoxin Res. 9, 181–186 2003. Article PubMed Google Scholar
 
 Müller, M. et al. The role of membrane-bound LBP, endotoxin aggregates and the MaxiK channel in LPS-induced cell activation. J. Endotoxin Res. 9, 181–186 2003.
@@ -273,29 +314,43 @@ Article PubMed Google Scholar
 
 Blunck, R. et al. New insights into endotoxin-induced activation of macrophages: involvement of a K+ channel in transmembrane signaling. J. Immunol. 166, 1009–1015 2001.
 
+Article CAS PubMed Google Scholar
+
 - Villalonga, N. et al. Immunomodulation of voltage-dependent K+ channels in macrophages: molecular and biophysical consequences. J. Gen. Physiol. 135, 135–147 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Villalonga, N. et al. Immunomodulation of voltage-dependent K+ channels in macrophages: molecular and biophysical consequences. J. Gen. Physiol. 135, 135–147 2010.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Ashcroft & F. K(ATP) channels and insulin secretion: a key role in health and disease. Biochem. Soc. Trans. 34, 243–246 2006. Article CAS PubMed Google Scholar
 
 Ashcroft & F. K(ATP) channels and insulin secretion: a key role in health and disease. Biochem. Soc. Trans. 34, 243–246 2006.
 
+Article CAS PubMed Google Scholar
+
 - Biswas, Subhra K. & Mantovani, A. Orchestration of metabolism by macrophages. Cell metabolism 15, 432–437 2012. Article CAS PubMed Google Scholar
 
 Biswas, Subhra K. & Mantovani, A. Orchestration of metabolism by macrophages. Cell metabolism 15, 432–437 2012.
+
+Article CAS PubMed Google Scholar
 
 - Koh, G. C. K. W. et al. Glyburide is anti-inflammatory and associated with reduced mortality in melioidosis. Clin. Infect. Dis. 52, 717–725 2011. Article CAS PubMed PubMed Central Google Scholar
 
 Koh, G. C. K. W. et al. Glyburide is anti-inflammatory and associated with reduced mortality in melioidosis. Clin. Infect. Dis. 52, 717–725 2011.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Edwards, G. & Weston, A. H. The Pharmacology of ATP-Sensitive Potassium Channels. Annu. Rev. Pharmacol. Toxicol. 33, 597–637 1993. Article CAS PubMed Google Scholar
 
 Edwards, G. & Weston, A. H. The Pharmacology of ATP-Sensitive Potassium Channels. Annu. Rev. Pharmacol. Toxicol. 33, 597–637 1993.
 
+Article CAS PubMed Google Scholar
+
 - Zhou, X., Yang, W. & Li, J. Ca 2+ - and protein kinase C-dependent signaling pathway for nuclear factor-κB activation, inducible nitric-oxide synthase expression and tumor necrosis factor-α production in lipopolysaccharide-stimulated rat peritoneal macrophages. J. Biol. Chem. 281, 31337–31347 2006. Article CAS PubMed Google Scholar
 
 Zhou, X., Yang, W. & Li, J. Ca 2+ - and protein kinase C-dependent signaling pathway for nuclear factor-κB activation, inducible nitric-oxide synthase expression and tumor necrosis factor-α production in lipopolysaccharide-stimulated rat peritoneal macrophages. J. Biol. Chem. 281, 31337–31347 2006.
+
+Article CAS PubMed Google Scholar
 
 - Gupta, S. et al. Voltage gated calcium channels negatively regulate protective immunity to Mycobacterium tuberculosis . PLoS ONE 4, e5305 2009. Article ADS PubMed PubMed Central CAS Google Scholar
 
@@ -307,25 +362,37 @@ Article ADS PubMed PubMed Central CAS Google Scholar
 
 Schiemann, J. et al. K-ATP channels in dopamine substantia nigra neurons control bursting and novelty-induced exploration. Nat. Neurosci. 15, 1272–1280 2012.
 
+Article CAS PubMed PubMed Central Google Scholar
+
 - Shen, K. Z. & Johnson, S. W. Ca2+ influx through NMDA-gated channels activates ATP-sensitive K+ currents through a nitric oxide-cGMP pathway in subthalamic neurons. J. Neurosci. 30, 1882–1893 2010. Article CAS PubMed PubMed Central Google Scholar
 
 Shen, K. Z. & Johnson, S. W. Ca2+ influx through NMDA-gated channels activates ATP-sensitive K+ currents through a nitric oxide-cGMP pathway in subthalamic neurons. J. Neurosci. 30, 1882–1893 2010.
+
+Article CAS PubMed PubMed Central Google Scholar
 
 - Marquard, J. et al. Characterization of pancreatic NMDA receptors as possible drug targets for diabetes treatment. Nat. Med. 21, 363–372 2015. Article CAS PubMed Google Scholar
 
 Marquard, J. et al. Characterization of pancreatic NMDA receptors as possible drug targets for diabetes treatment. Nat. Med. 21, 363–372 2015.
 
+Article CAS PubMed Google Scholar
+
 - Stout, R. D. Macrophages sequentially change their functional phenotype in response to changes in microenvironmental influences. J. Immunol. 175, 342–349 2005. Article CAS PubMed Google Scholar
 
 Stout, R. D. Macrophages sequentially change their functional phenotype in response to changes in microenvironmental influences. J. Immunol. 175, 342–349 2005.
+
+Article CAS PubMed Google Scholar
 
 - Ploeger, D. T. A. et al. Human macrophages primed with angiogenic factors show dynamic plasticity, irrespective of extracellular matrix components. Immunobiology 217, 299–306 2012. Article CAS PubMed Google Scholar
 
 Ploeger, D. T. A. et al. Human macrophages primed with angiogenic factors show dynamic plasticity, irrespective of extracellular matrix components. Immunobiology 217, 299–306 2012.
 
+Article CAS PubMed Google Scholar
+
 - Franz, S., Rammelt, S., Scharnweber, D. & Simon, J. C. Immune responses to implants – A review of the implications for the design of immunomodulatory biomaterials. Biomaterials 32, 6692–6709 2011. Article CAS PubMed Google Scholar
 
 Franz, S., Rammelt, S., Scharnweber, D. & Simon, J. C. Immune responses to implants – A review of the implications for the design of immunomodulatory biomaterials. Biomaterials 32, 6692–6709 2011.
+
+Article CAS PubMed Google Scholar
 
 - Kou, P. M. & Babensee, J. E. Macrophage and dendritic cell phenotypic diversity in the context of biomaterials. J. Biomed. Mater. Res. A 96A, 239–260 2011. Article PubMed CAS Google Scholar
 
@@ -337,25 +404,37 @@ Article PubMed CAS Google Scholar
 
 Ariganello, M. B., Simionescu, D. T., Labow, R. S. & Michael Lee, J. Macrophage differentiation and polarization on a decellularized pericardial biomaterial. Biomaterials 32, 439–449 2011.
 
+Article CAS PubMed Google Scholar
+
 - Badylak, S. F. et al. Macrophage phenotype as a determinant of iologic scaffold remodeling. Tissue Eng. Part A 14, 1835–1842 2008. Article CAS PubMed Google Scholar
 
 Badylak, S. F. et al. Macrophage phenotype as a determinant of iologic scaffold remodeling. Tissue Eng. Part A 14, 1835–1842 2008.
+
+Article CAS PubMed Google Scholar
 
 - Bartneck, M. et al. Inducing healing-like human primary macrophage phenotypes by 3D hydrogel coated nanofibres. Biomaterials 33, 4136–4146 2012. Article CAS PubMed Google Scholar
 
 Bartneck, M. et al. Inducing healing-like human primary macrophage phenotypes by 3D hydrogel coated nanofibres. Biomaterials 33, 4136–4146 2012.
 
+Article CAS PubMed Google Scholar
+
 - Bartneck, M. et al. Induction of specific macrophage subtypes by defined micro-patterned structures. Acta Biomater. 6, 3864–3872 2010. Article CAS PubMed Google Scholar
 
 Bartneck, M. et al. Induction of specific macrophage subtypes by defined micro-patterned structures. Acta Biomater. 6, 3864–3872 2010.
+
+Article CAS PubMed Google Scholar
 
 - Madden, L. R. et al. Proangiogenic scaffolds as functional templates for cardiac tissue engineering. Proc. Natl. Acad. Sci. USA 107, 15211–15216 2010. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Madden, L. R. et al. Proangiogenic scaffolds as functional templates for cardiac tissue engineering. Proc. Natl. Acad. Sci. USA 107, 15211–15216 2010.
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Paul, N. E. et al. Topographical control of human macrophages by a regularly microstructured polyvinylidene fluoride surface. Biomaterials 29, 4056–4064 2008. Article CAS PubMed Google Scholar
 
 Paul, N. E. et al. Topographical control of human macrophages by a regularly microstructured polyvinylidene fluoride surface. Biomaterials 29, 4056–4064 2008.
+
+Article CAS PubMed Google Scholar
 
 - Wu, A. C., Raggatt, L. J., Alexander, K. A. & Pettit, A. R. Unraveling macrophage contributions to bone repair. BoneKEy Rep 2, 2013.
 
@@ -365,21 +444,31 @@ Wu, A. C., Raggatt, L. J., Alexander, K. A. & Pettit, A. R. Unraveling macrophag
 
 Dong, L. & Wang, C. Harnessing the power of macrophages/monocytes for enhanced bone tissue engineering. Trends Biotechnol. 31, 342–346 2013.
 
+Article CAS PubMed Google Scholar
+
 - Alexander, K. A. et al. Osteal macrophages promote in vivo intramembranous bone healing in a mouse tibial injury model. J. Bone Miner. Res. 26, 1517–1532 2011. Article CAS PubMed Google Scholar
 
 Alexander, K. A. et al. Osteal macrophages promote in vivo intramembranous bone healing in a mouse tibial injury model. J. Bone Miner. Res. 26, 1517–1532 2011.
+
+Article CAS PubMed Google Scholar
 
 - Glass, G. E. et al. TNF-α promotes fracture repair by augmenting the recruitment and differentiation of muscle-derived stromal cells. Proc. Natl. Acad. Sci. USA 108, 1585–1590 2011. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Glass, G. E. et al. TNF-α promotes fracture repair by augmenting the recruitment and differentiation of muscle-derived stromal cells. Proc. Natl. Acad. Sci. USA 108, 1585–1590 2011.
 
+Article ADS CAS PubMed PubMed Central Google Scholar
+
 - Sonomoto, K. et al. Interleukin-1β induces differentiation of human mesenchymal stem cells into osteoblasts via the Wnt-5a/receptor tyrosine kinase–like orphan receptor 2 pathway. Arthritis Rheum. 64, 3355–3363 2012. Article CAS PubMed Google Scholar
 
 Sonomoto, K. et al. Interleukin-1β induces differentiation of human mesenchymal stem cells into osteoblasts via the Wnt-5a/receptor tyrosine kinase–like orphan receptor 2 pathway. Arthritis Rheum. 64, 3355–3363 2012.
 
+Article CAS PubMed Google Scholar
+
 - Wynn, T. A., Chawla, A. & Pollard, J. W. Macrophage biology in development, homeostasis and disease. Nature 496, 445–455 2013. Article ADS CAS PubMed PubMed Central Google Scholar
 
 Wynn, T. A., Chawla, A. & Pollard, J. W. Macrophage biology in development, homeostasis and disease. Nature 496, 445–455 2013.
+
+Article ADS CAS PubMed PubMed Central Google Scholar
 
 Download references
 
@@ -452,7 +541,3 @@ Anyone you share the following link with will be able to read this content:
 Sorry, a shareable link is not currently available for this article.
 
 Provided by the Springer Nature SharedIt content-sharing initiative
-
-## Bibliography
-
-- {{cite key="10.1038/srep21044" doi="10.1038/srep21044" text="10.1038/srep21044"}}
