@@ -1,55 +1,86 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { RetrievalEngine } from "./engine.js";
-import { loadCorpusStore } from "./store.js";
+import { Embedder } from "./embedder.js";
+import { Engine, LIMITS } from "./engine.js";
+import { loadCorpusIndex } from "./store.js";
 
-function countDepthViolations(root: string): { total: number; violations: number } {
-  const manifestPath = path.join(root, "levin_archive", "manifest.json");
-  const data = JSON.parse(fs.readFileSync(manifestPath, "utf-8")) as {
-    entries: Array<{ citation_depth?: number; local_path?: string | null; status?: string }>;
-  };
-  let violations = 0;
-  for (const e of data.entries || []) {
-    const d = typeof e.citation_depth === "number" ? e.citation_depth : 0;
-    const obtained = ["latex", "xml", "markdown", "pdf"].includes(e.status || "") && !!e.local_path;
-    if (obtained && d > 3) violations += 1;
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const serviceRoot = path.resolve(__dirname, "..", "..");
+const root = path.resolve(serviceRoot, "..", "..");
+
+async function main() {
+  const index = loadCorpusIndex(root);
+  const embedder = index.embeddings ? new Embedder(serviceRoot, index.model) : null;
+  await embedder?.ready();
+  const engine = new Engine(index, embedder);
+
+  const problems: string[] = [];
+  let citesTotal = 0;
+  let citesInCorpus = 0;
+  let claims = 0;
+  for (const doc of index.docs) {
+    doc.blocks.forEach((b, i) => {
+      const markers = [...b.text.matchAll(/\uE000(\d+)\uE001/g)].map((m) => Number(m[1]));
+      for (const n of markers) if (n >= b.cites.length) problems.push(`${doc.id}#${i}: marker ${n} has no cite`);
+      b.cites.forEach((_, c) => {
+        citesTotal++;
+        const wc = engine.wireCite(doc, i, c);
+        if (wc.inCorpus) citesInCorpus++;
+        if (wc.claim) {
+          claims++;
+          const t = index.docsById.get(wc.claim.doc);
+          if (!t || !t.blocks[wc.claim.block]) problems.push(`${wc.id}: claim anchor out of range`);
+        }
+      });
+    });
   }
-  return { total: (data.entries || []).length, violations };
-}
 
-function main() {
-  const __filename = fileURLToPath(import.meta.url);
-  const __dirname = path.dirname(__filename);
-  const root = path.resolve(__dirname, "..", "..", "..", "..");
-  const store = loadCorpusStore(root);
-  const engine = new RetrievalEngine(store);
+  const queries = ["bioelectric regeneration memory", "xenobot collective intelligence", "Kir4.1 left-right asymmetry"];
+  const searches = [];
+  for (const q of queries) {
+    const t0 = Date.now();
+    const { semantic, hits } = await engine.search(q, 10);
+    const payload = engine.searchPayload(hits);
+    const ms = Date.now() - t0;
+    for (const h of hits) {
+      const have = new Set((payload.blocks[h.anchor.doc] || []).map((b) => b.i));
+      for (let d = -LIMITS.hitRadius; d <= LIMITS.hitRadius; d++) {
+        const i = h.anchor.block + d;
+        if (i >= 0 && i < index.docsById.get(h.anchor.doc)!.blocks.length && !have.has(i))
+          problems.push(`search "${q}": block ${h.anchor.doc}#${i} not prefetched`);
+      }
+    }
+    searches.push({
+      query: q,
+      semantic,
+      ms,
+      payloadBytes: JSON.stringify(payload).length,
+      top: hits.slice(0, 3).map((h) => ({
+        doc: h.anchor.doc,
+        title: index.docsById.get(h.anchor.doc)?.title,
+        section: h.section,
+        score: h.score,
+        snippet: engine.plainSnippet(h.anchor).slice(0, 200),
+      })),
+    });
+  }
 
-  const queries = [
-    "bioelectric regeneration memory",
-    "xenobot collective intelligence",
-    "predictive processing embodied cognition",
-  ];
-  const snapshots = queries.map((q) => ({
-    query: q,
-    restEquivalent: engine.search(q, 5),
-    mcpEquivalent: engine.search(q, 5),
-  }));
-
-  const depth = countDepthViolations(root);
   const out = {
     generatedAt: new Date().toISOString(),
-    depthConstraint: {
-      citationDepthMaxForFetch: 3,
-      totalEntries: depth.total,
-      obtainedDepthViolations: depth.violations,
-    },
-    paritySnapshots: snapshots,
+    index: engine.stats,
+    citations: { total: citesTotal, inCorpus: citesInCorpus, withClaim: claims },
+    searches,
+    problems: problems.slice(0, 200),
+    problemCount: problems.length,
   };
-
   const outPath = path.join(root, "levin_archive", "api_mcp_validation.json");
   fs.writeFileSync(outPath, JSON.stringify(out, null, 2) + "\n", "utf-8");
-  console.log(`wrote ${outPath}`);
+  console.log(`wrote ${outPath} (${problems.length} problems)`);
+  embedder?.close();
 }
 
-main();
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

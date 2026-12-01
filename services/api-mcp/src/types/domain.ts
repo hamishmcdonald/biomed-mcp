@@ -1,61 +1,97 @@
-export type ManifestEntry = {
-  id: string;
-  content_type?: string;
-  category?: string;
-  year?: string;
-  authors?: string;
-  title?: string;
+/** On-disk shapes written by build_search_index.py */
+export type IndexCite = {
+  key?: string;
   doi?: string;
-  site_url?: string;
-  source_page?: string;
-  status?: string;
-  format?: string | null;
-  local_path?: string | null;
-  resolved_url?: string | null;
-  notes?: string;
-  citation_depth?: number;
-  discovery_parent?: string | null;
-  discovery_source?: string | null;
-  access_state?: string | null;
+  pmid?: string;
+  label?: string;
+  text?: string;
+  /** in-corpus doc id when the DOI resolves to a paper we hold */
+  target?: string;
+  /** unit id of the best-matching passage in `target` (the cited claim) */
+  claim?: number;
+  score?: number;
 };
 
-export type ChunkRow = {
-  chunk_id: string;
-  paper_id: string;
+export type BlockType = "p" | "h" | "list" | "table" | "pre";
+
+export type IndexBlock = {
+  type: BlockType;
+  level?: number;
+  /** display text; cites appear as \uE000{n}\uE001 markers indexing `cites` */
+  text: string;
+  section: string;
+  cites: IndexCite[];
+};
+
+export type IndexDoc = {
+  id: string;
   title: string;
   year: string;
   doi: string;
+  authors: string;
+  content_type: string;
   source_format: string;
-  source_path: string;
-  section: string;
-  chunk_index: number;
-  text: string;
-  cite_keys: string[];
-  char_len: number;
-  parent_section: string;
+  quality: string;
+  site_url: string;
+  blocks: IndexBlock[];
 };
 
-export type SearchResultRow = {
-  chunkId: string;
-  paperId: string;
-  paperTitle: string;
-  section: string;
-  snippet: string;
-  score: number;
-  paperPath?: string;
-  prefetch: {
-    up: string[];
-    down: string[];
-    citations: CitationExpansion[];
-  };
+export type IndexUnit = { id: number; doc: string; block: number; start: number; end: number };
+
+/** Wire shapes shared by REST and MCP */
+export type DocMeta = {
+  id: string;
+  title: string;
+  year: string;
+  doi: string;
+  authors: string;
+  contentType: string;
+  sourceFormat: string;
+  quality: string;
+  siteUrl: string;
+  blockCount: number;
+  /** first non-heading block, used when a cited paper has no matching passage */
+  firstBodyBlock: number;
 };
 
-export type CitationExpansion = {
+export type Anchor = { doc: string; block: number; start: number; end: number };
+
+export type LinkKind = "doi" | "pubmed" | "scholar" | "site";
+
+export type WireCite = {
+  /** `${doc}#${block}.${index}` */
+  id: string;
+  label: string;
   key?: string;
   doi?: string;
-  text?: string;
+  pmid?: string;
+  refText?: string;
   inCorpus: boolean;
-  paperId?: string;
-  paperTitle?: string;
-  bestLink?: string;
+  target?: string;
+  claim?: Anchor;
+  claimScore?: number;
+  link?: { url: string; kind: LinkKind };
 };
+
+export type WireBlock = {
+  i: number;
+  type: BlockType;
+  level?: number;
+  text: string;
+  section: string;
+  cites: WireCite[];
+};
+
+/** Greedy bundle: everything the client may need for the next few interactions. */
+export type Payload = {
+  docs: Record<string, DocMeta>;
+  blocks: Record<string, WireBlock[]>;
+};
+
+export type SearchHit = {
+  anchor: Anchor;
+  section: string;
+  score: number;
+};
+
+export type BlockRange = { doc: string; from: number; to: number };

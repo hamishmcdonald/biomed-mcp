@@ -1177,14 +1177,13 @@ def main() -> None:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"entries": []}
 
     if args.path:
-        entry = {
-            "title": Path(args.path).stem,
-            "year": "",
-            "doi": "",
-            "authors": "",
-            "local_path": args.path,
-            "status": detect_format(ROOT / args.path),
-        }
+        want = args.path.replace("\\", "/").lower()
+        entry = next(
+            (dict(e) for e in manifest["entries"] if (e.get("local_path") or "").replace("\\", "/").lower() == want),
+            {"title": Path(args.path).stem, "year": "", "doi": "", "authors": ""},
+        )
+        entry["local_path"] = args.path
+        entry["status"] = detect_format(ROOT / args.path)
         normalize_one(entry, manifest=manifest if MANIFEST.exists() else None, fallback=False)
         return
 

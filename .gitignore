@@ -24,6 +24,11 @@ dist/
 apps/**/dist/
 services/**/dist/
 
+# Generated search index + embedding cache (python build_search_index.py)
+levin_archive/search/
+levin_archive/search_test/
+levin_archive/search_cache/
+
 # Raw scrape dumps (not part of the curated archive)
 external_content/
 external_content1/

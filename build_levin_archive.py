@@ -13,6 +13,7 @@ Format preference when fetching: LaTeX -> JATS XML -> Markdown (OA HTML) -> PDF.
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import html as html_lib
 import io
@@ -575,6 +576,11 @@ def _merge_progress(new: dict[str, Any], old: dict[str, Any]) -> dict[str, Any]:
     ):
         if old.get(key) is not None and old.get(key) != "":
             new[key] = old[key]
+    # Metadata resolved from PubMed beats the link text the site page was parsed from.
+    if old.get("pmid"):
+        for key in ("pmid", "title", "doi", "year", "authors", "link_text"):
+            if old.get(key):
+                new[key] = old[key]
     old_notes = (old.get("notes") or "").strip()
     new_notes = (new.get("notes") or "").strip()
     if old_notes:
@@ -759,10 +765,78 @@ def openalex_oa(doi: str) -> list[dict[str, str]]:
     return locs
 
 
+MIN_SEARCH_TITLE_WORDS = 4
+
+
+def _title_words(title: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+", html_lib.unescape(title or "").lower())
+
+
+def searchable_title(title: str) -> bool:
+    """Link text like "pursuing" or "Lab Members" is not a title worth searching indexes for."""
+    return len(_title_words(title)) >= MIN_SEARCH_TITLE_WORDS
+
+
+def titles_match(a: str, b: str, threshold: float = 0.85) -> bool:
+    wa, wb = _title_words(a), _title_words(b)
+    if not wa or not wb:
+        return False
+    sa, sb = " ".join(wa), " ".join(wb)
+    if sa.startswith(sb) or sb.startswith(sa):
+        return min(len(sa), len(sb)) >= 25
+    return difflib.SequenceMatcher(None, sa, sb).ratio() >= threshold
+
+
+PUBMED_ID_RE = re.compile(r"(?:pubmed(?:\.ncbi\.nlm\.nih\.gov)?/|[?&](?:term|list_uids)=)(\d{5,9})", re.I)
+
+
+def pubmed_metadata(pmid: str) -> dict[str, str]:
+    url = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id={pmid}&retmode=json"
+    sleep_polite(0.4)
+    r = get(url)
+    if not r or r.status_code != 200:
+        return {}
+    try:
+        rec = r.json()["result"][pmid]
+    except Exception:
+        return {}
+    doi = next((a.get("value", "") for a in rec.get("articleids", []) if a.get("idtype") == "doi"), "")
+    year = (re.search(r"\d{4}", rec.get("pubdate") or "") or [""])[0]
+    authors = ", ".join(a.get("name", "") for a in rec.get("authors", []) if a.get("name"))
+    return {
+        "pmid": pmid,
+        "title": (rec.get("title") or "").rstrip("."),
+        "doi": doi.lower(),
+        "year": year,
+        "authors": authors,
+        "journal": rec.get("fulljournalname") or rec.get("source") or "",
+    }
+
+
+def enrich_from_pubmed(entry: dict[str, Any]) -> bool:
+    """Replace link-text titles with real PubMed metadata when the site link is a PubMed record."""
+    m = PUBMED_ID_RE.search(entry.get("site_url") or "")
+    if not m or entry.get("doi"):
+        return False
+    meta = pubmed_metadata(m.group(1))
+    if not meta.get("title"):
+        return False
+    old = entry.get("title") or ""
+    entry["title"] = meta["title"]
+    for f in ("doi", "year", "authors"):
+        if meta.get(f) and not entry.get(f):
+            entry[f] = meta[f]
+    entry["pmid"] = meta["pmid"]
+    if old and old != meta["title"]:
+        entry["link_text"] = old
+    log(f"  pubmed {meta['pmid']}: {meta['title'][:80]}")
+    return True
+
+
 def europepmc_record(doi: str = "", title: str = "") -> dict[str, Any]:
     if doi:
         q = f'DOI:"{doi}"'
-    elif title:
+    elif searchable_title(title):
         q = f'TITLE:"{title[:120]}" AND AUTHOR:Levin'
     else:
         return {}
@@ -780,23 +854,24 @@ def europepmc_record(doi: str = "", title: str = "") -> dict[str, Any]:
         return {}
     if not results:
         return {}
-    # Prefer exact DOI match
     if doi:
         for res in results:
             if (res.get("doi") or "").lower() == doi.lower():
                 return res
-    return results[0]
+        return {}
+    for res in results:
+        if titles_match(title, res.get("title") or ""):
+            return res
+    return {}
 
 
 def arxiv_search(doi: str = "", title: str = "") -> dict[str, str]:
     clauses = []
     if doi:
         clauses.append(f'doi:"{doi}"')
-    if title:
-        # short query
+    if searchable_title(title):
         words = " ".join(re.findall(r"[A-Za-z0-9]+", title)[:10])
-        if words:
-            clauses.append(f'ti:"{words}"')
+        clauses.append(f'ti:"{words}"')
     if not clauses:
         return {}
     for clause in clauses:
@@ -808,22 +883,40 @@ def arxiv_search(doi: str = "", title: str = "") -> dict[str, str]:
         r = get(url)
         if not r or r.status_code != 200:
             continue
-        # crude XML parse
-        ids = re.findall(r"<id>https?://arxiv\.org/abs/([^<]+)</id>", r.text)
-        titles = re.findall(r"<title>([^<]+)</title>", r.text)
-        if not ids:
-            continue
-        # skip feed title
-        paper_titles = titles[1:] if len(titles) > 1 else titles
-        aid = ids[0].strip()
-        return {
-            "arxiv_id": aid,
-            "abs": f"https://arxiv.org/abs/{aid}",
-            "pdf": f"https://arxiv.org/pdf/{aid}.pdf",
-            "source": f"https://arxiv.org/e-print/{aid}",
-            "title": paper_titles[0].strip() if paper_titles else "",
-        }
+        for aid, paper_title in arxiv_feed_entries(r.text):
+            # arXiv search is fuzzy; accept a hit only if it is the same work.
+            if title and not titles_match(title, paper_title):
+                continue
+            if not title and not clause.startswith("doi:"):
+                continue
+            return {
+                "arxiv_id": aid,
+                "abs": f"https://arxiv.org/abs/{aid}",
+                "pdf": f"https://arxiv.org/pdf/{aid}.pdf",
+                "source": f"https://arxiv.org/e-print/{aid}",
+                "title": paper_title,
+            }
     return {}
+
+
+def arxiv_feed_entries(xml: str) -> list[tuple[str, str]]:
+    out = []
+    for block in re.findall(r"<entry>(.*?)</entry>", xml, re.S):
+        m_id = re.search(r"<id>https?://arxiv\.org/abs/([^<]+)</id>", block)
+        m_title = re.search(r"<title>(.*?)</title>", block, re.S)
+        if m_id:
+            out.append((m_id.group(1).strip(), re.sub(r"\s+", " ", html_lib.unescape(m_title.group(1) if m_title else "")).strip()))
+    return out
+
+
+def arxiv_title(arxiv_id: str) -> str:
+    base = re.sub(r"v\d+$", "", arxiv_id)
+    sleep_polite(0.5)
+    r = get(f"https://export.arxiv.org/api/query?id_list={quote(base)}")
+    if not r or r.status_code != 200:
+        return ""
+    entries = arxiv_feed_entries(r.text)
+    return entries[0][1] if entries else ""
 
 
 def biorxiv_from_doi(doi: str) -> dict[str, str]:
@@ -1219,6 +1312,10 @@ def fetch_entry(entry: dict[str, Any]) -> dict[str, Any]:
         log("  SKIP unavailable_commercial")
         return entry
 
+    if enrich_from_pubmed(entry):
+        doi = entry.get("doi") or ""
+        title = entry.get("title") or ""
+
     # Stage A: cheap local guesses from the site link (no API)
     stage_a: list[dict[str, str]] = []
     if site:
@@ -1343,6 +1440,7 @@ def main() -> None:
         action="store_true",
         help="Also retry paywalled/failed entries (default: only status=pending)",
     )
+    parser.add_argument("--ids", default="", help="Comma-separated manifest entry ids to (re)fetch only")
     parser.add_argument(
         "--max-citation-fetch-depth",
         type=int,
@@ -1390,6 +1488,9 @@ def main() -> None:
             and e.get("status") in retry_statuses
         )
     ]
+    if args.ids:
+        wanted = {i.strip() for i in args.ids.split(",") if i.strip()}
+        pending = [e for e in manifest["entries"] if e.get("id") in wanted]
     if args.category != "all":
         pending = [
             e

@@ -3,7 +3,7 @@ title: "Particle tracking model of electrophoretic morphogen movement reveals st
 year: "2009"
 doi: "10.1002/dvdy.22016"
 source_format: "markdown"
-source_path: "levin_archive\papers\2009ZhangParticleTrackingModelOfElectrophoreticMorphogenMovemen.md"
+source_path: "levin_archive\papers\2009ZhangParticleTrackingModelOfElectrophoreticMorphogenMovementRevea.md"
 quality: "ok"
 quality_reasons: ""
 ---

@@ -9,10 +9,45 @@ Catalog sources include peer-reviewed papers, editorials, science-for-public, pr
 - `levin_archive/papers/` — source files (latex / xml / markdown / pdf; all text types)
 - `levin_archive/normalized/` — cleaned Markdown (UpperCamelCase filenames)
 - `levin_archive/manifest.json` — catalog of all entries (primary sources + citation-graph nodes)
-- `levin_archive/rag/` — embeddings / BM25 index (from `build_rag.py`)
+- `levin_archive/search/` — passage search index used by the API/MCP (from `build_search_index.py`; not committed)
+- `levin_archive/rag/` — legacy chunk index (from `build_rag.py`)
 - `services/api-mcp/` — shared REST + MCP retrieval service
-- `apps/web/` — Svelte (Vite) search/citation client
+- `apps/web-react/` — React (Vite) search/citation client
 - `expand_citation_graph.py` — OpenAlex citation expansion (manifest depth 5; fetch ≤ 3)
+
+## Running the apps
+
+Build the passage search index once (and again after normalising new papers). The first build
+embeds ~65k passages on CPU and can take a few hours; it is resumable, and later builds only
+embed new text:
+
+```powershell
+python build_search_index.py
+```
+
+For a quick test index: `python build_search_index.py --max-docs 80 --out levin_archive\search_test`,
+then start the API with `$env:SEARCH_INDEX_DIR='levin_archive/search_test'`.
+
+Start the API, then the web client:
+
+```powershell
+cd services\api-mcp
+npm install
+npm run dev
+```
+
+React client:
+
+```powershell
+cd apps\web-react
+npm install
+npm run dev
+```
+
+The client defaults to `http://localhost:8787` (`VITE_API_BASE` overrides).
+
+MCP (stdio) for agents: `npm run mcp` in `services\api-mcp` (tools: `search_corpus`, `read_passage`,
+`resolve_citations`, `get_paper`).
 
 ## Add more papers later
 
