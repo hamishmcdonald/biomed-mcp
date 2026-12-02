@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012ChernetAVersatileProtocolForMrnaElectroporationOfXenopus.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # A versatile protocol for mRNA electroporation of Xenopus laevis embryos , Cold Spring Harbor Protocols , 2012(4): 447-452

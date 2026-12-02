@@ -8,6 +8,11 @@ pages: 33
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Applied DC magnetic fields cause alterations in the time of cell divisions and developmental abnormalities in early sea urchin embryos
 

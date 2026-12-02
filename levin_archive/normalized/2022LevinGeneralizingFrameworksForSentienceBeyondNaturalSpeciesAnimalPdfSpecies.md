@@ -8,6 +8,11 @@ pages: 6
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Generalizing frameworks for sentience beyond natural species , Animal Sentience , 7(32): 15
 

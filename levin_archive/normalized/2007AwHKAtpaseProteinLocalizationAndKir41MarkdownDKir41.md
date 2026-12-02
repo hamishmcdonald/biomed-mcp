@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2007AwHKAtpaseProteinLocalizationAndKir41.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # H,K-ATPase Protein Localization and Kir4.1 Function Reveal Concordance of 3 Axes During Early Determination of Left-Right Asymmetry

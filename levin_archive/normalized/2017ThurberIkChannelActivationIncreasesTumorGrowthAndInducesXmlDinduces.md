@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017ThurberIkChannelActivationIncreasesTumorGrowthAndInduces.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # IK channel activation increases tumor growth and induces differential behavioral responses in two breast epithelial cell lines

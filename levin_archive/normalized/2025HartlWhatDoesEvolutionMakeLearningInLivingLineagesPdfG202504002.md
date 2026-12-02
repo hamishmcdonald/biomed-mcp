@@ -8,6 +8,11 @@ pages: 24
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "bronze"
 ---
 
 # What does evolution make? Learning in living lineages and machines , Trends in Genetics , 41(6)

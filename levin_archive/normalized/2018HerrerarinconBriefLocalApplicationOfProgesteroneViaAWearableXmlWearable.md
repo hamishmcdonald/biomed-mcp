@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2018HerreraRinconBriefLocalApplicationOfProgesteroneViaAWearable.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Brief Local Application of Progesterone via a Wearable Bioreactor Induces Long-Term Regenerative Response in Adult Xenopus Hindlimb

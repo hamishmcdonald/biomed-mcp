@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2016PaiGenomeWideAnalysisRevealsConservedTranscriptionalRespo.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Genome‐wide analysis reveals conserved transcriptional responses downstream of resting potential change in Xenopus embryos, axolotl regeneration, and human mesenchymal cell differentiation

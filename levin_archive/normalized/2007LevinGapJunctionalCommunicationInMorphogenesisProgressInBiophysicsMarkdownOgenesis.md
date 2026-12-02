@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2007LevinGapJunctionalCommunicationInMorphogenesis.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Gap junctional communication in morphogenesis , Progress in Biophysics and Molecular Biology , 94(1-2): 186-206

@@ -8,6 +8,11 @@ pages: 2
 content_suspect: false
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Planarian care

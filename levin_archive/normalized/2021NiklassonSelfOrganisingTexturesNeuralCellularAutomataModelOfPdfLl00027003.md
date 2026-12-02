@@ -8,6 +8,11 @@ pages: 22
 content_suspect: true
 quality: "fail"
 quality_reasons: "content_suspect"
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Self-organising Textures: Neural Cellular Automata Model of Pattern Formation

@@ -340,6 +340,11 @@ def load_docs() -> list[dict[str, Any]]:
                 "source_format": fm.get("source_format") or "",
                 "quality": quality,
                 "site_url": entry.get("site_url") or entry.get("resolved_url") or "",
+                "license": fm.get("license") or "",
+                "license_url": fm.get("license_url") or "",
+                "license_source": fm.get("license_source") or "",
+                "redistribution": fm.get("redistribution") or "unknown",
+                "oa_status": fm.get("oa_status") or "",
                 "blocks": blocks,
                 "_size": len(body),
             }

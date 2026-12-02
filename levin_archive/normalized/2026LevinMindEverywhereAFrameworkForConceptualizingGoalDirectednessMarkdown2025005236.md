@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2026LevinMindEverywhereAFrameworkForConceptualizingGoalDirecte.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part One

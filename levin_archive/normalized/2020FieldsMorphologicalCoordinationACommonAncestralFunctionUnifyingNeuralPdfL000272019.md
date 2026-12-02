@@ -8,6 +8,11 @@ pages: 56
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Morphological Coordination: A Common Ancestral Function Unifying Neural and Non-Neural Signaling , Physiology , 35: 16-30

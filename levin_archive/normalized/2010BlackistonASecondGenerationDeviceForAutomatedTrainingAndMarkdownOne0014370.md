@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2010BlackistonASecondGenerationDeviceForAutomatedTrainingAnd.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # A second-generation device for automated training and quantitative behavior analyses of molecularly-tractable model organisms , PLoS One , 5(12): e14370
 

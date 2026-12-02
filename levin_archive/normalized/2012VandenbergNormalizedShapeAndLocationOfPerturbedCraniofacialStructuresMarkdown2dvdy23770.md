@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012VandenbergNormalizedShapeAndLocationOfPerturbedCraniofacialStru.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Normalized Shape and Location of Perturbed Craniofacial Structures in the Xenopus Tadpole Reveal an Innate Ability to Achieve Correct Morphology

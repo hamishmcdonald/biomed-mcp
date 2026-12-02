@@ -8,6 +8,11 @@ pages: 52
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Aging as a morphostasis defect: a developmental bioelectricity perspective , OSF Preprints

@@ -8,6 +8,11 @@ pages: 19
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Two molecular models of initial left-right asymmetry generation

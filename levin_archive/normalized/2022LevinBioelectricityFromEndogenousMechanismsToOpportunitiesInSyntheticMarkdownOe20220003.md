@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2022LevinBioelectricityFromEndogenousMechanismsToOpportunitiesInSynth.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Bioelectricity: From Endogenous Mechanisms to Opportunities in Synthetic Bioengineering

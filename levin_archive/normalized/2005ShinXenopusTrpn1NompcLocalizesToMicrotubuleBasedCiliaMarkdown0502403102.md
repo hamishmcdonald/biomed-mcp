@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2005ShinXenopusTrpn1NompcLocalizesToMicrotubuleBasedCilia.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Xenopus TRPN1 (NOMPC) localizes to microtubule-based cilia in epithelial cells, including inner-ear hair cells

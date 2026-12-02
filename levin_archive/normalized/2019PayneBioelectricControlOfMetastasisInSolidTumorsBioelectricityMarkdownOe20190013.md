@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019PayneBioelectricControlOfMetastasisInSolidTumorsBioelectri.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Bioelectric control of metastasis in solid tumors , Bioelectricity , 1(3): 114-130

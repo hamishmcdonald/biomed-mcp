@@ -8,6 +8,11 @@ pages: 18
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "hybrid"
 ---
 
 # Oscillatory phenomena in electrophysiological networks: The coupling between cell bioelectricity and transcription , Computers in Biology and Medicine , 80

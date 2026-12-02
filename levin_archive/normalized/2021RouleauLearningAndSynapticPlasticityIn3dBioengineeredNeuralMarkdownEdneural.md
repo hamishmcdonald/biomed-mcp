@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021RouleauLearningAndSynapticPlasticityIn3dBioengineeredNeural.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Learning and Synaptic Plasticity in 3D Bioengineered Neural Tissues

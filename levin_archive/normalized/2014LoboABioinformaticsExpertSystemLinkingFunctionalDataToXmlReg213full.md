@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2014LoboABioinformaticsExpertSystemLinkingFunctionalDataTo.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # A bioinformatics expert system linking functional data to anatomical outcomes in limb regeneration

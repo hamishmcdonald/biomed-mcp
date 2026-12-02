@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020LeronniOnTheCouplingOfMechanicsWithBioelectricityAnd.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # On the coupling of mechanics with bioelectricity and its role in morphogenesis

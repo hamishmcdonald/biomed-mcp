@@ -8,6 +8,11 @@ pages: 52
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Aging as a loss of morphostatic information: a developmental bioelectricity perspective , Ageing Research Reviews , 97:102310

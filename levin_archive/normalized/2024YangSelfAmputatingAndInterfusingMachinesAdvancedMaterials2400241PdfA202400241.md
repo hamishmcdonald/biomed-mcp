@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Self-Amputating and Interfusing Machines , Advanced Materials , 2400241;

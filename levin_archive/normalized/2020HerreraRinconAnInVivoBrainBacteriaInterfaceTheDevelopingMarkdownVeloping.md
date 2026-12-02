@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020HerreraRinconAnInVivoBrainBacteriaInterfaceTheDeveloping.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # An in vivo brain-bacteria interface: the developing brain as a key regulator of innate immunity , npj Regenerative Medicine , 5:2
 

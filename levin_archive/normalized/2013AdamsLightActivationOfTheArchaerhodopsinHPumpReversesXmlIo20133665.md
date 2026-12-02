@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013AdamsLightActivationOfTheArchaerhodopsinHPumpReverses.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-sa-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # Light-activation of the Archaerhodopsin H+-pump reverses age-dependent loss of vertebrate regeneration: sparking system-level controls in vivo

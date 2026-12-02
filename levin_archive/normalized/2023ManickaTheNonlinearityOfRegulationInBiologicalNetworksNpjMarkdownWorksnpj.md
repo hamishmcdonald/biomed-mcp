@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2023ManickaTheNonlinearityOfRegulationInBiologicalNetworksNpj.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # The nonlinearity of regulation in biological networks , npj Systems Biology and Applications , 9(1): 10
 

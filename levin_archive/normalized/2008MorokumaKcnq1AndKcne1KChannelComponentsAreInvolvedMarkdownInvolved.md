@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008MorokumaKcnq1AndKcne1KChannelComponentsAreInvolved.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # KCNQ1 and KCNE1 K + Channel Components are Involved in Early Left-Right Patterning in Xenopus laevis Embryos

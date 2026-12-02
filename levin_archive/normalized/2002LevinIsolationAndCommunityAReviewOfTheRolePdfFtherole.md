@@ -8,6 +8,11 @@ pages: 16
 content_suspect: false
 quality: "warn"
 quality_reasons: "few_headings"
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Isolation and community: A review of the role of gap-junctional communication in embryonic patterning

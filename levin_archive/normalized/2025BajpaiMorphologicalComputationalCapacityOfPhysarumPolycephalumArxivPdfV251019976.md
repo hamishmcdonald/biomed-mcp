@@ -8,6 +8,11 @@ pages: 76
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "openalex"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Morphological computational capacity of Physarum polycephalum , arXiv

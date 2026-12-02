@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2023LagasseFutureMedicineFromMolecularPathwaysToTheCollective.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Future Medicine: from molecular pathways to the collective intelligence of the body

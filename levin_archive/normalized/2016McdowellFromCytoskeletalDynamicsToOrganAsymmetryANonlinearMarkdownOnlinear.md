@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016McdowellFromCytoskeletalDynamicsToOrganAsymmetryANonlinear.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # From cytoskeletal dynamics to organ asymmetry: a nonlinear, regulative pathway underlies left-right patterning , Philosophical Transactions of the Royal Society B , 371(1710): 20150409

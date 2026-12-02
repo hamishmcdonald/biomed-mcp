@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2013ChernetEndogenousVoltagePotentialsAndTheMicroenvironmentBioel.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Endogenous Voltage Potentials and the Microenvironment: Bioelectric Signals that Reveal, Induce and Normalize Cancer

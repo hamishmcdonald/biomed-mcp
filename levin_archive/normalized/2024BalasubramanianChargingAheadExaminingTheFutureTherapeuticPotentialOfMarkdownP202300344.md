@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024BalasubramanianChargingAheadExaminingTheFutureTherapeuticPotentialOf.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "hybrid"
 ---
 # Charging Ahead: Examining the Future Therapeutic Potential of Electroceuticals
 

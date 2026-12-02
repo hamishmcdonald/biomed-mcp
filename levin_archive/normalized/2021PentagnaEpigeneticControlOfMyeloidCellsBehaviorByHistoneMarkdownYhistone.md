@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021PentagnaEpigeneticControlOfMyeloidCellsBehaviorByHistone.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Epigenetic immune-modulation by Histone Deacetylase Activity (HDAC) of tissue and organ regeneration in Xenopus laevis

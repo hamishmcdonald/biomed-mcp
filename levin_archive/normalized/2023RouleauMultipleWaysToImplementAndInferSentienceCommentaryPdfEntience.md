@@ -8,6 +8,11 @@ pages: 4
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Multiple ways to implement and infer sentience: Commentary on Segundo-Ortiz & Calvo on Plant Sentience , Animal Sentience , 8(33): 30

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015PaiLocalAndLongRangeEndogenousRestingPotentialGradients.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Local and long-range endogenous resting potential gradients antagonistically regulate apoptosis and proliferation in the embryonic CNS

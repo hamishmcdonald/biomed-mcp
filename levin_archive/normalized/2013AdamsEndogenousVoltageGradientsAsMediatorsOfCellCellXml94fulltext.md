@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013AdamsEndogenousVoltageGradientsAsMediatorsOfCellCell.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Endogenous voltage gradients as mediators of cell-cell communication: strategies for investigating bioelectrical signals during pattern formation

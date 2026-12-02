@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017ParBioelectricRegulationOfInnateImmuneSystemFunctionIn.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Bioelectric regulation of innate immune system function in regenerating and intact Xenopus laevis , npj Regenerative Medicine , 2: 15
 

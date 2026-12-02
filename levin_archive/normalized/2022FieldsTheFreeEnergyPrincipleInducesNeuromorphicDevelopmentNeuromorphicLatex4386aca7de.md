@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2022FieldsTheFreeEnergyPrincipleInducesNeuromorphicDevelopmentNLatex"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # The Free Energy Principle induces neuromorphic development , Neuromorphic Computing and Engineering , 2: 042002

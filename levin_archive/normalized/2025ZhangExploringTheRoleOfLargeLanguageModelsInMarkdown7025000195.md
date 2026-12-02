@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2025ZhangExploringTheRoleOfLargeLanguageModelsIn.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Exploring the role of large language models in the scientific method: from hypothesis to discovery , npj Artificial Intelligence , 1(14), doi: 1

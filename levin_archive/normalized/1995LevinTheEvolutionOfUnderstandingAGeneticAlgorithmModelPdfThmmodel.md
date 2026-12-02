@@ -8,6 +8,11 @@ pages: 27
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The evolution of understanding: A genetic algorithm model of the evolution of animal communication , BioSystems , 36(3): 167-178

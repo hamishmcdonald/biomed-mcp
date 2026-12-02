@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017ZahnTheZahnDrawingsNewIllustrationsOfXenopusEmbryo.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The Zahn drawings: new illustrations of Xenopus embryo and tadpole stages for studies of craniofacial development

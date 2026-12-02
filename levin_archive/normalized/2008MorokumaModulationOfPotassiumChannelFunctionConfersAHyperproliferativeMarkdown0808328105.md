@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008MorokumaModulationOfPotassiumChannelFunctionConfersAHyperproliferati.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Modulation of potassium channel function confers a hyperproliferative invasive phenotype on embryonic stem cells

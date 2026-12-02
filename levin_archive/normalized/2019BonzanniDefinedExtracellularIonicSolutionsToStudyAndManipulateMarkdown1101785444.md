@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019BonzanniDefinedExtracellularIonicSolutionsToStudyAndManipulate.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Defined extracellular ionic solutions to study and manipulate the cellular resting membrane potential

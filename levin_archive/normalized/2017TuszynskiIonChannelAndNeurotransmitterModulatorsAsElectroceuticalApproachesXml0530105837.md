@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017TuszynskiIonChannelAndNeurotransmitterModulatorsAsElectroceutic.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "green"
 ---
 
 # Ion Channel and Neurotransmitter Modulators as Electroceutical Approaches to the Control of Cancer

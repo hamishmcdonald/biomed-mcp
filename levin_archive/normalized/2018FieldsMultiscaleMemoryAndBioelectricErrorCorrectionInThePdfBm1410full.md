@@ -8,6 +8,11 @@ pages: 30
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Multiscale Memory And Bioelectric Error Correction In The Cytoplasm-Cytoskeleton-Membrane System , Wiley Interdisciplinary Reviews: Systems Biology and Medicine , 10(2): e1410

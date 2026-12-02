@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019AdamsTheBioelectricityRevolutionADiscussionAmongTheFounding.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # The Bioelectricity Revolution: A Discussion Among the Founding Associate Editors

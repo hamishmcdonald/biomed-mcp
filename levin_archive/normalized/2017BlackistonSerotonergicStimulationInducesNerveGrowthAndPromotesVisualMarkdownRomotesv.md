@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017BlackistonSerotonergicStimulationInducesNerveGrowthAndPromotesV.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # \\"Serotonergic stimulation induces nerve growth and promotes visual learning via posterior eye grafts in a vertebrate model of induced sensory plasticity,\\" npj Regenerative Medicine , 2: 8

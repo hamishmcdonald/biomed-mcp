@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2011MondiaPatternedFemtosecondLaserAblationOfXenopusLaevisMelan.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # Patterned femtosecond-laser ablation of Xenopus laevis melanocytes for studies of cell migration, wound repair, and developmental processes

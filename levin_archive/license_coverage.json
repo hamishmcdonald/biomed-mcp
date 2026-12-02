@@ -1,0 +1,188 @@
+{
+  "files": 863,
+  "with_doi": 422,
+  "without_doi": 441,
+  "updated": 863,
+  "skipped_existing": 0,
+  "errors": 0,
+  "by_redistribution": {
+    "unknown": 550,
+    "private_only": 21,
+    "oa_nc": 68,
+    "public_ok": 224
+  },
+  "by_license_source": {
+    "none": 473,
+    "unpaywall": 348,
+    "crossref": 1,
+    "openalex": 41
+  },
+  "by_oa_status": {
+    "": 473,
+    "green": 115,
+    "closed": 21,
+    "bronze": 24,
+    "hybrid": 79,
+    "gold": 144,
+    "diamond": 7
+  },
+  "cache_path": "levin_archive/license_cache.json",
+  "cache_entries": 406,
+  "samples": {
+    "public_ok": [
+      {
+        "file": "2008SundelacruzMembranePotentialControlsAdipogenicAndOsteogenicDifferentiationOfXmlOne0003737.md",
+        "doi": "10.1371/journal.pone.0003737",
+        "license": "cc-by-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      },
+      {
+        "file": "2010BlackistonASecondGenerationDeviceForAutomatedTrainingAndMarkdownOne0014370.md",
+        "doi": "10.1371/journal.pone.0014370",
+        "license": "cc-by-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      },
+      {
+        "file": "2011CarneiroHistoneDeacetylaseActivityIsNecessaryForLeftRightXml71213x1129.md",
+        "doi": "10.1186/1471-213x-11-29",
+        "license": "cc-by-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "hybrid"
+      },
+      {
+        "file": "2011MondiaLongDistanceSignalsAreRequiredForMorphogenesisOfMarkdownOne0024953.md",
+        "doi": "10.1371/journal.pone.0024953",
+        "license": "cc-by-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      },
+      {
+        "file": "2011VandenbergLowFrequencyVibrationsDisruptLeftRightPatterningInMarkdownOne0023306.md",
+        "doi": "10.1371/journal.pone.0023306",
+        "license": "cc-by-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      }
+    ],
+    "oa_nc": [
+      {
+        "file": "1999ZhuCerberusRegulatesLeftRightAsymmetryOfTheEmbryonicMarkdown2299804199.md",
+        "doi": "10.1016/s0960-9822(99)80419-9",
+        "license": "cc-by-nc-nd-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "hybrid"
+      },
+      {
+        "file": "2009BlackistonBioelectricControlsOfCellProliferationIonChannelsMembraneMarkdown1cc8219888.md",
+        "doi": "10.4161/cc.8.21.9888",
+        "license": "cc-by-nc-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "hybrid"
+      },
+      {
+        "file": "2011MondiaPatternedFemtosecondLaserAblationOfXenopusLaevisMelanocytesXmlBoe2002383.md",
+        "doi": "10.1364/boe.2.002383",
+        "license": "cc-by-nc-nd-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      },
+      {
+        "file": "2013AdamsLightActivationOfTheArchaerhodopsinHPumpReversesXmlIo20133665.md",
+        "doi": "10.1242/bio.20133665",
+        "license": "cc-by-nc-sa-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      },
+      {
+        "file": "2013LoboTowardsABioinformaticsOfPatterningAComputationalApproachXmlIo20123400.md",
+        "doi": "10.1242/bio.20123400",
+        "license": "cc-by-nc-sa-4.0",
+        "license_source": "unpaywall",
+        "oa_status": "gold"
+      }
+    ],
+    "private_only": [
+      {
+        "file": "1998LevinLeftRightAsymmetryAndTheChickEmbryoMarkdownDb19970192.md",
+        "doi": "10.1006/scdb.1997.0192",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "closed"
+      },
+      {
+        "file": "1998LevinLeftRightAsymmetryAndTheChickEmbryoSeminarsMarkdownDb19970192.md",
+        "doi": "10.1006/scdb.1997.0192",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "closed"
+      },
+      {
+        "file": "2002RutenbergEarlyEmbryonicExpressionOfIonChannelsAndPumpsMarkdown2dvdy10180.md",
+        "doi": "10.1002/dvdy.10180",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "closed"
+      },
+      {
+        "file": "2003BunneyFusicoccinSignalingReveals1433ProteinFunctionMarkdown42dev00698.md",
+        "doi": "10.1242/dev.00698",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "closed"
+      },
+      {
+        "file": "2006LevinIsTheEarlyLeftRightAxisLikeAPdf2bdrc20078.md",
+        "doi": "10.1002/bdrc.20078",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "closed"
+      }
+    ],
+    "unknown": [
+      {
+        "file": "0000Unknown1995LevinUseOfGeneticAlgorithmsToSolvePdfProblems.md",
+        "doi": "",
+        "license": "",
+        "license_source": "none",
+        "oa_status": ""
+      },
+      {
+        "file": "0000Unknown2012levinpmc3430077101002bies201100136XmlS201100136.md",
+        "doi": "10.1002/bies.201100136",
+        "license": "",
+        "license_source": "unpaywall",
+        "oa_status": "green"
+      },
+      {
+        "file": "0000Unknown2015emmonsbellgapjunctionalblockadestochasticallyinducesdifferentspeXmlErentspe.md",
+        "doi": "",
+        "license": "",
+        "license_source": "none",
+        "oa_status": ""
+      },
+      {
+        "file": "0000UnknownAConversationWithMichaelLevinMarkdownAellevin.md",
+        "doi": "",
+        "license": "",
+        "license_source": "none",
+        "oa_status": ""
+      },
+      {
+        "file": "0000UnknownAManualOfPsychologicalExperimentationOnPlanariaPdfPlanaria.md",
+        "doi": "",
+        "license": "",
+        "license_source": "none",
+        "oa_status": ""
+      }
+    ]
+  },
+  "schema": {
+    "license": "Short licence id (cc-by-4.0, …) or empty",
+    "license_url": "Canonical licence URL when known",
+    "license_source": "unpaywall|openalex|crossref|europepmc|none",
+    "redistribution": "public_ok|oa_nc|private_only|unknown",
+    "oa_status": "gold|green|hybrid|bronze|closed|''"
+  }
+}

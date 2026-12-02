@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2020SousounisEya2PromotesCellCycleProgressionByRegulatingDna.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Eya2 promotes cell cycle progression by regulating DNA damage response during vertebrate limb regeneration
 

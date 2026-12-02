@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013LevinReprogrammingCellsAndTissuePatterningViaBioelectrical.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Reprogramming cells and tissue patterning via bioelectrical pathways: molecular mechanisms and biomedical opportunities , Wiley Interdisciplinary Reviews: Systems Biology and Medicine , 5(6): 657-676

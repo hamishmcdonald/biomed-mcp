@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2024EtcheverryAiDrivenAutomatedDiscoveryToolsRevealDiverseBehaviora.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks

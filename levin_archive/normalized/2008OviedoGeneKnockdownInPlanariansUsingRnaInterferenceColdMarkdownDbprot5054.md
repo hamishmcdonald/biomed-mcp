@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008OviedoGeneKnockdownInPlanariansUsingRnaInterferenceCold.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Gene Knockdown in Planarians Using RNA Interference

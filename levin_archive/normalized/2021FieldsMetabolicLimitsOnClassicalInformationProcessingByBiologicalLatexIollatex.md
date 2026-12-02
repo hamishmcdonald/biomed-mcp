@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2021FieldsMetabolicLimitsOnClassicalInformationProcessingByBiolLatex"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Metabolic limits on classical information processing by biological cells

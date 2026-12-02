@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012VandenbergLowFrequencyVibrationsInduceMalformationsInTwoAquatic.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # Low frequency vibrations induce malformations in two aquatic species in a frequency-, waveform-, and direction-specific manner , PLoS One , 7(12): e51473
 

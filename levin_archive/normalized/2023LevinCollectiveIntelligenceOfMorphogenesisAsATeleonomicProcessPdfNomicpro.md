@@ -8,6 +8,11 @@ pages: 30
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Collective Intelligence of Morphogenesis as a Teleonomic Process

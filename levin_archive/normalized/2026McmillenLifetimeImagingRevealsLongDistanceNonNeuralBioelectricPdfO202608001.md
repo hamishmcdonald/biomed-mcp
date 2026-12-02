@@ -8,6 +8,11 @@ pages: 40
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "hybrid"
 ---
 
 # Lifetime imaging reveals long-distance non-neural bioelectric patterns on timescales from seconds to hours

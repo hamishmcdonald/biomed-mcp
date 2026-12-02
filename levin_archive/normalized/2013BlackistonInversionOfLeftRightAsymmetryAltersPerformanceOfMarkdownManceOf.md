@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2013BlackistonInversionOfLeftRightAsymmetryAltersPerformanceOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Inversion of left–right asymmetry alters performance of Xenopus tadpoles in nonlateralized cognitive tasks

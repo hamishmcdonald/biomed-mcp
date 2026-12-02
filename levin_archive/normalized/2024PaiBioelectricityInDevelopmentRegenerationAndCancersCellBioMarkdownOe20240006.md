@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024PaiBioelectricityInDevelopmentRegenerationAndCancersCell.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # “Bioelectricity in Development, Regeneration, and Cancers” Cell Bio 2023: A Joint Meeting of the American Society of Cell Biology and European Molecular Biology Organization December 2–6, 2023

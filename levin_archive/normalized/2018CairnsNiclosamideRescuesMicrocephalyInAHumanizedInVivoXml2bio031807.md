@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2018CairnsNiclosamideRescuesMicrocephalyInAHumanizedInVivo.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Niclosamide rescues microcephaly in a humanized in vivo model of Zika infection using human induced neural stem cells

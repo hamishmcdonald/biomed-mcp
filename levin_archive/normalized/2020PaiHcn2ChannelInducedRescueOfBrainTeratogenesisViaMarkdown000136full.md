@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020PaiHcn2ChannelInducedRescueOfBrainTeratogenesisVia.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # HCN2 Channel-Induced Rescue of Brain Teratogenesis via Local and Long-Range Bioelectric Repair
 

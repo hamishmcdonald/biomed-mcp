@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012ChernetPhotoconversionForTrackingTheDynamicsOfCellMovement.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Photoconversion for Tracking the Dynamics of Cell Movement in Xenopus laevis Embryos

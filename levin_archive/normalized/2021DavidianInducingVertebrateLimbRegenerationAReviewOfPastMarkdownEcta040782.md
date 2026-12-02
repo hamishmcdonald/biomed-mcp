@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021DavidianInducingVertebrateLimbRegenerationAReviewOfPast.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Inducing Vertebrate Limb Regeneration: A Review of Past Advances and Future Outlook

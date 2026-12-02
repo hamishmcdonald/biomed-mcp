@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2016NeuhofVerticallyAndHorizontallyTransmittedMemoriesTheFading.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Vertically- and horizontally-transmitted memories – the fading boundaries between regeneration and inheritance in planaria

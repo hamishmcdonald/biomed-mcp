@@ -8,6 +8,11 @@ pages: 9
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Evolutionary conservation of mechanisms upstream of asymmetric nodal expression: Reconciling chick and Xenopus

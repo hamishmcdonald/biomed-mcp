@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013ChernetTransmembraneVoltagePotentialIsAnEssentialCellularPar.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Transmembrane voltage potential is an essential cellular parameter for the detection and control of tumor development in a Xenopus model

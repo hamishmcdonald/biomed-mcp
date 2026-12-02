@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2010HechavarriaBiodomeRegenerativeSleeveForBiochemicalAndBiophysical.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # BioDome Regenerative Sleeve for Biochemical and Biophysical Stimulation of Tissue Regeneration

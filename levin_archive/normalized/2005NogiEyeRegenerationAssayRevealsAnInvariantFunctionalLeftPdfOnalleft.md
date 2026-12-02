@@ -8,6 +8,11 @@ pages: 14
 content_suspect: true
 quality: "fail"
 quality_reasons: "content_suspect,few_headings"
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Eye regeneration assay reveals an invariant functional left-right asymmetry in the early bilaterian, Dugesia japonica

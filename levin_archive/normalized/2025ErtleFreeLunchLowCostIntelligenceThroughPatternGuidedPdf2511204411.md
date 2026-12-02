@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Free Lunch? Low-Cost Intelligence Through Pattern-Guided Exploration . 2025 IEEE International Conference on Development and Learning (ICDL) , Prague, Czech Republic

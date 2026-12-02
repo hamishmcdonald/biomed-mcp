@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021YusteNewCluesAboutTheOriginsOfBiologicalIntelligence.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # New Clues about the Origins of Biological Intelligence , Scientific American , December 2021 URL Levin, M. , and Dennett, D

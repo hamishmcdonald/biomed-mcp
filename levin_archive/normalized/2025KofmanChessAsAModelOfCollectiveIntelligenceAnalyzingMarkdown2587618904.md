@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2025KofmanChessAsAModelOfCollectiveIntelligenceAnalyzing.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "openalex"
+redistribution: "public_ok"
+oa_status: "diamond"
 ---
 
 # Chess as a Model of Collective Intelligence: Analyzing a Distributed Form of Chess with Piece-wise Agency

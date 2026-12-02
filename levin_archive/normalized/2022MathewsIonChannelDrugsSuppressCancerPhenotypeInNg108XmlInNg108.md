@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2022MathewsIonChannelDrugsSuppressCancerPhenotypeInNg108.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Ion Channel Drugs Suppress Cancer Phenotype in NG108-15 and U87 Cells: Toward Novel Electroceuticals for Glioblastoma

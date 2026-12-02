@@ -8,6 +8,11 @@ pages: 21
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Modeling regenerative processes with Membrane Computing , Information Sciences , 381: 229-249

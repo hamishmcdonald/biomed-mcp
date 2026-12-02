@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016LoboMochaMolecularCharacterizationOfUnknownPathwaysJournal.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # MoCha: Molecular Characterization of Unknown Pathways

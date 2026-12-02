@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\1998LevinTheCompulsionOfChiralityTowardAnUnderstandingOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The compulsion of chirality: toward an understanding of left-right asymmetry , Genes & Development , 12(6): 763-769

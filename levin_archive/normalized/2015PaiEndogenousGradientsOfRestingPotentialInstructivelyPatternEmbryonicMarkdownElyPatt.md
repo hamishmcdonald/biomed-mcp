@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015PaiEndogenousGradientsOfRestingPotentialInstructivelyPatt.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Endogenous Gradients of Resting Potential Instructively Pattern Embryonic Neural Tissue via Notch Signaling and Regulation of Proliferation

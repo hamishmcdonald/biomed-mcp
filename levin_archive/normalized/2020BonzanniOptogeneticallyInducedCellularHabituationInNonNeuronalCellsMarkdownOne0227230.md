@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020BonzanniOptogeneticallyInducedCellularHabituationInNonNeuronal.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # Optogenetically induced cellular habituation in non-neuronal cells , PLOS One , 15(1): e0227230
 

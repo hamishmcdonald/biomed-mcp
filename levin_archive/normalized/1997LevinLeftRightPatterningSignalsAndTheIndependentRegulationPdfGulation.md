@@ -8,6 +8,11 @@ pages: 11
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Left/Right Patterning Signals and the Independent Regulation of Different Aspects of Situs in the Chick Embryo

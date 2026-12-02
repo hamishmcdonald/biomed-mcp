@@ -8,6 +8,11 @@ pages: 15
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Serotonin transporter function is an early step in left-right patterning in chick and frog embryos
 

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024DjamgozPotentialShortcomingsOfGenomicDatabaseTheCaseOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Potential Shortcomings of Genomic Database: The Case of Na v 1.5 Expression in Breast Cancer

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015SundelacruzComparisonOfTheDepolarizationResponseOfHumanMesenchym.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Comparison of the depolarization response of human mesenchymal stem cells from different donors , Scientific Reports , 5: 18279
 

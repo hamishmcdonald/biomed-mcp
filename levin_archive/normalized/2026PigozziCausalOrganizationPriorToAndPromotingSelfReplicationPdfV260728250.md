@@ -8,6 +8,11 @@ pages: 18
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "openalex"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Causal Organization Prior to and Promoting Self-Replication in a Catalytic Model of the Origin of Life , arXiv

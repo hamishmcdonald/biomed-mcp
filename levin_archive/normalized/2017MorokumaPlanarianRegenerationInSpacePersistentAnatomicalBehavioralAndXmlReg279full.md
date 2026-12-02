@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017MorokumaPlanarianRegenerationInSpacePersistentAnatomicalBehavi.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Planarian regeneration in space: Persistent anatomical, behavioral, and bacteriological changes induced by space travel
 

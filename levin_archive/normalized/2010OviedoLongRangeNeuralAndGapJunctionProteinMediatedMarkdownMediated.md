@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2010OviedoLongRangeNeuralAndGapJunctionProteinMediated.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Long-range Neural and Gap Junction Protein-mediated Cues Control Polarity During Planarian Regeneration

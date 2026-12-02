@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2023GrodsteinClosingTheLoopOnMorphogenesisAMathematicalModel.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Closing the loop on morphogenesis: a mathematical model of morphogenesis by closed-loop reaction-diffusion
 

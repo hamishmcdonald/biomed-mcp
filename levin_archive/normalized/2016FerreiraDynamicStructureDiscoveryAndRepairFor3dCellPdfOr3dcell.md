@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Dynamic structure discovery and repair for 3D cell assemblages

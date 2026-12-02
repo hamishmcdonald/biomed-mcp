@@ -8,6 +8,11 @@ pages: 23
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # Nested Selves: Self-Organisation and Shared Markov Blankets in Prenatal Development in Humans , PsyArXiv

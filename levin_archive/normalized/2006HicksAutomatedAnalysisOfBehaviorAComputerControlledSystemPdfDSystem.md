@@ -8,6 +8,11 @@ pages: 14
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Automated Analysis of Behavior: A Computer-Controlled System for Drug Screening and the Investigation of Learning

@@ -8,6 +8,11 @@ pages: 45
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "hybrid"
 ---
 
 # Machines all the way up and cognition all the way down: Updating the machine metaphor in biology

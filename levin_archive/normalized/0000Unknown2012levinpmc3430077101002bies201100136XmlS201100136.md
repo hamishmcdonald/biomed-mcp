@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2012LevinPmc3430077101002Bies201100136.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Molecular bioelectricity in developmental biology: New tools and recent discoveries

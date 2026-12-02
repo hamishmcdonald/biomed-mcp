@@ -8,6 +8,11 @@ pages: 22
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Scale-Free Biology: Integrating Evolutionary and Developmental Thinking

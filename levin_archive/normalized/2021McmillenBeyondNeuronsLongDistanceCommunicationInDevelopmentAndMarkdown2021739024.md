@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021McmillenBeyondNeuronsLongDistanceCommunicationInDevelopmentAn.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # Beyond Neurons: Long Distance Communication in Development and Cancer , Frontiers in Cell and Developmental Biology , 9: 739024
 

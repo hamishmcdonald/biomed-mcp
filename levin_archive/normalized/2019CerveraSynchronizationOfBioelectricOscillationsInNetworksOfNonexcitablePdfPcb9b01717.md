@@ -8,6 +8,11 @@ pages: 39
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "green"
 ---
 
 # Synchronization of Bioelectric Oscillations in Networks of Nonexcitable Cells: From Single-Cell to Multicellular States

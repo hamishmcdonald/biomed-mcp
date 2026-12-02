@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2013LoboPlanformAnApplicationAndDatabaseOfGraphEncoded.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Planform: an application and database of graph-encoded planarian regenerative experiments

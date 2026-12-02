@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024TissotAnAbilityToRespondBeginsWithInnerAlignment.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "green"
 ---
 
 # An ability to respond begins with inner alignment: How phase synchronisation effects transitions to higher levels of agency

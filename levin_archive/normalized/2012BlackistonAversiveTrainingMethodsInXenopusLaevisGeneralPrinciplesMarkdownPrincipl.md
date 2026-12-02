@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012BlackistonAversiveTrainingMethodsInXenopusLaevisGeneralPrincipl.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Aversive training methods in Xenopus laevis : general principles , Cold Spring Harbor Protocols , 2012(5): 521-527

@@ -8,6 +8,11 @@ pages: 13
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Towards an Ethics of Autopoietic Technology: Stress, Care, and Intelligence , Biosystems , 231: 104964

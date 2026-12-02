@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024PaiXenobotTranscriptomicsGeneExpressionChangesInWildType.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # Xenobot Transcriptomics: Gene Expression Changes in wild-type cells forming a synthetic biobot , OSF Preprints
 

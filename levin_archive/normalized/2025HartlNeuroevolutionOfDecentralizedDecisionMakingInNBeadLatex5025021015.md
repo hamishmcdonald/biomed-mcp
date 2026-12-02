@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2025HartlNeuroevolutionOfDecentralizedDecisionMakingInNBeadLatex"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Neuroevolution of decentralized decision-making in N-bead swimmers leads to scalable and robust collective locomotion , Communications Physics , 8(194)

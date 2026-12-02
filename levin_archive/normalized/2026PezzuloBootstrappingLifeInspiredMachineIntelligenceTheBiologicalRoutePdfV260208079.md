@@ -8,6 +8,11 @@ pages: 38
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "openalex"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Bootstrapping Life-Inspired Machine Intelligence: The Biological Route from Chemistry to Cognition and Creativity , arXiv

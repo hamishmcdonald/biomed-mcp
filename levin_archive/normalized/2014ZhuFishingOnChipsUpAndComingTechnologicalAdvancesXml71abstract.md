@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2014ZhuFishingOnChipsUpAndComingTechnologicalAdvances.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Fishing on Chips: Up-and-Coming Technological Advances in Analysis of Zebrafish and Xenopus Embryos

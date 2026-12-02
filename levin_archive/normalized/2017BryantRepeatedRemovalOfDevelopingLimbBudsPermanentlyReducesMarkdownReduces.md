@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017BryantRepeatedRemovalOfDevelopingLimbBudsPermanentlyReduces.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Repeated removal of developing limb buds permanently reduces appendage size in the highly-regenerative axolotl

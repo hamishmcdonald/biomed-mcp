@@ -8,6 +8,11 @@ pages: 61
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Cases of Unconventional Information Flow Across the Mind-Body Interface , Mind and Matter , 23(1)

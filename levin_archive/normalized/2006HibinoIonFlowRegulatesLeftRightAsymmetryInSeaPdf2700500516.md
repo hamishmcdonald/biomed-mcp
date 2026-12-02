@@ -8,6 +8,11 @@ pages: 12
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Ion flow regulates left-right asymmetry in sea urchin development , Development Genes and Evolution , 216(5): 265-76

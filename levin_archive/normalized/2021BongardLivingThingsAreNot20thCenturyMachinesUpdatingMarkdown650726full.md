@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021BongardLivingThingsAreNot20thCenturyMachinesUpdating.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Living Things Are Not (20th Century) Machines: Updating Mechanism Metaphors in Light of the Modern Science of Machine Behavior
 

@@ -8,6 +8,11 @@ pages: 12
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # A novel immunohistochemical method for evaluation of antibody specificity and detection of labile targets in biological tissue

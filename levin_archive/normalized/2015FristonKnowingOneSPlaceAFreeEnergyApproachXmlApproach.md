@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2015FristonKnowingOneSPlaceAFreeEnergyApproach.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Knowing one's place: a free-energy approach to pattern regulation

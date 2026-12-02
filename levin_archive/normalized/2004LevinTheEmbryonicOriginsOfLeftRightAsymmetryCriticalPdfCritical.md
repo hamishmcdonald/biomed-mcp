@@ -8,6 +8,11 @@ pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The embryonic origins of left-right asymmetry , Critical Reviews in Oral Biology and Medicine , 15(4): 197-206

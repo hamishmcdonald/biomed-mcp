@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024BalasubramanianElectroceuticalsEmergingApplicationsBeyondTheNervousSy.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Electroceuticals: emerging applications beyond the nervous system and excitable tissues
 

@@ -8,6 +8,11 @@ pages: 34
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Bioelectrical model of head-tail patterning based on cell ion channels and intercellular gap junctions , Bioelectrochemistry , 132: 107410

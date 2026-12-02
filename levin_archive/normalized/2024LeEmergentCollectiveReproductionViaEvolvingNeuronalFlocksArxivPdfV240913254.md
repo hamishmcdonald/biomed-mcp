@@ -8,6 +8,11 @@ pages: 9
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "openalex"
+redistribution: "oa_nc"
+oa_status: "diamond"
 ---
 
 # Emergent Collective Reproduction via Evolving Neuronal Flocks , arXiv

@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "openalex"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Scalable sim-to-real transfer of soft robot designs , arXiv

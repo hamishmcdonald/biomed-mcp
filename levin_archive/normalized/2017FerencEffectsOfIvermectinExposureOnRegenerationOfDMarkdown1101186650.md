@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017FerencEffectsOfIvermectinExposureOnRegenerationOfD.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Effects of Ivermectin exposure on regeneration of D. dorotocephala planaria

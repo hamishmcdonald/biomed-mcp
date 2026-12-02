@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2021BiswasGeneRegulatoryNetworksExhibitSeveralKindsOfMemory.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks

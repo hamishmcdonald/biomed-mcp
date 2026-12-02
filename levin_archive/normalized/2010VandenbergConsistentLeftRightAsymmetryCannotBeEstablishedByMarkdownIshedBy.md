@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2010VandenbergConsistentLeftRightAsymmetryCannotBeEstablishedBy.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Consistent left-right asymmetry cannot be established by late organizers in Xenopus unless the late organizer is a conjoined twin

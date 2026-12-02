@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2019ChurchillEdenElectroceuticalDesignEnvironmentIonChannelTissueE.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # EDEn–Electroceutical Design Environment: Ion Channel Tissue Expression Database with Small Molecule Modulators

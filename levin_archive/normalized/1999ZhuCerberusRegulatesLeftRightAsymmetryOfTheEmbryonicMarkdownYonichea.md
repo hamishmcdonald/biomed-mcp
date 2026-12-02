@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\1999ZhuCerberusRegulatesLeftRightAsymmetryOfTheEmbryonicHea.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Cerberus regulates left–right asymmetry of the embryonic head and heart

@@ -8,6 +8,11 @@ pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Left-right asymmetry in vertebrate embryogenesis

@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013VandenbergItSNeverTooEarlyToGetIt.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # It's Never too Early to get it Right: A Conserved Role for the Cytoskeleton in Left-Right Asymmetry , Communicative & Integrative Biology , 6(6): e27155

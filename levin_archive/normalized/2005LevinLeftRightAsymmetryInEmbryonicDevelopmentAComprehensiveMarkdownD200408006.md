@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2005LevinLeftRightAsymmetryInEmbryonicDevelopmentAComprehensiv.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 # Left-right asymmetry in embryonic development: a comprehensive review , Mechanisms of Development , 122(1): 3-25
 

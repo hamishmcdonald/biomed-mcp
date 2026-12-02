@@ -30,6 +30,12 @@ from normalize_to_md import (  # noqa: E402
     write_text_lf,
     yaml_escape,
 )
+from license_metadata import (  # noqa: E402
+    enrich_markdown,
+    has_license_fields,
+    load_cache,
+    norm_doi,
+)
 
 
 def yaml_field(text: str, key: str) -> str:
@@ -126,6 +132,18 @@ def polish_one(path: Path) -> dict:
             "quality_reasons": ",".join(reasons) if reasons else "",
         },
     )
+    # Fill missing licence fields from cache; network only with --fetch-licenses
+    lic_fields: dict = {}
+    if not has_license_fields(md):
+        doi_k = norm_doi(yaml_field(md, "doi"))
+        cached = bool(doi_k and isinstance(_LICENSE_CACHE.get(doi_k), dict) and _LICENSE_CACHE[doi_k].get("fields"))
+        if cached or _FETCH_LICENSES:
+            md, lic_fields = enrich_markdown(
+                md,
+                doi=doi_k,
+                cache=_LICENSE_CACHE,
+                use_network=_FETCH_LICENSES,
+            )
     write_text_lf(path, md if md.endswith("\n") else md + "\n")
 
     return {
@@ -139,13 +157,26 @@ def polish_one(path: Path) -> dict:
         "quality": grade,
         "reasons": reasons,
         "crlf_fixed": b"\r\n" in raw[:500],
+        "redistribution": yaml_field(md, "redistribution") or lic_fields.get("redistribution") or "",
     }
 
 
+_LICENSE_CACHE: dict = {}
+_FETCH_LICENSES = False
+
+
 def main() -> None:
+    global _LICENSE_CACHE, _FETCH_LICENSES
     parser = argparse.ArgumentParser()
     parser.add_argument("--write-quality", action="store_true", default=True)
+    parser.add_argument(
+        "--fetch-licenses",
+        action="store_true",
+        help="Call OA APIs for norms missing redistribution (otherwise cache-only)",
+    )
     args = parser.parse_args()
+    _FETCH_LICENSES = bool(args.fetch_licenses)
+    _LICENSE_CACHE = load_cache()
 
     files = sorted(p for p in NORM.glob("*.md") if p.name != "README.md")
     rows = []
