@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2011MondiaLongDistanceSignalsAreRequiredForMorphogenesisOf.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Long-Distance Signals Are Required for Morphogenesis of the Regenerating Xenopus Tadpole Tail, as Shown by Femtosecond-Laser Ablation

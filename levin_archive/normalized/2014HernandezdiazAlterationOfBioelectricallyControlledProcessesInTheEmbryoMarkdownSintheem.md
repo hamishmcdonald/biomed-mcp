@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2014HernandezDiazAlterationOfBioelectricallyControlledProcessesInTheEm.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Anticonvulsants Teratogenic Mechanism Involves Alteration of Bioelectrically-controlled Processes in the Embryo. A hypothesis

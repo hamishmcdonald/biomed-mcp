@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019ManickaTheCognitiveLensAPrimerOnConceptualTools.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # The Cognitive Lens: a primer on conceptual tools for analysing information processing in developmental and regenerative morphogenesis

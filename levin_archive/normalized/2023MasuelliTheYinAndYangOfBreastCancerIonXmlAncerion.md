@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2023MasuelliTheYinAndYangOfBreastCancerIon.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The Yin and Yang of Breast Cancer: Ion Channels as Determinants of Left–Right Functional Differences

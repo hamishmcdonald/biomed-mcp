@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017MclaughlinBioelectricSignalingInRegenerationMechanismsOfIonicCo.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Bioelectric Signaling in Regeneration: Mechanisms of Ionic Controls of Growth and Form

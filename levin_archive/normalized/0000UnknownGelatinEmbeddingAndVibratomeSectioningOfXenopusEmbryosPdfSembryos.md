@@ -8,6 +8,11 @@ pages: 2
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Gelatin embedding and vibratome sectioning of Xenopus embryos

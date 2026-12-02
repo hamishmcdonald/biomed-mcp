@@ -8,6 +8,11 @@ pages: 17
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Evolution and emergence: higher order information structure in protein interactomes across the tree of life , Integrative Biology , 13(12): 283-294

@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2012VandenbergPolarityProteinsAreRequiredForLeftRightAxis.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Polarity proteins are required for left-right axis orientation and twin-twin instruction

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020ErndtMarinoInterferonGammaStimulatedMurineMacrophagesInVitroImpa.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Interferon-Gamma Stimulated Murine Macrophages In Vitro : Impact of Ionic Composition and Osmolarity and Therapeutic Implications

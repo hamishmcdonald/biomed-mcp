@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020LeighVonWillebrandFactorDAndEgfDomainsIs.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "hybrid"
 ---
 
 # von Willebrand Factor D and EGF Domains is an evolutionarily conserved and required feature of blastemas capable of multi-tissue appendage regeneration

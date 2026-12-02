@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2015LawBioelectricMemoryModelingRestingPotentialBistabilityIn.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Bioelectric memory: modeling resting potential bistability in amphibian embryos and mammalian cells
 

@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2025NovakAiEnabledDrugPredictionAndGeneNetworkAnalysis.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # AI-enabled drug prediction and gene network analysis reveal therapeutic use of vorinostat for Rett Syndrome in preclinical models

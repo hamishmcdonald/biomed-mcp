@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2005FukumotoSerotoninSignalingIsAVeryEarlyStepInPatterningOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Serotonin Signaling Is a Very Early Step in Patterning of the Left-Right Axis in Chick and Frog Embryos

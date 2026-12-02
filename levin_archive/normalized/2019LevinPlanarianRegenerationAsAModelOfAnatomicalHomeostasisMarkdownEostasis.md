@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019LevinPlanarianRegenerationAsAModelOfAnatomicalHomeostasis.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Planarian Regeneration as a Model of Anatomical Homeostasis: Recent Progress in Biophysical and Computational Approaches

@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2005NogiCharacterizationOfInnexinGeneExpressionAndFunctionalR.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Characterization of innexin gene expression and functional roles of gap-junctional communication in planarian regeneration

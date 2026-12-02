@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2026CerveraTopDownPerspectivesOnCellMembranePotentialAnd.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 # Top-down perspectives on cell membrane potential and protein transcription
 

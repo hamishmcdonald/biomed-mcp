@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2022FieldsAFreeEnergyPrincipleForGenericQuantumSystemsLatex"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # A free energy principle for generic quantum systems , Progress in Biophysics and Molecular Biology , 173: 36-59

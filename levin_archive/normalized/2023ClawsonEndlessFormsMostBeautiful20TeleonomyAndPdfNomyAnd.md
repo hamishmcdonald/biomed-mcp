@@ -8,6 +8,11 @@ pages: 30
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms , Biological Journal of the Linnean Society , 139(4): 457-486

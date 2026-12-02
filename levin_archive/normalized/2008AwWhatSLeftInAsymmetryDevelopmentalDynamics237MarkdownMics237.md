@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008AwWhatSLeftInAsymmetryDevelopmentalDynamics237.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # What's Left in Asymmetry? Developmental Dynamics , 237(12): 3453-3464

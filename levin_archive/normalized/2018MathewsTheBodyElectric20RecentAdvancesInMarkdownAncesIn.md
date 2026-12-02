@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2018MathewsTheBodyElectric20RecentAdvancesIn.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The body electric 2.0: recent advances in developmental bioelectricity for regenerative and synthetic bioengineering

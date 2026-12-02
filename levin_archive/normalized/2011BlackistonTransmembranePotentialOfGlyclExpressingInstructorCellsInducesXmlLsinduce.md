@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2011BlackistonTransmembranePotentialOfGlyclExpressingInstructorCellsInduce.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Transmembrane potential of GlyCl-expressing instructor cells induces a neoplastic-like conversion of melanocytes via a serotonergic pathway

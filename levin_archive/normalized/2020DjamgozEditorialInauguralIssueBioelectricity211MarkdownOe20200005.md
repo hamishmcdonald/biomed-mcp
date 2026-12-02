@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020DjamgozEditorialInauguralIssueBioelectricity211.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Editorial: Inaugural Issue , Bioelectricity , 2(1): 1

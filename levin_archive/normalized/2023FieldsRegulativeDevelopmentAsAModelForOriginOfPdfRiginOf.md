@@ -8,6 +8,11 @@ pages: 37
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Regulative development as a model for origin of life and artificial life studies , Biosystems , 229: 104927

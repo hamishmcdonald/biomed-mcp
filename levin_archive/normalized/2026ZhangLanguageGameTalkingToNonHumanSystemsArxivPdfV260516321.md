@@ -8,6 +8,11 @@ pages: 29
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-sa-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+license_source: "openalex"
+redistribution: "oa_nc"
+oa_status: "green"
 ---
 
 # Language Game: Talking to Non-Human Systems , arXiv

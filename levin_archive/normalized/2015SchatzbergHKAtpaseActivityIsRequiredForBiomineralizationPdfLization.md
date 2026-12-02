@@ -8,6 +8,11 @@ pages: 12
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # H+/K+-ATPase activity is required for biomineralization in sea urchin embryos

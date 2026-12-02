@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020TungExtraGenomicInstructiveInfluencesInMorphogenesisARevi.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Extra-genomic instructive influences in morphogenesis: A review of external signals that regulate growth and form
 

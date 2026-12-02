@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2010VandenbergFarFromSolvedAPerspectiveOnWhatWe.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Far From Solved: A Perspective on What We Know About Early Mechanisms of Left–Right Asymmetry

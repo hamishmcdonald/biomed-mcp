@@ -23,6 +23,9 @@ export type IndexBlock = {
   cites: IndexCite[];
 };
 
+/** Website access-control hint derived from OA licence metadata. */
+export type Redistribution = "public_ok" | "oa_nc" | "private_only" | "unknown";
+
 export type IndexDoc = {
   id: string;
   title: string;
@@ -33,6 +36,15 @@ export type IndexDoc = {
   source_format: string;
   quality: string;
   site_url: string;
+  /** Short licence id (e.g. cc-by-4.0); empty when unknown */
+  license?: string;
+  license_url?: string;
+  /** unpaywall | openalex | crossref | europepmc | none */
+  license_source?: string;
+  /** Gate full-text exposure: public_ok | oa_nc | private_only | unknown */
+  redistribution?: Redistribution;
+  /** Unpaywall/OpenAlex OA status when known */
+  oa_status?: string;
   blocks: IndexBlock[];
 };
 
@@ -49,6 +61,11 @@ export type DocMeta = {
   sourceFormat: string;
   quality: string;
   siteUrl: string;
+  license?: string;
+  licenseUrl?: string;
+  licenseSource?: string;
+  redistribution?: Redistribution;
+  oaStatus?: string;
   blockCount: number;
   /** first non-heading block, used when a cited paper has no matching passage */
   firstBodyBlock: number;

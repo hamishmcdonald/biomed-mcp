@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2014LoboALinearEncodingModelExplainsTheVariabilityOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # A linear-encoding model explains the variability of the target morphology in regeneration

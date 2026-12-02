@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2007IngberWhatLiesAtTheInterfaceOfRegenerativeMedicine.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # What lies at the interface of regenerative medicine and developmental biology? Development

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2009ZhangLeftRightAsymmetryInTheChickEmbryoRequires.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Left-right asymmetry in the chick embryo requires core planar cell polarity protein Vangl2

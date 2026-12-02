@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024FieldsLifeItsOriginAndItsDistributionAPerspective.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Life, its origin, and its distribution: a perspective from the Conway-Kochen Theorem and the Free Energy Principle

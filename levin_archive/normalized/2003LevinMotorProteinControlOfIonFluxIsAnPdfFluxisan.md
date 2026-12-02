@@ -8,6 +8,11 @@ pages: 9
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Motor protein control of ion flux is an early step in embryonic left-right asymmetry

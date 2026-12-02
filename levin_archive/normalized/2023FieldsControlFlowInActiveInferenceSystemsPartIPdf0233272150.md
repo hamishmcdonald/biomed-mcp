@@ -8,6 +8,11 @@ pages: 45
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Control flow in active inference systems Part I: Classical and quantum formulations of active inference

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015LobikinSelectiveDepolarizationOfTransmembranePotentialAltersM.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Selective depolarization of transmembrane potential alters muscle patterning and muscle cell localization in Xenopus laevis embryos

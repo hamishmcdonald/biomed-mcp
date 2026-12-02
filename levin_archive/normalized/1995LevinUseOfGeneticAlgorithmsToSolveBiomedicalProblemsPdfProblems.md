@@ -8,6 +8,11 @@ pages: 22
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Use of Genetic Algorithms to Solve Biomedical Problems

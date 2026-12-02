@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020LevinRichardBorgens19462019Bioelectricity22205.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Richard Borgens, 1946-2019 , Bioelectricity , 2(2): 205

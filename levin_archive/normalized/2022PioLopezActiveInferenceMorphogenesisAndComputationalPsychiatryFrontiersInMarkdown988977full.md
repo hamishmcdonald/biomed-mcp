@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2022PioLopezActiveInferenceMorphogenesisAndComputationalPsychiatry.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Active Inference, Morphogenesis, and Computational Psychiatry , Frontiers in Computational Neuroscience , 16: 988977
 

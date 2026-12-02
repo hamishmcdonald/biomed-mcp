@@ -8,6 +8,11 @@ pages: 16
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Gap junctions are involved in the early generation of left right asymmetry

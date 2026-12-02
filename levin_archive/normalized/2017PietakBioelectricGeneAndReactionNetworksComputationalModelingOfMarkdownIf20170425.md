@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2017PietakBioelectricGeneAndReactionNetworksComputationalModelin.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Bioelectric gene and reaction networks: computational modelling of genetic, biochemical and bioelectrical dynamics in pattern regulation

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012TsengTransducingBioelectricalSignalsIntoEpigeneticPathwaysD.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # TRANSDUCING BIOELECTRIC SIGNALS INTO EPIGENETIC PATHWAYS DURING TADPOLE TAIL REGENERATION

@@ -8,6 +8,11 @@ pages: 12
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Shape changing robots: bioinspiration, simulation, and physical realization , Advanced Materials , 33(19): 2170150

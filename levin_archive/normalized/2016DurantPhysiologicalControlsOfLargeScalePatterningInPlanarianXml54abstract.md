@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2016DurantPhysiologicalControlsOfLargeScalePatterningInPlanaria.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Physiological controls of large‐scale patterning in planarian regeneration: a molecular and computational perspective on growth and form

@@ -8,6 +8,11 @@ pages: 22
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # 1995_Levin_Use_of_Genetic_Algorithms_to_Solve_Biomedical_Problems

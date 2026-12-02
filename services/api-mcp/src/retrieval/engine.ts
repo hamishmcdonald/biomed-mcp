@@ -178,6 +178,11 @@ export class Engine {
       sourceFormat: doc.source_format,
       quality: doc.quality,
       siteUrl: doc.site_url,
+      license: doc.license || undefined,
+      licenseUrl: doc.license_url || undefined,
+      licenseSource: doc.license_source || undefined,
+      redistribution: doc.redistribution || "unknown",
+      oaStatus: doc.oa_status || undefined,
       blockCount: doc.blocks.length,
       firstBodyBlock: first < 0 ? 0 : first,
     };

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021LevinTechnologicalApproachToMindEverywhereTameAnExperimentally.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 # Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds
 

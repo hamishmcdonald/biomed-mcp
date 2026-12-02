@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008OviedoPlanariansAVersatileAndPowerfulModelSystemFor.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Planarians: A Versatile and Powerful Model System for Molecular Studies of Regeneration, Adult Stem Cell Regulation, Aging, and Behavior

@@ -8,6 +8,11 @@ pages: 6
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Expression of connexin 30 in Xenopus embryos and its involvement in hatching gland function

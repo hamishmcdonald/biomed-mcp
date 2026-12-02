@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2019BeaneLiveImagingOfIntracellularPhInPlanariansUsing.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # Live imaging of intracellular pH in planarians using the ratiometric fluorescent dye SNARF-5F-AM

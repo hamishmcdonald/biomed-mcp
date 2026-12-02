@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008OviedoGeneKnockdownInPlanariansUsingRnaInterference.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Gene knockdown in planarians using RNA interference , Cold Spring Harbor Protocols , 3(10): pdb.prot5054

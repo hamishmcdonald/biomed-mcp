@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2013VandenbergRabGtpasesAreRequiredForEarlyOrientationOf.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Rab GTPases are required for early orientation of the left–right axis in Xenopus

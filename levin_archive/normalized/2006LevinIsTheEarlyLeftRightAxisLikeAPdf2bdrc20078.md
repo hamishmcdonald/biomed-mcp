@@ -8,6 +8,11 @@ pages: 33
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Is the Early Left-Right Axis like a Plant, a Kidney, or a Neuron? The Integration of Physiological Signals in Left-Right Asymmetry , Birth Defects Research (Part C) , 78(3): 191-223

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021PezzuloBistabilityOfSomaticPatternMemoriesStochasticOutcomes.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Bistability of Somatic Pattern Memories: Stochastic Outcomes in Bioelectric Circuits Underlying Regeneration , Philosophical Proceedings of the Royal Society B , 376(1821): 20190765

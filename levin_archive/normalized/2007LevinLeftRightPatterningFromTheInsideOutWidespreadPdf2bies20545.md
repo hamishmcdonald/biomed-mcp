@@ -8,6 +8,11 @@ pages: 17
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Left-right patterning from the inside out: widespread evidence for intracellular control

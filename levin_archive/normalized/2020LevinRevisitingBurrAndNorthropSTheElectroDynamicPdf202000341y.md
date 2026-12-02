@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Revisiting Burr and Northrop's 'The Electro-Dynamic Theory of Life' , Biological Theory , 15: rr83-90

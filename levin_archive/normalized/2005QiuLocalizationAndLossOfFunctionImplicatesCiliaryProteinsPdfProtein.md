@@ -8,6 +8,11 @@ pages: 14
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Localization and loss-of-function implicates ciliary proteins in early, cytoplasmic roles in left-right asymmetry

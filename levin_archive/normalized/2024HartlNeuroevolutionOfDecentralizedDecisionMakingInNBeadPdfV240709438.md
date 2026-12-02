@@ -8,6 +8,11 @@ pages: 15
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "openalex"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Neuroevolution of Decentralized Decision-Making in N-Bead Swimmers Leads to Scalable and Robust Collective Locomotion , arxiv

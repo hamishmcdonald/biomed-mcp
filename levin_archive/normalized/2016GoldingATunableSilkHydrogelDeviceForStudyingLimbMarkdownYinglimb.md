@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016GoldingATunableSilkHydrogelDeviceForStudyingLimb.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # A Tunable Silk Hydrogel Device for Studying Limb Regeneration in Adult Xenopus laevis , PLoS One , 11(6): e0155618
 

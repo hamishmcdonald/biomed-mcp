@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019SundelacruzMembranePotentialDepolarizationAltersCalciumFluxAndPh.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Membrane Potential Depolarization Alters Calcium Flux and Phosphate Signaling During Osteogenic Differentiation of Human Mesenchymal Stem Cells

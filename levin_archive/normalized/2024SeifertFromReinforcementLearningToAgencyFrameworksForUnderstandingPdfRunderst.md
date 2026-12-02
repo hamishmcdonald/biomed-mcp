@@ -8,6 +8,11 @@ pages: 11
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # From reinforcement learning to agency: Frameworks for understanding basal cognition , BioSystems , 235(1): 105107

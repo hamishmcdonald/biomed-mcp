@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2022MasuelliWhenLeftDoesNotSeemRightEpigeneticAnd.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # When left does not seem right: epigenetic and bioelectric differences between left- and right-sided breast cancer

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019WhitedBioelectricalControlsOfMorphogenesisFromAncientMechani.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Bioelectrical controls of morphogenesis: from ancient mechanisms of cell coordination to biomedical opportunities

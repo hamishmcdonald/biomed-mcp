@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2008OviedoEstablishingAndMaintainingAColonyOfPlanariansCold.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Establishing and Maintaining a Colony of Planarians

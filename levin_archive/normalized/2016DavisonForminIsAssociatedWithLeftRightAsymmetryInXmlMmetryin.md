@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2016DavisonForminIsAssociatedWithLeftRightAsymmetryIn.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Formin Is Associated with Left-Right Asymmetry in the Pond Snail and the Frog

@@ -1018,6 +1018,13 @@ def convert_entry(entry: dict[str, Any]) -> tuple[str, list[dict[str, str]], str
         md, cites = pdf_to_md(path, meta)
     else:
         raise ValueError(f"unknown format {fmt} for {path}")
+    # Attach licence / redistribution metadata for website access controls
+    try:
+        from license_metadata import enrich_markdown
+
+        md, _lic = enrich_markdown(md, doi=meta.get("doi") or "")
+    except Exception as ex:
+        log(f"license enrich skipped for {rel}: {ex}")
     return md, cites, fmt, path
 
 

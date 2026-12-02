@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016SullivanPhysiologicalInputsRegulateSpeciesSpecificAnatomyDurin.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-nc-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # Physiological inputs regulate species-specific anatomy during embryogenesis and regeneration

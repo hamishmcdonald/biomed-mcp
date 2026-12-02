@@ -8,6 +8,11 @@ pages: 16
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Avian models and the study of invariant asymmetry: how the chicken and the egg taught us to tell right from left

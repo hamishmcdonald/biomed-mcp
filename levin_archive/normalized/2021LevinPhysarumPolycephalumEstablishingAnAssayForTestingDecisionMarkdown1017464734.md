@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021LevinPhysarumPolycephalumEstablishingAnAssayForTestingDecision.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Physarum polycephalum: Establishing an Assay for Testing Decision-making Under Shifting Somatic Boundaries

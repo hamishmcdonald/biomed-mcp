@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019LevinTheComputationalBoundaryOfASelfDevelopmentalBioelectr.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition
 

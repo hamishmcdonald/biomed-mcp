@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021LyonReframingCognitionGettingDownToBiologicalBasicsPhilos.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-sa-4.0"
+license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # Reframing cognition: getting down to biological basics , Philosophical Transactions of the Royal Society B , 376(1820): 20190750

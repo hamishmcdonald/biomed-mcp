@@ -8,6 +8,11 @@ pages: 20
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "openalex"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Closing the Loop on Morphogenesis: A Mathematical Model of Morphogenesis by Closed-Loop Reaction-Diffusion , arXiv

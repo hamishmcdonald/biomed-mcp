@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017LevinSpaceTravelHasEffectsOnPlanarianRegenerationThat.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # Space travel has effects on planarian regeneration that cannot be explained by a null hypothesis

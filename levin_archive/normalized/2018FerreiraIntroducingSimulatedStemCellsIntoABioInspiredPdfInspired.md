@@ -8,6 +8,11 @@ pages: 8
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Introducing Simulated Stem Cells into a Bio-Inspired Cell-Cell Communication Mechanism for Structure Regeneration

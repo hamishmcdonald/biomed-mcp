@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2014AdamsOptogeneticsInDevelopmentalBiologyUsingLightToControl.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Optogenetics in Developmental Biology: using light to control ion flux-dependent signals in Xenopus embryos

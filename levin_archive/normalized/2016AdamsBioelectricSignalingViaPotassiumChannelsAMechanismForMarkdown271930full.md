@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016AdamsBioelectricSignalingViaPotassiumChannelsAMechanismFor.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Bioelectric signalling via potassium channels: a mechanism for craniofacial dysmorphogenesis in KCNJ2‐associated Andersen–Tawil Syndrome

@@ -8,6 +8,11 @@ pages: 14
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # \\"Automated analysis of behavior: a computer-controlled system for drug screening and the investigation of learning,\\" Journal of Neurobiology , 66(9): 977-990

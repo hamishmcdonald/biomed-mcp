@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015PezzuloReMemberingTheBodyApplicationsOfComputationalNeurosci.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Re-Membering the Body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs

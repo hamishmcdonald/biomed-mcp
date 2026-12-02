@@ -8,6 +8,11 @@ pages: 18
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Are planaria individuals? What regenerative biology is telling us about the nature of multicellularity , Evolutionary Biology , 45(3): 237-247

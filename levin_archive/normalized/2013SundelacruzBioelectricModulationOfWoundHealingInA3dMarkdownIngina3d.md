@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2013SundelacruzBioelectricModulationOfWoundHealingInA3d.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Bioelectric modulation of wound healing in a 3D in vitro model of tissue-engineered bone

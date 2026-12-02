@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2006AdamsEarlyHVAtpaseDependentProtonFluxIs.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Early, H + -V-ATPase-dependent proton flux is necessary for consistent left-right patterning of non-mammalian vertebrates

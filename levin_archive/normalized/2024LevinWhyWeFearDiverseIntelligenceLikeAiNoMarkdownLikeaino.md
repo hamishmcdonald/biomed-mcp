@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024LevinWhyWeFearDiverseIntelligenceLikeAiNo.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Why We Fear Diverse Intelligence Like AI , Noēma , September 3 URL Levin, M. (2024), Patterns are alive, and we are living patterns , IAI News , August 15 URL Levin, M. (2024), The Space Of Possible Minds , Noēma , April 17 URL Levin, M. , and Yuste, R. (2022), Modular cognition

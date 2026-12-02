@@ -8,6 +8,11 @@ pages: 13
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # Towards an Ethics of Autopoietic Technology: Stress, Care, and Intelligence , PsyArXiv

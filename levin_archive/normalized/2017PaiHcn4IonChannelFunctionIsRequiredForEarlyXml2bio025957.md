@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2017PaiHcn4IonChannelFunctionIsRequiredForEarly.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # HCN4 ion channel function is required for early events that regulate anatomical left-right patterning in a nodal and lefty asymmetric gene expression-independent manner

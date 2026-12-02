@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012AdamsMeasuringRestingMembranePotentialUsingTheFluorescentV.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Measuring Resting Membrane Potential Using the Fluorescent Voltage Reporters DiBAC 4 (3) and CC2-DMPE

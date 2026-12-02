@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2016LoboComputationalDiscoveryAndInVivoValidationOfHnf4.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Computational discovery and in vivo validation of hnf4 as a regulatory gene in planarian regeneration

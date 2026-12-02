@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2023SperryIdentificationOfAPharmaceuticalBiostasisInducerThatSlows.md"
 quality: "ok"
 quality_reasons: ""
+license: "public-domain"
+license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Identification of a pharmaceutical biostasis inducer that slows metabolism in multiple vertebrates that do not hibernate

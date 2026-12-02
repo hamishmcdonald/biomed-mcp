@@ -8,6 +8,11 @@ pages: 28
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # \\"Morphogenesis as Bayesian Inference: a Variational Approach to Pattern Formation and Control in Complex Biological Systems\\", Physics of Life Reviews , 33: 88-108

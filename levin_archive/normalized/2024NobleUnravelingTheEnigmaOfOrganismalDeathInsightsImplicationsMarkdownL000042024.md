@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024NobleUnravelingTheEnigmaOfOrganismalDeathInsightsImplicati.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Unraveling the Enigma of Organismal Death: Insights, Implications, and Unexplored Frontiers

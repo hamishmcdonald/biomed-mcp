@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019FerencEffectsOfIvermectinExposureOnRegenerationOfD.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Effects of ivermectin exposure on regeneration of D. dorotocephala planaria: exploiting human-approved ion channel drugs as morphoceuticals

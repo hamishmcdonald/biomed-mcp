@@ -2,6 +2,11 @@
 title: ""
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Neurotransmitter signaling pathways required for normal development in Xenopus laevis embryos: a pharmacological survey screen

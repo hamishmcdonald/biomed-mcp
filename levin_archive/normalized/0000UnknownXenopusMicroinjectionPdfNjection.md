@@ -8,6 +8,11 @@ pages: 2
 content_suspect: true
 quality: "fail"
 quality_reasons: "content_suspect"
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Xenopus microinjection

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\0000UnknownPopularPress.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Popular Press

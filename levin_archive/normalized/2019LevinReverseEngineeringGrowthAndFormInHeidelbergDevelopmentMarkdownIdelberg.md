@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019LevinReverseEngineeringGrowthAndFormInHeidelberg.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Reverse-engineering growth and form in Heidelberg , Development , 146(14): dev177261

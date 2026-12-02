@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2014BudnikovaDesignOfAFlexibleComponentGatheringAlgorithmForconver.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Design of a flexible component gathering algorithm for converting cell-based models to graph representations for use in evolutionary search

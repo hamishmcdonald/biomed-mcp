@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2024LevinTheSpaceOfPossibleMindsNoMaApril.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # The Space Of Possible Minds , Noēma , April 17 URL Levin, M. , and Yuste, R. (2022), Modular cognition

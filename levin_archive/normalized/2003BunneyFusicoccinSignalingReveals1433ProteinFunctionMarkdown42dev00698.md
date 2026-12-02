@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2003BunneyFusicoccinSignalingReveals1433ProteinFunction.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 
 # Fusicoccin signaling reveals 14-3-3 protein function as a novel step in left-right patterning during amphibian embryogenesis , Development , 130(20): 4847-4858

@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2002LevinAsymmetriesInHKAtpaseAndCellMembranePotentialsCompr.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Asymmetries in H + /K + -ATPase and Cell Membrane Potentials Comprise a Very Early Step in Left-Right Patterning

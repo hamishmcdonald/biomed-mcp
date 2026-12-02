@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2024TungEmbryosAssistMorphogenesisOfOthersThroughCalciumAnd.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Embryos assist morphogenesis of others through calcium and ATP signaling mechanisms in collective teratogen resistance

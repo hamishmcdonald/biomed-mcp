@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012LobikinEarlyNonciliaryRoleForMicrotubuleProteinsInLeft.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Early, nonciliary role for microtubule proteins in left–right patterning is conserved across kingdoms

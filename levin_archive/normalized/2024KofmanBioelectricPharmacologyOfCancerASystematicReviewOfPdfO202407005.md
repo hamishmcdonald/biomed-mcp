@@ -8,6 +8,11 @@ pages: 39
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "green"
 ---
 
 # Bioelectric pharmacology of cancer: A systematic review of ion channel drugs affecting the cancer phenotype , Progress in Biophysics and Molecular Biology , 191

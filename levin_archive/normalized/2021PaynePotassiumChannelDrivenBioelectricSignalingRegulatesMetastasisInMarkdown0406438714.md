@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2021PaynePotassiumChannelDrivenBioelectricSignalingRegulatesMetastasi.md"
 quality: "fail"
 quality_reasons: "stub_or_too_short"
+license: "cc-by-nc-nd-4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+license_source: "unpaywall"
+redistribution: "oa_nc"
+oa_status: "gold"
 ---
 
 # Potassium channel-driven bioelectric signaling regulates metastasis in triple-negative breast cancer

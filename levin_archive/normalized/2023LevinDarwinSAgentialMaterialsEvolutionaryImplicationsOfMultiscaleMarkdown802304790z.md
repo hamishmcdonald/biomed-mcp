@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2023LevinDarwinSAgentialMaterialsEvolutionaryImplicationsOfMul.md"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology

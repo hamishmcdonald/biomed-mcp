@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2019BerardSelectiveSerotoninReuptakeInhibitorUseDuringPregnancy.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Selective Serotonin Reuptake Inhibitor Use During Pregnancy and Major Malformations: The Importance of Serotonin for Embryonic Development and the Effect of Serotonin Inhibition on the Occurrence of Malformations

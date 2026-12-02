@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2020CerveraCommunityEffectsAllowBioelectricalReprogrammingOfCell.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "private_only"
+oa_status: "closed"
 ---
 # Community effects allow bioelectrical reprogramming of cell membrane potentials in multicellular aggregates: Model simulations
 

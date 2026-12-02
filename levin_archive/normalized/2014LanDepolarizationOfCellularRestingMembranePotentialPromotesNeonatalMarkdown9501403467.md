@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2014LanDepolarizationOfCellularRestingMembranePotentialPromot.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Depolarization of Cellular Resting Membrane Potential Promotes Neonatal Cardiomyocyte Proliferation In Vitro

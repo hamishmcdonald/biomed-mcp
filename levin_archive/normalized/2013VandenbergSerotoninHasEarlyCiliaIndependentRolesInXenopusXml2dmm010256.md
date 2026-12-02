@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2013VandenbergSerotoninHasEarlyCiliaIndependentRolesInXenopus.xml"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-2.0"
+license_url: "https://creativecommons.org/licenses/by/2.0/"
+license_source: "crossref"
+redistribution: "public_ok"
+oa_status: "gold"
 ---
 
 # Serotonin has early, cilia-independent roles in Xenopus left-right patterning

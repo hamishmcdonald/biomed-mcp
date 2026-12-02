@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2012LevinRegulationOfCellBehaviorAndTissuePatterningBy.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Regulation of Cell Behavior and Tissue Patterning by Bioelectrical Signals: Challenges and Opportunities for Biomedical Engineering

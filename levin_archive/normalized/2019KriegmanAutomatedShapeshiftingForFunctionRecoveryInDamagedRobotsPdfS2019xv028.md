@@ -8,6 +8,11 @@ pages: 10
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "unpaywall"
+redistribution: "unknown"
+oa_status: "bronze"
 ---
 
 # Automated shapeshifting for function recovery in damaged robots , arXiv

@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2023PioLopezTheScalingOfGoalsViaHomeostasisAnEvolutionaryLatex"
 quality: "ok"
 quality_reasons: ""
+license: "cc-by-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_source: "unpaywall"
+redistribution: "public_ok"
+oa_status: "hybrid"
 ---
 
 # The scaling of goals via homeostasis: an evolutionary simulation, experiment and analysis

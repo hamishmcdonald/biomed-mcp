@@ -6,6 +6,11 @@ source_format: "latex"
 source_path: "levin_archive\papers\2025ZhangDiffusionModelsAreEvolutionaryAlgorithmsIclr2025ConfeLatex"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Diffusion Models are Evolutionary Algorithms , ICLR 2025 conference paper (peer-reviewed)

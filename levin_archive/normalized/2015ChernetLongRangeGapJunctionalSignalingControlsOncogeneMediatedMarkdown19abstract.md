@@ -6,6 +6,11 @@ source_format: "markdown"
 source_path: "levin_archive\papers\2015ChernetLongRangeGapJunctionalSignalingControlsOncogeneMediat.md"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 # Long-range gap junctional signaling controls oncogene-mediated tumorigenesis in Xenopus laevis embryos
 

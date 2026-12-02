@@ -6,6 +6,11 @@ source_format: "xml"
 source_path: "levin_archive\papers\2022DoctorBiologyBuddhismAndAiCareAsTheDriver.xml"
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "none"
+redistribution: "unknown"
+oa_status: ""
 ---
 
 # Biology, Buddhism, and AI: Care as the Driver of Intelligence

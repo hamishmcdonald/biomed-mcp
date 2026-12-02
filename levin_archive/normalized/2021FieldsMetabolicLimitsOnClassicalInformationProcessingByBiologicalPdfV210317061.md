@@ -8,6 +8,11 @@ pages: 15
 content_suspect: false
 quality: "ok"
 quality_reasons: ""
+license: ""
+license_url: ""
+license_source: "openalex"
+redistribution: "unknown"
+oa_status: "green"
 ---
 
 # Metabolic limits on classical information processing by biological cells , arXiv
